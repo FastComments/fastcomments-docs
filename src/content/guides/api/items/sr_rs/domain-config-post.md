@@ -1,10 +1,10 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-Овај API крајњи пут омогућава креирање конфигурација домена.
+Овај API крајњи тачка пружа могућност креирања конфигурација домена.
 
-Додавање конфигурације за домен овлашћује тај домен за FastComments налог.
+Додавање конфигурације за домен ауторизује тај домен за FastComments налог.
 
-Уобичајене употребе овог API-ја су почетно подешавање, када се жели додати више домена, или прилагођене конфигурације за слање имејлова. 
+Уобичајени случајеви коришћења овог API-ја су почетно подешавање, ако је потребно додати више домена, или прилагођена конфигурација за слање е-поште.
 
 [inline-code-attrs-start title = 'DomainConfig POST cURL пример'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"

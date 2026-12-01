@@ -1,6 +1,6 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'PUT /api/v1/domain-configs/:domain'; creditsCost = 1; api-resource-header-end]
 
-Dit API-eindpunt biedt de mogelijkheid om een domeinconfiguratie te vervangen.
+Dit API-endpoint biedt de mogelijkheid om een domeinconfiguratie te vervangen.
 
 [inline-code-attrs-start title = 'DomainConfig PUT cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -13,7 +13,7 @@ curl --request PUT \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -34,9 +34,9 @@ interface DomainConfigPutQueryParams {
 
 interface DomainConfigPutResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij een fout. **/
+    /** Inbegrepen bij fout. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'domain-does-not-exist' | 'update-would-create-duplicate' | 'domain-too-long' | 'domain-invalid';  
-    /** Opgenomen bij een fout. **/
+    /** Inbegrepen bij fout. **/
     reason?: string
     /** De bijgewerkte configuratie. **/
     configuration?: DomainConfig

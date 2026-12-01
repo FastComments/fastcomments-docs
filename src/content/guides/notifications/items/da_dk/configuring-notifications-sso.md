@@ -1,23 +1,25 @@
-For SSO er der følgende konfiguration at tage hensyn til for notifikationer:
+For SSO er der følgende konfiguration, der skal overvejes i forbindelse med notifikationer:
 
 - Om brugeren har tilmeldt sig notifikationer.
   - Dette gøres ved at sætte `optedInNotifications`-flagget til `true` eller `false` i `SSOUser`-objektet.
   - Dette kan sættes via API'et.
-  - Hvis du desuden sender en værdi for dette flag i payload'en, opdateres det automatisk, når brugeren indlæser en kommentartråd.
+  - Hvis du desuden sender en værdi for dette flag i payloaden, vil det automatisk blive opdateret, når brugeren indlæser en kommentartråd.
 - Om brugeren har tilmeldt sig **abonnements**-notifikationer.
   - Dette gøres ved at sætte `optedInSubscriptionNotifications`-flagget til `true` eller `false` i `SSOUser`-objektet.
   - Dette kan sættes via API'et.
-  - Hvis du desuden sender en værdi for dette flag i payload'en, opdateres det automatisk, når brugeren indlæser en kommentartråd.
-- Hvor ofte brugeren modtager sideabonnements-notifikationer.
-  - SSO-brugere kan ikke logge ind på FastComments.com for at ændre dette, så når et sideabonnement sender dem mange e-mails (20 eller flere inden for en uge), sender vi dem et link, højst én gang om ugen.
-  - Linket åbner en side, hvor de kan ændre frekvensen for hvert af deres sideabonnementer (hvert minut, hver time eller dagligt) eller melde sig af en side.
+  - Hvis du desuden sender en værdi for dette flag i payloaden, vil det automatisk blive opdateret, når brugeren indlæser en kommentartråd.
+- Hvor ofte brugeren modtager notifikationer om sideabonnementer.
+  - SSO-brugere kan ikke logge ind på FastComments.com for at ændre dette, så når et sideabonnement sender dem mange e-mails (20 eller flere inden for en uge), sender vi dem et link pr. e-mail, højst én gang om ugen.
+  - Linket åbner en side, hvor de kan ændre frekvensen for hvert af deres sideabonnementer (hvert minut, hver time eller dagligt) eller framelde sig fra en side.
   - Linket er gyldigt i 30 dage.
 - Definition af deres e-mail.
-  - Hvis den ikke er angivet, kan vi ikke sende e-mail-baserede notifikationer.
-- Om man skal deaktivere afmeld-links i e-mails.
+  - Hvis den ikke er angivet, kan vi ikke sende e-mailbaserede notifikationer.
+- Om man skal deaktivere afmeldingslinks i e-mails.
   - Dette gøres via `disableUnsubscribeLinks`-flagget i `Tenant`-objektet.
   - Dette kan sættes via API'et.
-- Om man skal bruge et brugerdefineret afmeld-link.
+- Om man skal bruge et brugerdefineret afmeldingslink.
   - Dette gøres via `footerUnsubscribeURL`-egenskaben på `DomainConfig`-objektet.
   - Dette kan sættes via API'et.
-  - Du bør også overveje at sætte de relevante afmeld-headere via `emailHeaders` i samme objekt.
+  - SSO-brugere sendes direkte til denne URL, med `[userId]` erstattet af deres SSO-bruger-id, så det er din side, der skal framelde dem.
+  - Brugere, der ikke er SSO-brugere, f.eks. gæstekommentatorer på samme domæne, frameldes først af FastComments og sendes derefter videre til denne URL.
+  - Du bør også overveje at sætte de relevante afmeldingsheadere via `emailHeaders` i samme objekt. En brugerdefineret `List-Unsubscribe`-header bruges kun til SSO-brugere.

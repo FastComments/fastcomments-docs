@@ -1,16 +1,16 @@
-SSO için bildirimler konusunda dikkate alınması gereken şu yapılandırmalar vardır:
+SSO için bildirimlerde dikkate alınması gereken şu yapılandırmalar vardır:
 
 - Kullanıcının bildirimlere kaydolup kaydolmadığı.
   - Bu, `SSOUser` nesnesindeki `optedInNotifications` bayrağının `true` veya `false` olarak ayarlanmasıyla yapılır.
   - Bu, API üzerinden ayarlanabilir.
-  - Ayrıca, bu bayrak için payload içinde bir değer iletiyorsanız, kullanıcı bir yorum dizisi yüklediğinde otomatik olarak güncellenecektir.
+  - Ayrıca, bu bayrak için payload'da bir değer iletilirse, kullanıcı bir yorum dizisi yüklediğinde otomatik olarak güncellenir.
 - Kullanıcının **abonelik** bildirimlerine kaydolup kaydolmadığı.
   - Bu, `SSOUser` nesnesindeki `optedInSubscriptionNotifications` bayrağının `true` veya `false` olarak ayarlanmasıyla yapılır.
   - Bu, API üzerinden ayarlanabilir.
-  - Ayrıca, bu bayrak için payload içinde bir değer iletiyorsanız, kullanıcı bir yorum dizisi yüklediğinde otomatik olarak güncellenecektir.
+  - Ayrıca, bu bayrak için payload'da bir değer iletilirse, kullanıcı bir yorum dizisi yüklediğinde otomatik olarak güncellenir.
 - Kullanıcının sayfa aboneliği bildirimlerini ne sıklıkla aldığı.
-  - SSO kullanıcıları bunu değiştirmek için FastComments.com'a giriş yapamaz, bu nedenle bir sayfa aboneliği onlara çok fazla e-posta gönderdiğinde (bir hafta içinde 20 veya daha fazla), onlara haftada en fazla bir kez e-posta ile bir bağlantı göndeririz.
-  - Bağlantı, her sayfa aboneliğinin sıklığını (her dakika, saatlik veya günlük) değiştirebilecekleri veya bir sayfanın aboneliğinden çıkabilecekleri bir sayfa açar.
+  - SSO kullanıcıları bunu değiştirmek için FastComments.com'a giriş yapamaz, bu nedenle bir sayfa aboneliği onlara çok sayıda e-posta gönderdiğinde (bir hafta içinde 20 veya daha fazla), onlara haftada en fazla bir kez olmak üzere bir bağlantı içeren e-posta göndeririz.
+  - Bağlantı, her sayfa aboneliğinin sıklığını değiştirebilecekleri (her dakika, saatlik veya günlük) ya da bir sayfadan abonelikten çıkabilecekleri bir sayfa açar.
   - Bağlantı 30 gün geçerlidir.
 - E-postalarının tanımlanması.
   - Yoksa, e-posta tabanlı bildirim gönderemeyiz.
@@ -20,4 +20,6 @@ SSO için bildirimler konusunda dikkate alınması gereken şu yapılandırmalar
 - Özel bir abonelikten çıkma bağlantısı kullanılıp kullanılmayacağı.
   - Bu, `DomainConfig` nesnesindeki `footerUnsubscribeURL` özelliği aracılığıyla yapılır.
   - Bu, API üzerinden ayarlanabilir.
-  - Ayrıca, aynı nesnedeki `emailHeaders` aracılığıyla ilgili abonelikten çıkma başlıklarını ayarlamayı da düşünebilirsiniz.
+  - SSO kullanıcıları doğrudan bu URL'ye yönlendirilir; `[userId]` kısmı SSO kullanıcı kimlikleriyle değiştirilir, dolayısıyla sitenizin onları abonelikten çıkarması gerekir.
+  - SSO kullanıcısı olmayanlar, örneğin aynı alan adındaki misafir yorumcular, önce FastComments tarafından abonelikten çıkarılır ve ardından bu URL'ye yönlendirilir.
+  - Ayrıca aynı nesnedeki `emailHeaders` aracılığıyla ilgili abonelikten çıkma başlıklarını ayarlamayı da düşünebilirsiniz. Özel bir `List-Unsubscribe` başlığı yalnızca SSO kullanıcıları için kullanılır.

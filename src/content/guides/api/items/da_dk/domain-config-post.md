@@ -1,10 +1,10 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-Denne API-endpoint giver mulighed for at oprette domænekonfigurationer.
+Dette API-endpoint giver mulighed for at oprette domænekonfigurationer.
 
-Tilføjelse af konfiguration for et domæne autoriserer det domæne til FastComments-kontoen.
+Tilføjelse af konfiguration for et domæne autoriserer det domæne for FastComments-kontoen.
 
-Almindelige anvendelser af denne API er indledende opsætning, hvis mange domæner ønskes tilføjet, eller tilpasset konfiguration til afsendelse af e-mails.
+Almindelige anvendelser af dette API er den indledende opsætning, hvis mange domæner skal tilføjes, eller brugerdefineret konfiguration til afsendelse af e-mails.
 
 [inline-code-attrs-start title = 'DomainConfig POST cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -25,7 +25,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'DomainConfig POST Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'DomainConfig POST Forespørgselsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfigPostQueryParams {
     tenantId: string
@@ -39,7 +39,7 @@ interface DomainConfigPostQueryParams {
 interface DomainConfigPostResponse {
     status: 'success' | 'failed'
     /** Included on failure. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';  
     /** Included on failure. **/
     reason?: string
     /** The created configuration. **/

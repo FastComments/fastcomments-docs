@@ -2,11 +2,11 @@
 
 Ta API endpoint omogoča ustvarjanje konfiguracij domen.
 
-Dodajanje konfiguracije za domeno pooblasti to domeno za račun FastComments.
+Dodajanje konfiguracije za domeno avtorizira to domeno za FastComments račun.
 
-Pogoste rabe tega API-ja so začetna nastavitev, če je želja dodati več domen, ali prilagojena konfiguracija za pošiljanje e-pošte. 
+Pogosti primeri uporabe tega API-ja so začetna nastavitev, če je želeno dodati več domen, ali prilagojena konfiguracija za pošiljanje e-pošte.
 
-[inline-code-attrs-start title = 'Primer cURL zahteve za DomainConfig POST'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL zahteve DomainConfig POST'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -25,7 +25,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura POST zahteve za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahteve DomainConfig POST'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfigPostQueryParams {
     tenantId: string
@@ -33,7 +33,7 @@ interface DomainConfigPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora POST za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora DomainConfig POST'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface DomainConfigPostResponse {

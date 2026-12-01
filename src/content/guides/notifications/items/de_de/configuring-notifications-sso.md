@@ -1,23 +1,25 @@
-Für SSO gibt es die folgende Konfiguration, die für Benachrichtigungen zu berücksichtigen ist:
+Für SSO gibt es die folgenden Konfigurationen, die für Benachrichtigungen zu berücksichtigen sind:
 
 - Ob der Benutzer Benachrichtigungen aktiviert hat.
-  - Dies geschieht durch Setzen des `optedInNotifications`-Flags auf `true` oder `false` im `SSOUser`-Objekt.
-  - Dies kann über die API gesetzt werden.
+  - Dies geschieht durch Setzen des Flags `optedInNotifications` auf `true` oder `false` im `SSOUser`-Objekt.
+  - Dies kann über die API festgelegt werden.
   - Wenn Sie außerdem einen Wert für dieses Flag in der Payload übergeben, wird es automatisch aktualisiert, wenn der Benutzer einen Kommentar-Thread lädt.
 - Ob der Benutzer **Abonnement**-Benachrichtigungen aktiviert hat.
-  - Dies geschieht durch Setzen des `optedInSubscriptionNotifications`-Flags auf `true` oder `false` im `SSOUser`-Objekt.
-  - Dies kann über die API gesetzt werden.
+  - Dies geschieht durch Setzen des Flags `optedInSubscriptionNotifications` auf `true` oder `false` im `SSOUser`-Objekt.
+  - Dies kann über die API festgelegt werden.
   - Wenn Sie außerdem einen Wert für dieses Flag in der Payload übergeben, wird es automatisch aktualisiert, wenn der Benutzer einen Kommentar-Thread lädt.
 - Wie oft der Benutzer Seitenabonnement-Benachrichtigungen erhält.
   - SSO-Benutzer können sich nicht bei FastComments.com anmelden, um dies zu ändern. Wenn ein Seitenabonnement ihnen viele E-Mails sendet (20 oder mehr innerhalb einer Woche), senden wir ihnen daher höchstens einmal pro Woche einen Link per E-Mail.
   - Der Link öffnet eine Seite, auf der sie die Häufigkeit jedes ihrer Seitenabonnements ändern können (jede Minute, stündlich oder täglich) oder ein Seitenabonnement kündigen können.
-  - Der Link ist 30 Tage gültig.
+  - Der Link ist 30 Tage lang gültig.
 - Festlegen ihrer E-Mail-Adresse.
   - Wenn diese nicht vorhanden ist, können wir keine E-Mail-basierten Benachrichtigungen senden.
 - Ob Abmelde-Links in E-Mails deaktiviert werden sollen.
-  - Dies geschieht über das `disableUnsubscribeLinks`-Flag im `Tenant`-Objekt.
-  - Dies kann über die API gesetzt werden.
+  - Dies geschieht über das Flag `disableUnsubscribeLinks` im `Tenant`-Objekt.
+  - Dies kann über die API festgelegt werden.
 - Ob ein benutzerdefinierter Abmelde-Link verwendet werden soll.
-  - Dies geschieht über die `footerUnsubscribeURL`-Eigenschaft des `DomainConfig`-Objekts.
-  - Dies kann über die API gesetzt werden.
-  - Sie sollten möglicherweise auch in Betracht ziehen, die entsprechenden Abmelde-Header über `emailHeaders` im selben Objekt zu setzen.
+  - Dies geschieht über die Eigenschaft `footerUnsubscribeURL` im `DomainConfig`-Objekt.
+  - Dies kann über die API festgelegt werden.
+  - SSO-Benutzer werden direkt zu dieser URL weitergeleitet, wobei `[userId]` durch ihre SSO-Benutzer-ID ersetzt wird, sodass Ihre Website sie abmelden muss.
+  - Benutzer, die keine SSO-Benutzer sind, wie z. B. Gastkommentatoren auf derselben Domain, werden zuerst von FastComments abgemeldet und dann zu dieser URL weitergeleitet.
+  - Sie sollten auch in Betracht ziehen, die entsprechenden Abmelde-Header über `emailHeaders` im selben Objekt festzulegen. Ein benutzerdefinierter `List-Unsubscribe`-Header wird nur für SSO-Benutzer verwendet.

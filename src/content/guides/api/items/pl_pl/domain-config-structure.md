@@ -1,27 +1,27 @@
-Obiekt `DomainConfig` reprezentuje konfigurację dla domeny dla najemcy.
+Obiekt `DomainConfig` reprezentuje konfigurację domeny dla tenanta.
 
-Struktura obiektu `DomainConfig` jest następująca:
+Struktura obiektu `DomainConfig` wygląda następująco:
 
 [inline-code-attrs-start title = 'Struktura konfiguracji domeny'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfig {
-    /** Domena, nie URL, na przykład "fastcomments.com" lub "www.example.com". Można uwzględnić subdomenę, jeśli chcesz ograniczyć do subdomeny. Maksymalnie 1000 znaków. **/
+    /** Domena, nie URL, np. "fastcomments.com" lub "www.example.com". Subdomena może być dołączona, jeśli ograniczenie do subdomeny jest pożądane. Maksymalnie 1000 znaków. **/
     domain: string
-    /** Nazwa nadawcy używana przy wysyłaniu e-maili. **/
+    /** Nazwa nadawcy (From-Name) używana przy wysyłaniu e-maili. **/
     emailFromName?: string
-    /** Adres e-mail nadawcy używany przy wysyłaniu e-maili. Upewnij się, że SPF jest skonfigurowany, aby pozwolić mail.fastcomments.com wysyłać e-maile jako domena użyta w tym atrybucie. **/
+    /** Adres nadawcy (From-Email) używany przy wysyłaniu e-maili. Upewnij się, że SPF jest skonfigurowany tak, aby zezwolić mail.fastcomments.com na wysyłanie e-maili jako domena użyta w tym atrybucie. **/
     emailFromEmail?: string
-    /** TYLKO DO ODCZYTU. Kiedy obiekt został utworzony. **/
+    /** TYLKO ODCZYT. Kiedy obiekt został utworzony. **/
     createdAt: string
     /** Logo powiązane z tą domeną. Używane w e-mailach. Używaj HTTPS. **/
     logoSrc?: string
     /** Mniejsze logo powiązane z tą domeną. Używaj HTTPS. **/
     logoSrc100px?: string
-    /** TYLKO SSO. URL używany w stopce każdego wysyłanego e-maila. Obsługuje zmienną "[userId]". **/
+    /** URL rezygnacji z subskrypcji używany w stopce każdego wysyłanego e-maila. Musi być https, na jednej z Twoich skonfigurowanych domen lub subdomenie jednej z nich. Obsługuje zmienną "[userId]". Użytkownicy SSO są do niego linkowani bezpośrednio. Inni użytkownicy są najpierw wypisywani przez FastComments, a następnie przekierowywani do niego. Zobacz "Dla dostosowywania e-maili" poniżej. **/
     footerUnsubscribeURL?: string
-    /** TYLKO SSO. Nagłówki używane w każdym wysyłanym e-mailu. Przydatne na przykład do ustawiania nagłówków związanych z rezygnacją z subskrypcji w celu poprawy dostarczalności. Wpis List-Unsubscribe w tym rekordzie, jeśli istnieje, obsługuje zmienną "[userId]". **/
+    /** Nagłówki używane w każdym wysyłanym e-mailu. Przydatne na przykład do ustawienia nagłówków związanych z rezygnacją z subskrypcji w celu poprawy dostarczalności. Wpis List-Unsubscribe obsługuje zmienną "[userId]" i jest używany tylko dla użytkowników SSO. **/
     emailHeaders?: Record<string, string>
-    /** Wyłącz wszystkie linki do rezygnacji z subskrypcji. Niewskazane, może negatywnie wpłynąć na wskaźniki dostarczalności. **/
+    /** Wyłącz wszystkie linki rezygnacji z subskrypcji. Niezalecane, może pogorszyć wskaźniki dostarczalności. **/
     disableUnsubscribeLinks?: boolean
     /** Konfiguracja DKIM. **/
     dkim?: DomainConfigDKIM
@@ -37,27 +37,38 @@ interface DomainConfigDKIM {
     keySelector: string
     /** Klucz publiczny w formacie PEM. Zwracany w odpowiedziach GET. **/
     publicKey: string
-    /** @deprecated Nie jest już zwracany w odpowiedziach API. Akceptowany przy zapisie dla zachowania zgodności wstecznej. **/
+    /** @deprecated Nie jest już zwracany w odpowiedziach API. Akceptowany przy zapisie dla zachowania kompatybilności wstecznej. **/
     privateKey?: string
 }
 [inline-code-end]
 
-### Do uwierzytelniania
+### Dla uwierzytelniania
 
-Konfiguracja domeny jest używana do określenia, które witryny mogą hostować widget FastComments dla Twojego konta. Jest to podstawowa forma
-uwierzytelniania, co oznacza, że dodanie lub usunięcie jakiejkolwiek konfiguracji domeny może wpłynąć na dostępność Twojej instalacji FastComments
-w produkcji.
+Konfiguracja domen jest używana do określenia, które witryny mogą hostować widżet FastComments dla Twojego konta. Jest to podstawowa forma
+uwierzytelniania, co oznacza, że dodanie lub usunięcie jakichkolwiek konfiguracji domen może wpłynąć na dostępność Twojej instalacji FastComments
+w środowisku produkcyjnym.
 
-Nie usuwaj ani nie aktualizuj właściwości `domain` obiektu `Domain Config` dla domeny, która jest obecnie używana, chyba że zamierzasz wyłączyć tę domenę.
+Nie usuwaj ani nie aktualizuj właściwości `domain` w `Domain Config` dla domeny, która jest obecnie używana, chyba że zamiarem jest wyłączenie tej domeny.
 
 Ma to takie samo zachowanie jak usunięcie domeny z [/auth/my-account/configure-domains](https://fastcomments.com/auth/my-account/configure-domains).
 
-Zwróć również uwagę, że usunięcie domeny z interfejsu `My Domains` spowoduje usunięcie wszelkich odpowiadających konfiguracji dla tej domeny, które mogły zostać dodane za pomocą tego interfejsu.
+Należy również pamiętać, że usunięcie domeny z interfejsu `My Domains` usunie również wszelką powiązaną konfigurację dla tej domeny, która mogła zostać dodana za pomocą tego interfejsu.
 
-### Dla personalizacji e-maili
+### Dla dostosowywania e-maili
 
-Link do rezygnacji z subskrypcji w stopce e-maila oraz funkcja jednego kliknięcia do rezygnacji oferowana przez wielu klientów pocztowych mogą być skonfigurowane przez to API poprzez zdefiniowanie odpowiednio `footerUnsubscribeURL` i `emailHeaders`.
+Link rezygnacji z subskrypcji w stopce e-maila oraz funkcja rezygnacji jednym kliknięciem oferowana przez wielu klientów poczty mogą być skonfigurowane za pomocą tego API poprzez zdefiniowanie odpowiednio `footerUnsubscribeURL` i `emailHeaders`.
+
+`footerUnsubscribeURL` można również ustawić bez użycia API, na stronie [My Domains](https://fastcomments.com/auth/my-account/configure-domains) pod **Show Advanced Options**, w sekcji **Unsubscribe Page** dla każdej domeny.
+
+`footerUnsubscribeURL` musi być adresem URL `https://`, którego hostem jest jedna z Twoich skonfigurowanych domen lub subdomena jednej z nich. Na przykład, jeśli `example.com` jest skonfigurowane, dozwolone są zarówno `https://example.com/unsubscribed`, jak i `https://www.example.com/unsubscribed`. Inne adresy URL są odrzucane z kodem błędu `footer-unsubscribe-url-invalid`.
+
+Zachowanie `footerUnsubscribeURL` zależy od użytkownika otrzymującego e-mail:
+
+- **Użytkownicy SSO** są linkowani bezpośrednio do Twojego adresu URL, przy czym `[userId]` jest zastępowane ich identyfikatorem użytkownika SSO. Twoja witryna jest odpowiedzialna za wypisanie ich z subskrypcji, na przykład poprzez ustawienie `optedInNotifications` na `false` w `SSOUser` za pomocą API.
+- **Wszyscy pozostali użytkownicy**, tacy jak goście komentujący, są najpierw kierowani do FastComments, ponieważ tylko FastComments może zweryfikować ich żądanie. FastComments wypisuje ich ze wszystkich e-maili z powiadomieniami o komentarzach, a następnie przekierowuje do Twojego adresu URL, dzięki czemu możesz wyświetlić potwierdzenie na własnej witrynie. Logowanie nie jest wymagane. Jeśli link wygasł, FastComments wyświetla własną stronę błędu zamiast przekierowywać.
+
+Rezygnacja jednym kliknięciem z poziomu klientów poczty nadal działa dla każdego użytkownika. Użytkownicy, którzy nie są użytkownikami SSO, zawsze otrzymują nagłówki FastComments `List-Unsubscribe` i `List-Unsubscribe-Post`, nawet jeśli `emailHeaders` definiuje własne, ponieważ Twój endpoint nie ma możliwości zweryfikowania ich żądań. Klienci poczty wysyłają żądania jednym kliknięciem w tle, więc nigdy nie są przekierowywani.
 
 ### Dla DKIM
 
-Po zdefiniowaniu rekordów DKIM w DNS po prostu zaktualizuj obiekt DomainConfig o konfigurację DKIM, używając podanej struktury.
+Po zdefiniowaniu rekordów DNS DKIM, po prostu zaktualizuj DomainConfig swoją konfiguracją DKIM, używając zdefiniowanej struktury.

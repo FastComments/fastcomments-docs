@@ -1,23 +1,25 @@
-W przypadku SSO należy wziąć pod uwagę następującą konfigurację powiadomień:
+Dla SSO istnieje następująca konfiguracja do rozważenia w przypadku powiadomień:
 
 - Czy użytkownik wyraził zgodę na powiadomienia.
   - Robi się to poprzez ustawienie flagi `optedInNotifications` na `true` lub `false` w obiekcie `SSOUser`.
-  - Można to ustawić za pomocą API.
-  - Ponadto, jeśli przekażesz wartość tej flagi w payloadzie, zostanie ona automatycznie zaktualizowana, gdy użytkownik załaduje wątek komentarzy.
-- Czy użytkownik wyraził zgodę na powiadomienia **subskrypcyjne**.
+  - Można to ustawić przez API.
+  - Ponadto, jeśli przekażesz wartość dla tej flagi w payloadzie, zostanie ona automatycznie zaktualizowana, gdy użytkownik załaduje wątek komentarzy.
+- Czy użytkownik wyraził zgodę na powiadomienia o **subskrypcjach**.
   - Robi się to poprzez ustawienie flagi `optedInSubscriptionNotifications` na `true` lub `false` w obiekcie `SSOUser`.
-  - Można to ustawić za pomocą API.
-  - Ponadto, jeśli przekażesz wartość tej flagi w payloadzie, zostanie ona automatycznie zaktualizowana, gdy użytkownik załaduje wątek komentarzy.
+  - Można to ustawić przez API.
+  - Ponadto, jeśli przekażesz wartość dla tej flagi w payloadzie, zostanie ona automatycznie zaktualizowana, gdy użytkownik załaduje wątek komentarzy.
 - Jak często użytkownik otrzymuje powiadomienia o subskrypcjach stron.
   - Użytkownicy SSO nie mogą zalogować się na FastComments.com, aby to zmienić, więc gdy subskrypcja strony wyśle im dużo e-maili (20 lub więcej w ciągu tygodnia), wysyłamy im link, najwyżej raz w tygodniu.
-  - Link otwiera stronę, na której mogą zmienić częstotliwość każdej ze swoich subskrypcji stron (co minutę, co godzinę lub codziennie) albo anulować subskrypcję strony.
+  - Link otwiera stronę, na której mogą zmienić częstotliwość każdej ze swoich subskrypcji stron (co minutę, co godzinę lub codziennie), albo anulować subskrypcję strony.
   - Link jest ważny przez 30 dni.
-- Zdefiniowanie adresu e-mail.
+- Zdefiniowanie ich adresu e-mail.
   - Jeśli go nie ma, nie możemy wysyłać powiadomień e-mail.
-- Czy wyłączyć linki do rezygnacji z subskrypcji w e-mailach.
-  - Robi się to za pomocą flagi `disableUnsubscribeLinks` w obiekcie `Tenant`.
-  - Można to ustawić za pomocą API.
-- Czy używać niestandardowego linku do rezygnacji z subskrypcji.
-  - Robi się to za pomocą właściwości `footerUnsubscribeURL` w obiekcie `DomainConfig`.
-  - Można to ustawić za pomocą API.
-  - Warto również rozważyć ustawienie odpowiednich nagłówków rezygnacji z subskrypcji za pomocą `emailHeaders` w tym samym obiekcie.
+- Czy wyłączyć linki do anulowania subskrypcji w e-mailach.
+  - Robi się to poprzez flagę `disableUnsubscribeLinks` w obiekcie `Tenant`.
+  - Można to ustawić przez API.
+- Czy użyć niestandardowego linku do anulowania subskrypcji.
+  - Robi się to poprzez właściwość `footerUnsubscribeURL` w obiekcie `DomainConfig`.
+  - Można to ustawić przez API.
+  - Użytkownicy SSO są kierowani bezpośrednio do tego URL, z `[userId]` zastąpionym ich identyfikatorem użytkownika SSO, więc Twoja strona musi ich wypisać.
+  - Użytkownicy, którzy nie są użytkownikami SSO, na przykład goście komentujący na tej samej domenie, są najpierw wypisywani przez FastComments, a następnie przekierowywani do tego URL.
+  - Możesz także rozważyć ustawienie odpowiednich nagłówków anulowania subskrypcji poprzez `emailHeaders` w tym samym obiekcie. Niestandardowy nagłówek `List-Unsubscribe` jest używany tylko dla użytkowników SSO.

@@ -2,7 +2,7 @@
 
 Ta API končna točka omogoča zamenjavo konfiguracije domene.
 
-[inline-code-attrs-start title = 'Primer cURL za DomainConfig PUT'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'DomainConfig PUT cURL primer'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/domain-configs/example.com?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -13,7 +13,7 @@ curl --request PUT \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -21,7 +21,7 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura PUT zahtevka za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahteve DomainConfig PUT'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfigPutQueryParams {
     tenantId: string
@@ -29,7 +29,7 @@ interface DomainConfigPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora PUT za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora DomainConfig PUT'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface DomainConfigPutResponse {

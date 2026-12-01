@@ -1,16 +1,16 @@
-Za SSO obstaja naslednja konfiguracija, ki jo je treba upoštevati pri obvestilih:
+Za SSS obstaja naslednja konfiguracija, ki jo je treba upoštevati pri obvestilih:
 
 - Ali je uporabnik prijavljen na obvestila.
   - To se nastavi z zastavico `optedInNotifications` na `true` ali `false` v objektu `SSOUser`.
   - To je mogoče nastaviti prek API-ja.
-  - Poleg tega, če v payload posredujete vrednost za to zastavico, se bo samodejno posodobila, ko uporabnik naloži nit komentarjev.
+  - Prav tako, če podate vrednost za to zastavico v payloadu, se bo samodejno posodobila, ko uporabnik naloži nit komentarjev.
 - Ali je uporabnik prijavljen na obvestila o **naročninah**.
   - To se nastavi z zastavico `optedInSubscriptionNotifications` na `true` ali `false` v objektu `SSOUser`.
   - To je mogoče nastaviti prek API-ja.
-  - Poleg tega, če v payload posredujete vrednost za to zastavico, se bo samodejno posodobila, ko uporabnik naloži nit komentarjev.
+  - Prav tako, če podate vrednost za to zastavico v payloadu, se bo samodejno posodobila, ko uporabnik naloži nit komentarjev.
 - Kako pogosto uporabnik prejema obvestila o naročninah na strani.
-  - SSO uporabniki se ne morejo prijaviti na FastComments.com, da bi to spremenili, zato ko jih naročnina na stran zasipava z veliko e-pošte (20 ali več sporočil v enem tednu), jim pošljemo povezavo, največkrat enkrat na teden.
-  - Povezava odpre stran, kjer lahko spremenijo pogostost vsake od svojih naročnin na strani (vsako minuto, vsako uro ali dnevno), ali se odjavijo z naročnine na stran.
+  - Uporabniki SSO se ne morejo prijaviti na FastComments.com, da bi to spremenili, zato ko jih naročnina na stran zasipa z veliko e-pošte (20 ali več sporočil v enem tednu), jim pošljemo povezavo, največkrat enkrat na teden.
+  - Povezava odpre stran, kjer lahko spremenijo pogostost vsake od svojih naročnin na strani (vsako minuto, vsako uro ali dnevno), ali odjavijo naročnino na stran.
   - Povezava je veljavna 30 dni.
 - Določitev njihovega e-poštnega naslova.
   - Če ni prisoten, ne moremo pošiljati obvestil po e-pošti.
@@ -18,6 +18,8 @@ Za SSO obstaja naslednja konfiguracija, ki jo je treba upoštevati pri obvestili
   - To se nastavi z zastavico `disableUnsubscribeLinks` v objektu `Tenant`.
   - To je mogoče nastaviti prek API-ja.
 - Ali uporabiti povezavo za odjavo po meri.
-  - To se nastavi prek lastnosti `footerUnsubscribeURL` na objektu `DomainConfig`.
+  - To se nastavi z lastnostjo `footerUnsubscribeURL` na objektu `DomainConfig`.
   - To je mogoče nastaviti prek API-ja.
-  - Morda boste želeli nastaviti tudi ustrezne glave za odjavo prek `emailHeaders` v istem objektu.
+  - Uporabniki SSO so povezani neposredno na ta URL, pri čemer je `[userId]` zamenjan z njihovim SSO ID-jem uporabnika, zato mora vaša stran njihovo odjavo izvesti sama.
+  - Uporabniki, ki niso uporabniki SSO, kot so gostujoči komentatorji na isti domeni, jih FastComments najprej odjavi in nato preusmeri na ta URL.
+  - Razmislite lahko tudi o nastavitvi ustreznih glav za odjavo prek `emailHeaders` v istem objektu. Glava `List-Unsubscribe` po meri se uporablja samo za uporabnike SSO.

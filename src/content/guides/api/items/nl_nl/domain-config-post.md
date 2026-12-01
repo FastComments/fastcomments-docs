@@ -1,10 +1,10 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-Dit API-eindpunt biedt de mogelijkheid om domeinconfiguraties aan te maken.
+Dit API-endpoint biedt de mogelijkheid om domeinconfiguraties aan te maken.
 
-Het toevoegen van een configuratie voor een domein machtigt dat domein voor het FastComments-account.
+Het toevoegen van een configuratie voor een domein autoriseert dat domein voor het FastComments-account.
 
-Veelvoorkomende gebruikssituaties voor deze API zijn de initiële installatie, wanneer veel domeinen toegevoegd moeten worden, of aangepaste configuratie voor het verzenden van e-mails. 
+Veelvoorkomende gebruiksscenario's van deze API zijn de initiële installatie, wanneer veel domeinen moeten worden toegevoegd, of aangepaste configuratie voor het verzenden van e-mails.
 
 [inline-code-attrs-start title = 'DomainConfig POST cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -33,14 +33,14 @@ interface DomainConfigPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'DomainConfig POST Responsstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'DomainConfig POST Antwoordstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface DomainConfigPostResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij mislukking. **/
+    /** Inbegrepen bij fout. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';  
-    /** Opgenomen bij mislukking. **/
+    /** Inbegrepen bij fout. **/
     reason?: string
     /** De aangemaakte configuratie. **/
     configuration?: DomainConfig

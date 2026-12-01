@@ -4,9 +4,9 @@ Dieser API-Endpunkt bietet die Möglichkeit, Domain-Konfigurationen zu erstellen
 
 Das Hinzufügen einer Konfiguration für eine Domain autorisiert diese Domain für das FastComments-Konto.
 
-Häufige Anwendungsfälle dieser API sind die Ersteinrichtung, wenn viele Domains hinzugefügt werden sollen, oder benutzerdefinierte Konfigurationen für den E-Mail-Versand.
+Häufige Anwendungsfälle dieser API sind die Ersteinrichtung, wenn viele Domains hinzugefügt werden sollen, oder eine benutzerdefinierte Konfiguration für den E-Mail-Versand.
 
-[inline-code-attrs-start title = 'DomainConfig POST cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'DomainConfig POST cURL-Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -38,11 +38,11 @@ interface DomainConfigPostQueryParams {
 
 interface DomainConfigPostResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';
-    /** Included on failure. **/
+    /** Im Fehlerfall enthalten. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';  
+    /** Im Fehlerfall enthalten. **/
     reason?: string
-    /** The created configuration. **/
+    /** Die erstellte Konfiguration. **/
     configuration?: DomainConfig
 }
 [inline-code-end]

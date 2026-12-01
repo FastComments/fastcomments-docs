@@ -1,10 +1,10 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-该 API 端点提供创建域配置的功能。
+此 API 端点提供创建域名配置的功能。
 
-为域添加配置会将该域授权到 FastComments 帐户。
+为某个域名添加配置即可将该域名授权给 FastComments 账户使用。
 
-此 API 的常见用例包括初始设置（例如需要添加多个域时）或用于发送邮件的自定义配置。
+此 API 的常见用例包括初始设置（例如需要添加多个域名），或用于发送电子邮件的自定义配置。
 
 [inline-code-attrs-start title = 'DomainConfig POST cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -38,11 +38,11 @@ interface DomainConfigPostQueryParams {
 
 interface DomainConfigPostResponse {
     status: 'success' | 'failed'
-    /** 在失败时包含。 **/
+    /** 失败时包含此字段。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';  
-    /** 在失败时包含。 **/
+    /** 失败时包含此字段。 **/
     reason?: string
-    /** 已创建的配置。 **/
+    /** 创建的配置。 **/
     configuration?: DomainConfig
 }
 [inline-code-end]

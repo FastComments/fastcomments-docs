@@ -13,7 +13,7 @@ curl --request PUT \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -34,9 +34,9 @@ interface DomainConfigPutQueryParams {
 
 interface DomainConfigPutResponse {
     status: 'success' | 'failed'
-    /** 僅在失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'domain-does-not-exist' | 'update-would-create-duplicate' | 'domain-too-long' | 'domain-invalid';  
-    /** 僅在失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
     /** 更新後的設定。 **/
     configuration?: DomainConfig

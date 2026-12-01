@@ -2,53 +2,53 @@ Un objet `DomainConfig` représente la configuration d'un domaine pour un tenant
 
 La structure de l'objet `DomainConfig` est la suivante :
 
-[inline-code-attrs-start title = 'Structure de l’objet DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de Domain Config'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfig {
-    /** Un domaine, pas une URL, comme "fastcomments.com" ou "www.example.com". Le sous-domaine peut être inclus si vous souhaitez limiter à un sous-domaine. Maximum 1000 caractères. **/
+    /** A domain, not a URL, like "fastcomments.com" or "www.example.com". Subdomain may be included if limiting to a subdomain is desired. Max 1000 characters. **/
     domain: string
-    /** Le From-Name utilisé lors de l'envoi des e-mails. **/
+    /** The From-Name used when sending emails. **/
     emailFromName?: string
-    /** Le From-Email utilisé lors de l'envoi des e-mails. Assurez-vous que le SPF est configuré pour permettre à mail.fastcomments.com d'envoyer des e-mails au nom du domaine utilisé dans cet attribut. **/
+    /** The From-Email used when sending emails. Ensure SPF is setup to allow mail.fastcomments.com to send emails as the domain used in this attribute. **/
     emailFromEmail?: string
-    /** EN LECTURE SEULE. Date de création de l'objet. **/
+    /** READONLY. When the object was created. **/
     createdAt: string
-    /** Le logo lié à ce domaine. Utilisé dans les e-mails. Utilisez HTTPS. **/
+    /** The logo related to this domain. Used in emails. Use HTTPS. **/
     logoSrc?: string
-    /** Un logo plus petit lié à ce domaine. Utilisez HTTPS. **/
+    /** A smaller logo related to this domain. Use HTTPS. **/
     logoSrc100px?: string
-    /** SSO UNIQUEMENT. L'URL utilisée dans le pied de page de chaque e-mail envoyé. Prend en charge une variable "[userId]". **/
+    /** The unsubscribe URL used in the footer of every email sent. Must be https, on one of your configured domains or a subdomain of one. Supports a "[userId]" variable. SSO users are linked to it directly. Other users are unsubscribed by FastComments first, then redirected to it. See "For Email Customization" below. **/
     footerUnsubscribeURL?: string
-    /** SSO UNIQUEMENT. Les en-têtes utilisés dans chaque e-mail envoyé. Utile par exemple pour définir des en-têtes liés à la désinscription afin d'améliorer la délivrabilité. L'entrée List-Unsubscribe dans cet enregistrement, si elle existe, prend en charge la variable "[userId]". **/
+    /** The headers used in every email sent. Useful for example for setting unsubscribe related headers to improve delivery. A List-Unsubscribe entry supports a "[userId]" variable and is only used for SSO users. **/
     emailHeaders?: Record<string, string>
-    /** Désactiver tous les liens de désinscription. Non recommandé, peut nuire aux taux de délivrabilité. **/
+    /** Disable all unsubscribe links. Not recommended, may hurt delivery rates. **/
     disableUnsubscribeLinks?: boolean
-    /** Configuration DKIM. **/
+    /** DKIM Configuration. **/
     dkim?: DomainConfigDKIM
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de configuration DKIM'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de DKIM Config'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfigDKIM {
-    /** Le nom de domaine dans votre enregistrement DKIM. **/
+    /** The domain name in your DKIM record. **/
     domainName: string
-    /** Le sélecteur de clé DKIM à utiliser. **/
+    /** The DKIM key selector to use. **/
     keySelector: string
-    /** La clé publique, au format PEM. Renvoyée dans les réponses GET. **/
+    /** The public key, in PEM format. Returned in GET responses. **/
     publicKey: string
-    /** @deprecated N'est plus renvoyé dans les réponses de l'API. Accepté en écriture pour compatibilité rétroactive. **/
+    /** @deprecated No longer returned in API responses. Accepted on write for backwards compatibility. **/
     privateKey?: string
 }
 [inline-code-end]
 
 ### Pour l'authentification
 
-Domain Configuration est utilisé pour déterminer quels sites peuvent héberger le widget FastComments pour votre compte. Il s'agit d'une forme basique
-d'authentification, ce qui signifie que l'ajout ou la suppression de toute configuration de domaine peut affecter la disponibilité de votre installation FastComments
+La configuration des domaines est utilisée pour déterminer quels sites peuvent héberger le widget FastComments pour votre compte. Il s'agit d'une forme basique
+d'authentification, ce qui signifie que l'ajout ou la suppression de configurations de domaines peut impacter la disponibilité de votre installation FastComments
 en production.
 
-Ne supprimez pas et ne mettez pas à jour la propriété `domain` d'un `Domain Config` pour un domaine actuellement utilisé, sauf si l'intention est de désactiver ce domaine.
+Ne supprimez pas et ne mettez pas à jour la propriété `domain` d'une `Domain Config` pour un domaine actuellement utilisé, sauf si la désactivation de ce domaine est voulue.
 
 Cela a le même comportement que la suppression d'un domaine depuis [/auth/my-account/configure-domains](https://fastcomments.com/auth/my-account/configure-domains).
 
@@ -56,7 +56,18 @@ Notez également que la suppression d'un domaine depuis l'interface `My Domains`
 
 ### Pour la personnalisation des e-mails
 
-Le lien de désinscription dans le pied de page de l'e-mail, ainsi que la fonctionnalité de désinscription en un clic offerte par de nombreux clients de messagerie, peuvent être configurés via cette API en définissant `footerUnsubscribeURL` et `emailHeaders`, respectivement.
+Le lien de désabonnement dans le pied de page des e-mails, ainsi que la fonctionnalité de désabonnement en un clic proposée par de nombreux clients de messagerie, peuvent être configurés via cette API en définissant respectivement `footerUnsubscribeURL` et `emailHeaders`.
+
+`footerUnsubscribeURL` peut également être défini sans l'API, sur la page [My Domains](https://fastcomments.com/auth/my-account/configure-domains) sous **Show Advanced Options**, dans la section **Unsubscribe Page** pour chaque domaine.
+
+`footerUnsubscribeURL` doit être une URL `https://` dont l'hôte est l'un de vos domaines configurés, ou un sous-domaine de l'un d'entre eux. Par exemple, si `example.com` est configuré, `https://example.com/unsubscribed` et `https://www.example.com/unsubscribed` sont tous deux autorisés. Les autres URL sont rejetées avec le code d'erreur `footer-unsubscribe-url-invalid`.
+
+Le comportement de `footerUnsubscribeURL` dépend de l'utilisateur qui reçoit l'e-mail :
+
+- Les **utilisateurs SSO** sont redirigés directement vers votre URL, avec `[userId]` remplacé par leur identifiant utilisateur SSO. Votre site est responsable de leur désinscription, par exemple en définissant `optedInNotifications` à `false` sur le `SSOUser` via l'API.
+- **Tous les autres utilisateurs**, comme les commentateurs invités, sont d'abord redirigés vers FastComments, car seul FastComments peut vérifier la requête pour eux. FastComments les désinscrit de tous les e-mails de notification de commentaires, puis les redirige vers votre URL, afin que vous puissiez afficher la confirmation sur votre propre site. Aucune connexion n'est nécessaire. Si le lien a expiré, FastComments affiche sa propre page d'erreur au lieu de rediriger.
+
+Le désabonnement en un clic depuis les clients de messagerie continue de fonctionner pour chaque utilisateur. Les utilisateurs qui ne sont pas des utilisateurs SSO reçoivent toujours les en-têtes FastComments `List-Unsubscribe` et `List-Unsubscribe-Post`, même si `emailHeaders` en définit ses propres, car votre endpoint n'a aucun moyen de vérifier leurs requêtes. Les clients de messagerie envoient les requêtes en un clic en arrière-plan, celles-ci ne sont donc jamais redirigées.
 
 ### Pour DKIM
 

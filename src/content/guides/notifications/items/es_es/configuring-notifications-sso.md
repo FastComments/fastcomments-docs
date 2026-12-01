@@ -1,15 +1,15 @@
 Para SSO existe la siguiente configuración a considerar para las notificaciones:
 
-- Si el usuario ha optado por recibir notificaciones.
+- Si el usuario ha aceptado las notificaciones.
   - Esto se hace estableciendo el flag `optedInNotifications` en `true` o `false` en el objeto `SSOUser`.
   - Esto se puede establecer a través de la API.
   - Además, si pasas un valor para este flag en el payload, se actualizará automáticamente cuando el usuario cargue un hilo de comentarios.
-- Si el usuario ha optado por recibir notificaciones de **suscripción**.
+- Si el usuario ha aceptado las notificaciones de **suscripción**.
   - Esto se hace estableciendo el flag `optedInSubscriptionNotifications` en `true` o `false` en el objeto `SSOUser`.
   - Esto se puede establecer a través de la API.
   - Además, si pasas un valor para este flag en el payload, se actualizará automáticamente cuando el usuario cargue un hilo de comentarios.
-- Con qué frecuencia el usuario recibe notificaciones de suscripción de página.
-  - Los usuarios SSO no pueden iniciar sesión en FastComments.com para cambiar esto, así que cuando una suscripción de página les envía muchos correos electrónicos (20 o más dentro de una semana), les enviamos por correo un enlace, como máximo una vez por semana.
+- Con qué frecuencia el usuario recibe las notificaciones de suscripción de página.
+  - Los usuarios SSO no pueden iniciar sesión en FastComments.com para cambiar esto, así que cuando una suscripción de página les envía muchos correos electrónicos (20 o más en una semana), les enviamos por correo un enlace, como máximo una vez por semana.
   - El enlace abre una página donde pueden cambiar la frecuencia de cada una de sus suscripciones de página (cada minuto, cada hora o diariamente), o darse de baja de una página.
   - El enlace es válido durante 30 días.
 - Definir su correo electrónico.
@@ -20,4 +20,6 @@ Para SSO existe la siguiente configuración a considerar para las notificaciones
 - Si se debe usar un enlace de baja personalizado.
   - Esto se hace mediante la propiedad `footerUnsubscribeURL` en el objeto `DomainConfig`.
   - Esto se puede establecer a través de la API.
-  - También es posible que desees considerar establecer los encabezados de baja relevantes mediante `emailHeaders` en el mismo objeto.
+  - Los usuarios SSO son enlazados directamente a esta URL, con `[userId]` reemplazado por su id de usuario SSO, por lo que tu sitio debe darlos de baja.
+  - Los usuarios que no son usuarios SSO, como los comentaristas invitados en el mismo dominio, son dados de baja por FastComments primero y luego redirigidos a esta URL.
+  - También puede que quieras considerar establecer los encabezados de baja relevantes mediante `emailHeaders` en el mismo objeto. Un encabezado `List-Unsubscribe` personalizado solo se usa para usuarios SSO.

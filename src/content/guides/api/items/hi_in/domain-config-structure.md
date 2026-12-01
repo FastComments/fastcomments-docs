@@ -1,29 +1,29 @@
-एक `DomainConfig` ऑब्जेक्ट किसी टेनेंट के लिए एक डोमेन की कॉन्फ़िगरेशन दर्शाता है।
+एक `DomainConfig` ऑब्जेक्ट किसी टेनेंट के लिए एक डोमेन की कॉन्फ़िगरेशन को दर्शाता है।
 
 `DomainConfig` ऑब्जेक्ट की संरचना इस प्रकार है:
 
 [inline-code-attrs-start title = 'डोमेन कॉन्फ़िग संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfig {
-    /** एक डोमेन, URL नहीं, जैसे "fastcomments.com" या "www.example.com"। यदि सबडोमेन तक सीमित करना चाहा जाए तो सबडोमेन शामिल किया जा सकता है। अधिकतम 1000 वर्ण। **/
+    /** A domain, not a URL, like "fastcomments.com" or "www.example.com". Subdomain may be included if limiting to a subdomain is desired. Max 1000 characters. **/
     domain: string
-    /** ईमेल भेजते समय उपयोग किया जाने वाला From-Name। **/
+    /** The From-Name used when sending emails. **/
     emailFromName?: string
-    /** ईमेल भेजते समय उपयोग किया जाने वाला From-Email। सुनिश्चित करें कि SPF इस एट्रिब्यूट में उपयोग किए गए डोमेन के रूप में ईमेल भेजने के लिए mail.fastcomments.com को अनुमति देने के लिए सेटअप है। **/
+    /** The From-Email used when sending emails. Ensure SPF is setup to allow mail.fastcomments.com to send emails as the domain used in this attribute. **/
     emailFromEmail?: string
-    /** READONLY। जब ऑब्जेक्ट बनाया गया था। **/
+    /** READONLY. When the object was created. **/
     createdAt: string
-    /** इस डोमेन से संबंधित लोगो। ईमेल में उपयोग होता है। HTTPS का उपयोग करें। **/
+    /** The logo related to this domain. Used in emails. Use HTTPS. **/
     logoSrc?: string
-    /** इस डोमेन से संबंधित एक छोटा लोगो। HTTPS का उपयोग करें। **/
+    /** A smaller logo related to this domain. Use HTTPS. **/
     logoSrc100px?: string
-    /** SSO ONLY। भेजे गए हर ईमेल के फुटर में उपयोग किया जाने वाला URL। "[userId]" वेरिएबल का समर्थन करता है। **/
+    /** The unsubscribe URL used in the footer of every email sent. Must be https, on one of your configured domains or a subdomain of one. Supports a "[userId]" variable. SSO users are linked to it directly. Other users are unsubscribed by FastComments first, then redirected to it. See "For Email Customization" below. **/
     footerUnsubscribeURL?: string
-    /** SSO ONLY। भेजे गए हर ईमेल में उपयोग किए जाने वाले हेडर। उदाहरण के लिए, डिलीवरी में सुधार के लिए अनसब्सक्राइब से संबंधित हेडर सेट करने के लिए उपयोगी। इस Record में List-Unsubscribe एंट्री, यदि मौजूद हो, "[userId]" वेरिएबल का समर्थन करती है। **/
+    /** The headers used in every email sent. Useful for example for setting unsubscribe related headers to improve delivery. A List-Unsubscribe entry supports a "[userId]" variable and is only used for SSO users. **/
     emailHeaders?: Record<string, string>
-    /** सभी अनसब्सक्राइब लिंक अक्षम करें। अनुशंसित नहीं, डिलीवरी दरों को नुकसान हो सकता है। **/
+    /** Disable all unsubscribe links. Not recommended, may hurt delivery rates. **/
     disableUnsubscribeLinks?: boolean
-    /** DKIM कॉन्फ़िगरेशन। **/
+    /** DKIM Configuration. **/
     dkim?: DomainConfigDKIM
 }
 [inline-code-end]
@@ -31,31 +31,42 @@ interface DomainConfig {
 [inline-code-attrs-start title = 'DKIM कॉन्फ़िग संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfigDKIM {
-    /** आपके DKIM रिकॉर्ड में डोमेन नाम। **/
+    /** The domain name in your DKIM record. **/
     domainName: string
-    /** उपयोग करने के लिए DKIM की सिलेक्टर। **/
+    /** The DKIM key selector to use. **/
     keySelector: string
-    /** सार्वजनिक कुंजी, PEM फॉर्मेट में। GET प्रतिक्रियाओं में लौटाया जाता है। **/
+    /** The public key, in PEM format. Returned in GET responses. **/
     publicKey: string
-    /** @deprecated अब API प्रतिक्रियाओं में लौटाया नहीं जाता। पिछली संगतता के लिए लेखन पर स्वीकार किया जाता है। **/
+    /** @deprecated No longer returned in API responses. Accepted on write for backwards compatibility. **/
     privateKey?: string
 }
 [inline-code-end]
 
 ### प्रमाणीकरण के लिए
 
-डोमेन कॉन्फ़िगरेशन का उपयोग यह निर्धारित करने के लिए किया जाता है कि कौन सी साइटें आपके खाते के लिए FastComments विजेट होस्ट कर सकती हैं। यह प्रमाणीकरण का एक बुनियादी रूप है, जिसका अर्थ है कि किसी भी डोमेन कॉन्फ़िगरेशन को जोड़ने या हटाने से प्रोडक्शन में आपकी FastComments इंस्टॉलेशन की उपलब्धता प्रभावित हो सकती है।
+डोमेन कॉन्फ़िगरेशन का उपयोग यह निर्धारित करने के लिए किया जाता है कि कौन सी साइटें आपके खाते के लिए FastComments विजेट को होस्ट कर सकती हैं। यह प्रमाणीकरण का एक बुनियादी रूप है, जिसका अर्थ है कि किसी भी डोमेन कॉन्फ़िगरेशन को जोड़ना या हटाना प्रोडक्शन में आपकी FastComments इंस्टॉलेशन की उपलब्धता को प्रभावित कर सकता है।
 
-किसी ऐसे डोमेन के लिए `Domain Config` की `domain` प्रॉपर्टी को हटाएं या अपडेट न करें जो वर्तमान में उपयोग में है, जब तक कि उस डोमेन को अक्षम करना इरादा न हो।
+किसी ऐसे डोमेन के लिए `Domain Config` की `domain` प्रॉपर्टी को न हटाएं और न ही अपडेट करें जो वर्तमान में उपयोग में है, जब तक कि उस डोमेन को अक्षम करना आपका इरादा न हो।
 
-इसका व्यवहार [/auth/my-account/configure-domains](https://fastcomments.com/auth/my-account/configure-domains) से डोमेन हटाने जैसा ही है।
+इसका व्यवहार [/auth/my-account/configure-domains](https://fastcomments.com/auth/my-account/configure-domains) से कोई डोमेन हटाने जैसा ही है।
 
-यह भी ध्यान दें कि `My Domains` UI से डोमेन हटाने से उस डोमेन के लिए इस UI के माध्यम से जोड़ी गई कोई भी संबंधित कॉन्फ़िगरेशन हट जाएगी।
+यह भी ध्यान दें कि `My Domains` UI से कोई डोमेन हटाने पर उस डोमेन के लिए इस UI के माध्यम से जोड़ी गई कोई भी संबंधित कॉन्फ़िगरेशन भी हट जाएगी।
 
-### ईमेल अनुकूलन के लिए
+### ईमेल कस्टमाइज़ेशन के लिए
 
-ईमेल फुटर में अनसब्सक्राइब लिंक, और कई ईमेल क्लाइंट द्वारा प्रदान की जाने वाली वन-क्लिक-अनसब्सक्राइब सुविधा, को इस API के माध्यम से क्रमशः `footerUnsubscribeURL` और `emailHeaders` को परिभाषित करके कॉन्फ़िगर किया जा सकता है।
+ईमेल फुटर में अनसब्सक्राइब लिंक, और कई ईमेल क्लाइंट द्वारा प्रदान की जाने वाली वन-क्लिक-अनसब्सक्राइब सुविधा, इस API के माध्यम से क्रमशः `footerUnsubscribeURL` और `emailHeaders` को परिभाषित करके कॉन्फ़िगर की जा सकती है।
+
+`footerUnsubscribeURL` को API के बिना भी सेट किया जा सकता है, [My Domains](https://fastcomments.com/auth/my-account/configure-domains) पेज पर **Show Advanced Options** के अंतर्गत, प्रत्येक डोमेन के लिए **Unsubscribe Page** सेक्शन में।
+
+`footerUnsubscribeURL` एक `https://` URL होना चाहिए जिसका होस्ट आपके कॉन्फ़िगर किए गए डोमेन में से एक हो, या उसका कोई सबडोमेन हो। उदाहरण के लिए, यदि `example.com` कॉन्फ़िगर किया गया है, तो `https://example.com/unsubscribed` और `https://www.example.com/unsubscribed` दोनों की अनुमति है। अन्य URLs को `footer-unsubscribe-url-invalid` त्रुटि कोड के साथ अस्वीकार कर दिया जाता है।
+
+`footerUnsubscribeURL` का व्यवहार ईमेल प्राप्त करने वाले उपयोगकर्ता पर निर्भर करता है:
+
+- **SSO उपयोगकर्ता** सीधे आपके URL से लिंक किए जाते हैं, जिसमें `[userId]` को उनकी SSO उपयोगकर्ता आईडी से बदल दिया जाता है। उन्हें ऑप्ट-आउट करने की जिम्मेदारी आपकी साइट की होती है, उदाहरण के लिए API के माध्यम से `SSOUser` पर `optedInNotifications` को `false` सेट करके।
+- **अन्य सभी उपयोगकर्ता**, जैसे अतिथि टिप्पणीकार, पहले FastComments से लिंक किए जाते हैं, क्योंकि केवल FastComments ही उनके लिए अनुरोध को सत्यापित कर सकता है। FastComments उन्हें सभी टिप्पणी अधिसूचना ईमेल से अनसब्सक्राइब करता है और फिर उन्हें आपके URL पर रीडायरेक्ट करता है, ताकि आप अपनी साइट पर पुष्टि दिखा सकें। साइन-इन की आवश्यकता नहीं है। यदि लिंक समाप्त हो गया है, तो FastComments रीडायरेक्ट करने के बजाय अपना त्रुटि पेज दिखाता है।
+
+ईमेल क्लाइंट से वन-क्लिक अनसब्सक्राइब हर उपयोगकर्ता के लिए काम करता रहता है। जो उपयोगकर्ता SSO उपयोगकर्ता नहीं हैं, उन्हें हमेशा FastComments के `List-Unsubscribe` और `List-Unsubscribe-Post` हेडर मिलते हैं, भले ही `emailHeaders` अपने हेडर परिभाषित करता हो, क्योंकि आपके एंडपॉइंट के पास उनके अनुरोधों को सत्यापित करने का कोई तरीका नहीं है। ईमेल क्लाइंट वन-क्लिक अनुरोध बैकग्राउंड में भेजते हैं, इसलिए उन्हें कभी रीडायरेक्ट नहीं किया जाता।
 
 ### DKIM के लिए
 
-अपने DKIM DNS रिकॉर्ड परिभाषित करने के बाद, परिभाषित संरचना का उपयोग करके अपने DKIM कॉन्फ़िगरेशन के साथ DomainConfig को बस अपडेट करें।
+अपने DKIM DNS रिकॉर्ड परिभाषित करने के बाद, परिभाषित संरचना का उपयोग करके अपनी DKIM कॉन्फ़िगरेशन के साथ DomainConfig को बस अपडेट करें।

@@ -1,10 +1,10 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-이 API 엔드포인트는 도메인 구성을 생성하는 기능을 제공합니다.
+이 API 엔드포인트는 도메인 구성을 생성할 수 있는 기능을 제공합니다.
 
-도메인에 대한 구성을 추가하면 해당 도메인이 FastComments 계정에 대해 인증됩니다.
+도메인에 대한 구성을 추가하면 해당 도메인이 FastComments 계정에 대해 승인됩니다.
 
-이 API의 일반적인 사용 사례로는 초기 설정, 여러 도메인을 추가하려는 경우, 또는 이메일 발송을 위한 맞춤 구성 등이 있습니다. 
+이 API의 일반적인 사용 사례는 초기 설정 시 여러 도메인을 추가해야 하는 경우나 이메일 전송을 위한 사용자 지정 구성입니다.
 
 [inline-code-attrs-start title = 'DomainConfig POST cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"

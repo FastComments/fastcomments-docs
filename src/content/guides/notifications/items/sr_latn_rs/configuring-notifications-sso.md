@@ -1,23 +1,25 @@
-Za SSO postoji sledeća konfiguracija koju treba razmotriti u vezi sa notifikacijama:
+Za SSO postoji sledeća konfiguracija koju treba razmotriti za notifikacije:
 
 - Da li je korisnik prijavljen za notifikacije.
   - To se postiže postavljanjem zastavice `optedInNotifications` na `true` ili `false` u objektu `SSOUser`.
   - Ovo se može postaviti putem API-ja.
-  - Takođe, ako prosledite vrednost za ovu zastavicu u payload-u, ona će se automatski ažurirati kada korisnik učita thread sa komentarima.
+  - Takođe, ako prosledite vrednost za ovu zastavicu u payload-u, ona će se automatski ažurirati kada korisnik učita nit komentara.
 - Da li je korisnik prijavljen za notifikacije o **pretplati**.
   - To se postiže postavljanjem zastavice `optedInSubscriptionNotifications` na `true` ili `false` u objektu `SSOUser`.
   - Ovo se može postaviti putem API-ja.
-  - Takođe, ako prosledite vrednost za ovu zastavicu u payload-u, ona će se automatski ažurirati kada korisnik učita thread sa komentarima.
+  - Takođe, ako prosledite vrednost za ovu zastavicu u payload-u, ona će se automatski ažurirati kada korisnik učita nit komentara.
 - Koliko često korisnik prima notifikacije o pretplati na stranicu.
   - SSO korisnici ne mogu da se prijave na FastComments.com da bi ovo promenili, pa kada im pretplata na stranicu pošalje puno emailova (20 ili više u toku nedelje), šaljemo im link, najviše jednom nedeljno.
-  - Link otvara stranicu na kojoj mogu da promene učestalost svake svoje pretplate na stranicu (svakog minuta, na svaki sat ili dnevno), ili otkažu pretplatu na stranicu.
+  - Link otvara stranicu gde mogu da promene učestalost svake svoje pretplate na stranicu (svakog minuta, na svaki sat ili dnevno), ili da otkažu pretplatu na stranicu.
   - Link važi 30 dana.
 - Definisanje njihove email adrese.
-  - Ako nije prisutna, ne možemo slati notifikacije putem emaila.
+  - Ako nije prisutna, ne možemo slati email notifikacije.
 - Da li se onemogućavaju linkovi za odjavu pretplate u emailovima.
   - To se postiže zastavicom `disableUnsubscribeLinks` u objektu `Tenant`.
   - Ovo se može postaviti putem API-ja.
 - Da li se koristi prilagođeni link za odjavu pretplate.
   - To se postiže svojstvom `footerUnsubscribeURL` na objektu `DomainConfig`.
   - Ovo se može postaviti putem API-ja.
-  - Takođe možete razmotriti postavljanje odgovarajućih unsubscribe headera putem `emailHeaders` u istom objektu.
+  - SSO korisnici se vode direktno na ovaj URL, pri čemu se `[userId]` zamenjuje njihovim SSO korisničkim id-jem, tako da vaš sajt mora da ih odjavi.
+  - Korisnici koji nisu SSO korisnici, kao što su gosti koji komentarišu na istom domenu, prvo se odjavljuju od strane FastComments-a, a zatim se preusmeravaju na ovaj URL.
+  - Takođe možete razmotriti postavljanje odgovarajućih header-a za odjavu pretplate putem `emailHeaders` u istom objektu. Prilagođeni `List-Unsubscribe` header se koristi samo za SSO korisnike.

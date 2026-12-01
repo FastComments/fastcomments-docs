@@ -9,19 +9,19 @@ interface DomainConfig {
     domain: string
     /** E-posta gönderilirken kullanılan Gönderen Adı (From-Name). **/
     emailFromName?: string
-    /** E-posta gönderilirken kullanılan Gönderen E-postası (From-Email). Bu öznitelikte kullanılan alan adı adına e-posta gönderebilmesi için mail.fastcomments.com'a izin verecek şekilde SPF'nin ayarlandığından emin olun. **/
+    /** E-posta gönderilirken kullanılan Gönderen E-postası (From-Email). mail.fastcomments.com'un bu öznitelikte kullanılan alan adı adına e-posta gönderebilmesi için SPF'nin ayarlandığından emin olun. **/
     emailFromEmail?: string
-    /** SALT OKUNUR. Nesnenin oluşturulduğu zaman. **/
+    /** READONLY. Nesnenin oluşturulduğu tarih. **/
     createdAt: string
     /** Bu alan adıyla ilgili logo. E-postalarda kullanılır. HTTPS kullanın. **/
     logoSrc?: string
     /** Bu alan adıyla ilgili daha küçük bir logo. HTTPS kullanın. **/
     logoSrc100px?: string
-    /** YALNIZCA SSO. Gönderilen her e-postanın alt bilgisinde kullanılan URL. "[userId]" değişkenini destekler. **/
+    /** Gönderilen her e-postanın alt bilgisinde kullanılan abonelikten çıkma URL'si. https olmalı ve yapılandırılmış alan adlarınızdan birinde veya bunlardan birinin alt alan adında olmalıdır. "[userId]" değişkenini destekler. SSO kullanıcıları doğrudan ona yönlendirilir. Diğer kullanıcıların aboneliği önce FastComments tarafından iptal edilir, sonra buraya yönlendirilirler. Aşağıdaki "E-posta Özelleştirmesi İçin" bölümüne bakın. **/
     footerUnsubscribeURL?: string
-    /** YALNIZCA SSO. Gönderilen her e-postada kullanılan başlıklar. Örneğin teslimatı iyileştirmek için abonelikten çıkma ile ilgili başlıkları ayarlamak için kullanışlıdır. Bu Record içindeki List-Unsubscribe girdisi, varsa, "[userId]" değişkenini destekler. **/
+    /** Gönderilen her e-postada kullanılan başlıklar. Örneğin teslimat oranlarını iyileştirmek için abonelikten çıkma ile ilgili başlıkları ayarlamak için kullanışlıdır. List-Unsubscribe girişi "[userId]" değişkenini destekler ve yalnızca SSO kullanıcıları için kullanılır. **/
     emailHeaders?: Record<string, string>
-    /** Tüm abonelikten çıkma bağlantılarını devre dışı bırakır. Önerilmez, teslimat oranlarını olumsuz etkileyebilir. **/
+    /** Tüm abonelikten çıkma bağlantılarını devre dışı bırakır. Önerilmez, teslimat oranlarına zarar verebilir. **/
     disableUnsubscribeLinks?: boolean
     /** DKIM Yapılandırması. **/
     dkim?: DomainConfigDKIM
@@ -33,7 +33,7 @@ interface DomainConfig {
 interface DomainConfigDKIM {
     /** DKIM kaydınızdaki alan adı. **/
     domainName: string
-    /** Kullanılacak DKIM anahtar seçicisi. **/
+    /** Kullanılacak DKIM anahtar seçici. **/
     keySelector: string
     /** PEM formatında genel anahtar. GET yanıtlarında döndürülür. **/
     publicKey: string
@@ -46,15 +46,26 @@ interface DomainConfigDKIM {
 
 Alan Adı Yapılandırması, hangi sitelerin hesabınız için FastComments widget'ını barındırabileceğini belirlemek için kullanılır. Bu, temel bir kimlik doğrulama biçimidir; yani herhangi bir Alan Adı Yapılandırmasının eklenmesi veya kaldırılması, FastComments kurulumunuzun üretim ortamındaki kullanılabilirliğini etkileyebilir.
 
-Şu anda kullanımda olan bir alan adı için `Domain Config` öğesinin `domain` özelliğini, o alan adını devre dışı bırakma amacı yoksa, kaldırmayın veya güncellemeyin.
+Şu anda kullanımda olan bir alan adı için `Domain Config` nesnesinin `domain` özelliğini, o alan adını devre dışı bırakma amacı yoksa kaldırmayın veya güncellemeyin.
 
 Bu, [/auth/my-account/configure-domains](https://fastcomments.com/auth/my-account/configure-domains) adresinden bir alan adını kaldırmayla aynı davranışa sahiptir.
 
 Ayrıca, `My Domains` arayüzünden bir alan adının kaldırılmasının, bu arayüz aracılığıyla eklenmiş olabilecek o alan adına ait tüm ilgili yapılandırmayı da kaldıracağını unutmayın.
 
-### E-posta Özelleştirme İçin
+### E-posta Özelleştirmesi İçin
 
-E-posta alt bilgisindeki abonelikten çıkma bağlantısı ve birçok e-posta istemcisinin sunduğu tek tıkla abonelikten çıkma özelliği, sırasıyla `footerUnsubscribeURL` ve `emailHeaders` tanımlanarak bu API aracılığıyla yapılandırılabilir.
+E-posta alt bilgisindeki abonelikten çıkma bağlantısı ve birçok e-posta istemcisinin sunduğu tek tıkla abonelikten çıkma özelliği, sırasıyla `footerUnsubscribeURL` ve `emailHeaders` tanımlanarak bu API üzerinden yapılandırılabilir.
+
+`footerUnsubscribeURL`, API olmadan da [My Domains](https://fastcomments.com/auth/my-account/configure-domains) sayfasında, her alan adı için **Show Advanced Options** altındaki **Unsubscribe Page** bölümünden ayarlanabilir.
+
+`footerUnsubscribeURL`, ana makinesi yapılandırılmış alan adlarınızdan biri veya bunlardan birinin alt alan adı olan bir `https://` URL'si olmalıdır. Örneğin, `example.com` yapılandırılmışsa, `https://example.com/unsubscribed` ve `https://www.example.com/unsubscribed` ikisine de izin verilir. Diğer URL'ler `footer-unsubscribe-url-invalid` hata koduyla reddedilir.
+
+`footerUnsubscribeURL`'ün davranışı, e-postayı alan kullanıcıya bağlıdır:
+
+- **SSO kullanıcıları** doğrudan URL'nize yönlendirilir; `[userId]`, onların SSO kullanıcı kimliğiyle değiştirilir. Kullanıcının aboneliğinden çıkma işlemi sitenizin sorumluluğundadır; örneğin API üzerinden `SSOUser` üzerindeki `optedInNotifications` değerini `false` yaparak.
+- **Diğer tüm kullanıcılar**, örneğin misafir yorumcular, önce FastComments'e yönlendirilir; çünkü yalnızca FastComments onların adına isteği doğrulayabilir. FastComments, onları tüm yorum bildirim e-postalarından çıkarır ve ardından URL'nize yönlendirir; böylece onay mesajını kendi sitenizde gösterebilirsiniz. Oturum açma gerekmez. Bağlantının süresi dolmuşsa, FastComments yönlendirme yerine kendi hata sayfasını gösterir.
+
+E-posta istemcilerinden tek tıkla abonelikten çıkma, her kullanıcı için çalışmaya devam eder. SSO kullanıcısı olmayan kullanıcılar her zaman FastComments'in `List-Unsubscribe` ve `List-Unsubscribe-Post` başlıklarını alır; `emailHeaders` kendi başlıklarını tanımlasa bile, çünkü uç noktanız onların isteklerini doğrulamanın bir yolu yoktur. E-posta istemcileri tek tıkla isteklerini arka planda gönderir, bu yüzden bunlar hiçbir zaman yönlendirilmez.
 
 ### DKIM İçin
 

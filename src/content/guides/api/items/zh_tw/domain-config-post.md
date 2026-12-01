@@ -2,9 +2,9 @@
 
 此 API 端點提供建立網域設定的功能。
 
-為網域新增設定會授權該網域使用 FastComments 帳戶。
+為網域新增設定可授權該網域給 FastComments 帳戶使用。
 
-此 API 的常見使用情境包括初始設定、需要新增多個網域時，或為發送電子郵件做自訂設定。 
+此 API 的常見使用情境包括初始設定(例如需要新增多個網域時),或用於自訂電子郵件傳送設定。
 
 [inline-code-attrs-start title = 'DomainConfig POST cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -38,9 +38,9 @@ interface DomainConfigPostQueryParams {
 
 interface DomainConfigPostResponse {
     status: 'success' | 'failed'
-    /** 失敗時會包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'internal' | 'invalid-input' | 'missing-domain' | 'configuration-exists-for-domain' | 'domain-too-long' | 'domain-invalid';  
-    /** 失敗時會包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
     /** 已建立的設定。 **/
     configuration?: DomainConfig

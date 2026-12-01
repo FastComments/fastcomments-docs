@@ -1,23 +1,25 @@
-Pour le SSO, les configurations suivantes sont à prendre en compte pour les notifications :
+Pour le SSO, la configuration suivante doit être prise en compte pour les notifications :
 
-- Si l'utilisateur a accepté de recevoir des notifications.
+- Si l'utilisateur a accepté les notifications.
   - Cela se fait en définissant le flag `optedInNotifications` à `true` ou `false` dans l'objet `SSOUser`.
   - Cela peut être défini via l'API.
-  - De plus, si vous transmettez une valeur pour ce flag dans le payload, elle sera automatiquement mise à jour lorsque l'utilisateur charge un fil de commentaires.
-- Si l'utilisateur a accepté de recevoir des notifications d'**abonnement**.
+  - De plus, si vous passez une valeur pour ce flag dans le payload, elle sera automatiquement mise à jour lorsque l'utilisateur charge un fil de commentaires.
+- Si l'utilisateur a accepté les notifications d'**abonnement**.
   - Cela se fait en définissant le flag `optedInSubscriptionNotifications` à `true` ou `false` dans l'objet `SSOUser`.
   - Cela peut être défini via l'API.
-  - De plus, si vous transmettez une valeur pour ce flag dans le payload, elle sera automatiquement mise à jour lorsque l'utilisateur charge un fil de commentaires.
+  - De plus, si vous passez une valeur pour ce flag dans le payload, elle sera automatiquement mise à jour lorsque l'utilisateur charge un fil de commentaires.
 - La fréquence à laquelle l'utilisateur reçoit les notifications d'abonnement aux pages.
-  - Les utilisateurs SSO ne peuvent pas se connecter à FastComments.com pour modifier ce paramètre, donc lorsqu'un abonnement à une page leur envoie beaucoup d'e-mails (20 ou plus en une semaine), nous leur envoyons un lien par e-mail, au maximum une fois par semaine.
-  - Le lien ouvre une page où ils peuvent modifier la fréquence de chacun de leurs abonnements aux pages (chaque minute, chaque heure ou chaque jour), ou se désabonner d'une page.
+  - Les utilisateurs SSO ne peuvent pas se connecter à FastComments.com pour modifier cela, donc lorsqu'un abonnement à une page leur envoie beaucoup d'emails (20 ou plus en une semaine), nous leur envoyons un lien par email, au maximum une fois par semaine.
+  - Le lien ouvre une page où ils peuvent modifier la fréquence de chacun de leurs abonnements aux pages (chaque minute, toutes les heures ou chaque jour), ou se désabonner d'une page.
   - Le lien est valable 30 jours.
-- La définition de leur adresse e-mail.
-  - Si elle n'est pas présente, nous ne pouvons pas envoyer de notifications par e-mail.
-- Si les liens de désabonnement dans les e-mails doivent être désactivés.
+- La définition de leur email.
+  - S'il n'est pas présent, nous ne pouvons pas envoyer de notifications par email.
+- S'il faut désactiver les liens de désabonnement dans les emails.
   - Cela se fait via le flag `disableUnsubscribeLinks` dans l'objet `Tenant`.
   - Cela peut être défini via l'API.
-- Si un lien de désabonnement personnalisé doit être utilisé.
+- S'il faut utiliser un lien de désabonnement personnalisé.
   - Cela se fait via la propriété `footerUnsubscribeURL` sur l'objet `DomainConfig`.
   - Cela peut être défini via l'API.
-  - Vous pouvez également envisager de définir les en-têtes de désabonnement appropriés via `emailHeaders` dans le même objet.
+  - Les utilisateurs SSO sont dirigés directement vers cette URL, avec `[userId]` remplacé par leur identifiant utilisateur SSO, c'est donc votre site qui doit les désabonner.
+  - Les utilisateurs qui ne sont pas des utilisateurs SSO, comme les commentateurs invités sur le même domaine, sont désabonnés par FastComments d'abord, puis redirigés vers cette URL.
+  - Vous pouvez également envisager de définir les en-têtes de désabonnement pertinents via `emailHeaders` dans le même objet. Un en-tête `List-Unsubscribe` personnalisé n'est utilisé que pour les utilisateurs SSO.

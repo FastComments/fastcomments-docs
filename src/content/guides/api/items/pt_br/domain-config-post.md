@@ -1,12 +1,12 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-Este endpoint da API fornece a capacidade de criar configurações de domínio.
+Este endpoint de API fornece a capacidade de criar configurações de domínio.
 
 Adicionar uma configuração para um domínio autoriza esse domínio para a conta FastComments.
 
-Casos de uso comuns desta API são a configuração inicial, se muitos domínios precisarem ser adicionados, ou configuração personalizada para envio de e-mails. 
+Os casos de uso comuns desta API são a configuração inicial, quando se deseja adicionar muitos domínios, ou configuração personalizada para envio de e-mails.
 
-[inline-code-attrs-start title = 'Exemplo cURL POST DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de cURL POST para DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"
@@ -25,7 +25,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Requisição POST DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da requisição POST de DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface DomainConfigPostQueryParams {
     tenantId: string
@@ -33,7 +33,7 @@ interface DomainConfigPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Resposta POST DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da resposta POST de DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface DomainConfigPostResponse {

@@ -1,12 +1,12 @@
 [api-resource-header-start name = 'DomainConfig'; route = 'POST /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
 
-Questo endpoint API consente di creare configurazioni di dominio.
+Questo endpoint API fornisce la possibilità di creare configurazioni di dominio.
 
-Aggiungere una configurazione per un dominio autorizza quel dominio per l'account FastComments.
+L'aggiunta di una configurazione per un dominio autorizza tale dominio per l'account FastComments.
 
-I casi d'uso comuni per questa API sono la configurazione iniziale, l'aggiunta di molti domini, o la personalizzazione della configurazione per l'invio di email. 
+I casi d'uso comuni di questa API sono la configurazione iniziale, quando si desidera aggiungere molti domini, o una configurazione personalizzata per l'invio di email.
 
-[inline-code-attrs-start title = 'Esempio cURL POST DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL POST per DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -17,7 +17,7 @@ curl --request POST \
 	"emailFromEmail": "some@test.com",
 	"logoSrc": "https://example.com/my-logo-big.png",
 	"logoSrc100px": "https://example.com/my-logo-100px.png",
-	"footerUnsubscribeURL": "http://example.com/unsubscribe-ui",
+	"footerUnsubscribeURL": "https://example.com/unsubscribe-ui",
 	"emailHeaders": {
 		"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
 		"List-Unsubscribe": "<https://example.com/opt-out/[userId]>"

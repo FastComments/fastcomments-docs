@@ -3,13 +3,13 @@ Para SSO há as seguintes configurações a considerar para notificações:
 - Se o usuário optou por receber notificações.
   - Isso é feito definindo a flag `optedInNotifications` como `true` ou `false` no objeto `SSOUser`.
   - Isso pode ser definido via API.
-  - Além disso, se você passar um valor para essa flag no payload, ele será atualizado automaticamente quando o usuário carregar um tópico de comentários.
+  - Além disso, se você passar um valor para essa flag no payload, ele será atualizado automaticamente quando o usuário carregar uma thread de comentários.
 - Se o usuário optou por receber notificações de **assinatura**.
   - Isso é feito definindo a flag `optedInSubscriptionNotifications` como `true` ou `false` no objeto `SSOUser`.
   - Isso pode ser definido via API.
-  - Além disso, se você passar um valor para essa flag no payload, ele será atualizado automaticamente quando o usuário carregar um tópico de comentários.
+  - Além disso, se você passar um valor para essa flag no payload, ele será atualizado automaticamente quando o usuário carregar uma thread de comentários.
 - Com que frequência o usuário recebe notificações de assinatura de página.
-  - Usuários SSO não podem fazer login no FastComments.com para alterar isso, então quando uma assinatura de página envia muitos e-mails para eles (20 ou mais em uma semana), enviamos por e-mail um link, no máximo uma vez por semana.
+  - Usuários SSO não podem fazer login no FastComments.com para alterar isso, então quando uma assinatura de página envia muitos e-mails para eles (20 ou mais em uma semana), enviamos um link por e-mail, no máximo uma vez por semana.
   - O link abre uma página onde eles podem alterar a frequência de cada uma de suas assinaturas de página (a cada minuto, por hora ou diariamente), ou cancelar a assinatura de uma página.
   - O link é válido por 30 dias.
 - Definir o e-mail deles.
@@ -20,4 +20,6 @@ Para SSO há as seguintes configurações a considerar para notificações:
 - Se deve usar um link de cancelamento de assinatura personalizado.
   - Isso é feito via a propriedade `footerUnsubscribeURL` no objeto `DomainConfig`.
   - Isso pode ser definido via API.
-  - Você também pode considerar definir os cabeçalhos de cancelamento de assinatura relevantes via `emailHeaders` no mesmo objeto.
+  - Usuários SSO são direcionados straight a esta URL, com `[userId]` substituído pelo id do usuário SSO deles, então seu site precisa cancelar a assinatura deles.
+  - Usuários que não são SSO, como comentaristas convidados no mesmo domínio, têm a assinatura cancelada pelo FastComments primeiro e depois são redirecionados para esta URL.
+  - Você também pode considerar definir os headers de cancelamento de assinatura relevantes via `emailHeaders` no mesmo objeto. Um header `List-Unsubscribe` personalizado é usado apenas para usuários SSO.

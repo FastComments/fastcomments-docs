@@ -10,7 +10,7 @@ Voor SSO is er de volgende configuratie om rekening mee te houden voor notificat
   - Ook, als je een waarde voor deze vlag in de payload doorgeeft, wordt deze automatisch bijgewerkt wanneer de gebruiker een commentaardraad laadt.
 - Hoe vaak de gebruiker pagina-abonnementsnotificaties ontvangt.
   - SSO-gebruikers kunnen niet inloggen op FastComments.com om dit te wijzigen, dus wanneer een pagina-abonnement hen veel e-mails stuurt (20 of meer binnen een week), e-mailen wij hen een link, maximaal één keer per week.
-  - De link opent een pagina waar ze de frequentie van elk van hun pagina-abonnementen kunnen wijzigen (elke minuut, elk uur, of dagelijks), of zich kunnen afmelden voor een pagina.
+  - De link opent een pagina waar ze de frequentie van elk van hun pagina-abonnementen kunnen wijzigen (elke minuut, elk uur of dagelijks), of zich kunnen afmelden voor een pagina.
   - De link is 30 dagen geldig.
 - Het definiëren van hun e-mailadres.
   - Als dit niet aanwezig is, kunnen we geen e-mailnotificaties versturen.
@@ -20,4 +20,6 @@ Voor SSO is er de volgende configuratie om rekening mee te houden voor notificat
 - Of een aangepaste afmeldlink moet worden gebruikt.
   - Dit wordt gedaan via de `footerUnsubscribeURL` eigenschap op het `DomainConfig` object.
   - Dit kan via de API worden ingesteld.
-  - Je wilt wellicht ook overwegen om de relevante afmeldheaders in te stellen via `emailHeaders` in hetzelfde object.
+  - SSO-gebruikers worden direct naar deze URL geleid, met `[userId]` vervangen door hun SSO-gebruikers-id, dus jouw site moet hen afmelden.
+  - Gebruikers die geen SSO-gebruikers zijn, zoals gastcommentators op hetzelfde domein, worden eerst door FastComments afgemeld en vervolgens naar deze URL doorgestuurd.
+  - Je wilt mogelijk ook overwegen om de relevante afmeldheaders in te stellen via `emailHeaders` in hetzelfde object. Een aangepaste `List-Unsubscribe` header wordt alleen gebruikt voor SSO-gebruikers.

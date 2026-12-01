@@ -1,4 +1,4 @@
-Za SSO postoje sljedeće postavke koje treba uzeti u obzir za obavijesti:
+Za SSO postoji sljedeća konfiguracija koju treba uzeti u obzir za obavijesti:
 
 - Je li se korisnik uključio u obavijesti.
   - To se postiže postavljanjem zastavice `optedInNotifications` na `true` ili `false` u objektu `SSOUser`.
@@ -9,15 +9,17 @@ Za SSO postoje sljedeće postavke koje treba uzeti u obzir za obavijesti:
   - To se može postaviti putem API-ja.
   - Također, ako proslijedite vrijednost za ovu zastavicu u payloadu, ona će se automatski ažurirati kada korisnik učita nit komentara.
 - Koliko često korisnik prima obavijesti o pretplatama na stranice.
-  - SSO korisnici se ne mogu prijaviti na FastComments.com kako bi to promijenili, pa kada im pretplata na stranicu pošalje puno e-pošte (20 ili više unutar tjedna), šaljemo im poveznicu, najviše jednom tjedno.
-  - Poveznica otvara stranicu na kojoj mogu promijeniti učestalost svake od svojih pretplata na stranice (svake minute, svaki sat ili svaki dan), ili se odjaviti s pretplate na stranicu.
+  - SSO korisnici se ne mogu prijaviti na FastComments.com kako bi to promijenili, pa kada im pretplata na stranicu pošalje puno e-poruka (20 ili više unutar tjedna), šaljemo im poveznicu, najviše jednom tjedno.
+  - Poveznica otvara stranicu na kojoj mogu promijeniti učestalost svake od svojih pretplata na stranice (svake minute, svaki sat ili svaki dan), ili se odjaviti sa stranice.
   - Poveznica vrijedi 30 dana.
 - Definiranje njihove e-pošte.
   - Ako nije prisutna, ne možemo slati obavijesti putem e-pošte.
-- Treba li onemogućiti poveznice za odjavu pretplate u e-porukama.
+- Treba li onemogućiti poveznice za odjavu u e-porukama.
   - To se postiže zastavicom `disableUnsubscribeLinks` u objektu `Tenant`.
   - To se može postaviti putem API-ja.
-- Treba li koristiti prilagođenu poveznicu za odjavu pretplate.
+- Treba li koristiti prilagođenu poveznicu za odjavu.
   - To se postiže svojstvom `footerUnsubscribeURL` na objektu `DomainConfig`.
   - To se može postaviti putem API-ja.
-  - Također biste mogli razmotriti postavljanje odgovarajućih zaglavlja za odjavu pretplate putem `emailHeaders` u istom objektu.
+  - SSO korisnici se vode izravno na ovaj URL, pri čemu se `[userId]` zamjenjuje njihovim SSO korisničkim ID-om, tako da vaša stranica mora njih odjaviti.
+  - Korisnici koji nisu SSO korisnici, poput gostujućih komentatora na istoj domeni, prvo se odjavljuju od strane FastCommentsa, a zatim se preusmjeravaju na ovaj URL.
+  - Također biste mogli razmotriti postavljanje odgovarajućih zaglavlja za odjavu putem `emailHeaders` u istom objektu. Prilagođeno zaglavlje `List-Unsubscribe` koristi se samo za SSO korisnike.
