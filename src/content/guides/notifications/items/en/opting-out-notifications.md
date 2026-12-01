@@ -10,4 +10,4 @@ Additionally, each email contains an opt-out link. For comment reply notificatio
 
 Notifications will also have an unsubscribe link for turning them off, as well as the appropriate email headers.
 
-Unsubscribe links in emails can be removed at request for a given tenant. Additionally, the link can be customized for SSO or whitelabel integrations.
+Unsubscribe links in emails can be removed at request for a given tenant. Additionally, the link can be customized per domain on the [My Domains](https://fastcomments.com/auth/my-account/configure-domains) page under **Show Advanced Options**, or with `footerUnsubscribeURL` on the [DomainConfig](/guide-api.html#domain-config-structure). SSO users are sent straight to that URL. Other users, such as guest commenters, are unsubscribed by FastComments first and then redirected to it, so the confirmation can be shown on your own site.

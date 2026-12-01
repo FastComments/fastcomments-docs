@@ -17,9 +17,9 @@ interface DomainConfig {
     logoSrc?: string
     /** A smaller logo related to this domain. Use HTTPS. **/
     logoSrc100px?: string
-    /** SSO ONLY. The URL used in the footer of every email sent. Supports a "[userId]" variable. **/
+    /** The unsubscribe URL used in the footer of every email sent. Must be https, on one of your configured domains or a subdomain of one. Supports a "[userId]" variable. SSO users are linked to it directly. Other users are unsubscribed by FastComments first, then redirected to it. See "For Email Customization" below. **/
     footerUnsubscribeURL?: string
-    /** SSO ONLY. The headers used in of every email sent. Useful for example for setting unsubscribe related headers to improve delivery. The List-Unsubscribe entry in this Record, if it exists, supports a "[userId]" variable. **/
+    /** The headers used in every email sent. Useful for example for setting unsubscribe related headers to improve delivery. A List-Unsubscribe entry supports a "[userId]" variable and is only used for SSO users. **/
     emailHeaders?: Record<string, string>
     /** Disable all unsubscribe links. Not recommended, may hurt delivery rates. **/
     disableUnsubscribeLinks?: boolean
@@ -57,6 +57,17 @@ Also note that removing a domain from the `My Domains` UI will remove any corres
 ### For Email Customization
 
 The unsubscribe link in the email footer, and the one-click-unsubscribe feature offered by many email clients, can be configured via this API by defining `footerUnsubscribeURL` and `emailHeaders`, respectively.
+
+`footerUnsubscribeURL` can also be set without the API, on the [My Domains](https://fastcomments.com/auth/my-account/configure-domains) page under **Show Advanced Options**, in the **Unsubscribe Page** section for each domain.
+
+`footerUnsubscribeURL` must be an `https://` URL whose host is one of your configured domains, or a subdomain of one. For example, if `example.com` is configured, `https://example.com/unsubscribed` and `https://www.example.com/unsubscribed` are both allowed. Other URLs are rejected with the error code `footer-unsubscribe-url-invalid`.
+
+How `footerUnsubscribeURL` behaves depends on the user receiving the email:
+
+- **SSO users** are linked straight to your URL, with `[userId]` replaced by their SSO user id. Your site is responsible for opting them out, for example by setting `optedInNotifications` to `false` on the `SSOUser` via the API.
+- **All other users**, such as guest commenters, are linked to FastComments first, because only FastComments can verify the request for them. FastComments unsubscribes them from all comment notification emails and then redirects them to your URL, so you can show the confirmation on your own site. No sign-in is needed. If the link has expired, FastComments shows its own error page instead of redirecting.
+
+One-click unsubscribe from email clients keeps working for every user. Users who aren't SSO users always get the FastComments `List-Unsubscribe` and `List-Unsubscribe-Post` headers, even if `emailHeaders` defines its own, since your endpoint has no way to verify their requests. Email clients send one-click requests in the background, so those are never redirected.
 
 ### For DKIM
 

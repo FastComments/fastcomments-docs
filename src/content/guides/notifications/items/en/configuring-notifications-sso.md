@@ -20,4 +20,6 @@ For SSO there is the following configuration to consider for notifications:
 - Whether to use a custom unsubscribe link.
   - This is done via the `footerUnsubscribeURL` property on the `DomainConfig` object.
   - This can be set via the API.
-  - You may also want to consider setting the relevant unsubscribe headers via `emailHeaders` in the same object.
+  - SSO users are linked straight to this URL, with `[userId]` replaced by their SSO user id, so your site has to opt them out.
+  - Users who aren't SSO users, such as guest commenters on the same domain, are unsubscribed by FastComments first and then redirected to this URL.
+  - You may also want to consider setting the relevant unsubscribe headers via `emailHeaders` in the same object. A custom `List-Unsubscribe` header is only used for SSO users.
