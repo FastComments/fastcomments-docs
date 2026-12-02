@@ -1,11 +1,11 @@
-itslearning je sertifikovan od strane 1EdTech kao LTI Advantage Complete platforma. Sertifikacija pokriva LTI 1.3, Deep Linking 2.0, Names and Role Provisioning Services 2.0, kao i Assignment and Grade Services 2.0. Pogledajte [1EdTech sertifikacionu listu za itslearning](https://site.imsglobal.org/certifications?query=itslearning).
+itslearning је сертификован од стране 1EdTech као LTI Advantage Complete платформа. Сертификација покрива LTI 1.3, Deep Linking 2.0, Names and Role Provisioning Services 2.0, и Assignment and Grade Services 2.0. Погледајте [1EdTech листу сертификација за itslearning](https://site.imsglobal.org/certifications?query=itslearning).
 
-itslearning ne dokumentuje LTI Dynamic Registration, pa se URL za registraciju generisan na FastComments <a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">stranici za LTI 1.3 konfiguraciju</a> ne koristi za itslearning. Konekcija se podešava ručno razmenom konfiguracionih vrednosti:
+itslearning не документује LTI Dynamic Registration, тако да регистрациона URL адреса генерисана на FastComments <a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">страници за LTI 1.3 конфигурацију</a> се не користи за itslearning. Веза се подешава ручно разменом конфигурационих вредности:
 
-1. Vi zahtevate registraciju od itslearning podrške i dajete im FastComments endpoint-e.
-2. itslearning vraća Client ID, Deployment ID i svoje platformske endpoint-e.
-3. FastComments podrška registruje te vrednosti na vašem FastComments nalogu.
-4. Sistemski administrator dodaje FastComments aplikaciju pod **Administration** > **Manage apps**.
-5. Nastavnici dodaju FastComments u planove kurseva.
+1. Захтевате регистрацију од itslearning подршке и предајте им FastComments крајње тачке (endpoints).
+2. itslearning враћа Client ID, Deployment ID, и своје платформене крајње тачке.
+3. FastComments подршка региструје те вредности на вашем FastComments налогу.
+4. Системски администратор додаје FastComments апликацију под **Administration** > **Manage apps**.
+5. Наставници додају FastComments у планове курсева.
 
-Svaka FastComments stavka u kursu dobija svoju nit komentara, ključanu na LTI resource link ID.
+Свака FastComments ставка у курсу добија сопствену нит коментара, кључану на LTI resource link ID.

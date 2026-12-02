@@ -1,17 +1,17 @@
-Kada se FastComments registruje u itslearning-u, sistemski administrator ga dodaje kao aplikaciju. FastComments se dodaje kao aplikacija, a ne kao modul, jer itslearning moduli podržavaju samo LTI 1.3 Core i postavljaju se u menije, a ne u planove kurseva.
+Након што је FastComments регистрован у itslearning-у, системски администратор га додаје као апликацију. FastComments се додаје као апликација, а не као модул, јер itslearning модули подржавају само LTI 1.3 Core и постављају се у меније, а не у планове курсева.
 
-#### Dodavanje aplikacije
+#### Додавање апликације
 
-1. Prijavite se sa dozvolama sistemskog administratora.
-2. Idite na **Administration** > **Manage apps**.
-3. Na kartici **Manage extensions** kliknite **Add app**.
-4. Kliknite **Search for hierarchy** i izaberite nivo vaše organizacije koji bi trebalo da ima pristup FastComments-u.
-5. Kliknite **Browse app library**, pretražite FastComments i kliknite **Include this app**.
-6. Izaberite uloge koje mogu da koriste aplikaciju: **Administrators**, **Teachers** i **Students**. Nastavnicima je potreban pristup da bi dodavali FastComments u kurseve, a učenicima da bi komentarisali.
-7. Po želji promenite ime podešavanja. Podrazumevano se sastoji od imena hijerarhije praćenog imenom aplikacije.
-8. Po želji poništite izbor opcije **Add to default location for each user who meets the criteria above**.
-9. Kliknite **Save**.
+1. Пријавите се са дозволама системског администратора.
+2. Идите на **Administration** > **Manage apps**.
+3. На картици **Manage extensions** кликните **Add app**.
+4. Кликните **Search for hierarchy** и изаберите ниво ваше организације који треба да има приступ FastComments-у.
+5. Кликните **Browse app library**, потражите FastComments и кликните **Include this app**.
+6. Изаберите улоге које могу да користе апликацију: **Administrators**, **Teachers** и **Students**. Наставницима је потребан приступ да би додали FastComments у курсеве, а ученицима да би коментарисали.
+7. Опционо промените назив подешавања. Подразумевано то је назив хијерархије праћен називом апликације.
+8. Опционо одзначите **Add to default location for each user who meets the criteria above**.
+9. Кликните **Save**.
 
-#### Aplikacije trećih strana i prošireni podaci
+#### Апликације трећих страна и проширени подаци
 
-Stranica **Manage apps** takođe sadrži kartice **Third-party apps** i **Extended data**. Ako je FastComments naveden na bilo kojoj od tih kartica, koristite **Activate** na kartici **Third-party apps** i **Permit** na kartici **Extended data** da biste mu omogućili pristup. itslearning napominje da neke aplikacije možda neće raditi bez pristupa proširenim podacima.
+Страница **Manage apps** такође има картице **Third-party apps** и **Extended data**. Ако је FastComments наведен на било којој од њих, користите **Activate** на картици **Third-party apps** и **Permit** на картици **Extended data** да бисте му дозволили приступ. itslearning напомиње да неке апликације можда неће радити без приступа проширеним подацима.
