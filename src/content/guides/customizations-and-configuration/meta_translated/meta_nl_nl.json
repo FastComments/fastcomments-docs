@@ -3,7 +3,7 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Identificeren van uw account",
+      "name": "Uw account identificeren",
       "file": "tenant-id.md",
       "subCat": "De basis"
     },
@@ -13,224 +13,224 @@
       "subCat": "De basis"
     },
     {
-      "name": "Het weergeven van dezelfde reacties op verschillende pagina's",
+      "name": "Dezelfde reacties op verschillende pagina's weergeven",
       "file": "url-id-same-comments-different-pages.md",
       "subCat": "De basis"
     },
     {
-      "name": "Aangepaste styling",
+      "name": "Aangepaste opmaak",
       "file": "custom-css.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Aangepaste lettertypen",
       "file": "custom-fonts.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Branding verwijderen",
       "file": "remove-branding.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Ondersteuning voor donkere achtergronden (donkere modus)",
       "file": "has-dark-background.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Donkere modus in- en uitschakelen",
       "file": "has-dark-background-toggle.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Tekst overschrijven",
       "file": "translations.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Standaardavatar wijzigen",
+      "name": "De standaardavatar wijzigen",
       "file": "default-avatar-src.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Avatars uitschakelen",
       "file": "hide-avatars.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Alle standaardstijlen uitschakelen",
       "file": "no-styles.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Koppelen van reacties naar pagina's",
+      "name": "Van reacties naar pagina's linken",
       "file": "url.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Antwoorden standaard samenvouwen",
+      "name": "Antwoorden standaard inklappen",
       "file": "collapse-replies.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "WYSIWYG inschakelen",
       "file": "enable-wysiwyg.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Werkbalk uitschakelen",
+      "name": "De werkbalk uitschakelen",
       "file": "disable-toolbar.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Blokkeren uitschakelen",
       "file": "disable-blocking.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Bepalen welke pagina moet worden weergegeven",
+      "name": "Bepalen welke pagina wordt weergegeven",
       "file": "starting-page.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Reactie-threads wisselen zonder de pagina te herladen",
+      "name": "Wisselen van reactiethreads zonder de pagina te herladen",
       "file": "switching-comment-threads.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Absolute datums (mensvriendelijke tijdstempels uitschakelen)",
       "file": "absolute-dates.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Zowel absolute als relatieve datums tonen",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Koptekst toevoegen",
       "file": "header-html.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Links weergeven als tekst",
+      "name": "Links als tekst weergeven",
       "file": "render-links-as-text.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Reacties in- en uitschakelen met een knop",
       "file": "use-show-comments-toggle.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Tekst voor aantal reacties aanpassen",
+      "name": "De tekst van het reactieaantal aanpassen",
       "file": "comment-count-format.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Afbeeldings-redirect uitschakelen",
+      "name": "Omleiding van afbeeldingen uitschakelen",
       "file": "disable-image-redirect.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Automatisch hashtag aanmaken uitschakelen",
+      "name": "Automatische hashtag-aanmaak uitschakelen",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Meldingsbel uitschakelen",
       "file": "disable-notification-bell.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Profielen uitschakelen",
       "file": "disable-profiles.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Profielreacties uitschakelen",
       "file": "disable-profile-comments.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Directe berichten in profiel uitschakelen",
+      "name": "Directe berichten op profielen uitschakelen",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Succesbericht uitschakelen",
+      "name": "Succesmelding uitschakelen",
       "file": "disable-success-message.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Inhoudsclassificatie van GIF's wijzigen",
+      "name": "De inhoudsbeoordeling van gifs wijzigen",
       "file": "gif-rating.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Beeldinhoudmoderatie",
+      "name": "Moderatie van afbeeldingsinhoud",
       "file": "image-content-moderation.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Stemstijl wijzigen",
+      "name": "De stemstijl wijzigen",
       "file": "vote-style.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Verwijderen uitschakelen",
       "file": "disable-deleting.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Bewerken uitschakelen",
       "file": "disable-editing.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Nieuwe reacties markeren",
       "file": "highlighting-new-comments.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Paginagroottes",
       "file": "page-size.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "E-mailtemplates",
+      "name": "E-mailsjablonen",
       "file": "email-templates.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Gebruikersnaamformaten",
       "file": "user-name-formats.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Afbeeldingsuploads uitschakelen",
       "file": "no-image-uploads.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Media-embeds toestaan",
       "file": "allow-media-embeds.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Zoekvak inschakelen",
       "file": "enable-search.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Spoilers inschakelen",
       "file": "enable-spoilers.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
-      "name": "Aantal weergaven van reacties inschakelen",
+      "name": "Weergavetellers van reacties inschakelen",
       "file": "enable-comment-view-counts.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Live reacties direct tonen",
@@ -250,75 +250,80 @@
     {
       "name": "Oneindig scrollen inschakelen",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "Paginering & Sortering"
+      "subCat": "Paginering & sortering"
     },
     {
-      "name": "Standaard sorteerrichting wijzigen",
+      "name": "De standaard sorteerrichting wijzigen",
       "file": "default-sort-direction.md",
-      "subCat": "Paginering & Sortering"
+      "subCat": "Paginering & sortering"
     },
     {
-      "name": "Alle reacties in één keer weergeven - Paginering uitschakelen",
+      "name": "Alle reacties tegelijk weergeven - paginering uitschakelen",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "Paginering & Sortering"
+      "subCat": "Paginering & sortering"
     },
     {
-      "name": "Reactievak verplaatsen naar na de reacties",
+      "name": "Het antwoordvak naar na de reacties verplaatsen",
       "file": "input-after-comments.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Lengte van reacties beperken",
+      "name": "De lengte van reacties beperken",
       "file": "max-comment-character-length.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Meerdere regels in reacties uitschakelen",
+      "name": "Meerregelige reacties uitschakelen",
       "file": "use-single-line-comment-input.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Aantal reacties per gebruiker beperken",
+      "name": "Reactievolume per gebruiker beperken",
       "file": "limit-comment-volume-per-user.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Nieuwe top-level reacties voorkomen",
+      "name": "Nieuwe reacties op hoofdniveau voorkomen",
       "file": "no-new-root-comments.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Maximale diepte van antwoorden",
+      "name": "Maximale antwoorddiepte",
       "file": "max-reply-depth.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Acceptatie van servicevoorwaarden verplichten",
+      "name": "Naar een reactie springen en het antwoordvak openen",
+      "file": "jump-to-id.md",
+      "subCat": "Het antwoordvak"
+    },
+    {
+      "name": "Acceptatie van de gebruiksvoorwaarden vereisen",
       "file": "terms-of-service.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Waarschuwen bij verlaten met een niet-verzonden reactie",
+      "name": "Waarschuwen bij het verlaten met een niet-verzonden reactie",
       "file": "warn-on-unsaved-comment.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
       "name": "Polls inschakelen",
       "file": "enable-polls.md",
-      "subCat": "Het Reactievak"
+      "subCat": "Het antwoordvak"
     },
     {
-      "name": "Overzicht Single Sign-On (SSO)",
+      "name": "Overzicht van Single Sign On (SSO)",
       "file": "sso.md",
       "subCat": "SSO"
     },
     {
-      "name": "Aangepaste integraties - Veilige Single Sign-On (SSO)",
+      "name": "Aangepaste integraties - Beveiligde Single Sign On (SSO)",
       "file": "sso-secure.md",
       "subCat": "SSO"
     },
     {
-      "name": "Aangepaste integraties - Eenvoudige Single Sign-On (SSO)",
+      "name": "Aangepaste integraties - Eenvoudige Single Sign On (SSO)",
       "file": "sso-simple.md",
       "subCat": "SSO"
     },
@@ -333,7 +338,7 @@
       "subCat": "SSO"
     },
     {
-      "name": "Commentaarthreads beschermen met Single Sign-On",
+      "name": "Reactiethreads beveiligen met Single-Sign-On",
       "file": "sso-require-to-view-comments.md",
       "subCat": "SSO"
     },
@@ -348,22 +353,22 @@
       "subCat": "Anonieme reacties"
     },
     {
-      "name": "E-mailinvoer uitschakelen",
+      "name": "E-mailinvoervelden uitschakelen",
       "file": "disable-email-inputs.md",
       "subCat": "Anonieme reacties"
     },
     {
-      "name": "Label 'Niet geverifieerd' uitschakelen",
+      "name": "Het label 'niet geverifieerd' uitschakelen",
       "file": "disable-unverified-label.md",
       "subCat": "Anonieme reacties"
     },
     {
-      "name": "Anonieme stemmen toestaan",
+      "name": "Anoniem stemmen toestaan",
       "file": "allow-anon-votes.md",
       "subCat": "Anonieme reacties"
     },
     {
-      "name": "Standaard gebruikersnaam instellen",
+      "name": "Een standaardgebruikersnaam instellen",
       "file": "default-username.md",
       "subCat": "Anonieme reacties"
     },
@@ -375,77 +380,77 @@
     {
       "name": "Callbacks",
       "file": "callbacks.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
-      "name": "Handmatig de locale van de gebruiker definiëren",
+      "name": "De landinstelling van de gebruiker handmatig definiëren",
       "file": "locale.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Toegestane talen beperken",
       "file": "allowed-languages.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Vertaling van reacties",
       "file": "comment-translation.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Paginatitels",
       "file": "page-title.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Nieuwe antwoorden voorkomen & stemmen uitschakelen",
       "file": "readonly.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Linkdomeinen beperken",
       "file": "restricting-link-domains.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
-      "name": "Aantal reacties & alle geneste antwoorden tellen",
+      "name": "Het reactieaantal & het tellen van alle geneste antwoorden",
       "file": "count-all.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
-      "name": "Links naar reageerders inschakelen",
+      "name": "Reactielinks inschakelen",
       "file": "enable-commenter-links.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Moderatiegroepen",
       "file": "moderation-group-ids.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
-      "name": "Vermeld groeps-ID's",
+      "name": "Groep-id's vermelden",
       "file": "mention-group-ids.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
-      "name": "Omzeilen van third-party cookies",
+      "name": "Cookies van derden omzeilen",
       "file": "enable-third-party-cookie-bypass.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
       "name": "Reacties met antwoorden verwijderen",
       "file": "deleting-comments-with-replies.md",
-      "subCat": "Divers"
+      "subCat": "Diversen"
     },
     {
-      "name": "Badges tonen in bovenbalk",
+      "name": "Badges in de bovenbalk tonen",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     },
     {
       "name": "Lijst met online gebruikers tonen",
       "file": "users-list.md",
-      "subCat": "Uiterlijk en gevoel"
+      "subCat": "Uiterlijk"
     }
   ]
 }

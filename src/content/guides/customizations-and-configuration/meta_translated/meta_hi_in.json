@@ -3,7 +3,7 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "अपना खाता पहचानना",
+      "name": "अपने खाते की पहचान करना",
       "file": "tenant-id.md",
       "subCat": "मूल बातें"
     },
@@ -13,224 +13,224 @@
       "subCat": "मूल बातें"
     },
     {
-      "name": "अलग-अलग पृष्ठों पर वही टिप्पणियाँ दिखाना",
+      "name": "एक ही टिप्पणियाँ अलग-अलग पृष्ठों पर दिखाना",
       "file": "url-id-same-comments-different-pages.md",
       "subCat": "मूल बातें"
     },
     {
       "name": "कस्टम स्टाइलिंग",
       "file": "custom-css.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "कस्टम फ़ॉन्ट",
       "file": "custom-fonts.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "ब्रांडिंग हटाना",
       "file": "remove-branding.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "गहरे बैकग्राउंड का समर्थन (डार्क मोड)",
       "file": "has-dark-background.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "डार्क मोड टॉगल करना",
       "file": "has-dark-background-toggle.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "टेक्स्ट ओवरराइड करना",
       "file": "translations.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "डिफ़ॉल्ट अवतार बदलना",
       "file": "default-avatar-src.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "अवतार अक्षम करना",
       "file": "hide-avatars.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "सभी डिफ़ॉल्ट स्टाइल अक्षम करना",
       "file": "no-styles.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "टिप्पणियों से पृष्ठों का लिंक करना",
       "file": "url.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "डिफ़ॉल्ट रूप से उत्तर संकुचित करना",
       "file": "collapse-replies.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "WYSIWYG सक्षम करें",
       "file": "enable-wysiwyg.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "टूलबार अक्षम करना",
       "file": "disable-toolbar.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "ब्लॉकिंग अक्षम करना",
       "file": "disable-blocking.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
-      "name": "कौन सा पृष्ठ रेंडर करना है यह निर्धारित करना",
+      "name": "कौन सा पृष्ठ रेंडर करना है यह तय करना",
       "file": "starting-page.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
-      "name": "पृष्ठ पुनः लोड किए बिना टिप्पणी थ्रेड बदलना",
+      "name": "पृष्ठ रीलोड किए बिना टिप्पणी थ्रेड बदलना",
       "file": "switching-comment-threads.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "पूर्ण तिथियाँ (मानव-अनुकूल टाइमस्टैम्प अक्षम करें)",
       "file": "absolute-dates.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "पूर्ण और सापेक्ष दोनों तिथियाँ दिखाना",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "हेडर टेक्स्ट जोड़ना",
       "file": "header-html.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "लिंक को टेक्स्ट के रूप में दिखाना",
       "file": "render-links-as-text.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "बटन से टिप्पणियाँ टॉगल करना",
       "file": "use-show-comments-toggle.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "टिप्पणी संख्या टेक्स्ट को अनुकूलित करना",
       "file": "comment-count-format.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "छवि रीडायरेक्ट अक्षम करें",
       "file": "disable-image-redirect.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "स्वचालित हैशटैग निर्माण अक्षम करें",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "सूचना घंटी अक्षम करें",
       "file": "disable-notification-bell.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "प्रोफ़ाइल अक्षम करें",
       "file": "disable-profiles.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "प्रोफ़ाइल टिप्पणियाँ अक्षम करें",
       "file": "disable-profile-comments.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "प्रोफ़ाइल डायरेक्ट संदेश अक्षम करें",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "सफलता संदेश अक्षम करें",
       "file": "disable-success-message.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "GIF की सामग्री रेटिंग बदलना",
       "file": "gif-rating.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "छवि सामग्री मॉडरेशन",
       "file": "image-content-moderation.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "वोटिंग शैली बदलना",
       "file": "vote-style.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "हटाना अक्षम करें",
       "file": "disable-deleting.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "संपादन अक्षम करें",
       "file": "disable-editing.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "नई टिप्पणियों को हाइलाइट करना",
       "file": "highlighting-new-comments.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "पृष्ठ आकार",
       "file": "page-size.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "ईमेल टेम्पलेट",
       "file": "email-templates.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "उपयोगकर्ता नाम प्रारूप",
       "file": "user-name-formats.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "छवि अपलोड अक्षम करना",
       "file": "no-image-uploads.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "मीडिया एम्बेड की अनुमति दें",
       "file": "allow-media-embeds.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "खोज बॉक्स सक्षम करें",
       "file": "enable-search.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "स्पॉइलर सक्षम करें",
       "file": "enable-spoilers.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "टिप्पणी देखने की संख्या सक्षम करें",
       "file": "enable-comment-view-counts.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "लाइव टिप्पणियाँ तुरंत दिखाएँ",
@@ -243,24 +243,24 @@
       "subCat": "लाइव टिप्पणी"
     },
     {
-      "name": "नई लाइव टिप्पणियाँ नीचे दिखाएँ",
+      "name": "नई लाइव टिप्पणियाँ नीचे दिखाना",
       "file": "new-comments-to-bottom.md",
       "subCat": "लाइव टिप्पणी"
     },
     {
       "name": "अनंत स्क्रॉलिंग सक्षम करना",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "पृष्ठांकन और क्रमबद्धता"
+      "subCat": "पेजिनेशन और क्रमबद्धता"
     },
     {
       "name": "डिफ़ॉल्ट क्रम दिशा बदलना",
       "file": "default-sort-direction.md",
-      "subCat": "पृष्ठांकन और क्रमबद्धता"
+      "subCat": "पेजिनेशन और क्रमबद्धता"
     },
     {
-      "name": "सभी टिप्पणियाँ एक साथ दिखाना - पृष्ठांकन अक्षम करें",
+      "name": "सभी टिप्पणियाँ एक साथ दिखाना - पेजिनेशन अक्षम करें",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "पृष्ठांकन और क्रमबद्धता"
+      "subCat": "पेजिनेशन और क्रमबद्धता"
     },
     {
       "name": "उत्तर बॉक्स को टिप्पणियों के बाद ले जाना",
@@ -278,7 +278,7 @@
       "subCat": "उत्तर बॉक्स"
     },
     {
-      "name": "प्रति उपयोगकर्ता टिप्पणी सीमा",
+      "name": "प्रति उपयोगकर्ता टिप्पणी संख्या सीमित करें",
       "file": "limit-comment-volume-per-user.md",
       "subCat": "उत्तर बॉक्स"
     },
@@ -290,6 +290,11 @@
     {
       "name": "अधिकतम उत्तर गहराई",
       "file": "max-reply-depth.md",
+      "subCat": "उत्तर बॉक्स"
+    },
+    {
+      "name": "किसी टिप्पणी पर जाना और उसका उत्तर बॉक्स खोलना",
+      "file": "jump-to-id.md",
       "subCat": "उत्तर बॉक्स"
     },
     {
@@ -343,7 +348,7 @@
       "subCat": "गुमनाम टिप्पणी"
     },
     {
-      "name": "गुमनाम टिप्पणियों को समाप्त होने से रोकना",
+      "name": "गुमनाम टिप्पणियों का समाप्त होना रोकना",
       "file": "allow-anon-retain-comments.md",
       "subCat": "गुमनाम टिप्पणी"
     },
@@ -378,7 +383,7 @@
       "subCat": "विविध"
     },
     {
-      "name": "उपयोगकर्ता की लोकेल मैन्युअल रूप से परिभाषित करना",
+      "name": "उपयोगकर्ता का लोकेल मैन्युअल रूप से परिभाषित करना",
       "file": "locale.md",
       "subCat": "विविध"
     },
@@ -423,7 +428,7 @@
       "subCat": "विविध"
     },
     {
-      "name": "मेंशन समूह आईडी",
+      "name": "समूह आईडी का उल्लेख",
       "file": "mention-group-ids.md",
       "subCat": "विविध"
     },
@@ -440,12 +445,12 @@
     {
       "name": "टॉप बार में बैज दिखाएँ",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     },
     {
       "name": "ऑनलाइन उपयोगकर्ताओं की सूची दिखाएँ",
       "file": "users-list.md",
-      "subCat": "रूप-रंग"
+      "subCat": "रूप और भाव"
     }
   ]
 }

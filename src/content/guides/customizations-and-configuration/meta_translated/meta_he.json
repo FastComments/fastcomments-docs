@@ -1,21 +1,21 @@
 {
-  "name": "התאמות וקונפיגורציה",
+  "name": "התאמות אישיות והגדרות",
   "icon": "feature.png",
   "itemsOrdered": [
     {
       "name": "זיהוי החשבון שלך",
       "file": "tenant-id.md",
-      "subCat": "הבסיס"
+      "subCat": "היסודות"
     },
     {
-      "name": "איך תגובות מקושרות לדפים ולמאמרים",
+      "name": "כיצד תגובות מקושרות לדפים ולמאמרים",
       "file": "url-id.md",
-      "subCat": "הבסיס"
+      "subCat": "היסודות"
     },
     {
       "name": "הצגת אותן תגובות בדפים שונים",
       "file": "url-id-same-comments-different-pages.md",
-      "subCat": "הבסיס"
+      "subCat": "היסודות"
     },
     {
       "name": "עיצוב מותאם אישית",
@@ -23,7 +23,7 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "גופנים מותאמים",
+      "name": "גופנים מותאמים אישית",
       "file": "custom-fonts.md",
       "subCat": "מראה ותחושה"
     },
@@ -38,27 +38,27 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "החלפת מצב כהה",
+      "name": "הפעלה וכיבוי של מצב כהה",
       "file": "has-dark-background-toggle.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "החלפת טקסט",
+      "name": "דריסת טקסטים",
       "file": "translations.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "שינוי האווטר ברירת המחדל",
+      "name": "שינוי תמונת הפרופיל המוגדרת כברירת מחדל",
       "file": "default-avatar-src.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "השבתת אווטרים",
+      "name": "השבתת תמונות פרופיל",
       "file": "hide-avatars.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "השבתת כל הסגנונות ברירת המחדל",
+      "name": "השבתת כל סגנונות ברירת המחדל",
       "file": "no-styles.md",
       "subCat": "מראה ותחושה"
     },
@@ -68,7 +68,7 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "צמצום תגובות כברירת מחדל",
+      "name": "קיפול תשובות כברירת מחדל",
       "file": "collapse-replies.md",
       "subCat": "מראה ותחושה"
     },
@@ -88,22 +88,22 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "קביעת איזו דף להציג",
+      "name": "קביעת הדף שיוצג",
       "file": "starting-page.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "החלפת שרשורי תגובות ללא רענון הדף",
+      "name": "החלפת שרשורי תגובות ללא טעינה מחדש של הדף",
       "file": "switching-comment-threads.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "תאריכים מוחלטים (השבתת חותמות זמן ידידותיות למשתמש)",
+      "name": "תאריכים מדויקים (השבתת חותמות זמן ידידותיות)",
       "file": "absolute-dates.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "הצגת תאריכים מוחלטים ויחסיים יחד",
+      "name": "הצגת תאריכים מדויקים ויחסיים יחד",
       "file": "absolute-and-relative-dates.md",
       "subCat": "מראה ותחושה"
     },
@@ -118,22 +118,22 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "החלפת מצבי תגובות עם כפתור",
+      "name": "הפעלה וכיבוי של תגובות באמצעות כפתור",
       "file": "use-show-comments-toggle.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "התאמת טקסט ספירת תגובות",
+      "name": "התאמת טקסט מספר התגובות",
       "file": "comment-count-format.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "השבתת הפנייה של תמונות",
+      "name": "השבתת הפניית תמונות",
       "file": "disable-image-redirect.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "השבתת יצירת האשטאגים אוטומטית",
+      "name": "השבתת יצירת האשטגים אוטומטית",
       "file": "disable-automatic-hashtag-creation.md",
       "subCat": "מראה ותחושה"
     },
@@ -153,22 +153,22 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "השבתת הודעות ישירות בפרופיל",
+      "name": "השבתת הודעות פרטיות בפרופיל",
       "file": "disable-profile-direct-messages.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "השבתת הודעת הצלחה",
+      "name": "השבתת הודעת ההצלחה",
       "file": "disable-success-message.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "שינוי דירוג תוכן של GIFים",
+      "name": "שינוי דירוג התוכן של GIFs",
       "file": "gif-rating.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "בקרת תוכן של תמונות",
+      "name": "פיקוח על תוכן תמונות",
       "file": "image-content-moderation.md",
       "subCat": "מראה ותחושה"
     },
@@ -193,7 +193,7 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "גדלי דפים",
+      "name": "גדלי עמודים",
       "file": "page-size.md",
       "subCat": "מראה ותחושה"
     },
@@ -213,7 +213,7 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "אפשר הטמעת מדיה",
+      "name": "אפשרות הטמעת מדיה",
       "file": "allow-media-embeds.md",
       "subCat": "מראה ותחושה"
     },
@@ -223,17 +223,17 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "הפעלת ספולרים",
+      "name": "הפעלת ספוילרים",
       "file": "enable-spoilers.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "הפעלת ספירת צפיות בתגובות",
+      "name": "הפעלת מוני צפיות בתגובות",
       "file": "enable-comment-view-counts.md",
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "הצגת תגובות חיות מיידית",
+      "name": "הצגת תגובות חיות מיד",
       "file": "show-live-right-away.md",
       "subCat": "תגובות חיות"
     },
@@ -250,75 +250,80 @@
     {
       "name": "הפעלת גלילה אינסופית",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "דפדוף ומיון"
+      "subCat": "עימוד ומיון"
     },
     {
-      "name": "שינוי כיוון המיון ברירת המחדל",
+      "name": "שינוי כיוון המיון המוגדר כברירת מחדל",
       "file": "default-sort-direction.md",
-      "subCat": "דפדוף ומיון"
+      "subCat": "עימוד ומיון"
     },
     {
-      "name": "הצגת כל התגובות בבת אחת - השבתת דפדוף",
+      "name": "הצגת כל התגובות בבת אחת - השבתת עימוד",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "דפדוף ומיון"
+      "subCat": "עימוד ומיון"
     },
     {
-      "name": "הזזת תיבת תגובה אחרי התגובות",
+      "name": "העברת תיבת התשובה לאחר התגובות",
       "file": "input-after-comments.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
       "name": "הגבלת אורך התגובה",
       "file": "max-comment-character-length.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
       "name": "השבתת תגובות מרובות שורות",
       "file": "use-single-line-comment-input.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
-      "name": "הגבלת כמות תגובות למשתמש",
+      "name": "הגבלת נפח תגובות למשתמש",
       "file": "limit-comment-volume-per-user.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
-      "name": "מניעת תגובות ברמה העליונה חדשות",
+      "name": "מניעת תגובות חדשות ברמה העליונה",
       "file": "no-new-root-comments.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
-      "name": "עומק תגובה מקסימלי",
+      "name": "עומק תשובות מרבי",
       "file": "max-reply-depth.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
-      "name": "דרישה לאישור תנאי השימוש",
+      "name": "מעבר לתגובה ופתיחת תיבת התשובה שלה",
+      "file": "jump-to-id.md",
+      "subCat": "תיבת התשובה"
+    },
+    {
+      "name": "דרישת אישור תנאי שימוש",
       "file": "terms-of-service.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
-      "name": "הזהרה לפני יציאה עם תגובה שלא נשלחה",
+      "name": "אזהרה לפני עזיבה עם תגובה שלא נשלחה",
       "file": "warn-on-unsaved-comment.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
       "name": "הפעלת סקרים",
       "file": "enable-polls.md",
-      "subCat": "תיבת תגובה"
+      "subCat": "תיבת התשובה"
     },
     {
-      "name": "סקירה של כניסה יחידה (SSO)",
+      "name": "סקירת כניסה יחידה (SSO)",
       "file": "sso.md",
       "subCat": "SSO"
     },
     {
-      "name": "אינטגרציות מותאמות - SSO מאובטח",
+      "name": "אינטגרציות מותאמות - כניסה יחידה מאובטחת (SSO)",
       "file": "sso-secure.md",
       "subCat": "SSO"
     },
     {
-      "name": "אינטגרציות מותאמות - SSO פשוט",
+      "name": "אינטגרציות מותאמות - כניסה יחידה פשוטה (SSO)",
       "file": "sso-simple.md",
       "subCat": "SSO"
     },
@@ -333,12 +338,12 @@
       "subCat": "SSO"
     },
     {
-      "name": "הגנה על שרשורי תגובות עם כניסה יחידה",
+      "name": "הגנה על שרשורי תגובות באמצעות כניסה יחידה",
       "file": "sso-require-to-view-comments.md",
       "subCat": "SSO"
     },
     {
-      "name": "אפשר תגובות אנונימיות",
+      "name": "אפשרות תגובות אנונימיות",
       "file": "allow-anon.md",
       "subCat": "תגובות אנונימיות"
     },
@@ -348,22 +353,22 @@
       "subCat": "תגובות אנונימיות"
     },
     {
-      "name": "השבתת קלטי אימייל",
+      "name": "השבתת שדות אימייל",
       "file": "disable-email-inputs.md",
       "subCat": "תגובות אנונימיות"
     },
     {
-      "name": "השבתת תווית לא מאומתת",
+      "name": "השבתת תווית לא מאומת",
       "file": "disable-unverified-label.md",
       "subCat": "תגובות אנונימיות"
     },
     {
-      "name": "אפשר הצבעה אנונימית",
+      "name": "אפשרות הצבעה אנונימית",
       "file": "allow-anon-votes.md",
       "subCat": "תגובות אנונימיות"
     },
     {
-      "name": "הגדרת שם משתמש ברירת מחדל",
+      "name": "הגדרת שם משתמש כברירת מחדל",
       "file": "default-username.md",
       "subCat": "תגובות אנונימיות"
     },
@@ -373,12 +378,12 @@
       "subCat": "תגובות אנונימיות"
     },
     {
-      "name": "קריאות חוזרות",
+      "name": "פונקציות Callback",
       "file": "callbacks.md",
       "subCat": "שונות"
     },
     {
-      "name": "הגדרת אזור משתמש ידנית",
+      "name": "הגדרה ידנית של השפה של המשתמש",
       "file": "locale.md",
       "subCat": "שונות"
     },
@@ -398,37 +403,37 @@
       "subCat": "שונות"
     },
     {
-      "name": "מניעת תגובות חדשות והשבתת הצבעות",
+      "name": "מניעת תשובות חדשות והשבתת הצבעות",
       "file": "readonly.md",
       "subCat": "שונות"
     },
     {
-      "name": "הגבלת תחומי קישורים",
+      "name": "הגבלת דומייני קישורים",
       "file": "restricting-link-domains.md",
       "subCat": "שונות"
     },
     {
-      "name": "ספירת תגובות וספירת כל התשובות המקוננות",
+      "name": "מספר התגובות וספירת כל התשובות המקוננות",
       "file": "count-all.md",
       "subCat": "שונות"
     },
     {
-      "name": "הפעלת קישורים למגיבים",
+      "name": "הפעלת קישורי מגיבים",
       "file": "enable-commenter-links.md",
       "subCat": "שונות"
     },
     {
-      "name": "קבוצות מודרציה",
+      "name": "קבוצות פיקוח",
       "file": "moderation-group-ids.md",
       "subCat": "שונות"
     },
     {
-      "name": "אזכור מזהי קבוצות",
+      "name": "מזהי קבוצות לאזכורים",
       "file": "mention-group-ids.md",
       "subCat": "שונות"
     },
     {
-      "name": "עקיפת קובצי עוגייה של צד שלישי",
+      "name": "עקיפת עוגיות צד שלישי",
       "file": "enable-third-party-cookie-bypass.md",
       "subCat": "שונות"
     },
@@ -443,7 +448,7 @@
       "subCat": "מראה ותחושה"
     },
     {
-      "name": "הצגת רשימת משתמשים מקוונים",
+      "name": "הצגת רשימת משתמשים מחוברים",
       "file": "users-list.md",
       "subCat": "מראה ותחושה"
     }

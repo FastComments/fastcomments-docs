@@ -3,392 +3,397 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Identificering af din konto",
+      "name": "Identificering af Din Konto",
       "file": "tenant-id.md",
       "subCat": "Grundlæggende"
     },
     {
-      "name": "Hvordan kommentarer er knyttet til sider og artikler",
+      "name": "Hvordan Kommentarer Er Knyttet til Sider og Artikler",
       "file": "url-id.md",
       "subCat": "Grundlæggende"
     },
     {
-      "name": "Visning af de samme kommentarer på forskellige sider",
+      "name": "Visning af Samme Kommentarer på Forskellige Sider",
       "file": "url-id-same-comments-different-pages.md",
       "subCat": "Grundlæggende"
     },
     {
-      "name": "Tilpasset styling",
+      "name": "Brugerdefineret Styling",
       "file": "custom-css.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Tilpassede skrifttyper",
+      "name": "Brugerdefinerede Skrifttyper",
       "file": "custom-fonts.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Fjernelse af branding",
+      "name": "Fjernelse af Branding",
       "file": "remove-branding.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Understøttelse af mørke baggrunde (Mørk tilstand)",
+      "name": "Understøttelse af Mørke Baggrunde (Mørk Tilstand)",
       "file": "has-dark-background.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Skift mellem mørk tilstand",
+      "name": "Skift af Mørk Tilstand",
       "file": "has-dark-background-toggle.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Overskrive tekst",
+      "name": "Overskrivning af Tekst",
       "file": "translations.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Ændring af standardavatar",
+      "name": "Ændring af Standardavatar",
       "file": "default-avatar-src.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktivering af avatarer",
+      "name": "Deaktivering af Avatarer",
       "file": "hide-avatars.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktivering af alle standardstile",
+      "name": "Deaktivering af Alle Standardstile",
       "file": "no-styles.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Linkning fra kommentarer til sider",
+      "name": "Linking fra Kommentarer til Sider",
       "file": "url.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Sammenfold svar som standard",
+      "name": "Sammenfoldning af Svar Som Standard",
       "file": "collapse-replies.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Aktiver WYSIWYG",
+      "name": "Aktivering af WYSIWYG",
       "file": "enable-wysiwyg.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktivering af værktøjslinjen",
+      "name": "Deaktivering af Værktøjslinjen",
       "file": "disable-toolbar.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktivering af blokering",
+      "name": "Deaktivering af Blokering",
       "file": "disable-blocking.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Bestemmelse af hvilken side der skal vises",
+      "name": "Bestemmelse af Hvilken Side der Skal Vises",
       "file": "starting-page.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Skift kommentarfærd uden at genindlæse siden",
+      "name": "Skift af Kommentartråde Uden Genindlæsning af Siden",
       "file": "switching-comment-threads.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Absolutte datoer (Deaktiver menneskevenlige tidsstempler)",
+      "name": "Absolutte Datoer (Deaktivering af Brugervenlige Tidsstempler)",
       "file": "absolute-dates.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Vis både absolutte og relative datoer",
+      "name": "Visning af Både Absolutte & Relative Datoer",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Tilføjelse af overskriftstekst",
+      "name": "Tilføjelse af Overskriftstekst",
       "file": "header-html.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Vis links som tekst",
+      "name": "Visning af Links som Tekst",
       "file": "render-links-as-text.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Skift kommentarer med en knap",
+      "name": "Skift af Kommentarer med en Knap",
       "file": "use-show-comments-toggle.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Tilpasning af kommentarantal-tekst",
+      "name": "Tilpasning af Teksten for Antal Kommentarer",
       "file": "comment-count-format.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver billedomdirigering",
+      "name": "Deaktivering af Billedomdirigering",
       "file": "disable-image-redirect.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver automatisk oprettelse af hashtags",
+      "name": "Deaktivering af Automatisk Hashtag-oprettelse",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver notifikationsklokke",
+      "name": "Deaktivering af Notifikationsklokke",
       "file": "disable-notification-bell.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver profiler",
+      "name": "Deaktivering af Profiler",
       "file": "disable-profiles.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver profilkommentarer",
+      "name": "Deaktivering af Profilkommentarer",
       "file": "disable-profile-comments.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver direkte beskeder i profiler",
+      "name": "Deaktivering af Profildirekte Beskeder",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver succesmeddelelse",
+      "name": "Deaktivering af Succesbesked",
       "file": "disable-success-message.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Ændring af indholdsvurdering for GIF'er",
+      "name": "Ændring af Indholdsvurdering for Gifs",
       "file": "gif-rating.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Billedindhold moderation",
+      "name": "Moderering af Billedindhold",
       "file": "image-content-moderation.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Ændring af afstemningsstil",
+      "name": "Ændring af Afstemningsstilen",
       "file": "vote-style.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver sletning",
+      "name": "Deaktivering af Sletning",
       "file": "disable-deleting.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktiver redigering",
+      "name": "Deaktivering af Redigering",
       "file": "disable-editing.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Fremhævning af nye kommentarer",
+      "name": "Fremhævning af Nye Kommentarer",
       "file": "highlighting-new-comments.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
       "name": "Sidestørrelser",
       "file": "page-size.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "E-mail-skabeloner",
+      "name": "E-mailskabeloner",
       "file": "email-templates.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Brugernavnsformater",
+      "name": "Brugernavnformater",
       "file": "user-name-formats.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Deaktivering af billeduploads",
+      "name": "Deaktivering af Billeduploads",
       "file": "no-image-uploads.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Tillad medieindlejringer",
+      "name": "Tillad Medieindlejring",
       "file": "allow-media-embeds.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Aktiver søgeboks",
+      "name": "Aktivering af Søgefelt",
       "file": "enable-search.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Aktiver spoilers",
+      "name": "Aktivering af Spoilere",
       "file": "enable-spoilers.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Aktiver visningstællere for kommentarer",
+      "name": "Aktivering af Visningsantal for Kommentarer",
       "file": "enable-comment-view-counts.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Vis live-kommentarer med det samme",
+      "name": "Visning af Live-kommentarer Med Det Samme",
       "file": "show-live-right-away.md",
       "subCat": "Live-kommentarer"
     },
     {
-      "name": "Deaktivering af live-kommentarer",
+      "name": "Deaktivering af Live-kommentarer",
       "file": "disable-live-commenting.md",
       "subCat": "Live-kommentarer"
     },
     {
-      "name": "Nye live-kommentarer nederst",
+      "name": "Nye Live-kommentarer til Bunden",
       "file": "new-comments-to-bottom.md",
       "subCat": "Live-kommentarer"
     },
     {
-      "name": "Aktiver uendelig rulning",
+      "name": "Aktivering af Uendelig Scrolling",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "Paginering & sortering"
+      "subCat": "Paginering & Sortering"
     },
     {
-      "name": "Ændring af standard sorteringsretning",
+      "name": "Ændring af Standardsorteringsretning",
       "file": "default-sort-direction.md",
-      "subCat": "Paginering & sortering"
+      "subCat": "Paginering & Sortering"
     },
     {
-      "name": "Vis alle kommentarer på én gang - Deaktiver paginering",
+      "name": "Visning af Alle Kommentarer på Én Gang - Deaktivering af Paginering",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "Paginering & sortering"
+      "subCat": "Paginering & Sortering"
     },
     {
-      "name": "Flyt svarboksen til efter kommentarerne",
+      "name": "Flytning af Svarboksen til Efter Kommentarerne",
       "file": "input-after-comments.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Begrænsning af kommentarens længde",
+      "name": "Begrænsning af Kommentarlængden",
       "file": "max-comment-character-length.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Deaktiver multiline-kommentarer",
+      "name": "Deaktivering af Kommentering på Flere Linjer",
       "file": "use-single-line-comment-input.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Begræns kommentarvolumen pr. bruger",
+      "name": "Begrænsning af Kommentarmængde pr. Bruger",
       "file": "limit-comment-volume-per-user.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Forhindre nye topniveau-kommentarer",
+      "name": "Forhindring af Nye Kommentarer på Topniveau",
       "file": "no-new-root-comments.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Maksimal svar-dybde",
+      "name": "Maksimal Svardybde",
       "file": "max-reply-depth.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Kræv accept af servicevilkår",
+      "name": "Spring til en Kommentar og Åbn dens Svarboks",
+      "file": "jump-to-id.md",
+      "subCat": "Svarboksen"
+    },
+    {
+      "name": "Kræv Accept af Servicevilkår",
       "file": "terms-of-service.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Advar før du forlader med en usendt kommentar",
+      "name": "Advarsel Inden Afgang med en Usendt Kommentar",
       "file": "warn-on-unsaved-comment.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Aktiver afstemninger",
+      "name": "Aktivering af Afstemninger",
       "file": "enable-polls.md",
       "subCat": "Svarboksen"
     },
     {
-      "name": "Oversigt over Single Sign On (SSO)",
+      "name": "Single Sign On (SSO) Oversigt",
       "file": "sso.md",
       "subCat": "SSO"
     },
     {
-      "name": "Tilpassede integrationer - Sikker Single Sign On (SSO)",
+      "name": "Brugerdefinerede Integrationer - Sikker Single Sign On (SSO)",
       "file": "sso-secure.md",
       "subCat": "SSO"
     },
     {
-      "name": "Tilpassede integrationer - Simpel Single Sign On (SSO)",
+      "name": "Brugerdefinerede Integrationer - Simpel Single Sign On (SSO)",
       "file": "sso-simple.md",
       "subCat": "SSO"
     },
     {
-      "name": "Tilpassede integrationer - Migrering fra Disqus SSO",
+      "name": "Brugerdefinerede Integrationer - Migration fra Disqus SSO",
       "file": "sso-disqus.md",
       "subCat": "SSO"
     },
     {
-      "name": "Tilpassede integrationer - Migrering fra Commento SSO",
+      "name": "Brugerdefinerede Integrationer - Migration fra Commento SSO",
       "file": "sso-commento.md",
       "subCat": "SSO"
     },
     {
-      "name": "Beskytte kommentartråde med Single Sign On",
+      "name": "Beskyttelse af Kommentartråde med Single-Sign-On",
       "file": "sso-require-to-view-comments.md",
       "subCat": "SSO"
     },
     {
-      "name": "Tillad anonym kommentering",
+      "name": "Tillad Anonym Kommentering",
       "file": "allow-anon.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Forhindre at anonyme kommentarer udløber",
+      "name": "Forhindring af Udløb for Anonyme Kommentarer",
       "file": "allow-anon-retain-comments.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Deaktiver e-mail-indtastning",
+      "name": "Deaktivering af E-mailfelter",
       "file": "disable-email-inputs.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Deaktiver mærket 'Uverificeret'",
+      "name": "Deaktivering af Verificeringsmærket",
       "file": "disable-unverified-label.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Tillad anonym afstemning",
+      "name": "Tillad Anonym Afstemning",
       "file": "allow-anon-votes.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Indstilling af standardbrugernavn",
+      "name": "Indstilling af et Standardbrugernavn",
       "file": "default-username.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Generer brugernavne automatisk",
+      "name": "Generering af Brugernavne Automatisk",
       "file": "auto-generate-username.md",
-      "subCat": "Anonym kommentering"
+      "subCat": "Anonym Kommentering"
     },
     {
-      "name": "Tilbagekald",
+      "name": "Callbacks",
       "file": "callbacks.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Manuel definition af brugerens lokalitet",
+      "name": "Manuel Definition af Brugerens Sprog",
       "file": "locale.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Begrænsning af tilladte sprog",
+      "name": "Begrænsning af Tilladte Sprog",
       "file": "allowed-languages.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Kommentaroversættelse",
+      "name": "Oversættelse af Kommentarer",
       "file": "comment-translation.md",
       "subCat": "Diverse"
     },
@@ -398,22 +403,22 @@
       "subCat": "Diverse"
     },
     {
-      "name": "Forhindre nye svar & deaktiver afstemninger",
+      "name": "Forhindring af Nye Svar & Deaktivering af Stemmer",
       "file": "readonly.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Begrænsning af linkdomæner",
+      "name": "Begrænsning af Linkdomæner",
       "file": "restricting-link-domains.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Kommentarantal & tælling af alle indlejrede svar",
+      "name": "Kommentarantallet & Tælling af Alle Indlejrede Svar",
       "file": "count-all.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Aktiver kommentator-links",
+      "name": "Aktivering af Kommentatorlinks",
       "file": "enable-commenter-links.md",
       "subCat": "Diverse"
     },
@@ -423,29 +428,29 @@
       "subCat": "Diverse"
     },
     {
-      "name": "Nævn gruppe-id'er",
+      "name": "Gruppe-id'er for Omtaler",
       "file": "mention-group-ids.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Tredjeparts cookie-omgåelse",
+      "name": "Tredjeparts-cookie-bypass",
       "file": "enable-third-party-cookie-bypass.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Sletning af kommentarer med svar",
+      "name": "Sletning af Kommentarer med Svar",
       "file": "deleting-comments-with-replies.md",
       "subCat": "Diverse"
     },
     {
-      "name": "Vis badges i topbjælken",
+      "name": "Vis Mærker i Topbjælken",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     },
     {
-      "name": "Vis online-brugerliste",
+      "name": "Vis Liste over Online Brugere",
       "file": "users-list.md",
-      "subCat": "Udseende og fornemmelse"
+      "subCat": "Udseende og Følelse"
     }
   ]
 }

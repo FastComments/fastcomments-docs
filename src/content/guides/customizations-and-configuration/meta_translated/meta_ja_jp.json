@@ -8,229 +8,229 @@
       "subCat": "基本"
     },
     {
-      "name": "コメントがページや記事に結び付けられる方法",
+      "name": "コメントとページ・記事の紐付けの仕組み",
       "file": "url-id.md",
       "subCat": "基本"
     },
     {
-      "name": "異なるページで同じコメントを表示する",
+      "name": "異なるページに同じコメントを表示する",
       "file": "url-id-same-comments-different-pages.md",
       "subCat": "基本"
     },
     {
       "name": "カスタムスタイリング",
       "file": "custom-css.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "カスタムフォント",
       "file": "custom-fonts.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "ブランドの削除",
+      "name": "ブランド表示の削除",
       "file": "remove-branding.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "ダーク背景（ダークモード）への対応",
+      "name": "暗い背景への対応（ダークモード）",
       "file": "has-dark-background.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "ダークモードの切り替え",
       "file": "has-dark-background-toggle.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "テキストの上書き",
       "file": "translations.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "デフォルトアバターの変更",
       "file": "default-avatar-src.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "アバターの無効化",
       "file": "hide-avatars.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "すべてのデフォルトスタイルの無効化",
       "file": "no-styles.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "コメントからページへのリンク",
       "file": "url.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "デフォルトで返信を折りたたむ",
+      "name": "返信をデフォルトで折りたたむ",
       "file": "collapse-replies.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "WYSIWYG を有効化",
+      "name": "WYSIWYGの有効化",
       "file": "enable-wysiwyg.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "ツールバーの無効化",
       "file": "disable-toolbar.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "ブロック機能の無効化",
       "file": "disable-blocking.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "表示するページの決定",
+      "name": "表示するページの判定",
       "file": "starting-page.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "ページをリロードせずにコメントスレッドを切り替える",
+      "name": "ページを再読み込みせずにコメントスレッドを切り替える",
       "file": "switching-comment-threads.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "絶対日時（人間に優しいタイムスタンプの無効化）",
+      "name": "絶対日時の表示（人間に優しいタイムスタンプの無効化）",
       "file": "absolute-dates.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "絶対日時と相対日時の両方を表示",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "ヘッダーテキストの追加",
       "file": "header-html.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "リンクをテキストとして表示",
       "file": "render-links-as-text.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "ボタンでコメントの切り替え",
+      "name": "ボタンでコメントの表示を切り替える",
       "file": "use-show-comments-toggle.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "コメント数テキストのカスタマイズ",
       "file": "comment-count-format.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "画像リダイレクトの無効化",
       "file": "disable-image-redirect.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "自動ハッシュタグ作成の無効化",
+      "name": "ハッシュタグ自動作成の無効化",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "通知ベルの無効化",
       "file": "disable-notification-bell.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "プロフィールの無効化",
       "file": "disable-profiles.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "プロフィールコメントの無効化",
       "file": "disable-profile-comments.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "プロフィールのダイレクトメッセージの無効化",
+      "name": "プロフィールダイレクトメッセージの無効化",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "成功メッセージの無効化",
       "file": "disable-success-message.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "GIF のコンテンツレーティングを変更",
+      "name": "GIFのコンテンツレーティングの変更",
       "file": "gif-rating.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "画像コンテンツのモデレーション",
       "file": "image-content-moderation.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "投票スタイルの変更",
       "file": "vote-style.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "削除の無効化",
+      "name": "削除機能の無効化",
       "file": "disable-deleting.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "編集の無効化",
+      "name": "編集機能の無効化",
       "file": "disable-editing.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "新しいコメントのハイライト",
+      "name": "新着コメントのハイライト",
       "file": "highlighting-new-comments.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "ページサイズ",
       "file": "page-size.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "メールテンプレート",
       "file": "email-templates.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "ユーザー名の形式",
+      "name": "ユーザー名の表示形式",
       "file": "user-name-formats.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "画像アップロードの無効化",
       "file": "no-image-uploads.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "メディア埋め込みの許可",
       "file": "allow-media-embeds.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "検索ボックスの有効化",
       "file": "enable-search.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "スポイラーの有効化",
+      "name": "ネタバレ機能の有効化",
       "file": "enable-spoilers.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "コメント閲覧数の有効化",
       "file": "enable-comment-view-counts.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
       "name": "ライブコメントをすぐに表示",
@@ -250,17 +250,17 @@
     {
       "name": "無限スクロールの有効化",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "ページネーションとソート"
+      "subCat": "ページネーションと並び替え"
     },
     {
-      "name": "デフォルトのソート方向の変更",
+      "name": "デフォルトの並び順の変更",
       "file": "default-sort-direction.md",
-      "subCat": "ページネーションとソート"
+      "subCat": "ページネーションと並び替え"
     },
     {
       "name": "すべてのコメントを一度に表示 - ページネーションの無効化",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "ページネーションとソート"
+      "subCat": "ページネーションと並び替え"
     },
     {
       "name": "返信ボックスをコメントの後に移動",
@@ -268,7 +268,7 @@
       "subCat": "返信ボックス"
     },
     {
-      "name": "コメント長さの制限",
+      "name": "コメント文字数の制限",
       "file": "max-comment-character-length.md",
       "subCat": "返信ボックス"
     },
@@ -278,18 +278,23 @@
       "subCat": "返信ボックス"
     },
     {
-      "name": "ユーザーごとのコメント量の制限",
+      "name": "ユーザーごとのコメント数制限",
       "file": "limit-comment-volume-per-user.md",
       "subCat": "返信ボックス"
     },
     {
-      "name": "新しいトップレベルコメントの防止",
+      "name": "新しいトップレベルコメントの禁止",
       "file": "no-new-root-comments.md",
       "subCat": "返信ボックス"
     },
     {
-      "name": "最大返信深さ",
+      "name": "最大返信の深さ",
       "file": "max-reply-depth.md",
+      "subCat": "返信ボックス"
+    },
+    {
+      "name": "コメントへのジャンプと返信ボックスを開く",
+      "file": "jump-to-id.md",
       "subCat": "返信ボックス"
     },
     {
@@ -298,44 +303,44 @@
       "subCat": "返信ボックス"
     },
     {
-      "name": "未送信コメントがある状態で離脱しようとしたら警告",
+      "name": "未送信コメントがある状態で離脱する前に警告する",
       "file": "warn-on-unsaved-comment.md",
       "subCat": "返信ボックス"
     },
     {
-      "name": "投票機能の有効化",
+      "name": "アンケート（投票）の有効化",
       "file": "enable-polls.md",
       "subCat": "返信ボックス"
     },
     {
-      "name": "シングルサインオン (SSO) の概要",
+      "name": "シングルサインオン（SSO）の概要",
       "file": "sso.md",
-      "subCat": "シングルサインオン (SSO)"
+      "subCat": "SSO"
     },
     {
-      "name": "カスタム統合 - 安全なシングルサインオン (SSO)",
+      "name": "カスタム統合 - セキュアなシングルサインオン（SSO）",
       "file": "sso-secure.md",
-      "subCat": "シングルサインオン (SSO)"
+      "subCat": "SSO"
     },
     {
-      "name": "カスタム統合 - シンプルなシングルサインオン (SSO)",
+      "name": "カスタム統合 - シンプルなシングルサインオン（SSO）",
       "file": "sso-simple.md",
-      "subCat": "シングルサインオン (SSO)"
+      "subCat": "SSO"
     },
     {
-      "name": "カスタム統合 - Disqus SSO からの移行",
+      "name": "カスタム統合 - Disqus SSOからの移行",
       "file": "sso-disqus.md",
-      "subCat": "シングルサインオン (SSO)"
+      "subCat": "SSO"
     },
     {
-      "name": "カスタム統合 - Commento SSO からの移行",
+      "name": "カスタム統合 - Commento SSOからの移行",
       "file": "sso-commento.md",
-      "subCat": "シングルサインオン (SSO)"
+      "subCat": "SSO"
     },
     {
-      "name": "シングルサインオンでコメントスレッドを保護",
+      "name": "シングルサインオンによるコメントスレッドの保護",
       "file": "sso-require-to-view-comments.md",
-      "subCat": "シングルサインオン (SSO)"
+      "subCat": "SSO"
     },
     {
       "name": "匿名コメントの許可",
@@ -343,12 +348,12 @@
       "subCat": "匿名コメント"
     },
     {
-      "name": "匿名コメントの期限切れ防止",
+      "name": "匿名コメントの失効を防ぐ",
       "file": "allow-anon-retain-comments.md",
       "subCat": "匿名コメント"
     },
     {
-      "name": "メール入力の無効化",
+      "name": "メール入力欄の無効化",
       "file": "disable-email-inputs.md",
       "subCat": "匿名コメント"
     },
@@ -368,7 +373,7 @@
       "subCat": "匿名コメント"
     },
     {
-      "name": "ユーザー名を自動生成",
+      "name": "ユーザー名の自動生成",
       "file": "auto-generate-username.md",
       "subCat": "匿名コメント"
     },
@@ -378,17 +383,17 @@
       "subCat": "その他"
     },
     {
-      "name": "ユーザーのロケールを手動で定義",
+      "name": "ユーザーのロケールの手動設定",
       "file": "locale.md",
       "subCat": "その他"
     },
     {
-      "name": "許可される言語の制限",
+      "name": "許可する言語の制限",
       "file": "allowed-languages.md",
       "subCat": "その他"
     },
     {
-      "name": "コメント翻訳",
+      "name": "コメントの翻訳",
       "file": "comment-translation.md",
       "subCat": "その他"
     },
@@ -398,7 +403,7 @@
       "subCat": "その他"
     },
     {
-      "name": "新しい返信の防止と投票の無効化",
+      "name": "新規返信の禁止と投票の無効化",
       "file": "readonly.md",
       "subCat": "その他"
     },
@@ -408,7 +413,7 @@
       "subCat": "その他"
     },
     {
-      "name": "コメント数とすべてのネストされた返信のカウント",
+      "name": "コメント数とネストされた返信の全件カウント",
       "file": "count-all.md",
       "subCat": "その他"
     },
@@ -423,12 +428,12 @@
       "subCat": "その他"
     },
     {
-      "name": "メンショングループID",
+      "name": "グループIDのメンション",
       "file": "mention-group-ids.md",
       "subCat": "その他"
     },
     {
-      "name": "サードパーティクッキー回避",
+      "name": "サードパーティCookieのバイパス",
       "file": "enable-third-party-cookie-bypass.md",
       "subCat": "その他"
     },
@@ -440,12 +445,12 @@
     {
       "name": "トップバーにバッジを表示",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     },
     {
-      "name": "オンラインユーザーリストを表示",
+      "name": "オンラインユーザーリストの表示",
       "file": "users-list.md",
-      "subCat": "外観と操作感"
+      "subCat": "外観"
     }
   ]
 }

@@ -5,232 +5,232 @@
     {
       "name": "识别您的账户",
       "file": "tenant-id.md",
-      "subCat": "基础"
+      "subCat": "基础知识"
     },
     {
-      "name": "评论如何关联到页面和文章",
+      "name": "评论如何与页面和文章关联",
       "file": "url-id.md",
-      "subCat": "基础"
+      "subCat": "基础知识"
     },
     {
-      "name": "在不同页面渲染相同的评论",
+      "name": "在不同页面上显示相同的评论",
       "file": "url-id-same-comments-different-pages.md",
-      "subCat": "基础"
+      "subCat": "基础知识"
     },
     {
       "name": "自定义样式",
       "file": "custom-css.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "自定义字体",
       "file": "custom-fonts.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "移除品牌标识",
       "file": "remove-branding.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "支持深色背景（暗模式）",
+      "name": "支持深色背景（深色模式）",
       "file": "has-dark-background.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "切换暗模式",
+      "name": "切换深色模式",
       "file": "has-dark-background-toggle.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "覆盖文本",
       "file": "translations.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "更改默认头像",
       "file": "default-avatar-src.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用头像",
       "file": "hide-avatars.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用所有默认样式",
       "file": "no-styles.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "从评论链接到页面",
       "file": "url.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "默认折叠回复",
       "file": "collapse-replies.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "启用所见即所得编辑器",
       "file": "enable-wysiwyg.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用工具栏",
       "file": "disable-toolbar.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "禁用屏蔽",
+      "name": "禁用屏蔽功能",
       "file": "disable-blocking.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "确定要渲染的页面",
       "file": "starting-page.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "在不重新加载页面的情况下切换评论线程",
+      "name": "无需刷新页面即可切换评论串",
       "file": "switching-comment-threads.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "绝对日期（禁用人性化时间戳）",
       "file": "absolute-dates.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "同时显示绝对和相对日期",
+      "name": "同时显示绝对日期和相对日期",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "添加页眉文字",
+      "name": "添加标题文本",
       "file": "header-html.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "将链接渲染为文本",
+      "name": "将链接显示为纯文本",
       "file": "render-links-as-text.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "使用按钮切换评论显示",
       "file": "use-show-comments-toggle.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "自定义评论计数文字",
+      "name": "自定义评论计数文本",
       "file": "comment-count-format.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用图片重定向",
       "file": "disable-image-redirect.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "禁用自动标签创建",
+      "name": "禁用自动创建话题标签",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "禁用通知铃",
+      "name": "禁用通知铃铛",
       "file": "disable-notification-bell.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用个人资料",
       "file": "disable-profiles.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用个人资料评论",
       "file": "disable-profile-comments.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用个人资料私信",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "禁用成功信息",
+      "name": "禁用成功提示消息",
       "file": "disable-success-message.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "更改 GIF 内容评级",
+      "name": "更改GIF的内容分级",
       "file": "gif-rating.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "图片内容审核",
       "file": "image-content-moderation.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "更改投票样式",
       "file": "vote-style.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "禁用删除",
+      "name": "禁用删除功能",
       "file": "disable-deleting.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "禁用编辑",
+      "name": "禁用编辑功能",
       "file": "disable-editing.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "高亮新评论",
+      "name": "突出显示新评论",
       "file": "highlighting-new-comments.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "页面大小",
       "file": "page-size.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "电子邮件模板",
       "file": "email-templates.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "用户名格式",
       "file": "user-name-formats.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "禁用图片上传",
       "file": "no-image-uploads.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "允许媒体嵌入",
+      "name": "允许嵌入媒体",
       "file": "allow-media-embeds.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "启用搜索框",
       "file": "enable-search.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
-      "name": "启用剧透",
+      "name": "启用剧透折叠",
       "file": "enable-spoilers.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "启用评论浏览计数",
       "file": "enable-comment-view-counts.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "立即显示实时评论",
@@ -258,12 +258,12 @@
       "subCat": "分页与排序"
     },
     {
-      "name": "一次渲染所有评论 - 禁用分页",
+      "name": "一次性显示所有评论 - 禁用分页",
       "file": "starting-page-disable-pagination.md",
       "subCat": "分页与排序"
     },
     {
-      "name": "将回复框移动到评论之后",
+      "name": "将回复框移至评论之后",
       "file": "input-after-comments.md",
       "subCat": "回复框"
     },
@@ -278,12 +278,12 @@
       "subCat": "回复框"
     },
     {
-      "name": "限制每用户的评论数量",
+      "name": "限制每位用户的评论数量",
       "file": "limit-comment-volume-per-user.md",
       "subCat": "回复框"
     },
     {
-      "name": "阻止新的顶级评论",
+      "name": "禁止新的顶级评论",
       "file": "no-new-root-comments.md",
       "subCat": "回复框"
     },
@@ -293,49 +293,54 @@
       "subCat": "回复框"
     },
     {
+      "name": "跳转到某条评论并打开其回复框",
+      "file": "jump-to-id.md",
+      "subCat": "回复框"
+    },
+    {
       "name": "要求接受服务条款",
       "file": "terms-of-service.md",
       "subCat": "回复框"
     },
     {
-      "name": "在未发送评论离开前警告",
+      "name": "有未发送评论时离开前发出警告",
       "file": "warn-on-unsaved-comment.md",
       "subCat": "回复框"
     },
     {
-      "name": "启用投票",
+      "name": "启用投票功能",
       "file": "enable-polls.md",
       "subCat": "回复框"
     },
     {
       "name": "单点登录（SSO）概述",
       "file": "sso.md",
-      "subCat": "单点登录"
+      "subCat": "SSO"
     },
     {
       "name": "自定义集成 - 安全单点登录（SSO）",
       "file": "sso-secure.md",
-      "subCat": "单点登录"
+      "subCat": "SSO"
     },
     {
       "name": "自定义集成 - 简单单点登录（SSO）",
       "file": "sso-simple.md",
-      "subCat": "单点登录"
+      "subCat": "SSO"
     },
     {
-      "name": "自定义集成 - 从 Disqus SSO 迁移",
+      "name": "自定义集成 - 从Disqus SSO迁移",
       "file": "sso-disqus.md",
-      "subCat": "单点登录"
+      "subCat": "SSO"
     },
     {
-      "name": "自定义集成 - 从 Commento SSO 迁移",
+      "name": "自定义集成 - 从Commento SSO迁移",
       "file": "sso-commento.md",
-      "subCat": "单点登录"
+      "subCat": "SSO"
     },
     {
-      "name": "使用单点登录保护评论线程",
+      "name": "使用单点登录保护评论串",
       "file": "sso-require-to-view-comments.md",
-      "subCat": "单点登录"
+      "subCat": "SSO"
     },
     {
       "name": "允许匿名评论",
@@ -348,12 +353,12 @@
       "subCat": "匿名评论"
     },
     {
-      "name": "禁用电子邮件输入",
+      "name": "禁用邮箱输入框",
       "file": "disable-email-inputs.md",
       "subCat": "匿名评论"
     },
     {
-      "name": "禁用未验证标签",
+      "name": "禁用“未验证”标签",
       "file": "disable-unverified-label.md",
       "subCat": "匿名评论"
     },
@@ -373,12 +378,12 @@
       "subCat": "匿名评论"
     },
     {
-      "name": "回调",
+      "name": "回调函数",
       "file": "callbacks.md",
       "subCat": "其他"
     },
     {
-      "name": "手动定义用户地区设置",
+      "name": "手动定义用户的语言区域",
       "file": "locale.md",
       "subCat": "其他"
     },
@@ -398,7 +403,7 @@
       "subCat": "其他"
     },
     {
-      "name": "阻止新回复并禁用投票",
+      "name": "禁止新回复并禁用投票",
       "file": "readonly.md",
       "subCat": "其他"
     },
@@ -408,7 +413,7 @@
       "subCat": "其他"
     },
     {
-      "name": "评论计数及统计所有嵌套回复",
+      "name": "评论计数与统计所有嵌套回复",
       "file": "count-all.md",
       "subCat": "其他"
     },
@@ -423,12 +428,12 @@
       "subCat": "其他"
     },
     {
-      "name": "提及组 ID",
+      "name": "提及群组ID",
       "file": "mention-group-ids.md",
       "subCat": "其他"
     },
     {
-      "name": "第三方 Cookie 绕过",
+      "name": "第三方Cookie绕过",
       "file": "enable-third-party-cookie-bypass.md",
       "subCat": "其他"
     },
@@ -438,14 +443,14 @@
       "subCat": "其他"
     },
     {
-      "name": "在顶部栏显示徽章",
+      "name": "在顶栏显示徽章",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     },
     {
       "name": "显示在线用户列表",
       "file": "users-list.md",
-      "subCat": "外观与感觉"
+      "subCat": "外观与体验"
     }
   ]
 }

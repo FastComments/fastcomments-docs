@@ -18,234 +18,234 @@
       "subCat": "Podstawy"
     },
     {
-      "name": "Niestandardowy styl",
+      "name": "Niestandardowa stylizacja",
       "file": "custom-css.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Niestandardowe czcionki",
       "file": "custom-fonts.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Usuwanie brandingu",
       "file": "remove-branding.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Obsługa ciemnych tła (tryb ciemny)",
       "file": "has-dark-background.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Przełączanie trybu ciemnego",
       "file": "has-dark-background-toggle.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Zastępowanie tekstu",
+      "name": "Nadpisywanie tekstów",
       "file": "translations.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Zmiana domyślnego awatara",
       "file": "default-avatar-src.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Wyłączanie awatarów",
       "file": "hide-avatars.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Wyłączanie wszystkich domyślnych stylów",
       "file": "no-styles.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Łączenie komentarzy ze stronami",
+      "name": "Linkowanie z komentarzy do stron",
       "file": "url.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Domyślne zwijanie odpowiedzi",
+      "name": "Zwijanie odpowiedzi domyślnie",
       "file": "collapse-replies.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Włącz edytor WYSIWYG",
+      "name": "Włączanie WYSIWYG",
       "file": "enable-wysiwyg.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Wyłączanie paska narzędzi",
       "file": "disable-toolbar.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Wyłączanie blokowania",
       "file": "disable-blocking.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Określanie, którą stronę wyświetlić",
+      "name": "Określanie, która strona ma być wyświetlana",
       "file": "starting-page.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Przełączanie wątków komentarzy bez przeładowywania strony",
+      "name": "Przełączanie wątków komentarzy bez przeładowania strony",
       "file": "switching-comment-threads.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Daty absolutne (wyłącz przyjazne dla człowieka znaczniki czasu)",
+      "name": "Daty bezwzględne (wyłączenie przyjaznych znaczników czasu)",
       "file": "absolute-dates.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyświetlanie zarówno dat absolutnych, jak i względnych",
+      "name": "Wyświetlanie dat bezwzględnych i względnych",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Dodawanie tekstu nagłówka",
       "file": "header-html.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyświetlanie linków jako tekst",
+      "name": "Wyświetlanie linków jako tekstu",
       "file": "render-links-as-text.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Przełączanie komentarzy przyciskiem",
       "file": "use-show-comments-toggle.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Dostosowywanie tekstu liczby komentarzy",
       "file": "comment-count-format.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz przekierowanie obrazów",
+      "name": "Wyłączanie przekierowania obrazów",
       "file": "disable-image-redirect.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz automatyczne tworzenie hashtagów",
+      "name": "Wyłączanie automatycznego tworzenia hashtagów",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz dzwonek powiadomień",
+      "name": "Wyłączanie dzwonka powiadomień",
       "file": "disable-notification-bell.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz profile",
+      "name": "Wyłączanie profili",
       "file": "disable-profiles.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz komentarze w profilach",
+      "name": "Wyłączanie komentarzy w profilach",
       "file": "disable-profile-comments.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz bezpośrednie wiadomości w profilach",
+      "name": "Wyłączanie wiadomości prywatnych w profilach",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz komunikat sukcesu",
+      "name": "Wyłączanie komunikatu o sukcesie",
       "file": "disable-success-message.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Zmień ocenę treści GIF-ów",
+      "name": "Zmiana klasyfikacji treści GIF-ów",
       "file": "gif-rating.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Moderacja treści obrazów",
       "file": "image-content-moderation.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Zmień styl głosowania",
+      "name": "Zmiana stylu głosowania",
       "file": "vote-style.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz usuwanie",
+      "name": "Wyłączanie usuwania",
       "file": "disable-deleting.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Wyłącz edytowanie",
+      "name": "Wyłączanie edycji",
       "file": "disable-editing.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Wyróżnianie nowych komentarzy",
       "file": "highlighting-new-comments.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Rozmiary stron",
       "file": "page-size.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Szablony e-mail",
       "file": "email-templates.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Formaty nazw użytkowników",
       "file": "user-name-formats.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
       "name": "Wyłączanie przesyłania obrazów",
       "file": "no-image-uploads.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Zezwalaj na osadzanie mediów",
+      "name": "Zezwalanie na osadzanie mediów",
       "file": "allow-media-embeds.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Włącz pole wyszukiwania",
+      "name": "Włączanie pola wyszukiwania",
       "file": "enable-search.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Włącz spoiler",
+      "name": "Włączanie spoilerów",
       "file": "enable-spoilers.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Włącz liczbę wyświetleń komentarzy",
+      "name": "Włączanie liczby wyświetleń komentarzy",
       "file": "enable-comment-view-counts.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Pokaż komentarze na żywo od razu",
+      "name": "Natychmiastowe wyświetlanie komentarzy na żywo",
       "file": "show-live-right-away.md",
-      "subCat": "Komentowanie na żywo"
+      "subCat": "Komentarze na żywo"
     },
     {
-      "name": "Wyłączanie komentowania na żywo",
+      "name": "Wyłączanie komentarzy na żywo",
       "file": "disable-live-commenting.md",
-      "subCat": "Komentowanie na żywo"
+      "subCat": "Komentarze na żywo"
     },
     {
       "name": "Nowe komentarze na żywo na dole",
       "file": "new-comments-to-bottom.md",
-      "subCat": "Komentowanie na żywo"
+      "subCat": "Komentarze na żywo"
     },
     {
       "name": "Włączanie nieskończonego przewijania",
@@ -258,12 +258,12 @@
       "subCat": "Paginacja i sortowanie"
     },
     {
-      "name": "Wyświetlanie wszystkich komentarzy jednocześnie – wyłącz paginację",
+      "name": "Wyświetlanie wszystkich komentarzy naraz – wyłączenie paginacji",
       "file": "starting-page-disable-pagination.md",
       "subCat": "Paginacja i sortowanie"
     },
     {
-      "name": "Przeniesienie pola odpowiedzi pod komentarze",
+      "name": "Przenoszenie pola odpowiedzi za komentarze",
       "file": "input-after-comments.md",
       "subCat": "Pole odpowiedzi"
     },
@@ -273,17 +273,17 @@
       "subCat": "Pole odpowiedzi"
     },
     {
-      "name": "Wyłącz komentarze wieloliniowe",
+      "name": "Wyłączanie komentarzy wieloliniowych",
       "file": "use-single-line-comment-input.md",
       "subCat": "Pole odpowiedzi"
     },
     {
-      "name": "Ogranicz liczbę komentarzy na użytkownika",
+      "name": "Ograniczanie liczby komentarzy na użytkownika",
       "file": "limit-comment-volume-per-user.md",
       "subCat": "Pole odpowiedzi"
     },
     {
-      "name": "Zapobiegaj nowym komentarzom najwyższego poziomu",
+      "name": "Blokowanie nowych komentarzy najwyższego poziomu",
       "file": "no-new-root-comments.md",
       "subCat": "Pole odpowiedzi"
     },
@@ -293,12 +293,17 @@
       "subCat": "Pole odpowiedzi"
     },
     {
-      "name": "Wymagaj akceptacji warunków usługi",
+      "name": "Przechodzenie do komentarza i otwieranie jego pola odpowiedzi",
+      "file": "jump-to-id.md",
+      "subCat": "Pole odpowiedzi"
+    },
+    {
+      "name": "Wymaganie akceptacji regulaminu",
       "file": "terms-of-service.md",
       "subCat": "Pole odpowiedzi"
     },
     {
-      "name": "Ostrzeż przed opuszczeniem strony z niewysłanym komentarzem",
+      "name": "Ostrzeganie przed opuszczeniem strony z niewysłanym komentarzem",
       "file": "warn-on-unsaved-comment.md",
       "subCat": "Pole odpowiedzi"
     },
@@ -308,17 +313,17 @@
       "subCat": "Pole odpowiedzi"
     },
     {
-      "name": "Przegląd Single Sign On (SSO)",
+      "name": "Omówienie logowania jednokrotnego (SSO)",
       "file": "sso.md",
       "subCat": "SSO"
     },
     {
-      "name": "Niestandardowe integracje – bezpieczne Single Sign On (SSO)",
+      "name": "Niestandardowe integracje – bezpieczne logowanie jednokrotne (SSO)",
       "file": "sso-secure.md",
       "subCat": "SSO"
     },
     {
-      "name": "Niestandardowe integracje – proste Single Sign On (SSO)",
+      "name": "Niestandardowe integracje – proste logowanie jednokrotne (SSO)",
       "file": "sso-simple.md",
       "subCat": "SSO"
     },
@@ -333,32 +338,32 @@
       "subCat": "SSO"
     },
     {
-      "name": "Ochrona wątków komentarzy przy użyciu Single Sign-On",
+      "name": "Ochrona wątków komentarzy za pomocą logowania jednokrotnego",
       "file": "sso-require-to-view-comments.md",
       "subCat": "SSO"
     },
     {
-      "name": "Zezwalaj na anonimowe komentowanie",
+      "name": "Zezwalanie na anonimowe komentowanie",
       "file": "allow-anon.md",
       "subCat": "Anonimowe komentowanie"
     },
     {
-      "name": "Zapobieganie wygaśnięciu anonimowych komentarzy",
+      "name": "Zapobieganie wygasaniu anonimowych komentarzy",
       "file": "allow-anon-retain-comments.md",
       "subCat": "Anonimowe komentowanie"
     },
     {
-      "name": "Wyłącz pola e-mail",
+      "name": "Wyłączanie pól e-mail",
       "file": "disable-email-inputs.md",
       "subCat": "Anonimowe komentowanie"
     },
     {
-      "name": "Wyłącz etykietę niezweryfikowaną",
+      "name": "Wyłączanie etykiety „niezweryfikowany”",
       "file": "disable-unverified-label.md",
       "subCat": "Anonimowe komentowanie"
     },
     {
-      "name": "Zezwalaj na anonimowe głosowanie",
+      "name": "Zezwalanie na anonimowe głosowanie",
       "file": "allow-anon-votes.md",
       "subCat": "Anonimowe komentowanie"
     },
@@ -373,12 +378,12 @@
       "subCat": "Anonimowe komentowanie"
     },
     {
-      "name": "Wywołania zwrotne",
+      "name": "Funkcje zwrotne (callbacki)",
       "file": "callbacks.md",
       "subCat": "Różne"
     },
     {
-      "name": "Ręczne definiowanie lokalizacji użytkownika",
+      "name": "Ręczne definiowanie ustawień regionalnych użytkownika",
       "file": "locale.md",
       "subCat": "Różne"
     },
@@ -398,7 +403,7 @@
       "subCat": "Różne"
     },
     {
-      "name": "Zapobiegaj nowym odpowiedziom i wyłącz głosowanie",
+      "name": "Blokowanie nowych odpowiedzi i wyłączanie głosowania",
       "file": "readonly.md",
       "subCat": "Różne"
     },
@@ -423,7 +428,7 @@
       "subCat": "Różne"
     },
     {
-      "name": "Wzmianki o identyfikatorach grup",
+      "name": "Identyfikatory grup do wzmianek",
       "file": "mention-group-ids.md",
       "subCat": "Różne"
     },
@@ -438,14 +443,14 @@
       "subCat": "Różne"
     },
     {
-      "name": "Pokaż odznaki w górnym pasku",
+      "name": "Wyświetlanie odznak na górnym pasku",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     },
     {
-      "name": "Pokaż listę online użytkowników",
+      "name": "Wyświetlanie listy użytkowników online",
       "file": "users-list.md",
-      "subCat": "Wygląd i odczucia"
+      "subCat": "Wygląd"
     }
   ]
 }

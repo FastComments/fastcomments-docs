@@ -13,7 +13,7 @@
       "subCat": "Osnove"
     },
     {
-      "name": "Prikazivanje istih komentara na različitim stranicama",
+      "name": "Prikaz istih komentara na različitim stranicama",
       "file": "url-id-same-comments-different-pages.md",
       "subCat": "Osnove"
     },
@@ -38,7 +38,7 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Uključivanje/isključivanje tamnog režima",
+      "name": "Uključivanje i isključivanje tamnog režima",
       "file": "has-dark-background-toggle.md",
       "subCat": "Izgled i osećaj"
     },
@@ -73,12 +73,12 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Omogući WYSIWYG",
+      "name": "Omogućavanje WYSIWYG",
       "file": "enable-wysiwyg.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogućavanje alatne trake",
+      "name": "Onemogućavanje trake sa alatkama",
       "file": "disable-toolbar.md",
       "subCat": "Izgled i osećaj"
     },
@@ -88,37 +88,37 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Određivanje koju stranicu prikazati",
+      "name": "Određivanje stranice za prikaz",
       "file": "starting-page.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Promena niti komentara bez ponovnog učitavanja stranice",
+      "name": "Prebacivanje niti komentara bez ponovnog učitavanja stranice",
       "file": "switching-comment-threads.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Apsolutni datumi (onemogući čitljive vremenske oznake)",
+      "name": "Apsolutni datumi (onemogućavanje prilagođenih vremenskih oznaka)",
       "file": "absolute-dates.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Prikazivanje i apsolutnih i relativnih datuma",
+      "name": "Prikaz apsolutnih i relativnih datuma",
       "file": "absolute-and-relative-dates.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Dodavanje teksta u zaglavlje",
+      "name": "Dodavanje teksta zaglavlja",
       "file": "header-html.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Prikazivanje linkova kao teksta",
+      "name": "Prikaz linkova kao teksta",
       "file": "render-links-as-text.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Uključivanje/isključivanje komentara dugmetom",
+      "name": "Uključivanje i isključivanje komentara dugmetom",
       "file": "use-show-comments-toggle.md",
       "subCat": "Izgled i osećaj"
     },
@@ -128,42 +128,42 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući preusmeravanje slike",
+      "name": "Onemogućavanje preusmeravanja slika",
       "file": "disable-image-redirect.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući automatsko kreiranje hashtagova",
+      "name": "Onemogućavanje automatskog kreiranja heštagova",
       "file": "disable-automatic-hashtag-creation.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući zvono obaveštenja",
+      "name": "Onemogućavanje zvonce za obaveštenja",
       "file": "disable-notification-bell.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući profile",
+      "name": "Onemogućavanje profila",
       "file": "disable-profiles.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući komentare na profilu",
+      "name": "Onemogućavanje komentara na profilu",
       "file": "disable-profile-comments.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući direktne poruke na profilu",
+      "name": "Onemogućavanje direktnih poruka na profilu",
       "file": "disable-profile-direct-messages.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući poruku o uspehu",
+      "name": "Onemogućavanje poruke o uspehu",
       "file": "disable-success-message.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Promeni ocenu sadržaja GIF-ova",
+      "name": "Promena ocene sadržaja GIF-ova",
       "file": "gif-rating.md",
       "subCat": "Izgled i osećaj"
     },
@@ -173,17 +173,17 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Promeni stil glasanja",
+      "name": "Promena stila glasanja",
       "file": "vote-style.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući brisanje",
+      "name": "Onemogućavanje brisanja",
       "file": "disable-deleting.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Onemogući uređivanje",
+      "name": "Onemogućavanje izmene",
       "file": "disable-editing.md",
       "subCat": "Izgled i osećaj"
     },
@@ -193,12 +193,12 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Veličine stranice",
+      "name": "Veličine stranica",
       "file": "page-size.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Šabloni e-pošte",
+      "name": "E-mail šabloni",
       "file": "email-templates.md",
       "subCat": "Izgled i osećaj"
     },
@@ -213,57 +213,57 @@
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Dozvoli ugrađivanje medija",
+      "name": "Dozvoljavanje ugrađivanja medija",
       "file": "allow-media-embeds.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Omogući polje za pretragu",
+      "name": "Omogućavanje polja za pretragu",
       "file": "enable-search.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Omogući spoiler-e",
+      "name": "Omogućavanje spojlera",
       "file": "enable-spoilers.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Omogući broj pregleda komentara",
+      "name": "Omogućavanje prikaza broja pregleda komentara",
       "file": "enable-comment-view-counts.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Prikaži live komentare odmah",
+      "name": "Odmah prikazivanje komentara uživo",
       "file": "show-live-right-away.md",
-      "subCat": "Live komentarisanje"
+      "subCat": "Komentari uživo"
     },
     {
-      "name": "Onemogućavanje live komentarisanja",
+      "name": "Onemogućavanje komentara uživo",
       "file": "disable-live-commenting.md",
-      "subCat": "Live komentarisanje"
+      "subCat": "Komentari uživo"
     },
     {
-      "name": "Novi live komentari na dno",
+      "name": "Novi komentari uživo na dnu",
       "file": "new-comments-to-bottom.md",
-      "subCat": "Live komentarisanje"
+      "subCat": "Komentari uživo"
     },
     {
-      "name": "Omogući beskonačno skrolovanje",
+      "name": "Omogućavanje beskonačnog pomeranja",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "Paginacija i sortiranje"
+      "subCat": "Straničenje i sortiranje"
     },
     {
-      "name": "Promena podrazumevanog pravca sortiranja",
+      "name": "Promena podrazumevanog smera sortiranja",
       "file": "default-sort-direction.md",
-      "subCat": "Paginacija i sortiranje"
+      "subCat": "Straničenje i sortiranje"
     },
     {
-      "name": "Prikazivanje svih komentara odjednom - onemogući paginaciju",
+      "name": "Prikaz svih komentara odjednom - onemogućavanje straničenja",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "Paginacija i sortiranje"
+      "subCat": "Straničenje i sortiranje"
     },
     {
-      "name": "Premještanje polja za odgovor ispod komentara",
+      "name": "Premeštanje polja za odgovor ispod komentara",
       "file": "input-after-comments.md",
       "subCat": "Polje za odgovor"
     },
@@ -273,17 +273,17 @@
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Onemogući višelinijski komentar",
+      "name": "Onemogućavanje komentara u više redova",
       "file": "use-single-line-comment-input.md",
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Ograniči broj komentara po korisniku",
+      "name": "Ograničavanje broja komentara po korisniku",
       "file": "limit-comment-volume-per-user.md",
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Spreči nove komentare na najvišem nivou",
+      "name": "Sprečavanje novih komentara na najvišem nivou",
       "file": "no-new-root-comments.md",
       "subCat": "Polje za odgovor"
     },
@@ -293,84 +293,89 @@
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Zahtevaj prihvatanje uslova korišćenja",
+      "name": "Skok na komentar i otvaranje njegovog polja za odgovor",
+      "file": "jump-to-id.md",
+      "subCat": "Polje za odgovor"
+    },
+    {
+      "name": "Zahtevanje prihvatanja uslova korišćenja",
       "file": "terms-of-service.md",
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Upozori pre napuštanja sa neslanim komentarom",
+      "name": "Upozorenje pre napuštanja sa neposlatim komentarom",
       "file": "warn-on-unsaved-comment.md",
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Omogući ankete",
+      "name": "Omogućavanje anketa",
       "file": "enable-polls.md",
       "subCat": "Polje za odgovor"
     },
     {
-      "name": "Pregled Single Sign On (SSO)",
+      "name": "Pregled jedinstvenog prijavljivanja (SSO)",
       "file": "sso.md",
       "subCat": "SSO"
     },
     {
-      "name": "Prilagođene integracije – siguran Single Sign On (SSO)",
+      "name": "Prilagođene integracije - bezbedno jedinstveno prijavljivanje (SSO)",
       "file": "sso-secure.md",
       "subCat": "SSO"
     },
     {
-      "name": "Prilagođene integracije – jednostavan Single Sign On (SSO)",
+      "name": "Prilagođene integracije - jednostavno jedinstveno prijavljivanje (SSO)",
       "file": "sso-simple.md",
       "subCat": "SSO"
     },
     {
-      "name": "Prilagođene integracije – migracija sa Disqus SSO",
+      "name": "Prilagođene integracije - migracija sa Disqus SSO",
       "file": "sso-disqus.md",
       "subCat": "SSO"
     },
     {
-      "name": "Prilagođene integracije – migracija sa Commento SSO",
+      "name": "Prilagođene integracije - migracija sa Commento SSO",
       "file": "sso-commento.md",
       "subCat": "SSO"
     },
     {
-      "name": "Zaštita niti komentara pomoću Single Sign-On",
+      "name": "Zaštita niti komentara jedinstvenim prijavljivanjem",
       "file": "sso-require-to-view-comments.md",
       "subCat": "SSO"
     },
     {
-      "name": "Dozvoli anonimno komentarisanje",
+      "name": "Dozvoljavanje anonimnog komentara",
       "file": "allow-anon.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
       "name": "Sprečavanje isteka anonimnih komentara",
       "file": "allow-anon-retain-comments.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
-      "name": "Onemogući unos e-pošte",
+      "name": "Onemogućavanje unosa e-mail adrese",
       "file": "disable-email-inputs.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
-      "name": "Onemogući oznaku neproverenog",
+      "name": "Onemogućavanje oznake „nepotvrđeno“",
       "file": "disable-unverified-label.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
-      "name": "Dozvoli anonimno glasanje",
+      "name": "Dozvoljavanje anonimnog glasanja",
       "file": "allow-anon-votes.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
       "name": "Postavljanje podrazumevanog korisničkog imena",
       "file": "default-username.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
       "name": "Automatsko generisanje korisničkih imena",
       "file": "auto-generate-username.md",
-      "subCat": "Anonimno komentarisanje"
+      "subCat": "Anonimno komentiranje"
     },
     {
       "name": "Povratni pozivi",
@@ -398,7 +403,7 @@
       "subCat": "Razno"
     },
     {
-      "name": "Spreči nove odgovore i onemogući glasanje",
+      "name": "Sprečavanje novih odgovora i onemogućavanje glasanja",
       "file": "readonly.md",
       "subCat": "Razno"
     },
@@ -413,7 +418,7 @@
       "subCat": "Razno"
     },
     {
-      "name": "Omogući linkove komentatora",
+      "name": "Omogućavanje linkova komentatora",
       "file": "enable-commenter-links.md",
       "subCat": "Razno"
     },
@@ -423,7 +428,7 @@
       "subCat": "Razno"
     },
     {
-      "name": "Pominjanje ID-ova grupa",
+      "name": "ID-jevi grupa za pominjanje",
       "file": "mention-group-ids.md",
       "subCat": "Razno"
     },
@@ -438,12 +443,12 @@
       "subCat": "Razno"
     },
     {
-      "name": "Prikaži značke u gornjoj traci",
+      "name": "Prikaz bedževa u gornjoj traci",
       "file": "show-badges-in-top-bar.md",
       "subCat": "Izgled i osećaj"
     },
     {
-      "name": "Prikaži listu online korisnika",
+      "name": "Prikaz liste prisutnih korisnika",
       "file": "users-list.md",
       "subCat": "Izgled i osećaj"
     }

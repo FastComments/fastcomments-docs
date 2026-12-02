@@ -3,374 +3,379 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Identificare il tuo account",
+      "name": "Identificare il tuo Account",
       "file": "tenant-id.md",
-      "subCat": "Le basi"
+      "subCat": "Le Basi"
     },
     {
-      "name": "Come i commenti sono collegati a pagine e articoli",
+      "name": "Come i Commenti sono Collegati a Pagine e Articoli",
       "file": "url-id.md",
-      "subCat": "Le basi"
+      "subCat": "Le Basi"
     },
     {
-      "name": "Visualizzare gli stessi commenti su pagine diverse",
+      "name": "Mostrare gli Stessi Commenti su Pagine Diverse",
       "file": "url-id-same-comments-different-pages.md",
-      "subCat": "Le basi"
+      "subCat": "Le Basi"
     },
     {
-      "name": "Stile personalizzato",
+      "name": "Stile Personalizzato",
       "file": "custom-css.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Font personalizzati",
+      "name": "Caratteri Personalizzati",
       "file": "custom-fonts.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Rimozione del branding",
+      "name": "Rimozione del Branding",
       "file": "remove-branding.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Supporto per sfondi scuri (Modalità Dark)",
+      "name": "Supporto per Sfondi Scuri (Modalità Scura)",
       "file": "has-dark-background.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Attivare/disattivare la modalità scura",
+      "name": "Attivazione della Modalità Scura",
       "file": "has-dark-background-toggle.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Sovrascrivere il testo",
+      "name": "Sostituzione del Testo",
       "file": "translations.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Cambiare l'avatar predefinito",
+      "name": "Modifica dell'Avatar Predefinito",
       "file": "default-avatar-src.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilitare gli avatar",
+      "name": "Disattivazione degli Avatar",
       "file": "hide-avatars.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilitare tutti gli stili predefiniti",
+      "name": "Disattivazione di Tutti gli Stili Predefiniti",
       "file": "no-styles.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Collegare i commenti alle pagine",
+      "name": "Collegamento dai Commenti alle Pagine",
       "file": "url.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Comprimi le risposte per impostazione predefinita",
+      "name": "Comprimere le Risposte per Impostazione Predefinita",
       "file": "collapse-replies.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Abilita WYSIWYG",
+      "name": "Attivare WYSIWYG",
       "file": "enable-wysiwyg.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilitare la barra degli strumenti",
+      "name": "Disattivazione della Barra degli Strumenti",
       "file": "disable-toolbar.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilitare il blocco",
+      "name": "Disattivazione del Blocco",
       "file": "disable-blocking.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Determinare quale pagina visualizzare",
+      "name": "Determinare Quale Pagina Mostrare",
       "file": "starting-page.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Cambiare i thread dei commenti senza ricaricare la pagina",
+      "name": "Cambiare i Thread di Commenti Senza Ricaricare la Pagina",
       "file": "switching-comment-threads.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Date assolute (Disabilita timestamp leggibili)",
+      "name": "Date Assolute (Disattivare i Timestamp Leggibili)",
       "file": "absolute-dates.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Mostrare sia date assolute che relative",
+      "name": "Mostrare Sia Date Assolute che Relative",
       "file": "absolute-and-relative-dates.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Aggiungere testo all'intestazione",
+      "name": "Aggiungere un Testo di Intestazione",
       "file": "header-html.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Visualizzare i link come testo",
+      "name": "Mostrare i Link come Testo",
       "file": "render-links-as-text.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Attivare/disattivare i commenti con un pulsante",
+      "name": "Attivare/Disattivare i Commenti con un Pulsante",
       "file": "use-show-comments-toggle.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Personalizzare il testo del conteggio dei commenti",
+      "name": "Personalizzare il Testo del Conteggio dei Commenti",
       "file": "comment-count-format.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita reindirizzamento immagine",
+      "name": "Disattivare il Reindirizzamento delle Immagini",
       "file": "disable-image-redirect.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita creazione automatica di hashtag",
+      "name": "Disattivare la Creazione Automatica di Hashtag",
       "file": "disable-automatic-hashtag-creation.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita la campanella delle notifiche",
+      "name": "Disattivare la Campanella delle Notifiche",
       "file": "disable-notification-bell.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita i profili",
+      "name": "Disattivare i Profili",
       "file": "disable-profiles.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita i commenti del profilo",
+      "name": "Disattivare i Commenti del Profilo",
       "file": "disable-profile-comments.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita i messaggi diretti del profilo",
+      "name": "Disattivare i Messaggi Diretti del Profilo",
       "file": "disable-profile-direct-messages.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita il messaggio di successo",
+      "name": "Disattivare il Messaggio di Conferma",
       "file": "disable-success-message.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Cambia la classificazione dei contenuti dei GIF",
+      "name": "Modificare la Classificazione dei Contenuti delle GIF",
       "file": "gif-rating.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Moderazione dei contenuti delle immagini",
+      "name": "Moderazione dei Contenuti delle Immagini",
       "file": "image-content-moderation.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Cambia lo stile di voto",
+      "name": "Modificare lo Stile di Voto",
       "file": "vote-style.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita l'eliminazione",
+      "name": "Disattivare l'Eliminazione",
       "file": "disable-deleting.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita la modifica",
+      "name": "Disattivare la Modifica",
       "file": "disable-editing.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Evidenziare i nuovi commenti",
+      "name": "Evidenziare i Nuovi Commenti",
       "file": "highlighting-new-comments.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Dimensioni della pagina",
+      "name": "Dimensioni delle Pagine",
       "file": "page-size.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Modelli email",
+      "name": "Modelli di Email",
       "file": "email-templates.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Formati del nome utente",
+      "name": "Formati dei Nomi Utente",
       "file": "user-name-formats.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Disabilita il caricamento di immagini",
+      "name": "Disattivare il Caricamento di Immagini",
       "file": "no-image-uploads.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Consenti incorporamenti multimediali",
+      "name": "Consentire l'Incorporamento di Media",
       "file": "allow-media-embeds.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Abilita la casella di ricerca",
+      "name": "Attivare la Casella di Ricerca",
       "file": "enable-search.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Abilita spoiler",
+      "name": "Attivare gli Spoiler",
       "file": "enable-spoilers.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Abilita conteggio visualizzazioni commenti",
+      "name": "Attivare i Conteggi delle Visualizzazioni dei Commenti",
       "file": "enable-comment-view-counts.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Mostra i commenti live immediatamente",
+      "name": "Mostrare Subito i Commenti in Diretta",
       "file": "show-live-right-away.md",
-      "subCat": "Commenti Live"
+      "subCat": "Commenti in Diretta"
     },
     {
-      "name": "Disabilita i commenti live",
+      "name": "Disattivare i Commenti in Diretta",
       "file": "disable-live-commenting.md",
-      "subCat": "Commenti Live"
+      "subCat": "Commenti in Diretta"
     },
     {
-      "name": "Nuovi commenti live in fondo",
+      "name": "Nuovi Commenti in Diretta in Fondo",
       "file": "new-comments-to-bottom.md",
-      "subCat": "Commenti Live"
+      "subCat": "Commenti in Diretta"
     },
     {
-      "name": "Abilitare lo scorrimento infinito",
+      "name": "Attivare lo Scorrimento Infinito",
       "file": "enable-infinite-scrolling.md",
-      "subCat": "Paginazione e Ordinamento"
+      "subCat": "Impaginazione e Ordinamento"
     },
     {
-      "name": "Cambiare la direzione di ordinamento predefinita",
+      "name": "Modificare la Direzione di Ordinamento Predefinita",
       "file": "default-sort-direction.md",
-      "subCat": "Paginazione e Ordinamento"
+      "subCat": "Impaginazione e Ordinamento"
     },
     {
-      "name": "Renderizzare tutti i commenti in una volta - Disabilita paginazione",
+      "name": "Mostrare Tutti i Commenti in Una Volta - Disattivare l'Impaginazione",
       "file": "starting-page-disable-pagination.md",
-      "subCat": "Paginazione e Ordinamento"
+      "subCat": "Impaginazione e Ordinamento"
     },
     {
-      "name": "Spostare la casella di risposta dopo i commenti",
+      "name": "Spostare la Casella di Risposta Dopo i Commenti",
       "file": "input-after-comments.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Limitare la lunghezza del commento",
+      "name": "Limitare la Lunghezza dei Commenti",
       "file": "max-comment-character-length.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Disabilita commenti multilinea",
+      "name": "Disattivare i Commenti su Più Righe",
       "file": "use-single-line-comment-input.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Limita il volume dei commenti per utente",
+      "name": "Limitare il Volume di Commenti per Utente",
       "file": "limit-comment-volume-per-user.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Impedire nuovi commenti di livello superiore",
+      "name": "Impedire Nuovi Commenti di Primo Livello",
       "file": "no-new-root-comments.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Profondità massima delle risposte",
+      "name": "Profondità Massima delle Risposte",
       "file": "max-reply-depth.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Richiedi accettazione dei termini di servizio",
+      "name": "Passare a un Commento e Aprire la sua Casella di Risposta",
+      "file": "jump-to-id.md",
+      "subCat": "La Casella di Risposta"
+    },
+    {
+      "name": "Richiedere l'Accettazione dei Termini di Servizio",
       "file": "terms-of-service.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Avvisa prima di uscire con un commento non inviato",
+      "name": "Avvisare Prima di Uscire con un Commento Non Inviato",
       "file": "warn-on-unsaved-comment.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Abilitare i sondaggi",
+      "name": "Attivare i Sondaggi",
       "file": "enable-polls.md",
-      "subCat": "La casella di risposta"
+      "subCat": "La Casella di Risposta"
     },
     {
-      "name": "Panoramica Single Sign On (SSO)",
+      "name": "Panoramica del Single Sign On (SSO)",
       "file": "sso.md",
       "subCat": "SSO"
     },
     {
-      "name": "Integrazioni personalizzate - SSO sicuro",
+      "name": "Integrazioni Personalizzate - Single Sign On (SSO) Sicuro",
       "file": "sso-secure.md",
       "subCat": "SSO"
     },
     {
-      "name": "Integrazioni personalizzate - SSO semplice",
+      "name": "Integrazioni Personalizzate - Single Sign On (SSO) Semplice",
       "file": "sso-simple.md",
       "subCat": "SSO"
     },
     {
-      "name": "Integrazioni personalizzate - Migrazione da Disqus SSO",
+      "name": "Integrazioni Personalizzate - Migrazione dall'SSO di Disqus",
       "file": "sso-disqus.md",
       "subCat": "SSO"
     },
     {
-      "name": "Integrazioni personalizzate - Migrazione da Commento SSO",
+      "name": "Integrazioni Personalizzate - Migrazione dall'SSO di Commento",
       "file": "sso-commento.md",
       "subCat": "SSO"
     },
     {
-      "name": "Proteggere i thread dei commenti con Single Sign-On",
+      "name": "Proteggere i Thread di Commenti con il Single-Sign-On",
       "file": "sso-require-to-view-comments.md",
       "subCat": "SSO"
     },
     {
-      "name": "Consenti commenti anonimi",
+      "name": "Consentire i Commenti Anonimi",
       "file": "allow-anon.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
-      "name": "Impedire la scadenza dei commenti anonimi",
+      "name": "Impedire la Scadenza dei Commenti Anonimi",
       "file": "allow-anon-retain-comments.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
-      "name": "Disabilita input email",
+      "name": "Disattivare i Campi Email",
       "file": "disable-email-inputs.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
-      "name": "Disabilita l'etichetta non verificata",
+      "name": "Disattivare l'Etichetta Non Verificato",
       "file": "disable-unverified-label.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
-      "name": "Consenti voti anonimi",
+      "name": "Consentire la Votazione Anonima",
       "file": "allow-anon-votes.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
-      "name": "Impostare un nome utente predefinito",
+      "name": "Impostare un Nome Utente Predefinito",
       "file": "default-username.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
-      "name": "Genera nomi utente automaticamente",
+      "name": "Generare Nomi Utente Automaticamente",
       "file": "auto-generate-username.md",
-      "subCat": "Commenti anonimi"
+      "subCat": "Commenti Anonimi"
     },
     {
       "name": "Callback",
@@ -378,74 +383,74 @@
       "subCat": "Varie"
     },
     {
-      "name": "Definire manualmente la lingua dell'utente",
+      "name": "Definire Manualmente la Locale dell'Utente",
       "file": "locale.md",
       "subCat": "Varie"
     },
     {
-      "name": "Limitare le lingue consentite",
+      "name": "Limitare le Lingue Consentite",
       "file": "allowed-languages.md",
       "subCat": "Varie"
     },
     {
-      "name": "Traduzione dei commenti",
+      "name": "Traduzione dei Commenti",
       "file": "comment-translation.md",
       "subCat": "Varie"
     },
     {
-      "name": "Titoli delle pagine",
+      "name": "Titoli delle Pagine",
       "file": "page-title.md",
       "subCat": "Varie"
     },
     {
-      "name": "Impedire nuove risposte e disabilitare i voti",
+      "name": "Impedire Nuove Risposte e Disattivare i Voti",
       "file": "readonly.md",
       "subCat": "Varie"
     },
     {
-      "name": "Limitare i domini dei link",
+      "name": "Limitare i Domini dei Link",
       "file": "restricting-link-domains.md",
       "subCat": "Varie"
     },
     {
-      "name": "Il conteggio dei commenti e il conteggio di tutte le risposte nidificate",
+      "name": "Il Conteggio dei Commenti e il Conteggio di Tutte le Risposte Annidate",
       "file": "count-all.md",
       "subCat": "Varie"
     },
     {
-      "name": "Abilitare i link dei commentatori",
+      "name": "Attivare i Link dei Commentatori",
       "file": "enable-commenter-links.md",
       "subCat": "Varie"
     },
     {
-      "name": "Gruppi di moderazione",
+      "name": "Gruppi di Moderazione",
       "file": "moderation-group-ids.md",
       "subCat": "Varie"
     },
     {
-      "name": "Menziona ID gruppo",
+      "name": "ID dei Gruppi di Menzione",
       "file": "mention-group-ids.md",
       "subCat": "Varie"
     },
     {
-      "name": "Bypass cookie di terze parti",
+      "name": "Bypass dei Cookie di Terze Parti",
       "file": "enable-third-party-cookie-bypass.md",
       "subCat": "Varie"
     },
     {
-      "name": "Eliminare i commenti con risposte",
+      "name": "Eliminazione dei Commenti con Risposte",
       "file": "deleting-comments-with-replies.md",
       "subCat": "Varie"
     },
     {
-      "name": "Mostra badge nella barra superiore",
+      "name": "Mostrare i Badge nella Barra Superiore",
       "file": "show-badges-in-top-bar.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     },
     {
-      "name": "Mostra lista utenti online",
+      "name": "Mostrare l'Elenco degli Utenti Online",
       "file": "users-list.md",
-      "subCat": "Aspetto e sensazione"
+      "subCat": "Aspetto e Grafica"
     }
   ]
 }
