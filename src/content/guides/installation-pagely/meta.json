@@ -1,0 +1,42 @@
+{
+  "name": "Pagely Installation",
+  "pageHeader": "Add Live Commenting to WordPress Sites on Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Quick Start",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Install the Plugin",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Page Cache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "WP-Cron and Comment Sync",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Staging and Preview Domains",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Customization",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely Installation"
+    }
+  ]
+}
