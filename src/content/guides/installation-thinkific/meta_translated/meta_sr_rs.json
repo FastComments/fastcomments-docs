@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific инсталација",
+  "pageHeader": "Додајте коментаре на странице Thinkific сајта",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Додајте секцију Текст и медији",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific инсталација"
+    },
+    {
+      "name": "Корак 2: Налепите FastComments код",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific инсталација"
+    },
+    {
+      "name": "Грешке у домену",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific инсталација"
+    }
+  ]
+}

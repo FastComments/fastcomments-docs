@@ -1,0 +1,1 @@
+Agrega una sección de comentarios de FastComments a las páginas de destino de Thinkific, la página de inicio y las páginas personalizadas pegando el fragmento de código en una sección de Texto y medios.

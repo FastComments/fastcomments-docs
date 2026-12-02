@@ -1,0 +1,32 @@
+{
+  "name": "Εγκατάσταση Craft CMS",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Ιστότοπους Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Εύρεση του Προτύπου Καταχώρησης",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Εγκατάσταση Craft CMS"
+    },
+    {
+      "name": "Προσθήκη του Widget στο Πρότυπο Καταχώρησης",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Εγκατάσταση Craft CMS"
+    },
+    {
+      "name": "Προσθήκη του Widget σε Κοινόχρηστη Διάταξη",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Εγκατάσταση Craft CMS"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Craft CMS"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "craft-cms-customize.md",
+      "subCat": "Επόμενα Βήματα Craft CMS"
+    }
+  ]
+}

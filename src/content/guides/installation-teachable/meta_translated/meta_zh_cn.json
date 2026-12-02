@@ -1,0 +1,37 @@
+{
+  "name": "Teachable 安装指南",
+  "pageHeader": "为 Teachable 课程添加评论",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：关闭 Teachable 课程评论",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable 安装指南"
+    },
+    {
+      "name": "步骤 2：添加自定义代码块",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable 安装指南"
+    },
+    {
+      "name": "步骤 3：粘贴 FastComments 代码",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable 安装指南"
+    },
+    {
+      "name": "步骤 4：预览并发布",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable 安装指南"
+    },
+    {
+      "name": "域名错误",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable 安装指南"
+    },
+    {
+      "name": "自定义设置",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable 安装指南"
+    }
+  ]
+}

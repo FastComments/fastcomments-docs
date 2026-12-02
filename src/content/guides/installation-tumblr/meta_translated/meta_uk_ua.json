@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення на Tumblr",
+  "pageHeader": "Додайте коментування в реальному часі до блогів Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Увімкніть власну тему",
+      "file": "tumblr-step-1.md",
+      "subCat": "Встановлення на Tumblr"
+    },
+    {
+      "name": "Крок 2: Відкрийте редактор HTML теми",
+      "file": "tumblr-step-2.md",
+      "subCat": "Встановлення на Tumblr"
+    },
+    {
+      "name": "Крок 3: Додайте код FastComments до шаблону публікації",
+      "file": "tumblr-step-3.md",
+      "subCat": "Встановлення на Tumblr"
+    },
+    {
+      "name": "Крок 4: Показ власної теми на мобільних пристроях",
+      "file": "tumblr-step-4.md",
+      "subCat": "Встановлення на Tumblr"
+    },
+    {
+      "name": "Коментарі та нотатки Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Встановлення на Tumblr"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Встановлення на Tumblr"
+    },
+    {
+      "name": "Налаштування",
+      "file": "tumblr-customize.md",
+      "subCat": "Встановлення на Tumblr"
+    }
+  ]
+}

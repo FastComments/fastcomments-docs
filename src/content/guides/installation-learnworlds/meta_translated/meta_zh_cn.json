@@ -1,0 +1,42 @@
+{
+  "name": "LearnWorlds 安装指南",
+  "pageHeader": "为 LearnWorlds 课程和页面添加评论",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：创建嵌入学习活动",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "LearnWorlds 课程安装"
+    },
+    {
+      "name": "步骤 2：粘贴 FastComments 课程代码",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "LearnWorlds 课程安装"
+    },
+    {
+      "name": "步骤 3：隐藏原生课程讨论标签页",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "LearnWorlds 课程安装"
+    },
+    {
+      "name": "步骤 1：添加嵌入部分",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "LearnWorlds 网站页面安装"
+    },
+    {
+      "name": "步骤 2：粘贴 FastComments 页面代码",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "LearnWorlds 网站页面安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "LearnWorlds 故障排除与自定义"
+    },
+    {
+      "name": "自定义",
+      "file": "learnworlds-customize.md",
+      "subCat": "LearnWorlds 故障排除与自定义"
+    }
+  ]
+}

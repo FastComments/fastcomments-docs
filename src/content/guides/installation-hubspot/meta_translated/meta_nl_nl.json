@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot Installatie",
+  "pageHeader": "Live Reageren Toevoegen aan HubSpot Blogs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "HubSpot Blogreacties Uitschakelen",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot Installatie"
+    },
+    {
+      "name": "FastComments Toevoegen Via Blog Footer HTML",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot Installatie"
+    },
+    {
+      "name": "FastComments Toevoegen aan een Gecodeerde Blogpostsjabloon",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot Volgende Stappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot Volgende Stappen"
+    }
+  ]
+}

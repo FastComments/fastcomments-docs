@@ -1,0 +1,42 @@
+{
+  "name": "Installazione di Duda",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Aggiungi commenti a una pagina specifica",
+      "file": "duda-page-step-1.md",
+      "subCat": "Aggiungi commenti a una pagina specifica"
+    },
+    {
+      "name": "Aggiungi commenti a un post del blog",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Aggiungi commenti ai post del blog"
+    },
+    {
+      "name": "Aggiungi commenti a tutte le pagine",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Aggiungi commenti a tutte le pagine"
+    },
+    {
+      "name": "Rimuovi i commenti di Disqus o Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Prossimi passi con Duda"
+    },
+    {
+      "name": "Test del codice personalizzato",
+      "file": "duda-testing.md",
+      "subCat": "Prossimi passi con Duda"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "duda-domain-errors.md",
+      "subCat": "Prossimi passi con Duda"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "duda-customize.md",
+      "subCat": "Prossimi passi con Duda"
+    }
+  ]
+}

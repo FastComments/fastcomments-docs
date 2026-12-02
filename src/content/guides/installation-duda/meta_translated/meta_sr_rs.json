@@ -1,0 +1,42 @@
+{
+  "name": "Duda инсталација",
+  "pageHeader": "Додајте коментаре уживо на Duda сајтове",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Додајте коментаре на одређену страницу",
+      "file": "duda-page-step-1.md",
+      "subCat": "Додајте коментаре на одређену страницу"
+    },
+    {
+      "name": "Додајте коментаре на блог пост",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Додајте коментаре на блог постове"
+    },
+    {
+      "name": "Додајте коментаре на све странице",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Додајте коментаре на све странице"
+    },
+    {
+      "name": "Уклоните Disqus или Facebook коментаре",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Даљи кораци на Duda"
+    },
+    {
+      "name": "Тестирање прилагођеног кода",
+      "file": "duda-testing.md",
+      "subCat": "Даљи кораци на Duda"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "duda-domain-errors.md",
+      "subCat": "Даљи кораци на Duda"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "duda-customize.md",
+      "subCat": "Даљи кораци на Duda"
+    }
+  ]
+}

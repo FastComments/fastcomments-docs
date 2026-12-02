@@ -1,0 +1,1 @@
+Thinkific açılış sayfalarına, ana sayfaya ve özel sayfalara, snippet'i bir Text & Media bölümüne yapıştırarak FastComments yorum bölümü ekleyin.

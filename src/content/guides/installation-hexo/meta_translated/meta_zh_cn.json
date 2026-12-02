@@ -1,0 +1,37 @@
+{
+  "name": "Hexo 安装",
+  "pageHeader": "为 Hexo 网站添加实时评论功能",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "第 1 步：创建脚本文件",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo 安装"
+    },
+    {
+      "name": "第 2 步：添加 FastComments 代码",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo 安装"
+    },
+    {
+      "name": "第 3 步：预览和部署",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo 安装"
+    },
+    {
+      "name": "禁用主题评论",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo 安装"
+    },
+    {
+      "name": "自定义设置",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo 安装"
+    }
+  ]
+}

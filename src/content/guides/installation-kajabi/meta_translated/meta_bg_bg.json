@@ -1,0 +1,37 @@
+{
+  "name": "Инсталиране на Kajabi",
+  "pageHeader": "Добавяне на коментари към курсовете и страниците на Kajabi",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Изключване на коментарите в курса на Kajabi",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Инсталиране на курс в Kajabi"
+    },
+    {
+      "name": "Стъпка 2: Отваряне на шаблона на страницата с урока",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Инсталиране на курс в Kajabi"
+    },
+    {
+      "name": "Стъпка 3: Добавяне на кода на FastComments",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Инсталиране на курс в Kajabi"
+    },
+    {
+      "name": "Добавяне на блок с персонализиран код",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Инсталиране на страница в уебсайта на Kajabi"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Отстраняване на проблеми и персонализация"
+    },
+    {
+      "name": "Персонализация",
+      "file": "kajabi-customize.md",
+      "subCat": "Отстраняване на проблеми и персонализация"
+    }
+  ]
+}

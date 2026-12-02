@@ -1,0 +1,42 @@
+{
+  "name": "Установка на Duda",
+  "pageHeader": "Добавьте живые комментарии на сайты Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Добавление комментариев на конкретную страницу",
+      "file": "duda-page-step-1.md",
+      "subCat": "Добавление комментариев на конкретную страницу"
+    },
+    {
+      "name": "Добавление комментариев к записи в блоге",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Добавление комментариев к записям блога"
+    },
+    {
+      "name": "Добавление комментариев на все страницы",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Добавление комментариев на все страницы"
+    },
+    {
+      "name": "Удаление комментариев Disqus или Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Следующие шаги в Duda"
+    },
+    {
+      "name": "Тестирование пользовательского кода",
+      "file": "duda-testing.md",
+      "subCat": "Следующие шаги в Duda"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "duda-domain-errors.md",
+      "subCat": "Следующие шаги в Duda"
+    },
+    {
+      "name": "Настройка",
+      "file": "duda-customize.md",
+      "subCat": "Следующие шаги в Duda"
+    }
+  ]
+}

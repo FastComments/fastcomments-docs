@@ -1,0 +1,1 @@
+HTML widget ile bir Duda sitesine canlı yorumlar ekleyin: tek bir sayfada, tek tek blog yazılarında veya widget'ı footer'a yerleştirerek her sayfada.

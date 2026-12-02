@@ -1,0 +1,32 @@
+{
+  "name": "Blogger 安裝",
+  "pageHeader": "為 Blogger 部落格新增即時留言功能",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:開啟主題 HTML 編輯器",
+      "file": "blogger-step-1.md",
+      "subCat": "Blogger 安裝"
+    },
+    {
+      "name": "步驟 2:將 FastComments 程式碼加入文章範本",
+      "file": "blogger-step-2.md",
+      "subCat": "Blogger 安裝"
+    },
+    {
+      "name": "步驟 3:隱藏 Blogger 留言",
+      "file": "blogger-step-3.md",
+      "subCat": "Blogger 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Blogger 安裝"
+    },
+    {
+      "name": "自訂設定",
+      "file": "blogger-customize.md",
+      "subCat": "Blogger 安裝"
+    }
+  ]
+}

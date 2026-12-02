@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja LearnWorlds",
+  "pageHeader": "Dodawanie komentarzy do kursów i stron LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Utwórz aktywność nauki typu Embed",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Instalacja kursu LearnWorlds"
+    },
+    {
+      "name": "Krok 2: Wklej kod kursu FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Instalacja kursu LearnWorlds"
+    },
+    {
+      "name": "Krok 3: Ukryj natywną zakładkę dyskusji kursu",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Instalacja kursu LearnWorlds"
+    },
+    {
+      "name": "Krok 1: Dodaj sekcję Embed",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Instalacja strony witryny LearnWorlds"
+    },
+    {
+      "name": "Krok 2: Wklej kod strony FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Instalacja strony witryny LearnWorlds"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "Rozwiązywanie problemów i dostosowywanie LearnWorlds"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "learnworlds-customize.md",
+      "subCat": "Rozwiązywanie problemów i dostosowywanie LearnWorlds"
+    }
+  ]
+}

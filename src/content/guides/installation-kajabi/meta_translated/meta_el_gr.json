@@ -1,0 +1,37 @@
+{
+  "name": "Εγκατάσταση Kajabi",
+  "pageHeader": "Προσθέστε Σχόλια σε Μαθήματα και Σελίδες Kajabi",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Απενεργοποίηση Σχολίων Μαθήματος Kajabi",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Εγκατάσταση Μαθήματος Kajabi"
+    },
+    {
+      "name": "Βήμα 2: Άνοιγμα του Προτύπου Σελίδας Μαθήματος",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Εγκατάσταση Μαθήματος Kajabi"
+    },
+    {
+      "name": "Βήμα 3: Προσθήκη του Κώδικα FastComments",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Εγκατάσταση Μαθήματος Kajabi"
+    },
+    {
+      "name": "Προσθήκη Μπλοκ Προσαρμοσμένου Κώδικα",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Εγκατάσταση Σελίδας Ιστοτόπου Kajabi"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Αντιμετώπιση Προβλημάτων και Προσαρμογή"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "kajabi-customize.md",
+      "subCat": "Αντιμετώπιση Προβλημάτων και Προσαρμογή"
+    }
+  ]
+}

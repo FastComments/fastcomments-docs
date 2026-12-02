@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot Installation",
+  "pageHeader": "Tilføj Live Kommentering til HubSpot Blogs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Slå HubSpot Blogkommentarer Fra",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot Installation"
+    },
+    {
+      "name": "Tilføj FastComments Med Blog Footer HTML",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot Installation"
+    },
+    {
+      "name": "Tilføj FastComments til en Kodet Blogpost-skabelon",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot Næste Skridt"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot Næste Skridt"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Duda 安装指南",
+  "pageHeader": "为 Duda 网站添加实时评论功能",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "为特定页面添加评论",
+      "file": "duda-page-step-1.md",
+      "subCat": "为特定页面添加评论"
+    },
+    {
+      "name": "为博客文章添加评论",
+      "file": "duda-blog-step-1.md",
+      "subCat": "为博客文章添加评论"
+    },
+    {
+      "name": "为所有页面添加评论",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "为所有页面添加评论"
+    },
+    {
+      "name": "移除 Disqus 或 Facebook 评论",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda 后续步骤"
+    },
+    {
+      "name": "测试自定义代码",
+      "file": "duda-testing.md",
+      "subCat": "Duda 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "duda-customize.md",
+      "subCat": "Duda 后续步骤"
+    }
+  ]
+}

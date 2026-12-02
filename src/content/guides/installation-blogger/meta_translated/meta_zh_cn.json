@@ -1,0 +1,32 @@
+{
+  "name": "Blogger 安装",
+  "pageHeader": "为 Blogger 博客添加实时评论",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：打开主题 HTML 编辑器",
+      "file": "blogger-step-1.md",
+      "subCat": "Blogger 安装"
+    },
+    {
+      "name": "步骤 2：将 FastComments 代码添加到文章模板",
+      "file": "blogger-step-2.md",
+      "subCat": "Blogger 安装"
+    },
+    {
+      "name": "步骤 3：隐藏 Blogger 评论",
+      "file": "blogger-step-3.md",
+      "subCat": "Blogger 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Blogger 安装"
+    },
+    {
+      "name": "自定义设置",
+      "file": "blogger-customize.md",
+      "subCat": "Blogger 安装"
+    }
+  ]
+}

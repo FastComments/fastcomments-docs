@@ -1,0 +1,3 @@
+Ako stranica ili blog post već ima Disqus Comments vidžet ili Facebook Comments vidžet, obrišite taj vidžet sa stranice ili posta i ponovo ga objavite, kako bi posetioci videli samo jednu sekciju za komentare.
+
+Duda dokumentacija navodi da je Facebook ukinuo svoj Comments vidžet 10. februara 2026. Sajtovi koji još uvek sadrže Facebook Comments vidžet nastavljaju da rade, ali vidžet više ne prikazuje sadržaj, i Duda preporučuje da se on ukloni.

@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Tumblr-berichtpagina's door de HTML van je aangepaste thema te bewerken, met één reactiedraad per bericht, gekoppeld aan de Tumblr post ID.

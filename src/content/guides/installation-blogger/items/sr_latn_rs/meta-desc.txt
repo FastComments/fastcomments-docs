@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Blogger uređivanjem HTML-a teme, sa jednom niti po objavi vezanom za ID objave, a zatim sakrijte ugrađene Blogger komentare.

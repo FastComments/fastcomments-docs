@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS Kurulumu",
+  "pageHeader": "Craft CMS Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Giriş Şablonunu Bulma",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS Kurulumu"
+    },
+    {
+      "name": "Widget'ı Giriş Şablonuna Ekleme",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS Kurulumu"
+    },
+    {
+      "name": "Widget'ı Paylaşılan Bir Düzene Ekleme",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS Sonraki Adımlar"
+    }
+  ]
+}

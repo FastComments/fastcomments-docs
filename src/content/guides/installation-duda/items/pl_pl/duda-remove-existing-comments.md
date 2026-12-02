@@ -1,0 +1,3 @@
+Jeśli strona lub wpis na blogu zawiera już widżet Disqus Comments lub widżet Facebook Comments, usuń ten widżet ze strony lub wpisu i opublikuj je ponownie, aby odwiedzający widzieli tylko jedną sekcję komentarzy.
+
+Dokumentacja Dudy informuje, że Facebook wycofał swój widżet Comments 10 lutego 2026 roku. Strony, które nadal zawierają widżet Facebook Comments, działają dalej, ale widżet nie wyświetla już treści, a Duda zaleca jego usunięcie.

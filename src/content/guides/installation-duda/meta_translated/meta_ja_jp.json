@@ -1,0 +1,42 @@
+{
+  "name": "Dudaのインストール",
+  "pageHeader": "Dudaサイトにライブコメントを追加する",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "特定のページにコメントを追加する",
+      "file": "duda-page-step-1.md",
+      "subCat": "特定のページにコメントを追加する"
+    },
+    {
+      "name": "ブログ投稿にコメントを追加する",
+      "file": "duda-blog-step-1.md",
+      "subCat": "ブログ投稿にコメントを追加する"
+    },
+    {
+      "name": "すべてのページにコメントを追加する",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "すべてのページにコメントを追加する"
+    },
+    {
+      "name": "DisqusまたはFacebookのコメントを削除する",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Dudaの次のステップ"
+    },
+    {
+      "name": "カスタムコードのテスト",
+      "file": "duda-testing.md",
+      "subCat": "Dudaの次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "duda-domain-errors.md",
+      "subCat": "Dudaの次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "duda-customize.md",
+      "subCat": "Dudaの次のステップ"
+    }
+  ]
+}

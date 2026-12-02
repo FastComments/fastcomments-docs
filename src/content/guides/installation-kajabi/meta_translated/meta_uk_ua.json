@@ -1,0 +1,37 @@
+{
+  "name": "Встановлення Kajabi",
+  "pageHeader": "Додайте коментарі до курсів та сторінок Kajabi",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Вимкніть коментарі курсу Kajabi",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Встановлення курсу Kajabi"
+    },
+    {
+      "name": "Крок 2: Відкрийте шаблон сторінки уроку",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Встановлення курсу Kajabi"
+    },
+    {
+      "name": "Крок 3: Додайте код FastComments",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Встановлення курсу Kajabi"
+    },
+    {
+      "name": "Додайте блок власного коду",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Встановлення сторінки сайту Kajabi"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Усунення несправностей та налаштування"
+    },
+    {
+      "name": "Кастомізація",
+      "file": "kajabi-customize.md",
+      "subCat": "Усунення несправностей та налаштування"
+    }
+  ]
+}

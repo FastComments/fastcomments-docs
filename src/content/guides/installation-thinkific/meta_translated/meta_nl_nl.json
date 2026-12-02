@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific Installatie",
+  "pageHeader": "Reacties toevoegen aan Thinkific sitepagina's",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Voeg een Tekst & Media sectie toe",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific Installatie"
+    },
+    {
+      "name": "Stap 2: Plak de FastComments code",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific Installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific Installatie"
+    }
+  ]
+}

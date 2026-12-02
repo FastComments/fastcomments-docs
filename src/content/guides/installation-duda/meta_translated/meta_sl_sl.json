@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev Duda",
+  "pageHeader": "Dodajanje komentarjev v živo na spletna mesta Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dodajanje komentarjev na določeno stran",
+      "file": "duda-page-step-1.md",
+      "subCat": "Dodajanje komentarjev na določeno stran"
+    },
+    {
+      "name": "Dodajanje komentarjev na objavo v blogu",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Dodajanje komentarjev na objave v blogu"
+    },
+    {
+      "name": "Dodajanje komentarjev na vse strani",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Dodajanje komentarjev na vse strani"
+    },
+    {
+      "name": "Odstranjevanje komentarjev Disqus ali Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Nadaljnji koraki za Duda"
+    },
+    {
+      "name": "Testiranje kode po meri",
+      "file": "duda-testing.md",
+      "subCat": "Nadaljnji koraki za Duda"
+    },
+    {
+      "name": "Napake domene",
+      "file": "duda-domain-errors.md",
+      "subCat": "Nadaljnji koraki za Duda"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "duda-customize.md",
+      "subCat": "Nadaljnji koraki za Duda"
+    }
+  ]
+}

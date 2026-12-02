@@ -1,0 +1,1 @@
+Dodajte FastComments na Kajabi lekcije kursa pomoću Code bloka u Premier šablonu lekcije, ili na stranice veb-sajta pomoću Custom Code bloka.

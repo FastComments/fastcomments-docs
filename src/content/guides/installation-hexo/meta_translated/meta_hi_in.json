@@ -1,0 +1,37 @@
+{
+  "name": "Hexo इंस्टॉलेशन",
+  "pageHeader": "Hexo साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: स्क्रिप्ट फ़ाइल बनाएं",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: FastComments कोड जोड़ें",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: प्रीव्यू और डिप्लॉय करें",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo इंस्टॉलेशन"
+    },
+    {
+      "name": "थीम कमेंट्स अक्षम करें",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo इंस्टॉलेशन"
+    }
+  ]
+}

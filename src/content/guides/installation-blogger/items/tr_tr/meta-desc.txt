@@ -1,0 +1,1 @@
+Tema HTML'ini düzenleyerek Blogger'a canlı yorumlar ekleyin; her yazı için bir yorum dizisi, yazı kimliğine (post ID) göre anahtarlanır, ardından Blogger'ın yerleşik yorumlarını gizleyin.

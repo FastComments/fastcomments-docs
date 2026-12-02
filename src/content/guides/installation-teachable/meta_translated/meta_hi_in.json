@@ -1,0 +1,37 @@
+{
+  "name": "Teachable इंस्टॉलेशन",
+  "pageHeader": "Teachable पाठों में टिप्पणियाँ जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: Teachable पाठ टिप्पणियाँ बंद करें",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: एक कस्टम कोड ब्लॉक जोड़ें",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: FastComments कोड पेस्ट करें",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 4: पूर्वावलोकन और प्रकाशित करें",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable इंस्टॉलेशन"
+    }
+  ]
+}

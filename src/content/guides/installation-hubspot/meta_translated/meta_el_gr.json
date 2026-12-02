@@ -1,0 +1,32 @@
+{
+  "name": "Εγκατάσταση HubSpot",
+  "pageHeader": "Προσθήκη ζωντανού σχολιασμού στα blogs του HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Απενεργοποίηση σχολίων στο blog του HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Εγκατάσταση HubSpot"
+    },
+    {
+      "name": "Προσθήκη FastComments μέσω HTML του footer του blog",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Εγκατάσταση HubSpot"
+    },
+    {
+      "name": "Προσθήκη FastComments σε προγραμματισμένο template άρθρου blog",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Εγκατάσταση HubSpot"
+    },
+    {
+      "name": "Σφάλματα domain",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Επόμενα βήματα HubSpot"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "hubspot-customize.md",
+      "subCat": "Επόμενα βήματα HubSpot"
+    }
+  ]
+}

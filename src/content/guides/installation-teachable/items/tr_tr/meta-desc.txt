@@ -1,0 +1,1 @@
+FastComments'i Teachable derslerine Custom Code bloğu ile ekleyin, her ders için bir yorum dizisi kimliği (comment thread ID) belirleyin ve yerel öğrenci yorumlarını kapatın.

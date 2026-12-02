@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Blogger door de HTML van het thema te bewerken, met één thread per bericht gekoppeld aan de bericht-ID, en verberg vervolgens de ingebouwde reacties van Blogger.

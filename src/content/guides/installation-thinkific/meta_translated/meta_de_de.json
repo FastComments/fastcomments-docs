@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific Installation",
+  "pageHeader": "Kommentare zu Thinkific-Seiten hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Text- & Medienelement hinzufügen",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific Installation"
+    },
+    {
+      "name": "Schritt 2: FastComments-Code einfügen",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific Installation"
+    }
+  ]
+}

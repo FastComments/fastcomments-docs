@@ -1,0 +1,42 @@
+{
+  "name": "Installazione su Tumblr",
+  "pageHeader": "Aggiungi i Commenti in Tempo Reale ai Blog Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Abilita il Tema Personalizzato",
+      "file": "tumblr-step-1.md",
+      "subCat": "Installazione su Tumblr"
+    },
+    {
+      "name": "Passo 2: Apri l'Editor HTML del Tema",
+      "file": "tumblr-step-2.md",
+      "subCat": "Installazione su Tumblr"
+    },
+    {
+      "name": "Passo 3: Aggiungi il Codice FastComments al Template dei Post",
+      "file": "tumblr-step-3.md",
+      "subCat": "Installazione su Tumblr"
+    },
+    {
+      "name": "Passo 4: Mostra il Tema Personalizzato su Mobile",
+      "file": "tumblr-step-4.md",
+      "subCat": "Installazione su Tumblr"
+    },
+    {
+      "name": "Commenti e Note di Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Installazione su Tumblr"
+    },
+    {
+      "name": "Errori di Dominio",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Installazione su Tumblr"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "tumblr-customize.md",
+      "subCat": "Installazione su Tumblr"
+    }
+  ]
+}

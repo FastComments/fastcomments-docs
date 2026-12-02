@@ -1,0 +1,1 @@
+Remplacez les commentaires de blog HubSpot par FastComments : désactivez les commentaires natifs, puis ajoutez le widget via le Footer HTML du blog ou un modèle d'article de blog codé.

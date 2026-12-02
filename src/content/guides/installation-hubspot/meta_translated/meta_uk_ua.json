@@ -1,0 +1,32 @@
+{
+  "name": "Встановлення HubSpot",
+  "pageHeader": "Додайте коментування в реальному часі до блогів HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Вимкнути коментарі блогу HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Встановлення HubSpot"
+    },
+    {
+      "name": "Додайте FastComments через HTML нижнього колонтитула блогу",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Встановлення HubSpot"
+    },
+    {
+      "name": "Додайте FastComments до шаблону публікації блогу з кодом",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Встановлення HubSpot"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Наступні кроки HubSpot"
+    },
+    {
+      "name": "Налаштування",
+      "file": "hubspot-customize.md",
+      "subCat": "Наступні кроки HubSpot"
+    }
+  ]
+}

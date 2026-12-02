@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu Tumblr-Beitragsseiten hinzu, indem Sie den HTML-Code Ihres benutzerdefinierten Themes bearbeiten – mit einem Kommentar-Thread pro Beitrag, der an die Tumblr-Post-ID gekoppelt ist.

@@ -1,0 +1,42 @@
+{
+  "name": "Установка LearnWorlds",
+  "pageHeader": "Добавление комментариев к курсам и страницам LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Создайте учебный элемент «Встраивание» (Embed)",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Установка курса в LearnWorlds"
+    },
+    {
+      "name": "Шаг 2: Вставьте код курса FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Установка курса в LearnWorlds"
+    },
+    {
+      "name": "Шаг 3: Скройте встроенную вкладку обсуждения курса",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Установка курса в LearnWorlds"
+    },
+    {
+      "name": "Шаг 1: Добавьте раздел «Встраивание» (Embed)",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Установка страницы сайта в LearnWorlds"
+    },
+    {
+      "name": "Шаг 2: Вставьте код страницы FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Установка страницы сайта в LearnWorlds"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "Устранение неполадок и настройка LearnWorlds"
+    },
+    {
+      "name": "Настройка",
+      "file": "learnworlds-customize.md",
+      "subCat": "Устранение неполадок и настройка LearnWorlds"
+    }
+  ]
+}

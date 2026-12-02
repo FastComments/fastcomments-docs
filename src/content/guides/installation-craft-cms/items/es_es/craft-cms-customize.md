@@ -1,0 +1,5 @@
+El estilo y comportamiento del widget se pueden cambiar para que coincida con tu sitio, ya sea en la página de personalización del widget de FastComments o añadiendo opciones al objeto de configuración en el fragmento de código.
+
+Consulta la [Documentación de Personalización](/guide-customizations-and-configuration.html) para ver las opciones disponibles.
+
+Para mostrar a los usuarios de Craft que han iniciado sesión como autores de los comentarios, usa [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). El hash de verificación SSO es un hash HMAC-SHA256 calculado con tu secreto de API de FastComments, por lo que debe generarse en código PHP del lado del servidor y pasarse a la plantilla. No lo calcules en JavaScript del navegador ni expongas el secreto de API en la salida de una plantilla.

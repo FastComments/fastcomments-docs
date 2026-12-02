@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux entrées Craft CMS en plaçant le widget FastComments dans un template d'entrée Twig, avec un fil de discussion par entrée identifié par l'ID de l'entrée.

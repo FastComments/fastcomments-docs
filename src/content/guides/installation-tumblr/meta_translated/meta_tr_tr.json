@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr Kurulumu",
+  "pageHeader": "Tumblr Bloglarına Canlı Yorumlama Ekleyin",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Özel Temayı Etkinleştirin",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr Kurulumu"
+    },
+    {
+      "name": "Adım 2: Tema HTML Düzenleyicisini Açın",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr Kurulumu"
+    },
+    {
+      "name": "Adım 3: FastComments Kodunu Gönderi Şablonuna Ekleyin",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr Kurulumu"
+    },
+    {
+      "name": "Adım 4: Özel Temayı Mobilde Gösterin",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr Kurulumu"
+    },
+    {
+      "name": "Tumblr Yorumları ve Notlar",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr Kurulumu"
+    }
+  ]
+}

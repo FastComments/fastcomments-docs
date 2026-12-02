@@ -1,0 +1,37 @@
+{
+  "name": "Teachable 설치",
+  "pageHeader": "Teachable 강의에 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: Teachable 강의 댓글 끄기",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable 설치"
+    },
+    {
+      "name": "2단계: 사용자 정의 코드 블록 추가",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable 설치"
+    },
+    {
+      "name": "3단계: FastComments 코드 붙여넣기",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable 설치"
+    },
+    {
+      "name": "4단계: 미리보기 및 게시",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable 설치"
+    },
+    {
+      "name": "사용자 정의",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable 설치"
+    }
+  ]
+}

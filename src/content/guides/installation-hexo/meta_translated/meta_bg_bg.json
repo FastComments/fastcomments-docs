@@ -1,0 +1,37 @@
+{
+  "name": "Инсталиране на Hexo",
+  "pageHeader": "Добавяне на коментари на живо към сайтове с Hexo",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Създаване на файл със скрипт",
+      "file": "hexo-step-1.md",
+      "subCat": "Инсталиране на Hexo"
+    },
+    {
+      "name": "Стъпка 2: Добавяне на кода на FastComments",
+      "file": "hexo-step-2.md",
+      "subCat": "Инсталиране на Hexo"
+    },
+    {
+      "name": "Стъпка 3: Преглед и публикуване",
+      "file": "hexo-step-3.md",
+      "subCat": "Инсталиране на Hexo"
+    },
+    {
+      "name": "Деактивиране на коментарите на темата",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Инсталиране на Hexo"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Инсталиране на Hexo"
+    },
+    {
+      "name": "Персонализация",
+      "file": "hexo-customize.md",
+      "subCat": "Инсталиране на Hexo"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Agrega FastComments a las lecciones de Teachable con el bloque Custom Code, establece un ID de hilo de comentarios por lección y desactiva los comentarios nativos de los estudiantes.

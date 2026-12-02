@@ -1,0 +1,32 @@
+{
+  "name": "ब्लॉगर इंस्टॉलेशन",
+  "pageHeader": "ब्लॉगर ब्लॉग में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: थीम HTML एडिटर खोलें",
+      "file": "blogger-step-1.md",
+      "subCat": "ब्लॉगर इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: पोस्ट टेम्पलेट में FastComments कोड जोड़ें",
+      "file": "blogger-step-2.md",
+      "subCat": "ब्लॉगर इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: ब्लॉगर कमेंट्स छिपाएँ",
+      "file": "blogger-step-3.md",
+      "subCat": "ब्लॉगर इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "blogger-domain-errors.md",
+      "subCat": "ब्लॉगर इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "blogger-customize.md",
+      "subCat": "ब्लॉगर इंस्टॉलेशन"
+    }
+  ]
+}

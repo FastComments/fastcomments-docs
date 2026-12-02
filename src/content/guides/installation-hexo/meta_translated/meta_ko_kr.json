@@ -1,0 +1,37 @@
+{
+  "name": "Hexo 설치",
+  "pageHeader": "Hexo 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 스크립트 파일 생성",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo 설치"
+    },
+    {
+      "name": "2단계: FastComments 코드 추가",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo 설치"
+    },
+    {
+      "name": "3단계: 미리보기 및 배포",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo 설치"
+    },
+    {
+      "name": "테마 댓글 비활성화",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo 설치"
+    }
+  ]
+}

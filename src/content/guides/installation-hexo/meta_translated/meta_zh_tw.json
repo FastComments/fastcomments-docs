@@ -1,0 +1,37 @@
+{
+  "name": "Hexo 安裝",
+  "pageHeader": "為 Hexo 網站新增即時留言功能",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:建立腳本檔案",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo 安裝"
+    },
+    {
+      "name": "步驟 2:新增 FastComments 程式碼",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo 安裝"
+    },
+    {
+      "name": "步驟 3:預覽與部署",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo 安裝"
+    },
+    {
+      "name": "停用主題留言功能",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo 安裝"
+    },
+    {
+      "name": "自訂設定",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo 安裝"
+    }
+  ]
+}

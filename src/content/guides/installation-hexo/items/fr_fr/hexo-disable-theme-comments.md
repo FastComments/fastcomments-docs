@@ -1,0 +1,5 @@
+De nombreux thèmes Hexo incluent des paramètres pour les systèmes de commentaires tiers. Si votre thème affiche déjà une section de commentaires, désactivez-la dans la configuration du thème afin que les articles n'affichent pas deux sections de commentaires.
+
+Le thème par défaut, `landscape`, affiche une section de commentaires sur les articles lorsque `disqus_shortname` est défini, ou lorsque `valine.enable` est `true` et que `appId` et `appKey` de Valine sont définis. Pour les désactiver, supprimez la valeur `disqus_shortname` et définissez `valine.enable` sur `false` dans la configuration du thème (`_config.landscape.yml` à la racine du site, ou le `_config.yml` du thème lui-même).
+
+Pour les autres thèmes, reportez-vous à la documentation du thème pour connaître le nom de ses paramètres de commentaires.

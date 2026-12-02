@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux articles de blog Hexo avec un script qui utilise l'API injector, afin que le widget se charge sur chaque article sans modifier les fichiers du thème.

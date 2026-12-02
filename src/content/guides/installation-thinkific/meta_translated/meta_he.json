@@ -1,0 +1,27 @@
+{
+  "name": "התקנת Thinkific",
+  "pageHeader": "הוספת תגובות לדפי אתר Thinkific",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: הוספת מקטע טקסט ומדיה",
+      "file": "thinkific-step-1.md",
+      "subCat": "התקנת Thinkific"
+    },
+    {
+      "name": "שלב 2: הדבקת קוד FastComments",
+      "file": "thinkific-step-2.md",
+      "subCat": "התקנת Thinkific"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "התקנת Thinkific"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "thinkific-customize.md",
+      "subCat": "התקנת Thinkific"
+    }
+  ]
+}

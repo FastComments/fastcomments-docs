@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS 설치",
+  "pageHeader": "Craft CMS 사이트에 실시간 댓글 기능 추가하기",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "엔트리 템플릿 찾기",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS 설치"
+    },
+    {
+      "name": "엔트리 템플릿에 위젯 추가하기",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS 설치"
+    },
+    {
+      "name": "공유 레이아웃에 위젯 추가하기",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS 다음 단계"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS 다음 단계"
+    }
+  ]
+}

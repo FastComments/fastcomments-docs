@@ -1,0 +1,37 @@
+{
+  "name": "Hexo-installatie",
+  "pageHeader": "Voeg live reacties toe aan Hexo-sites",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Maak een scriptbestand aan",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo-installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de FastComments-code toe",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo-installatie"
+    },
+    {
+      "name": "Stap 3: Bekijk een voorbeeld en implementeer",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo-installatie"
+    },
+    {
+      "name": "Reacties van het thema uitschakelen",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo-installatie"
+    }
+  ]
+}

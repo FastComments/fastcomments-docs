@@ -1,0 +1,1 @@
+Zamenjajte HubSpot komentarje na blogu s FastComments: izklopite izvorno komentiranje, nato dodajte pripomoček z blog Footer HTML ali kodirano predlogo blog objave.

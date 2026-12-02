@@ -1,0 +1,1 @@
+Thinkific 랜딩 페이지, 홈 페이지 및 커스텀 페이지에 스니펫을 Text & Media 섹션에 붙여넣어 FastComments 댓글 섹션을 추가하세요.

@@ -1,0 +1,1 @@
+HubSpot blog yorumlarını FastComments ile değiştirin: yerel yorumları kapatın, ardından widget'ı blog Footer HTML'si veya kodlanmış bir blog yazısı şablonuyla ekleyin.

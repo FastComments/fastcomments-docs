@@ -1,0 +1,1 @@
+Tumblr gönderi sayfalarına canlı yorumlar ekleyin; özel tema HTML'inizi düzenleyerek, her gönderi için Tumblr gönderi kimliğine (post ID) bağlı bir yorum dizisi oluşturun.

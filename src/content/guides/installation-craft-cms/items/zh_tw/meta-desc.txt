@@ -1,0 +1,1 @@
+透過在 Twig entry 模板中放置 FastComments 小工具，為 Craft CMS entries 新增即時留言，每個 entry 對應一個以 entry ID 作為鍵值的討論串。

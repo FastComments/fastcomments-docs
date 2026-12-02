@@ -1,0 +1,32 @@
+{
+  "name": "Namestitev Craft CMS",
+  "pageHeader": "Dodajanje komentarjev v živo spletnim stranem Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Poiščite predlogo vnosa",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Namestitev Craft CMS"
+    },
+    {
+      "name": "Dodajanje pripomočka v predlogo vnosa",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Namestitev Craft CMS"
+    },
+    {
+      "name": "Dodajanje pripomočka v skupno postavitev",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Namestitev Craft CMS"
+    },
+    {
+      "name": "Napake domene",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Nadaljnji koraki Craft CMS"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "craft-cms-customize.md",
+      "subCat": "Nadaljnji koraki Craft CMS"
+    }
+  ]
+}

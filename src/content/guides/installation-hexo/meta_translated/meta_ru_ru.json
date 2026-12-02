@@ -1,0 +1,37 @@
+{
+  "name": "Установка Hexo",
+  "pageHeader": "Добавьте живые комментарии на сайты Hexo",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Создайте файл скрипта",
+      "file": "hexo-step-1.md",
+      "subCat": "Установка Hexo"
+    },
+    {
+      "name": "Шаг 2: Добавьте код FastComments",
+      "file": "hexo-step-2.md",
+      "subCat": "Установка Hexo"
+    },
+    {
+      "name": "Шаг 3: Предпросмотр и развертывание",
+      "file": "hexo-step-3.md",
+      "subCat": "Установка Hexo"
+    },
+    {
+      "name": "Отключите комментарии темы",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Установка Hexo"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Установка Hexo"
+    },
+    {
+      "name": "Настройка",
+      "file": "hexo-customize.md",
+      "subCat": "Установка Hexo"
+    }
+  ]
+}

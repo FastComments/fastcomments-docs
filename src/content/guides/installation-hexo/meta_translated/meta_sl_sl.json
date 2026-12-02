@@ -1,0 +1,37 @@
+{
+  "name": "Namestitev Hexo",
+  "pageHeader": "Dodajanje komentarjev v živo na spletna mesta Hexo",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "1. korak: Ustvarjanje datoteke skripta",
+      "file": "hexo-step-1.md",
+      "subCat": "Namestitev Hexo"
+    },
+    {
+      "name": "2. korak: Dodajanje kode FastComments",
+      "file": "hexo-step-2.md",
+      "subCat": "Namestitev Hexo"
+    },
+    {
+      "name": "3. korak: Predogled in objava",
+      "file": "hexo-step-3.md",
+      "subCat": "Namestitev Hexo"
+    },
+    {
+      "name": "Onemogočanje komentarjev teme",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Namestitev Hexo"
+    },
+    {
+      "name": "Napake domen",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Namestitev Hexo"
+    },
+    {
+      "name": "Prilagoditve",
+      "file": "hexo-customize.md",
+      "subCat": "Namestitev Hexo"
+    }
+  ]
+}

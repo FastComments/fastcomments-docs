@@ -1,0 +1,32 @@
+{
+  "name": "Инсталација на Blogger",
+  "pageHeader": "Додајте коментаре уживо на Blogger блогове",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Отворите HTML уређивач теме",
+      "file": "blogger-step-1.md",
+      "subCat": "Инсталација на Blogger"
+    },
+    {
+      "name": "Корак 2: Додајте FastComments код у шаблон објаве",
+      "file": "blogger-step-2.md",
+      "subCat": "Инсталација на Blogger"
+    },
+    {
+      "name": "Корак 3: Сакријте Blogger коментаре",
+      "file": "blogger-step-3.md",
+      "subCat": "Инсталација на Blogger"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Инсталација на Blogger"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "blogger-customize.md",
+      "subCat": "Инсталација на Blogger"
+    }
+  ]
+}

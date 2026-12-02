@@ -1,0 +1,5 @@
+Komentarze na Tumblr są niezależne od komentarzy FastComments. Użytkownicy Tumblr komentują posty z pulpitu lub aplikacji mobilnych, a te komentarze pojawiają się w notatkach posta razem z polubieniami i reblogami. Komentarze pozostawione w widżecie FastComments nie pojawiają się w notatkach Tumblr, a komentarze z Tumblr nie pojawiają się w widżecie FastComments.
+
+Tumblr nie udostępnia ustawienia wyłączającego komentarze. Ustawienie `Comments`, po lewej stronie ustawień bloga, ogranicza jedynie, kto może komentować. Najbardziej restrykcyjny poziom pozwala na komentowanie tylko blogom, które obserwujesz.
+
+Motyw wyświetla notatki na stronach permalinków za pomocą zmiennej `{PostNotes}`, zwykle wewnątrz bloku `{block:PostNotes}`. Usunięcie tego bloku z kodu HTML motywu powoduje, że notatki, w tym komentarze Tumblr, przestają być wyświetlane na blogu. Notatki pozostają widoczne na pulpicie Tumblr i w aplikacjach.

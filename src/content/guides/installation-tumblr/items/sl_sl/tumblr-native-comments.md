@@ -1,0 +1,5 @@
+Tumblr komentarji so ločeni od FastComments komentarjev. Uporabniki Tumblr komentirajo objavo iz nadzorne plošče ali mobilnih aplikacij, ti komentarji pa se pojavijo v opombah objave skupaj z všečki in ponovnimi objavami. Komentarji, objavljeni v FastComments pripomočku, se ne pojavijo v Tumblr opombah, Tumblr komentarji pa se ne pojavijo v FastComments pripomočku.
+
+Tumblr ne ponuja nastavitve za izklop komentarjev. Nastavitev `Comments`, na levi strani nastavitev bloga, omejuje, kdo lahko komentira. Najbolj omejujoča raven dovoljuje komentarje le od blogov, ki jim sledite.
+
+Tema prikazuje opombe na straneh trajnih povezav prek spremenljivke `{PostNotes}`, običajno znotraj bloka `{block:PostNotes}`. Odstranitev tega bloka iz HTML-ja teme prepreči prikaz opomb, vključno s Tumblr komentarji, na blogu. Opombe ostanejo vidne na Tumblr nadzorni plošči in v aplikacijah.

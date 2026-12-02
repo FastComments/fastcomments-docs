@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot インストール",
+  "pageHeader": "HubSpot ブログにライブコメント機能を追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "HubSpot ブログのコメントを無効にする",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot インストール"
+    },
+    {
+      "name": "ブログフッターHTMLでFastCommentsを追加する",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot インストール"
+    },
+    {
+      "name": "コーディングされたブログ投稿テンプレートにFastCommentsを追加する",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot 次のステップ"
+    }
+  ]
+}

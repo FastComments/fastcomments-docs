@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση σε Duda",
+  "pageHeader": "Προσθήκη ζωντανών σχολίων σε ιστότοπους Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Προσθήκη σχολίων σε συγκεκριμένη σελίδα",
+      "file": "duda-page-step-1.md",
+      "subCat": "Προσθήκη σχολίων σε συγκεκριμένη σελίδα"
+    },
+    {
+      "name": "Προσθήκη σχολίων σε ανάρτηση ιστολογίου",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Προσθήκη σχολίων σε αναρτήσεις ιστολογίου"
+    },
+    {
+      "name": "Προσθήκη σχολίων σε όλες τις σελίδες",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Προσθήκη σχολίων σε όλες τις σελίδες"
+    },
+    {
+      "name": "Αφαίρεση σχολίων Disqus ή Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Επόμενα βήματα στο Duda"
+    },
+    {
+      "name": "Δοκιμή προσαρμοσμένου κώδικα",
+      "file": "duda-testing.md",
+      "subCat": "Επόμενα βήματα στο Duda"
+    },
+    {
+      "name": "Σφάλματα τομέα",
+      "file": "duda-domain-errors.md",
+      "subCat": "Επόμενα βήματα στο Duda"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "duda-customize.md",
+      "subCat": "Επόμενα βήματα στο Duda"
+    }
+  ]
+}

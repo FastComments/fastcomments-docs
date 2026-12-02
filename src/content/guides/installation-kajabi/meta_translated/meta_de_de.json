@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi Installation",
+  "pageHeader": "Kommentare zu Kajabi-Kursen und -Seiten hinzufügen",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Kajabi-Kurskommentare deaktivieren",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi-Kursinstallation"
+    },
+    {
+      "name": "Schritt 2: Lektionsseiten-Vorlage öffnen",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi-Kursinstallation"
+    },
+    {
+      "name": "Schritt 3: FastComments-Code hinzufügen",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi-Kursinstallation"
+    },
+    {
+      "name": "Benutzerdefinierten Codeblock hinzufügen",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi-Webseiteninstallation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Fehlerbehebung und Anpassung"
+    },
+    {
+      "name": "Anpassung",
+      "file": "kajabi-customize.md",
+      "subCat": "Fehlerbehebung und Anpassung"
+    }
+  ]
+}

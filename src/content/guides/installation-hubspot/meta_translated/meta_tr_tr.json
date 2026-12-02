@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot Kurulumu",
+  "pageHeader": "HubSpot Bloglarına Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "HubSpot Blog Yorumlarını Kapatma",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot Kurulumu"
+    },
+    {
+      "name": "Blog Alt Bilgisi HTML'i ile FastComments Ekleme",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot Kurulumu"
+    },
+    {
+      "name": "Kodlanmış Bir Blog Yazısı Şablonuna FastComments Ekleme",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot Sonraki Adımlar"
+    }
+  ]
+}

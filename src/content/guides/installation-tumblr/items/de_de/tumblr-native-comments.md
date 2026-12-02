@@ -1,0 +1,5 @@
+Tumblr-Kommentare sind von FastComments-Kommentaren getrennt. Tumblr-Nutzer kommentieren einen Beitrag über das Dashboard oder die mobilen Apps, und diese Kommentare erscheinen in den Notizen des Beitrags zusammen mit Likes und Reblogs. Kommentare, die im FastComments-Widget hinterlassen werden, erscheinen nicht in den Tumblr-Notizen, und Tumblr-Kommentare erscheinen nicht im FastComments-Widget.
+
+Tumblr bietet keine Einstellung, mit der sich Kommentare deaktivieren lassen. Die Einstellung `Comments` auf der linken Seite der Blog-Einstellungen legt fest, wer kommentieren darf. Die restriktivste Stufe erlaubt Kommentare nur von Blogs, denen du folgst.
+
+Ein Theme zeigt Notizen auf Permalink-Seiten über die Variable `{PostNotes}` an, meist innerhalb eines `{block:PostNotes}`-Blocks. Wenn dieser Block aus dem Theme-HTML entfernt wird, werden Notizen, einschließlich Tumblr-Kommentaren, nicht mehr auf dem Blog angezeigt. Notizen bleiben im Tumblr-Dashboard und in den Apps sichtbar.

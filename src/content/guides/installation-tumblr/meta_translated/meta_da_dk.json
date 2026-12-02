@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr Installation",
+  "pageHeader": "Tilføj Live Kommentarer til Tumblr Blogs",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Aktivér det Brugerdefinerede Tema",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr Installation"
+    },
+    {
+      "name": "Trin 2: Åbn Temaets HTML-editor",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr Installation"
+    },
+    {
+      "name": "Trin 3: Tilføj FastComments-koden til Postskabelonen",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr Installation"
+    },
+    {
+      "name": "Trin 4: Vis det Brugerdefinerede Tema på Mobil",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr Installation"
+    },
+    {
+      "name": "Tumblr Kommentarer og Noter",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr Installation"
+    }
+  ]
+}

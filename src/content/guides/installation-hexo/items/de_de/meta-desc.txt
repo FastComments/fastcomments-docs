@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu Hexo-Blogbeiträgen mit einem Skript hinzu, das die Injector-API verwendet, sodass das Widget auf jedem Beitrag geladen wird, ohne Theme-Dateien bearbeiten zu müssen.

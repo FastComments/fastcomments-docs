@@ -1,0 +1,3 @@
+Οι επιλογές styling και widget περιγράφονται στην [Τεκμηρίωση Προσαρμογής](/guide-customizations-and-configuration.html).
+
+Οι επιλογές που ορίζονται σε κώδικα τοποθετούνται στο αντικείμενο που περνάει στο `window.FastCommentsUI` στον κώδικα του theme από το Βήμα 3. Επιλογές που δεν απαιτούν κώδικα μπορούν να οριστούν στο [Widget Customization UI](https://fastcomments.com/auth/my-account/customize-widget).

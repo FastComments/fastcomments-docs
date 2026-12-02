@@ -1,0 +1,32 @@
+{
+  "name": "Namestitev HubSpot",
+  "pageHeader": "Dodajanje komentarjev v živo na HubSpot bloge",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Izklop komentarjev na HubSpot blogu",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Namestitev HubSpot"
+    },
+    {
+      "name": "Dodajanje FastComments prek HTML noge bloga",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Namestitev HubSpot"
+    },
+    {
+      "name": "Dodajanje FastComments v kodirano predlogo objave na blogu",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Namestitev HubSpot"
+    },
+    {
+      "name": "Napake domen",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Nadaljnji koraki HubSpot"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "hubspot-customize.md",
+      "subCat": "Nadaljnji koraki HubSpot"
+    }
+  ]
+}

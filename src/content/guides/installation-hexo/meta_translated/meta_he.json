@@ -1,0 +1,37 @@
+{
+  "name": "התקנת Hexo",
+  "pageHeader": "הוספת תגובות חיות לאתרי Hexo",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: יצירת קובץ סקריפט",
+      "file": "hexo-step-1.md",
+      "subCat": "התקנת Hexo"
+    },
+    {
+      "name": "שלב 2: הוספת קוד FastComments",
+      "file": "hexo-step-2.md",
+      "subCat": "התקנת Hexo"
+    },
+    {
+      "name": "שלב 3: תצוגה מקדימה ופריסה",
+      "file": "hexo-step-3.md",
+      "subCat": "התקנת Hexo"
+    },
+    {
+      "name": "השבתת תגובות של ערכת העיצוב",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "התקנת Hexo"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "hexo-domain-errors.md",
+      "subCat": "התקנת Hexo"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "hexo-customize.md",
+      "subCat": "התקנת Hexo"
+    }
+  ]
+}

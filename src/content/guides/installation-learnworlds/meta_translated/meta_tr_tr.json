@@ -1,0 +1,42 @@
+{
+  "name": "LearnWorlds Kurulumu",
+  "pageHeader": "LearnWorlds Kurslarına ve Sayfalarına Yorumlar Ekleyin",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Bir Embed Öğrenme Etkinliği Oluşturun",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "LearnWorlds Kurs Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Kurs Kodunu Yapıştırın",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "LearnWorlds Kurs Kurulumu"
+    },
+    {
+      "name": "Adım 3: Yerel Kurs Tartışma Sekmesini Gizleyin",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "LearnWorlds Kurs Kurulumu"
+    },
+    {
+      "name": "Adım 1: Bir Embed Bölümü Ekleyin",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "LearnWorlds Site Sayfası Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Sayfa Kodunu Yapıştırın",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "LearnWorlds Site Sayfası Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "LearnWorlds Sorun Giderme ve Özelleştirme"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "learnworlds-customize.md",
+      "subCat": "LearnWorlds Sorun Giderme ve Özelleştirme"
+    }
+  ]
+}

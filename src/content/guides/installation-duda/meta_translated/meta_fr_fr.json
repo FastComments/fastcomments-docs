@@ -1,0 +1,42 @@
+{
+  "name": "Installation Duda",
+  "pageHeader": "Ajouter les commentaires en direct aux sites Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Ajouter des commentaires à une page spécifique",
+      "file": "duda-page-step-1.md",
+      "subCat": "Ajouter des commentaires à une page spécifique"
+    },
+    {
+      "name": "Ajouter des commentaires à un article de blog",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Ajouter des commentaires aux articles de blog"
+    },
+    {
+      "name": "Ajouter des commentaires à toutes les pages",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Ajouter des commentaires à toutes les pages"
+    },
+    {
+      "name": "Supprimer les commentaires Disqus ou Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Prochaines étapes Duda"
+    },
+    {
+      "name": "Tester le code personnalisé",
+      "file": "duda-testing.md",
+      "subCat": "Prochaines étapes Duda"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "duda-domain-errors.md",
+      "subCat": "Prochaines étapes Duda"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "duda-customize.md",
+      "subCat": "Prochaines étapes Duda"
+    }
+  ]
+}

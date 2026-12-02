@@ -1,0 +1,37 @@
+{
+  "name": "Teachable インストール",
+  "pageHeader": "Teachable レッスンにコメントを追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: Teachable のレッスンコメントをオフにする",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable インストール"
+    },
+    {
+      "name": "ステップ2: カスタムコードブロックを追加する",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable インストール"
+    },
+    {
+      "name": "ステップ3: FastComments のコードを貼り付ける",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable インストール"
+    },
+    {
+      "name": "ステップ4: プレビューして公開する",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable インストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable インストール"
+    }
+  ]
+}

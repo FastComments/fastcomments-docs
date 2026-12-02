@@ -1,0 +1,5 @@
+Tumblr komentari su odvojeni od FastComments komentara. Tumblr korisnici komentarišu objavu sa kontrolne table ili iz mobilnih aplikacija, i ti komentari se pojavljuju u napomenama objave zajedno sa lajkovima i reblogovima. Komentari ostavljeni u FastComments vidžetu se ne pojavljuju u Tumblr napomenama, a Tumblr komentari se ne pojavljuju u FastComments vidžetu.
+
+Tumblr ne nudi podešavanje koje isključuje komentare. Podešavanje `Comments`, na levoj strani podešavanja bloga, ograničava ko može da komentariše. Najrestriktivniji nivo dozvoljava komentare samo sa blogova koje pratite.
+
+Tema prikazuje napomene na stranicama permalinka putem promenljive `{PostNotes}`, obično unutar bloka `{block:PostNotes}`. Uklanjanje tog bloka iz HTML-a teme sprečava prikaz napomena, uključujući Tumblr komentare, na blogu. Napomene ostaju vidljive na Tumblr kontrolnoj tabli i u aplikacijama.

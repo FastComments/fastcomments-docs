@@ -1,0 +1,27 @@
+{
+  "name": "Instalacja Thinkific",
+  "pageHeader": "Dodawanie komentarzy do stron witryny Thinkific",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Dodaj sekcję Tekst i media",
+      "file": "thinkific-step-1.md",
+      "subCat": "Instalacja Thinkific"
+    },
+    {
+      "name": "Krok 2: Wklej kod FastComments",
+      "file": "thinkific-step-2.md",
+      "subCat": "Instalacja Thinkific"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Instalacja Thinkific"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "thinkific-customize.md",
+      "subCat": "Instalacja Thinkific"
+    }
+  ]
+}

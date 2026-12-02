@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a las páginas de publicaciones de Tumblr editando el HTML de tu tema personalizado, con un hilo de comentarios por publicación vinculado al ID de la publicación de Tumblr.

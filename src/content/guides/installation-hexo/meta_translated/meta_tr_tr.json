@@ -1,0 +1,37 @@
+{
+  "name": "Hexo Kurulumu",
+  "pageHeader": "Hexo Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Betik Dosyası Oluşturun",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Kodunu Ekleyin",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo Kurulumu"
+    },
+    {
+      "name": "Adım 3: Önizleme ve Dağıtım",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo Kurulumu"
+    },
+    {
+      "name": "Tema Yorumlarını Devre Dışı Bırakma",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo Kurulumu"
+    }
+  ]
+}

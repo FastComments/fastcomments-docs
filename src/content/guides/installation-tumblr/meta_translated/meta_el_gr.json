@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση σε Tumblr",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστολόγια Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Ενεργοποίηση του Προσαρμοσμένου Θέματος",
+      "file": "tumblr-step-1.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    },
+    {
+      "name": "Βήμα 2: Άνοιγμα του Επεξεργαστή HTML του Θέματος",
+      "file": "tumblr-step-2.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    },
+    {
+      "name": "Βήμα 3: Προσθήκη του Κώδικα FastComments στο Πρότυπο Ανάρτησης",
+      "file": "tumblr-step-3.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    },
+    {
+      "name": "Βήμα 4: Εμφάνιση του Προσαρμοσμένου Θέματος σε Κινητά",
+      "file": "tumblr-step-4.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    },
+    {
+      "name": "Σχόλια και Σημειώσεις Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "tumblr-customize.md",
+      "subCat": "Εγκατάσταση σε Tumblr"
+    }
+  ]
+}

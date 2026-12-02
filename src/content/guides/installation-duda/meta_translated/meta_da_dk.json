@@ -1,0 +1,42 @@
+{
+  "name": "Duda Installation",
+  "pageHeader": "Tilføj Live Kommentering til Duda-sider",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Tilføj Kommentarer til en Specifik Side",
+      "file": "duda-page-step-1.md",
+      "subCat": "Tilføj Kommentarer til en Specifik Side"
+    },
+    {
+      "name": "Tilføj Kommentarer til et Blogindlæg",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Tilføj Kommentarer til Blogindlæg"
+    },
+    {
+      "name": "Tilføj Kommentarer til Alle Sider",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Tilføj Kommentarer til Alle Sider"
+    },
+    {
+      "name": "Fjern Disqus eller Facebook Kommentarer",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda Næste Trin"
+    },
+    {
+      "name": "Test af Brugerdefineret Kode",
+      "file": "duda-testing.md",
+      "subCat": "Duda Næste Trin"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda Næste Trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "duda-customize.md",
+      "subCat": "Duda Næste Trin"
+    }
+  ]
+}

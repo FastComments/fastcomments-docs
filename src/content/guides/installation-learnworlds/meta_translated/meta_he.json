@@ -1,0 +1,42 @@
+{
+  "name": "התקנת LearnWorlds",
+  "pageHeader": "הוספת תגובות לקורסים ולדפים של LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: יצירת פעילות למידה מוטמעת (Embed)",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "התקנת קורס ב-LearnWorlds"
+    },
+    {
+      "name": "שלב 2: הדבקת קוד הקורס של FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "התקנת קורס ב-LearnWorlds"
+    },
+    {
+      "name": "שלב 3: הסתרת כרטיסיית הדיון המובנית של הקורס",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "התקנת קורס ב-LearnWorlds"
+    },
+    {
+      "name": "שלב 1: הוספת מקטע מוטמע (Embed)",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "התקנת דף אתר ב-LearnWorlds"
+    },
+    {
+      "name": "שלב 2: הדבקת קוד הדף של FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "התקנת דף אתר ב-LearnWorlds"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "פתרון תקלות והתאמה אישית ב-LearnWorlds"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "learnworlds-customize.md",
+      "subCat": "פתרון תקלות והתאמה אישית ב-LearnWorlds"
+    }
+  ]
+}

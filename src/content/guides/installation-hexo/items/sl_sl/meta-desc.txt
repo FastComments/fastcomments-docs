@@ -1,0 +1,1 @@
+Dodajte komentarje v živo objavam na Hexo blogu s skripto, ki uporablja injector API, tako da se widget naloži na vsaki objavi brez urejanja datotek teme.

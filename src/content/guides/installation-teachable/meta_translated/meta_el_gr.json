@@ -1,0 +1,37 @@
+{
+  "name": "Εγκατάσταση στο Teachable",
+  "pageHeader": "Προσθέστε Σχόλια στα Μαθήματα του Teachable",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Απενεργοποιήστε τα Σχόλια Μαθημάτων του Teachable",
+      "file": "teachable-step-1.md",
+      "subCat": "Εγκατάσταση στο Teachable"
+    },
+    {
+      "name": "Βήμα 2: Προσθέστε ένα Μπλοκ Προσαρμοσμένου Κώδικα",
+      "file": "teachable-step-2.md",
+      "subCat": "Εγκατάσταση στο Teachable"
+    },
+    {
+      "name": "Βήμα 3: Επικολλήστε τον Κώδικα του FastComments",
+      "file": "teachable-step-3.md",
+      "subCat": "Εγκατάσταση στο Teachable"
+    },
+    {
+      "name": "Βήμα 4: Προεπισκόπηση και Δημοσίευση",
+      "file": "teachable-step-4.md",
+      "subCat": "Εγκατάσταση στο Teachable"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Εγκατάσταση στο Teachable"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "teachable-customize.md",
+      "subCat": "Εγκατάσταση στο Teachable"
+    }
+  ]
+}

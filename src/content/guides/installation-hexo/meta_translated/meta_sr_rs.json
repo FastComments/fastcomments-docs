@@ -1,0 +1,37 @@
+{
+  "name": "Hexo инсталација",
+  "pageHeader": "Додајте коментаре уживо на Hexo сајтове",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Креирајте датотеку скрипте",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo инсталација"
+    },
+    {
+      "name": "Корак 2: Додајте FastComments код",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo инсталација"
+    },
+    {
+      "name": "Корак 3: Прегледајте и примените",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo инсталација"
+    },
+    {
+      "name": "Онемогућите коментаре теме",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo инсталација"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo инсталација"
+    }
+  ]
+}

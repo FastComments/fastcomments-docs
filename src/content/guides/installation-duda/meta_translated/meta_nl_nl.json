@@ -1,0 +1,42 @@
+{
+  "name": "Duda-installatie",
+  "pageHeader": "Live reacties toevoegen aan Duda-sites",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Reacties toevoegen aan een specifieke pagina",
+      "file": "duda-page-step-1.md",
+      "subCat": "Reacties toevoegen aan een specifieke pagina"
+    },
+    {
+      "name": "Reacties toevoegen aan een blogpost",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Reacties toevoegen aan blogposts"
+    },
+    {
+      "name": "Reacties toevoegen aan alle pagina's",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Reacties toevoegen aan alle pagina's"
+    },
+    {
+      "name": "Disqus- of Facebook-reacties verwijderen",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda vervolgstappen"
+    },
+    {
+      "name": "Aangepaste code testen",
+      "file": "duda-testing.md",
+      "subCat": "Duda vervolgstappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "duda-customize.md",
+      "subCat": "Duda vervolgstappen"
+    }
+  ]
+}

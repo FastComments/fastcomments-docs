@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot 安装",
+  "pageHeader": "为 HubSpot 博客添加实时评论",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "关闭 HubSpot 博客评论",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot 安装"
+    },
+    {
+      "name": "通过博客页脚 HTML 添加 FastComments",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot 安装"
+    },
+    {
+      "name": "将 FastComments 添加到自定义编码的博客文章模板",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot 后续步骤"
+    }
+  ]
+}

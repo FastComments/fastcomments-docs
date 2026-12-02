@@ -1,0 +1,37 @@
+{
+  "name": "התקנת Kajabi",
+  "pageHeader": "הוספת תגובות לקורסים ולדפים של Kajabi",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: כיבוי תגובות בקורס Kajabi",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "התקנת קורס Kajabi"
+    },
+    {
+      "name": "שלב 2: פתיחת תבנית דף השיעור",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "התקנת קורס Kajabi"
+    },
+    {
+      "name": "שלב 3: הוספת קוד FastComments",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "התקנת קורס Kajabi"
+    },
+    {
+      "name": "הוספת בלוק קוד מותאם אישית",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "התקנת דף אתר Kajabi"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "פתרון בעיות והתאמה אישית"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "kajabi-customize.md",
+      "subCat": "פתרון בעיות והתאמה אישית"
+    }
+  ]
+}

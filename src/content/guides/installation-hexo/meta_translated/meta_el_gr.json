@@ -1,0 +1,37 @@
+{
+  "name": "Εγκατάσταση Hexo",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους Hexo",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Δημιουργία Αρχείου Script",
+      "file": "hexo-step-1.md",
+      "subCat": "Εγκατάσταση Hexo"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του Κώδικα FastComments",
+      "file": "hexo-step-2.md",
+      "subCat": "Εγκατάσταση Hexo"
+    },
+    {
+      "name": "Βήμα 3: Προεπισκόπηση και Ανάπτυξη",
+      "file": "hexo-step-3.md",
+      "subCat": "Εγκατάσταση Hexo"
+    },
+    {
+      "name": "Απενεργοποίηση Σχολίων του Θέματος",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Εγκατάσταση Hexo"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Εγκατάσταση Hexo"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "hexo-customize.md",
+      "subCat": "Εγκατάσταση Hexo"
+    }
+  ]
+}

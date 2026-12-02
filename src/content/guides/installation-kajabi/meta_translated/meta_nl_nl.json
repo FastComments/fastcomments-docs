@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi Installatie",
+  "pageHeader": "Reacties toevoegen aan Kajabi Cursussen en Pagina's",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Kajabi Cursusreacties Uitschakelen",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi Cursusinstallatie"
+    },
+    {
+      "name": "Stap 2: Open de Lespagina Template",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi Cursusinstallatie"
+    },
+    {
+      "name": "Stap 3: Voeg de FastComments Code Toe",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi Cursusinstallatie"
+    },
+    {
+      "name": "Voeg een Aangepast Codeblok Toe",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi Websitepagina Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Probleemoplossing en Aanpassing"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "kajabi-customize.md",
+      "subCat": "Probleemoplossing en Aanpassing"
+    }
+  ]
+}

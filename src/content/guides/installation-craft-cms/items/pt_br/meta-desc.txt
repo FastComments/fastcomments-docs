@@ -1,0 +1,1 @@
+Adicione comentários ao vivo às entradas do Craft CMS colocando o widget do FastComments em um template de entrada Twig, com um thread por entrada identificado pelo ID da entrada.

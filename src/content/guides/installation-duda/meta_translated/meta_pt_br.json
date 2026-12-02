@@ -1,0 +1,42 @@
+{
+  "name": "Instalação no Duda",
+  "pageHeader": "Adicione Comentários ao Vivo a Sites Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adicionar Comentários a uma Página Específica",
+      "file": "duda-page-step-1.md",
+      "subCat": "Adicionar Comentários a uma Página Específica"
+    },
+    {
+      "name": "Adicionar Comentários a uma Postagem de Blog",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Adicionar Comentários a Postagens de Blog"
+    },
+    {
+      "name": "Adicionar Comentários a Todas as Páginas",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Adicionar Comentários a Todas as Páginas"
+    },
+    {
+      "name": "Remover Comentários do Disqus ou Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Próximos Passos no Duda"
+    },
+    {
+      "name": "Testando Código Personalizado",
+      "file": "duda-testing.md",
+      "subCat": "Próximos Passos no Duda"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "duda-domain-errors.md",
+      "subCat": "Próximos Passos no Duda"
+    },
+    {
+      "name": "Personalização",
+      "file": "duda-customize.md",
+      "subCat": "Próximos Passos no Duda"
+    }
+  ]
+}

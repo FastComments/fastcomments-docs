@@ -1,0 +1,1 @@
+在 Premier 课程模板中使用 Code 块将 FastComments 添加到 Kajabi 课程课程中，或使用 Custom Code 块将其添加到网站页面。

@@ -1,0 +1,1 @@
+[inline-code-start]Text & Media[inline-code-end] セクションにスニペットを貼り付けることで、Thinkificのランディングページ、ホームページ、カスタムページにFastCommentsのコメントセクションを追加できます。

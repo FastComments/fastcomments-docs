@@ -1,0 +1,3 @@
+Ako stranica ili post na blogu već ima Disqus Comments widget ili Facebook Comments widget, izbrišite taj widget sa stranice ili posta i ponovno ih objavite, kako bi posjetitelji vidjeli samo jednu sekciju za komentare.
+
+Duda dokumentacija navodi da je Facebook ukinuo svoj Comments widget 10. veljače 2026. Stranice koje još sadrže Facebook Comments widget i dalje rade, ali widget više ne prikazuje sadržaj, a Duda preporučuje njegovo uklanjanje.

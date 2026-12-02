@@ -1,0 +1,32 @@
+{
+  "name": "Instalación de Craft CMS",
+  "pageHeader": "Añadir comentarios en vivo a sitios de Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Encuentra la plantilla de entrada",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Instalación de Craft CMS"
+    },
+    {
+      "name": "Añade el widget a la plantilla de entrada",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Instalación de Craft CMS"
+    },
+    {
+      "name": "Añadir el widget a un diseño compartido",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Instalación de Craft CMS"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Siguientes pasos con Craft CMS"
+    },
+    {
+      "name": "Personalización",
+      "file": "craft-cms-customize.md",
+      "subCat": "Siguientes pasos con Craft CMS"
+    }
+  ]
+}

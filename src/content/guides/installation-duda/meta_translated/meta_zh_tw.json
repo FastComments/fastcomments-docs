@@ -1,0 +1,42 @@
+{
+  "name": "Duda 安裝指南",
+  "pageHeader": "為 Duda 網站新增即時留言功能",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "為特定頁面新增留言",
+      "file": "duda-page-step-1.md",
+      "subCat": "為特定頁面新增留言"
+    },
+    {
+      "name": "為部落格文章新增留言",
+      "file": "duda-blog-step-1.md",
+      "subCat": "為部落格文章新增留言"
+    },
+    {
+      "name": "為所有頁面新增留言",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "為所有頁面新增留言"
+    },
+    {
+      "name": "移除 Disqus 或 Facebook 留言",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda 後續步驟"
+    },
+    {
+      "name": "測試自訂程式碼",
+      "file": "duda-testing.md",
+      "subCat": "Duda 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "duda-customize.md",
+      "subCat": "Duda 後續步驟"
+    }
+  ]
+}

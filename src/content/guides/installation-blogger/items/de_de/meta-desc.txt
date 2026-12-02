@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu Blogger hinzu, indem Sie den Theme-HTML-Code bearbeiten, mit einem Thread pro Beitrag, der an die Beitrags-ID gekoppelt ist, und dann die integrierten Blogger-Kommentare ausblenden.

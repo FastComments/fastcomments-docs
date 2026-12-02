@@ -1,0 +1,42 @@
+{
+  "name": "Instalação do LearnWorlds",
+  "pageHeader": "Adicionar Comentários aos Cursos e Páginas do LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Criar uma Atividade de Aprendizagem Incorporada",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Instalação de Curso no LearnWorlds"
+    },
+    {
+      "name": "Passo 2: Colar o Código de Curso do FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Instalação de Curso no LearnWorlds"
+    },
+    {
+      "name": "Passo 3: Ocultar a Aba Nativa de Discussão do Curso",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Instalação de Curso no LearnWorlds"
+    },
+    {
+      "name": "Passo 1: Adicionar uma Seção Incorporada",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Instalação de Página do Site no LearnWorlds"
+    },
+    {
+      "name": "Passo 2: Colar o Código de Página do FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Instalação de Página do Site no LearnWorlds"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "Solução de Problemas e Personalização do LearnWorlds"
+    },
+    {
+      "name": "Personalização",
+      "file": "learnworlds-customize.md",
+      "subCat": "Solução de Problemas e Personalização do LearnWorlds"
+    }
+  ]
+}

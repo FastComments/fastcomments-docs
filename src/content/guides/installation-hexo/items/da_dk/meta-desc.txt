@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Hexo-blogindlæg med et script, der bruger injector API'en, så widgetten indlæses på hvert indlæg uden at redigere temafiler.

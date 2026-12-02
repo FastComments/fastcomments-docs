@@ -1,0 +1,32 @@
+{
+  "name": "Установка Craft CMS",
+  "pageHeader": "Добавление комментариев в реальном времени на сайты Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Найдите шаблон записи",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Установка Craft CMS"
+    },
+    {
+      "name": "Добавление виджета в шаблон записи",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Установка Craft CMS"
+    },
+    {
+      "name": "Добавление виджета в общий макет",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Установка Craft CMS"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Дальнейшие шаги в Craft CMS"
+    },
+    {
+      "name": "Настройка",
+      "file": "craft-cms-customize.md",
+      "subCat": "Дальнейшие шаги в Craft CMS"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Namestitev Kajabi",
+  "pageHeader": "Dodajanje komentarjev na tečaje in strani Kajabi",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "1. korak: Izklop komentarjev tečaja Kajabi",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Namestitev tečaja Kajabi"
+    },
+    {
+      "name": "2. korak: Odpiranje predloge strani lekcije",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Namestitev tečaja Kajabi"
+    },
+    {
+      "name": "3. korak: Dodajanje kode FastComments",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Namestitev tečaja Kajabi"
+    },
+    {
+      "name": "Dodajanje bloka po meri s kodo",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Namestitev na spletni strani Kajabi"
+    },
+    {
+      "name": "Napake domene",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Odpravljanje težav in prilagoditve"
+    },
+    {
+      "name": "Prilagoditve",
+      "file": "kajabi-customize.md",
+      "subCat": "Odpravljanje težav in prilagoditve"
+    }
+  ]
+}

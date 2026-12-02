@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Hexo-blogposts met een script dat de injector API gebruikt, zodat de widget op elke post laadt zonder themabestanden te bewerken.

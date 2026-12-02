@@ -1,0 +1,5 @@
+このガイドでは、Hexoで構築されたサイトの投稿にFastCommentsのライブコメントウィジェットを追加します。
+
+Hexoにはコメントシステムが含まれていません。テーマは独自のテンプレートと設定を通じてコメントを追加します。このガイドの方法では、サイトの `scripts` フォルダ内のスクリプトからHexoのinjector APIを使用するため、テーマファイルを編集する必要がなく、どのテーマでも動作します。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

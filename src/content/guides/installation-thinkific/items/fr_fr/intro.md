@@ -1,0 +1,5 @@
+FastComments peut être ajouté aux pages créées avec le Thinkific Site Builder. La section Texte et médias du Site Builder dispose d'une vue code qui accepte du HTML personnalisé, et c'est là que le snippet FastComments est collé.
+
+La section Texte et médias est disponible sur les pages de présentation des cours, les pages de présentation des communautés, les pages de présentation des offres groupées, les pages « Bientôt disponible », la page d'accueil et les pages personnalisées. Ce guide ne couvre pas le contenu des leçons dans le Course Player.
+
+Ce tutoriel nécessite un compte FastComments. Connectez-vous avant de copier le snippet de code afin qu'il contienne l'identifiant de tenant de votre compte. [Vous pouvez créer un compte ici.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

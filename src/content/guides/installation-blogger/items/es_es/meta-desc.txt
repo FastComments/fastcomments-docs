@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a Blogger editando el HTML del tema, con un hilo por publicación vinculado al ID de la publicación, y luego oculta los comentarios integrados de Blogger.

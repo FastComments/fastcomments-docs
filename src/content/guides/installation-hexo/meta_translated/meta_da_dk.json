@@ -1,0 +1,37 @@
+{
+  "name": "Hexo Installation",
+  "pageHeader": "Tilføj Live Kommentarer til Hexo Sider",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Opret en Scriptfil",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo Installation"
+    },
+    {
+      "name": "Trin 2: Tilføj FastComments Koden",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo Installation"
+    },
+    {
+      "name": "Trin 3: Forhåndsvis og Udrul",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo Installation"
+    },
+    {
+      "name": "Deaktivér Tema Kommentarer",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo Installation"
+    }
+  ]
+}

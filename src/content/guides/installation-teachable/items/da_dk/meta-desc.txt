@@ -1,0 +1,1 @@
+Tilføj FastComments til Teachable-lektioner med Custom Code-blokken, angiv et kommentartråd-ID pr. lektion, og slå native studenterkommentarer fra.

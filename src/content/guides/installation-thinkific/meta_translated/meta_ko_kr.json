@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific 설치",
+  "pageHeader": "Thinkific 사이트 페이지에 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 텍스트 및 미디어 섹션 추가",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific 설치"
+    },
+    {
+      "name": "2단계: FastComments 코드 붙여넣기",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific 설치"
+    },
+    {
+      "name": "사용자 정의",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific 설치"
+    }
+  ]
+}

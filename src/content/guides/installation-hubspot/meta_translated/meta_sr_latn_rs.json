@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot Instalacija",
+  "pageHeader": "Dodajte komentare uživo na HubSpot blogove",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Isključite HubSpot komentare na blogu",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot Instalacija"
+    },
+    {
+      "name": "Dodajte FastComments putem HTML-a podnožja bloga",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot Instalacija"
+    },
+    {
+      "name": "Dodajte FastComments u kodirani šablon blog objave",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot Instalacija"
+    },
+    {
+      "name": "Greške domena",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot Sledeći koraci"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot Sledeći koraci"
+    }
+  ]
+}

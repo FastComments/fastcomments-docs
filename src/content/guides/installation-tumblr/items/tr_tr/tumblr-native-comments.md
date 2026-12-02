@@ -1,0 +1,5 @@
+Tumblr yorumları, FastComments yorumlarından ayrıdır. Tumblr kullanıcıları bir gönderiye panodan veya mobil uygulamalardan yorum yapar ve bu yorumlar, beğeniler ve yeniden bloglamalarla birlikte gönderinin notlarında görünür. FastComments widget'ında bırakılan yorumlar Tumblr notlarında görünmez ve Tumblr yorumları FastComments widget'ında görünmez.
+
+Tumblr, yorumları kapatmaya yarayan bir ayar sunmaz. Blog ayarlarının sol tarafındaki `Comments` ayarı, kimlerin yorum yapabileceğini sınırlar. En kısıtlayıcı seviye, yalnızca takip ettiğiniz blogların yorum yapmasına izin verir.
+
+Bir tema, `{PostNotes}` değişkeni aracılığıyla, genellikle bir `{block:PostNotes}` bloğu içinde, notları kalıcı bağlantı sayfalarında görüntüler. Bu bloğu tema HTML'sinden kaldırmak, Tumblr yorumları dahil notların blogda görüntülenmesini durdurur. Notlar, Tumblr panosunda ve uygulamalarda görünmeye devam eder.

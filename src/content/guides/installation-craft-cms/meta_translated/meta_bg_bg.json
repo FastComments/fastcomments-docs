@@ -1,0 +1,32 @@
+{
+  "name": "Инсталиране на Craft CMS",
+  "pageHeader": "Добавяне на коментари на живо към сайтове с Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Намиране на шаблона за запис",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Инсталиране на Craft CMS"
+    },
+    {
+      "name": "Добавяне на уиджета към шаблона за запис",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Инсталиране на Craft CMS"
+    },
+    {
+      "name": "Добавяне на уиджета към споделен шаблон",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Инсталиране на Craft CMS"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Следващи стъпки с Craft CMS"
+    },
+    {
+      "name": "Персонализация",
+      "file": "craft-cms-customize.md",
+      "subCat": "Следващи стъпки с Craft CMS"
+    }
+  ]
+}

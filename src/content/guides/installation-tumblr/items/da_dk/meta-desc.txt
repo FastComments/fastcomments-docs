@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Tumblr-opslagssider ved at redigere din brugerdefinerede tema-HTML, med én kommentartråd pr. opslag knyttet til Tumblr-opslagets ID.

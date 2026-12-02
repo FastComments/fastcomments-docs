@@ -1,0 +1,32 @@
+{
+  "name": "Installation sur Blogger",
+  "pageHeader": "Ajouter des commentaires en direct aux blogs Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Étape 1 : Ouvrir l'éditeur HTML du thème",
+      "file": "blogger-step-1.md",
+      "subCat": "Installation sur Blogger"
+    },
+    {
+      "name": "Étape 2 : Ajouter le code FastComments au modèle d'article",
+      "file": "blogger-step-2.md",
+      "subCat": "Installation sur Blogger"
+    },
+    {
+      "name": "Étape 3 : Masquer les commentaires Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Installation sur Blogger"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Installation sur Blogger"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "blogger-customize.md",
+      "subCat": "Installation sur Blogger"
+    }
+  ]
+}

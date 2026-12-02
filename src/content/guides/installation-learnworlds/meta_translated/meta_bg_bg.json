@@ -1,0 +1,42 @@
+{
+  "name": "Инсталиране на LearnWorlds",
+  "pageHeader": "Добавяне на коментари към курсове и страници в LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Създаване на учебна дейност тип Embed",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Инсталиране на курс в LearnWorlds"
+    },
+    {
+      "name": "Стъпка 2: Поставяне на кода на курса от FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Инсталиране на курс в LearnWorlds"
+    },
+    {
+      "name": "Стъпка 3: Скриване на раздела за дискусии по подразбиране",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Инсталиране на курс в LearnWorlds"
+    },
+    {
+      "name": "Стъпка 1: Добавяне на секция тип Embed",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Инсталиране на страница в LearnWorlds"
+    },
+    {
+      "name": "Стъпка 2: Поставяне на кода на страницата от FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Инсталиране на страница в LearnWorlds"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "Отстраняване на проблеми и персонализация в LearnWorlds"
+    },
+    {
+      "name": "Персонализация",
+      "file": "learnworlds-customize.md",
+      "subCat": "Отстраняване на проблеми и персонализация в LearnWorlds"
+    }
+  ]
+}

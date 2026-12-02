@@ -1,0 +1,5 @@
+このガイドでは、ブログのテーマHTMLを編集することで、FastCommentsのライブコメントウィジェットをBloggerブログの投稿ページに追加します。
+
+コードはテーマに一度追加するだけで、既存の投稿にも今後の投稿にも適用されます。各投稿には、Bloggerの投稿IDによって識別される独自のコメントスレッドが割り当てられます。
+
+このガイドにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

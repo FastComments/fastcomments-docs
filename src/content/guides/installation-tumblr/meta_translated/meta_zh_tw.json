@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr 安裝指南",
+  "pageHeader": "為 Tumblr 部落格新增即時留言功能",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:啟用自訂主題",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr 安裝指南"
+    },
+    {
+      "name": "步驟 2:開啟主題 HTML 編輯器",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr 安裝指南"
+    },
+    {
+      "name": "步驟 3:將 FastComments 程式碼加入文章範本",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr 安裝指南"
+    },
+    {
+      "name": "步驟 4:在行動裝置上顯示自訂主題",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr 安裝指南"
+    },
+    {
+      "name": "Tumblr 留言與備註",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr 安裝指南"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr 安裝指南"
+    },
+    {
+      "name": "自訂設定",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr 安裝指南"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Aggiungi commenti live a Blogger modificando l'HTML del tema, con un thread per post associato all'ID del post, poi nascondi i commenti integrati di Blogger.

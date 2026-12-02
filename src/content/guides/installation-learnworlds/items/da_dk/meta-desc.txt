@@ -1,0 +1,1 @@
+Tilføj FastComments til LearnWorlds-kurser med en Embed-læringsaktivitet, eller til sider på sitet med en Embed-sektion, og skjul den indbyggede Discussion-fane.

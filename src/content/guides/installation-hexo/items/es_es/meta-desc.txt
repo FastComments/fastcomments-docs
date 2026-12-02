@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a las publicaciones del blog de Hexo con un script que utiliza la API del injector, de modo que el widget se cargue en cada publicación sin necesidad de editar los archivos del tema.

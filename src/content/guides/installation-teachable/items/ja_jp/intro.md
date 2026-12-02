@@ -1,0 +1,7 @@
+FastCommentsは、TeachableのレッスンエディターのCustom Codeブロックを使用して、Teachableのコースレッスンに追加できます。
+
+このチュートリアルにはFastCommentsアカウントが必要です。手順に従う前にサインインすると、このページのコードスニペットにアカウントのテナントIDが含まれます。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)
+
+Teachableでは、Builderプラン以上でレッスンにカスタムコードを埋め込むことができます。レガシープランのスクールでは、Basicプラン以上が必要です。
+
+Custom Codeブロックは、各レッスンに個別に追加する必要があります。

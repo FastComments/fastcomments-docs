@@ -1,0 +1,5 @@
+Viele Hexo-Themes enthalten Einstellungen für Kommentar-Systeme von Drittanbietern. Wenn Ihr Theme bereits einen Kommentarbereich rendert, deaktivieren Sie diesen in der Theme-Konfiguration, damit Beiträge nicht zwei Kommentarbereiche anzeigen.
+
+Das Standard-Theme, `landscape`, rendert einen Kommentarbereich in Beiträgen, wenn `disqus_shortname` gesetzt ist, oder wenn `valine.enable` auf `true` steht und die Valine-Werte `appId` und `appKey` gesetzt sind. Um diese zu deaktivieren, entfernen Sie den Wert `disqus_shortname` und setzen Sie `valine.enable` auf `false` in der Theme-Konfiguration (`_config.landscape.yml` im Site-Stammverzeichnis, oder die eigene `_config.yml` des Themes).
+
+Für andere Themes finden Sie in der Dokumentation des Themes die Namen der zugehörigen Kommentar-Einstellungen.

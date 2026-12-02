@@ -1,0 +1,32 @@
+{
+  "name": "Blogger Installation",
+  "pageHeader": "Tilføj live-kommentarer til Blogger-blogs",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Åbn temaets HTML-editor",
+      "file": "blogger-step-1.md",
+      "subCat": "Blogger Installation"
+    },
+    {
+      "name": "Trin 2: Tilføj FastComments-koden til indlægsskabelonen",
+      "file": "blogger-step-2.md",
+      "subCat": "Blogger Installation"
+    },
+    {
+      "name": "Trin 3: Skjul Blogger-kommentarer",
+      "file": "blogger-step-3.md",
+      "subCat": "Blogger Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Blogger Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "blogger-customize.md",
+      "subCat": "Blogger Installation"
+    }
+  ]
+}

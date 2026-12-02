@@ -1,0 +1,1 @@
+Tilføj FastComments til Kajabi-kursuslektioner med en kodeblok i Premier-lektionsskabelonen, eller til websideer med en brugerdefineret kodeblok (Custom Code block).

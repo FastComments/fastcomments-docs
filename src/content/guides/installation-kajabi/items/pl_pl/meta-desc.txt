@@ -1,0 +1,1 @@
+Dodaj FastComments do lekcji kursów Kajabi za pomocą bloku Code w szablonie lekcji Premier, lub do stron internetowych za pomocą bloku Custom Code.

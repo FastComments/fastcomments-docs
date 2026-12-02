@@ -1,0 +1,1 @@
+在 Kajabi 課程課堂中，可透過 Premier 課堂範本中的 Code 區塊新增 FastComments；或在網站頁面中，透過 Custom Code 區塊新增。

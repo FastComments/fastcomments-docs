@@ -1,0 +1,37 @@
+{
+  "name": "Teachable instalacija",
+  "pageHeader": "Dodajte komentare na Teachable lekcije",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Isključite komentare na Teachable lekcijama",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable instalacija"
+    },
+    {
+      "name": "Korak 2: Dodajte blok prilagođenog koda",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable instalacija"
+    },
+    {
+      "name": "Korak 3: Nalepite FastComments kod",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable instalacija"
+    },
+    {
+      "name": "Korak 4: Pregledajte i objavite",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable instalacija"
+    },
+    {
+      "name": "Greške domena",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable instalacija"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable instalacija"
+    }
+  ]
+}

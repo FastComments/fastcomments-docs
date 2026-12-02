@@ -1,0 +1,1 @@
+Zamijenite HubSpot blog komentare s FastComments: isključite izvorne komentare, a zatim dodajte widget putem blog Footer HTML-a ili prilagođenog predloška blog posta.

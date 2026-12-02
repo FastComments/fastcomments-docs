@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à Blogger en modifiant le HTML du thème, avec un fil de discussion par article identifié par l'ID de l'article, puis masquez les commentaires intégrés de Blogger.

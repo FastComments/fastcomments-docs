@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do wpisów na blogu Hexo za pomocą skryptu wykorzystującego API injector, dzięki czemu widżet ładuje się na każdym wpisie bez edycji plików motywu.

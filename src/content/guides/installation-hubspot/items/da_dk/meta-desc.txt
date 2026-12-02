@@ -1,0 +1,1 @@
+Erstat HubSpot-blogkommentarer med FastComments: sluk for indbygget kommentering, og tilføj derefter widgetten med blog Footer HTML eller en kodet blogpost-skabelon.

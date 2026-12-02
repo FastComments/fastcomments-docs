@@ -1,0 +1,1 @@
+Adicione comentários ao vivo ao Blogger editando o HTML do tema, com um thread por postagem vinculado ao ID da postagem, e depois oculte os comentários integrados do Blogger.

@@ -1,0 +1,32 @@
+{
+  "name": "Bloggerインストール",
+  "pageHeader": "Bloggerブログにライブコメント機能を追加する",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: テーマHTMLエディターを開く",
+      "file": "blogger-step-1.md",
+      "subCat": "Bloggerインストール"
+    },
+    {
+      "name": "ステップ2: 投稿テンプレートにFastCommentsコードを追加する",
+      "file": "blogger-step-2.md",
+      "subCat": "Bloggerインストール"
+    },
+    {
+      "name": "ステップ3: Bloggerのコメントを非表示にする",
+      "file": "blogger-step-3.md",
+      "subCat": "Bloggerインストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Bloggerインストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "blogger-customize.md",
+      "subCat": "Bloggerインストール"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "블로거 설치",
+  "pageHeader": "블로거 블로그에 실시간 댓글 추가하기",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 테마 HTML 편집기 열기",
+      "file": "blogger-step-1.md",
+      "subCat": "블로거 설치"
+    },
+    {
+      "name": "2단계: 게시물 템플릿에 FastComments 코드 추가",
+      "file": "blogger-step-2.md",
+      "subCat": "블로거 설치"
+    },
+    {
+      "name": "3단계: 블로거 댓글 숨기기",
+      "file": "blogger-step-3.md",
+      "subCat": "블로거 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "blogger-domain-errors.md",
+      "subCat": "블로거 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "blogger-customize.md",
+      "subCat": "블로거 설치"
+    }
+  ]
+}

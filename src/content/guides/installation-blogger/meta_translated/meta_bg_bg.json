@@ -1,0 +1,32 @@
+{
+  "name": "Инсталиране в Blogger",
+  "pageHeader": "Добавете коментиране на живо към блогове в Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Отворете HTML редактора на темата",
+      "file": "blogger-step-1.md",
+      "subCat": "Инсталиране в Blogger"
+    },
+    {
+      "name": "Стъпка 2: Добавете кода на FastComments към шаблона на публикацията",
+      "file": "blogger-step-2.md",
+      "subCat": "Инсталиране в Blogger"
+    },
+    {
+      "name": "Стъпка 3: Скрийте коментарите на Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Инсталиране в Blogger"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Инсталиране в Blogger"
+    },
+    {
+      "name": "Персонализация",
+      "file": "blogger-customize.md",
+      "subCat": "Инсталиране в Blogger"
+    }
+  ]
+}

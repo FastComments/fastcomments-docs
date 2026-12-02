@@ -1,0 +1,1 @@
+通过将代码片段粘贴到 Text & Media（文本与媒体）区块中，即可在 Thinkific 落地页、主页和自定义页面中添加 FastComments 评论区域。

@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev LearnWorlds",
+  "pageHeader": "Dodajanje komentarjev na tečaje in strani LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Ustvarite učno aktivnost vdelave",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Namestitev tečaja LearnWorlds"
+    },
+    {
+      "name": "Korak 2: Prilepite kodo tečaja FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Namestitev tečaja LearnWorlds"
+    },
+    {
+      "name": "Korak 3: Skrijte izvorni zavihek za diskusijo tečaja",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Namestitev tečaja LearnWorlds"
+    },
+    {
+      "name": "Korak 1: Dodajte razdelek za vdelavo",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Namestitev strani spletnega mesta LearnWorlds"
+    },
+    {
+      "name": "Korak 2: Prilepite kodo strani FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Namestitev strani spletnega mesta LearnWorlds"
+    },
+    {
+      "name": "Napake domene",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "Odpravljanje težav in prilagoditev LearnWorlds"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "learnworlds-customize.md",
+      "subCat": "Odpravljanje težav in prilagoditev LearnWorlds"
+    }
+  ]
+}

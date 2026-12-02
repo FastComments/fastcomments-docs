@@ -1,0 +1,1 @@
+Hexo blog yazılarına canlı yorumlar ekleyin; injector API'sini kullanan bir betikle, tema dosyalarını düzenlemeye gerek kalmadan widget her yazıda yüklensin.

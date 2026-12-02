@@ -1,0 +1,32 @@
+{
+  "name": "Installation HubSpot",
+  "pageHeader": "Ajouter les commentaires en direct aux blogs HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Désactiver les commentaires du blog HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Installation HubSpot"
+    },
+    {
+      "name": "Ajouter FastComments via le HTML du pied de page du blog",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Installation HubSpot"
+    },
+    {
+      "name": "Ajouter FastComments à un modèle d'article de blog codé",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Installation HubSpot"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Prochaines étapes HubSpot"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "hubspot-customize.md",
+      "subCat": "Prochaines étapes HubSpot"
+    }
+  ]
+}

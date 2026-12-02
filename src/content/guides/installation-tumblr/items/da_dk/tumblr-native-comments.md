@@ -1,0 +1,5 @@
+Tumblr-kommentarer er adskilt fra FastComments-kommentarer. Tumblr-brugere kommenterer på et opslag fra dashboardet eller mobilappsene, og disse kommentarer vises i opslagets notes sammen med likes og reblogs. Kommentarer, der efterlades i FastComments-widgetten, vises ikke i Tumblr-notes, og Tumblr-kommentarer vises ikke i FastComments-widgetten.
+
+Tumblr tilbyder ikke en indstilling, der slår kommentarer fra. Indstillingen `Comments` i venstre side af blogindstillingerne begrænser, hvem der kan kommentere. Det mest restriktive niveau tillader kun kommentarer fra blogs, du følger.
+
+Et tema viser notes på permalink-sider via variablen `{PostNotes}`, normalt inde i en `{block:PostNotes}`-blok. Fjernelse af denne blok fra temaets HTML stopper visningen af notes, herunder Tumblr-kommentarer, på bloggen. Notes forbliver synlige på Tumblr-dashboardet og i appsene.

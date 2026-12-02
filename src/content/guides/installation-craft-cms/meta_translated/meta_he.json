@@ -1,0 +1,32 @@
+{
+  "name": "התקנת Craft CMS",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "מציאת תבנית הכניסה",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "התקנת Craft CMS"
+    },
+    {
+      "name": "הוספת הווידג'ט לתבנית הכניסה",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "התקנת Craft CMS"
+    },
+    {
+      "name": "הוספת הווידג'ט לפריסה משותפת",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "התקנת Craft CMS"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "הצעדים הבאים ב-Craft CMS"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "craft-cms-customize.md",
+      "subCat": "הצעדים הבאים ב-Craft CMS"
+    }
+  ]
+}

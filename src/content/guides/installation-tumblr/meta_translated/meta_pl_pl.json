@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja na Tumblr",
+  "pageHeader": "Dodaj komentarze na żywo do blogów Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Włącz motyw niestandardowy",
+      "file": "tumblr-step-1.md",
+      "subCat": "Instalacja na Tumblr"
+    },
+    {
+      "name": "Krok 2: Otwórz edytor HTML motywu",
+      "file": "tumblr-step-2.md",
+      "subCat": "Instalacja na Tumblr"
+    },
+    {
+      "name": "Krok 3: Dodaj kod FastComments do szablonu wpisu",
+      "file": "tumblr-step-3.md",
+      "subCat": "Instalacja na Tumblr"
+    },
+    {
+      "name": "Krok 4: Pokaż motyw niestandardowy na urządzeniach mobilnych",
+      "file": "tumblr-step-4.md",
+      "subCat": "Instalacja na Tumblr"
+    },
+    {
+      "name": "Komentarze i notatki Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Instalacja na Tumblr"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Instalacja na Tumblr"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "tumblr-customize.md",
+      "subCat": "Instalacja na Tumblr"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Teachable Installation",
+  "pageHeader": "Tilføj kommentarer til Teachable-lektioner",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Slå kommentarer til Teachable-lektioner fra",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Trin 2: Tilføj en brugerdefineret kodeblok",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Trin 3: Indsæt FastComments-koden",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Trin 4: Forhåndsvis og udgiv",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable Installation"
+    }
+  ]
+}

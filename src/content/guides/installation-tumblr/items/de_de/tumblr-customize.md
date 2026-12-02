@@ -1,0 +1,3 @@
+Styling- und Widget-Optionen sind in der [Customization-Dokumentation](/guide-customizations-and-configuration.html) beschrieben.
+
+Optionen, die im Code gesetzt werden, gehören in das Objekt, das an `window.FastCommentsUI` im Theme-Code aus Schritt 3 übergeben wird. Optionen, die keinen Code erfordern, können in der [Widget-Customization-UI](https://fastcomments.com/auth/my-account/customize-widget) festgelegt werden.

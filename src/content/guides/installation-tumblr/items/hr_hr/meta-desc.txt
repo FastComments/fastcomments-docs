@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Tumblr stranice objava uređivanjem HTML-a prilagođene teme, s jednom niti komentara po objavi vezanom uz ID Tumblr objave.

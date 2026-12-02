@@ -1,0 +1,32 @@
+{
+  "name": "Instalacja na Bloggerze",
+  "pageHeader": "Dodaj komentarze na żywo do blogów na Bloggerze",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Otwórz edytor HTML motywu",
+      "file": "blogger-step-1.md",
+      "subCat": "Instalacja na Bloggerze"
+    },
+    {
+      "name": "Krok 2: Dodaj kod FastComments do szablonu wpisu",
+      "file": "blogger-step-2.md",
+      "subCat": "Instalacja na Bloggerze"
+    },
+    {
+      "name": "Krok 3: Ukryj komentarze Bloggera",
+      "file": "blogger-step-3.md",
+      "subCat": "Instalacja na Bloggerze"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Instalacja na Bloggerze"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "blogger-customize.md",
+      "subCat": "Instalacja na Bloggerze"
+    }
+  ]
+}

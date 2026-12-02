@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do stron postów Tumblr, edytując HTML własnego motywu, z jednym wątkiem komentarzy na post, powiązanym z identyfikatorem postu Tumblr.

@@ -1,0 +1,1 @@
+Ajoutez une section de commentaires FastComments aux pages de destination Thinkific, à la page d'accueil et aux pages personnalisées en collant le snippet dans une section Texte et Média.

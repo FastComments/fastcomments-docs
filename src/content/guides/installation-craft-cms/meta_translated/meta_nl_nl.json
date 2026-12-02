@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS-installatie",
+  "pageHeader": "Live reacties toevoegen aan Craft CMS-sites",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Vind het entry-sjabloon",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS-installatie"
+    },
+    {
+      "name": "Voeg de widget toe aan het entry-sjabloon",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS-installatie"
+    },
+    {
+      "name": "Widget toevoegen aan een gedeelde layout",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS vervolgstappen"
+    }
+  ]
+}

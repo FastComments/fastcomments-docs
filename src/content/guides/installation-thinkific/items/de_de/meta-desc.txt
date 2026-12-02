@@ -1,0 +1,1 @@
+Fügen Sie einen FastComments-Kommentarbereich zu Thinkific-Landingpages, der Startseite und benutzerdefinierten Seiten hinzu, indem Sie den Snippet in einen Text & Media-Abschnitt einfügen.

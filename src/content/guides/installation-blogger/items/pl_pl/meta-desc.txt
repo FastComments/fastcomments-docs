@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do Bloggera, edytując HTML motywu, z jednym wątkiem na post powiązanym z ID posta, a następnie ukryj wbudowane komentarze Bloggera.

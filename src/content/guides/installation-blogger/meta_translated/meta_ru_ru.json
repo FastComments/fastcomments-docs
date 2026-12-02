@@ -1,0 +1,32 @@
+{
+  "name": "Установка на Blogger",
+  "pageHeader": "Добавьте живые комментарии в блоги Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Откройте редактор HTML темы",
+      "file": "blogger-step-1.md",
+      "subCat": "Установка на Blogger"
+    },
+    {
+      "name": "Шаг 2: Добавьте код FastComments в шаблон записи",
+      "file": "blogger-step-2.md",
+      "subCat": "Установка на Blogger"
+    },
+    {
+      "name": "Шаг 3: Скройте комментарии Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Установка на Blogger"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Установка на Blogger"
+    },
+    {
+      "name": "Настройка",
+      "file": "blogger-customize.md",
+      "subCat": "Установка на Blogger"
+    }
+  ]
+}

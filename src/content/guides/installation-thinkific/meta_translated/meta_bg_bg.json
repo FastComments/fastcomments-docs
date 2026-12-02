@@ -1,0 +1,27 @@
+{
+  "name": "Инсталация на Thinkific",
+  "pageHeader": "Добавяне на коментари към страниците на Thinkific сайт",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Добавете секция Текст и медия",
+      "file": "thinkific-step-1.md",
+      "subCat": "Инсталация на Thinkific"
+    },
+    {
+      "name": "Стъпка 2: Поставете кода на FastComments",
+      "file": "thinkific-step-2.md",
+      "subCat": "Инсталация на Thinkific"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Инсталация на Thinkific"
+    },
+    {
+      "name": "Персонализация",
+      "file": "thinkific-customize.md",
+      "subCat": "Инсталация на Thinkific"
+    }
+  ]
+}

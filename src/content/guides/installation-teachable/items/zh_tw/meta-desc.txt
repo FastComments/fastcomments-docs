@@ -1,0 +1,1 @@
+使用 Custom Code 區塊將 FastComments 加入 Teachable 課程，為每個課程設定留言串 ID，並關閉原生學生留言功能。

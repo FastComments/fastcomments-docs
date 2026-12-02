@@ -1,0 +1,3 @@
+Les options de style et de widget sont décrites dans la [Documentation de personnalisation](/guide-customizations-and-configuration.html).
+
+Les options définies dans le code vont dans l'objet passé à `window.FastCommentsUI` dans le code du thème de l'étape 2. Les options ne nécessitant pas de code peuvent être définies dans l'[interface de personnalisation du widget](https://fastcomments.com/auth/my-account/customize-widget).

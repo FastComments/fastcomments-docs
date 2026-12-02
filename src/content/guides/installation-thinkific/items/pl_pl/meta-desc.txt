@@ -1,0 +1,1 @@
+Dodaj sekcję komentarzy FastComments do stron docelowych Thinkific, strony głównej i stron niestandardowych, wklejając fragment kodu do sekcji Text & Media.

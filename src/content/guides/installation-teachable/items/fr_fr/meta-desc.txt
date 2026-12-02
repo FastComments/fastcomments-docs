@@ -1,0 +1,1 @@
+Ajoutez FastComments aux leçons Teachable avec le bloc Custom Code, définissez un ID de fil de commentaires par leçon et désactivez les commentaires natifs des étudiants.

@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a un sitio de Duda con el widget HTML: en una página, en publicaciones de blog individuales, o en todas las páginas colocando el widget en el pie de página.

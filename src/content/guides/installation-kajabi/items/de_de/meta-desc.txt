@@ -1,0 +1,1 @@
+Fügen Sie FastComments zu Kajabi-Kurslektionen mit einem Code-Block in der Premier-Lektionvorlage hinzu, oder zu Website-Seiten mit einem Custom Code-Block.

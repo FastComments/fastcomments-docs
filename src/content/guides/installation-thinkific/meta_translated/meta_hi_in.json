@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific इंस्टॉलेशन",
+  "pageHeader": "Thinkific साइट पेजों पर टिप्पणियाँ जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: टेक्स्ट और मीडिया सेक्शन जोड़ें",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: FastComments कोड पेस्ट करें",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific इंस्टॉलेशन"
+    }
+  ]
+}

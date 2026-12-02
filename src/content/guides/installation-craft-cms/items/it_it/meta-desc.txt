@@ -1,0 +1,1 @@
+Aggiungi commenti in tempo reale alle voci di Craft CMS inserendo il widget FastComments in un template di voce Twig, con un thread per voce identificato dall'ID della voce.

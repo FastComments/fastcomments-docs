@@ -1,0 +1,1 @@
+Dodajte komentarje v živo na Blogger z urejanjem HTML teme, z eno nitjo na objavo, vezano na ID objave, nato pa skrijte Bloggerjeve vgrajene komentarje.

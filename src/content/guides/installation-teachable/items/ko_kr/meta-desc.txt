@@ -1,0 +1,1 @@
+Custom Code 블록을 사용하여 Teachable 강의에 FastComments를 추가하고, 강의마다 댓글 스레드 ID를 설정하며, 기본 학생 댓글 기능을 끄세요.

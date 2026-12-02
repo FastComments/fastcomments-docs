@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr इंस्टॉलेशन",
+  "pageHeader": "Tumblr ब्लॉग्स में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: कस्टम थीम सक्षम करें",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: थीम HTML एडिटर खोलें",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: पोस्ट टेम्पलेट में FastComments कोड जोड़ें",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 4: मोबाइल पर कस्टम थीम दिखाएं",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    },
+    {
+      "name": "Tumblr कमेंट्स और नोट्स",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियां",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr इंस्टॉलेशन"
+    }
+  ]
+}

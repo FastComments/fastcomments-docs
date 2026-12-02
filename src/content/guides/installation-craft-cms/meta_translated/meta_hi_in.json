@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS इंस्टॉलेशन",
+  "pageHeader": "Craft CMS साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "एंट्री टेम्पलेट खोजें",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS इंस्टॉलेशन"
+    },
+    {
+      "name": "एंट्री टेम्पलेट में विजेट जोड़ें",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS इंस्टॉलेशन"
+    },
+    {
+      "name": "साझा लेआउट में विजेट जोड़ना",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS अगले कदम"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS अगले कदम"
+    }
+  ]
+}

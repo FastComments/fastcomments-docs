@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific Kurulumu",
+  "pageHeader": "Thinkific Site Sayfalarına Yorum Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Metin ve Medya Bölümü Ekleme",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Kodunu Yapıştırma",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific Kurulumu"
+    }
+  ]
+}

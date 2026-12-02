@@ -1,0 +1,37 @@
+{
+  "name": "Instalacja Teachable",
+  "pageHeader": "Dodaj komentarze do lekcji Teachable",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Wyłącz komentarze do lekcji w Teachable",
+      "file": "teachable-step-1.md",
+      "subCat": "Instalacja Teachable"
+    },
+    {
+      "name": "Krok 2: Dodaj blok niestandardowego kodu",
+      "file": "teachable-step-2.md",
+      "subCat": "Instalacja Teachable"
+    },
+    {
+      "name": "Krok 3: Wklej kod FastComments",
+      "file": "teachable-step-3.md",
+      "subCat": "Instalacja Teachable"
+    },
+    {
+      "name": "Krok 4: Podgląd i publikacja",
+      "file": "teachable-step-4.md",
+      "subCat": "Instalacja Teachable"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Instalacja Teachable"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "teachable-customize.md",
+      "subCat": "Instalacja Teachable"
+    }
+  ]
+}

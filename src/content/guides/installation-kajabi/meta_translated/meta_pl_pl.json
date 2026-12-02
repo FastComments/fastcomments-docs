@@ -1,0 +1,37 @@
+{
+  "name": "Instalacja Kajabi",
+  "pageHeader": "Dodawanie komentarzy do kursów i stron Kajabi",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Wyłącz komentarze w kursie Kajabi",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Instalacja kursu Kajabi"
+    },
+    {
+      "name": "Krok 2: Otwórz szablon strony lekcji",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Instalacja kursu Kajabi"
+    },
+    {
+      "name": "Krok 3: Dodaj kod FastComments",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Instalacja kursu Kajabi"
+    },
+    {
+      "name": "Dodaj blok kodu niestandardowego",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Instalacja strony internetowej Kajabi"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Rozwiązywanie problemów i dostosowywanie"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "kajabi-customize.md",
+      "subCat": "Rozwiązywanie problemów i dostosowywanie"
+    }
+  ]
+}

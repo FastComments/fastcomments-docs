@@ -1,0 +1,37 @@
+{
+  "name": "Teachable Installatie",
+  "pageHeader": "Reacties toevoegen aan Teachable-lessen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Zet de reacties van Teachable-lessen uit",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable Installatie"
+    },
+    {
+      "name": "Stap 2: Voeg een aangepast codeblok toe",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable Installatie"
+    },
+    {
+      "name": "Stap 3: Plak de FastComments-code",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable Installatie"
+    },
+    {
+      "name": "Stap 4: Bekijk een voorbeeld en publiceer",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable Installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable Installatie"
+    }
+  ]
+}

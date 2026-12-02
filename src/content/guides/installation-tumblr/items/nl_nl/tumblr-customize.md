@@ -1,0 +1,3 @@
+Styling- en widgetopties worden beschreven in de [Customization Documentatie](/guide-customizations-and-configuration.html).
+
+Opties die in code worden ingesteld, gaan in het object dat wordt doorgegeven aan `window.FastCommentsUI` in de themacode van Stap 3. Opties die geen code vereisen, kunnen worden ingesteld in de [Widget Customization UI](https://fastcomments.com/auth/my-account/customize-widget).

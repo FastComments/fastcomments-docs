@@ -1,0 +1,42 @@
+{
+  "name": "Duda Kurulumu",
+  "pageHeader": "Duda Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Belirli Bir Sayfaya Yorum Ekleme",
+      "file": "duda-page-step-1.md",
+      "subCat": "Belirli Bir Sayfaya Yorum Ekleme"
+    },
+    {
+      "name": "Blog Yazısına Yorum Ekleme",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Blog Yazılarına Yorum Ekleme"
+    },
+    {
+      "name": "Tüm Sayfalara Yorum Ekleme",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Tüm Sayfalara Yorum Ekleme"
+    },
+    {
+      "name": "Disqus veya Facebook Yorumlarını Kaldırma",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda Sonraki Adımlar"
+    },
+    {
+      "name": "Özel Kodu Test Etme",
+      "file": "duda-testing.md",
+      "subCat": "Duda Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "duda-customize.md",
+      "subCat": "Duda Sonraki Adımlar"
+    }
+  ]
+}

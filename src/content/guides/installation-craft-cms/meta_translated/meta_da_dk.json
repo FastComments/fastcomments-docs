@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS Installation",
+  "pageHeader": "Tilføj live-kommentering til Craft CMS-sider",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Find entry-skabelonen",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Tilføj widgeten til entry-skabelonen",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Tilføj widgeten til et delt layout",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS Næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS Næste trin"
+    }
+  ]
+}

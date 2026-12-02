@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Craft CMS unose postavljanjem FastComments vidžeta u Twig šablon unosa, sa jednom niti po unosu, ključanom po ID-u unosa.

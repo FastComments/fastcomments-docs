@@ -1,0 +1,42 @@
+{
+  "name": "Инсталиране в Tumblr",
+  "pageHeader": "Добавете коментари на живо към блоговете в Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Активирайте персонализираната тема",
+      "file": "tumblr-step-1.md",
+      "subCat": "Инсталиране в Tumblr"
+    },
+    {
+      "name": "Стъпка 2: Отворете HTML редактора на темата",
+      "file": "tumblr-step-2.md",
+      "subCat": "Инсталиране в Tumblr"
+    },
+    {
+      "name": "Стъпка 3: Добавете кода на FastComments към шаблона за публикации",
+      "file": "tumblr-step-3.md",
+      "subCat": "Инсталиране в Tumblr"
+    },
+    {
+      "name": "Стъпка 4: Покажете персонализираната тема на мобилни устройства",
+      "file": "tumblr-step-4.md",
+      "subCat": "Инсталиране в Tumblr"
+    },
+    {
+      "name": "Коментари и бележки в Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Инсталиране в Tumblr"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Инсталиране в Tumblr"
+    },
+    {
+      "name": "Персонализация",
+      "file": "tumblr-customize.md",
+      "subCat": "Инсталиране в Tumblr"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot 설치",
+  "pageHeader": "HubSpot 블로그에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "HubSpot 블로그 댓글 끄기",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot 설치"
+    },
+    {
+      "name": "블로그 푸터 HTML로 FastComments 추가",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot 설치"
+    },
+    {
+      "name": "코딩된 블로그 포스트 템플릿에 FastComments 추가",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot 다음 단계"
+    }
+  ]
+}

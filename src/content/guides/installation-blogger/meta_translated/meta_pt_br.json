@@ -1,0 +1,32 @@
+{
+  "name": "Instalação no Blogger",
+  "pageHeader": "Adicione Comentários ao Vivo aos Blogs do Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Abra o Editor HTML do Tema",
+      "file": "blogger-step-1.md",
+      "subCat": "Instalação no Blogger"
+    },
+    {
+      "name": "Passo 2: Adicione o Código do FastComments ao Modelo de Postagem",
+      "file": "blogger-step-2.md",
+      "subCat": "Instalação no Blogger"
+    },
+    {
+      "name": "Passo 3: Oculte os Comentários do Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Instalação no Blogger"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Instalação no Blogger"
+    },
+    {
+      "name": "Personalização",
+      "file": "blogger-customize.md",
+      "subCat": "Instalação no Blogger"
+    }
+  ]
+}

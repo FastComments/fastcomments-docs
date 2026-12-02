@@ -1,0 +1,3 @@
+Wenn eine Seite oder ein Blogbeitrag bereits ein Disqus Comments Widget oder ein Facebook Comments Widget enthält, löschen Sie dieses Widget von der Seite oder dem Beitrag und veröffentlichen Sie ihn erneut, damit Besucher nur einen Kommentarbereich sehen.
+
+Dudas Dokumentation besagt, dass Facebook sein Comments Widget am 10. Februar 2026 eingestellt hat. Websites, die das Facebook Comments Widget noch enthalten, funktionieren weiterhin, aber das Widget zeigt keinen Inhalt mehr an, und Duda empfiehlt, es zu entfernen.

@@ -1,0 +1,32 @@
+{
+  "name": "Встановлення Craft CMS",
+  "pageHeader": "Додайте коментування в реальному часі на сайти Craft CMS",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Знайдіть шаблон запису",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Встановлення Craft CMS"
+    },
+    {
+      "name": "Додайте віджет до шаблону запису",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Встановлення Craft CMS"
+    },
+    {
+      "name": "Додавання віджета до спільного макета",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Встановлення Craft CMS"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Наступні кроки Craft CMS"
+    },
+    {
+      "name": "Налаштування",
+      "file": "craft-cms-customize.md",
+      "subCat": "Наступні кроки Craft CMS"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Blogger-installatie",
+  "pageHeader": "Live reacties toevoegen aan Blogger-blogs",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Open de HTML-editor van het thema",
+      "file": "blogger-step-1.md",
+      "subCat": "Blogger-installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de FastComments-code toe aan het berichtsjabloon",
+      "file": "blogger-step-2.md",
+      "subCat": "Blogger-installatie"
+    },
+    {
+      "name": "Stap 3: Verberg Blogger-reacties",
+      "file": "blogger-step-3.md",
+      "subCat": "Blogger-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Blogger-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "blogger-customize.md",
+      "subCat": "Blogger-installatie"
+    }
+  ]
+}

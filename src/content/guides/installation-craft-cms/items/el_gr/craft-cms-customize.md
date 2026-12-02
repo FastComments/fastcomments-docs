@@ -1,0 +1,5 @@
+Το στυλ και η συμπεριφορά του widget μπορούν να αλλάξουν ώστε να ταιριάζουν με τον ιστότοπό σας, είτε μέσω της σελίδας προσαρμογής widget του FastComments είτε προσθέτοντας επιλογές στο αντικείμενο ρυθμίσεων στο snippet.
+
+Δείτε την [Τεκμηρίωση Προσαρμογής](/guide-customizations-and-configuration.html) για τις διαθέσιμες επιλογές.
+
+Για να εμφανίζονται οι συνδεδεμένοι χρήστες του Craft ως συγγραφείς των σχολίων, χρησιμοποιήστε το [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). Το hash επαλήθευσης SSO είναι ένα hash HMAC-SHA256 που υπολογίζεται με το API secret του FastComments, επομένως πρέπει να δημιουργείται σε κώδικα PHP στον διακομιστή και να περνάει στο template. Μην το υπολογίζετε σε JavaScript στον browser και μην εκθέτετε το API secret στην έξοδο ενός template.

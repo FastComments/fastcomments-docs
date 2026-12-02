@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Blogger ved at redigere temaets HTML, med én tråd pr. indlæg knyttet til indlæggets ID, og skjul derefter Bloggers indbyggede kommentarer.

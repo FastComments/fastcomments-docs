@@ -1,0 +1,1 @@
+Aggiungi commenti live agli articoli del blog Hexo con uno script che utilizza l'injector API, così il widget viene caricato su ogni articolo senza modificare i file del tema.

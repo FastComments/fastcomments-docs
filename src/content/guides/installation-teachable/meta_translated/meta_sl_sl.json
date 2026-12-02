@@ -1,0 +1,37 @@
+{
+  "name": "Namestitev Teachable",
+  "pageHeader": "Dodajanje komentarjev k lekcijam Teachable",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Izklopite komentarje lekcij Teachable",
+      "file": "teachable-step-1.md",
+      "subCat": "Namestitev Teachable"
+    },
+    {
+      "name": "Korak 2: Dodajte blok po meri s kodo",
+      "file": "teachable-step-2.md",
+      "subCat": "Namestitev Teachable"
+    },
+    {
+      "name": "Korak 3: Prilepite kodo FastComments",
+      "file": "teachable-step-3.md",
+      "subCat": "Namestitev Teachable"
+    },
+    {
+      "name": "Korak 4: Predogled in objava",
+      "file": "teachable-step-4.md",
+      "subCat": "Namestitev Teachable"
+    },
+    {
+      "name": "Napake domene",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Namestitev Teachable"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "teachable-customize.md",
+      "subCat": "Namestitev Teachable"
+    }
+  ]
+}

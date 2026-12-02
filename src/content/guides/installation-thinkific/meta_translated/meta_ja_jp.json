@@ -1,0 +1,27 @@
+{
+  "name": "Thinkificインストール",
+  "pageHeader": "Thinkificサイトのページにコメントを追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1：テキスト＆メディアセクションを追加する",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkificインストール"
+    },
+    {
+      "name": "ステップ2：FastCommentsコードを貼り付ける",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkificインストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkificインストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkificインストール"
+    }
+  ]
+}

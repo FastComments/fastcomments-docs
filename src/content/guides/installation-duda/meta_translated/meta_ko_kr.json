@@ -1,0 +1,42 @@
+{
+  "name": "Duda 설치",
+  "pageHeader": "Duda 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "특정 페이지에 댓글 추가",
+      "file": "duda-page-step-1.md",
+      "subCat": "특정 페이지에 댓글 추가"
+    },
+    {
+      "name": "블로그 게시물에 댓글 추가",
+      "file": "duda-blog-step-1.md",
+      "subCat": "블로그 게시물에 댓글 추가"
+    },
+    {
+      "name": "모든 페이지에 댓글 추가",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "모든 페이지에 댓글 추가"
+    },
+    {
+      "name": "Disqus 또는 Facebook 댓글 제거",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda 다음 단계"
+    },
+    {
+      "name": "커스텀 코드 테스트",
+      "file": "duda-testing.md",
+      "subCat": "Duda 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda 다음 단계"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "duda-customize.md",
+      "subCat": "Duda 다음 단계"
+    }
+  ]
+}

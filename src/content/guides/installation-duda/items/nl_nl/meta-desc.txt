@@ -1,0 +1,1 @@
+Voeg live reacties toe aan een Duda-site met de HTML-widget: op één pagina, op individuele blogberichten, of op elke pagina door de widget in de footer te plaatsen.

@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi инсталација",
+  "pageHeader": "Додајте коментаре на Kajabi курсеве и странице",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Искључите коментаре Kajabi курса",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Инсталација Kajabi курса"
+    },
+    {
+      "name": "Корак 2: Отворите шаблон странице лекције",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Инсталација Kajabi курса"
+    },
+    {
+      "name": "Корак 3: Додајте FastComments код",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Инсталација Kajabi курса"
+    },
+    {
+      "name": "Додајте блок прилагођеног кода",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Инсталација Kajabi веб странице"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Решавање проблема и прилагођавање"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "kajabi-customize.md",
+      "subCat": "Решавање проблема и прилагођавање"
+    }
+  ]
+}

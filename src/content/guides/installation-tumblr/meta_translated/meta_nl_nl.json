@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr-installatie",
+  "pageHeader": "Voeg live reacties toe aan Tumblr-blogs",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Schakel het aangepaste thema in",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr-installatie"
+    },
+    {
+      "name": "Stap 2: Open de HTML-editor van het thema",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr-installatie"
+    },
+    {
+      "name": "Stap 3: Voeg de FastComments-code toe aan de berichtsjabloon",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr-installatie"
+    },
+    {
+      "name": "Stap 4: Toon het aangepaste thema op mobiel",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr-installatie"
+    },
+    {
+      "name": "Tumblr-reacties en notities",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr-installatie"
+    }
+  ]
+}

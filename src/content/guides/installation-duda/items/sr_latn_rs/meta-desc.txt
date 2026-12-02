@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Duda sajt pomoću HTML vidžeta: na jednoj stranici, na pojedinačnim blog objavama, ili na svakoj stranici postavljanjem vidžeta u podnožje (footer).

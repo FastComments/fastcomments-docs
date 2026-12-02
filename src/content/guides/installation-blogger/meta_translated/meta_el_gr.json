@@ -1,0 +1,32 @@
+{
+  "name": "Εγκατάσταση στο Blogger",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια στα Ιστολόγια Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Ανοίξτε τον Επεξεργαστή HTML του Θέματος",
+      "file": "blogger-step-1.md",
+      "subCat": "Εγκατάσταση στο Blogger"
+    },
+    {
+      "name": "Βήμα 2: Προσθέστε τον Κώδικα FastComments στο Πρότυπο Ανάρτησης",
+      "file": "blogger-step-2.md",
+      "subCat": "Εγκατάσταση στο Blogger"
+    },
+    {
+      "name": "Βήμα 3: Απόκρυψη των Σχολίων του Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Εγκατάσταση στο Blogger"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Εγκατάσταση στο Blogger"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "blogger-customize.md",
+      "subCat": "Εγκατάσταση στο Blogger"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi インストール",
+  "pageHeader": "Kajabi のコースとページにコメントを追加する",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "ステップ 1: Kajabi コースのコメントをオフにする",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi コースのインストール"
+    },
+    {
+      "name": "ステップ 2: レッスンページテンプレートを開く",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi コースのインストール"
+    },
+    {
+      "name": "ステップ 3: FastComments コードを追加する",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi コースのインストール"
+    },
+    {
+      "name": "カスタムコードブロックを追加する",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi ウェブページのインストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "トラブルシューティングとカスタマイズ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "kajabi-customize.md",
+      "subCat": "トラブルシューティングとカスタマイズ"
+    }
+  ]
+}

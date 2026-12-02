@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Craft CMS-items door de FastComments-widget in een Twig-itemtemplate te plaatsen, met één thread per item, gekoppeld aan de item-ID.

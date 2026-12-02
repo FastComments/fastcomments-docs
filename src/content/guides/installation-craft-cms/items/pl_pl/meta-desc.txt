@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do wpisów Craft CMS, umieszczając widżet FastComments w szablonie wpisu Twig, z jednym wątkiem na wpis, kluczowanym według ID wpisu.

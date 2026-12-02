@@ -1,0 +1,1 @@
+Dodajte FastComments na Teachable lekcije z blokom Custom Code, nastavite ID niti komentarjev za vsako lekcijo in izklopite izvorne komentarje študentov.

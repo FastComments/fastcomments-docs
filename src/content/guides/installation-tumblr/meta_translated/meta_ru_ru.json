@@ -1,0 +1,42 @@
+{
+  "name": "Установка на Tumblr",
+  "pageHeader": "Добавьте живые комментарии в блоги Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Включите пользовательскую тему",
+      "file": "tumblr-step-1.md",
+      "subCat": "Установка на Tumblr"
+    },
+    {
+      "name": "Шаг 2: Откройте редактор HTML темы",
+      "file": "tumblr-step-2.md",
+      "subCat": "Установка на Tumblr"
+    },
+    {
+      "name": "Шаг 3: Добавьте код FastComments в шаблон записи",
+      "file": "tumblr-step-3.md",
+      "subCat": "Установка на Tumblr"
+    },
+    {
+      "name": "Шаг 4: Покажите пользовательскую тему на мобильных устройствах",
+      "file": "tumblr-step-4.md",
+      "subCat": "Установка на Tumblr"
+    },
+    {
+      "name": "Комментарии и заметки Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Установка на Tumblr"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Установка на Tumblr"
+    },
+    {
+      "name": "Настройка",
+      "file": "tumblr-customize.md",
+      "subCat": "Установка на Tumblr"
+    }
+  ]
+}

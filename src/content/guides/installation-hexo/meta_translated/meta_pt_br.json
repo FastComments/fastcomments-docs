@@ -1,0 +1,37 @@
+{
+  "name": "Instalação do Hexo",
+  "pageHeader": "Adicione Comentários ao Vivo em Sites Hexo",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Criar um Arquivo de Script",
+      "file": "hexo-step-1.md",
+      "subCat": "Instalação do Hexo"
+    },
+    {
+      "name": "Passo 2: Adicionar o Código do FastComments",
+      "file": "hexo-step-2.md",
+      "subCat": "Instalação do Hexo"
+    },
+    {
+      "name": "Passo 3: Visualizar e Implantar",
+      "file": "hexo-step-3.md",
+      "subCat": "Instalação do Hexo"
+    },
+    {
+      "name": "Desativar Comentários do Tema",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Instalação do Hexo"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Instalação do Hexo"
+    },
+    {
+      "name": "Personalização",
+      "file": "hexo-customize.md",
+      "subCat": "Instalação do Hexo"
+    }
+  ]
+}

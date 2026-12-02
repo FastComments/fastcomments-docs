@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi Kurulumu",
+  "pageHeader": "Kajabi Kurslarına ve Sayfalarına Yorum Ekleme",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Kajabi Kurs Yorumlarını Kapatma",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi Kurs Kurulumu"
+    },
+    {
+      "name": "Adım 2: Ders Sayfası Şablonunu Açma",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi Kurs Kurulumu"
+    },
+    {
+      "name": "Adım 3: FastComments Kodunu Ekleme",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi Kurs Kurulumu"
+    },
+    {
+      "name": "Özel Kod Bloğu Ekleme",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi Web Sayfası Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Sorun Giderme ve Özelleştirme"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "kajabi-customize.md",
+      "subCat": "Sorun Giderme ve Özelleştirme"
+    }
+  ]
+}

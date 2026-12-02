@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot 安裝",
+  "pageHeader": "為 HubSpot 部落格新增即時留言功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "關閉 HubSpot 部落格留言",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot 安裝"
+    },
+    {
+      "name": "透過部落格頁尾 HTML 新增 FastComments",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot 安裝"
+    },
+    {
+      "name": "將 FastComments 新增至自訂程式碼的部落格文章範本",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot 後續步驟"
+    }
+  ]
+}

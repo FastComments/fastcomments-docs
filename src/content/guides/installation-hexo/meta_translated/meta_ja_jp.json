@@ -1,0 +1,37 @@
+{
+  "name": "Hexoのインストール",
+  "pageHeader": "Hexoサイトにライブコメントを追加する",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: スクリプトファイルを作成する",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexoのインストール"
+    },
+    {
+      "name": "ステップ2: FastCommentsコードを追加する",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexoのインストール"
+    },
+    {
+      "name": "ステップ3: プレビューとデプロイ",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexoのインストール"
+    },
+    {
+      "name": "テーマのコメントを無効にする",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexoのインストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexoのインストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "hexo-customize.md",
+      "subCat": "Hexoのインストール"
+    }
+  ]
+}

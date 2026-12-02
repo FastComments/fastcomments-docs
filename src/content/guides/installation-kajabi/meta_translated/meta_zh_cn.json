@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi 安装指南",
+  "pageHeader": "为 Kajabi 课程和页面添加评论",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：关闭 Kajabi 课程评论",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi 课程安装"
+    },
+    {
+      "name": "步骤 2：打开课程页面模板",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi 课程安装"
+    },
+    {
+      "name": "步骤 3：添加 FastComments 代码",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi 课程安装"
+    },
+    {
+      "name": "添加自定义代码块",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi 网站页面安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "故障排除与自定义"
+    },
+    {
+      "name": "自定义",
+      "file": "kajabi-customize.md",
+      "subCat": "故障排除与自定义"
+    }
+  ]
+}

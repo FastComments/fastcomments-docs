@@ -1,0 +1,42 @@
+{
+  "name": "Instalação no Tumblr",
+  "pageHeader": "Adicione Comentários ao Vivo aos Blogs do Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Ativar o Tema Personalizado",
+      "file": "tumblr-step-1.md",
+      "subCat": "Instalação no Tumblr"
+    },
+    {
+      "name": "Passo 2: Abrir o Editor de HTML do Tema",
+      "file": "tumblr-step-2.md",
+      "subCat": "Instalação no Tumblr"
+    },
+    {
+      "name": "Passo 3: Adicionar o Código do FastComments ao Template de Posts",
+      "file": "tumblr-step-3.md",
+      "subCat": "Instalação no Tumblr"
+    },
+    {
+      "name": "Passo 4: Mostrar o Tema Personalizado no Celular",
+      "file": "tumblr-step-4.md",
+      "subCat": "Instalação no Tumblr"
+    },
+    {
+      "name": "Comentários e Notas do Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Instalação no Tumblr"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Instalação no Tumblr"
+    },
+    {
+      "name": "Personalização",
+      "file": "tumblr-customize.md",
+      "subCat": "Instalação no Tumblr"
+    }
+  ]
+}

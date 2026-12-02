@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific Installation",
+  "pageHeader": "Tilføj kommentarer til Thinkific-sidesider",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Tilføj en tekst- og mediesektion",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific Installation"
+    },
+    {
+      "name": "Trin 2: Indsæt FastComments-koden",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific Installation"
+    }
+  ]
+}

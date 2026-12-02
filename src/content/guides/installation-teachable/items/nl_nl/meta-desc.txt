@@ -1,0 +1,1 @@
+Voeg FastComments toe aan Teachable-lessen met het Custom Code-blok, stel per les een comment thread ID in en schakel de native studentenreacties uit.

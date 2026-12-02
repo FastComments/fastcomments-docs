@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux pages de posts Tumblr en modifiant le HTML de votre thème personnalisé, avec un fil de commentaires par post associé à l'ID du post Tumblr.

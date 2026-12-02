@@ -1,0 +1,5 @@
+Tumblr-reacties zijn gescheiden van FastComments-reacties. Tumblr-gebruikers reageren op een bericht via het dashboard of de mobiele apps, en die reacties verschijnen in de notities van het bericht, samen met likes en reblogs. Reacties die in de FastComments-widget worden achtergelaten, verschijnen niet in Tumblr-notities, en Tumblr-reacties verschijnen niet in de FastComments-widget.
+
+Tumblr biedt geen instelling om reacties uit te schakelen. De `Comments`-instelling, aan de linkerkant van de bloginstellingen, beperkt wie kan reageren. Het meest restrictieve niveau staat reacties alleen toe van blogs die jij volgt.
+
+Een thema toont notities op permalinkpagina's via de variabele `{PostNotes}`, meestal binnen een `{block:PostNotes}`-blok. Het verwijderen van dat blok uit de HTML van het thema stopt het weergeven van notities, inclusief Tumblr-reacties, op de blog. Notities blijven zichtbaar op het Tumblr-dashboard en in de apps.

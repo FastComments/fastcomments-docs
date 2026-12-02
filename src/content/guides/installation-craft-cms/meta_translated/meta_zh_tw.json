@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS 安裝",
+  "pageHeader": "為 Craft CMS 網站新增即時留言功能",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "尋找項目範本",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS 安裝"
+    },
+    {
+      "name": "將小工具新增至項目範本",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS 安裝"
+    },
+    {
+      "name": "將小工具新增至共用版面配置",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS 後續步驟"
+    }
+  ]
+}

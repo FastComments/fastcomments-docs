@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS インストール",
+  "pageHeader": "Craft CMS サイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "エントリーテンプレートを見つける",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS インストール"
+    },
+    {
+      "name": "エントリーテンプレートにウィジェットを追加する",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS インストール"
+    },
+    {
+      "name": "共有レイアウトにウィジェットを追加する",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS 次のステップ"
+    }
+  ]
+}

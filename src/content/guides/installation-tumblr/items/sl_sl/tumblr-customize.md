@@ -1,0 +1,3 @@
+Možnosti oblikovanja in pripomočka so opisane v [dokumentaciji za prilagajanje](/guide-customizations-and-configuration.html).
+
+Možnosti, nastavljene v kodi, gredo v objekt, podan funkciji `window.FastCommentsUI` v kodi teme iz 3. koraka. Možnosti, ki ne zahtevajo kode, je mogoče nastaviti v [uporabniškem vmesniku za prilagajanje pripomočka](https://fastcomments.com/auth/my-account/customize-widget).

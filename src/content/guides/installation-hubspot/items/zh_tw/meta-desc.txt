@@ -1,0 +1,1 @@
+將 HubSpot 部落格留言替換為 FastComments：關閉原生留言功能，然後透過部落格 Footer HTML 或自訂編碼的部落格文章範本加入小工具。

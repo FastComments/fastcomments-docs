@@ -1,0 +1,42 @@
+{
+  "name": "התקנת Tumblr",
+  "pageHeader": "הוספת תגובות חיות לבלוגים ב-Tumblr",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: הפעלת ערכת הנושא המותאמת אישית",
+      "file": "tumblr-step-1.md",
+      "subCat": "התקנת Tumblr"
+    },
+    {
+      "name": "שלב 2: פתיחת עורך ה-HTML של ערכת הנושא",
+      "file": "tumblr-step-2.md",
+      "subCat": "התקנת Tumblr"
+    },
+    {
+      "name": "שלב 3: הוספת קוד FastComments לתבנית הפוסט",
+      "file": "tumblr-step-3.md",
+      "subCat": "התקנת Tumblr"
+    },
+    {
+      "name": "שלב 4: הצגת ערכת הנושא המותאמת אישית בנייד",
+      "file": "tumblr-step-4.md",
+      "subCat": "התקנת Tumblr"
+    },
+    {
+      "name": "תגובות והערות ב-Tumblr",
+      "file": "tumblr-native-comments.md",
+      "subCat": "התקנת Tumblr"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "התקנת Tumblr"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "tumblr-customize.md",
+      "subCat": "התקנת Tumblr"
+    }
+  ]
+}

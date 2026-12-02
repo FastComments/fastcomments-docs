@@ -1,0 +1,1 @@
+Embed 학습 활동을 사용하여 LearnWorlds 강좌에 FastComments를 추가하거나, Embed 섹션을 사용하여 사이트 페이지에 추가하고, 기본 Discussion 탭을 숨길 수 있습니다.

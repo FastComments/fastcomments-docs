@@ -1,0 +1,1 @@
+使用 Custom Code 代码块将 FastComments 添加到 Teachable 课程中，为每节课设置评论线程 ID，并关闭原生的学生评论功能。

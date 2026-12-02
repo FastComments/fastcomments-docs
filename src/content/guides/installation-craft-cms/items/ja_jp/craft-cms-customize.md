@@ -1,0 +1,5 @@
+ウィジェットのスタイルや動作は、FastCommentsのウィジェットカスタマイズページで変更するか、スニペットの設定オブジェクトにオプションを追加することで、サイトに合わせて変更できます。
+
+利用可能なオプションについては、[カスタマイズドキュメント](/guide-customizations-and-configuration.html)を参照してください。
+
+サインイン中のCraftユーザーをコメントの投稿者として表示するには、[FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure)を使用してください。SSO検証ハッシュはFastCommentsのAPIシークレットを使用して計算されたHMAC-SHA256ハッシュであるため、サーバーサイドのPHPコードで生成し、テンプレートに渡す必要があります。ブラウザのJavaScriptで計算したり、テンプレートの出力にAPIシークレットを公開したりしないでください。

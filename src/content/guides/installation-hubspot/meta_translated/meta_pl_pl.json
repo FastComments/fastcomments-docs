@@ -1,0 +1,32 @@
+{
+  "name": "Instalacja HubSpot",
+  "pageHeader": "Dodaj komentarze na żywo do blogów HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Wyłącz komentarze na blogu HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Instalacja HubSpot"
+    },
+    {
+      "name": "Dodaj FastComments za pomocą HTML stopki bloga",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Instalacja HubSpot"
+    },
+    {
+      "name": "Dodaj FastComments do szablonu wpisu blogowego z kodem",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Instalacja HubSpot"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Następne kroki HubSpot"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "hubspot-customize.md",
+      "subCat": "Następne kroki HubSpot"
+    }
+  ]
+}

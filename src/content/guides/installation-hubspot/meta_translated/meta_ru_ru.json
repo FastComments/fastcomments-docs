@@ -1,0 +1,32 @@
+{
+  "name": "Установка HubSpot",
+  "pageHeader": "Добавление Live Commenting в блоги HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Отключение комментариев блога HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Установка HubSpot"
+    },
+    {
+      "name": "Добавление FastComments через HTML-подвал блога",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Установка HubSpot"
+    },
+    {
+      "name": "Добавление FastComments в шаблон записи блога с кодом",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Установка HubSpot"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Дальнейшие шаги в HubSpot"
+    },
+    {
+      "name": "Настройка",
+      "file": "hubspot-customize.md",
+      "subCat": "Дальнейшие шаги в HubSpot"
+    }
+  ]
+}

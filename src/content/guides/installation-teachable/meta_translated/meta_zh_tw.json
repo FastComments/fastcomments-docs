@@ -1,0 +1,37 @@
+{
+  "name": "Teachable 安裝指南",
+  "pageHeader": "為 Teachable 課程新增留言",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1：關閉 Teachable 課程留言",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable 安裝指南"
+    },
+    {
+      "name": "步驟 2：新增自訂程式碼區塊",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable 安裝指南"
+    },
+    {
+      "name": "步驟 3：貼上 FastComments 程式碼",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable 安裝指南"
+    },
+    {
+      "name": "步驟 4：預覽並發佈",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable 安裝指南"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable 安裝指南"
+    },
+    {
+      "name": "自訂設定",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable 安裝指南"
+    }
+  ]
+}

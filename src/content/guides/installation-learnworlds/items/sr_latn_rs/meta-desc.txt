@@ -1,0 +1,1 @@
+Dodajte FastComments na LearnWorlds kurseve putem Embed learning aktivnosti, ili na stranice sajta putem Embed sekcije, i sakrijte nativni Discussion tab.

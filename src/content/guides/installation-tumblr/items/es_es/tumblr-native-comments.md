@@ -1,0 +1,5 @@
+Los comentarios de Tumblr son independientes de los comentarios de FastComments. Los usuarios de Tumblr comentan en una publicación desde el dashboard o las aplicaciones móviles, y esos comentarios aparecen en las notas de la publicación junto con los "me gusta" y los reblogs. Los comentarios dejados en el widget de FastComments no aparecen en las notas de Tumblr, y los comentarios de Tumblr no aparecen en el widget de FastComments.
+
+Tumblr no ofrece una opción para desactivar los comentarios. La opción `Comments`, en el lado izquierdo de la configuración del blog, limita quién puede comentar. El nivel más restrictivo permite comentarios solo de los blogs que sigues.
+
+Un tema muestra las notas en las páginas de permalink mediante la variable `{PostNotes}`, generalmente dentro de un bloque `{block:PostNotes}`. Eliminar ese bloque del HTML del tema impide que se muestren las notas, incluidos los comentarios de Tumblr, en el blog. Las notas siguen siendo visibles en el dashboard de Tumblr y en las aplicaciones.

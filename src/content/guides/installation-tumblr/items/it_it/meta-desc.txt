@@ -1,0 +1,1 @@
+Aggiungi commenti live alle pagine dei post di Tumblr modificando l'HTML del tuo tema personalizzato, con un thread di commenti per post associato all'ID del post di Tumblr.

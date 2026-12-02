@@ -1,0 +1,32 @@
+{
+  "name": "Namestitev za Blogger",
+  "pageHeader": "Dodajanje komentarjev v živo na bloge Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "1. korak: Odprite urejevalnik HTML teme",
+      "file": "blogger-step-1.md",
+      "subCat": "Namestitev za Blogger"
+    },
+    {
+      "name": "2. korak: Dodajte kodo FastComments v predlogo objave",
+      "file": "blogger-step-2.md",
+      "subCat": "Namestitev za Blogger"
+    },
+    {
+      "name": "3. korak: Skrijte komentarje Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Namestitev za Blogger"
+    },
+    {
+      "name": "Napake domen",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Namestitev za Blogger"
+    },
+    {
+      "name": "Prilagoditve",
+      "file": "blogger-customize.md",
+      "subCat": "Namestitev za Blogger"
+    }
+  ]
+}

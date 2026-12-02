@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення LearnWorlds",
+  "pageHeader": "Додавання коментарів до курсів і сторінок LearnWorlds",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Створіть навчальний елемент Embed",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Встановлення курсу LearnWorlds"
+    },
+    {
+      "name": "Крок 2: Вставте код курсу FastComments",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Встановлення курсу LearnWorlds"
+    },
+    {
+      "name": "Крок 3: Приховайте вкладку обговорення курсу",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Встановлення курсу LearnWorlds"
+    },
+    {
+      "name": "Крок 1: Додайте розділ Embed",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Встановлення сторінки сайту LearnWorlds"
+    },
+    {
+      "name": "Крок 2: Вставте код сторінки FastComments",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Встановлення сторінки сайту LearnWorlds"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "Усунення несправностей і налаштування LearnWorlds"
+    },
+    {
+      "name": "Кастомізація",
+      "file": "learnworlds-customize.md",
+      "subCat": "Усунення несправностей і налаштування LearnWorlds"
+    }
+  ]
+}

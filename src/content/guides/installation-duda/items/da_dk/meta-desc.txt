@@ -1,0 +1,1 @@
+Tilføj live kommentarer til et Duda-site med HTML-widgeten: på én side, på individuelle blogindlæg, eller på alle sider ved at placere widgeten i sidefoden.

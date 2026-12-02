@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi Installation",
+  "pageHeader": "Tilføj kommentarer til Kajabi-kurser og -sider",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Slå Kajabi-kursuskommentarer fra",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi-kursusinstallation"
+    },
+    {
+      "name": "Trin 2: Åbn lektionssidens skabelon",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi-kursusinstallation"
+    },
+    {
+      "name": "Trin 3: Tilføj FastComments-koden",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi-kursusinstallation"
+    },
+    {
+      "name": "Tilføj en brugerdefineret kodeblok",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Installation af Kajabi-webside"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Fejlfinding og tilpasning"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "kajabi-customize.md",
+      "subCat": "Fejlfinding og tilpasning"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi इंस्टॉलेशन",
+  "pageHeader": "Kajabi कोर्सेज़ और पेजों पर टिप्पणियाँ जोड़ें",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: Kajabi कोर्स टिप्पणियाँ बंद करें",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi कोर्स इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: लेसन पेज टेम्पलेट खोलें",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi कोर्स इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: FastComments कोड जोड़ें",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi कोर्स इंस्टॉलेशन"
+    },
+    {
+      "name": "कस्टम कोड ब्लॉक जोड़ें",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi वेबसाइट पेज इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "समस्या निवारण और अनुकूलन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "kajabi-customize.md",
+      "subCat": "समस्या निवारण और अनुकूलन"
+    }
+  ]
+}

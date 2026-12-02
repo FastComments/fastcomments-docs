@@ -1,0 +1,3 @@
+Als een pagina of blogpost al een Disqus Comments-widget of een Facebook Comments-widget bevat, verwijder die widget dan van de pagina of post en publiceer deze opnieuw, zodat bezoekers één commentaarsectie zien.
+
+De documentatie van Duda vermeldt dat Facebook zijn Comments-widget op 10 februari 2026 heeft afgeschaft. Sites die de Facebook Comments-widget nog bevatten blijven werken, maar de widget toont geen inhoud meer, en Duda raadt aan om deze te verwijderen.

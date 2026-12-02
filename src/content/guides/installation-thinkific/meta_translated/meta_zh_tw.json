@@ -1,0 +1,27 @@
+{
+  "name": "Thinkific 安裝",
+  "pageHeader": "在 Thinkific 網站頁面新增留言",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:新增文字與媒體區塊",
+      "file": "thinkific-step-1.md",
+      "subCat": "Thinkific 安裝"
+    },
+    {
+      "name": "步驟 2:貼上 FastComments 程式碼",
+      "file": "thinkific-step-2.md",
+      "subCat": "Thinkific 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Thinkific 安裝"
+    },
+    {
+      "name": "自訂設定",
+      "file": "thinkific-customize.md",
+      "subCat": "Thinkific 安裝"
+    }
+  ]
+}

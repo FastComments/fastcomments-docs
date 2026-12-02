@@ -1,0 +1,3 @@
+Si una página o entrada de blog ya tiene un widget de Disqus Comments o un widget de Facebook Comments, elimine ese widget de la página o entrada y vuelva a publicarla, para que los visitantes vean una sola sección de comentarios.
+
+La documentación de Duda indica que Facebook descontinuó su widget de Comments el 10 de febrero de 2026. Los sitios que aún contengan el widget de Facebook Comments seguirán funcionando, pero el widget ya no mostrará contenido, y Duda recomienda eliminarlo.

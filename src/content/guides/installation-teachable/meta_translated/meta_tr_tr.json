@@ -1,0 +1,37 @@
+{
+  "name": "Teachable Kurulumu",
+  "pageHeader": "Teachable Derslerine Yorum Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Teachable Ders Yorumlarını Kapatın",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable Kurulumu"
+    },
+    {
+      "name": "Adım 2: Özel Kod Bloğu Ekleyin",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable Kurulumu"
+    },
+    {
+      "name": "Adım 3: FastComments Kodunu Yapıştırın",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable Kurulumu"
+    },
+    {
+      "name": "Adım 4: Önizleyin ve Yayınlayın",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable Kurulumu"
+    }
+  ]
+}

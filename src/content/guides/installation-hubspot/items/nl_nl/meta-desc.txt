@@ -1,0 +1,1 @@
+Vervang HubSpot blogreacties door FastComments: zet native reacties uit en voeg daarna de widget toe via blog Footer HTML of een gecodeerde blogpost-template.

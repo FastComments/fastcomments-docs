@@ -1,0 +1,1 @@
+Voeg een FastComments commentaarsectie toe aan Thinkific landingspagina's, de startpagina en aangepaste pagina's door het snippet te plakken in een Text & Media sectie.

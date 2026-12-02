@@ -1,0 +1,1 @@
+LearnWorldsのコースにEmbedラーニングアクティビティを使ってFastCommentsを追加するか、サイトページにEmbedセクションを使って追加し、ネイティブのDiscussionタブを非表示にします。

@@ -1,0 +1,5 @@
+Craft CMSにはコメントシステムが含まれていません。FastCommentsは、エントリをレンダリングするTwigテンプレートにライブコメントウィジェットのコードを配置することでCraftサイトに追加でき、各エントリが独自のコメントスレッドを持つようになります。
+
+このガイドのテンプレートコードは、Craft 4およびCraft 5で利用可能なTwigとエントリのプロパティを使用しています。テンプレートを編集するには、プロジェクトの `templates/` フォルダへのアクセスが必要です。
+
+このガイドにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS Installation",
+  "pageHeader": "Live-Kommentierung zu Craft CMS-Websites hinzufügen",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Eintragsvorlage finden",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Widget zur Eintragsvorlage hinzufügen",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Widget zu einem gemeinsamen Layout hinzufügen",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS Nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS Nächste Schritte"
+    }
+  ]
+}

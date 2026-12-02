@@ -1,0 +1,1 @@
+Voeg FastComments toe aan LearnWorlds cursussen met een Embed learning activity, of aan sitepagina's met een Embed section, en verberg de native Discussion tab.

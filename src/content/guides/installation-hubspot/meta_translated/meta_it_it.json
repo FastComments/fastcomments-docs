@@ -1,0 +1,32 @@
+{
+  "name": "Installazione HubSpot",
+  "pageHeader": "Aggiungi Commenti in Tempo Reale ai Blog HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Disattiva i Commenti del Blog HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "Installazione HubSpot"
+    },
+    {
+      "name": "Aggiungi FastComments con l'HTML del Piè di Pagina del Blog",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "Installazione HubSpot"
+    },
+    {
+      "name": "Aggiungi FastComments a un Modello di Articolo del Blog Codificato",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "Installazione HubSpot"
+    },
+    {
+      "name": "Errori di Dominio",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "Prossimi Passi HubSpot"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "hubspot-customize.md",
+      "subCat": "Prossimi Passi HubSpot"
+    }
+  ]
+}

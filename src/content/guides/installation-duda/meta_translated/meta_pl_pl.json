@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja Duda",
+  "pageHeader": "Dodaj komentarze na żywo do witryn Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dodaj komentarze do konkretnej strony",
+      "file": "duda-page-step-1.md",
+      "subCat": "Dodaj komentarze do konkretnej strony"
+    },
+    {
+      "name": "Dodaj komentarze do wpisu na blogu",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Dodaj komentarze do wpisów na blogu"
+    },
+    {
+      "name": "Dodaj komentarze do wszystkich stron",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Dodaj komentarze do wszystkich stron"
+    },
+    {
+      "name": "Usuń komentarze Disqus lub Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Kolejne kroki w Duda"
+    },
+    {
+      "name": "Testowanie kodu niestandardowego",
+      "file": "duda-testing.md",
+      "subCat": "Kolejne kroki w Duda"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "duda-domain-errors.md",
+      "subCat": "Kolejne kroki w Duda"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "duda-customize.md",
+      "subCat": "Kolejne kroki w Duda"
+    }
+  ]
+}

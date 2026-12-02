@@ -1,0 +1,42 @@
+{
+  "name": "Duda इंस्टॉलेशन",
+  "pageHeader": "Duda साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "किसी विशेष पेज में कमेंट्स जोड़ें",
+      "file": "duda-page-step-1.md",
+      "subCat": "किसी विशेष पेज में कमेंट्स जोड़ें"
+    },
+    {
+      "name": "ब्लॉग पोस्ट में कमेंट्स जोड़ें",
+      "file": "duda-blog-step-1.md",
+      "subCat": "ब्लॉग पोस्ट में कमेंट्स जोड़ें"
+    },
+    {
+      "name": "सभी पेजों में कमेंट्स जोड़ें",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "सभी पेजों में कमेंट्स जोड़ें"
+    },
+    {
+      "name": "Disqus या Facebook कमेंट्स हटाएँ",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda अगले चरण"
+    },
+    {
+      "name": "कस्टम कोड का परीक्षण",
+      "file": "duda-testing.md",
+      "subCat": "Duda अगले चरण"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda अगले चरण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "duda-customize.md",
+      "subCat": "Duda अगले चरण"
+    }
+  ]
+}

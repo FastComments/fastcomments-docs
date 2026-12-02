@@ -1,0 +1,42 @@
+{
+  "name": "התקנת Duda",
+  "pageHeader": "הוספת תגובות חיות לאתרי Duda",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "הוספת תגובות לעמוד ספציפי",
+      "file": "duda-page-step-1.md",
+      "subCat": "הוספת תגובות לעמוד ספציפי"
+    },
+    {
+      "name": "הוספת תגובות לפוסט בבלוג",
+      "file": "duda-blog-step-1.md",
+      "subCat": "הוספת תגובות לפוסטים בבלוג"
+    },
+    {
+      "name": "הוספת תגובות לכל העמודים",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "הוספת תגובות לכל העמודים"
+    },
+    {
+      "name": "הסרת תגובות של Disqus או Facebook",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "השלבים הבאים ב-Duda"
+    },
+    {
+      "name": "בדיקת קוד מותאם אישית",
+      "file": "duda-testing.md",
+      "subCat": "השלבים הבאים ב-Duda"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "duda-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Duda"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "duda-customize.md",
+      "subCat": "השלבים הבאים ב-Duda"
+    }
+  ]
+}

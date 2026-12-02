@@ -1,0 +1,32 @@
+{
+  "name": "Встановлення на Blogger",
+  "pageHeader": "Додайте коментування в реальному часі до блогів Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Відкрийте редактор HTML теми",
+      "file": "blogger-step-1.md",
+      "subCat": "Встановлення на Blogger"
+    },
+    {
+      "name": "Крок 2: Додайте код FastComments до шаблону публікації",
+      "file": "blogger-step-2.md",
+      "subCat": "Встановлення на Blogger"
+    },
+    {
+      "name": "Крок 3: Приховайте коментарі Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "Встановлення на Blogger"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Встановлення на Blogger"
+    },
+    {
+      "name": "Налаштування",
+      "file": "blogger-customize.md",
+      "subCat": "Встановлення на Blogger"
+    }
+  ]
+}

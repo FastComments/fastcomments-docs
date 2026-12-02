@@ -1,0 +1,27 @@
+{
+  "name": "Εγκατάσταση Thinkific",
+  "pageHeader": "Προσθήκη Σχολίων στις Σελίδες του Ιστότοπου Thinkific",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Προσθήκη Ενότητας Κειμένου & Πολυμέσων",
+      "file": "thinkific-step-1.md",
+      "subCat": "Εγκατάσταση Thinkific"
+    },
+    {
+      "name": "Βήμα 2: Επικόλληση του Κώδικα FastComments",
+      "file": "thinkific-step-2.md",
+      "subCat": "Εγκατάσταση Thinkific"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "thinkific-domain-errors.md",
+      "subCat": "Εγκατάσταση Thinkific"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "thinkific-customize.md",
+      "subCat": "Εγκατάσταση Thinkific"
+    }
+  ]
+}

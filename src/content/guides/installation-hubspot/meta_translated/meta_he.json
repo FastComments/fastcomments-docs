@@ -1,0 +1,32 @@
+{
+  "name": "התקנת HubSpot",
+  "pageHeader": "הוספת תגובות חיות לבלוגים של HubSpot",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "כיבוי תגובות בבלוג של HubSpot",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "התקנת HubSpot"
+    },
+    {
+      "name": "הוספת FastComments עם HTML של פוטר הבלוג",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "התקנת HubSpot"
+    },
+    {
+      "name": "הוספת FastComments לתבנית פוסט בבלוג בקוד מותאם",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "התקנת HubSpot"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "השלבים הבאים ב-HubSpot"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "hubspot-customize.md",
+      "subCat": "השלבים הבאים ב-HubSpot"
+    }
+  ]
+}

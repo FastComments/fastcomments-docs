@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr инсталација",
+  "pageHeader": "Додајте коментаре уживо на Tumblr блогове",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Омогућите прилагођену тему",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr инсталација"
+    },
+    {
+      "name": "Корак 2: Отворите HTML уредник теме",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr инсталација"
+    },
+    {
+      "name": "Корак 3: Додајте FastComments код у шаблон објаве",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr инсталација"
+    },
+    {
+      "name": "Корак 4: Прикажите прилагођену тему на мобилном",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr инсталација"
+    },
+    {
+      "name": "Tumblr коментари и напомене",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr инсталација"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr инсталација"
+    }
+  ]
+}

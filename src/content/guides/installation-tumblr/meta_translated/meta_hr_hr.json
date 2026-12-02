@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr instalacija",
+  "pageHeader": "Dodajte komentare uživo na Tumblr blogove",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Omogućite prilagođenu temu",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr instalacija"
+    },
+    {
+      "name": "Korak 2: Otvorite HTML uređivač teme",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr instalacija"
+    },
+    {
+      "name": "Korak 3: Dodajte FastComments kod u predložak objave",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr instalacija"
+    },
+    {
+      "name": "Korak 4: Prikažite prilagođenu temu na mobilnim uređajima",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr instalacija"
+    },
+    {
+      "name": "Tumblr komentari i bilješke",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr instalacija"
+    },
+    {
+      "name": "Pogreške domene",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr instalacija"
+    },
+    {
+      "name": "Prilagodba",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr instalacija"
+    }
+  ]
+}

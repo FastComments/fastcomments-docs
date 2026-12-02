@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi 설치",
+  "pageHeader": "Kajabi 강좌 및 페이지에 댓글 추가",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "1단계: Kajabi 강좌 댓글 끄기",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi 강좌 설치"
+    },
+    {
+      "name": "2단계: 레슨 페이지 템플릿 열기",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi 강좌 설치"
+    },
+    {
+      "name": "3단계: FastComments 코드 추가",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi 강좌 설치"
+    },
+    {
+      "name": "사용자 지정 코드 블록 추가",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi 웹사이트 페이지 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "문제 해결 및 사용자 지정"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "kajabi-customize.md",
+      "subCat": "문제 해결 및 사용자 지정"
+    }
+  ]
+}

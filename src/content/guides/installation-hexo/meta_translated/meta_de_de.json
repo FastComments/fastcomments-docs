@@ -1,0 +1,37 @@
+{
+  "name": "Hexo-Installation",
+  "pageHeader": "Live-Kommentarfunktion zu Hexo-Websites hinzufügen",
+  "icon": "3rd-party-products/hexo.png",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Skriptdatei erstellen",
+      "file": "hexo-step-1.md",
+      "subCat": "Hexo-Installation"
+    },
+    {
+      "name": "Schritt 2: FastComments-Code hinzufügen",
+      "file": "hexo-step-2.md",
+      "subCat": "Hexo-Installation"
+    },
+    {
+      "name": "Schritt 3: Vorschau und Bereitstellung",
+      "file": "hexo-step-3.md",
+      "subCat": "Hexo-Installation"
+    },
+    {
+      "name": "Theme-Kommentare deaktivieren",
+      "file": "hexo-disable-theme-comments.md",
+      "subCat": "Hexo-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "hexo-domain-errors.md",
+      "subCat": "Hexo-Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "hexo-customize.md",
+      "subCat": "Hexo-Installation"
+    }
+  ]
+}

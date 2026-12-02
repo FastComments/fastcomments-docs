@@ -1,0 +1,1 @@
+Füge FastComments zu Teachable-Lektionen mit dem Custom Code Block hinzu, lege eine Kommentar-Thread-ID pro Lektion fest und deaktiviere die nativen Studentenkommentare.

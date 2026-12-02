@@ -1,0 +1,32 @@
+{
+  "name": "התקנת Blogger",
+  "pageHeader": "הוספת תגובות חיות לבלוגים של Blogger",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: פתיחת עורך ה-HTML של ערכת העיצוב",
+      "file": "blogger-step-1.md",
+      "subCat": "התקנת Blogger"
+    },
+    {
+      "name": "שלב 2: הוספת קוד FastComments לתבנית הפוסט",
+      "file": "blogger-step-2.md",
+      "subCat": "התקנת Blogger"
+    },
+    {
+      "name": "שלב 3: הסתרת תגובות Blogger",
+      "file": "blogger-step-3.md",
+      "subCat": "התקנת Blogger"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "blogger-domain-errors.md",
+      "subCat": "התקנת Blogger"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "blogger-customize.md",
+      "subCat": "התקנת Blogger"
+    }
+  ]
+}

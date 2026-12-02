@@ -1,0 +1,1 @@
+Zamień komentarze na blogu HubSpot na FastComments: wyłącz natywne komentowanie, a następnie dodaj widżet za pomocą blog Footer HTML lub szablonu wpisu blogowego opartego na kodzie.

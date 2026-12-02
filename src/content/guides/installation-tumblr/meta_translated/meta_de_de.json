@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr-Installation",
+  "pageHeader": "Live-Kommentierung zu Tumblr-Blogs hinzufügen",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Benutzerdefiniertes Design aktivieren",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr-Installation"
+    },
+    {
+      "name": "Schritt 2: HTML-Editor des Designs öffnen",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr-Installation"
+    },
+    {
+      "name": "Schritt 3: FastComments-Code zur Beitragsvorlage hinzufügen",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr-Installation"
+    },
+    {
+      "name": "Schritt 4: Benutzerdefiniertes Design auf Mobilgeräten anzeigen",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr-Installation"
+    },
+    {
+      "name": "Tumblr-Kommentare und Notizen",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr-Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr-Installation"
+    }
+  ]
+}

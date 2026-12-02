@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot-Installation",
+  "pageHeader": "Live-Kommentierung zu HubSpot-Blogs hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "HubSpot-Blogkommentare deaktivieren",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot-Installation"
+    },
+    {
+      "name": "FastComments über Blog-Footer-HTML hinzufügen",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot-Installation"
+    },
+    {
+      "name": "FastComments zu einer programmierten Blogbeitragsvorlage hinzufügen",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot Nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot Nächste Schritte"
+    }
+  ]
+}

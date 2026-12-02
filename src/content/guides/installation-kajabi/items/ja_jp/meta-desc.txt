@@ -1,0 +1,1 @@
+PremierレッスンテンプレートのCodeブロックを使用してKajabiのコースレッスンにFastCommentsを追加するか、Custom Codeブロックを使用してウェブサイトのページに追加できます。

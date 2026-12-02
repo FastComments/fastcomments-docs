@@ -1,0 +1,37 @@
+{
+  "name": "Встановлення на Teachable",
+  "pageHeader": "Додайте коментарі до уроків Teachable",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Вимкніть коментарі уроків Teachable",
+      "file": "teachable-step-1.md",
+      "subCat": "Встановлення на Teachable"
+    },
+    {
+      "name": "Крок 2: Додайте блок власного коду",
+      "file": "teachable-step-2.md",
+      "subCat": "Встановлення на Teachable"
+    },
+    {
+      "name": "Крок 3: Вставте код FastComments",
+      "file": "teachable-step-3.md",
+      "subCat": "Встановлення на Teachable"
+    },
+    {
+      "name": "Крок 4: Перегляньте та опублікуйте",
+      "file": "teachable-step-4.md",
+      "subCat": "Встановлення на Teachable"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Встановлення на Teachable"
+    },
+    {
+      "name": "Налаштування",
+      "file": "teachable-customize.md",
+      "subCat": "Встановлення на Teachable"
+    }
+  ]
+}

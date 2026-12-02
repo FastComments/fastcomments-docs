@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev na Tumblr",
+  "pageHeader": "Dodajte komentiranje v živo na Tumblr bloge",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Omogočite prilagojeno temo",
+      "file": "tumblr-step-1.md",
+      "subCat": "Namestitev na Tumblr"
+    },
+    {
+      "name": "Korak 2: Odprite urejevalnik HTML teme",
+      "file": "tumblr-step-2.md",
+      "subCat": "Namestitev na Tumblr"
+    },
+    {
+      "name": "Korak 3: Dodajte kodo FastComments v predlogo objave",
+      "file": "tumblr-step-3.md",
+      "subCat": "Namestitev na Tumblr"
+    },
+    {
+      "name": "Korak 4: Prikažite prilagojeno temo na mobilnih napravah",
+      "file": "tumblr-step-4.md",
+      "subCat": "Namestitev na Tumblr"
+    },
+    {
+      "name": "Tumblr komentarji in opombe",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Namestitev na Tumblr"
+    },
+    {
+      "name": "Napake domene",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Namestitev na Tumblr"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "tumblr-customize.md",
+      "subCat": "Namestitev na Tumblr"
+    }
+  ]
+}

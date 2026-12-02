@@ -1,0 +1,42 @@
+{
+  "name": "Tumblr 설치",
+  "pageHeader": "Tumblr 블로그에 실시간 댓글 추가",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 커스텀 테마 활성화",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblr 설치"
+    },
+    {
+      "name": "2단계: 테마 HTML 편집기 열기",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblr 설치"
+    },
+    {
+      "name": "3단계: 게시물 템플릿에 FastComments 코드 추가",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblr 설치"
+    },
+    {
+      "name": "4단계: 모바일에서 커스텀 테마 표시",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblr 설치"
+    },
+    {
+      "name": "Tumblr 댓글 및 노트",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblr 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblr 설치"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblr 설치"
+    }
+  ]
+}

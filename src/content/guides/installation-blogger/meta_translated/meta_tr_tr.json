@@ -1,0 +1,32 @@
+{
+  "name": "Blogger Kurulumu",
+  "pageHeader": "Blogger Bloglarına Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/blogger.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Tema HTML Düzenleyicisini Açın",
+      "file": "blogger-step-1.md",
+      "subCat": "Blogger Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Kodunu Gönderi Şablonuna Ekleyin",
+      "file": "blogger-step-2.md",
+      "subCat": "Blogger Kurulumu"
+    },
+    {
+      "name": "Adım 3: Blogger Yorumlarını Gizleyin",
+      "file": "blogger-step-3.md",
+      "subCat": "Blogger Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "blogger-domain-errors.md",
+      "subCat": "Blogger Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "blogger-customize.md",
+      "subCat": "Blogger Kurulumu"
+    }
+  ]
+}

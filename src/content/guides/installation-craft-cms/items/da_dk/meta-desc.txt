@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Craft CMS-indgange ved at placere FastComments-widgetten i en Twig-indgangsskabelon, med én tråd pr. indgang, nøglet efter indgangens ID.

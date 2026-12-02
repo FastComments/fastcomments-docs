@@ -1,0 +1,1 @@
+Custom Codeブロックを使ってTeachableのレッスンにFastCommentsを追加し、レッスンごとにコメントスレッドIDを設定して、ネイティブの学生コメント機能をオフにします。

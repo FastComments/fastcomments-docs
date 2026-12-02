@@ -1,0 +1,1 @@
+Voeg FastComments toe aan Kajabi-cursuslessen met een Code-blok in de Premier les-sjabloon, of aan websitepagina's met een Custom Code-blok.

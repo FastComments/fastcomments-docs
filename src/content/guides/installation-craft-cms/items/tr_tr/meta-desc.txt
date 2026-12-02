@@ -1,0 +1,1 @@
+Craft CMS girişlerine, FastComments widget'ını bir Twig giriş şablonuna yerleştirerek canlı yorumlar ekleyin; her giriş için, giriş ID'sine göre anahtarlanmış birer yorum dizisi (thread) olacak şekilde.

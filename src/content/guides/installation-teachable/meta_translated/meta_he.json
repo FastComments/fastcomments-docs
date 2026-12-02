@@ -1,0 +1,37 @@
+{
+  "name": "התקנת Teachable",
+  "pageHeader": "הוספת תגובות לשיעורי Teachable",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: כיבוי תגובות השיעור ב-Teachable",
+      "file": "teachable-step-1.md",
+      "subCat": "התקנת Teachable"
+    },
+    {
+      "name": "שלב 2: הוספת בלוק קוד מותאם אישית",
+      "file": "teachable-step-2.md",
+      "subCat": "התקנת Teachable"
+    },
+    {
+      "name": "שלב 3: הדבקת הקוד של FastComments",
+      "file": "teachable-step-3.md",
+      "subCat": "התקנת Teachable"
+    },
+    {
+      "name": "שלב 4: תצוגה מקדימה ופרסום",
+      "file": "teachable-step-4.md",
+      "subCat": "התקנת Teachable"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "teachable-domain-errors.md",
+      "subCat": "התקנת Teachable"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "teachable-customize.md",
+      "subCat": "התקנת Teachable"
+    }
+  ]
+}

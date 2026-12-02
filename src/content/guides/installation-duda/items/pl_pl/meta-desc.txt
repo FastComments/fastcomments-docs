@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do witryny Duda za pomocą widżetu HTML: na jednej stronie, na poszczególnych postach na blogu lub na każdej stronie, umieszczając widżet w stopce.

@@ -1,0 +1,42 @@
+{
+  "name": "Tumblrインストールガイド",
+  "pageHeader": "Tumblrブログにライブコメントを追加する",
+  "icon": "3rd-party-products/tumblr.svg",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: カスタムテーマを有効にする",
+      "file": "tumblr-step-1.md",
+      "subCat": "Tumblrインストールガイド"
+    },
+    {
+      "name": "ステップ2: テーマHTMLエディターを開く",
+      "file": "tumblr-step-2.md",
+      "subCat": "Tumblrインストールガイド"
+    },
+    {
+      "name": "ステップ3: 投稿テンプレートにFastCommentsコードを追加する",
+      "file": "tumblr-step-3.md",
+      "subCat": "Tumblrインストールガイド"
+    },
+    {
+      "name": "ステップ4: モバイルでカスタムテーマを表示する",
+      "file": "tumblr-step-4.md",
+      "subCat": "Tumblrインストールガイド"
+    },
+    {
+      "name": "Tumblrのコメントとノート",
+      "file": "tumblr-native-comments.md",
+      "subCat": "Tumblrインストールガイド"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "tumblr-domain-errors.md",
+      "subCat": "Tumblrインストールガイド"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "tumblr-customize.md",
+      "subCat": "Tumblrインストールガイド"
+    }
+  ]
+}

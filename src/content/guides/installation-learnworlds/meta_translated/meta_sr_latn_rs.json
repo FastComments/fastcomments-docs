@@ -1,0 +1,42 @@
+{
+  "name": "LearnWorlds instalacija",
+  "pageHeader": "Dodajte komentare na LearnWorlds kurseve i stranice",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Kreirajte Embed aktivnost učenja",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "Instalacija LearnWorlds kursa"
+    },
+    {
+      "name": "Korak 2: Nalepite FastComments kod kursa",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "Instalacija LearnWorlds kursa"
+    },
+    {
+      "name": "Korak 3: Sakrijte izvorni tab za diskusiju kursa",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "Instalacija LearnWorlds kursa"
+    },
+    {
+      "name": "Korak 1: Dodajte Embed sekciju",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "Instalacija LearnWorlds stranice sajta"
+    },
+    {
+      "name": "Korak 2: Nalepite FastComments kod stranice",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "Instalacija LearnWorlds stranice sajta"
+    },
+    {
+      "name": "Greške domena",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "LearnWorlds rešavanje problema i prilagođavanje"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "learnworlds-customize.md",
+      "subCat": "LearnWorlds rešavanje problema i prilagođavanje"
+    }
+  ]
+}

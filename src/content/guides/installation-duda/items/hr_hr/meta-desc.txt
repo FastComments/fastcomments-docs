@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Duda stranicu pomoću HTML widgeta: na jednoj stranici, na pojedinačnim blog objavama ili na svakoj stranici postavljanjem widgeta u podnožje (footer).

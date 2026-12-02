@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu Craft CMS-Einträgen hinzu, indem Sie das FastComments-Widget in einer Twig-Eintragsvorlage platzieren, mit einem Thread pro Eintrag, der über die Eintrags-ID gekennzeichnet ist.

@@ -1,0 +1,1 @@
+Dodajte komentarje v živo vnosom Craft CMS tako, da postavite FastComments pripomoček v Twig predlogo vnosa, z eno nitjo na vnos, ključano po ID-ju vnosa.

@@ -1,0 +1,1 @@
+Añade FastComments a los cursos de LearnWorlds con una actividad de aprendizaje Embed, o a las páginas del sitio con una sección Embed, y oculta la pestaña nativa de Discussion.

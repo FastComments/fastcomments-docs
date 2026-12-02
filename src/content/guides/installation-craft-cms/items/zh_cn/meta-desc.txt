@@ -1,0 +1,1 @@
+通过在 Twig 条目模板中放置 FastComments 小部件，为 Craft CMS 条目添加实时评论，每个条目对应一个以条目 ID 为键的评论线程。

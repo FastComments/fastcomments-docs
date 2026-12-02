@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi 安裝",
+  "pageHeader": "為 Kajabi 課程與頁面新增留言",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:關閉 Kajabi 課程留言",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi 課程安裝"
+    },
+    {
+      "name": "步驟 2:開啟課程頁面範本",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi 課程安裝"
+    },
+    {
+      "name": "步驟 3:新增 FastComments 程式碼",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi 課程安裝"
+    },
+    {
+      "name": "新增自訂程式碼區塊",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi 網站頁面安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "疑難排解與自訂"
+    },
+    {
+      "name": "自訂",
+      "file": "kajabi-customize.md",
+      "subCat": "疑難排解與自訂"
+    }
+  ]
+}

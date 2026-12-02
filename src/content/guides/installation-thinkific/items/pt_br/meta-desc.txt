@@ -1,0 +1,1 @@
+Adicione uma seção de comentários do FastComments às landing pages do Thinkific, à página inicial e a páginas personalizadas colando o snippet em uma seção Text & Media.

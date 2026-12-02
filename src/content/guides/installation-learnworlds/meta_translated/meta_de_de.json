@@ -1,0 +1,42 @@
+{
+  "name": "LearnWorlds Installation",
+  "pageHeader": "Kommentare zu LearnWorlds-Kursen und -Seiten hinzufügen",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Eine Einbettungs-Lernaktivität erstellen",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "LearnWorlds-Kursinstallation"
+    },
+    {
+      "name": "Schritt 2: Den FastComments-Kurscode einfügen",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "LearnWorlds-Kursinstallation"
+    },
+    {
+      "name": "Schritt 3: Den nativen Kurs-Diskussions-Tab ausblenden",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "LearnWorlds-Kursinstallation"
+    },
+    {
+      "name": "Schritt 1: Einen Einbettungsabschnitt hinzufügen",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "LearnWorlds-Seiteninstallation"
+    },
+    {
+      "name": "Schritt 2: Den FastComments-Seitencode einfügen",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "LearnWorlds-Seiteninstallation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "LearnWorlds Fehlerbehebung und Anpassung"
+    },
+    {
+      "name": "Anpassung",
+      "file": "learnworlds-customize.md",
+      "subCat": "LearnWorlds Fehlerbehebung und Anpassung"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Če stran ali objava na blogu že vsebuje pripomoček Disqus Comments ali Facebook Comments, ta pripomoček iz strani ali objave izbrišite in jo ponovno objavite, da obiskovalci vidijo samo en odsek za komentarje.
+
+Dokumentacija Duda navaja, da je Facebook svoj pripomoček za komentarje ukinil 10. februarja 2026. Spletne strani, ki še vedno vsebujejo pripomoček Facebook Comments, še naprej delujejo, vendar pripomoček ne prikazuje več vsebine, Duda pa priporoča njegovo odstranitev.
