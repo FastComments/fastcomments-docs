@@ -1,0 +1,1 @@
+在托管于 Pantheon 的 WordPress 和 Drupal 网站上安装 FastComments，涵盖从 Dev 到 Live 环境，并包含关于 Integrated Composer、Global CDN 和 Pantheon Cron 的说明。

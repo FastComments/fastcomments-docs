@@ -1,0 +1,37 @@
+{
+  "name": "Contentful-installatie",
+  "pageHeader": "Voeg live reacties toe aan sites gebouwd met Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Verkrijg de Entry-ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful-installatie"
+    },
+    {
+      "name": "Voeg de widget toe in Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful-installatie"
+    },
+    {
+      "name": "Voeg de widget toe zonder een framework-bibliotheek",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful-installatie"
+    },
+    {
+      "name": "Reacties per entry in- of uitschakelen",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful vervolgstappen"
+    }
+  ]
+}

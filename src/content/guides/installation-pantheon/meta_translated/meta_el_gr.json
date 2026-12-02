@@ -1,0 +1,47 @@
+{
+  "name": "Εγκατάσταση στο Pantheon",
+  "pageHeader": "Προσθέστε ζωντανά σχόλια σε ιστότοπους WordPress και Drupal στο Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Γρήγορη εκκίνηση",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Εγκατάσταση στο Pantheon"
+    },
+    {
+      "name": "Εγκατάσταση του πρόσθετου",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress στο Pantheon"
+    },
+    {
+      "name": "Cron και συγχρονισμός σχολίων",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress στο Pantheon"
+    },
+    {
+      "name": "Εγκατάσταση της μονάδας",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal στο Pantheon"
+    },
+    {
+      "name": "Προσωρινή μνήμη σελίδας",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Φιλοξενία Pantheon"
+    },
+    {
+      "name": "Περιβάλλοντα και τομείς",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Φιλοξενία Pantheon"
+    },
+    {
+      "name": "Σφάλματα τομέα",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Φιλοξενία Pantheon"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "pantheon-customize.md",
+      "subCat": "Φιλοξενία Pantheon"
+    }
+  ]
+}

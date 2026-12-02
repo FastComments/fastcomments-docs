@@ -1,0 +1,3 @@
+Možnosti oblikovanja in konfiguracije za pripomoček so opisane v [dokumentaciji za prilagoditve](/guide-customizations-and-configuration.html).
+
+Večina možnosti je nastavljenih na [strani za prilagoditev pripomočka](https://fastcomments.com/auth/my-account/customize-widget) vašega FastComments računa in se uveljavijo brez sprememb kode ali namestitev. Možnosti vtičnika za WordPress in modula za Drupal, kot sta SSO in vrsta pripomočka, so opisane v [vodniku za WordPress](/guide-installation-wordpress.html) in [vodniku za Drupal](/guide-installation-drupal.html). Te možnosti so shranjene v podatkovni bazi vsakega okolja, zato jih nastavite v vsakem okolju posebej, nato pa počistite predpomnilnik tistega okolja, kot je opisano v `Page Cache`.

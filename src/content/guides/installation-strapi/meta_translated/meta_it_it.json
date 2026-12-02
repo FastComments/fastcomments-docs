@@ -1,0 +1,37 @@
+{
+  "name": "Installazione di Strapi",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Recupera il documentId della voce",
+      "file": "strapi-step-1.md",
+      "subCat": "Installazione di Strapi"
+    },
+    {
+      "name": "Passo 2: Aggiungi il widget in Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Installazione di Strapi"
+    },
+    {
+      "name": "Aggiungi il widget senza una libreria framework",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Installazione di Strapi"
+    },
+    {
+      "name": "Abilita o disabilita i commenti per voce",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Installazione di Strapi"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Installazione di Strapi"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "strapi-customize.md",
+      "subCat": "Installazione di Strapi"
+    }
+  ]
+}

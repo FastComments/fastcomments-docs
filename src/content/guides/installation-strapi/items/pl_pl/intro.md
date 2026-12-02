@@ -1,0 +1,5 @@
+Ten przewodnik dodaje widżet komentarzy na żywo FastComments do witryny, której treść jest zarządzana w Strapi. Strapi to headless CMS i nie renderuje stron, więc widżet jest dodawany do aplikacji frontendowej, która renderuje wpisy Strapi. Każdy wątek komentarzy jest identyfikowany przez `documentId` wpisu, dzięki czemu wątek pozostaje przypisany do wpisu nawet po zmianie jego sluga lub adresu URL.
+
+Strapi nie zawiera systemu komentarzy dla odwiedzających witrynę. Strapi Marketplace zawiera listę wtyczek zewnętrznych do tego celu, takich jak Comments (`strapi-plugin-comments`, utrzymywany przez Sensinum), który przechowuje komentarze jako typy treści w bazie danych Strapi. FastComments przechowuje komentarze na serwerach FastComments i nie wymaga wtyczki Strapi.
+
+Ten samouczek wymaga konta FastComments. [Możesz utworzyć konto tutaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

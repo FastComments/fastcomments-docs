@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine инсталација",
+  "pageHeader": "Додајте коментарисање уживо на WordPress сајтове на WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Брзи почетак",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "Укратко"
+    },
+    {
+      "name": "Инсталација додатка",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine инсталација"
+    },
+    {
+      "name": "Кеш странице",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine инсталација"
+    },
+    {
+      "name": "WP-Cron и синхронизација коментара",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine инсталација"
+    },
+    {
+      "name": "Окружења и домени",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine инсталација"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine инсталација"
+    }
+  ]
+}

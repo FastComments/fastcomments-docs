@@ -1,0 +1,3 @@
+Možnosti oblikovanja in konfiguracije za pripomoček so opisane v [dokumentaciji za prilagoditve](/guide-customizations-and-configuration.html).
+
+Večina možnosti se nastavi na [strani za prilagoditev pripomočka](https://fastcomments.com/auth/my-account/customize-widget) v vašem FastComments računu in se uporabi brez sprememb na WordPress spletnem mestu. Možnosti vtičnika, kot sta SSO in vrsta pripomočka, se nastavijo v vtičniku FastComments v WordPress nadzorni plošči in so opisane v [vodniku za WordPress](/guide-installation-wordpress.html). Po spremembi možnosti vtičnika počistite predpomnilnik Kinsta, kot je opisano v `Page Cache`.

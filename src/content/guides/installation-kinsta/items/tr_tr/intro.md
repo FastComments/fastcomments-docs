@@ -1,0 +1,5 @@
+Bu kılavuz, Kinsta üzerinde barındırılan bir WordPress sitesine FastComments kurulumunu ve eklentiyi etkileyen Kinsta özelliklerini kapsar: sayfa önbellekleme, sunucu cron'u ve staging ortamları.
+
+Kinsta, yönetilen bir WordPress barındırma hizmetidir. Kinsta üzerindeki bir WordPress sitesi, yorumları sitenin veritabanında saklayan standart WordPress yorum sistemini kullanır. FastComments WordPress eklentisi bunu FastComments widget'ı ile değiştirir ve yorumları zamanlanmış olarak veritabanına geri senkronize eder. Eklenti kurulumu, moderasyon, SSO ve senkronizasyon [WordPress kılavuzunda](/guide-installation-wordpress.html) açıklanmıştır. Bu kılavuz bunları tekrar etmez.
+
+Bu eğitim bir FastComments hesabı gerektirir. [Buradan bir hesap oluşturabilirsiniz.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

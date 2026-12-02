@@ -1,0 +1,3 @@
+FastComments LTI 1.3-integrationen er inkluderet i Flex- og Pro-planerne uden ekstra omkostninger.
+
+itslearnings dokumentation for Manage apps angiver, at lancering af en udvidelse kan sende personlige data til tredjepart, og at dette kræver en juridisk aftale, såsom en databehandleraftale. FastComments' databehandleraftale er tilgængelig på <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

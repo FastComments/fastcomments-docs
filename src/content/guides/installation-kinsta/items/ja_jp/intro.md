@@ -1,0 +1,5 @@
+このガイドでは、KinstaでホストされているWordPressサイトにFastCommentsをインストールする方法と、プラグインに影響を与えるKinstaの機能(ページキャッシュ、サーバークロン、ステージング環境)について説明します。
+
+KinstaはマネージドWordPressホスティングサービスです。Kinsta上のWordPressサイトは標準のWordPressコメントシステムを使用しており、コメントはサイトのデータベースに保存されます。FastComments WordPressプラグインはこれをFastCommentsウィジェットに置き換え、コメントを定期的にデータベースへ同期します。プラグインのセットアップ、モデレーション、SSO、同期については[WordPressガイド](/guide-installation-wordpress.html)で説明されています。このガイドではそれらの繰り返しは行いません。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

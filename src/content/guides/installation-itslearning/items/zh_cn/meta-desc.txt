@@ -1,0 +1,1 @@
+通过 LTI 1.3 为 itslearning 课程添加评论功能。在 itslearning 中注册 FastComments，在“管理应用”中添加它，并将其放置到课程计划中。

@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine Kurulumu",
+  "pageHeader": "WP Engine Üzerindeki WordPress Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hızlı Başlangıç",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Eklentiyi Kurun",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine Kurulumu"
+    },
+    {
+      "name": "Sayfa Önbelleği",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Kurulumu"
+    },
+    {
+      "name": "WP-Cron ve Yorum Senkronizasyonu",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Kurulumu"
+    },
+    {
+      "name": "Ortamlar ve Alan Adları",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine Kurulumu"
+    }
+  ]
+}

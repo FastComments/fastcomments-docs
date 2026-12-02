@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok Kurulumu",
+  "pageHeader": "Storyblok ile Oluşturulan Sitelere Canlı Yorumlama Ekleyin",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Story UUID'sini Alın",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok Kurulumu"
+    },
+    {
+      "name": "Widget'ı Next.js'e Ekleyin",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok Kurulumu"
+    },
+    {
+      "name": "Editörler için FastComments Bloğu Ekleyin",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok Kurulumu"
+    },
+    {
+      "name": "Görsel Editör Önizlemesi",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok Kurulumu"
+    },
+    {
+      "name": "Widget'ı Framework Kütüphanesi Olmadan Ekleyin",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok Sonraki Adımlar"
+    }
+  ]
+}

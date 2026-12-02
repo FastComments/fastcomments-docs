@@ -1,0 +1,1 @@
+Инсталирайте FastComments на WordPress и Drupal сайтове, хоствани на Pantheon, от Dev до Live, с бележки за Integrated Composer, Global CDN и Pantheon Cron.

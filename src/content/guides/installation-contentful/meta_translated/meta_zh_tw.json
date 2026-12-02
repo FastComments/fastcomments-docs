@@ -1,0 +1,37 @@
+{
+  "name": "Contentful 安裝指南",
+  "pageHeader": "為使用 Contentful 建置的網站新增即時留言功能",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "取得 Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful 安裝"
+    },
+    {
+      "name": "在 Next.js 中新增小工具",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful 安裝"
+    },
+    {
+      "name": "在不使用框架程式庫的情況下新增小工具",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful 安裝"
+    },
+    {
+      "name": "針對每個 Entry 開啟或關閉留言功能",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful 後續步驟"
+    }
+  ]
+}

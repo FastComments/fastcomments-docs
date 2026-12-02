@@ -1,0 +1,5 @@
+Οι επιλογές στυλ και διαμόρφωσης για το widget περιγράφονται στην [Τεκμηρίωση Προσαρμογής](/guide-customizations-and-configuration.html).
+
+Με τη βιβλιοθήκη Next.js, οι επιλογές διαμόρφωσης περνούν ως props του στοιχείου `FastComments`. Με το σενάριο VanillaJS, προστίθενται στο αντικείμενο που περνά στο `window.FastCommentsUI`. Πολλές επιλογές μπορούν επίσης να αλλάξουν χωρίς κώδικα στη σελίδα προσαρμογής widget του λογαριασμού σας στο FastComments.
+
+Για να εμφανίζονται οι συνδεδεμένοι χρήστες του ιστότοπού σας ως συγγραφείς των σχολίων, χρησιμοποιήστε το [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). Το hash επαλήθευσης SSO είναι ένα hash HMAC-SHA256 που υπολογίζεται με το API secret του FastComments, επομένως πρέπει να δημιουργείται σε κώδικα διακομιστή, όπως ένα Next.js server component, και να περνά στο widget. Μην το υπολογίζετε σε JavaScript του browser και μην συμπεριλάβετε το API secret σε κώδικα client-side.

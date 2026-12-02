@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon-installatie",
+  "pageHeader": "Live reacties toevoegen aan WordPress- en Drupal-sites op Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Snelstart",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon-installatie"
+    },
+    {
+      "name": "De plugin installeren",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress op Pantheon"
+    },
+    {
+      "name": "Cron en reactiesynchronisatie",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress op Pantheon"
+    },
+    {
+      "name": "De module installeren",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal op Pantheon"
+    },
+    {
+      "name": "Paginacache",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon-hosting"
+    },
+    {
+      "name": "Omgevingen en domeinen",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon-hosting"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon-hosting"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon-hosting"
+    }
+  ]
+}

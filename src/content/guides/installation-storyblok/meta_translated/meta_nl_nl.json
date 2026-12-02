@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok Installatie",
+  "pageHeader": "Live reacties toevoegen aan sites gebouwd met Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Verkrijg de Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok Installatie"
+    },
+    {
+      "name": "Voeg de widget toe in Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok Installatie"
+    },
+    {
+      "name": "Voeg een FastComments-blok toe voor redacteuren",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok Installatie"
+    },
+    {
+      "name": "De voorbeeldweergave van de visuele editor",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok Installatie"
+    },
+    {
+      "name": "Voeg de widget toe zonder een framework-bibliotheek",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok Volgende Stappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok Volgende Stappen"
+    }
+  ]
+}

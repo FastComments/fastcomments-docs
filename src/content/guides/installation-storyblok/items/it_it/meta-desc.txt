@@ -1,0 +1,1 @@
+Aggiungi commenti live a un frontend che renderizza storie di Storyblok, con ogni thread associato all'UUID della storia, più un blocco opzionale che gli editor possono inserire in una storia.

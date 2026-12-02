@@ -1,0 +1,37 @@
+{
+  "name": "Sanity इंस्टॉलेशन",
+  "pageHeader": "Sanity साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: डॉक्यूमेंट की _id क्वेरी करें",
+      "file": "sanity-step-1.md",
+      "subCat": "Sanity इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: Next.js में विजेट जोड़ें",
+      "file": "sanity-step-2.md",
+      "subCat": "Sanity इंस्टॉलेशन"
+    },
+    {
+      "name": "बिना फ्रेमवर्क लाइब्रेरी के विजेट जोड़ें",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Sanity इंस्टॉलेशन"
+    },
+    {
+      "name": "प्रति डॉक्यूमेंट कमेंट सक्षम या अक्षम करें",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Sanity इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Sanity इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "sanity-customize.md",
+      "subCat": "Sanity इंस्टॉलेशन"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Встановлення Contentful",
+  "pageHeader": "Додайте коментування в реальному часі до сайтів, створених на Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Отримайте Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Встановлення Contentful"
+    },
+    {
+      "name": "Додайте віджет у Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Встановлення Contentful"
+    },
+    {
+      "name": "Додайте віджет без бібліотеки фреймворку",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Встановлення Contentful"
+    },
+    {
+      "name": "Увімкніть або вимкніть коментарі для кожного запису",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Встановлення Contentful"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Наступні кроки в Contentful"
+    },
+    {
+      "name": "Кастомізація",
+      "file": "contentful-customize.md",
+      "subCat": "Наступні кроки в Contentful"
+    }
+  ]
+}

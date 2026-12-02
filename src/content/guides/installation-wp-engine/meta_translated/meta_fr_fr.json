@@ -1,0 +1,42 @@
+{
+  "name": "Installation WP Engine",
+  "pageHeader": "Ajouter les commentaires en direct aux sites WordPress sur WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Démarrage rapide",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installer l'extension",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Installation WP Engine"
+    },
+    {
+      "name": "Cache de page",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Installation WP Engine"
+    },
+    {
+      "name": "WP-Cron et synchronisation des commentaires",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Installation WP Engine"
+    },
+    {
+      "name": "Environnements et domaines",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Installation WP Engine"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Installation WP Engine"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "wp-engine-customize.md",
+      "subCat": "Installation WP Engine"
+    }
+  ]
+}

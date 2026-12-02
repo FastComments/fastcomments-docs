@@ -1,0 +1,47 @@
+{
+  "name": "Installation sur Pantheon",
+  "pageHeader": "Ajouter les commentaires en direct aux sites WordPress et Drupal sur Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Démarrage rapide",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Installation sur Pantheon"
+    },
+    {
+      "name": "Installer l'extension",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress sur Pantheon"
+    },
+    {
+      "name": "Cron et synchronisation des commentaires",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress sur Pantheon"
+    },
+    {
+      "name": "Installer le module",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal sur Pantheon"
+    },
+    {
+      "name": "Cache de pages",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Hébergement Pantheon"
+    },
+    {
+      "name": "Environnements et domaines",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Hébergement Pantheon"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Hébergement Pantheon"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "pantheon-customize.md",
+      "subCat": "Hébergement Pantheon"
+    }
+  ]
+}

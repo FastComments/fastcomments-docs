@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites Kurulumu",
+  "pageHeader": "Google Sites'a Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Bir Gömme Kodu Bloğu Ekleme",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Yöntem 1: Gömme Kodu"
+    },
+    {
+      "name": "Adım 2: FastComments Kodunu Ekleme",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Yöntem 1: Gömme Kodu"
+    },
+    {
+      "name": "Adım 3: Yeniden Boyutlandırma ve Yayınlama",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Yöntem 1: Gömme Kodu"
+    },
+    {
+      "name": "URL ile Bir Sohbet Gömme",
+      "file": "google-sites-by-url.md",
+      "subCat": "Yöntem 2: URL ile Gömme"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Sorun Giderme"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "google-sites-customize.md",
+      "subCat": "Yapılandırma"
+    }
+  ]
+}

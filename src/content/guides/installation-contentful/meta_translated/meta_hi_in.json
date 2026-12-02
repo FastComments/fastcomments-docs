@@ -1,0 +1,37 @@
+{
+  "name": "Contentful इंस्टॉलेशन",
+  "pageHeader": "Contentful से बनी साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "एंट्री आईडी प्राप्त करें",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful इंस्टॉलेशन"
+    },
+    {
+      "name": "Next.js में विजेट जोड़ें",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful इंस्टॉलेशन"
+    },
+    {
+      "name": "बिना फ्रेमवर्क लाइब्रेरी के विजेट जोड़ें",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful इंस्टॉलेशन"
+    },
+    {
+      "name": "प्रत्येक एंट्री के लिए कमेंट चालू या बंद करें",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful अगले चरण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful अगले चरण"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine Installation",
+  "pageHeader": "Tilføj Live Kommentering til WordPress-sider på WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig Start",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installer Pluginet",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Sidecache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "WP-Cron og Kommentarsynkronisering",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Miljøer og Domæner",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine Installation"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Les options de style et de configuration du widget de commentaires sont décrites dans la [Documentation de personnalisation](/guide-customizations-and-configuration.html).
+
+Les règles de personnalisation créées sur la <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">page de personnalisation du widget</a> s'appliquent aux fils de commentaires lancés depuis itslearning.

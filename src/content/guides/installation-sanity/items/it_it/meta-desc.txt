@@ -1,0 +1,1 @@
+Aggiungi commenti live a un sito Sanity visualizzando il widget FastComments nel tuo frontend, con ogni thread associato al campo _id del documento.

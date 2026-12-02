@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta 설치",
+  "pageHeader": "Kinsta의 WordPress 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "빠른 시작",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta 설치"
+    },
+    {
+      "name": "플러그인 설치",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta 설치"
+    },
+    {
+      "name": "페이지 캐시",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta 설치"
+    },
+    {
+      "name": "Cron 및 댓글 동기화",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta 설치"
+    },
+    {
+      "name": "스테이징 환경 및 도메인",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta 설치"
+    }
+  ]
+}

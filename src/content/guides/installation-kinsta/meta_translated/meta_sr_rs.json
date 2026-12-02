@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta инсталација",
+  "pageHeader": "Додајте коментаре уживо на WordPress сајтове на Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Брзи почетак",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta инсталација"
+    },
+    {
+      "name": "Инсталирајте додатак",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta инсталација"
+    },
+    {
+      "name": "Кеш странице",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta инсталација"
+    },
+    {
+      "name": "Cron и синхронизација коментара",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta инсталација"
+    },
+    {
+      "name": "Staging окружења и домени",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta инсталација"
+    },
+    {
+      "name": "Грешке са доменима",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta инсталација"
+    }
+  ]
+}

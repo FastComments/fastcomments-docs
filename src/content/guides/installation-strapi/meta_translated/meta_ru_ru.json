@@ -1,0 +1,37 @@
+{
+  "name": "Установка Strapi",
+  "pageHeader": "Добавьте живые комментарии на сайты Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Получите documentId записи",
+      "file": "strapi-step-1.md",
+      "subCat": "Установка Strapi"
+    },
+    {
+      "name": "Шаг 2: Добавьте виджет в Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Установка Strapi"
+    },
+    {
+      "name": "Добавление виджета без библиотеки фреймворка",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Установка Strapi"
+    },
+    {
+      "name": "Включение или отключение комментариев для каждой записи",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Установка Strapi"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Установка Strapi"
+    },
+    {
+      "name": "Настройка",
+      "file": "strapi-customize.md",
+      "subCat": "Установка Strapi"
+    }
+  ]
+}

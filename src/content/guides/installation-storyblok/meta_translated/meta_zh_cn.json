@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok 安装指南",
+  "pageHeader": "为使用 Storyblok 构建的网站添加实时评论功能",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "获取 Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok 安装"
+    },
+    {
+      "name": "在 Next.js 中添加组件",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok 安装"
+    },
+    {
+      "name": "为编辑者添加 FastComments 区块",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok 安装"
+    },
+    {
+      "name": "可视化编辑器预览",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok 安装"
+    },
+    {
+      "name": "在不使用框架库的情况下添加组件",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok 后续步骤"
+    }
+  ]
+}

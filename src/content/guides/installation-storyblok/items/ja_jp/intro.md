@@ -1,0 +1,5 @@
+このガイドでは、コンテンツがStoryblokに保存されているウェブサイトやアプリに、FastCommentsのライブコメントウィジェットを追加する方法を説明します。
+
+StoryblokはヘッドレスCMSであり、公開サイトをレンダリングしません。ウィジェットは、Content Delivery APIからストーリーを取得してレンダリングするフロントエンドに追加されます。各コメントスレッドは、スラッグやURLではなく、ストーリーのUUIDに紐付けられます。Visual Editorの各フィールドにあるコメントボタンから開けるStoryblok独自のコメントは、スペースのメンバー間でストーリーのコンテンツについて話し合うためのものです。サイトの訪問者には表示されません。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

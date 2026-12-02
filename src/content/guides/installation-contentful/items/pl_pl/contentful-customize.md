@@ -1,0 +1,5 @@
+Opcje stylizacji i konfiguracji widżetu są opisane w [dokumentacji dostosowywania](/guide-customizations-and-configuration.html).
+
+W bibliotece Next.js opcje konfiguracji są przekazywane jako propsy komponentu `FastComments`. W skrypcie VanillaJS są dodawane do obiektu przekazywanego do `window.FastCommentsUI`. Wiele opcji można również zmienić bez kodu na stronie dostosowywania widżetu w Twoim koncie FastComments.
+
+Aby wyświetlić zalogowanych użytkowników Twojej witryny jako autorów komentarzy, użyj [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). Hash weryfikacyjny SSO to hash HMAC-SHA256 obliczany przy użyciu Twojego sekretu API FastComments, więc musi być generowany w kodzie po stronie serwera, na przykład w komponencie serwerowym Next.js, i przekazywany do widżetu. Nie obliczaj go w JavaScripcie w przeglądarce ani nie umieszczaj sekretu API w kodzie po stronie klienta.

@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon Installation",
+  "pageHeader": "Tilføj live-kommentering til WordPress- og Drupal-sider på Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig start",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon Installation"
+    },
+    {
+      "name": "Installer pluginet",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress på Pantheon"
+    },
+    {
+      "name": "Cron og kommentarsynkronisering",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress på Pantheon"
+    },
+    {
+      "name": "Installer modulet",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal på Pantheon"
+    },
+    {
+      "name": "Sidecache",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon Hosting"
+    },
+    {
+      "name": "Miljøer og domæner",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon Hosting"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon Hosting"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon Hosting"
+    }
+  ]
+}

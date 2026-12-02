@@ -1,0 +1,1 @@
+LTI 1.3을 통해 itslearning 강좌에 댓글 기능을 추가하세요. FastComments를 itslearning에 등록하고, 앱 관리에서 추가한 후, 강좌 계획에 배치하세요.

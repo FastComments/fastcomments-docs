@@ -1,0 +1,37 @@
+{
+  "name": "Εγκατάσταση Strapi",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Ανάκτηση του documentId της Καταχώρησης",
+      "file": "strapi-step-1.md",
+      "subCat": "Εγκατάσταση Strapi"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του Widget σε Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Εγκατάσταση Strapi"
+    },
+    {
+      "name": "Προσθήκη του Widget Χωρίς Βιβλιοθήκη Framework",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Εγκατάσταση Strapi"
+    },
+    {
+      "name": "Ενεργοποίηση ή Απενεργοποίηση Σχολίων ανά Καταχώρηση",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Εγκατάσταση Strapi"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Εγκατάσταση Strapi"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "strapi-customize.md",
+      "subCat": "Εγκατάσταση Strapi"
+    }
+  ]
+}

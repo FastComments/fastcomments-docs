@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Google Sites-sider med en embed-kodeblok eller ved at indlejre en FastComments-samtale-URL, med en separat tråd for hver side.

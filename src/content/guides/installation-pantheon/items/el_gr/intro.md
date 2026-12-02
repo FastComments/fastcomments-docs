@@ -1,0 +1,5 @@
+Αυτός ο οδηγός καλύπτει την εγκατάσταση του FastComments σε ιστότοπο WordPress ή Drupal που φιλοξενείται στο Pantheon, καθώς και τις λειτουργίες του Pantheon που επηρεάζουν την ενσωμάτωση: τη ροή εργασίας Dev, Test και Live, το Integrated Composer, το Global CDN και το Pantheon Cron.
+
+Το Pantheon φιλοξενεί ιστότοπους WordPress και Drupal. Και οι δύο χρησιμοποιούν από προεπιλογή τα βασικά συστήματα σχολίων τους, τα οποία αποθηκεύουν τα σχόλια στη βάση δεδομένων κάθε περιβάλλοντος. Το πρόσθετο WordPress και η μονάδα Drupal του FastComments αντικαθιστούν το βασικό σύστημα σχολίων με το widget του FastComments. Η ρύθμισή τους, οι επιλογές διαχείρισης και οι επιλογές SSO περιγράφονται στον [οδηγό WordPress](/guide-installation-wordpress.html) και στον [οδηγό Drupal](/guide-installation-drupal.html). Αυτός ο οδηγός δεν τα επαναλαμβάνει.
+
+Αυτό το σεμινάριο απαιτεί λογαριασμό FastComments. [Μπορείτε να δημιουργήσετε λογαριασμό εδώ.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,5 @@
+Овај водич покрива инсталирање FastComments додатка за WordPress на сајту хостованом на WP Engine, и делове WP Engine платформе који утичу на додатак: кеш страница и Edge Full Page Cache, како се извршава WP-Cron, и домене које користе продукциона, стејџинг и развојна окружења.
+
+WP Engine користи стандардни WordPress, тако да коментари на WP Engine сајту обрађује WordPress систем коментара или инсталирани додатак за коментаре. FastComments додатак замењује секцију за коментаре теме FastComments виџетом. Подешавање додатка, увоз коментара, модерирање, обавештења и SSO раде на исти начин као на било ком WordPress сајту и документирани су у [WordPress водичу](/guide-installation-wordpress.html).
+
+Овај туторијал захтева FastComments налог. [Налог можете направити овде.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

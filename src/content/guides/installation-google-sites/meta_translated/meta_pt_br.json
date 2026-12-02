@@ -1,0 +1,37 @@
+{
+  "name": "Instalação no Google Sites",
+  "pageHeader": "Adicione Comentários ao Vivo ao Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Adicionar um Bloco de Código Incorporado",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Método 1: Código Incorporado"
+    },
+    {
+      "name": "Passo 2: Adicionar o Código do FastComments",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Método 1: Código Incorporado"
+    },
+    {
+      "name": "Passo 3: Redimensionar e Publicar",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Método 1: Código Incorporado"
+    },
+    {
+      "name": "Incorporar uma Conversa por URL",
+      "file": "google-sites-by-url.md",
+      "subCat": "Método 2: Incorporar por URL"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Solução de Problemas"
+    },
+    {
+      "name": "Personalização",
+      "file": "google-sites-customize.md",
+      "subCat": "Configuração"
+    }
+  ]
+}

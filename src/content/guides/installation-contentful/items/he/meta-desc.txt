@@ -1,0 +1,1 @@
+הוסיפו תגובות חיות ל-frontend שמציג entries של Contentful, כאשר כל thread מקושר ל-`sys.id` של ה-entry כך שהוא שורד שינויים ב-slug וב-URL.

@@ -1,0 +1,37 @@
+{
+  "name": "התקנת Strapi",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: אחזור ה-documentId של הרשומה",
+      "file": "strapi-step-1.md",
+      "subCat": "התקנת Strapi"
+    },
+    {
+      "name": "שלב 2: הוספת הווידג'ט ב-Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "התקנת Strapi"
+    },
+    {
+      "name": "הוספת הווידג'ט ללא ספריית פריימוורק",
+      "file": "strapi-vanillajs.md",
+      "subCat": "התקנת Strapi"
+    },
+    {
+      "name": "הפעלה או השבתה של תגובות לכל רשומה",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "התקנת Strapi"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "strapi-domain-errors.md",
+      "subCat": "התקנת Strapi"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "strapi-customize.md",
+      "subCat": "התקנת Strapi"
+    }
+  ]
+}

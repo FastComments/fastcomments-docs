@@ -1,0 +1,47 @@
+{
+  "name": "התקנת Pantheon",
+  "pageHeader": "הוספת תגובות חיות לאתרי WordPress ו-Drupal ב-Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "התחלה מהירה",
+      "file": "pantheon-quick-start.md",
+      "subCat": "התקנת Pantheon"
+    },
+    {
+      "name": "התקנת התוסף",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress ב-Pantheon"
+    },
+    {
+      "name": "Cron וסנכרון תגובות",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress ב-Pantheon"
+    },
+    {
+      "name": "התקנת המודול",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal ב-Pantheon"
+    },
+    {
+      "name": "מטמון עמודים",
+      "file": "pantheon-page-cache.md",
+      "subCat": "אחסון Pantheon"
+    },
+    {
+      "name": "סביבות ודומיינים",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "אחסון Pantheon"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "אחסון Pantheon"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "pantheon-customize.md",
+      "subCat": "אחסון Pantheon"
+    }
+  ]
+}

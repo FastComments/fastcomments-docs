@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta インストール",
+  "pageHeader": "Kinsta 上の WordPress サイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "クイックスタート",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta インストール"
+    },
+    {
+      "name": "プラグインのインストール",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta インストール"
+    },
+    {
+      "name": "ページキャッシュ",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta インストール"
+    },
+    {
+      "name": "Cron とコメント同期",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta インストール"
+    },
+    {
+      "name": "ステージング環境とドメイン",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta インストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta インストール"
+    }
+  ]
+}

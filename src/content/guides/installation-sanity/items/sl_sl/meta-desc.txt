@@ -1,0 +1,1 @@
+Dodajte komentarje v živo na Sanity spletno stran z upodobitvijo FastComments pripomočka v vašem frontendu, pri čemer je vsaka nit povezana z _id dokumenta.

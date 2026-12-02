@@ -1,0 +1,37 @@
+{
+  "name": "Installazione di Contentful",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti creati con Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Ottieni l'ID della voce",
+      "file": "contentful-entry-id.md",
+      "subCat": "Installazione di Contentful"
+    },
+    {
+      "name": "Aggiungi il widget in Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Installazione di Contentful"
+    },
+    {
+      "name": "Aggiungi il widget senza una libreria framework",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Installazione di Contentful"
+    },
+    {
+      "name": "Attiva o disattiva i commenti per singola voce",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Installazione di Contentful"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Prossimi passi con Contentful"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "contentful-customize.md",
+      "subCat": "Prossimi passi con Contentful"
+    }
+  ]
+}

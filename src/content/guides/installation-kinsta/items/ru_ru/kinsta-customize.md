@@ -1,0 +1,3 @@
+Параметры стилизации и настройки виджета описаны в [документации по кастомизации](/guide-customizations-and-configuration.html).
+
+Большинство параметров задаются на [странице кастомизации виджета](https://fastcomments.com/auth/my-account/customize-widget) вашего аккаунта FastComments и применяются без изменений на сайте WordPress. Параметры плагина, такие как SSO и тип виджета, задаются в плагине FastComments в панели управления WordPress и описаны в [руководстве по WordPress](/guide-installation-wordpress.html). После изменения параметров плагина очистите кэш Kinsta, как описано в разделе `Page Cache`.

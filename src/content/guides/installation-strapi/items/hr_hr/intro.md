@@ -1,0 +1,5 @@
+Ovaj vodič dodaje FastComments live commenting widget stranici čiji je sadržaj upravljan u Strapiju. Strapi je headless CMS i ne renderira stranice, pa se widget dodaje frontend aplikaciji koja renderira Strapi unose. Svaka nit komentara identificirana je `documentId` unosa, tako da nit ostaje vezana uz unos kada se njegov slug ili URL promijeni.
+
+Strapi ne uključuje sustav komentara za posjetitelje stranice. Strapi Marketplace navodi third-party pluginove za to, poput Comments (`strapi-plugin-comments`, kojeg održava Sensinum), koji pohranjuje komentare kao content typove u Strapi bazu podataka. FastComments pohranjuje komentare na FastComments serverima i ne zahtijeva Strapi plugin.
+
+Ovaj vodič zahtijeva FastComments račun. [Račun možete izraditi ovdje.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,42 @@
+{
+  "name": "Инсталация на Storyblok",
+  "pageHeader": "Добавете коментиране в реално време към сайтове, създадени със Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Получете Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Инсталация на Storyblok"
+    },
+    {
+      "name": "Добавете уиджета в Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Инсталация на Storyblok"
+    },
+    {
+      "name": "Добавете FastComments блок за редактори",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Инсталация на Storyblok"
+    },
+    {
+      "name": "Преглед във визуалния редактор",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Инсталация на Storyblok"
+    },
+    {
+      "name": "Добавете уиджета без библиотека с фреймуърк",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Инсталация на Storyblok"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Следващи стъпки със Storyblok"
+    },
+    {
+      "name": "Персонализация",
+      "file": "storyblok-customize.md",
+      "subCat": "Следващи стъпки със Storyblok"
+    }
+  ]
+}

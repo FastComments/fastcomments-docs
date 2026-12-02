@@ -1,0 +1,1 @@
+通过嵌入代码块或嵌入 FastComments 会话 URL，为 Google Sites 页面添加实时评论，每个页面拥有独立的评论线程。

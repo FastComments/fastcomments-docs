@@ -1,0 +1,1 @@
+FastComments widget'ını frontend'inizde render ederek bir Strapi sitesine canlı yorumlar ekleyin; her thread, girdinin documentId'sine bağlı olacak şekilde tanımlanır.

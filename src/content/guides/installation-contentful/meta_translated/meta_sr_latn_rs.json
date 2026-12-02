@@ -1,0 +1,37 @@
+{
+  "name": "Contentful instalacija",
+  "pageHeader": "Dodajte komentare uživo na sajtove napravljene sa Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Preuzmite Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Dodajte vidžet u Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Dodajte vidžet bez biblioteke frejmvorka",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Uključite ili isključite komentare po unosu",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Greške domena",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful sledeći koraci"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful sledeći koraci"
+    }
+  ]
+}

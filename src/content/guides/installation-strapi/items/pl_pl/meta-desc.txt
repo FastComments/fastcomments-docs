@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do witryny Strapi, renderując widżet FastComments w swoim frontendzie, gdzie każdy wątek jest powiązany z documentId wpisu.

@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення WP Engine",
+  "pageHeader": "Додайте живе коментування до сайтів WordPress на WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Швидкий старт",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "Коротко"
+    },
+    {
+      "name": "Встановлення плагіна",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Встановлення WP Engine"
+    },
+    {
+      "name": "Кеш сторінок",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Встановлення WP Engine"
+    },
+    {
+      "name": "WP-Cron і синхронізація коментарів",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Встановлення WP Engine"
+    },
+    {
+      "name": "Середовища та домени",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Встановлення WP Engine"
+    },
+    {
+      "name": "Помилки доменів",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Встановлення WP Engine"
+    },
+    {
+      "name": "Налаштування",
+      "file": "wp-engine-customize.md",
+      "subCat": "Встановлення WP Engine"
+    }
+  ]
+}

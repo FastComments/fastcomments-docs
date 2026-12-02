@@ -1,0 +1,37 @@
+{
+  "name": "Installation de Strapi",
+  "pageHeader": "Ajouter des commentaires en direct aux sites Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Étape 1 : Récupérer le documentId de l'entrée",
+      "file": "strapi-step-1.md",
+      "subCat": "Installation de Strapi"
+    },
+    {
+      "name": "Étape 2 : Ajouter le widget dans Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Installation de Strapi"
+    },
+    {
+      "name": "Ajouter le widget sans bibliothèque de framework",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Installation de Strapi"
+    },
+    {
+      "name": "Activer ou désactiver les commentaires par entrée",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Installation de Strapi"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Installation de Strapi"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "strapi-customize.md",
+      "subCat": "Installation de Strapi"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine 安裝指南",
+  "pageHeader": "在 WP Engine 的 WordPress 網站上新增即時留言功能",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "快速入門",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "安裝外掛",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine 安裝"
+    },
+    {
+      "name": "頁面快取",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine 安裝"
+    },
+    {
+      "name": "WP-Cron 與留言同步",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine 安裝"
+    },
+    {
+      "name": "環境與網域",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine 安裝"
+    },
+    {
+      "name": "自訂設定",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine 安裝"
+    }
+  ]
+}

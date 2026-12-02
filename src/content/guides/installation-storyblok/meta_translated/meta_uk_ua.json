@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення Storyblok",
+  "pageHeader": "Додайте коментування в реальному часі до сайтів, створених на Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Отримайте UUID історії",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Встановлення Storyblok"
+    },
+    {
+      "name": "Додайте віджет у Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Встановлення Storyblok"
+    },
+    {
+      "name": "Додайте блок FastComments для редакторів",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Встановлення Storyblok"
+    },
+    {
+      "name": "Попередній перегляд у візуальному редакторі",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Встановлення Storyblok"
+    },
+    {
+      "name": "Додайте віджет без бібліотеки фреймворку",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Встановлення Storyblok"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Наступні кроки Storyblok"
+    },
+    {
+      "name": "Налаштування",
+      "file": "storyblok-customize.md",
+      "subCat": "Наступні кроки Storyblok"
+    }
+  ]
+}

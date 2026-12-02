@@ -1,0 +1,52 @@
+{
+  "name": "itslearning इंस्टॉलेशन",
+  "pageHeader": "LTI 1.3 के माध्यम से itslearning कोर्सेज़ में टिप्पणियाँ जोड़ें",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "मूल्य निर्धारण",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "पंजीकरण कैसे काम करता है",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "itslearning से पंजीकरण का अनुरोध करें",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3 सेटअप"
+    },
+    {
+      "name": "कनेक्शन पूरा करें",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3 सेटअप"
+    },
+    {
+      "name": "Manage Apps में ऐप जोड़ें",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3 सेटअप"
+    },
+    {
+      "name": "कोर्स में जोड़ें",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3 सेटअप"
+    },
+    {
+      "name": "भूमिका मैपिंग",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "कॉन्फ़िगरेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "itslearning-customize.md",
+      "subCat": "कॉन्फ़िगरेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "समस्या निवारण"
+    }
+  ]
+}

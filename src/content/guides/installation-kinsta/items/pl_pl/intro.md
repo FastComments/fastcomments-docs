@@ -1,0 +1,5 @@
+Ten przewodnik opisuje instalację FastComments na stronie WordPress hostowanej na Kinsta oraz funkcje Kinsta wpływające na działanie wtyczki: cache stron, cron serwera i środowiska stagingowe.
+
+Kinsta to zarządzany hosting WordPress. Strona WordPress na Kinsta korzysta ze standardowego systemu komentarzy WordPress, który przechowuje komentarze w bazie danych witryny. Wtyczka FastComments WordPress zastępuje go widgetem FastComments i synchronizuje komentarze z powrotem do bazy danych według harmonogramu. Konfiguracja wtyczki, moderacja, SSO i synchronizacja są opisane w [przewodniku WordPress](/guide-installation-wordpress.html). Ten przewodnik ich nie powtarza.
+
+Ten samouczek wymaga konta FastComments. [Konto możesz utworzyć tutaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

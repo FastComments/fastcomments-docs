@@ -1,0 +1,1 @@
+Installa FastComments su un sito WordPress Kinsta, con note sul caching delle pagine e edge caching di Kinsta, sul cron del server per la sincronizzazione dei commenti e sui domini di staging.

@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja na Kinsta",
+  "pageHeader": "Dodaj komentarze na żywo do witryn WordPress na Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Instalacja na Kinsta"
+    },
+    {
+      "name": "Instalacja wtyczki",
+      "file": "kinsta-install.md",
+      "subCat": "Instalacja na Kinsta"
+    },
+    {
+      "name": "Pamięć podręczna strony",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Instalacja na Kinsta"
+    },
+    {
+      "name": "Cron i synchronizacja komentarzy",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Instalacja na Kinsta"
+    },
+    {
+      "name": "Środowiska staging i domeny",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Instalacja na Kinsta"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Instalacja na Kinsta"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "kinsta-customize.md",
+      "subCat": "Instalacja na Kinsta"
+    }
+  ]
+}

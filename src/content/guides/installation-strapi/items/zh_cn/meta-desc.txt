@@ -1,0 +1,1 @@
+通过在前端渲染 FastComments 组件为 Strapi 网站添加实时评论，每个评论线程以条目的 documentId 作为键。

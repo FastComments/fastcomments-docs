@@ -1,0 +1,3 @@
+위젯의 스타일 및 구성 옵션은 [커스터마이제이션 문서](/guide-customizations-and-configuration.html)에 설명되어 있습니다.
+
+대부분의 옵션은 FastComments 계정의 [위젯 커스터마이제이션 페이지](https://fastcomments.com/auth/my-account/customize-widget)에서 설정되며 WordPress 사이트에 변경 없이 적용됩니다. SSO 및 위젯 유형과 같은 플러그인 옵션은 WordPress 대시보드의 FastComments 플러그인에서 설정되며 [WordPress 가이드](/guide-installation-wordpress.html)에서 다룹니다. 플러그인 옵션을 변경한 후에는 `Page Cache`에 설명된 대로 Kinsta 캐시를 지우십시오.

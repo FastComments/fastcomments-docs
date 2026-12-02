@@ -1,0 +1,47 @@
+{
+  "name": "Установка на Pantheon",
+  "pageHeader": "Добавьте живые комментарии на сайты WordPress и Drupal на Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Быстрый старт",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Установка на Pantheon"
+    },
+    {
+      "name": "Установка плагина",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress на Pantheon"
+    },
+    {
+      "name": "Cron и синхронизация комментариев",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress на Pantheon"
+    },
+    {
+      "name": "Установка модуля",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal на Pantheon"
+    },
+    {
+      "name": "Кэш страниц",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Хостинг Pantheon"
+    },
+    {
+      "name": "Окружения и домены",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Хостинг Pantheon"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Хостинг Pantheon"
+    },
+    {
+      "name": "Настройка",
+      "file": "pantheon-customize.md",
+      "subCat": "Хостинг Pantheon"
+    }
+  ]
+}

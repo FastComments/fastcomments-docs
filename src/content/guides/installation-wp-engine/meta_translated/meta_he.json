@@ -1,0 +1,42 @@
+{
+  "name": "התקנת WP Engine",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי WordPress ב-WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "התחלה מהירה",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "התקנת התוסף",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "התקנת WP Engine"
+    },
+    {
+      "name": "מטמון עמודים",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "התקנת WP Engine"
+    },
+    {
+      "name": "WP-Cron וסנכרון תגובות",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "התקנת WP Engine"
+    },
+    {
+      "name": "סביבות ודומיינים",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "התקנת WP Engine"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "התקנת WP Engine"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "wp-engine-customize.md",
+      "subCat": "התקנת WP Engine"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+1. В адмін-панелі WordPress середовища WP Engine перейдіть до `Plugins > Add Plugin`, знайдіть `FastComments`, а потім встановіть і активуйте плагін.
+2. Натисніть `FastComments` в меню адмін-панелі та завершіть налаштування.
+3. Додайте домен сайту, а також домен `environmentname.wpenginepowered.com` будь-якого середовища, на якому ви тестуєте, на [сторінці налаштування доменів](https://fastcomments.com/auth/my-account/configure-domains).
+4. Очистіть кеш сторінок через `WP Engine > Caching > Clear All Caches` в адмін-панелі WordPress, щоб кешовані сторінки завантажували віджет.
+5. У порталі користувача WP Engine увімкніть `Alternate cron` на сторінці `Utilities` середовища, щоб синхронізація коментарів виконувалася за розкладом.

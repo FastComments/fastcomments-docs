@@ -1,0 +1,42 @@
+{
+  "name": "Installation Kinsta",
+  "pageHeader": "Ajouter les commentaires en direct aux sites WordPress sur Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Démarrage rapide",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Installation Kinsta"
+    },
+    {
+      "name": "Installer l'extension",
+      "file": "kinsta-install.md",
+      "subCat": "Installation Kinsta"
+    },
+    {
+      "name": "Cache de page",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Installation Kinsta"
+    },
+    {
+      "name": "Cron et synchronisation des commentaires",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Installation Kinsta"
+    },
+    {
+      "name": "Environnements de préproduction et domaines",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Installation Kinsta"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Installation Kinsta"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "kinsta-customize.md",
+      "subCat": "Installation Kinsta"
+    }
+  ]
+}

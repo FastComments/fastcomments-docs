@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok इंस्टॉलेशन",
+  "pageHeader": "Storyblok से बनी साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Story UUID प्राप्त करें",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok इंस्टॉलेशन"
+    },
+    {
+      "name": "Next.js में विजेट जोड़ें",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok इंस्टॉलेशन"
+    },
+    {
+      "name": "एडिटर्स के लिए FastComments ब्लॉक जोड़ें",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok इंस्टॉलेशन"
+    },
+    {
+      "name": "विज़ुअल एडिटर प्रीव्यू",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok इंस्टॉलेशन"
+    },
+    {
+      "name": "फ्रेमवर्क लाइब्रेरी के बिना विजेट जोड़ें",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok अगले कदम"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok अगले कदम"
+    }
+  ]
+}

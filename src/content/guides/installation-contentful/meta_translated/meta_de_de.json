@@ -1,0 +1,37 @@
+{
+  "name": "Contentful-Installation",
+  "pageHeader": "Live-Kommentierung zu Websites hinzufügen, die mit Contentful erstellt wurden",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Entry-ID abrufen",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful-Installation"
+    },
+    {
+      "name": "Widget in Next.js hinzufügen",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful-Installation"
+    },
+    {
+      "name": "Widget ohne Framework-Bibliothek hinzufügen",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful-Installation"
+    },
+    {
+      "name": "Kommentare pro Eintrag ein- oder ausschalten",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful – nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful – nächste Schritte"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Εγκατάσταση Sanity",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους Sanity",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Ερώτημα του _id του Εγγράφου",
+      "file": "sanity-step-1.md",
+      "subCat": "Εγκατάσταση Sanity"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του Widget στο Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "Εγκατάσταση Sanity"
+    },
+    {
+      "name": "Προσθήκη του Widget Χωρίς Βιβλιοθήκη Framework",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Εγκατάσταση Sanity"
+    },
+    {
+      "name": "Ενεργοποίηση ή Απενεργοποίηση Σχολίων ανά Έγγραφο",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Εγκατάσταση Sanity"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Εγκατάσταση Sanity"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "sanity-customize.md",
+      "subCat": "Εγκατάσταση Sanity"
+    }
+  ]
+}

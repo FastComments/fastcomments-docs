@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση Storyblok",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους που Δημιουργήθηκαν με Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Λήψη του Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Εγκατάσταση Storyblok"
+    },
+    {
+      "name": "Προσθήκη του Widget σε Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Εγκατάσταση Storyblok"
+    },
+    {
+      "name": "Προσθήκη ενός Μπλοκ FastComments για Συντάκτες",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Εγκατάσταση Storyblok"
+    },
+    {
+      "name": "Η Προεπισκόπηση του Visual Editor",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Εγκατάσταση Storyblok"
+    },
+    {
+      "name": "Προσθήκη του Widget χωρίς Βιβλιοθήκη Framework",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Εγκατάσταση Storyblok"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Storyblok"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "storyblok-customize.md",
+      "subCat": "Επόμενα Βήματα Storyblok"
+    }
+  ]
+}

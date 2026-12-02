@@ -1,0 +1,1 @@
+Namestite FastComments na WordPress spletno stran pri Kinsta, z opombami o predpomnjenju strani in robov (edge caching) pri Kinsta, strežniškem cron za sinhronizacijo komentarjev in domena za testiranje (staging).

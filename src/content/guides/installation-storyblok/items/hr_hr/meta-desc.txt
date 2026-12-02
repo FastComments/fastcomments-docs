@@ -1,0 +1,1 @@
+Dodajte komentare uživo na frontend koji prikazuje Storyblok priče, pri čemu je svaka nit vezana uz UUID priče, uz opcionalni blok koji urednici mogu postaviti u priču.

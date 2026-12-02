@@ -1,0 +1,5 @@
+Diese Anleitung behandelt die Installation des FastComments WordPress-Plugins auf einer Website, die bei WP Engine gehostet wird, sowie die Teile der WP-Engine-Plattform, die das Plugin beeinflussen: den Page Cache und Edge Full Page Cache, wie WP-Cron ausgeführt wird und die Domains, die von Produktions-, Staging- und Entwicklungsumgebungen verwendet werden.
+
+WP Engine betreibt ein Standard-WordPress, daher werden Kommentare auf einer WP-Engine-Website vom WordPress-Kommentarsystem oder von einem installierten Kommentar-Plugin verarbeitet. Das FastComments-Plugin ersetzt den Kommentarbereich des Themes durch das FastComments-Widget. Die Plugin-Einrichtung, der Kommentarimport, die Moderation, Benachrichtigungen und SSO funktionieren genauso wie auf jeder WordPress-Website und sind in der [WordPress-Anleitung](/guide-installation-wordpress.html) dokumentiert.
+
+Dieses Tutorial erfordert ein FastComments-Konto. [Sie können hier ein Konto erstellen.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

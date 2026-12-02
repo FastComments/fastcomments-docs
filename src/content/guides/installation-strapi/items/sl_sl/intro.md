@@ -1,0 +1,5 @@
+Ta vodnik doda pripomoček FastComments za komentarje v živo na spletno stran, katere vsebina je upravljana v Strapi. Strapi je headless CMS in ne izrisuje strani, zato je pripomoček dodan frontend aplikaciji, ki izrisuje vnose Strapi. Vsaka nit komentarjev je identificirana z `documentId` vnosa, tako da nit ostane povezana z vnosom, tudi ko se spremeni njegov slug ali URL.
+
+Strapi ne vključuje sistema komentarjev za obiskovalce spletnega mesta. Strapi Marketplace navaja vtičnike tretjih oseb za to, na primer Comments (`strapi-plugin-comments`, ki ga vzdržuje Sensinum), ki shranjuje komentarje kot vrste vsebin v podatkovno bazo Strapi. FastComments shranjuje komentarje na strežnikih FastComments in ne zahteva vtičnika za Strapi.
+
+Ta vadnica zahteva račun FastComments. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

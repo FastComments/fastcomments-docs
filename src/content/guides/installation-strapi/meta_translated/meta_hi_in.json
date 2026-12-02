@@ -1,0 +1,37 @@
+{
+  "name": "Strapi इंस्टॉलेशन",
+  "pageHeader": "Strapi साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: एंट्री का documentId प्राप्त करें",
+      "file": "strapi-step-1.md",
+      "subCat": "Strapi इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: Next.js में विजेट जोड़ें",
+      "file": "strapi-step-2.md",
+      "subCat": "Strapi इंस्टॉलेशन"
+    },
+    {
+      "name": "बिना फ्रेमवर्क लाइब्रेरी के विजेट जोड़ें",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Strapi इंस्टॉलेशन"
+    },
+    {
+      "name": "प्रत्येक एंट्री के लिए कमेंट सक्षम या अक्षम करें",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Strapi इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Strapi इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "strapi-customize.md",
+      "subCat": "Strapi इंस्टॉलेशन"
+    }
+  ]
+}

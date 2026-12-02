@@ -1,0 +1,37 @@
+{
+  "name": "Sanity 安装",
+  "pageHeader": "为 Sanity 网站添加实时评论功能",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：查询文档的 _id",
+      "file": "sanity-step-1.md",
+      "subCat": "Sanity 安装"
+    },
+    {
+      "name": "步骤 2：在 Next.js 中添加组件",
+      "file": "sanity-step-2.md",
+      "subCat": "Sanity 安装"
+    },
+    {
+      "name": "在不使用框架库的情况下添加组件",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Sanity 安装"
+    },
+    {
+      "name": "按文档启用或禁用评论",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Sanity 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Sanity 安装"
+    },
+    {
+      "name": "自定义设置",
+      "file": "sanity-customize.md",
+      "subCat": "Sanity 安装"
+    }
+  ]
+}

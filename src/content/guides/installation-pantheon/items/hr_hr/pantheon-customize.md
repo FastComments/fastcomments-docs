@@ -1,0 +1,3 @@
+Mogućnosti stiliziranja i konfiguracije widgeta opisane su u [dokumentaciji za prilagodbu](/guide-customizations-and-configuration.html).
+
+Većina opcija postavlja se na [stranici za prilagodbu widgeta](https://fastcomments.com/auth/my-account/customize-widget) vašeg FastComments računa i primjenjuju se bez promjena koda ili implementacija. Opcije WordPress dodatka i Drupal modula, poput SSO-a i vrste widgeta, pokrivene su u [WordPress vodiču](/guide-installation-wordpress.html) i [Drupal vodiču](/guide-installation-drupal.html). Te se opcije pohranjuju u bazu podataka svakog okruženja, pa ih postavite u svakom okruženju, a zatim očistite predmemoriju tog okruženja kako je opisano u `Page Cache`.

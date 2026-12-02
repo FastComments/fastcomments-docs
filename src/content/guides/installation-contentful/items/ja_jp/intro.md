@@ -1,0 +1,5 @@
+このガイドでは、コンテンツがContentfulに保存されているウェブサイトやアプリに、FastCommentsのライブコメントウィジェットを追加する方法を説明します。
+
+ContentfulはヘッドレスCMSであり、ページをレンダリングしません。ウィジェットは、Content Delivery APIからエントリーを取得してレンダリングするフロントエンドに追加され、各コメントスレッドはスラッグやURLではなく、エントリーのIDに紐付けられます。エントリーエディターのCommentsタブにあるContentful独自のコメントは、スペースのメンバーが編集中にエントリーについて話し合うためのものです。サイトの訪問者には表示されません。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

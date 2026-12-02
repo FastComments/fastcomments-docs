@@ -1,0 +1,3 @@
+Widget için stil ve yapılandırma seçenekleri [Özelleştirme Dokümantasyonu](/guide-customizations-and-configuration.html) bölümünde açıklanmıştır.
+
+Çoğu seçenek, FastComments hesabınızın [widget özelleştirme sayfasında](https://fastcomments.com/auth/my-account/customize-widget) ayarlanır ve WordPress sitesinde değişiklik yapmadan uygulanır. SSO ve widget türü gibi eklenti seçenekleri, WordPress yönetim panelindeki FastComments eklentisinde ayarlanır ve [WordPress rehberi](/guide-installation-wordpress.html) bölümünde ele alınmıştır. Eklenti seçeneklerini değiştirdikten sonra, `Page Cache` bölümünde açıklandığı gibi Kinsta önbelleğini temizleyin.

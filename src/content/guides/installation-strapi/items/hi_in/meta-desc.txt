@@ -1,0 +1,1 @@
+अपने frontend में FastComments विजेट रेंडर करके Strapi साइट पर लाइव कमेंट्स जोड़ें, जहाँ प्रत्येक थ्रेड entry के documentId से जुड़ा होता है।

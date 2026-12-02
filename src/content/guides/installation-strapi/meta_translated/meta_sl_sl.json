@@ -1,0 +1,37 @@
+{
+  "name": "Namestitev Strapi",
+  "pageHeader": "Dodajanje komentarjev v živo na spletna mesta Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Pridobite documentId vnosa",
+      "file": "strapi-step-1.md",
+      "subCat": "Namestitev Strapi"
+    },
+    {
+      "name": "Korak 2: Dodajte pripomoček v Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Namestitev Strapi"
+    },
+    {
+      "name": "Dodajanje pripomočka brez knjižnice ogrodja",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Namestitev Strapi"
+    },
+    {
+      "name": "Omogočanje ali onemogočanje komentarjev za posamezen vnos",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Namestitev Strapi"
+    },
+    {
+      "name": "Napake domen",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Namestitev Strapi"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "strapi-customize.md",
+      "subCat": "Namestitev Strapi"
+    }
+  ]
+}

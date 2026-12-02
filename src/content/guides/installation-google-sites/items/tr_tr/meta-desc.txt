@@ -1,0 +1,1 @@
+Google Sites sayfalarına bir embed kod bloğu veya bir FastComments konuşma URL'si gömerek canlı yorumlar ekleyin; her sayfa için ayrı bir yorum dizisi oluşturulur.

@@ -1,0 +1,37 @@
+{
+  "name": "Sanity instalacija",
+  "pageHeader": "Dodajte komentare uživo na Sanity sajtove",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Pronađite _id dokumenta",
+      "file": "sanity-step-1.md",
+      "subCat": "Sanity instalacija"
+    },
+    {
+      "name": "Korak 2: Dodajte vidžet u Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "Sanity instalacija"
+    },
+    {
+      "name": "Dodajte vidžet bez framework biblioteke",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Sanity instalacija"
+    },
+    {
+      "name": "Omogućite ili onemogućite komentare po dokumentu",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Sanity instalacija"
+    },
+    {
+      "name": "Greške domena",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Sanity instalacija"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "sanity-customize.md",
+      "subCat": "Sanity instalacija"
+    }
+  ]
+}

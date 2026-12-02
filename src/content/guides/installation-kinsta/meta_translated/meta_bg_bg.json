@@ -1,0 +1,42 @@
+{
+  "name": "Инсталация в Kinsta",
+  "pageHeader": "Добавете коментиране в реално време към WordPress сайтове в Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Инсталация в Kinsta"
+    },
+    {
+      "name": "Инсталиране на плъгина",
+      "file": "kinsta-install.md",
+      "subCat": "Инсталация в Kinsta"
+    },
+    {
+      "name": "Кеширане на страници",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Инсталация в Kinsta"
+    },
+    {
+      "name": "Cron и синхронизация на коментари",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Инсталация в Kinsta"
+    },
+    {
+      "name": "Staging среди и домейни",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Инсталация в Kinsta"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Инсталация в Kinsta"
+    },
+    {
+      "name": "Персонализация",
+      "file": "kinsta-customize.md",
+      "subCat": "Инсталация в Kinsta"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Опције за стилизовање и конфигурацију виџета описане су у [документацији за прилагођавање](/guide-customizations-and-configuration.html).
+
+Већина опција се подешава на [страници за прилагођавање виџета](https://fastcomments.com/auth/my-account/customize-widget) вашег FastComments налога и примењују се без измена кода или деплојева. Опције WordPress додатка и Drupal модула, као што су SSO и тип виџета, покривене су у [WordPress водичу](/guide-installation-wordpress.html) и [Drupal водичу](/guide-installation-drupal.html). Ове опције се чувају у бази података сваког окружења, па их подесите у сваком окружењу, а затим обришите кеш тог окружења као што је описано у `Page Cache`.

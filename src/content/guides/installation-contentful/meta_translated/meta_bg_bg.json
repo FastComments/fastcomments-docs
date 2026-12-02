@@ -1,0 +1,37 @@
+{
+  "name": "Инсталиране на Contentful",
+  "pageHeader": "Добавяне на коментари на живо към сайтове, изградени с Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Получаване на Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Инсталиране на Contentful"
+    },
+    {
+      "name": "Добавяне на уиджета в Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Инсталиране на Contentful"
+    },
+    {
+      "name": "Добавяне на уиджета без библиотека с фреймуърк",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Инсталиране на Contentful"
+    },
+    {
+      "name": "Включване или изключване на коментарите за всеки запис",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Инсталиране на Contentful"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Следващи стъпки с Contentful"
+    },
+    {
+      "name": "Персонализация",
+      "file": "contentful-customize.md",
+      "subCat": "Следващи стъпки с Contentful"
+    }
+  ]
+}

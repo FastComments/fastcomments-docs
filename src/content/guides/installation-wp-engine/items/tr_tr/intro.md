@@ -1,0 +1,5 @@
+Bu kılavuz, WP Engine üzerinde barındırılan bir siteye FastComments WordPress eklentisinin kurulumunu ve eklentiyi etkileyen WP Engine platformunun bölümlerini kapsar: sayfa önbelleği ve Edge Full Page Cache, WP-Cron'un nasıl çalıştığı ve üretim, staging ve geliştirme ortamları tarafından kullanılan alan adları.
+
+WP Engine standart WordPress çalıştırır, bu nedenle bir WP Engine sitesindeki yorumlar WordPress yorum sistemi veya kurulu bir yorum eklentisi tarafından işlenir. FastComments eklentisi, temanın yorum bölümünü FastComments widget'ı ile değiştirir. Eklenti kurulumu, yorum içe aktarma, moderasyon, bildirimler ve SSO, herhangi bir WordPress sitesindekiyle aynı şekilde çalışır ve [WordPress kılavuzunda](/guide-installation-wordpress.html) belgelenmiştir.
+
+Bu eğitim bir FastComments hesabı gerektirir. [Buradan bir hesap oluşturabilirsiniz.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

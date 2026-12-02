@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do frontendu renderującego wpisy z Contentful, gdzie każdy wątek jest powiązany z sys.id wpisu, dzięki czemu przetrwa zmiany slugów i adresów URL.

@@ -1,0 +1,1 @@
+Aggiungi commenti live a un frontend che renderizza voci Contentful, con ogni thread associato al `sys.id` della voce, così che sopravviva ai cambi di slug e URL.

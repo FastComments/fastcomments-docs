@@ -1,0 +1,1 @@
+FastComments WordPress eklentisini WP Engine üzerine kurun, sayfa önbelleğini temizleyin, yorum senkronizasyonu için Alternate Cron'u etkinleştirin ve her ortam alan adına izin verin.

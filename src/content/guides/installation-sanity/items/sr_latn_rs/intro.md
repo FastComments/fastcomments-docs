@@ -1,0 +1,5 @@
+Ovaj vodič dodaje FastComments live commenting vidžet sajtu čiji je sadržaj upravljan u Sanity-ju. Sanity čuva sadržaj i servira ga kroz svoje API-je, ali ne renderuje javni sajt, pa se vidžet dodaje frontend aplikaciji koja renderuje Sanity dokumente. Svaki thread komentara identifikuje `_id` dokumenta, tako da thread ostaje vezan za dokument kada se njegov slug ili URL promeni.
+
+Sanity ne pruža komentare za posetioce sajta. Sanity Studio uključuje Comments funkciju, dostupnu na Growth planu, koja korisnicima Studija omogućava komentaranje polja i teksta tokom uređivanja sadržaja. Ovi komentari su namenjeni timovima za sadržaj i ne prikazuju se na javnom sajtu.
+
+Ovaj vodič zahteva FastComments nalog. [Nalog možete napraviti ovde.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

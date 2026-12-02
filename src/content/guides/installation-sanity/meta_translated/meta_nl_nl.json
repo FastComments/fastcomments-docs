@@ -1,0 +1,37 @@
+{
+  "name": "Sanity-installatie",
+  "pageHeader": "Live reacties toevoegen aan Sanity-sites",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Query het _id van het document",
+      "file": "sanity-step-1.md",
+      "subCat": "Sanity-installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de widget toe in Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "Sanity-installatie"
+    },
+    {
+      "name": "Widget toevoegen zonder framework-bibliotheek",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Sanity-installatie"
+    },
+    {
+      "name": "Reacties per document in- of uitschakelen",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Sanity-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Sanity-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "sanity-customize.md",
+      "subCat": "Sanity-installatie"
+    }
+  ]
+}

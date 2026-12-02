@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta-Installation",
+  "pageHeader": "Live-Kommentierung zu WordPress-Sites auf Kinsta hinzufügen",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schnellstart",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta-Installation"
+    },
+    {
+      "name": "Plugin installieren",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta-Installation"
+    },
+    {
+      "name": "Seitencache",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta-Installation"
+    },
+    {
+      "name": "Cron und Kommentar-Synchronisierung",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta-Installation"
+    },
+    {
+      "name": "Staging-Umgebungen und Domains",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta-Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta-Installation"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+התקינו את FastComments באתרי WordPress ו-Drupal המאוחסנים ב-Pantheon, מ-Dev ועד Live, עם הערות על Integrated Composer, ה-Global CDN ו-Pantheon Cron.

@@ -1,0 +1,3 @@
+विजेट के लिए स्टाइलिंग और कॉन्फ़िगरेशन विकल्प [कस्टमाइज़ेशन दस्तावेज़](/guide-customizations-and-configuration.html) में वर्णित हैं।
+
+अधिकांश विकल्प आपके FastComments खाते के [विजेट कस्टमाइज़ेशन पेज](https://fastcomments.com/auth/my-account/customize-widget) पर सेट किए जाते हैं और WordPress साइट में किसी बदलाव के बिना लागू होते हैं। SSO और विजेट प्रकार जैसे प्लगइन विकल्प WordPress डैशबोर्ड में FastComments प्लगइन में सेट किए जाते हैं और [WordPress गाइड](/guide-installation-wordpress.html) में शामिल हैं। प्लगइन विकल्प बदलने के बाद, `Page Cache` में वर्णित अनुसार Kinsta कैश साफ़ करें।

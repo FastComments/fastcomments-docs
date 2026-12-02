@@ -1,0 +1,1 @@
+Instalirajte FastComments na Kinsta WordPress sajt, sa napomenama o Kinsta keširanju stranica i edge keširanju, server cron-u za sinhronizaciju komentara i staging domenima.

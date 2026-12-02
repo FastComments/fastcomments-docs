@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites インストールガイド",
+  "pageHeader": "Google Sites にライブコメントを追加する",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "ステップ 1: 埋め込みコードブロックを追加する",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "方法 1: 埋め込みコード"
+    },
+    {
+      "name": "ステップ 2: FastComments のコードを追加する",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "方法 1: 埋め込みコード"
+    },
+    {
+      "name": "ステップ 3: サイズ変更と公開",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "方法 1: 埋め込みコード"
+    },
+    {
+      "name": "URL で会話を埋め込む",
+      "file": "google-sites-by-url.md",
+      "subCat": "方法 2: URL による埋め込み"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "トラブルシューティング"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "google-sites-customize.md",
+      "subCat": "設定"
+    }
+  ]
+}

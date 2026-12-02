@@ -1,0 +1,52 @@
+{
+  "name": "itslearning インストール",
+  "pageHeader": "LTI 1.3 経由で itslearning コースにコメントを追加する",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "料金",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "登録の仕組み",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "itslearning に登録をリクエストする",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3 セットアップ"
+    },
+    {
+      "name": "接続を完了する",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3 セットアップ"
+    },
+    {
+      "name": "アプリの管理でアプリを追加する",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3 セットアップ"
+    },
+    {
+      "name": "コースに追加する",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3 セットアップ"
+    },
+    {
+      "name": "ロールマッピング",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "設定"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "itslearning-customize.md",
+      "subCat": "設定"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "トラブルシューティング"
+    }
+  ]
+}

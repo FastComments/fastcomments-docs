@@ -1,0 +1,1 @@
+Contentful girdilerini (entries) görüntüleyen bir ön uca (frontend) canlı yorumlar ekleyin; her yorum dizisi (thread), girdinin sys.id değeriyle eşleştirildiği için slug ve URL değişikliklerinden etkilenmeden korunur.

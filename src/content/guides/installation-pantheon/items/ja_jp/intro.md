@@ -1,0 +1,5 @@
+このガイドでは、Pantheon上でホストされているWordPressまたはDrupalサイトへのFastCommentsのインストール、および統合に影響するPantheonの機能(Dev、Test、Liveのワークフロー、Integrated Composer、Global CDN、Pantheon Cron)について説明します。
+
+PantheonはWordPressとDrupalのサイトをホストしています。どちらもデフォルトではコアのコメントシステムを使用し、コメントは各環境のデータベースに保存されます。FastCommentsのWordPressプラグインおよびDrupalモジュールは、コアのコメントシステムをFastCommentsウィジェットに置き換えます。セットアップ、モデレーション、SSOオプションについては、[WordPressガイド](/guide-installation-wordpress.html)および[Drupalガイド](/guide-installation-drupal.html)で説明されています。このガイドではそれらの繰り返しは行いません。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

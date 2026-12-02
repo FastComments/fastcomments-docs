@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon instalacija",
+  "pageHeader": "Dodajte komentare uživo na WordPress i Drupal stranice na Pantheonu",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Brzi početak",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon instalacija"
+    },
+    {
+      "name": "Instalacija dodatka",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress na Pantheonu"
+    },
+    {
+      "name": "Cron i sinkronizacija komentara",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress na Pantheonu"
+    },
+    {
+      "name": "Instalacija modula",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal na Pantheonu"
+    },
+    {
+      "name": "Predmemorija stranice",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon hosting"
+    },
+    {
+      "name": "Okruženja i domene",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon hosting"
+    },
+    {
+      "name": "Pogreške domena",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon hosting"
+    },
+    {
+      "name": "Prilagodba",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon hosting"
+    }
+  ]
+}

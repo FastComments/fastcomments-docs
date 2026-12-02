@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à un frontend qui affiche des entrées Contentful, chaque fil étant associé au sys.id de l'entrée afin qu'il survive aux changements de slug et d'URL.

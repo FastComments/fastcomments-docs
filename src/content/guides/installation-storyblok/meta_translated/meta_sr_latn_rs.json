@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok instalacija",
+  "pageHeader": "Dodajte komentare uživo na sajtove napravljene sa Storyblok-om",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Preuzmite Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok instalacija"
+    },
+    {
+      "name": "Dodajte vidžet u Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok instalacija"
+    },
+    {
+      "name": "Dodajte FastComments blok za urednike",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok instalacija"
+    },
+    {
+      "name": "Pregled vizuelnog editora",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok instalacija"
+    },
+    {
+      "name": "Dodajte vidžet bez biblioteke framework-a",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok instalacija"
+    },
+    {
+      "name": "Greške domena",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok sledeći koraci"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok sledeći koraci"
+    }
+  ]
+}

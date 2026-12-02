@@ -1,0 +1,1 @@
+透過在前端渲染 FastComments 小工具，為 Strapi 網站新增即時留言功能，並以每個條目的 documentId 作為討論串的識別鍵。

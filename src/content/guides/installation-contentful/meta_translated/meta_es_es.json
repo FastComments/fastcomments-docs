@@ -1,0 +1,37 @@
+{
+  "name": "Instalación de Contentful",
+  "pageHeader": "Añade comentarios en vivo a sitios creados con Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Obtener el ID de la entrada",
+      "file": "contentful-entry-id.md",
+      "subCat": "Instalación de Contentful"
+    },
+    {
+      "name": "Añadir el widget en Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Instalación de Contentful"
+    },
+    {
+      "name": "Añadir el widget sin una biblioteca de framework",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Instalación de Contentful"
+    },
+    {
+      "name": "Activar o desactivar los comentarios por entrada",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Instalación de Contentful"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Siguientes pasos con Contentful"
+    },
+    {
+      "name": "Personalización",
+      "file": "contentful-customize.md",
+      "subCat": "Siguientes pasos con Contentful"
+    }
+  ]
+}

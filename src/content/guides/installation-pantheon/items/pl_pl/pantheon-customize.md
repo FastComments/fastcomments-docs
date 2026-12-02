@@ -1,0 +1,3 @@
+Opcje stylizacji i konfiguracji widżetu są opisane w [dokumentacji dostosowywania](/guide-customizations-and-configuration.html).
+
+Większość opcji ustawia się na [stronie dostosowywania widżetu](https://fastcomments.com/auth/my-account/customize-widget) Twojego konta FastComments i działają one bez zmian w kodzie ani wdrożeń. Opcje wtyczki WordPress i modułu Drupal, takie jak SSO i typ widżetu, są opisane w [przewodniku WordPress](/guide-installation-wordpress.html) i [przewodniku Drupal](/guide-installation-drupal.html). Opcje te są przechowywane w bazie danych każdego środowiska, więc ustaw je w każdym środowisku, a następnie wyczyść pamięć podręczną tego środowiska, jak opisano w sekcji `Page Cache`.

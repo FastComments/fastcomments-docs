@@ -1,0 +1,52 @@
+{
+  "name": "itslearning Installation",
+  "pageHeader": "Tilføj kommentarer til itslearning-kurser via LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Priser",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Sådan fungerer registrering",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Anmod om registrering fra itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3-opsætning"
+    },
+    {
+      "name": "Gennemfør forbindelsen",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3-opsætning"
+    },
+    {
+      "name": "Tilføj appen i Administrér apps",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3-opsætning"
+    },
+    {
+      "name": "Tilføj til et kursus",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3-opsætning"
+    },
+    {
+      "name": "Rolletilknytning",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Konfiguration"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "itslearning-customize.md",
+      "subCat": "Konfiguration"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Fejlfinding"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Sanity 安裝指南",
+  "pageHeader": "為 Sanity 網站新增即時留言功能",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:查詢文件的 _id",
+      "file": "sanity-step-1.md",
+      "subCat": "Sanity 安裝指南"
+    },
+    {
+      "name": "步驟 2:在 Next.js 中新增小工具",
+      "file": "sanity-step-2.md",
+      "subCat": "Sanity 安裝指南"
+    },
+    {
+      "name": "在不使用框架函式庫的情況下新增小工具",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Sanity 安裝指南"
+    },
+    {
+      "name": "為個別文件啟用或停用留言功能",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Sanity 安裝指南"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Sanity 安裝指南"
+    },
+    {
+      "name": "自訂設定",
+      "file": "sanity-customize.md",
+      "subCat": "Sanity 安裝指南"
+    }
+  ]
+}

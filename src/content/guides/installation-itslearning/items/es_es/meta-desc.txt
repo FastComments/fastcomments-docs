@@ -1,0 +1,1 @@
+Añade comentarios a los cursos de itslearning a través de LTI 1.3. Registra FastComments en itslearning, añádelo en Manage apps y colócalo en los planes de curso.

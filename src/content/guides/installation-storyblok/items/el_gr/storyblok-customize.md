@@ -1,0 +1,7 @@
+Οι επιλογές στυλ και διαμόρφωσης για το widget περιγράφονται στην [Τεκμηρίωση Προσαρμογής](/guide-customizations-and-configuration.html).
+
+Με τη βιβλιοθήκη Next.js, οι επιλογές διαμόρφωσης περνούν ως props του στοιχείου `FastComments`. Με το σενάριο VanillaJS, προστίθενται στο αντικείμενο που περνά στο `window.FastCommentsUI`. Πολλές επιλογές μπορούν επίσης να αλλάξουν χωρίς κώδικα στη σελίδα προσαρμογής του widget του λογαριασμού σας FastComments.
+
+Οι επιλογές μπορούν επίσης να προέρχονται από το μπλοκ FastComments. Για παράδειγμα, ένα πεδίο Boolean που προστίθεται στο μπλοκ `fastcomments` στη Βιβλιοθήκη Μπλοκ είναι διαθέσιμο στο prop `block` του `FastCommentsBlock` και μπορεί να περαστεί στο widget, όπως `readonly={block.readonly}` για ένα πεδίο με τεχνικό όνομα `readonly`. Δείτε [Αποτροπή Νέων Απαντήσεων & Απενεργοποίηση Ψήφων](/guide-customizations-and-configuration.html#readonly).
+
+Για να εμφανίζονται οι συνδεδεμένοι χρήστες του ιστότοπού σας ως συγγραφείς των σχολίων, χρησιμοποιήστε το [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). Το hash επαλήθευσης SSO είναι ένα hash HMAC-SHA256 που υπολογίζεται με το API secret του FastComments, επομένως πρέπει να δημιουργείται σε κώδικα διακομιστή, όπως ένα Next.js server component, και να περνά στο widget. Μην το υπολογίζετε σε JavaScript του browser και μην συμπεριλαμβάνετε το API secret σε κώδικα client-side.

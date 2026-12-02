@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev Storyblok",
+  "pageHeader": "Dodajanje komentarjev v živo na spletnih straneh, zgrajenih s Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Pridobite UUID zgodbe",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Namestitev Storyblok"
+    },
+    {
+      "name": "Dodajanje pripomočka v Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Namestitev Storyblok"
+    },
+    {
+      "name": "Dodajanje bloka FastComments za urejevalnike",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Namestitev Storyblok"
+    },
+    {
+      "name": "Predogled vizualnega urejevalnika",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Namestitev Storyblok"
+    },
+    {
+      "name": "Dodajanje pripomočka brez knjižnice ogrodja",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Namestitev Storyblok"
+    },
+    {
+      "name": "Napake domen",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Nadaljnji koraki s Storyblok"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "storyblok-customize.md",
+      "subCat": "Nadaljnji koraki s Storyblok"
+    }
+  ]
+}

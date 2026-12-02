@@ -1,0 +1,1 @@
+在 Kinsta WordPress 网站上安装 FastComments，包含关于 Kinsta 页面缓存和边缘缓存、用于评论同步的服务器 cron，以及预发布域名的说明。

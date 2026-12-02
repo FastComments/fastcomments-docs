@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta 安裝指南",
+  "pageHeader": "在 Kinsta 上的 WordPress 網站新增即時留言功能",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "快速入門",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta 安裝指南"
+    },
+    {
+      "name": "安裝外掛",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta 安裝指南"
+    },
+    {
+      "name": "頁面快取",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta 安裝指南"
+    },
+    {
+      "name": "Cron 與留言同步",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta 安裝指南"
+    },
+    {
+      "name": "測試環境與網域",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta 安裝指南"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta 安裝指南"
+    },
+    {
+      "name": "自訂設定",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta 安裝指南"
+    }
+  ]
+}

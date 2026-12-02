@@ -1,0 +1,1 @@
+Dodajte komentarje v tečaje itslearning prek LTI 1.3. Registrirajte FastComments pri itslearning, ga dodajte v Manage apps in umestite v načrte tečajev.

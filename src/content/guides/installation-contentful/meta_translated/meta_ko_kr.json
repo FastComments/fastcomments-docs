@@ -1,0 +1,37 @@
+{
+  "name": "Contentful 설치",
+  "pageHeader": "Contentful로 구축된 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Entry ID 가져오기",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful 설치"
+    },
+    {
+      "name": "Next.js에 위젯 추가",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful 설치"
+    },
+    {
+      "name": "프레임워크 라이브러리 없이 위젯 추가",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful 설치"
+    },
+    {
+      "name": "Entry별 댓글 켜기/끄기",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful 다음 단계"
+    }
+  ]
+}

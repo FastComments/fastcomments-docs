@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites इंस्टॉलेशन",
+  "pageHeader": "Google Sites में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: एम्बेड कोड ब्लॉक जोड़ें",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "विधि 1: एम्बेड कोड"
+    },
+    {
+      "name": "चरण 2: FastComments कोड जोड़ें",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "विधि 1: एम्बेड कोड"
+    },
+    {
+      "name": "चरण 3: आकार बदलें और प्रकाशित करें",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "विधि 1: एम्बेड कोड"
+    },
+    {
+      "name": "URL द्वारा बातचीत एम्बेड करें",
+      "file": "google-sites-by-url.md",
+      "subCat": "विधि 2: URL द्वारा एम्बेड"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "समस्या निवारण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "google-sites-customize.md",
+      "subCat": "कॉन्फ़िगरेशन"
+    }
+  ]
+}

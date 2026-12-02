@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites Installatie",
+  "pageHeader": "Voeg Live Reacties toe aan Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Voeg een Embed-codeblok toe",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Methode 1: Embedcode"
+    },
+    {
+      "name": "Stap 2: Voeg de FastComments-code toe",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Methode 1: Embedcode"
+    },
+    {
+      "name": "Stap 3: Formaat aanpassen en publiceren",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Methode 1: Embedcode"
+    },
+    {
+      "name": "Een gesprek insluiten via URL",
+      "file": "google-sites-by-url.md",
+      "subCat": "Methode 2: Inslijten via URL"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Problemen oplossen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "google-sites-customize.md",
+      "subCat": "Configuratie"
+    }
+  ]
+}

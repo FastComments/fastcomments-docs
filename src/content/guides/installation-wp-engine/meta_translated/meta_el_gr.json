@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση WP Engine",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Ιστότοπους WordPress στο WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Γρήγορη Εκκίνηση",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Εγκατάσταση του Πρόσθετου",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Εγκατάσταση WP Engine"
+    },
+    {
+      "name": "Προσωρινή Μνήμη Σελίδων",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Εγκατάσταση WP Engine"
+    },
+    {
+      "name": "WP-Cron και Συγχρονισμός Σχολίων",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Εγκατάσταση WP Engine"
+    },
+    {
+      "name": "Περιβάλλοντα και Τομείς",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Εγκατάσταση WP Engine"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Εγκατάσταση WP Engine"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "wp-engine-customize.md",
+      "subCat": "Εγκατάσταση WP Engine"
+    }
+  ]
+}

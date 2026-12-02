@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine 설치",
+  "pageHeader": "WP Engine의 WordPress 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "빠른 시작",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "플러그인 설치",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine 설치"
+    },
+    {
+      "name": "페이지 캐시",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine 설치"
+    },
+    {
+      "name": "WP-Cron 및 댓글 동기화",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine 설치"
+    },
+    {
+      "name": "환경 및 도메인",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine 설치"
+    }
+  ]
+}

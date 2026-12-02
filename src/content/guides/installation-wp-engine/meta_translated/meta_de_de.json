@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine Installation",
+  "pageHeader": "Live-Kommentierung zu WordPress-Seiten auf WP Engine hinzufügen",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schnellstart",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Plugin installieren",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Seitencache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "WP-Cron und Kommentar-Synchronisierung",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Umgebungen und Domains",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine Installation"
+    }
+  ]
+}

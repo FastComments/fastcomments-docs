@@ -1,0 +1,5 @@
+Diese Anleitung verbindet FastComments über LTI 1.3 mit itslearning. Nachdem die Verbindung eingerichtet wurde, fügen Lehrkräfte FastComments zu Kursplänen hinzu, und Studierende kommentieren mit ihren itslearning-Konten ohne separate Anmeldung.
+
+itslearning verbindet externe Tools über LTI und empfiehlt LTI 1.3 für alle neuen Integrationen. Ein LTI-1.3-Tool wird über die itslearning-App-Bibliothek für eine Website verfügbar, über die ein Systemadministrator es unter **Administration** > **Manage apps** hinzufügt. FastComments ist kein integriertes itslearning-Tool, daher muss die Registrierung zunächst über den itslearning-Support erfolgen.
+
+Für dieses Tutorial wird ein FastComments-Konto benötigt. [Hier können Sie ein Konto erstellen.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

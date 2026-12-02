@@ -1,0 +1,1 @@
+Instale el plugin de FastComments en WordPress en WP Engine, limpie la caché de la página, habilite Alternate Cron para la sincronización de comentarios y permita el dominio de cada entorno.

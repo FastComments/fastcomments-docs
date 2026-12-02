@@ -1,0 +1,47 @@
+{
+  "name": "Instalacja Pantheon",
+  "pageHeader": "Dodaj komentarze na żywo do witryn WordPress i Drupal na Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Instalacja Pantheon"
+    },
+    {
+      "name": "Instalacja wtyczki",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress na Pantheon"
+    },
+    {
+      "name": "Cron i synchronizacja komentarzy",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress na Pantheon"
+    },
+    {
+      "name": "Instalacja modułu",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal na Pantheon"
+    },
+    {
+      "name": "Pamięć podręczna stron",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Hosting Pantheon"
+    },
+    {
+      "name": "Środowiska i domeny",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Hosting Pantheon"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Hosting Pantheon"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "pantheon-customize.md",
+      "subCat": "Hosting Pantheon"
+    }
+  ]
+}

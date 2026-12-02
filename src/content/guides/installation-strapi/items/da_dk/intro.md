@@ -1,0 +1,5 @@
+Denne guide tilføjer FastComments live-kommentar-widget til et websted, hvis indhold administreres i Strapi. Strapi er et headless CMS og renderer ikke sider, så widgetten tilføjes til frontend-applikationen, der renderer Strapi-entries. Hver kommentartråd identificeres af entryens `documentId`, så tråden forbliver knyttet til entryen, når dens slug eller URL ændres.
+
+Strapi inkluderer ikke et kommentarsystem til webstedsbesøgende. Strapi Marketplace lister tredjepartsplugins til dette, såsom Comments (`strapi-plugin-comments`, vedligeholdt af Sensinum), som gemmer kommentarer som content types i Strapi-databasen. FastComments gemmer kommentarer på FastComments-servere og kræver ikke et Strapi-plugin.
+
+Denne tutorial kræver en FastComments-konto. [Du kan oprette en konto her.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

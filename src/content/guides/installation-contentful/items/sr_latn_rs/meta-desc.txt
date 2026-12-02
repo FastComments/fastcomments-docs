@@ -1,0 +1,1 @@
+Dodajte komentare uživo na frontend koji renderuje Contentful unose, gde je svaka nit vezana za sys.id unosa kako bi opstala pri promenama slug-a i URL-a.

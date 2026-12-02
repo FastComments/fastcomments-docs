@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev WP Engine",
+  "pageHeader": "Dodajanje komentarjev v živo spletnim stranem WordPress na WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hitri začetek",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Namestitev vtičnika",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Namestitev WP Engine"
+    },
+    {
+      "name": "Predpomnilnik strani",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Namestitev WP Engine"
+    },
+    {
+      "name": "WP-Cron in sinhronizacija komentarjev",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Namestitev WP Engine"
+    },
+    {
+      "name": "Okolja in domene",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Namestitev WP Engine"
+    },
+    {
+      "name": "Napake domen",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Namestitev WP Engine"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "wp-engine-customize.md",
+      "subCat": "Namestitev WP Engine"
+    }
+  ]
+}

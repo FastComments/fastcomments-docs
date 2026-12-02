@@ -1,0 +1,7 @@
+Styling- og konfigurationsmulighederne for widgeten er beskrevet i [Customization Documentation](/guide-customizations-and-configuration.html).
+
+Med Next.js-biblioteket videregives konfigurationsmuligheder som props til `FastComments`-komponenten. Med VanillaJS-scriptet tilføjes de til det objekt, der sendes til `window.FastCommentsUI`. Mange indstillinger kan også ændres uden kode på widget-tilpasningssiden i din FastComments-konto.
+
+Indstillinger kan også komme fra FastComments-blokken. For eksempel er et boolesk felt, der tilføjes til `fastcomments`-blokken i Block Library, tilgængeligt på `block`-prop'en for `FastCommentsBlock` og kan videregives til widget'en, f.eks. `readonly={block.readonly}` for et felt med det tekniske navn `readonly`. Se [Prevent New Replies & Disable Votes](/guide-customizations-and-configuration.html#readonly).
+
+For at vise brugere, der er logget ind på dit websted, som kommentarforfattere, skal du bruge [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). SSO-verifikationshashen er en HMAC-SHA256-hash, der beregnes med din FastComments API-hemmelighed, så den skal genereres i server-side-kode, f.eks. en Next.js server-komponent, og videregives til widget'en. Beregn den ikke i browser-JavaScript, og inkludér ikke API-hemmeligheden i client-side-kode.

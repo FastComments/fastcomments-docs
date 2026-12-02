@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do witryny Sanity, renderując widżet FastComments w swoim frontendzie, przy czym każdy wątek jest powiązany z dokumentem za pomocą jego _id.

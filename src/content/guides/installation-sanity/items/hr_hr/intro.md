@@ -1,0 +1,5 @@
+Ovaj vodič dodaje FastComments live widget za komentare stranici čiji je sadržaj upravljan u Sanityju. Sanity pohranjuje sadržaj i poslužuje ga kroz svoje API-je, ali ne renderira javnu stranicu, pa se widget dodaje frontend aplikaciji koja renderira Sanity dokumente. Svaka nit komentara identificirana je `_id` dokumenta, tako da nit ostaje vezana uz dokument kada se njegov slug ili URL promijeni.
+
+Sanity ne pruža komentare za posjetitelje stranice. Sanity Studio uključuje značajku Comments, dostupnu na Growth planu, koja korisnicima Studija omogućuje komentiranje polja i teksta tijekom uređivanja sadržaja. Ti su komentari namijenjeni timovima za sadržaj i ne prikazuju se na javnoj stranici.
+
+Ovaj vodič zahtijeva FastComments račun. [Račun možete stvoriti ovdje.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

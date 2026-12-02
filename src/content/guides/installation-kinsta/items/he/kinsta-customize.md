@@ -1,0 +1,3 @@
+אפשרויות העיצוב וההגדרה של הוויג'ט מתוארות ב[תיעוד ההתאמה האישית](/guide-customizations-and-configuration.html).
+
+רוב האפשרויות מוגדרות ב[דף התאמת הוויג'ט אישית](https://fastcomments.com/auth/my-account/customize-widget) של חשבון ה-FastComments שלך וחלות ללא שינויים על אתר ה-WordPress. אפשרויות של התוסף, כגון SSO וסוג הוויג'ט, מוגדרות בתוסף FastComments בלוח הבקרה של WordPress ומכוסות ב[מדריך WordPress](/guide-installation-wordpress.html). לאחר שינוי אפשרויות התוסף, נקה את מטמון Kinsta כפי שמתואר ב-`Page Cache`.

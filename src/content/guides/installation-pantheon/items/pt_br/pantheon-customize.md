@@ -1,0 +1,3 @@
+As opções de estilo e configuração do widget estão descritas na [Documentação de Personalização](/guide-customizations-and-configuration.html).
+
+A maioria das opções é definida na [página de personalização do widget](https://fastcomments.com/auth/my-account/customize-widget) da sua conta FastComments e são aplicadas sem alterações de código ou deploys. As opções do plugin do WordPress e do módulo do Drupal, como SSO e o tipo de widget, são abordadas no [guia do WordPress](/guide-installation-wordpress.html) e no [guia do Drupal](/guide-installation-drupal.html). Essas opções são armazenadas no banco de dados de cada ambiente, portanto defina-as em cada ambiente e, em seguida, limpe o cache desse ambiente conforme descrito em `Page Cache`.

@@ -1,0 +1,1 @@
+Dodajte komentarje v živo frontendu, ki prikazuje Contentful vnose, pri čemer je vsaka nit vezana na sys.id vnosa, tako da preživi spremembe slug in URL-jev.

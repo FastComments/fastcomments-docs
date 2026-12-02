@@ -1,0 +1,5 @@
+Ovaj vodič pokriva instalaciju FastComments na WordPress ili Drupal stranici hostiranoj na Pantheonu, te Pantheon značajke koje utječu na integraciju: Dev, Test i Live tijek rada, Integrated Composer, Global CDN i Pantheon Cron.
+
+Pantheon hostira WordPress i Drupal stranice. Obje prema zadanim postavkama koriste svoje osnovne sustave komentara, koji komentare pohranjuju u bazu podataka svakog okruženja. FastComments WordPress dodatak i Drupal modul zamjenjuju osnovni sustav komentara FastComments widgetom. Njihovo postavljanje, moderacija i SSO opcije opisani su u [WordPress vodiču](/guide-installation-wordpress.html) i [Drupal vodiču](/guide-installation-drupal.html). Ovaj vodič ih ne ponavlja.
+
+Ovaj vodič zahtijeva FastComments račun. [Račun možete stvoriti ovdje.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

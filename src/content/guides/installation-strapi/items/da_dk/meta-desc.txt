@@ -1,0 +1,1 @@
+Tilføj live-kommentarer til et Strapi-site ved at rendere FastComments-widgetten i din frontend, med hver tråd knyttet til entryens documentId.

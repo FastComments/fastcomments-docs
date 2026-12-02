@@ -1,0 +1,37 @@
+{
+  "name": "Strapiのインストール",
+  "pageHeader": "Strapiサイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: エントリーのdocumentIdを取得する",
+      "file": "strapi-step-1.md",
+      "subCat": "Strapiのインストール"
+    },
+    {
+      "name": "ステップ2: Next.jsにウィジェットを追加する",
+      "file": "strapi-step-2.md",
+      "subCat": "Strapiのインストール"
+    },
+    {
+      "name": "フレームワークライブラリなしでウィジェットを追加する",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Strapiのインストール"
+    },
+    {
+      "name": "エントリーごとのコメントの有効化・無効化",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Strapiのインストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Strapiのインストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "strapi-customize.md",
+      "subCat": "Strapiのインストール"
+    }
+  ]
+}

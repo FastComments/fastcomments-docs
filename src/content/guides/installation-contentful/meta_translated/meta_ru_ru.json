@@ -1,0 +1,37 @@
+{
+  "name": "Установка Contentful",
+  "pageHeader": "Добавьте живые комментарии на сайты, созданные с помощью Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Получите ID записи",
+      "file": "contentful-entry-id.md",
+      "subCat": "Установка Contentful"
+    },
+    {
+      "name": "Добавьте виджет в Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Установка Contentful"
+    },
+    {
+      "name": "Добавьте виджет без библиотеки фреймворка",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Установка Contentful"
+    },
+    {
+      "name": "Включение или отключение комментариев для каждой записи",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Установка Contentful"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Дальнейшие шаги с Contentful"
+    },
+    {
+      "name": "Настройка",
+      "file": "contentful-customize.md",
+      "subCat": "Дальнейшие шаги с Contentful"
+    }
+  ]
+}

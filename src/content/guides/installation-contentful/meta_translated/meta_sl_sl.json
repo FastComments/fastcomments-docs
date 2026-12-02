@@ -1,0 +1,37 @@
+{
+  "name": "Namestitev Contentful",
+  "pageHeader": "Dodajte komentarje v živo spletnim stranem, zgrajenim s Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Pridobite ID vnosa",
+      "file": "contentful-entry-id.md",
+      "subCat": "Namestitev Contentful"
+    },
+    {
+      "name": "Dodajte pripomoček v Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Namestitev Contentful"
+    },
+    {
+      "name": "Dodajte pripomoček brez knjižnice ogrodja",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Namestitev Contentful"
+    },
+    {
+      "name": "Vklopite ali izklopite komentarje za posamezen vnos",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Namestitev Contentful"
+    },
+    {
+      "name": "Napake domen",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Nadaljnji koraki Contentful"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "contentful-customize.md",
+      "subCat": "Nadaljnji koraki Contentful"
+    }
+  ]
+}

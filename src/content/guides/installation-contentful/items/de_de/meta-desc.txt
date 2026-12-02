@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu einem Frontend hinzu, das Contentful-Einträge rendert, wobei jeder Thread an die sys.id des Eintrags gekoppelt ist, damit er Slug- und URL-Änderungen übersteht.

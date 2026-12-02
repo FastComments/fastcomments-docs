@@ -1,0 +1,37 @@
+{
+  "name": "Instalacija Google Sites",
+  "pageHeader": "Dodajte komentare uživo na Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Dodajte blok za ugrađeni kod",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Metod 1: Ugrađeni kod"
+    },
+    {
+      "name": "Korak 2: Dodajte FastComments kod",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Metod 1: Ugrađeni kod"
+    },
+    {
+      "name": "Korak 3: Promenite veličinu i objavite",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Metod 1: Ugrađeni kod"
+    },
+    {
+      "name": "Ugradite razgovor putem URL-a",
+      "file": "google-sites-by-url.md",
+      "subCat": "Metod 2: Ugrađivanje putem URL-a"
+    },
+    {
+      "name": "Greške domena",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Rešavanje problema"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "google-sites-customize.md",
+      "subCat": "Konfiguracija"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+ウィジェットのスタイリングおよび設定オプションについては、[カスタマイズドキュメント](/guide-customizations-and-configuration.html)を参照してください。
+
+FastCommentsアカウントで作成されたカスタマイズルールは、ブラウザ上のウィジェットによって読み込まれるため、WP Engineのページキャッシュをクリアしなくても、すでにキャッシュされているページに適用されます。
+
+ウィジェットの種類や同期間隔などのプラグイン設定は、WordPress管理画面のFastCommentsプラグインページにある `Advanced Settings` から設定できます。

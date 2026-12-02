@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do frontendu renderującego story Storyblok, gdzie każdy wątek jest powiązany z UUID story, plus opcjonalny blok, który edytorzy mogą umieścić w story.

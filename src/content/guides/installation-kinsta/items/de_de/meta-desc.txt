@@ -1,0 +1,1 @@
+Installieren Sie FastComments auf einer Kinsta-WordPress-Seite, mit Hinweisen zum Kinsta-Seiten- und Edge-Caching, zum Server-Cron für die Kommentar-Synchronisierung und zu Staging-Domains.

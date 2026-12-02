@@ -1,0 +1,1 @@
+LTI 1.3 üzerinden itslearning derslerine yorum ekleme özelliği ekleyin. FastComments'i itslearning'e kaydedin, Uygulamaları Yönet bölümüne ekleyin ve ders planlarına yerleştirin.

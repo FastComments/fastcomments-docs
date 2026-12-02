@@ -1,0 +1,52 @@
+{
+  "name": "Installazione di itslearning",
+  "pageHeader": "Aggiungi commenti ai corsi itslearning tramite LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Prezzi",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Come funziona la registrazione",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Richiedi la registrazione a itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "Configurazione LTI 1.3 di itslearning"
+    },
+    {
+      "name": "Completa la connessione",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "Configurazione LTI 1.3 di itslearning"
+    },
+    {
+      "name": "Aggiungi l'app in Gestisci app",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "Configurazione LTI 1.3 di itslearning"
+    },
+    {
+      "name": "Aggiungi a un corso",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "Configurazione LTI 1.3 di itslearning"
+    },
+    {
+      "name": "Mappatura dei ruoli",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Configurazione"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "itslearning-customize.md",
+      "subCat": "Configurazione"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Risoluzione dei problemi"
+    }
+  ]
+}

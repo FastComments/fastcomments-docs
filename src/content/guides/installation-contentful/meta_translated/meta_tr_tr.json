@@ -1,0 +1,37 @@
+{
+  "name": "Contentful Kurulumu",
+  "pageHeader": "Contentful ile Oluşturulan Sitelere Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Entry ID'yi Alın",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful Kurulumu"
+    },
+    {
+      "name": "Widget'ı Next.js'e Ekleyin",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful Kurulumu"
+    },
+    {
+      "name": "Widget'ı Çerçeve Kütüphanesi Olmadan Ekleyin",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful Kurulumu"
+    },
+    {
+      "name": "Girdi Başına Yorumları Açma veya Kapatma",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful Sonraki Adımlar"
+    }
+  ]
+}

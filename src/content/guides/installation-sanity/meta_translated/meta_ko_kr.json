@@ -1,0 +1,37 @@
+{
+  "name": "Sanity 설치",
+  "pageHeader": "Sanity 사이트에 실시간 댓글 추가하기",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 문서의 _id 조회하기",
+      "file": "sanity-step-1.md",
+      "subCat": "Sanity 설치"
+    },
+    {
+      "name": "2단계: Next.js에 위젯 추가하기",
+      "file": "sanity-step-2.md",
+      "subCat": "Sanity 설치"
+    },
+    {
+      "name": "프레임워크 라이브러리 없이 위젯 추가하기",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Sanity 설치"
+    },
+    {
+      "name": "문서별 댓글 활성화 또는 비활성화",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Sanity 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Sanity 설치"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "sanity-customize.md",
+      "subCat": "Sanity 설치"
+    }
+  ]
+}

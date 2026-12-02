@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta Installation",
+  "pageHeader": "Tilføj live-kommentarer til WordPress-sider på Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig start",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Installer pluginet",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Sidecache",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Cron og kommentarsynkronisering",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Staging-miljøer og domæner",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta Installation"
+    }
+  ]
+}

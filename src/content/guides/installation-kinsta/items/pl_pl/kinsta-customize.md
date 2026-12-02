@@ -1,0 +1,3 @@
+Opcje stylizacji i konfiguracji widżetu są opisane w [dokumentacji dostosowywania](/guide-customizations-and-configuration.html).
+
+Większość opcji ustawia się na [stronie dostosowywania widżetu](https://fastcomments.com/auth/my-account/customize-widget) Twojego konta FastComments i działają one bez zmian na stronie WordPress. Opcje wtyczki, takie jak SSO i typ widżetu, ustawia się we wtyczce FastComments w panelu WordPress i są one opisane w [przewodniku WordPress](/guide-installation-wordpress.html). Po zmianie opcji wtyczki wyczyść pamięć podręczną Kinsta zgodnie z opisem w sekcji `Page Cache`.

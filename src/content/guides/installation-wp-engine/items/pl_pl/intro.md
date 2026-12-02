@@ -1,0 +1,5 @@
+Ten przewodnik opisuje instalację wtyczki FastComments WordPress na stronie hostowanej na WP Engine oraz te elementy platformy WP Engine, które wpływają na działanie wtyczki: cache stron i Edge Full Page Cache, sposób uruchamiania WP-Cron oraz domeny używane przez środowiska produkcyjne, stagingowe i deweloperskie.
+
+WP Engine obsługuje standardowy WordPress, więc komentarze na stronie hostowanej na WP Engine są obsługiwane przez system komentarzy WordPress lub przez zainstalowaną wtyczkę komentarzy. Wtyczka FastComments zastępuje sekcję komentarzy motywu widgetem FastComments. Konfiguracja wtyczki, import komentarzy, moderacja, powiadomienia i SSO działają tak samo jak na każdej stronie WordPress i są opisane w [przewodniku WordPress](/guide-installation-wordpress.html).
+
+Ten samouczek wymaga konta FastComments. [Konto możesz utworzyć tutaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

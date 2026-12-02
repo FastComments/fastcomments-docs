@@ -1,0 +1,37 @@
+{
+  "name": "Contentful インストール",
+  "pageHeader": "Contentful で構築したサイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "エントリー ID を取得する",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful インストール"
+    },
+    {
+      "name": "Next.js にウィジェットを追加する",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful インストール"
+    },
+    {
+      "name": "フレームワークライブラリなしでウィジェットを追加する",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful インストール"
+    },
+    {
+      "name": "エントリーごとにコメントのオン/オフを切り替える",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful 次のステップ"
+    }
+  ]
+}

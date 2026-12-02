@@ -1,0 +1,5 @@
+Opcije za stilizaciju i konfiguraciju vidžeta su opisane u [dokumentaciji za prilagođavanje](/guide-customizations-and-configuration.html).
+
+U Next.js biblioteci, opcije konfiguracije se prosleđuju kao props komponente `FastComments`. Kod VanillaJS skripte, one se dodaju objektu koji se prosleđuje `window.FastCommentsUI`. Mnoge opcije se takođe mogu promeniti bez koda, na stranici za prilagođavanje vidžeta u vašem FastComments nalogu.
+
+Da biste prikazali prijavljene korisnike vašeg sajta kao autore komentara, koristite [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). SSO verifikacioni heš je HMAC-SHA256 heš izračunat pomoću vašeg FastComments API tajnog ključa, pa se mora generisati u server-side kodu, na primer u Next.js server komponenti, i proslediti vidžetu. Ne računajte ga u JavaScript-u u pregledaču i ne uključujte API tajni ključ u client-side kod.

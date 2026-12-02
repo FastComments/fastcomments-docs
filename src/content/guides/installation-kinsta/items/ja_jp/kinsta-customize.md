@@ -1,0 +1,3 @@
+ウィジェットのスタイリングおよび設定オプションについては、[カスタマイズドキュメント](/guide-customizations-and-configuration.html)に記載されています。
+
+ほとんどのオプションは、FastCommentsアカウントの[ウィジェットカスタマイズページ](https://fastcomments.com/auth/my-account/customize-widget)で設定され、WordPressサイトに変更を加えることなく適用されます。SSOやウィジェットタイプなどのプラグインオプションは、WordPressダッシュボードのFastCommentsプラグインで設定され、[WordPressガイド](/guide-installation-wordpress.html)で説明されています。プラグインオプションを変更した後は、`Page Cache`の説明に従ってKinstaのキャッシュをクリアしてください。

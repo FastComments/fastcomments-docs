@@ -1,0 +1,5 @@
+Este guia adiciona o widget de comentários ao vivo do FastComments a um site cujo conteúdo é gerenciado no Strapi. O Strapi é um CMS headless e não renderiza páginas, então o widget é adicionado ao aplicativo frontend que renderiza as entradas do Strapi. Cada thread de comentários é identificada pelo `documentId` da entrada, de modo que a thread permaneça vinculada à entrada mesmo quando seu slug ou URL mudar.
+
+O Strapi não inclui um sistema de comentários para visitantes do site. O Strapi Marketplace lista plugins de terceiros para isso, como o Comments (`strapi-plugin-comments`, mantido pela Sensinum), que armazena os comentários como tipos de conteúdo no banco de dados do Strapi. O FastComments armazena os comentários nos servidores do FastComments e não requer um plugin do Strapi.
+
+Este tutorial requer uma conta FastComments. [Você pode criar uma conta aqui.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

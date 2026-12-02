@@ -1,0 +1,1 @@
+Fügen Sie einer Sanity-Website Live-Kommentare hinzu, indem Sie das FastComments-Widget in Ihrem Frontend rendern, wobei jeder Thread an die _id des Dokuments gekoppelt ist.

@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites 安装指南",
+  "pageHeader": "为 Google Sites 添加实时评论功能",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "第 1 步：添加嵌入代码块",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "方法 1：嵌入代码"
+    },
+    {
+      "name": "第 2 步：添加 FastComments 代码",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "方法 1：嵌入代码"
+    },
+    {
+      "name": "第 3 步：调整大小并发布",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "方法 1：嵌入代码"
+    },
+    {
+      "name": "通过 URL 嵌入对话",
+      "file": "google-sites-by-url.md",
+      "subCat": "方法 2：通过 URL 嵌入"
+    },
+    {
+      "name": "域名错误",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "故障排除"
+    },
+    {
+      "name": "自定义设置",
+      "file": "google-sites-customize.md",
+      "subCat": "配置"
+    }
+  ]
+}

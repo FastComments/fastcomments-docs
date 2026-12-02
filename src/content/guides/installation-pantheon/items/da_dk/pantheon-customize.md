@@ -1,0 +1,3 @@
+Stil- og konfigurationsmulighederne for widgetten er beskrevet i [Customization Documentation](/guide-customizations-and-configuration.html).
+
+De fleste indstillinger foretages på [widget-tilpasningssiden](https://fastcomments.com/auth/my-account/customize-widget) i din FastComments-konto og træder i kraft uden kodeændringer eller deploys. Indstillinger for WordPress-pluginet og Drupal-modulet, såsom SSO og widget-typen, er dækket i [WordPress-guiden](/guide-installation-wordpress.html) og [Drupal-guiden](/guide-installation-drupal.html). Disse indstillinger gemmes i hvert miljøs database, så konfigurer dem i hvert miljø, og ryd derefter det pågældende miljøs cache som beskrevet i `Page Cache`.

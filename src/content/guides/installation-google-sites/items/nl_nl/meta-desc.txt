@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Google Sites-pagina's met een embed-codeblok of door een FastComments conversatie-URL in te sluiten, met een aparte thread voor elke pagina.

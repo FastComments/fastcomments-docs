@@ -1,0 +1,37 @@
+{
+  "name": "Contentful instalacija",
+  "pageHeader": "Dodajte komentare uživo na stranice izgrađene s Contentfulom",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dohvatite ID unosa",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Dodajte widget u Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Dodajte widget bez biblioteke frameworka",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Uključite ili isključite komentare po unosu",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful instalacija"
+    },
+    {
+      "name": "Pogreške domene",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful sljedeći koraci"
+    },
+    {
+      "name": "Prilagodba",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful sljedeći koraci"
+    }
+  ]
+}

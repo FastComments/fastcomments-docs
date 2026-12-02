@@ -1,0 +1,1 @@
+Voeg commentaarfunctionaliteit toe aan itslearning cursussen via LTI 1.3. Registreer FastComments bij itslearning, voeg het toe via Manage apps en plaats het in cursusplannen.

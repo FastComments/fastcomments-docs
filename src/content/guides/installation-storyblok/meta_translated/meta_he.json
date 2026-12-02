@@ -1,0 +1,42 @@
+{
+  "name": "התקנת Storyblok",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרים שנבנו עם Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "קבלת ה-UUID של הסטורי",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "התקנת Storyblok"
+    },
+    {
+      "name": "הוספת הווידג'ט ב-Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "התקנת Storyblok"
+    },
+    {
+      "name": "הוספת בלוק FastComments לעורכים",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "התקנת Storyblok"
+    },
+    {
+      "name": "תצוגה מקדימה של העורך הוויזואלי",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "התקנת Storyblok"
+    },
+    {
+      "name": "הוספת הווידג'ט ללא ספריית פריימוורק",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "התקנת Storyblok"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Storyblok"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "storyblok-customize.md",
+      "subCat": "השלבים הבאים ב-Storyblok"
+    }
+  ]
+}

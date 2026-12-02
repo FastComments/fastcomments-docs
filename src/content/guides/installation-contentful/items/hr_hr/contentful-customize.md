@@ -1,0 +1,5 @@
+Mogućnosti stiliziranja i konfiguracije widgeta opisane su u [dokumentaciji za prilagodbu](/guide-customizations-and-configuration.html).
+
+U Next.js biblioteci mogućnosti konfiguracije prosljeđuju se kao props komponente `FastComments`. U VanillaJS skripti dodaju se objektu koji se prosljeđuje `window.FastCommentsUI`. Mnoge opcije mogu se promijeniti i bez koda, na stranici za prilagodbu widgeta u vašem FastComments računu.
+
+Za prikaz prijavljenih korisnika vaše stranice kao autora komentara koristite [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). SSO verifikacijski hash je HMAC-SHA256 hash izračunat s vašom FastComments API tajnom, pa se mora generirati u server-side kodu, npr. u Next.js server komponenti, i proslijediti widgetu. Nemojte ga računati u JavaScriptu u pregledniku niti uključivati API tajnu u client-side kod.

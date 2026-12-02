@@ -1,0 +1,1 @@
+Namestite vtičnik FastComments na WP Engine, počistite predpomnilnik strani, omogočite Alternate Cron za sinhronizacijo komentarjev in dovolite domeno vsakega okolja.

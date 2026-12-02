@@ -1,0 +1,52 @@
+{
+  "name": "Установка itslearning",
+  "pageHeader": "Добавление комментариев к курсам itslearning через LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Цены",
+      "file": "itslearning-plans.md",
+      "subCat": "Кратко"
+    },
+    {
+      "name": "Как работает регистрация",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "Кратко"
+    },
+    {
+      "name": "Запрос регистрации у itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "Настройка itslearning LTI 1.3"
+    },
+    {
+      "name": "Завершение подключения",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "Настройка itslearning LTI 1.3"
+    },
+    {
+      "name": "Добавление приложения в разделе «Управление приложениями»",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "Настройка itslearning LTI 1.3"
+    },
+    {
+      "name": "Добавление в курс",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "Настройка itslearning LTI 1.3"
+    },
+    {
+      "name": "Сопоставление ролей",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Конфигурация"
+    },
+    {
+      "name": "Настройка",
+      "file": "itslearning-customize.md",
+      "subCat": "Конфигурация"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Устранение неполадок"
+    }
+  ]
+}

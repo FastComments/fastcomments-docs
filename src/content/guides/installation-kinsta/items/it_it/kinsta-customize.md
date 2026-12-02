@@ -1,0 +1,3 @@
+Le opzioni di stile e configurazione del widget sono descritte nella [Documentazione di Personalizzazione](/guide-customizations-and-configuration.html).
+
+La maggior parte delle opzioni viene impostata nella [pagina di personalizzazione del widget](https://fastcomments.com/auth/my-account/customize-widget) del tuo account FastComments e si applicano senza modifiche al sito WordPress. Le opzioni del plugin, come SSO e il tipo di widget, vengono impostate nel plugin FastComments nella dashboard di WordPress e sono trattate nella [guida WordPress](/guide-installation-wordpress.html). Dopo aver modificato le opzioni del plugin, svuota la cache di Kinsta come descritto in `Page Cache`.

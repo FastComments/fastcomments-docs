@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine 安装指南",
+  "pageHeader": "在 WP Engine 上的 WordPress 网站添加实时评论功能",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "快速入门",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "简明摘要"
+    },
+    {
+      "name": "安装插件",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine 安装指南"
+    },
+    {
+      "name": "页面缓存",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine 安装指南"
+    },
+    {
+      "name": "WP-Cron 与评论同步",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine 安装指南"
+    },
+    {
+      "name": "环境与域名",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine 安装指南"
+    },
+    {
+      "name": "域名错误",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine 安装指南"
+    },
+    {
+      "name": "自定义设置",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine 安装指南"
+    }
+  ]
+}

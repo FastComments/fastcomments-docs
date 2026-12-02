@@ -1,0 +1,37 @@
+{
+  "name": "Strapi Kurulumu",
+  "pageHeader": "Strapi Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Girdinin documentId Değerini Alın",
+      "file": "strapi-step-1.md",
+      "subCat": "Strapi Kurulumu"
+    },
+    {
+      "name": "Adım 2: Widget'ı Next.js İçine Ekleyin",
+      "file": "strapi-step-2.md",
+      "subCat": "Strapi Kurulumu"
+    },
+    {
+      "name": "Widget'ı Çerçeve Kütüphanesi Olmadan Ekleyin",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Strapi Kurulumu"
+    },
+    {
+      "name": "Girdi Başına Yorumları Etkinleştirme veya Devre Dışı Bırakma",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Strapi Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Strapi Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "strapi-customize.md",
+      "subCat": "Strapi Kurulumu"
+    }
+  ]
+}

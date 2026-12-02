@@ -1,0 +1,1 @@
+Installeer de FastComments WordPress-plugin op WP Engine, maak de pagina-cache leeg, schakel Alternate Cron in voor het synchroniseren van reacties en sta elk omgevingsdomein toe.

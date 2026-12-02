@@ -1,0 +1,52 @@
+{
+  "name": "itslearning инсталација",
+  "pageHeader": "Додајте коментаре на itslearning курсеве преко LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Цене",
+      "file": "itslearning-plans.md",
+      "subCat": "Укратко"
+    },
+    {
+      "name": "Како функционише регистрација",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "Укратко"
+    },
+    {
+      "name": "Захтевајте регистрацију од itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3 подешавање"
+    },
+    {
+      "name": "Завршите повезивање",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3 подешавање"
+    },
+    {
+      "name": "Додајте апликацију у Manage Apps",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3 подешавање"
+    },
+    {
+      "name": "Додајте у курс",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3 подешавање"
+    },
+    {
+      "name": "Мапирање улога",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Конфигурација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "itslearning-customize.md",
+      "subCat": "Конфигурација"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Решавање проблема"
+    }
+  ]
+}

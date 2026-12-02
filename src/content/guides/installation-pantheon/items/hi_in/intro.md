@@ -1,0 +1,5 @@
+यह गाइड Pantheon पर होस्ट की गई WordPress या Drupal साइट पर FastComments इंस्टॉल करने और उन Pantheon फीचर्स को कवर करती है जो इंटीग्रेशन को प्रभावित करते हैं: Dev, Test, और Live वर्कफ़्लो, Integrated Composer, Global CDN, और Pantheon Cron।
+
+Pantheon, WordPress और Drupal साइट्स होस्ट करता है। दोनों डिफ़ॉल्ट रूप से अपने कोर कमेंट सिस्टम का उपयोग करते हैं, जो कमेंट्स को प्रत्येक एनवायरनमेंट के डेटाबेस में स्टोर करते हैं। FastComments WordPress प्लगइन और Drupal मॉड्यूल कोर कमेंट सिस्टम को FastComments विजेट से बदल देते हैं। उनकी सेटअप, मॉडरेशन, और SSO विकल्प [WordPress गाइड](/guide-installation-wordpress.html) और [Drupal गाइड](/guide-installation-drupal.html) में वर्णित हैं। यह गाइड उन्हें दोहराती नहीं है।
+
+इस ट्यूटोरियल के लिए FastComments अकाउंट की आवश्यकता है। [आप यहाँ अकाउंट बना सकते हैं।](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,3 @@
+Widget'ın stil ve yapılandırma seçenekleri [Özelleştirme Dokümantasyonu](/guide-customizations-and-configuration.html) bölümünde açıklanmıştır.
+
+Çoğu seçenek, FastComments hesabınızın [widget özelleştirme sayfasında](https://fastcomments.com/auth/my-account/customize-widget) ayarlanır ve kod değişikliği veya dağıtım (deploy) gerektirmeden uygulanır. WordPress eklentisinin ve Drupal modülünün SSO ve widget türü gibi seçenekleri, [WordPress kılavuzu](/guide-installation-wordpress.html) ve [Drupal kılavuzu](/guide-installation-drupal.html) bölümlerinde ele alınmıştır. Bu seçenekler her ortamın veritabanında saklandığından, bunları her ortamda ayrı ayrı ayarlayın ve ardından `Page Cache` bölümünde açıklandığı şekilde ilgili ortamın önbelleğini temizleyin.

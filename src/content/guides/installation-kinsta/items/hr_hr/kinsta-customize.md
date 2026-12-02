@@ -1,0 +1,3 @@
+Opcije stiliziranja i konfiguracije widgeta opisane su u [dokumentaciji za prilagodbu](/guide-customizations-and-configuration.html).
+
+Većina opcija postavlja se na [stranici za prilagodbu widgeta](https://fastcomments.com/auth/my-account/customize-widget) vašeg FastComments računa i primjenjuju se bez promjena na WordPress stranici. Opcije dodatka, poput SSO-a i vrste widgeta, postavljaju se u FastComments dodatku u WordPress nadzornoj ploči i opisane su u [vodiču za WordPress](/guide-installation-wordpress.html). Nakon promjene opcija dodatka, očistite Kinsta predmemoriju kako je opisano u `Page Cache`.

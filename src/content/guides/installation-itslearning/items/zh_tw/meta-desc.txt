@@ -1,0 +1,1 @@
+透過 LTI 1.3 為 itslearning 課程新增留言功能。在 itslearning 註冊 FastComments，在「管理應用程式」中新增它，並將其放置於課程計畫中。

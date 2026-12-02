@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites Installation",
+  "pageHeader": "Live-Kommentierung zu Google Sites hinzufügen",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Einbettungscode-Block hinzufügen",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Methode 1: Einbettungscode"
+    },
+    {
+      "name": "Schritt 2: FastComments-Code hinzufügen",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Methode 1: Einbettungscode"
+    },
+    {
+      "name": "Schritt 3: Größe anpassen und veröffentlichen",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Methode 1: Einbettungscode"
+    },
+    {
+      "name": "Konversation per URL einbetten",
+      "file": "google-sites-by-url.md",
+      "subCat": "Methode 2: Einbettung per URL"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Fehlerbehebung"
+    },
+    {
+      "name": "Anpassung",
+      "file": "google-sites-customize.md",
+      "subCat": "Konfiguration"
+    }
+  ]
+}

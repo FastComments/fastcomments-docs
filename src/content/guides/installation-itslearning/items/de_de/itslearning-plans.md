@@ -1,0 +1,3 @@
+Die FastComments LTI 1.3 Integration ist in den Flex- und Pro-Tarifen ohne zusätzliche Kosten enthalten.
+
+Die Dokumentation „Manage apps" von itslearning weist darauf hin, dass das Starten einer Erweiterung personenbezogene Daten an Dritte senden kann und dass dies eine rechtliche Vereinbarung wie einen Auftragsverarbeitungsvertrag erfordert. Der Auftragsverarbeitungsvertrag von FastComments ist unter <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a> verfügbar.

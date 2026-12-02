@@ -1,0 +1,37 @@
+{
+  "name": "Installation de Sanity",
+  "pageHeader": "Ajouter les commentaires en direct aux sites Sanity",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "Étape 1 : Interroger le _id du document",
+      "file": "sanity-step-1.md",
+      "subCat": "Installation de Sanity"
+    },
+    {
+      "name": "Étape 2 : Ajouter le widget dans Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "Installation de Sanity"
+    },
+    {
+      "name": "Ajouter le widget sans bibliothèque de framework",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Installation de Sanity"
+    },
+    {
+      "name": "Activer ou désactiver les commentaires par document",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Installation de Sanity"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Installation de Sanity"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "sanity-customize.md",
+      "subCat": "Installation de Sanity"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Instalacja Strapi",
+  "pageHeader": "Dodaj komentarze na żywo do witryn Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Pobierz documentId wpisu",
+      "file": "strapi-step-1.md",
+      "subCat": "Instalacja Strapi"
+    },
+    {
+      "name": "Krok 2: Dodaj widżet w Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Instalacja Strapi"
+    },
+    {
+      "name": "Dodaj widżet bez biblioteki frameworka",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Instalacja Strapi"
+    },
+    {
+      "name": "Włącz lub wyłącz komentarze dla wpisu",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Instalacja Strapi"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Instalacja Strapi"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "strapi-customize.md",
+      "subCat": "Instalacja Strapi"
+    }
+  ]
+}

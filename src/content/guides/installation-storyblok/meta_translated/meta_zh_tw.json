@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok 安裝指南",
+  "pageHeader": "為使用 Storyblok 建置的網站新增即時留言功能",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "取得 Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok 安裝"
+    },
+    {
+      "name": "在 Next.js 中新增小工具",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok 安裝"
+    },
+    {
+      "name": "為編輯者新增 FastComments 區塊",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok 安裝"
+    },
+    {
+      "name": "視覺化編輯器預覽",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok 安裝"
+    },
+    {
+      "name": "在不使用框架函式庫的情況下新增小工具",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok 後續步驟"
+    }
+  ]
+}

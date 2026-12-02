@@ -1,0 +1,37 @@
+{
+  "name": "Встановлення Google Sites",
+  "pageHeader": "Додайте коментування в реальному часі до Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Додайте блок коду для вбудовування",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Спосіб 1: Код для вбудовування"
+    },
+    {
+      "name": "Крок 2: Додайте код FastComments",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Спосіб 1: Код для вбудовування"
+    },
+    {
+      "name": "Крок 3: Змініть розмір і опублікуйте",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Спосіб 1: Код для вбудовування"
+    },
+    {
+      "name": "Вбудуйте бесіду за URL-адресою",
+      "file": "google-sites-by-url.md",
+      "subCat": "Спосіб 2: Вбудовування за URL"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Усунення несправностей"
+    },
+    {
+      "name": "Налаштування",
+      "file": "google-sites-customize.md",
+      "subCat": "Конфігурація"
+    }
+  ]
+}

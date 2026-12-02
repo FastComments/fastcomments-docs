@@ -1,0 +1,5 @@
+Ta vodnik obravnava namestitev FastComments na spletnem mestu WordPress, gostovanem pri Kinsta, ter funkcije Kinsta, ki vplivajo na vtičnik: predpomnjenje strani, strežniški cron in staging okolja.
+
+Kinsta je upravljani gostitelj za WordPress. Spletno mesto WordPress na Kinsta uporablja standardni sistem komentarjev WordPress, ki shranjuje komentarje v podatkovno bazo spletnega mesta. Vtičnik FastComments za WordPress ga zamenja z gradnikom FastComments in komentarje po urniku sinhronizira nazaj v podatkovno bazo. Nastavitev vtičnika, moderiranje, SSO in sinhronizacija so opisani v [vodniku za WordPress](/guide-installation-wordpress.html). Ta vodnik jih ne ponavlja.
+
+Ta vadnica zahteva račun FastComments. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

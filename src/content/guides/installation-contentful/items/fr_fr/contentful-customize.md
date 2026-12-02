@@ -1,0 +1,5 @@
+Les options de style et de configuration du widget sont décrites dans la [Documentation de personnalisation](/guide-customizations-and-configuration.html).
+
+Avec la bibliothèque Next.js, les options de configuration sont passées en props du composant `FastComments`. Avec le script VanillaJS, elles sont ajoutées à l'objet passé à `window.FastCommentsUI`. De nombreuses options peuvent également être modifiées sans code depuis la page de personnalisation du widget de votre compte FastComments.
+
+Pour afficher les utilisateurs connectés de votre site comme auteurs des commentaires, utilisez [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). Le hachage de vérification SSO est un hachage HMAC-SHA256 calculé avec votre secret d'API FastComments, il doit donc être généré dans du code côté serveur, comme un composant serveur Next.js, puis passé au widget. Ne le calculez pas en JavaScript dans le navigateur et n'incluez pas le secret d'API dans le code côté client.

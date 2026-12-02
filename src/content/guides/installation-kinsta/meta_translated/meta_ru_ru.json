@@ -1,0 +1,42 @@
+{
+  "name": "Установка на Kinsta",
+  "pageHeader": "Добавление живых комментариев на сайты WordPress на Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Быстрый старт",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Установка на Kinsta"
+    },
+    {
+      "name": "Установка плагина",
+      "file": "kinsta-install.md",
+      "subCat": "Установка на Kinsta"
+    },
+    {
+      "name": "Кэширование страниц",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Установка на Kinsta"
+    },
+    {
+      "name": "Cron и синхронизация комментариев",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Установка на Kinsta"
+    },
+    {
+      "name": "Тестовые среды и домены",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Установка на Kinsta"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Установка на Kinsta"
+    },
+    {
+      "name": "Настройка",
+      "file": "kinsta-customize.md",
+      "subCat": "Установка на Kinsta"
+    }
+  ]
+}

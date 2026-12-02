@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Sanity sajt prikazivanjem FastComments vidžeta na vašem frontendu, gde je svaka nit vezana za _id dokumenta.

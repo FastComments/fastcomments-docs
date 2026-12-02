@@ -1,0 +1,1 @@
+Додајте коментаре на itslearning курсеве преко LTI 1.3. Региструјте FastComments у itslearning, додајте га у Manage apps и поставите га у планове курсева.

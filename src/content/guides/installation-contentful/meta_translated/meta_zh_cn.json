@@ -1,0 +1,37 @@
+{
+  "name": "Contentful 安装",
+  "pageHeader": "为使用 Contentful 构建的网站添加实时评论功能",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "获取条目 ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful 安装"
+    },
+    {
+      "name": "在 Next.js 中添加组件",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful 安装"
+    },
+    {
+      "name": "在不使用框架库的情况下添加组件",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful 安装"
+    },
+    {
+      "name": "按条目开启或关闭评论",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful 后续步骤"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta Kurulumu",
+  "pageHeader": "Kinsta Üzerindeki WordPress Sitelerine Canlı Yorumlama Ekleyin",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hızlı Başlangıç",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta Kurulumu"
+    },
+    {
+      "name": "Eklentiyi Yükleyin",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta Kurulumu"
+    },
+    {
+      "name": "Sayfa Önbelleği",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta Kurulumu"
+    },
+    {
+      "name": "Cron ve Yorum Senkronizasyonu",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta Kurulumu"
+    },
+    {
+      "name": "Staging Ortamları ve Alan Adları",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta Kurulumu"
+    }
+  ]
+}

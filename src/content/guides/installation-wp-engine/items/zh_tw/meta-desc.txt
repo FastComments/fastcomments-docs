@@ -1,0 +1,1 @@
+在 WP Engine 上安裝 FastComments WordPress 外掛、清除頁面快取、啟用 Alternate Cron 以進行留言同步，並允許每個環境的網域。

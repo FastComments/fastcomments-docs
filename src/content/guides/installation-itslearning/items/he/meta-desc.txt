@@ -1,0 +1,1 @@
+הוספת תגובות לקורסים ב-itslearning באמצעות LTI 1.3. רשמו את FastComments ב-itslearning, הוסיפו אותו ב-Manage apps, ומקמו אותו בתוכניות הקורס.

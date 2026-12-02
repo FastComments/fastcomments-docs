@@ -1,0 +1,7 @@
+Možnosti prilagajanja in nastavitve pripomočka so opisane v [dokumentaciji za prilagajanje](/guide-customizations-and-configuration.html).
+
+Pri knjižnici Next.js so možnosti nastavitev podane kot props komponente `FastComments`. Pri skripti VanillaJS so dodane v objekt, ki se posreduje `window.FastCommentsUI`. Veliko možnosti je mogoče spremeniti tudi brez kode na strani za prilagajanje pripomočka v vašem FastComments računu.
+
+Možnosti lahko prihajajo tudi iz FastComments bloka. Na primer, logično (Boolean) polje, dodano bloku `fastcomments` v Block Library, je na voljo v prop-u `block` komponente `FastCommentsBlock` in ga je mogoče posredovati pripomočku, na primer `readonly={block.readonly}` za polje s tehničnim imenom `readonly`. Glejte [Prepreči nove odgovore & onemogoči glasove](/guide-customizations-and-configuration.html#readonly).
+
+Za prikaz prijavljenih uporabnikov vašega spletnega mesta kot avtorjev komentarjev uporabite [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). SSO verifikacijski zgoščevalni vrednost (hash) je HMAC-SHA256 hash, izračunan z vašim FastComments API skrivnim ključem, zato ga je treba generirati v strežniški kodi, na primer v Next.js server komponenti, in posredovati pripomočku. Ne izračunavajte ga v brskalniškem JavaScriptu in ne vključujte API skrivnega ključa v odjemalsko kodo.

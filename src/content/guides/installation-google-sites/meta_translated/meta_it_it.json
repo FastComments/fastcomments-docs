@@ -1,0 +1,37 @@
+{
+  "name": "Installazione di Google Sites",
+  "pageHeader": "Aggiungi commenti in tempo reale a Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Aggiungi un blocco codice incorporato",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Metodo 1: Codice incorporato"
+    },
+    {
+      "name": "Passo 2: Aggiungi il codice FastComments",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Metodo 1: Codice incorporato"
+    },
+    {
+      "name": "Passo 3: Ridimensiona e pubblica",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Metodo 1: Codice incorporato"
+    },
+    {
+      "name": "Incorpora una conversazione tramite URL",
+      "file": "google-sites-by-url.md",
+      "subCat": "Metodo 2: Incorporamento tramite URL"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Risoluzione dei problemi"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "google-sites-customize.md",
+      "subCat": "Configurazione"
+    }
+  ]
+}

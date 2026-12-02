@@ -1,0 +1,3 @@
+위젯의 스타일 및 구성 옵션은 [커스터마이제이션 문서](/guide-customizations-and-configuration.html)에 설명되어 있습니다.
+
+대부분의 옵션은 FastComments 계정의 [위젯 커스터마이제이션 페이지](https://fastcomments.com/auth/my-account/customize-widget)에서 설정되며, 코드 변경이나 배포 없이 적용됩니다. SSO 및 위젯 유형과 같은 WordPress 플러그인과 Drupal 모듈의 옵션은 [WordPress 가이드](/guide-installation-wordpress.html)와 [Drupal 가이드](/guide-installation-drupal.html)에서 다룹니다. 이러한 옵션은 각 환경의 데이터베이스에 저장되므로 각 환경에서 설정한 후, `Page Cache`에 설명된 대로 해당 환경의 캐시를 지우십시오.

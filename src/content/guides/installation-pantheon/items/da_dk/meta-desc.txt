@@ -1,0 +1,1 @@
+Installer FastComments på WordPress- og Drupal-sider hostet på Pantheon, fra Dev til Live, med noter om Integrated Composer, Global CDN og Pantheon Cron.

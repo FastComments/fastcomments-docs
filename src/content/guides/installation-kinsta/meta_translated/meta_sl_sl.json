@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev na Kinsta",
+  "pageHeader": "Dodajte komentarje v živo spletnim stranem WordPress na Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hitri začetek",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Namestitev na Kinsta"
+    },
+    {
+      "name": "Namestitev vtičnika",
+      "file": "kinsta-install.md",
+      "subCat": "Namestitev na Kinsta"
+    },
+    {
+      "name": "Predpomnilnik strani",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Namestitev na Kinsta"
+    },
+    {
+      "name": "Cron in sinhronizacija komentarjev",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Namestitev na Kinsta"
+    },
+    {
+      "name": "Staging okolja in domene",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Namestitev na Kinsta"
+    },
+    {
+      "name": "Napake domen",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Namestitev na Kinsta"
+    },
+    {
+      "name": "Prilagoditve",
+      "file": "kinsta-customize.md",
+      "subCat": "Namestitev na Kinsta"
+    }
+  ]
+}

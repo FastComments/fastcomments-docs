@@ -1,0 +1,1 @@
+Añade comentarios en vivo a las páginas de Google Sites con un bloque de código de inserción o incrustando una URL de conversación de FastComments, con un hilo separado para cada página.

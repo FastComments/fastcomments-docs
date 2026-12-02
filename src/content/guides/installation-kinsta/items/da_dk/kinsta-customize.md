@@ -1,0 +1,3 @@
+Styling- og konfigurationsmulighederne for widgeten er beskrevet i [Customization Documentation](/guide-customizations-and-configuration.html).
+
+De fleste indstillinger foretages på [widget customization page](https://fastcomments.com/auth/my-account/customize-widget) i din FastComments-konto og anvendes uden ændringer på WordPress-siden. Plugin-indstillinger, såsom SSO og widget-typen, konfigureres i FastComments-pluginet i WordPress-dashboardet og er dækket i [WordPress guide](/guide-installation-wordpress.html). Efter ændring af plugin-indstillinger skal du rydde Kinsta-cachen som beskrevet i `Page Cache`.

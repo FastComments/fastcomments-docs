@@ -1,0 +1,5 @@
+Ta vodnik obravnava namestitev FastComments na spletnem mestu WordPress ali Drupal, gostovanem na Pantheon, ter funkcije Pantheon, ki vplivajo na integracijo: potek dela Dev, Test in Live, Integrated Composer, Global CDN in Pantheon Cron.
+
+Pantheon gostuje spletna mesta WordPress in Drupal. Oba privzeto uporabljata svoja jedrna sistema komentarjev, ki shranjujejo komentarje v podatkovno bazo vsakega okolja. Vtičnik FastComments za WordPress in modul za Drupal zamenjata jedrni sistem komentarjev z gradnikom FastComments. Njihova nastavitev, moderiranje in možnosti SSO so opisani v [vodniku za WordPress](/guide-installation-wordpress.html) in [vodniku za Drupal](/guide-installation-drupal.html). Ta vodnik jih ne ponavlja.
+
+Ta vadnica zahteva račun FastComments. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

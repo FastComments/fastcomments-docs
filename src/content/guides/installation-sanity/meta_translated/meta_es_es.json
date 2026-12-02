@@ -1,0 +1,37 @@
+{
+  "name": "Instalación de Sanity",
+  "pageHeader": "Añadir comentarios en vivo a sitios de Sanity",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "Paso 1: Consultar el _id del documento",
+      "file": "sanity-step-1.md",
+      "subCat": "Instalación de Sanity"
+    },
+    {
+      "name": "Paso 2: Añadir el widget en Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "Instalación de Sanity"
+    },
+    {
+      "name": "Añadir el widget sin una biblioteca de framework",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Instalación de Sanity"
+    },
+    {
+      "name": "Habilitar o deshabilitar comentarios por documento",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Instalación de Sanity"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Instalación de Sanity"
+    },
+    {
+      "name": "Personalización",
+      "file": "sanity-customize.md",
+      "subCat": "Instalación de Sanity"
+    }
+  ]
+}

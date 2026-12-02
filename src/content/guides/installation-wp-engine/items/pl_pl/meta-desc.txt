@@ -1,0 +1,1 @@
+Zainstaluj wtyczkę FastComments WordPress na WP Engine, wyczyść pamięć podręczną strony, włącz Alternate Cron dla synchronizacji komentarzy i zezwól na domenę każdego środowiska.

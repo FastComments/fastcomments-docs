@@ -1,0 +1,5 @@
+Diese Anleitung fügt das FastComments Live-Kommentierungs-Widget zu einer Website hinzu, deren Inhalte in Sanity verwaltet werden. Sanity speichert Inhalte und stellt sie über seine APIs bereit, rendert aber nicht die öffentliche Website, daher wird das Widget zur Frontend-Anwendung hinzugefügt, die Sanity-Dokumente rendert. Jeder Kommentar-Thread wird durch die `_id` des Dokuments identifiziert, sodass der Thread am Dokument verankert bleibt, wenn sich dessen Slug oder URL ändert.
+
+Sanity bietet keine Kommentare für Website-Besucher an. Sanity Studio enthält eine Kommentare-Funktion, die im Growth-Plan verfügbar ist und es Studio-Nutzern ermöglicht, beim Bearbeiten von Inhalten Felder und Texte zu kommentieren. Diese Kommentare sind für Content-Teams gedacht und werden nicht auf der öffentlichen Website angezeigt.
+
+Dieses Tutorial erfordert ein FastComments-Konto. [Sie können hier ein Konto erstellen.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

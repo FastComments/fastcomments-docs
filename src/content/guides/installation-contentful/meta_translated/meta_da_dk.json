@@ -1,0 +1,37 @@
+{
+  "name": "Contentful Installation",
+  "pageHeader": "Tilføj Live Commenting til websteder bygget med Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hent Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Tilføj widgetten i Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Tilføj widgetten uden et framework-bibliotek",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Slå kommentarer til eller fra pr. entry",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful Næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful Næste trin"
+    }
+  ]
+}

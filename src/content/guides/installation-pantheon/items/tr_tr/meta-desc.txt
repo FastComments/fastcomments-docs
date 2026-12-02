@@ -1,0 +1,1 @@
+Pantheon üzerinde barındırılan WordPress ve Drupal sitelerine, Dev'den Live'a kadar FastComments kurulumu; Integrated Composer, Global CDN ve Pantheon Cron hakkında notlarla birlikte.

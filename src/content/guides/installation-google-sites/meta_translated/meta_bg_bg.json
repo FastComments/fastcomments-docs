@@ -1,0 +1,37 @@
+{
+  "name": "Инсталиране в Google Sites",
+  "pageHeader": "Добавете коментари на живо в Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Добавете блок с код за вграждане",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Метод 1: Код за вграждане"
+    },
+    {
+      "name": "Стъпка 2: Добавете кода на FastComments",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Метод 1: Код за вграждане"
+    },
+    {
+      "name": "Стъпка 3: Преоразмерете и публикувайте",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Метод 1: Код за вграждане"
+    },
+    {
+      "name": "Вграждане на разговор чрез URL",
+      "file": "google-sites-by-url.md",
+      "subCat": "Метод 2: Вграждане чрез URL"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Отстраняване на проблеми"
+    },
+    {
+      "name": "Персонализация",
+      "file": "google-sites-customize.md",
+      "subCat": "Конфигурация"
+    }
+  ]
+}

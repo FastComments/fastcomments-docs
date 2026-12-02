@@ -1,0 +1,52 @@
+{
+  "name": "itslearning 安装",
+  "pageHeader": "通过 LTI 1.3 向 itslearning 课程添加评论",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "定价",
+      "file": "itslearning-plans.md",
+      "subCat": "简述"
+    },
+    {
+      "name": "注册流程说明",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "简述"
+    },
+    {
+      "name": "向 itslearning 申请注册",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3 设置"
+    },
+    {
+      "name": "完成连接",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3 设置"
+    },
+    {
+      "name": "在“管理应用”中添加应用",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3 设置"
+    },
+    {
+      "name": "添加到课程",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3 设置"
+    },
+    {
+      "name": "角色映射",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "配置"
+    },
+    {
+      "name": "自定义设置",
+      "file": "itslearning-customize.md",
+      "subCat": "配置"
+    },
+    {
+      "name": "域名错误",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "故障排除"
+    }
+  ]
+}

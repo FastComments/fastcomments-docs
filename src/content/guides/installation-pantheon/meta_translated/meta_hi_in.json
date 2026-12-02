@@ -1,0 +1,47 @@
+{
+  "name": "पैंथियन इंस्टॉलेशन",
+  "pageHeader": "पैंथियन पर WordPress और Drupal साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "pantheon-quick-start.md",
+      "subCat": "पैंथियन इंस्टॉलेशन"
+    },
+    {
+      "name": "प्लगइन इंस्टॉल करें",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "पैंथियन पर WordPress"
+    },
+    {
+      "name": "क्रॉन और कमेंट सिंक",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "पैंथियन पर WordPress"
+    },
+    {
+      "name": "मॉड्यूल इंस्टॉल करें",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "पैंथियन पर Drupal"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "pantheon-page-cache.md",
+      "subCat": "पैंथियन होस्टिंग"
+    },
+    {
+      "name": "एनवायरनमेंट और डोमेन",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "पैंथियन होस्टिंग"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "पैंथियन होस्टिंग"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "pantheon-customize.md",
+      "subCat": "पैंथियन होस्टिंग"
+    }
+  ]
+}

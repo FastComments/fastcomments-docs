@@ -1,0 +1,1 @@
+Dodajte komentarje v živo na frontend, ki prikazuje Storyblok zgodbe, kjer je vsaka nit vezana na UUID zgodbe, poleg tega pa uredniki lahko po želji postavijo blok v zgodbo.

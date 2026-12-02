@@ -1,0 +1,37 @@
+{
+  "name": "Strapi-installatie",
+  "pageHeader": "Voeg live reacties toe aan Strapi-sites",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Haal de documentId van het item op",
+      "file": "strapi-step-1.md",
+      "subCat": "Strapi-installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de widget toe in Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Strapi-installatie"
+    },
+    {
+      "name": "Voeg de widget toe zonder framework-bibliotheek",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Strapi-installatie"
+    },
+    {
+      "name": "Reacties per item in- of uitschakelen",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Strapi-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Strapi-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "strapi-customize.md",
+      "subCat": "Strapi-installatie"
+    }
+  ]
+}

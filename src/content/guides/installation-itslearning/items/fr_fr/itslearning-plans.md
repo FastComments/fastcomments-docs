@@ -1,0 +1,3 @@
+L'intégration LTI 1.3 de FastComments est incluse dans les offres Flex et Pro sans coût supplémentaire.
+
+La documentation « Manage apps » d'itslearning indique que le lancement d'une extension peut envoyer des données personnelles à un tiers, et que cela nécessite un accord juridique tel qu'un accord de traitement des données. L'accord de traitement des données de FastComments est disponible à l'adresse <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

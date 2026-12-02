@@ -1,0 +1,1 @@
+Kinsta WordPress 사이트에 FastComments 설치하기, Kinsta 페이지 및 엣지 캐싱, 댓글 동기화를 위한 서버 크론, 스테이징 도메인에 대한 참고 사항 포함.

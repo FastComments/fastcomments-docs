@@ -1,0 +1,1 @@
+Aggiungi commenti live a un sito Strapi renderizzando il widget FastComments nel tuo frontend, con ogni thread associato al documentId della voce.

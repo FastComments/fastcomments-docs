@@ -1,0 +1,1 @@
+Adicione comentários ao vivo a um frontend que renderiza entradas do Contentful, com cada thread vinculada ao sys.id da entrada para que sobreviva a mudanças de slug e URL.

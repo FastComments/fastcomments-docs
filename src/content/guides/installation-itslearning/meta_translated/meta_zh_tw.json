@@ -1,0 +1,52 @@
+{
+  "name": "itslearning 安裝指南",
+  "pageHeader": "透過 LTI 1.3 在 itslearning 課程中新增留言",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "定價",
+      "file": "itslearning-plans.md",
+      "subCat": "摘要"
+    },
+    {
+      "name": "註冊運作方式",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "摘要"
+    },
+    {
+      "name": "向 itslearning 請求註冊",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3 設定"
+    },
+    {
+      "name": "完成連線",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3 設定"
+    },
+    {
+      "name": "在管理應用程式中新增應用程式",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3 設定"
+    },
+    {
+      "name": "新增至課程",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3 設定"
+    },
+    {
+      "name": "角色對應",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "設定"
+    },
+    {
+      "name": "自訂",
+      "file": "itslearning-customize.md",
+      "subCat": "設定"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "疑難排解"
+    }
+  ]
+}

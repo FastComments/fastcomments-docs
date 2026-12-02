@@ -1,0 +1,1 @@
+התקנת FastComments באתר WordPress על Kinsta, עם הערות על מטמון דפים ומטמון edge של Kinsta, cron בשרת לסנכרון תגובות, ודומייני staging.

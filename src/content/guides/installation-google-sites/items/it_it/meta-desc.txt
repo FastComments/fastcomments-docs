@@ -1,0 +1,1 @@
+Aggiungi commenti live alle pagine di Google Sites con un blocco di codice embed o incorporando l'URL di una conversazione FastComments, con un thread separato per ogni pagina.

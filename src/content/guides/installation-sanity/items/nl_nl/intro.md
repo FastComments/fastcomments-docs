@@ -1,0 +1,5 @@
+Deze handleiding voegt de FastComments live commenting widget toe aan een site waarvan de content wordt beheerd in Sanity. Sanity slaat content op en levert deze via zijn API's, maar rendert de publieke site niet, dus de widget wordt toegevoegd aan de frontend-applicatie die Sanity-documenten rendert. Elke commentaardraad wordt geïdentificeerd door de `_id` van het document, zodat de draad aan het document blijft gekoppeld wanneer de slug of URL verandert.
+
+Sanity biedt geen reacties voor sitebezoekers. Sanity Studio bevat een Comments-functie, beschikbaar op het Growth-plan, waarmee Studio-gebruikers op velden en tekst kunnen reageren tijdens het bewerken van content. Deze reacties zijn bedoeld voor contentteams en worden niet op de publieke site getoond.
+
+Deze tutorial vereist een FastComments-account. [Je kunt hier een account aanmaken.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

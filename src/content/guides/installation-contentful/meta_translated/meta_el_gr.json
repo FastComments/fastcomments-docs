@@ -1,0 +1,37 @@
+{
+  "name": "Εγκατάσταση Contentful",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους με Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Λήψη του Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Εγκατάσταση Contentful"
+    },
+    {
+      "name": "Προσθήκη του Widget σε Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Εγκατάσταση Contentful"
+    },
+    {
+      "name": "Προσθήκη του Widget χωρίς Βιβλιοθήκη Framework",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Εγκατάσταση Contentful"
+    },
+    {
+      "name": "Ενεργοποίηση ή Απενεργοποίηση Σχολίων ανά Entry",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Εγκατάσταση Contentful"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Contentful"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "contentful-customize.md",
+      "subCat": "Επόμενα Βήματα Contentful"
+    }
+  ]
+}

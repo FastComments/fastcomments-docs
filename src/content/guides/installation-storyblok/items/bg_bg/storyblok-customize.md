@@ -1,0 +1,7 @@
+Опциите за стилизиране и конфигурация на уиджета са описани в [Документация за персонализиране](/guide-customizations-and-configuration.html).
+
+С библиотеката за Next.js опциите за конфигурация се подават като props на компонента `FastComments`. При VanillaJS скрипта те се добавят към обекта, подаван на `window.FastCommentsUI`. Много опции могат да бъдат променяни и без код, от страницата за персонализиране на уиджета във вашия FastComments акаунт.
+
+Опциите могат да идват и от FastComments блока. Например Boolean поле, добавено към блока `fastcomments` в Block Library, е достъпно чрез prop-а `block` на `FastCommentsBlock` и може да бъде подадено към уиджета, например `readonly={block.readonly}` за поле с техническо име `readonly`. Вижте [Забрана на нови отговори и деактивиране на гласувания](/guide-customizations-and-configuration.html#readonly).
+
+За да показвате влезлите потребители на вашия сайт като автори на коментарите, използвайте [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). SSO verification hash е HMAC-SHA256 хеш, изчислен с вашия FastComments API secret, затова той трябва да бъде генериран в код от страна на сървъра, например в Next.js server component, и подаден към уиджета. Не го изчислявайте в браузърния JavaScript и не включвайте API secret в код от страна на клиента.

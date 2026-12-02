@@ -1,0 +1,3 @@
+ウィジェットのスタイリングおよび設定オプションについては、[カスタマイズドキュメント](/guide-customizations-and-configuration.html)に記載されています。
+
+ほとんどのオプションは、FastCommentsアカウントの[ウィジェットカスタマイズページ](https://fastcomments.com/auth/my-account/customize-widget)で設定され、コードの変更やデプロイなしで適用されます。SSOやウィジェットタイプなど、WordPressプラグインおよびDrupalモジュールのオプションについては、[WordPressガイド](/guide-installation-wordpress.html)および[Drupalガイド](/guide-installation-drupal.html)を参照してください。これらのオプションは各環境のデータベースに保存されるため、各環境で設定し、その後 `Page Cache` の説明に従ってその環境のキャッシュをクリアしてください。

@@ -1,0 +1,52 @@
+{
+  "name": "Namestitev itslearning",
+  "pageHeader": "Dodajanje komentarjev v tečaje itslearning prek LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Cenik",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Kako deluje registracija",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Zahtevajte registracijo pri itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "Nastavitev itslearning LTI 1.3"
+    },
+    {
+      "name": "Zaključite povezavo",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "Nastavitev itslearning LTI 1.3"
+    },
+    {
+      "name": "Dodajte aplikacijo v Upravljanje aplikacij",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "Nastavitev itslearning LTI 1.3"
+    },
+    {
+      "name": "Dodajanje v tečaj",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "Nastavitev itslearning LTI 1.3"
+    },
+    {
+      "name": "Preslikava vlog",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Konfiguracija"
+    },
+    {
+      "name": "Prilagoditve",
+      "file": "itslearning-customize.md",
+      "subCat": "Konfiguracija"
+    },
+    {
+      "name": "Napake domen",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Odpravljanje težav"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Installation de Google Sites",
+  "pageHeader": "Ajouter les commentaires en direct à Google Sites",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "Étape 1 : Ajouter un bloc de code intégré",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "Méthode 1 : Code intégré"
+    },
+    {
+      "name": "Étape 2 : Ajouter le code FastComments",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "Méthode 1 : Code intégré"
+    },
+    {
+      "name": "Étape 3 : Redimensionner et publier",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "Méthode 1 : Code intégré"
+    },
+    {
+      "name": "Intégrer une conversation par URL",
+      "file": "google-sites-by-url.md",
+      "subCat": "Méthode 2 : Intégration par URL"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "Dépannage"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "google-sites-customize.md",
+      "subCat": "Configuration"
+    }
+  ]
+}

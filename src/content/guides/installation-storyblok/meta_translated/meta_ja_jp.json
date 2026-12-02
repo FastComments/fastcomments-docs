@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok インストール",
+  "pageHeader": "Storyblok で構築したサイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "ストーリー UUID の取得",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok インストール"
+    },
+    {
+      "name": "Next.js にウィジェットを追加する",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok インストール"
+    },
+    {
+      "name": "編集者向け FastComments ブロックの追加",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok インストール"
+    },
+    {
+      "name": "ビジュアルエディターのプレビュー",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok インストール"
+    },
+    {
+      "name": "フレームワークライブラリなしでウィジェットを追加する",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok 次のステップ"
+    }
+  ]
+}

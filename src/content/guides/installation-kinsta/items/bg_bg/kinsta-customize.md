@@ -1,0 +1,3 @@
+Опциите за стилизиране и конфигурация на уиджета са описани в [Документацията за персонализиране](/guide-customizations-and-configuration.html).
+
+Повечето опции се задават на [страницата за персонализиране на уиджета](https://fastcomments.com/auth/my-account/customize-widget) във вашия FastComments акаунт и се прилагат без промени в WordPress сайта. Опциите на плъгина, като SSO и типа на уиджета, се задават в FastComments плъгина в WordPress таблото за управление и са описани в [ръководството за WordPress](/guide-installation-wordpress.html). След промяна на опциите на плъгина, изчистете Kinsta кеша, както е описано в `Page Cache`.

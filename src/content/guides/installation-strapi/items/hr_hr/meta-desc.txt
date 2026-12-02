@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Strapi stranicu prikazivanjem FastComments widgeta u vašem frontendu, pri čemu je svaka nit vezana uz documentId unosa.

@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon 安裝指南",
+  "pageHeader": "在 Pantheon 上的 WordPress 與 Drupal 網站新增即時留言功能",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "快速入門",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon 安裝"
+    },
+    {
+      "name": "安裝外掛程式",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "Pantheon 上的 WordPress"
+    },
+    {
+      "name": "Cron 與留言同步",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "Pantheon 上的 WordPress"
+    },
+    {
+      "name": "安裝模組",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Pantheon 上的 Drupal"
+    },
+    {
+      "name": "頁面快取",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon 主機服務"
+    },
+    {
+      "name": "環境與網域",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon 主機服務"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon 主機服務"
+    },
+    {
+      "name": "自訂設定",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon 主機服務"
+    }
+  ]
+}

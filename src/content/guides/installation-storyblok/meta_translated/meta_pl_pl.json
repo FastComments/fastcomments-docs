@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja Storyblok",
+  "pageHeader": "Dodaj komentarze na żywo do stron zbudowanych z Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Pobierz UUID historii",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Instalacja Storyblok"
+    },
+    {
+      "name": "Dodaj widżet w Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Instalacja Storyblok"
+    },
+    {
+      "name": "Dodaj blok FastComments dla redaktorów",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Instalacja Storyblok"
+    },
+    {
+      "name": "Podgląd w edytorze wizualnym",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Instalacja Storyblok"
+    },
+    {
+      "name": "Dodaj widżet bez biblioteki frameworka",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Instalacja Storyblok"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Kolejne kroki Storyblok"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "storyblok-customize.md",
+      "subCat": "Kolejne kroki Storyblok"
+    }
+  ]
+}

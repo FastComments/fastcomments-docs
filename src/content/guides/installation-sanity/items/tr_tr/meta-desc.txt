@@ -1,0 +1,1 @@
+FastComments widget'ini frontend'inizde render ederek bir Sanity sitesine canlı yorumlar ekleyin; her yorum dizisi, belgenin _id değerine göre anahtarlanır.

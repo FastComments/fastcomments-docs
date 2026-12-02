@@ -1,0 +1,5 @@
+1. Dans l'administration WordPress de l'environnement WP Engine, allez dans `Plugins > Add Plugin`, recherchez `FastComments`, puis installez et activez le plugin.
+2. Cliquez sur `FastComments` dans le menu d'administration et terminez la configuration.
+3. Ajoutez le domaine du site, ainsi que le domaine `environmentname.wpenginepowered.com` de tout environnement sur lequel vous testez, sur la [page de configuration des domaines](https://fastcomments.com/auth/my-account/configure-domains).
+4. Videz le cache des pages depuis `WP Engine > Caching > Clear All Caches` dans l'administration WordPress afin que les pages en cache chargent le widget.
+5. Dans le User Portal de WP Engine, activez `Alternate cron` sous la page `Utilities` de l'environnement afin que la synchronisation des commentaires s'exécute selon le planning.

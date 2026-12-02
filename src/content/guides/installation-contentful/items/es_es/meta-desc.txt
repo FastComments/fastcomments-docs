@@ -1,0 +1,1 @@
+Añade comentarios en vivo a un frontend que renderiza entradas de Contentful, con cada hilo vinculado al sys.id de la entrada para que sobreviva a cambios de slug y URL.

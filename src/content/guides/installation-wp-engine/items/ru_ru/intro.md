@@ -1,0 +1,5 @@
+Это руководство описывает установку плагина FastComments для WordPress на сайте, размещённом на WP Engine, а также аспекты платформы WP Engine, которые влияют на работу плагина: кэш страниц и Edge Full Page Cache, работу WP-Cron и домены, используемые production-, staging- и development-окружениями.
+
+WP Engine использует стандартный WordPress, поэтому комментарии на сайте WP Engine обрабатываются системой комментариев WordPress или установленным плагином комментариев. Плагин FastComments заменяет раздел комментариев темы на виджет FastComments. Настройка плагина, импорт комментариев, модерация, уведомления и SSO работают так же, как на любом сайте WordPress, и описаны в [руководстве по WordPress](/guide-installation-wordpress.html).
+
+Для этого руководства требуется аккаунт FastComments. [Вы можете создать аккаунт здесь.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

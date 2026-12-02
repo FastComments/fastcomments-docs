@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à un frontend qui affiche des stories Storyblok, chaque thread étant associé à l'UUID de la story, avec en option un bloc que les éditeurs peuvent placer dans une story.

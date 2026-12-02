@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta इंस्टॉलेशन",
+  "pageHeader": "Kinsta पर WordPress साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    },
+    {
+      "name": "प्लगइन इंस्टॉल करें",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    },
+    {
+      "name": "क्रॉन और कमेंट सिंक",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    },
+    {
+      "name": "स्टेजिंग एनवायरनमेंट और डोमेन",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta इंस्टॉलेशन"
+    }
+  ]
+}

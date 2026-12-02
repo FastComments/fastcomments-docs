@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a un sitio de Strapi renderizando el widget de FastComments en tu frontend, con cada hilo vinculado al documentId de la entrada.

@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine Installatie",
+  "pageHeader": "Live reacties toevoegen aan WordPress-sites op WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Snelstart",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "De plugin installeren",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine Installatie"
+    },
+    {
+      "name": "Paginacache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Installatie"
+    },
+    {
+      "name": "WP-Cron en reactiesynchronisatie",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Installatie"
+    },
+    {
+      "name": "Omgevingen en domeinen",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine Installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine Installatie"
+    }
+  ]
+}

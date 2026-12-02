@@ -1,0 +1,1 @@
+Namestite FastComments na spletna mesta WordPress in Drupal, gostovana na Pantheon, od Dev do Live, z opombami o Integrated Composer, Global CDN in Pantheon Cron.

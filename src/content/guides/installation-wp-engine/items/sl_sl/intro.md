@@ -1,0 +1,5 @@
+Ta vodnik obravnava namestitev vtičnika FastComments WordPress na spletnem mestu, gostovanem na WP Engine, ter dele platforme WP Engine, ki vplivajo na vtičnik: predpomnilnik strani in Edge Full Page Cache, kako deluje WP-Cron, ter domene, ki jih uporabljajo produkcijska, testna (staging) in razvojna okolja.
+
+WP Engine poganja standardni WordPress, zato so komentarji na spletnem mestu WP Engine obdelani s sistemom komentarjev WordPress ali z nameščenim vtičnikom za komentarje. Vtičnik FastComments zamenja razdelek za komentarje teme z gradnikom FastComments. Nastavitev vtičnika, uvoz komentarjev, moderiranje, obvestila in SSO delujejo enako kot na katerem koli spletnem mestu WordPress in so dokumentirani v [vodniku za WordPress](/guide-installation-wordpress.html).
+
+Ta vadnica zahteva račun FastComments. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

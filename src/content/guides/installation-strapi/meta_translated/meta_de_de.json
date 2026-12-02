@@ -1,0 +1,37 @@
+{
+  "name": "Strapi-Installation",
+  "pageHeader": "Live-Kommentierung zu Strapi-Websites hinzufügen",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: documentId des Eintrags abrufen",
+      "file": "strapi-step-1.md",
+      "subCat": "Strapi-Installation"
+    },
+    {
+      "name": "Schritt 2: Widget in Next.js hinzufügen",
+      "file": "strapi-step-2.md",
+      "subCat": "Strapi-Installation"
+    },
+    {
+      "name": "Widget ohne Framework-Bibliothek hinzufügen",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Strapi-Installation"
+    },
+    {
+      "name": "Kommentare pro Eintrag aktivieren oder deaktivieren",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Strapi-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Strapi-Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "strapi-customize.md",
+      "subCat": "Strapi-Installation"
+    }
+  ]
+}

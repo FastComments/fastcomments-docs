@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta-installatie",
+  "pageHeader": "Live reacties toevoegen aan WordPress-sites op Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Snelle start",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta-installatie"
+    },
+    {
+      "name": "De plugin installeren",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta-installatie"
+    },
+    {
+      "name": "Paginacache",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta-installatie"
+    },
+    {
+      "name": "Cron en commentsynchronisatie",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta-installatie"
+    },
+    {
+      "name": "Staging-omgevingen en domeinen",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta-installatie"
+    }
+  ]
+}

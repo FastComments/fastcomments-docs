@@ -1,0 +1,5 @@
+Ta vodnik doda FastComments widget za komentarje v živo na spletno stran, katere vsebina je upravljana v Sanity. Sanity shranjuje vsebino in jo streže prek svojih API-jev, ne upodablja pa javnega spletnega mesta, zato je widget dodan frontend aplikaciji, ki upodablja Sanity dokumente. Vsaka nit komentarjev je identificirana z `_id` dokumenta, tako da nit ostane povezana z dokumentom, tudi ko se spremeni njegov slug ali URL.
+
+Sanity ne zagotavlja komentarjev za obiskovalce spletnega mesta. Sanity Studio vključuje funkcijo Comments, na voljo v paketu Growth, ki uporabnikom Studia omogoča komentiranje polj in besedila med urejanjem vsebine. Ti komentarji so namenjeni ekipam za vsebino in niso prikazani na javnem spletnem mestu.
+
+Ta vadnica zahteva FastComments račun. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

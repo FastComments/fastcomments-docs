@@ -1,0 +1,1 @@
+WP Engine에 FastComments WordPress 플러그인을 설치하고, 페이지 캐시를 지우고, 댓글 동기화를 위해 Alternate Cron을 활성화하고, 각 환경 도메인을 허용하세요.

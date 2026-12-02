@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux pages Google Sites avec un bloc de code d'intégration ou en intégrant une URL de conversation FastComments, avec un fil de discussion séparé pour chaque page.

@@ -1,0 +1,52 @@
+{
+  "name": "itslearning Installatie",
+  "pageHeader": "Reacties toevoegen aan itslearning Cursussen via LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Prijzen",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Hoe Registratie Werkt",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Registratie Aanvragen bij itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "itslearning LTI 1.3 Setup"
+    },
+    {
+      "name": "Voltooi de Verbinding",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "itslearning LTI 1.3 Setup"
+    },
+    {
+      "name": "App Toevoegen in Apps Beheren",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "itslearning LTI 1.3 Setup"
+    },
+    {
+      "name": "Toevoegen aan een Cursus",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "itslearning LTI 1.3 Setup"
+    },
+    {
+      "name": "Roltoewijzing",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Configuratie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "itslearning-customize.md",
+      "subCat": "Configuratie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Probleemoplossing"
+    }
+  ]
+}

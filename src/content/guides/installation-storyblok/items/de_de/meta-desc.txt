@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu einem Frontend hinzu, das Storyblok-Stories rendert, wobei jeder Thread an die Story-UUID gekoppelt ist, plus einen optionalen Block, den Editoren in einer Story platzieren können.

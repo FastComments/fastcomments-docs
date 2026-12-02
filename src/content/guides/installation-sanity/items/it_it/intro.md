@@ -1,0 +1,5 @@
+Questa guida aggiunge il widget di commenti live di FastComments a un sito il cui contenuto è gestito in Sanity. Sanity memorizza i contenuti e li serve tramite le sue API, ma non renderizza il sito pubblico, quindi il widget viene aggiunto all'applicazione frontend che renderizza i documenti di Sanity. Ogni thread di commenti è identificato dall'_id del documento, quindi il thread rimane collegato al documento anche quando il suo slug o URL cambia.
+
+Sanity non fornisce commenti per i visitatori del sito. Sanity Studio include una funzionalità di Commenti, disponibile con il piano Growth, che consente agli utenti di Studio di commentare campi e testo durante la modifica dei contenuti. Questi commenti sono destinati ai team di contenuti e non vengono visualizzati sul sito pubblico.
+
+Questo tutorial richiede un account FastComments. [Puoi creare un account qui.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

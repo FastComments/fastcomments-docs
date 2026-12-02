@@ -1,0 +1,37 @@
+{
+  "name": "התקנת Sanity",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי Sanity",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: שאילתת ה-_id של המסמך",
+      "file": "sanity-step-1.md",
+      "subCat": "התקנת Sanity"
+    },
+    {
+      "name": "שלב 2: הוספת הווידג'ט ב-Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "התקנת Sanity"
+    },
+    {
+      "name": "הוספת הווידג'ט ללא ספריית פריימוורק",
+      "file": "sanity-vanillajs.md",
+      "subCat": "התקנת Sanity"
+    },
+    {
+      "name": "הפעלה או השבתה של תגובות לכל מסמך",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "התקנת Sanity"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "sanity-domain-errors.md",
+      "subCat": "התקנת Sanity"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "sanity-customize.md",
+      "subCat": "התקנת Sanity"
+    }
+  ]
+}

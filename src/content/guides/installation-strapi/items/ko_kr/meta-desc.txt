@@ -1,0 +1,1 @@
+프론트엔드에서 FastComments 위젯을 렌더링하여 Strapi 사이트에 실시간 댓글을 추가하고, 각 스레드는 항목의 documentId로 키가 지정됩니다.

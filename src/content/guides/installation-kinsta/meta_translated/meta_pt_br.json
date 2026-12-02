@@ -1,0 +1,42 @@
+{
+  "name": "Instalação na Kinsta",
+  "pageHeader": "Adicione Comentários ao Vivo a Sites WordPress na Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Início Rápido",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Instalação na Kinsta"
+    },
+    {
+      "name": "Instalar o Plugin",
+      "file": "kinsta-install.md",
+      "subCat": "Instalação na Kinsta"
+    },
+    {
+      "name": "Cache de Página",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Instalação na Kinsta"
+    },
+    {
+      "name": "Cron e Sincronização de Comentários",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Instalação na Kinsta"
+    },
+    {
+      "name": "Ambientes de Staging e Domínios",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Instalação na Kinsta"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Instalação na Kinsta"
+    },
+    {
+      "name": "Personalização",
+      "file": "kinsta-customize.md",
+      "subCat": "Instalação na Kinsta"
+    }
+  ]
+}

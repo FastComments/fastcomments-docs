@@ -1,0 +1,3 @@
+אפשרויות העיצוב וההגדרה של הוויג'ט מתוארות ב[תיעוד ההתאמה האישית](/guide-customizations-and-configuration.html).
+
+רוב האפשרויות מוגדרות ב[דף התאמה אישית של הוויג'ט](https://fastcomments.com/auth/my-account/customize-widget) בחשבון ה-FastComments שלך ומיושמות ללא שינויים בקוד או פריסות. אפשרויות של תוסף ה-WordPress ומודול ה-Drupal, כגון SSO וסוג הוויג'ט, מכוסות ב[מדריך ה-WordPress](/guide-installation-wordpress.html) וב[מדריך ה-Drupal](/guide-installation-drupal.html). אפשרויות אלה נשמרות במסד הנתונים של כל סביבה, ולכן יש להגדיר אותן בכל סביבה, ולאחר מכן לנקות את המטמון של אותה סביבה כמתואר ב-`Page Cache`.

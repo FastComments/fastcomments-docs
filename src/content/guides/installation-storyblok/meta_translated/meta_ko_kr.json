@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok 설치",
+  "pageHeader": "Storyblok으로 구축한 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Story UUID 가져오기",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok 설치"
+    },
+    {
+      "name": "Next.js에 위젯 추가",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok 설치"
+    },
+    {
+      "name": "편집자를 위한 FastComments 블록 추가",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok 설치"
+    },
+    {
+      "name": "비주얼 에디터 미리보기",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok 설치"
+    },
+    {
+      "name": "프레임워크 라이브러리 없이 위젯 추가",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok 다음 단계"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok 다음 단계"
+    }
+  ]
+}

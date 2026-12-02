@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση σε Kinsta",
+  "pageHeader": "Προσθήκη Ζωντανού Σχολιασμού σε Ιστότοπους WordPress στο Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Γρήγορη Εκκίνηση",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    },
+    {
+      "name": "Εγκατάσταση του Πρόσθετου",
+      "file": "kinsta-install.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    },
+    {
+      "name": "Προσωρινή Μνήμη Σελίδων",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    },
+    {
+      "name": "Cron και Συγχρονισμός Σχολίων",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    },
+    {
+      "name": "Περιβάλλοντα Staging και Τομείς",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "kinsta-customize.md",
+      "subCat": "Εγκατάσταση σε Kinsta"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Инсталиране на Pantheon",
+  "pageHeader": "Добавяне на коментиране в реално време към сайтове на WordPress и Drupal в Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Инсталиране на Pantheon"
+    },
+    {
+      "name": "Инсталиране на плъгина",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress в Pantheon"
+    },
+    {
+      "name": "Cron и синхронизация на коментари",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress в Pantheon"
+    },
+    {
+      "name": "Инсталиране на модула",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal в Pantheon"
+    },
+    {
+      "name": "Кеш на страниците",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Хостинг в Pantheon"
+    },
+    {
+      "name": "Среды и домейни",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Хостинг в Pantheon"
+    },
+    {
+      "name": "Грешки в домейна",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Хостинг в Pantheon"
+    },
+    {
+      "name": "Персонализация",
+      "file": "pantheon-customize.md",
+      "subCat": "Хостинг в Pantheon"
+    }
+  ]
+}

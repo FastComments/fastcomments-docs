@@ -1,0 +1,5 @@
+Widget için stil ve yapılandırma seçenekleri [Özelleştirme Dokümantasyonu](/guide-customizations-and-configuration.html) bölümünde açıklanmıştır.
+
+Next.js kütüphanesinde yapılandırma seçenekleri `FastComments` bileşeninin props'ları olarak iletilir. VanillaJS betiğinde ise `window.FastCommentsUI`'a geçirilen nesneye eklenir. Birçok seçenek ayrıca FastComments hesabınızın widget özelleştirme sayfasında kod yazmadan değiştirilebilir.
+
+Sitenizde oturum açmış kullanıcıları yorum yazarı olarak göstermek için [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure) özelliğini kullanın. SSO doğrulama hash'i, FastComments API gizli anahtarınızla hesaplanan bir HMAC-SHA256 hash'idir; bu nedenle bir Next.js sunucu bileşeni gibi sunucu tarafı kodunda oluşturulmalı ve widget'a iletilmelidir. Bunu tarayıcı JavaScript'inde hesaplamayın veya API gizli anahtarını istemci tarafı koduna eklemeyin.

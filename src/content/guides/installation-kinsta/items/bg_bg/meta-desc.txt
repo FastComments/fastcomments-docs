@@ -1,0 +1,1 @@
+Инсталирайте FastComments на WordPress сайт, хостван в Kinsta, с бележки за кеширането на страници и edge кеширането в Kinsta, server cron за синхронизация на коментари и staging домейни.

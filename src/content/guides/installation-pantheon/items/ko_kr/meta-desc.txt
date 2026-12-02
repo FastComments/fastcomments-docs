@@ -1,0 +1,1 @@
+Pantheon에서 호스팅되는 WordPress 및 Drupal 사이트에 Dev부터 Live까지 FastComments를 설치하는 방법과 Integrated Composer, Global CDN, Pantheon Cron에 대한 참고 사항을 안내합니다.

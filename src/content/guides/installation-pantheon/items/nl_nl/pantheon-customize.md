@@ -1,0 +1,3 @@
+Styling- en configuratieopties voor de widget worden beschreven in de [Customization Documentation](/guide-customizations-and-configuration.html).
+
+De meeste opties worden ingesteld op de [widget customization page](https://fastcomments.com/auth/my-account/customize-widget) van je FastComments-account en worden toegepast zonder codewijzigingen of deploys. Opties van de WordPress-plugin en de Drupal-module, zoals SSO en het widgettype, worden behandeld in de [WordPress guide](/guide-installation-wordpress.html) en de [Drupal guide](/guide-installation-drupal.html). Deze opties worden opgeslagen in de database van elke omgeving, dus stel ze in op elke omgeving en wis daarna de cache van die omgeving zoals beschreven in `Page Cache`.

@@ -1,0 +1,3 @@
+Параметры стилизации и настройки виджета описаны в [документации по кастомизации](/guide-customizations-and-configuration.html).
+
+Большинство параметров настраиваются на [странице кастомизации виджета](https://fastcomments.com/auth/my-account/customize-widget) вашего аккаунта FastComments и применяются без изменений кода или деплоя. Параметры плагина WordPress и модуля Drupal, такие как SSO и тип виджета, описаны в [руководстве по WordPress](/guide-installation-wordpress.html) и [руководстве по Drupal](/guide-installation-drupal.html). Эти параметры хранятся в базе данных каждого окружения, поэтому настройте их в каждом окружении, а затем очистите кэш этого окружения, как описано в разделе `Page Cache`.

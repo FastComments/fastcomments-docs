@@ -1,0 +1,37 @@
+{
+  "name": "Установка Sanity",
+  "pageHeader": "Добавьте живые комментарии на сайты Sanity",
+  "icon": "3rd-party-products/sanity.svg",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Запросите _id документа",
+      "file": "sanity-step-1.md",
+      "subCat": "Установка Sanity"
+    },
+    {
+      "name": "Шаг 2: Добавьте виджет в Next.js",
+      "file": "sanity-step-2.md",
+      "subCat": "Установка Sanity"
+    },
+    {
+      "name": "Добавьте виджет без библиотеки фреймворка",
+      "file": "sanity-vanillajs.md",
+      "subCat": "Установка Sanity"
+    },
+    {
+      "name": "Включение или отключение комментариев для каждого документа",
+      "file": "sanity-comments-enabled.md",
+      "subCat": "Установка Sanity"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "sanity-domain-errors.md",
+      "subCat": "Установка Sanity"
+    },
+    {
+      "name": "Настройка",
+      "file": "sanity-customize.md",
+      "subCat": "Установка Sanity"
+    }
+  ]
+}

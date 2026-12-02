@@ -1,0 +1,1 @@
+Storyblok hikayelerini görüntüleyen bir frontend'e canlı yorumlar ekleyin; her yorum dizisi hikayenin UUID'sine göre anahtarlanır ve isteğe bağlı olarak bir hikayeye blok editörleri yerleştirilebilir.

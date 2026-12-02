@@ -1,0 +1,3 @@
+Οι επιλογές στυλ και διαμόρφωσης για το widget περιγράφονται στην [Τεκμηρίωση Προσαρμογής](/guide-customizations-and-configuration.html).
+
+Οι περισσότερες επιλογές ορίζονται στη [σελίδα προσαρμογής widget](https://fastcomments.com/auth/my-account/customize-widget) του λογαριασμού σας FastComments και εφαρμόζονται χωρίς αλλαγές στον ιστότοπο WordPress. Οι επιλογές του πρόσθετου, όπως το SSO και ο τύπος του widget, ορίζονται στο πρόσθετο FastComments στον πίνακα ελέγχου του WordPress και καλύπτονται στον [οδηγό WordPress](/guide-installation-wordpress.html). Μετά την αλλαγή επιλογών του πρόσθετου, καθαρίστε την κρυφή μνήμη Kinsta όπως περιγράφεται στο `Page Cache`.

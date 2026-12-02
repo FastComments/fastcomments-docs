@@ -1,0 +1,52 @@
+{
+  "name": "Εγκατάσταση itslearning",
+  "pageHeader": "Προσθήκη σχολίων σε μαθήματα itslearning μέσω LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "Τιμολόγηση",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Πώς λειτουργεί η εγγραφή",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Αίτηση εγγραφής από το itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "Ρύθμιση LTI 1.3 του itslearning"
+    },
+    {
+      "name": "Ολοκλήρωση της σύνδεσης",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "Ρύθμιση LTI 1.3 του itslearning"
+    },
+    {
+      "name": "Προσθήκη της εφαρμογής στη Διαχείριση εφαρμογών",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "Ρύθμιση LTI 1.3 του itslearning"
+    },
+    {
+      "name": "Προσθήκη σε μάθημα",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "Ρύθμιση LTI 1.3 του itslearning"
+    },
+    {
+      "name": "Αντιστοίχιση ρόλων",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "Διαμόρφωση"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "itslearning-customize.md",
+      "subCat": "Διαμόρφωση"
+    },
+    {
+      "name": "Σφάλματα τομέα",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "Αντιμετώπιση προβλημάτων"
+    }
+  ]
+}

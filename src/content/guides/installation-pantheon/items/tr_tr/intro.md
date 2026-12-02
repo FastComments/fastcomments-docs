@@ -1,0 +1,5 @@
+Bu kılavuz, Pantheon üzerinde barındırılan bir WordPress veya Drupal sitesine FastComments kurulumunu ve entegrasyonu etkileyen Pantheon özelliklerini kapsar: Dev, Test ve Live iş akışı, Integrated Composer, Global CDN ve Pantheon Cron.
+
+Pantheon, WordPress ve Drupal sitelerini barındırır. Her ikisi de varsayılan olarak çekirdek yorum sistemlerini kullanır; bu sistemler yorumları her ortamın veritabanında saklar. FastComments WordPress eklentisi ve Drupal modülü, çekirdek yorum sistemini FastComments widget'ı ile değiştirir. Kurulum, moderasyon ve SSO seçenekleri [WordPress kılavuzunda](/guide-installation-wordpress.html) ve [Drupal kılavuzunda](/guide-installation-drupal.html) açıklanmıştır. Bu kılavuz bunları tekrarlamaz.
+
+Bu eğitim bir FastComments hesabı gerektirir. [Buradan bir hesap oluşturabilirsiniz.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

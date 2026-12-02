@@ -1,0 +1,37 @@
+{
+  "name": "התקנת Contentful",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרים שנבנו עם Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "קבלת מזהה ה-Entry",
+      "file": "contentful-entry-id.md",
+      "subCat": "התקנת Contentful"
+    },
+    {
+      "name": "הוספת הווידג'ט ב-Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "התקנת Contentful"
+    },
+    {
+      "name": "הוספת הווידג'ט ללא ספריית פריימוורק",
+      "file": "contentful-vanillajs.md",
+      "subCat": "התקנת Contentful"
+    },
+    {
+      "name": "הפעלה או כיבוי של תגובות לכל Entry",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "התקנת Contentful"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "contentful-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Contentful"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "contentful-customize.md",
+      "subCat": "השלבים הבאים ב-Contentful"
+    }
+  ]
+}

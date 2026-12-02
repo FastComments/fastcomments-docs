@@ -1,0 +1,3 @@
+विजेट के लिए स्टाइलिंग और कॉन्फ़िगरेशन विकल्प [कस्टमाइज़ेशन दस्तावेज़ीकरण](/guide-customizations-and-configuration.html) में वर्णित हैं।
+
+अधिकांश विकल्प आपके FastComments खाते के [विजेट कस्टमाइज़ेशन पेज](https://fastcomments.com/auth/my-account/customize-widget) पर सेट किए जाते हैं और कोड परिवर्तन या डिप्लॉय के बिना लागू होते हैं। WordPress प्लगइन और Drupal मॉड्यूल के विकल्प, जैसे SSO और विजेट प्रकार, [WordPress गाइड](/guide-installation-wordpress.html) और [Drupal गाइड](/guide-installation-drupal.html) में शामिल हैं। ये विकल्प प्रत्येक एनवायरनमेंट के डेटाबेस में संग्रहीत होते हैं, इसलिए उन्हें प्रत्येक एनवायरनमेंट पर सेट करें, फिर `Page Cache` में वर्णित अनुसार उस एनवायरनमेंट का कैश साफ़ करें।

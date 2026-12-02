@@ -1,0 +1,3 @@
+Opcije stilizacije i konfiguracije za vidžet opisane su u [dokumentaciji za prilagođavanje](/guide-customizations-and-configuration.html).
+
+Većina opcija se podešava na [stranici za prilagođavanje vidžeta](https://fastcomments.com/auth/my-account/customize-widget) vašeg FastComments naloga i primenjuju se bez izmena na WordPress sajt. Opcije dodatka, kao što su SSO i tip vidžeta, podešavaju se u FastComments dodatku u WordPress kontrolnoj tabli i pokrivene su u [WordPress vodiču](/guide-installation-wordpress.html). Nakon promene opcija dodatka, očistite Kinsta keš kako je opisano u `Page Cache`.

@@ -1,0 +1,1 @@
+在 Kinsta WordPress 網站上安裝 FastComments，包含關於 Kinsta 頁面與邊緣快取、用於留言同步的伺服器 cron，以及測試網域的說明。

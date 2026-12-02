@@ -1,0 +1,52 @@
+{
+  "name": "התקנת itslearning",
+  "pageHeader": "הוספת תגובות לקורסים ב-itslearning באמצעות LTI 1.3",
+  "icon": "3rd-party-products/itslearning.svg",
+  "itemsOrdered": [
+    {
+      "name": "תמחור",
+      "file": "itslearning-plans.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "איך פועלת ההרשמה",
+      "file": "itslearning-how-registration-works.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "בקשת הרשמה מ-itslearning",
+      "file": "itslearning-request-registration.md",
+      "subCat": "הגדרת LTI 1.3 ב-itslearning"
+    },
+    {
+      "name": "השלמת החיבור",
+      "file": "itslearning-complete-connection.md",
+      "subCat": "הגדרת LTI 1.3 ב-itslearning"
+    },
+    {
+      "name": "הוספת האפליקציה בניהול אפליקציות",
+      "file": "itslearning-manage-apps.md",
+      "subCat": "הגדרת LTI 1.3 ב-itslearning"
+    },
+    {
+      "name": "הוספה לקורס",
+      "file": "itslearning-add-to-course.md",
+      "subCat": "הגדרת LTI 1.3 ב-itslearning"
+    },
+    {
+      "name": "מיפוי תפקידים",
+      "file": "itslearning-role-mapping.md",
+      "subCat": "הגדרות"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "itslearning-customize.md",
+      "subCat": "הגדרות"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "itslearning-domain-errors.md",
+      "subCat": "פתרון בעיות"
+    }
+  ]
+}

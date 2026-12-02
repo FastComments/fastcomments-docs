@@ -1,0 +1,1 @@
+Kinsta WordPress sitesine FastComments kurulumu; Kinsta sayfa ve edge önbelleği, yorum senkronizasyonu için sunucu cron'u ve staging alan adları hakkında notlarla birlikte.

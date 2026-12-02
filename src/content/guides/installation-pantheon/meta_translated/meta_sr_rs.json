@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon инсталација",
+  "pageHeader": "Додајте коментаре уживо на WordPress и Drupal сајтове на Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Брзи почетак",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon инсталација"
+    },
+    {
+      "name": "Инсталирајте додатак",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress на Pantheon"
+    },
+    {
+      "name": "Cron и синхронизација коментара",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress на Pantheon"
+    },
+    {
+      "name": "Инсталирајте модул",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal на Pantheon"
+    },
+    {
+      "name": "Кеш странице",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon хостинг"
+    },
+    {
+      "name": "Окружења и домени",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon хостинг"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon хостинг"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon хостинг"
+    }
+  ]
+}

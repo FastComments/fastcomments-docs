@@ -1,0 +1,42 @@
+{
+  "name": "Storyblok Installation",
+  "pageHeader": "Tilføj Live Kommentering til Websteder Bygget med Storyblok",
+  "icon": "3rd-party-products/storyblok.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hent Story UUID",
+      "file": "storyblok-story-uuid.md",
+      "subCat": "Storyblok Installation"
+    },
+    {
+      "name": "Tilføj Widgetten i Next.js",
+      "file": "storyblok-nextjs.md",
+      "subCat": "Storyblok Installation"
+    },
+    {
+      "name": "Tilføj en FastComments Blok for Redaktører",
+      "file": "storyblok-fastcomments-block.md",
+      "subCat": "Storyblok Installation"
+    },
+    {
+      "name": "Forhåndsvisning i Visual Editor",
+      "file": "storyblok-visual-editor.md",
+      "subCat": "Storyblok Installation"
+    },
+    {
+      "name": "Tilføj Widgetten Uden et Framework Library",
+      "file": "storyblok-vanillajs.md",
+      "subCat": "Storyblok Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "storyblok-domain-errors.md",
+      "subCat": "Storyblok Næste Skridt"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "storyblok-customize.md",
+      "subCat": "Storyblok Næste Skridt"
+    }
+  ]
+}

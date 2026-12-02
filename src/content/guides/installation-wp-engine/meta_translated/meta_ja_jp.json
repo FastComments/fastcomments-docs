@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine インストール",
+  "pageHeader": "WP Engine 上の WordPress サイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "クイックスタート",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "要約"
+    },
+    {
+      "name": "プラグインのインストール",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine インストール"
+    },
+    {
+      "name": "ページキャッシュ",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine インストール"
+    },
+    {
+      "name": "WP-Cron とコメント同期",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine インストール"
+    },
+    {
+      "name": "環境とドメイン",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine インストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine インストール"
+    }
+  ]
+}

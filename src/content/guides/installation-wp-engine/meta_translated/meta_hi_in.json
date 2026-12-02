@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine इंस्टॉलेशन",
+  "pageHeader": "WP Engine पर WordPress साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "प्लगइन इंस्टॉल करें",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine इंस्टॉलेशन"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine इंस्टॉलेशन"
+    },
+    {
+      "name": "WP-Cron और कमेंट सिंक",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine इंस्टॉलेशन"
+    },
+    {
+      "name": "एनवायरनमेंट और डोमेन",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine इंस्टॉलेशन"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine इंस्टॉलेशन"
+    }
+  ]
+}

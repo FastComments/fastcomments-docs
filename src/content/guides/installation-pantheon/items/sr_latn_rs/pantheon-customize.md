@@ -1,0 +1,3 @@
+Opcije stilizacije i konfiguracije vidžeta opisane su u [dokumentaciji za prilagođavanje](/guide-customizations-and-configuration.html).
+
+Većina opcija se podešava na [stranici za prilagođavanje vidžeta](https://fastcomments.com/auth/my-account/customize-widget) vašeg FastComments naloga i primenjuju se bez izmena koda ili deploy-a. Opcije WordPress dodatka i Drupal modula, poput SSO-a i tipa vidžeta, pokrivene su u [WordPress vodiču](/guide-installation-wordpress.html) i [Drupal vodiču](/guide-installation-drupal.html). Ove opcije se čuvaju u bazi podataka svakog okruženja, pa ih podesite na svakom okruženju, a zatim očistite keš tog okruženja kako je opisano u `Page Cache`.

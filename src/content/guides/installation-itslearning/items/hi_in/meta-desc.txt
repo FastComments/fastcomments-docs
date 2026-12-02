@@ -1,0 +1,1 @@
+LTI 1.3 के माध्यम से itslearning कोर्सेज़ में टिप्पणी (commenting) जोड़ें। FastComments को itslearning के साथ रजिस्टर करें, इसे Manage apps में जोड़ें, और इसे course plans में रखें।

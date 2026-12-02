@@ -1,0 +1,7 @@
+Styling- en configuratieopties voor de widget worden beschreven in de [Customization Documentation](/guide-customizations-and-configuration.html).
+
+Met de Next.js-library worden configuratieopties doorgegeven als props van het `FastComments`-component. Met het VanillaJS-script worden ze toegevoegd aan het object dat wordt doorgegeven aan `window.FastCommentsUI`. Veel opties kunnen ook zonder code worden gewijzigd op de widget-aanpassingspagina van je FastComments-account.
+
+Opties kunnen ook afkomstig zijn van het FastComments-blok. Een Boolean-veld dat bijvoorbeeld wordt toegevoegd aan het `fastcomments`-blok in de Block Library is beschikbaar op de `block`-prop van `FastCommentsBlock` en kan worden doorgegeven aan de widget, zoals `readonly={block.readonly}` voor een veld met de technische naam `readonly`. Zie [Prevent New Replies & Disable Votes](/guide-customizations-and-configuration.html#readonly).
+
+Om ingelogde gebruikers van je site weer te geven als auteurs van reacties, gebruik je [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). De SSO-verificatiehash is een HMAC-SHA256-hash die wordt berekend met je FastComments API secret, dus deze moet worden gegenereerd in server-side code, zoals een Next.js server component, en worden doorgegeven aan de widget. Bereken deze niet in browser-JavaScript en neem het API secret niet op in client-side code.

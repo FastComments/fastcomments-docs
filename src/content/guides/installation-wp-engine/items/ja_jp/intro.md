@@ -1,0 +1,5 @@
+このガイドでは、WP EngineでホストされているサイトにFastComments WordPressプラグインをインストールする方法と、プラグインに影響を与えるWP Engineプラットフォームの要素について説明します。具体的には、ページキャッシュとEdge Full Page Cache、WP-Cronの実行方法、そして本番環境・ステージング環境・開発環境で使用されるドメインについて扱います。
+
+WP Engineは標準的なWordPressを実行しているため、WP Engineサイト上のコメントはWordPressのコメントシステムまたはインストールされたコメントプラグインによって処理されます。FastCommentsプラグインは、テーマのコメントセクションをFastCommentsウィジェットに置き換えます。プラグインのセットアップ、コメントのインポート、モデレーション、通知、SSOは、他のWordPressサイトと同じように機能し、[WordPressガイド](/guide-installation-wordpress.html)に記載されています。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

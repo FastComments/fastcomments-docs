@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do stron Google Sites za pomocą bloku kodu do osadzania lub przez osadzenie adresu URL konwersacji FastComments, z osobnym wątkiem dla każdej strony.

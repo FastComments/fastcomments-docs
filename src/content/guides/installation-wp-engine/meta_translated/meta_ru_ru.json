@@ -1,0 +1,42 @@
+{
+  "name": "Установка на WP Engine",
+  "pageHeader": "Добавление живых комментариев на сайты WordPress на WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Быстрый старт",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "Кратко"
+    },
+    {
+      "name": "Установка плагина",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Установка на WP Engine"
+    },
+    {
+      "name": "Кэширование страниц",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Установка на WP Engine"
+    },
+    {
+      "name": "WP-Cron и синхронизация комментариев",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Установка на WP Engine"
+    },
+    {
+      "name": "Окружения и домены",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Установка на WP Engine"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Установка на WP Engine"
+    },
+    {
+      "name": "Настройка",
+      "file": "wp-engine-customize.md",
+      "subCat": "Установка на WP Engine"
+    }
+  ]
+}

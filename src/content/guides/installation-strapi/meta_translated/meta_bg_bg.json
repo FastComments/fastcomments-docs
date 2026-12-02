@@ -1,0 +1,37 @@
+{
+  "name": "Инсталация на Strapi",
+  "pageHeader": "Добавете коментари на живо към сайтове на Strapi",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Извлечете documentId на записа",
+      "file": "strapi-step-1.md",
+      "subCat": "Инсталация на Strapi"
+    },
+    {
+      "name": "Стъпка 2: Добавете уиджета в Next.js",
+      "file": "strapi-step-2.md",
+      "subCat": "Инсталация на Strapi"
+    },
+    {
+      "name": "Добавете уиджета без библиотека на рамка",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Инсталация на Strapi"
+    },
+    {
+      "name": "Активиране или деактивиране на коментари за запис",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Инсталация на Strapi"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Инсталация на Strapi"
+    },
+    {
+      "name": "Персонализация",
+      "file": "strapi-customize.md",
+      "subCat": "Инсталация на Strapi"
+    }
+  ]
+}

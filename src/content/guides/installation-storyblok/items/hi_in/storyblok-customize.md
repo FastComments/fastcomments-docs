@@ -1,0 +1,7 @@
+विजेट के लिए स्टाइलिंग और कॉन्फ़िगरेशन विकल्प [Customization Documentation](/guide-customizations-and-configuration.html) में वर्णित हैं।
+
+Next.js लाइब्रेरी के साथ, कॉन्फ़िगरेशन विकल्प `FastComments` कंपोनेंट के props के रूप में पास किए जाते हैं। VanillaJS स्क्रिप्ट के साथ, इन्हें `window.FastCommentsUI` को पास की गई ऑब्जेक्ट में जोड़ा जाता है। कई विकल्प बिना कोड के, आपके FastComments अकाउंट के विजेट कस्टमाइज़ेशन पेज से भी बदले जा सकते हैं।
+
+विकल्प FastComments ब्लॉक से भी आ सकते हैं। उदाहरण के लिए, Block Library में `fastcomments` ब्लॉक में जोड़ा गया एक Boolean फ़ील्ड `FastCommentsBlock` के `block` prop पर उपलब्ध होता है और विजेट को पास किया जा सकता है, जैसे कि तकनीकी नाम `readonly` वाले फ़ील्ड के लिए `readonly={block.readonly}`। [Prevent New Replies & Disable Votes](/guide-customizations-and-configuration.html#readonly) देखें।
+
+अपनी साइट के साइन-इन किए हुए उपयोगकर्ताओं को कमेंट लेखक के रूप में दिखाने के लिए, [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure) का उपयोग करें। SSO वेरिफिकेशन हैश आपके FastComments API सीक्रेट से गणना किया गया एक HMAC-SHA256 हैश है, इसलिए इसे सर्वर-साइड कोड में जनरेट किया जाना चाहिए, जैसे कि Next.js सर्वर कंपोनेंट, और विजेट को पास किया जाना चाहिए। इसे ब्राउज़र JavaScript में गणना न करें या API सीक्रेट को क्लाइंट-साइड कोड में शामिल न करें।

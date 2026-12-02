@@ -1,0 +1,7 @@
+Опције за стилизовање и конфигурацију виџета описане су у [документацији за прилагођавање](/guide-customizations-and-configuration.html).
+
+Са Next.js библиотеком, опције конфигурације се прослеђују као props компоненте `FastComments`. Са VanillaJS скриптом, додају се објекту који се прослеђује `window.FastCommentsUI`. Многе опције се такође могу променити без кода на страници за прилагођавање виџета у вашем FastComments налогу.
+
+Опције такође могу долазити из FastComments блока. На пример, Boolean поље додато у `fastcomments` блок у Block Library доступно је на `block` prop-у компоненте `FastCommentsBlock` и може се проследити виџету, као што је `readonly={block.readonly}` за поље са техничким називом `readonly`. Погледајте [Спречавање нових одговора и онемогућавање гласања](/guide-customizations-and-configuration.html#readonly).
+
+Да бисте приказали пријављене кориснике вашег сајта као ауторе коментара, користите [FastComments Secure SSO](/guide-customizations-and-configuration.html#sso-secure). SSO хеш за верификацију је HMAC-SHA256 хеш израчунат са вашим FastComments API секретом, тако да мора бити генерисан у серверском коду, као што је Next.js server компонента, и прослеђен виџету. Не израчунавајте га у JavaScript-у у прегледачу нити укључујте API секрет у код на клијентској страни.

@@ -1,0 +1,5 @@
+Denne guide tilføjer FastComments live kommentar-widget til et websted, hvis indhold administreres i Sanity. Sanity gemmer indhold og serverer det via sine API'er, men renderer ikke det offentlige websted, så widgetten tilføjes til frontend-applikationen, der renderer Sanity-dokumenter. Hver kommentartråd identificeres ved dokumentets `_id`, så tråden forbliver knyttet til dokumentet, når dets slug eller URL ændres.
+
+Sanity tilbyder ikke kommentarer til webstedsbesøgende. Sanity Studio inkluderer en Comments-funktion, som er tilgængelig på Growth-planen, der lader Studio-brugere kommentere på felter og tekst under redigering af indhold. Disse kommentarer er til indholds teams og vises ikke på det offentlige websted.
+
+Denne tutorial kræver en FastComments-konto. [Du kan oprette en konto her.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,1 @@
+Tilføj live-kommentarer til en frontend, der renderer Contentful-entries, med hver tråd knyttet til entry'ens sys.id, så den overlever slug- og URL-ændringer.

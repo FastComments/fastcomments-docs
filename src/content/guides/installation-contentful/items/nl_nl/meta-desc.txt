@@ -1,0 +1,1 @@
+Voeg live reacties toe aan een frontend die Contentful-entries rendert, waarbij elke thread gekoppeld is aan de sys.id van de entry zodat deze slug- en URL-wijzigingen overleeft.

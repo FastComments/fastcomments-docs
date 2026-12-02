@@ -1,0 +1,5 @@
+Diese Anleitung behandelt die Installation von FastComments auf einer WordPress-Website, die bei Kinsta gehostet wird, sowie die Kinsta-Funktionen, die sich auf das Plugin auswirken: Seiten-Caching, Server-Cron und Staging-Umgebungen.
+
+Kinsta ist ein Managed-WordPress-Host. Eine WordPress-Website auf Kinsta verwendet das Standard-Kommentarsystem von WordPress, das Kommentare in der Datenbank der Website speichert. Das FastComments-WordPress-Plugin ersetzt dieses durch das FastComments-Widget und synchronisiert die Kommentare nach einem Zeitplan zurück in die Datenbank. Die Einrichtung des Plugins, Moderation, SSO und Synchronisierung werden im [WordPress-Leitfaden](/guide-installation-wordpress.html) beschrieben. Diese Anleitung wiederholt sie nicht.
+
+Für dieses Tutorial wird ein FastComments-Konto benötigt. [Hier können Sie ein Konto erstellen.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

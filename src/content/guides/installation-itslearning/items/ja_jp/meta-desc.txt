@@ -1,0 +1,1 @@
+LTI 1.3経由でitslearningのコースにコメント機能を追加します。FastCommentsをitslearningに登録し、「Manage apps」で追加して、コースプランに配置します。

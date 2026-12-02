@@ -1,0 +1,5 @@
+Diese Anleitung fügt das FastComments Live-Kommentierungs-Widget zu einer Website oder App hinzu, deren Inhalte in Storyblok gespeichert sind.
+
+Storyblok ist ein Headless-CMS und rendert die öffentliche Website nicht. Das Widget wird zum Frontend hinzugefügt, das Stories über die Content Delivery API abruft und rendert, und jeder Kommentar-Thread ist an die UUID der Story gebunden und nicht an ihren Slug oder ihre URL. Storybloks eigene Kommentare, die über die Kommentar-Schaltfläche an jedem Feld im Visual Editor geöffnet werden, sind Diskussionen zwischen Mitgliedern des Spaces über den Inhalt einer Story. Sie werden den Besuchern der Website nicht angezeigt.
+
+Dieses Tutorial erfordert ein FastComments-Konto. [Hier können Sie ein Konto erstellen.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,1 @@
+Dodajte komentarje v živo na Strapi spletno stran z upodabljanjem FastComments gradnika v vašem frontendu, pri čemer je vsaka nit vezana na documentId vnosa.

@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à un site Strapi en affichant le widget FastComments dans votre frontend, chaque fil étant associé au documentId de l'entrée.

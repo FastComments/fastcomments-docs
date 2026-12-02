@@ -1,0 +1,42 @@
+{
+  "name": "Инсталация в WP Engine",
+  "pageHeader": "Добавяне на коментиране на живо към WordPress сайтове в WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "Накратко"
+    },
+    {
+      "name": "Инсталиране на плъгина",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Инсталация в WP Engine"
+    },
+    {
+      "name": "Кеширане на страници",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Инсталация в WP Engine"
+    },
+    {
+      "name": "WP-Cron и синхронизация на коментари",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Инсталация в WP Engine"
+    },
+    {
+      "name": "Среда и домейни",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Инсталация в WP Engine"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Инсталация в WP Engine"
+    },
+    {
+      "name": "Персонализация",
+      "file": "wp-engine-customize.md",
+      "subCat": "Инсталация в WP Engine"
+    }
+  ]
+}

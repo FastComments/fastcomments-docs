@@ -1,0 +1,5 @@
+Ce guide couvre l'installation de FastComments sur un site WordPress ou Drupal hébergé sur Pantheon, ainsi que les fonctionnalités de Pantheon qui affectent l'intégration : le flux de travail Dev, Test et Live, Integrated Composer, le Global CDN et Pantheon Cron.
+
+Pantheon héberge des sites WordPress et Drupal. Les deux utilisent leur système de commentaires natif par défaut, qui stocke les commentaires dans la base de données de chaque environnement. Le plugin WordPress FastComments et le module Drupal remplacent le système de commentaires natif par le widget FastComments. Leur configuration, la modération et les options SSO sont décrites dans le [guide WordPress](/guide-installation-wordpress.html) et le [guide Drupal](/guide-installation-drupal.html). Ce guide ne les répète pas.
+
+Ce tutoriel nécessite un compte FastComments. [Vous pouvez créer un compte ici.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

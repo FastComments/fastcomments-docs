@@ -1,0 +1,37 @@
+{
+  "name": "Instalacja Contentful",
+  "pageHeader": "Dodaj komentarze na żywo do witryn zbudowanych z Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Pobierz identyfikator wpisu (Entry ID)",
+      "file": "contentful-entry-id.md",
+      "subCat": "Instalacja Contentful"
+    },
+    {
+      "name": "Dodaj widżet w Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Instalacja Contentful"
+    },
+    {
+      "name": "Dodaj widżet bez biblioteki frameworka",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Instalacja Contentful"
+    },
+    {
+      "name": "Włączanie i wyłączanie komentarzy dla poszczególnych wpisów",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Instalacja Contentful"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Kolejne kroki z Contentful"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "contentful-customize.md",
+      "subCat": "Kolejne kroki z Contentful"
+    }
+  ]
+}

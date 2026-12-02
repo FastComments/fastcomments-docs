@@ -1,0 +1,5 @@
+यह गाइड WP Engine पर होस्ट किए गए साइट पर FastComments WordPress प्लगइन इंस्टॉल करने, और WP Engine प्लेटफ़ॉर्म के उन हिस्सों को कवर करती है जो प्लगइन को प्रभावित करते हैं: पेज कैश और Edge Full Page Cache, WP-Cron कैसे चलता है, और प्रोडक्शन, स्टेजिंग और डेवलपमेंट वातावरणों द्वारा उपयोग किए जाने वाले डोमेन।
+
+WP Engine स्टैंडर्ड WordPress चलाता है, इसलिए WP Engine साइट पर टिप्पणियाँ WordPress कमेंट सिस्टम या इंस्टॉल किए गए कमेंट प्लगइन द्वारा संभाली जाती हैं। FastComments प्लगइन थीम के कमेंट सेक्शन को FastComments विजेट से बदल देता है। प्लगइन सेटअप, कमेंट इंपोर्ट, मॉडरेशन, नोटिफिकेशन और SSO किसी भी WordPress साइट की तरह उसी प्रकार काम करते हैं और [WordPress गाइड](/guide-installation-wordpress.html) में प्रलेखित हैं।
+
+इस ट्यूटोरियल के लिए FastComments खाते की आवश्यकता है। [आप यहाँ खाता बना सकते हैं।](https://fastcomments.com/auth/tenant-signup?packageId=flex)

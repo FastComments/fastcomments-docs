@@ -1,0 +1,1 @@
+Tilføj live-kommentarer til en frontend, der renderer Storyblok stories, med hver tråd knyttet til story-ens UUID, plus en valgfri blok, som redaktører kan placere i en story.

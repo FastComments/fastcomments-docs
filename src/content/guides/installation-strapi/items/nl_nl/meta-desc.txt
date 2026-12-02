@@ -1,0 +1,1 @@
+Voeg live reacties toe aan een Strapi-site door de FastComments-widget in je frontend te renderen, waarbij elke thread gekoppeld is aan de documentId van het item.

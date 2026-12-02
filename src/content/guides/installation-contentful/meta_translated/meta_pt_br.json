@@ -1,0 +1,37 @@
+{
+  "name": "Instalação do Contentful",
+  "pageHeader": "Adicione Comentários ao Vivo a Sites Criados com Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Obter o ID da Entrada",
+      "file": "contentful-entry-id.md",
+      "subCat": "Instalação do Contentful"
+    },
+    {
+      "name": "Adicionar o Widget no Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Instalação do Contentful"
+    },
+    {
+      "name": "Adicionar o Widget Sem uma Biblioteca de Framework",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Instalação do Contentful"
+    },
+    {
+      "name": "Ativar ou Desativar Comentários por Entrada",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Instalação do Contentful"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Próximos Passos do Contentful"
+    },
+    {
+      "name": "Personalização",
+      "file": "contentful-customize.md",
+      "subCat": "Próximos Passos do Contentful"
+    }
+  ]
+}

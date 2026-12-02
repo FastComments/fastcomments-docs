@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a un sitio de Sanity renderizando el widget de FastComments en tu frontend, con cada hilo vinculado al _id del documento.

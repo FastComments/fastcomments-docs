@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon 安装指南",
+  "pageHeader": "为 Pantheon 上的 WordPress 和 Drupal 网站添加实时评论功能",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "快速入门",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon 安装指南"
+    },
+    {
+      "name": "安装插件",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "Pantheon 上的 WordPress"
+    },
+    {
+      "name": "Cron 与评论同步",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "Pantheon 上的 WordPress"
+    },
+    {
+      "name": "安装模块",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Pantheon 上的 Drupal"
+    },
+    {
+      "name": "页面缓存",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon 托管"
+    },
+    {
+      "name": "环境与域名",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon 托管"
+    },
+    {
+      "name": "域名错误",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon 托管"
+    },
+    {
+      "name": "自定义设置",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon 托管"
+    }
+  ]
+}

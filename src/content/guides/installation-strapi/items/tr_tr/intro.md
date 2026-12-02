@@ -1,0 +1,5 @@
+Bu kılavuz, içeriği Strapi ile yönetilen bir siteye FastComments canlı yorum widget'ını ekler. Strapi, headless bir CMS'dir ve sayfaları render etmez; bu nedenle widget, Strapi girdilerini render eden frontend uygulamasına eklenir. Her yorum dizisi, girdinin `documentId` değeriyle tanımlanır, böylece slug veya URL değiştiğinde dizi girdiye bağlı kalır.
+
+Strapi, site ziyaretçileri için bir yorum sistemi içermez. Strapi Marketplace, bu amaçla üçüncü taraf eklentiler listeler; örneğin Comments (`strapi-plugin-comments`, Sensinum tarafından geliştirilen), yorumları Strapi veritabanında içerik türleri olarak saklar. FastComments ise yorumları FastComments sunucularında saklar ve bir Strapi eklentisi gerektirmez.
+
+Bu eğitim bir FastComments hesabı gerektirir. [Buradan bir hesap oluşturabilirsiniz.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

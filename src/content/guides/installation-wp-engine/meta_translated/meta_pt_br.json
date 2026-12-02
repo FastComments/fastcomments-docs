@@ -1,0 +1,42 @@
+{
+  "name": "Instalação no WP Engine",
+  "pageHeader": "Adicione Comentários ao Vivo a Sites WordPress no WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Início Rápido",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "Resumo"
+    },
+    {
+      "name": "Instalar o Plugin",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Instalação no WP Engine"
+    },
+    {
+      "name": "Cache de Página",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Instalação no WP Engine"
+    },
+    {
+      "name": "WP-Cron e Sincronização de Comentários",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Instalação no WP Engine"
+    },
+    {
+      "name": "Ambientes e Domínios",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Instalação no WP Engine"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Instalação no WP Engine"
+    },
+    {
+      "name": "Personalização",
+      "file": "wp-engine-customize.md",
+      "subCat": "Instalação no WP Engine"
+    }
+  ]
+}

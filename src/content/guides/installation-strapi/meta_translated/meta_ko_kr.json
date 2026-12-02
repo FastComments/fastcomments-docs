@@ -1,0 +1,37 @@
+{
+  "name": "Strapi 설치",
+  "pageHeader": "Strapi 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/strapi.svg",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 항목의 documentId 가져오기",
+      "file": "strapi-step-1.md",
+      "subCat": "Strapi 설치"
+    },
+    {
+      "name": "2단계: Next.js에 위젯 추가",
+      "file": "strapi-step-2.md",
+      "subCat": "Strapi 설치"
+    },
+    {
+      "name": "프레임워크 라이브러리 없이 위젯 추가",
+      "file": "strapi-vanillajs.md",
+      "subCat": "Strapi 설치"
+    },
+    {
+      "name": "항목별 댓글 활성화 또는 비활성화",
+      "file": "strapi-comments-enabled.md",
+      "subCat": "Strapi 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "strapi-domain-errors.md",
+      "subCat": "Strapi 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "strapi-customize.md",
+      "subCat": "Strapi 설치"
+    }
+  ]
+}

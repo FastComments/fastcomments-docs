@@ -1,0 +1,37 @@
+{
+  "name": "Google Sites 安裝指南",
+  "pageHeader": "為 Google Sites 新增即時留言功能",
+  "icon": "3rd-party-products/google-sites.webp",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1：新增嵌入程式碼區塊",
+      "file": "google-sites-embed-code-step-1.md",
+      "subCat": "方法 1：嵌入程式碼"
+    },
+    {
+      "name": "步驟 2：新增 FastComments 程式碼",
+      "file": "google-sites-embed-code-step-2.md",
+      "subCat": "方法 1：嵌入程式碼"
+    },
+    {
+      "name": "步驟 3：調整大小並發布",
+      "file": "google-sites-embed-code-step-3.md",
+      "subCat": "方法 1：嵌入程式碼"
+    },
+    {
+      "name": "透過 URL 嵌入對話",
+      "file": "google-sites-by-url.md",
+      "subCat": "方法 2：透過 URL 嵌入"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "google-sites-domain-errors.md",
+      "subCat": "疑難排解"
+    },
+    {
+      "name": "自訂設定",
+      "file": "google-sites-customize.md",
+      "subCat": "設定"
+    }
+  ]
+}

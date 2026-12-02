@@ -1,0 +1,5 @@
+Bu kılavuz, içeriği Sanity ile yönetilen bir siteye FastComments canlı yorum widget'ını ekler. Sanity içeriği depolar ve API'leri üzerinden sunar ancak herkese açık siteyi render etmez; bu nedenle widget, Sanity dokümanlarını render eden frontend uygulamasına eklenir. Her yorum dizisi, dokümanın `_id` değeri ile tanımlanır, böylece slug veya URL değiştiğinde dizi dokümana bağlı kalır.
+
+Sanity, site ziyaretçileri için yorum sağlamaz. Sanity Studio, Growth planında sunulan ve Studio kullanıcılarının içerik düzenlerken alanlara ve metinlere yorum yapmasına olanak tanıyan bir Comments özelliği içerir. Bu yorumlar içerik ekiplerine yöneliktir ve herkese açık sitede görüntülenmez.
+
+Bu eğitim bir FastComments hesabı gerektirir. [Buradan bir hesap oluşturabilirsiniz.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

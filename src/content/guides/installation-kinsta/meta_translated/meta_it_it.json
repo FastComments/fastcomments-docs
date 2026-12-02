@@ -1,0 +1,42 @@
+{
+  "name": "Installazione Kinsta",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti WordPress su Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Guida rapida",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Installazione Kinsta"
+    },
+    {
+      "name": "Installa il plugin",
+      "file": "kinsta-install.md",
+      "subCat": "Installazione Kinsta"
+    },
+    {
+      "name": "Cache delle pagine",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Installazione Kinsta"
+    },
+    {
+      "name": "Cron e sincronizzazione commenti",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Installazione Kinsta"
+    },
+    {
+      "name": "Ambienti di staging e domini",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Installazione Kinsta"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Installazione Kinsta"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "kinsta-customize.md",
+      "subCat": "Installazione Kinsta"
+    }
+  ]
+}

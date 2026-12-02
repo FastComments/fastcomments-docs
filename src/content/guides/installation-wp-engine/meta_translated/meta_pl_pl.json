@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja WP Engine",
+  "pageHeader": "Dodaj komentarze na żywo do witryn WordPress na WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instalacja wtyczki",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "Instalacja WP Engine"
+    },
+    {
+      "name": "Pamięć podręczna stron",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Instalacja WP Engine"
+    },
+    {
+      "name": "WP-Cron i synchronizacja komentarzy",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Instalacja WP Engine"
+    },
+    {
+      "name": "Środowiska i domeny",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "Instalacja WP Engine"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "Instalacja WP Engine"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "wp-engine-customize.md",
+      "subCat": "Instalacja WP Engine"
+    }
+  ]
+}

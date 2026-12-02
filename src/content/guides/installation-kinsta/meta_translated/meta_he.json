@@ -1,0 +1,42 @@
+{
+  "name": "התקנה ב-Kinsta",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי WordPress ב-Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "התחלה מהירה",
+      "file": "kinsta-quick-start.md",
+      "subCat": "התקנה ב-Kinsta"
+    },
+    {
+      "name": "התקנת התוסף",
+      "file": "kinsta-install.md",
+      "subCat": "התקנה ב-Kinsta"
+    },
+    {
+      "name": "מטמון דפים",
+      "file": "kinsta-page-cache.md",
+      "subCat": "התקנה ב-Kinsta"
+    },
+    {
+      "name": "Cron וסנכרון תגובות",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "התקנה ב-Kinsta"
+    },
+    {
+      "name": "סביבות Staging ודומיינים",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "התקנה ב-Kinsta"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "התקנה ב-Kinsta"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "kinsta-customize.md",
+      "subCat": "התקנה ב-Kinsta"
+    }
+  ]
+}
