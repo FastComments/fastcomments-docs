@@ -1,0 +1,42 @@
+{
+  "name": "Duda Installation",
+  "pageHeader": "Add Live Commenting to Duda Sites",
+  "icon": "3rd-party-products/duda.svg",
+  "itemsOrdered": [
+    {
+      "name": "Add Comments to a Specific Page",
+      "file": "duda-page-step-1.md",
+      "subCat": "Add Comments to a Specific Page"
+    },
+    {
+      "name": "Add Comments to a Blog Post",
+      "file": "duda-blog-step-1.md",
+      "subCat": "Add Comments to Blog Posts"
+    },
+    {
+      "name": "Add Comments to All Pages",
+      "file": "duda-all-pages-step-1.md",
+      "subCat": "Add Comments to All Pages"
+    },
+    {
+      "name": "Remove Disqus or Facebook Comments",
+      "file": "duda-remove-existing-comments.md",
+      "subCat": "Duda Next Steps"
+    },
+    {
+      "name": "Testing Custom Code",
+      "file": "duda-testing.md",
+      "subCat": "Duda Next Steps"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "duda-domain-errors.md",
+      "subCat": "Duda Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "duda-customize.md",
+      "subCat": "Duda Next Steps"
+    }
+  ]
+}

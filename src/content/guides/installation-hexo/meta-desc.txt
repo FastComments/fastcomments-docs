@@ -1,0 +1,1 @@
+Add live comments to Hexo blog posts with a script that uses the injector API, so the widget loads on every post without editing theme files.

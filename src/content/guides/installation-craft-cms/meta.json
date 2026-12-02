@@ -1,0 +1,32 @@
+{
+  "name": "Craft CMS Installation",
+  "pageHeader": "Add Live Commenting to Craft CMS Sites",
+  "icon": "3rd-party-products/craft-cms.svg",
+  "itemsOrdered": [
+    {
+      "name": "Find the Entry Template",
+      "file": "craft-cms-find-entry-template.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Add the Widget to the Entry Template",
+      "file": "craft-cms-add-widget.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Adding the Widget to a Shared Layout",
+      "file": "craft-cms-shared-layout.md",
+      "subCat": "Craft CMS Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "craft-cms-domain-errors.md",
+      "subCat": "Craft CMS Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "craft-cms-customize.md",
+      "subCat": "Craft CMS Next Steps"
+    }
+  ]
+}
