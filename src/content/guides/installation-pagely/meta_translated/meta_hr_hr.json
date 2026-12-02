@@ -1,0 +1,42 @@
+{
+  "name": "Pagely instalacija",
+  "pageHeader": "Dodajte komentare uživo na WordPress stranice na Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Brzi početak",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instalacija dodatka",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely instalacija"
+    },
+    {
+      "name": "Predmemorija stranice",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely instalacija"
+    },
+    {
+      "name": "WP-Cron i sinkronizacija komentara",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely instalacija"
+    },
+    {
+      "name": "Staging i preview domene",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely instalacija"
+    },
+    {
+      "name": "Pogreške domena",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely instalacija"
+    },
+    {
+      "name": "Prilagodba",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely instalacija"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Namestite vtičnik FastComments za WordPress na Pagely, izpraznite PressCACHE, da prikazani strani s predpomnilnikom pokažejo pripomoček, in ohranite sinhronizacijo komentarjev na Pagelyjevem strežniškem cronu.

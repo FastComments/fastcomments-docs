@@ -1,0 +1,42 @@
+{
+  "name": "Pagely Installation",
+  "pageHeader": "Tilføj live-kommentering til WordPress-sider på Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig start",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installer pluginet",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Sidecache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "WP-Cron og kommentarsynkronisering",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Staging- og preview-domæner",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely Installation"
+    }
+  ]
+}

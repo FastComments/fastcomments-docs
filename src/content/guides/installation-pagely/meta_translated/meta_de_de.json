@@ -1,0 +1,42 @@
+{
+  "name": "Pagely-Installation",
+  "pageHeader": "Live-Kommentierung zu WordPress-Seiten auf Pagely hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Schnellstart",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Plugin installieren",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely-Installation"
+    },
+    {
+      "name": "Seiten-Cache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely-Installation"
+    },
+    {
+      "name": "WP-Cron und Kommentar-Synchronisierung",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely-Installation"
+    },
+    {
+      "name": "Staging- und Vorschau-Domains",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely-Installation"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely-Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely-Installation"
+    }
+  ]
+}

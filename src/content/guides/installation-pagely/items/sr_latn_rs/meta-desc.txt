@@ -1,0 +1,1 @@
+Instalirajte FastComments WordPress dodatak na Pagely, očistite PressCACHE kako bi keširane stranice prikazale vidžet, i držite sinhronizaciju komentara na Pagely server cron-u.

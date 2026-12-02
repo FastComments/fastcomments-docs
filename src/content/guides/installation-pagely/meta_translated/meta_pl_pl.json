@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja na Pagely",
+  "pageHeader": "Dodaj komentarze na żywo do witryn WordPress na Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instalacja wtyczki",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Instalacja na Pagely"
+    },
+    {
+      "name": "Pamięć podręczna stron",
+      "file": "pagely-page-cache.md",
+      "subCat": "Instalacja na Pagely"
+    },
+    {
+      "name": "WP-Cron i synchronizacja komentarzy",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Instalacja na Pagely"
+    },
+    {
+      "name": "Domeny staging i podglądu",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Instalacja na Pagely"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Instalacja na Pagely"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "pagely-customize.md",
+      "subCat": "Instalacja na Pagely"
+    }
+  ]
+}

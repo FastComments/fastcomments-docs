@@ -1,0 +1,1 @@
+Instala el plugin de FastComments en WordPress en Pagely, purga PressCACHE para que las páginas en caché muestren el widget, y mantén la sincronización de comentarios en el cron del servidor de Pagely.

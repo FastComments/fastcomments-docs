@@ -1,0 +1,42 @@
+{
+  "name": "Инсталиране в Pagely",
+  "pageHeader": "Добавяне на коментиране на живо в WordPress сайтове в Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Инсталиране на плъгина",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Инсталиране в Pagely"
+    },
+    {
+      "name": "Кеширане на страници",
+      "file": "pagely-page-cache.md",
+      "subCat": "Инсталиране в Pagely"
+    },
+    {
+      "name": "WP-Cron и синхронизация на коментари",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Инсталиране в Pagely"
+    },
+    {
+      "name": "Staging и преглед на домейни",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Инсталиране в Pagely"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Инсталиране в Pagely"
+    },
+    {
+      "name": "Персонализация",
+      "file": "pagely-customize.md",
+      "subCat": "Инсталиране в Pagely"
+    }
+  ]
+}

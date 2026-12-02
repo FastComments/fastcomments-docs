@@ -1,0 +1,5 @@
+Ten przewodnik obejmuje instalację wtyczki FastComments WordPress na stronie hostowanej na Pagely oraz te elementy platformy Pagely, które wpływają na działanie wtyczki: pamięć podręczną stron PressCACHE, cron serwera uruchamiający zaplanowane zadania WordPressa oraz domeny używane przez strony staging i preview.
+
+Pagely obsługuje standardowy WordPress, więc komentarze na stronie Pagely są obsługiwane przez system komentarzy WordPressa lub przez zainstalowaną wtyczkę komentarzy. Wtyczka FastComments zastępuje sekcję komentarzy motywu widgetem FastComments. Konfiguracja wtyczki, import komentarzy, moderacja, powiadomienia i SSO działają tak samo jak na dowolnej stronie WordPressa i są opisane w [przewodniku WordPress](/guide-installation-wordpress.html).
+
+Ten samouczek wymaga konta FastComments. [Konto możesz utworzyć tutaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

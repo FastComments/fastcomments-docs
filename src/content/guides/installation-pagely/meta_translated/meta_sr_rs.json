@@ -1,0 +1,42 @@
+{
+  "name": "Pagely инсталација",
+  "pageHeader": "Додајте коментаре уживо на WordPress сајтове на Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Брзи почетак",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Инсталирајте додатак",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely инсталација"
+    },
+    {
+      "name": "Кеш странице",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely инсталација"
+    },
+    {
+      "name": "WP-Cron и синхронизација коментара",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely инсталација"
+    },
+    {
+      "name": "Staging и домени за преглед",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely инсталација"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely инсталација"
+    }
+  ]
+}

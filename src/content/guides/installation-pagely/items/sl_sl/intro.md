@@ -1,0 +1,5 @@
+Ta vodnik obravnava namestitev vtičnika FastComments WordPress na spletnem mestu, gostovanem pri Pagely, ter dele platforme Pagely, ki vplivajo na vtičnik: predpomnilnik strani PressCACHE, strežniški cron, ki izvaja načrtovana opravila WordPress, in domene, ki jih uporabljajo testna (staging) in predogledna mesta.
+
+Pagely izvaja standardni WordPress, zato so komentarji na Pagely spletnem mestu obravnavani prek sistema komentarjev WordPress ali prek nameščenega vtičnika za komentarje. Vtičnik FastComments zamenja razdelek za komentarje teme z gradnikom FastComments. Nastavitev vtičnika, uvoz komentarjev, moderiranje, obvestila in SSO delujejo enako kot na katerem koli WordPress spletnem mestu in so dokumentirani v [vodniku za WordPress](/guide-installation-wordpress.html).
+
+Ta vadnica zahteva račun FastComments. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

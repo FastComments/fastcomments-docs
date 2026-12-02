@@ -1,0 +1,42 @@
+{
+  "name": "Pagely Kurulumu",
+  "pageHeader": "Pagely Üzerindeki WordPress Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hızlı Başlangıç",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Eklentiyi Yükleyin",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely Kurulumu"
+    },
+    {
+      "name": "Sayfa Önbelleği",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely Kurulumu"
+    },
+    {
+      "name": "WP-Cron ve Yorum Senkronizasyonu",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely Kurulumu"
+    },
+    {
+      "name": "Staging ve Önizleme Alan Adları",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely Kurulumu"
+    }
+  ]
+}

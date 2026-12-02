@@ -1,0 +1,1 @@
+Installieren Sie das FastComments WordPress-Plugin auf Pagely, leeren Sie PressCACHE, damit zwischengespeicherte Seiten das Widget anzeigen, und lassen Sie die Kommentar-Synchronisierung über den Server-Cron von Pagely laufen.

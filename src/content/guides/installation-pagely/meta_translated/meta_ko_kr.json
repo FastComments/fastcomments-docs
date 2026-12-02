@@ -1,0 +1,42 @@
+{
+  "name": "Pagely 설치",
+  "pageHeader": "Pagely의 WordPress 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "빠른 시작",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "플러그인 설치",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely 설치"
+    },
+    {
+      "name": "페이지 캐시",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely 설치"
+    },
+    {
+      "name": "WP-Cron 및 댓글 동기화",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely 설치"
+    },
+    {
+      "name": "스테이징 및 미리보기 도메인",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely 설치"
+    }
+  ]
+}

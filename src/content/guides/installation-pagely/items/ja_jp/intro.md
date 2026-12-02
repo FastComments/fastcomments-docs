@@ -1,0 +1,5 @@
+このガイドでは、PagelyでホストされているサイトにFastComments WordPressプラグインをインストールする方法と、プラグインに影響を与えるPagelyプラットフォームの要素(PressCACHEページキャッシュ、WordPressのスケジュールタスクを実行するサーバーcron、ステージングおよびプレビューサイトで使用されるドメイン)について説明します。
+
+Pagelyは標準のWordPressを実行しているため、Pagelyサイト上のコメントはWordPressのコメントシステムまたはインストールされたコメントプラグインによって処理されます。FastCommentsプラグインは、テーマのコメントセクションをFastCommentsウィジェットに置き換えます。プラグインの設定、コメントのインポート、モデレーション、通知、SSOは、他のWordPressサイトと同じように機能し、[WordPressガイド](/guide-installation-wordpress.html)に記載されています。
+
+このチュートリアルにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev na Pagely",
+  "pageHeader": "Dodajte komentiranje v živo spletnim mestom WordPress na Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hitri začetek",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Namestitev vtičnika",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Namestitev na Pagely"
+    },
+    {
+      "name": "Predpomnilnik strani",
+      "file": "pagely-page-cache.md",
+      "subCat": "Namestitev na Pagely"
+    },
+    {
+      "name": "WP-Cron in sinhronizacija komentarjev",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Namestitev na Pagely"
+    },
+    {
+      "name": "Staging in predogledne domene",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Namestitev na Pagely"
+    },
+    {
+      "name": "Napake domen",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Namestitev na Pagely"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "pagely-customize.md",
+      "subCat": "Namestitev na Pagely"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Diese Anleitung behandelt die Installation des FastComments WordPress-Plugins auf einer Website, die bei Pagely gehostet wird, sowie die Teile der Pagely-Plattform, die das Plugin betreffen: den PressCACHE-Seitencache, den Server-Cron, der die geplanten WordPress-Aufgaben ausführt, und die Domains, die von Staging- und Preview-Sites verwendet werden.
+
+Pagely betreibt ein Standard-WordPress, daher werden Kommentare auf einer Pagely-Site vom WordPress-Kommentarsystem oder von einem installierten Kommentar-Plugin verarbeitet. Das FastComments-Plugin ersetzt den Kommentarbereich des Themes durch das FastComments-Widget. Die Plugin-Einrichtung, der Kommentarimport, die Moderation, Benachrichtigungen und SSO funktionieren auf die gleiche Weise wie auf jeder WordPress-Site und sind im [WordPress-Leitfaden](/guide-installation-wordpress.html) dokumentiert.
+
+Für dieses Tutorial wird ein FastComments-Konto benötigt. [Hier können Sie ein Konto erstellen.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

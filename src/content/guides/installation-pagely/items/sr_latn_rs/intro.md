@@ -1,0 +1,5 @@
+Ovaj vodič pokriva instalaciju FastComments WordPress dodatka na sajtu hostovanom na Pagely, kao i delove Pagely platforme koji utiču na dodatak: PressCACHE keš stranica, server cron koji izvršava WordPress zakazane zadatke, i domene koje koriste staging i preview sajtovi.
+
+Pagely koristi standardni WordPress, tako da se komentari na Pagely sajtu obrađuju putem WordPress sistema za komentare ili instaliranog dodatka za komentare. FastComments dodatak zamenjuje sekciju za komentare teme FastComments vidžetom. Podešavanje dodatka, uvoz komentara, moderacija, notifikacije i SSO rade na isti način kao na bilo kom WordPress sajtu i dokumentovani su u [WordPress vodiču](/guide-installation-wordpress.html).
+
+Ovaj vodič zahteva FastComments nalog. [Nalog možete napraviti ovde.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

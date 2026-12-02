@@ -1,0 +1,42 @@
+{
+  "name": "Pagely इंस्टॉलेशन",
+  "pageHeader": "Pagely पर WordPress साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "प्लगइन इंस्टॉल करें",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely इंस्टॉलेशन"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely इंस्टॉलेशन"
+    },
+    {
+      "name": "WP-Cron और कमेंट सिंक",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely इंस्टॉलेशन"
+    },
+    {
+      "name": "स्टेजिंग और प्रीव्यू डोमेन",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely इंस्टॉलेशन"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely इंस्टॉलेशन"
+    }
+  ]
+}

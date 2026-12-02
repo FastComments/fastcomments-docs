@@ -1,0 +1,5 @@
+1. Dans l'administration WordPress du site Pagely, allez dans `Plugins > Add Plugin`, recherchez `FastComments`, puis installez et activez le plugin.
+2. Cliquez sur `FastComments` dans le menu d'administration et terminez la configuration.
+3. Ajoutez le domaine du site, ainsi que tout domaine de staging ou de prévisualisation, sur la [page de configuration des domaines](https://fastcomments.com/auth/my-account/configure-domains).
+4. Purgez le cache des pages depuis `Pagely > App Dashboard > Purge All Caches + CDN` afin que les pages en cache chargent le widget.
+5. Optionnellement, modifiez la fréquence de synchronisation des commentaires vers WordPress sous `Advanced Settings > Sync Interval` sur la page du plugin FastComments.

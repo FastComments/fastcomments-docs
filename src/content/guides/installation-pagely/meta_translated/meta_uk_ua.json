@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення на Pagely",
+  "pageHeader": "Додайте живе коментування до сайтів WordPress на Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Швидкий старт",
+      "file": "pagely-quick-start.md",
+      "subCat": "Коротко"
+    },
+    {
+      "name": "Встановлення плагіна",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Встановлення на Pagely"
+    },
+    {
+      "name": "Кеш сторінок",
+      "file": "pagely-page-cache.md",
+      "subCat": "Встановлення на Pagely"
+    },
+    {
+      "name": "WP-Cron і синхронізація коментарів",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Встановлення на Pagely"
+    },
+    {
+      "name": "Домени для стейджингу та попереднього перегляду",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Встановлення на Pagely"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Встановлення на Pagely"
+    },
+    {
+      "name": "Кастомізація",
+      "file": "pagely-customize.md",
+      "subCat": "Встановлення на Pagely"
+    }
+  ]
+}

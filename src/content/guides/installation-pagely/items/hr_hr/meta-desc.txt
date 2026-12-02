@@ -1,0 +1,1 @@
+Instalirajte FastComments WordPress dodatak na Pagely, očistite PressCACHE kako bi predmemorirane stranice prikazale widget, i držite sinkronizaciju komentara na Pagelyjevom server cronu.

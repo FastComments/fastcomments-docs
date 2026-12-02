@@ -1,0 +1,1 @@
+PagelyにFastCommentsのWordPressプラグインをインストールし、PressCACHEのキャッシュをパージしてキャッシュされたページにウィジェットが表示されるようにし、コメントの同期はPagelyのサーバークーロンで維持します。

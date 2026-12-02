@@ -1,0 +1,42 @@
+{
+  "name": "Installation Pagely",
+  "pageHeader": "Ajouter les commentaires en direct aux sites WordPress sur Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Démarrage rapide",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installer l'extension",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Installation Pagely"
+    },
+    {
+      "name": "Cache de page",
+      "file": "pagely-page-cache.md",
+      "subCat": "Installation Pagely"
+    },
+    {
+      "name": "WP-Cron et synchronisation des commentaires",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Installation Pagely"
+    },
+    {
+      "name": "Domaines de staging et d'aperçu",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Installation Pagely"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Installation Pagely"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "pagely-customize.md",
+      "subCat": "Installation Pagely"
+    }
+  ]
+}

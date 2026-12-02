@@ -1,0 +1,42 @@
+{
+  "name": "התקנה ב-Pagely",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי WordPress ב-Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "התחלה מהירה",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "התקנת התוסף",
+      "file": "pagely-install-plugin.md",
+      "subCat": "התקנה ב-Pagely"
+    },
+    {
+      "name": "מטמון עמודים",
+      "file": "pagely-page-cache.md",
+      "subCat": "התקנה ב-Pagely"
+    },
+    {
+      "name": "WP-Cron וסנכרון תגובות",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "התקנה ב-Pagely"
+    },
+    {
+      "name": "דומייני Staging ותצוגה מקדימה",
+      "file": "pagely-staging-domains.md",
+      "subCat": "התקנה ב-Pagely"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "pagely-domain-errors.md",
+      "subCat": "התקנה ב-Pagely"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "pagely-customize.md",
+      "subCat": "התקנה ב-Pagely"
+    }
+  ]
+}

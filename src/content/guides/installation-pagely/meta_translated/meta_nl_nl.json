@@ -1,0 +1,42 @@
+{
+  "name": "Pagely-installatie",
+  "pageHeader": "Live reacties toevoegen aan WordPress-sites op Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Snelle start",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "De plugin installeren",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely-installatie"
+    },
+    {
+      "name": "Paginacache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely-installatie"
+    },
+    {
+      "name": "WP-Cron en commentsynchronisatie",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely-installatie"
+    },
+    {
+      "name": "Staging- en previewdomeinen",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely-installatie"
+    }
+  ]
+}

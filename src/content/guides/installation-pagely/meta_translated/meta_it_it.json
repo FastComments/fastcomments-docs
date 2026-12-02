@@ -1,0 +1,42 @@
+{
+  "name": "Installazione Pagely",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti WordPress su Pagely",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Guida rapida",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installa il plugin",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Installazione Pagely"
+    },
+    {
+      "name": "Cache delle pagine",
+      "file": "pagely-page-cache.md",
+      "subCat": "Installazione Pagely"
+    },
+    {
+      "name": "WP-Cron e sincronizzazione dei commenti",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Installazione Pagely"
+    },
+    {
+      "name": "Domini di staging e anteprima",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Installazione Pagely"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Installazione Pagely"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "pagely-customize.md",
+      "subCat": "Installazione Pagely"
+    }
+  ]
+}

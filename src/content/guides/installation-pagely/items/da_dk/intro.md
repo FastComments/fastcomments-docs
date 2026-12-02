@@ -1,0 +1,5 @@
+Denne guide dækker installation af FastComments WordPress-plugin på et websted hostet hos Pagely, samt de dele af Pagely-platformen, der påvirker pluginet: PressCACHE-sidecachen, server-cronen, der kører WordPress planlagte opgaver, og domænerne, der bruges af staging- og preview-websteder.
+
+Pagely kører standard WordPress, så kommentarer på et Pagely-websted håndteres af WordPress-kommentarsystemet eller af et installeret kommentarplugin. FastComments-pluginet erstatter temaets kommentarfelt med FastComments-widgeten. Plugin-opsætning, kommentarimport, moderation, notifikationer og SSO fungerer på samme måde som på ethvert WordPress-websted og er dokumenteret i [WordPress-guiden](/guide-installation-wordpress.html).
+
+Denne tutorial kræver en FastComments-konto. [Du kan oprette en konto her.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

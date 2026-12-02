@@ -1,0 +1,42 @@
+{
+  "name": "Pagely 安裝指南",
+  "pageHeader": "在 Pagely 上的 WordPress 網站新增即時留言功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "快速入門",
+      "file": "pagely-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "安裝外掛程式",
+      "file": "pagely-install-plugin.md",
+      "subCat": "Pagely 安裝"
+    },
+    {
+      "name": "頁面快取",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely 安裝"
+    },
+    {
+      "name": "WP-Cron 與留言同步",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely 安裝"
+    },
+    {
+      "name": "測試環境與預覽網域",
+      "file": "pagely-staging-domains.md",
+      "subCat": "Pagely 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "pagely-domain-errors.md",
+      "subCat": "Pagely 安裝"
+    },
+    {
+      "name": "自訂設定",
+      "file": "pagely-customize.md",
+      "subCat": "Pagely 安裝"
+    }
+  ]
+}

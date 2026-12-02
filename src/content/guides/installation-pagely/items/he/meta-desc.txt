@@ -1,0 +1,1 @@
+התקינו את תוסף FastComments ל-WordPress ב-Pagely, נקו את PressCACHE כדי שדפים במטמון יציגו את הווידג'ט, והשאירו את סנכרון התגובות על cron של השרת של Pagely.
