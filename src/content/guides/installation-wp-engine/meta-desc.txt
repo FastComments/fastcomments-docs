@@ -1,0 +1,1 @@
+Install the FastComments WordPress plugin on WP Engine, clear the page cache, enable Alternate Cron for comment sync, and allow each environment domain.

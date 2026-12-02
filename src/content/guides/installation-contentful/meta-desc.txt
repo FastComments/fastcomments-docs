@@ -1,0 +1,1 @@
+Add live comments to a frontend that renders Contentful entries, with each thread keyed to the entry's sys.id so it survives slug and URL changes.

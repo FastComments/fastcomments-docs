@@ -1,0 +1,1 @@
+Add commenting to itslearning courses over LTI 1.3. Register FastComments with itslearning, add it in Manage apps, and place it in course plans.

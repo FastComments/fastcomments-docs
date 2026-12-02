@@ -1,0 +1,37 @@
+{
+  "name": "Contentful Installation",
+  "pageHeader": "Add Live Commenting to Sites Built with Contentful",
+  "icon": "3rd-party-products/contentful.svg",
+  "itemsOrdered": [
+    {
+      "name": "Get the Entry ID",
+      "file": "contentful-entry-id.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Add the Widget in Next.js",
+      "file": "contentful-nextjs.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Add the Widget Without a Framework Library",
+      "file": "contentful-vanillajs.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Turn Comments On or Off per Entry",
+      "file": "contentful-comments-enabled.md",
+      "subCat": "Contentful Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "contentful-domain-errors.md",
+      "subCat": "Contentful Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "contentful-customize.md",
+      "subCat": "Contentful Next Steps"
+    }
+  ]
+}

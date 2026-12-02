@@ -1,0 +1,42 @@
+{
+  "name": "Kinsta Installation",
+  "pageHeader": "Add Live Commenting to WordPress Sites on Kinsta",
+  "icon": "3rd-party-products/kinsta.svg",
+  "itemsOrdered": [
+    {
+      "name": "Quick Start",
+      "file": "kinsta-quick-start.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Install the Plugin",
+      "file": "kinsta-install.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Page Cache",
+      "file": "kinsta-page-cache.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Cron and Comment Sync",
+      "file": "kinsta-cron-and-sync.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Staging Environments and Domains",
+      "file": "kinsta-environments-and-domains.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "kinsta-domain-errors.md",
+      "subCat": "Kinsta Installation"
+    },
+    {
+      "name": "Customization",
+      "file": "kinsta-customize.md",
+      "subCat": "Kinsta Installation"
+    }
+  ]
+}

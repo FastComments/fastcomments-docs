@@ -1,0 +1,42 @@
+{
+  "name": "WP Engine Installation",
+  "pageHeader": "Add Live Commenting to WordPress Sites on WP Engine",
+  "icon": "3rd-party-products/wp-engine.svg",
+  "itemsOrdered": [
+    {
+      "name": "Quick Start",
+      "file": "wp-engine-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Install the Plugin",
+      "file": "wp-engine-install-plugin.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Page Cache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "WP-Cron and Comment Sync",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Environments and Domains",
+      "file": "wp-engine-environments-domains.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "wp-engine-domain-errors.md",
+      "subCat": "WP Engine Installation"
+    },
+    {
+      "name": "Customization",
+      "file": "wp-engine-customize.md",
+      "subCat": "WP Engine Installation"
+    }
+  ]
+}

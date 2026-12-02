@@ -1,0 +1,47 @@
+{
+  "name": "Pantheon Installation",
+  "pageHeader": "Add Live Commenting to WordPress and Drupal Sites on Pantheon",
+  "icon": "3rd-party-products/pantheon.svg",
+  "itemsOrdered": [
+    {
+      "name": "Quick Start",
+      "file": "pantheon-quick-start.md",
+      "subCat": "Pantheon Installation"
+    },
+    {
+      "name": "Install the Plugin",
+      "file": "pantheon-wordpress-install.md",
+      "subCat": "WordPress on Pantheon"
+    },
+    {
+      "name": "Cron and Comment Sync",
+      "file": "pantheon-wordpress-cron-and-sync.md",
+      "subCat": "WordPress on Pantheon"
+    },
+    {
+      "name": "Install the Module",
+      "file": "pantheon-drupal-install.md",
+      "subCat": "Drupal on Pantheon"
+    },
+    {
+      "name": "Page Cache",
+      "file": "pantheon-page-cache.md",
+      "subCat": "Pantheon Hosting"
+    },
+    {
+      "name": "Environments and Domains",
+      "file": "pantheon-environments-and-domains.md",
+      "subCat": "Pantheon Hosting"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "pantheon-domain-errors.md",
+      "subCat": "Pantheon Hosting"
+    },
+    {
+      "name": "Customization",
+      "file": "pantheon-customize.md",
+      "subCat": "Pantheon Hosting"
+    }
+  ]
+}
