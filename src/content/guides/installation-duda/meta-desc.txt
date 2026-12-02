@@ -1,0 +1,1 @@
+Add live comments to a Duda site with the HTML widget: on one page, on individual blog posts, or on every page by placing the widget in the footer.

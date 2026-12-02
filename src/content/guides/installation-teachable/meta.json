@@ -1,0 +1,37 @@
+{
+  "name": "Teachable Installation",
+  "pageHeader": "Add Comments to Teachable Lessons",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Turn Off Teachable Lesson Comments",
+      "file": "teachable-step-1.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Step 2: Add a Custom Code Block",
+      "file": "teachable-step-2.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Step 3: Paste the FastComments Code",
+      "file": "teachable-step-3.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Step 4: Preview and Publish",
+      "file": "teachable-step-4.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "teachable-domain-errors.md",
+      "subCat": "Teachable Installation"
+    },
+    {
+      "name": "Customization",
+      "file": "teachable-customize.md",
+      "subCat": "Teachable Installation"
+    }
+  ]
+}

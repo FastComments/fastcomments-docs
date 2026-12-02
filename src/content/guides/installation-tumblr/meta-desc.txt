@@ -1,0 +1,1 @@
+Add live comments to Tumblr post pages by editing your custom theme HTML, with one comment thread per post keyed to the Tumblr post ID.

@@ -1,0 +1,1 @@
+Add FastComments to Teachable lessons with the Custom Code block, set a comment thread ID per lesson, and turn off native student comments.

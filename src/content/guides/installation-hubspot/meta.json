@@ -1,0 +1,32 @@
+{
+  "name": "HubSpot Installation",
+  "pageHeader": "Add Live Commenting to HubSpot Blogs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Turn Off HubSpot Blog Comments",
+      "file": "hubspot-turn-off-native-comments.md",
+      "subCat": "HubSpot Installation"
+    },
+    {
+      "name": "Add FastComments With Blog Footer HTML",
+      "file": "hubspot-blog-footer-html.md",
+      "subCat": "HubSpot Installation"
+    },
+    {
+      "name": "Add FastComments to a Coded Blog Post Template",
+      "file": "hubspot-blog-post-template.md",
+      "subCat": "HubSpot Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "hubspot-domain-errors.md",
+      "subCat": "HubSpot Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "hubspot-customize.md",
+      "subCat": "HubSpot Next Steps"
+    }
+  ]
+}

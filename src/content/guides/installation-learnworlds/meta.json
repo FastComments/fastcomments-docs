@@ -1,0 +1,42 @@
+{
+  "name": "LearnWorlds Installation",
+  "pageHeader": "Add Comments to LearnWorlds Courses and Pages",
+  "icon": "3rd-party-products/learnworlds.svg",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Create an Embed Learning Activity",
+      "file": "learnworlds-course-step-1.md",
+      "subCat": "LearnWorlds Course Installation"
+    },
+    {
+      "name": "Step 2: Paste the FastComments Course Code",
+      "file": "learnworlds-course-step-2.md",
+      "subCat": "LearnWorlds Course Installation"
+    },
+    {
+      "name": "Step 3: Hide the Native Course Discussion Tab",
+      "file": "learnworlds-course-step-3.md",
+      "subCat": "LearnWorlds Course Installation"
+    },
+    {
+      "name": "Step 1: Add an Embed Section",
+      "file": "learnworlds-site-step-1.md",
+      "subCat": "LearnWorlds Site Page Installation"
+    },
+    {
+      "name": "Step 2: Paste the FastComments Page Code",
+      "file": "learnworlds-site-step-2.md",
+      "subCat": "LearnWorlds Site Page Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "learnworlds-domain-errors.md",
+      "subCat": "LearnWorlds Troubleshooting and Customization"
+    },
+    {
+      "name": "Customization",
+      "file": "learnworlds-customize.md",
+      "subCat": "LearnWorlds Troubleshooting and Customization"
+    }
+  ]
+}

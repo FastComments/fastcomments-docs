@@ -1,0 +1,1 @@
+Add FastComments to Kajabi course lessons with a Code block in the Premier lesson template, or to website pages with a Custom Code block.

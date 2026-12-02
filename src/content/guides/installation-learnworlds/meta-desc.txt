@@ -1,0 +1,1 @@
+Add FastComments to LearnWorlds courses with an Embed learning activity, or to site pages with an Embed section, and hide the native Discussion tab.

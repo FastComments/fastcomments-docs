@@ -1,0 +1,37 @@
+{
+  "name": "Kajabi Installation",
+  "pageHeader": "Add Comments to Kajabi Courses and Pages",
+  "icon": "3rd-party-products/kajabi.svg",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Turn Off Kajabi Course Comments",
+      "file": "kajabi-course-step-1.md",
+      "subCat": "Kajabi Course Installation"
+    },
+    {
+      "name": "Step 2: Open the Lesson Page Template",
+      "file": "kajabi-course-step-2.md",
+      "subCat": "Kajabi Course Installation"
+    },
+    {
+      "name": "Step 3: Add the FastComments Code",
+      "file": "kajabi-course-step-3.md",
+      "subCat": "Kajabi Course Installation"
+    },
+    {
+      "name": "Add a Custom Code Block",
+      "file": "kajabi-page-step-1.md",
+      "subCat": "Kajabi Website Page Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "kajabi-domain-errors.md",
+      "subCat": "Troubleshooting and Customization"
+    },
+    {
+      "name": "Customization",
+      "file": "kajabi-customize.md",
+      "subCat": "Troubleshooting and Customization"
+    }
+  ]
+}
