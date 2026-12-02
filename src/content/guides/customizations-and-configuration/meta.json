@@ -293,6 +293,11 @@
       "subCat": "The Reply Box"
     },
     {
+      "name": "Jumping to a Comment and Opening its Reply Box",
+      "file": "jump-to-id.md",
+      "subCat": "The Reply Box"
+    },
+    {
       "name": "Require Terms of Service Acceptance",
       "file": "terms-of-service.md",
       "subCat": "The Reply Box"
