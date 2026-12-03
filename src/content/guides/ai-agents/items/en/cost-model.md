@@ -28,7 +28,7 @@ The biggest contributors to per-run token cost:
 
 ### Token-to-cents conversion
 
-The platform applies a single per-tenant-package rate (`flexLLMCostCents` per `flexLLMUnit` tokens). Cost-per-token is package-level, not per-model - both available models ([GLM 5.1 and GPT-OSS Turbo](#choosing-a-model)) bill at the same rate on a given package. The [Run Detail View](#run-detail-view) shows the per-run cost in your currency once a run completes.
+The platform applies a single per-tenant-package rate (`flexLLMCostCents` per `flexLLMUnit` tokens). Cost-per-token is package-level, so it does not change when agents move to a [newer model](#choosing-a-model). The [Run Detail View](#run-detail-view) shows the per-run cost in your currency once a run completes.
 
 ### Where cost is recorded
 
@@ -42,6 +42,6 @@ Each run records its raw token count and per-run cost. Daily and monthly totals 
 
 ### See also
 
-- [Choosing a Model](#choosing-a-model) - the bigger lever on cost.
+- [Choosing a Model](#choosing-a-model) - which model agents run on.
 - [Context Options](#context-options) - where added cost comes from.
 - [Budgets Overview](#budgets-overview) - hard caps that prevent runaway cost.

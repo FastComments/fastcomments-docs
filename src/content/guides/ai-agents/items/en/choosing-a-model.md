@@ -1,16 +1,14 @@
-Each agent runs against one of two LLM models, picked on the **Model** section of the edit form.
+All agents run on the latest z.ai GLM model, shown as **z.ai GLM (latest)** in the **Model** section of the edit form. There is nothing to choose or keep up to date.
 
-### The two options
+### How new models are picked up
 
-- **GLM 5.1 (DeepInfra) - Smarter, bit slower** - the default. Higher reasoning quality, somewhat slower per call. Recommended for moderation-style agents (`Moderator` template, anything that calls `ban_user` or `mark_comment_spam`) where the cost of a wrong call is high.
+FastComments checks for a new GLM release every day. A new version is tested first, including on spam decisions and tool calls, and agents only move to it once it passes. Your prompts, tools and budgets stay the same.
 
-- **GPT-OSS 120B Turbo (DeepInfra) - Faster** - faster per call, lower latency. Recommended for high-volume, low-stakes agents (welcome greeter, thread pinner) where you want responses within seconds and the consequences of an off call are minor.
+If the latest model is overloaded, a run can fall back to the previous GLM version instead of failing.
 
-Both models support function calling, both run via the same OpenAI-compatible API, and both share the same per-tool schemas - so you can switch a saved agent between them at any time without other config changes.
+### Cost
 
-### Cost differences
-
-The two models have different per-token costs. The agent's [budget caps](#budgets-overview) are denominated in your account currency, not in tokens, so a switch from one model to the other changes how many runs fit inside your daily and monthly caps. The [Run History](#run-history) page shows the per-run cost in your currency once a run completes - watching a few runs after a switch is the easiest way to gauge the new burn rate.
+The per-token rate depends on your plan, not on the model version. The agent's [budget caps](#budgets-overview) are denominated in your account currency, and the [Run History](#run-history) page shows the per-run cost once a run completes.
 
 ### Tokens per run
 
@@ -22,8 +20,4 @@ The model's response token usage is logged on every trigger as **tokensUsed**. I
 
 **Max Tokens Per Trigger** (default 20,000) is the upper bound per run, set per-agent.
 
-### Switching models
-
-You can switch models on the edit form at any time. Existing run history and analytics keep their original token and cost numbers - they are recorded at run time. The new model only applies to runs that start after you save.
-
-There is no "use whichever model is cheaper" option. The choice is explicit per agent.
+Run history and analytics keep the token and cost numbers recorded at run time, so they do not change when a new model is picked up.

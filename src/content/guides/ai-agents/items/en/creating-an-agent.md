@@ -13,7 +13,7 @@ Either way, the same edit form is what you save and edit afterwards. This page w
 
 ### Model
 
-Pick the LLM. See [Choosing a Model](#choosing-a-model).
+Agents always run on the latest z.ai GLM model. See [Choosing a Model](#choosing-a-model).
 
 ### Budget
 
