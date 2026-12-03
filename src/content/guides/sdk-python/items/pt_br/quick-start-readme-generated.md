@@ -6,20 +6,20 @@
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Create and configure the API client
+# Criar e configurar o cliente da API
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# REQUIRED: Set your API key (get this from your FastComments dashboard)
+# OBRIGATÓRIO: Defina sua chave de API (obtenha-a no seu painel do FastComments)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Create the API instance with the configured client
+# Criar a instância da API com o cliente configurado
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Now you can make authenticated API calls
+# Agora você pode fazer chamadas autenticadas à API
 try:
-    # Example: Add an SSO user
+    # Exemplo: Adicionar um usuário SSO
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,14 +31,14 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # Common errors:
-    # - 401: API key is missing or invalid
-    # - 400: Request validation failed
+    # Erros comuns:
+    # - 401: A chave de API está ausente ou é inválida
+    # - 400: A validação da requisição falhou
 ```
 
 ### Usando APIs Públicas (PublicApi)
 
-Endpoints públicos não requerem autenticação:
+Os endpoints públicos não requerem autenticação:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Count the comments awaiting moderation
+    # Contar os comentários aguardando moderação
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -85,7 +85,7 @@ O SDK inclui utilitários para gerar tokens SSO seguros:
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Create user data (id, email, and username are required)
+# Criar os dados do usuário (id, email e username são obrigatórios)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,13 +93,13 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Sign it with your API secret (HMAC-SHA256)
+# Assinar com seu segredo de API (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Generate the SSO token to pass to the widget or an API call
+# Gerar o token SSO para passar ao widget ou a uma chamada de API
 sso_token = sso.create_token()
 
-# Use this token in your frontend or pass to API calls
+# Use este token no seu frontend ou passe-o às chamadas de API
 print(f"SSO Token: {sso_token}")
 ```
 
@@ -122,7 +122,7 @@ sso_token = sso.create_token()
 O módulo `pubsub` permite assinar eventos de comentários em tempo real (novos comentários, votos, edições, notificações, etc.) por meio de um WebSocket, espelhando o `LiveEventSubscriber` do SDK Java do FastComments. Ele requer o extra `pubsub`, que adiciona um cliente WebSocket sobre o cliente de API gerado:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -139,15 +139,15 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # e.g. a UUID for this session
+    user_id_ws="a-unique-presence-id",  # ex.: um UUID para esta sessão
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # set to "eu" for the EU region
+    region=None,  # defina como "eu" para a região da UE
 )
 
-# ...later, when you no longer want updates:
+# ...mais tarde, quando você não quiser mais atualizações:
 result.close()
 ```
 
@@ -156,8 +156,8 @@ O subscriber executa a conexão em uma thread daemon em segundo plano, reconecta
 ### Problemas Comuns
 
 1. **Erro 401 "missing-api-key"**: Certifique-se de ter definido `config.api_key = {"api_key": "YOUR_KEY"}` antes de criar a instância do DefaultApi.
-2. **Classe de API errada**: Use `DefaultApi` para requisições autenticadas no servidor, `PublicApi` para requisições públicas/client-side e `ModerationApi` para requisições do painel de moderação.
+2. **Classe de API errada**: Use `DefaultApi` para requisições autenticadas do lado do servidor, `PublicApi` para requisições públicas/do lado do cliente e `ModerationApi` para requisições do painel do moderador.
 3. **Erros de importação**: Certifique-se de estar importando do módulo correto:
-   - Cliente de API: `from client import ...`
+   - Cliente da API: `from client import ...`
    - Utilitários SSO: `from sso import ...`
    - Assinaturas ao vivo: `from pubsub import ...` (requer o extra `pubsub`)

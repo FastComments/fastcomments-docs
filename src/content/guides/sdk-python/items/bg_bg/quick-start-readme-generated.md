@@ -1,19 +1,19 @@
 ### Използване на автентикирани API (DefaultApi)
 
-**Важно:** Трябва да зададете вашия API ключ на Configuration, преди да правите автентикирани заявки. Ако не го направите, заявките ще се провалят с грешка 401.
+**Важно:** Трябва да зададете своя API ключ в Configuration, преди да правите автентикирани заявки. Ако не го направите, заявките ще се провалят с грешка 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Създайте и конфигурирайте API клиента
+# Създаване и конфигуриране на API клиента
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# ЗАДЪЛЖИТЕЛНО: Задайте вашия API ключ (вземете го от вашия FastComments dashboard)
+# ЗАДЪЛЖИТЕЛНО: Задайте своя API ключ (вземете го от вашия FastComments dashboard)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Създайте API инстанцията с конфигурирания клиент
+# Създаване на API инстанция с конфигурирания клиент
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
@@ -33,7 +33,7 @@ except Exception as e:
     print(f"Error: {e}")
     # Чести грешки:
     # - 401: API ключът липсва или е невалиден
-    # - 400: Валидацията на заявката се провали
+    # - 400: Валидацията на заявката не беше успешна
 ```
 
 ### Използване на публични API (PublicApi)
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### Използване на дъборда за модериране (ModerationApi)
+### Използване на дашборда за модерация (ModerationApi)
 
-`ModerationApi` захранва дъборда на модератора. Методите се извикват от името на модератор чрез подаване на `sso` токен:
+`ModerationApi` захранва дашборда на модератора. Методите се извикват от името на модератор чрез подаване на `sso` токен:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Пребройте коментарите, чакащи модериране
+    # Брой на коментарите, чакащи модерация
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -80,12 +80,12 @@ except Exception as e:
 
 ### Използване на SSO (Single Sign-On)
 
-SDK включва помощни средства за генериране на сигурни SSO токени:
+SDK включва помощни средства за генериране на защитени SSO токени:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Създайте потребителски данни (id, email и username са задължителни)
+# Създаване на потребителски данни (id, email и username са задължителни)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -99,11 +99,11 @@ sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 # Генерирайте SSO токена, който да подадете на уиджета или на API повикване
 sso_token = sso.create_token()
 
-# Използвайте този токен във вашия фронтенд или го подайте на API повиквания
+# Използвайте този токен във вашия frontend или го подайте на API повиквания
 print(f"SSO Token: {sso_token}")
 ```
 
-За просто SSO (по-несигурно, за тестване):
+За просто SSO (по-малко сигурно, за тестване):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Абонаменти на живо (PubSub)
 
-Модулът `pubsub` ви позволява да се абонирате за събития с коментари в реално време (нови коментари, гласувания, редакции, известия и т.н.) през WebSocket, отразявайки `LiveEventSubscriber` на FastComments Java SDK. Изисква `pubsub` екстрата, която добавя WebSocket клиент върху генерирания API клиент:
+Модулът `pubsub` ви позволява да се абонирате за събития с коментари в реално време (нови коментари, гласове, редакции, известия и т.н.) чрез WebSocket, отразявайки `LiveEventSubscriber` на FastComments Java SDK. Изисква екстрата `pubsub`, която добавя WebSocket клиент върху генерирания API клиент:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Абонатът изпълнява връзката на фонов daemon нишка, прозрачно се свързва отново с jitter и извлича всички пропуснати събития, докато е бил прекъснат, от крайната точка на event-log при повторно свързване. Подайте незадължителен `can_see_comments` callback (`List[str] -> Dict[str, str]`, връщащ id-тата, които потребителят НЕ може да вижда), за да филтрирате събития за коментари, които потребителят няма право да разглежда. Задайте `disable_live_commenting=True`, за да направите `subscribe_to_changes` no-op, който връща `None`.
+Абонатът изпълнява връзката на фонов daemon нишка, прозрачно се свързва повторно с jitter и извлича всички пропуснати събития от крайната точка на event-log при повторно свързване. Подайте незадължителен callback `can_see_comments` (`List[str] -> Dict[str, str]`, връщащ id-тата, които потребителят НЕ може да вижда), за да филтрирате събития за коментари, които потребителят няма право да разглежда. Задайте `disable_live_commenting=True`, за да направите `subscribe_to_changes` no-op, който връща `None`.
 
 ### Чести проблеми
 
-1. **Грешка 401 "missing-api-key"**: Уверете се, че сте задали `config.api_key = {"api_key": "YOUR_KEY"}`, преди да създадете инстанцията на DefaultApi.
-2. **Грешен API клас**: Използвайте `DefaultApi` за сървърни автентикирани заявки, `PublicApi` за клиентски/публични заявки и `ModerationApi` за заявки към дъборда на модератора.
-3. **Грешки при импорт**: Уверете се, че импортирате от правилния модул:
+1. **Грешка 401 "missing-api-key"**: Уверете се, че сте задали `config.api_key = {"api_key": "YOUR_KEY"}` преди създаването на инстанцията DefaultApi.
+2. **Грешен API клас**: Използвайте `DefaultApi` за автентикирани заявки от страна на сървъра, `PublicApi` за заявки от клиента/публични заявки и `ModerationApi` за заявки към дашборда на модератора.
+3. **Грешки при импортиране**: Уверете се, че импортирате от правилния модул:
    - API клиент: `from client import ...`
    - SSO помощни средства: `from sso import ...`
-   - Абонаменти на живо: `from pubsub import ...` (изисква `pubsub` екстрата)
+   - Абонаменти на живо: `from pubsub import ...` (изисква екстрата `pubsub`)

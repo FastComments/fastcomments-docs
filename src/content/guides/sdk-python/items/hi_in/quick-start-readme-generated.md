@@ -1,6 +1,6 @@
-### प्रमाणित APIs (DefaultApi) का उपयोग करना
+### प्रमाणित APIs का उपयोग (DefaultApi)
 
-**महत्वपूर्ण:** प्रमाणित अनुरोध करने से पहले आपको Configuration पर अपनी API key सेट करनी होगी। यदि आप ऐसा नहीं करते, तो अनुरोध 401 त्रुटि के साथ विफल होंगे।
+**महत्वपूर्ण:** प्रमाणित अनुरोध करने से पहले आपको Configuration पर अपनी API key सेट करनी होगी। यदि आप ऐसा नहीं करते, तो अनुरोध 401 त्रुटि के साथ विफल हो जाएंगे।
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -10,7 +10,7 @@ from client.models import CreateAPISSOUserData
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# आवश्यक: अपनी API key सेट करें (यह अपने FastComments डैशबोर्ड से प्राप्त करें)
+# आवश्यक: अपनी API key सेट करें (यह FastComments डैशबोर्ड से प्राप्त करें)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
 # कॉन्फ़िगर किए गए क्लाइंट के साथ API इंस्टेंस बनाएं
@@ -33,10 +33,10 @@ except Exception as e:
     print(f"Error: {e}")
     # सामान्य त्रुटियाँ:
     # - 401: API key गायब या अमान्य है
-    # - 400: अनुरोध सत्यापन विफल हुआ
+    # - 400: अनुरोध सत्यापन विफल रहा
 ```
 
-### सार्वजनिक APIs (PublicApi) का उपयोग करना
+### सार्वजनिक APIs का उपयोग (PublicApi)
 
 सार्वजनिक एंडपॉइंट्स को प्रमाणीकरण की आवश्यकता नहीं होती:
 
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### मॉडरेशन डैशबोर्ड (ModerationApi) का उपयोग करना
+### मॉडरेशन डैशबोर्ड का उपयोग (ModerationApi)
 
-`ModerationApi` मॉडरेटर डैशबोर्ड को संचालित करता है। मेथड्स को एक `sso` टोकन पास करके मॉडरेटर की ओर से कॉल किया जाता है:
+`ModerationApi` मॉडरेटर डैशबोर्ड को संचालित करती है। मेथड्स को एक `sso` टोकन पास करके मॉडरेटर की ओर से कॉल किया जाता है:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,16 +71,16 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # मॉडरेशन के लिए प्रतीक्षारत टिप्पणियों की गिनती करें
+    # मॉडरेशन के लिए प्रतीक्षित टिप्पणियों की गिनती करें
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
     print(f"Error: {e}")
 ```
 
-### SSO (Single Sign-On) का उपयोग करना
+### SSO का उपयोग (Single Sign-On)
 
-SDK में सुरक्षित SSO टोकन जेनरेट करने के लिए यूटिलिटीज़ शामिल हैं:
+SDK में सुरक्षित SSO टोकन जनरेट करने के लिए यूटिलिटीज़ शामिल हैं:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
@@ -93,10 +93,10 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# इसे अपनी API secret (HMAC-SHA256) से साइन करें
+# इसे अपनी API secret से साइन करें (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# विजेट या API कॉल को पास करने के लिए SSO टोकन जेनरेट करें
+# विजेट या API कॉल को पास करने के लिए SSO टोकन जनरेट करें
 sso_token = sso.create_token()
 
 # इस टोकन का उपयोग अपने फ्रंटएंड में करें या API कॉल को पास करें
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### लाइव सब्सक्रिप्शन (PubSub)
 
-`pubsub` मॉड्यूल आपको WebSocket के माध्यम से रीयल-टाइम टिप्पणी घटनाओं (नई टिप्पणियाँ, वोट, संपादन, सूचनाएँ आदि) की सदस्यता लेने की सुविधा देता है, जो FastComments Java SDK के `LiveEventSubscriber` को दर्शाता है। इसे `pubsub` एक्स्ट्रा की आवश्यकता होती है, जो जेनरेट किए गए API क्लाइंट के ऊपर एक WebSocket क्लाइंट जोड़ता है:
+`pubsub` मॉड्यूल आपको WebSocket के माध्यम से रीयल-टाइम टिप्पणी घटनाओं (नई टिप्पणियाँ, वोट, संपादन, सूचनाएँ आदि) की सदस्यता लेने की सुविधा देता है, जो FastComments Java SDK के `LiveEventSubscriber` को दर्शाता है। इसके लिए `pubsub` एक्स्ट्रा आवश्यक है, जो जनरेट किए गए API क्लाइंट के ऊपर एक WebSocket क्लाइंट जोड़ता है:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -139,7 +139,7 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # जैसे इस सत्र के लिए एक UUID
+    user_id_ws="a-unique-presence-id",  # उदाहरण के लिए इस सत्र के लिए एक UUID
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
@@ -151,7 +151,7 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-सब्सक्राइबर कनेक्शन को एक बैकग्राउंड डेमन थ्रेड पर चलाता है, जिटर के साथ पारदर्शी रूप से पुनः कनेक्ट होता है, और पुनः कनेक्ट होने पर डिस्कनेक्ट के दौरान छूटी हुई घटनाओं को event-log एंडपॉइंट से प्राप्त करता है। उन टिप्पणियों की घटनाओं को फ़िल्टर करने के लिए एक वैकल्पिक `can_see_comments` कॉलबैक (`List[str] -> Dict[str, str]`, जो वे ids लौटाता है जिन्हें उपयोगकर्ता देख नहीं सकता) पास करें जिन्हें देखने की उपयोगकर्ता को अनुमति नहीं है। `subscribe_to_changes` को एक no-op बनाने के लिए जो `None` लौटाए, `disable_live_commenting=True` सेट करें।
+सब्सक्राइबर कनेक्शन को एक बैकग्राउंड डेमन थ्रेड पर चलाता है, जिटर के साथ पारदर्शी रूप से पुनः कनेक्ट होता है, और पुनः कनेक्ट होने पर डिस्कनेक्ट के दौरान छूटी हुई घटनाओं को event-log एंडपॉइंट से प्राप्त करता है। उन टिप्पणियों की घटनाओं को फ़िल्टर करने के लिए एक वैकल्पिक `can_see_comments` कॉलबैक (`List[str] -> Dict[str, str]`, जो उन ids को लौटाता है जिन्हें उपयोगकर्ता नहीं देख सकता) पास करें जिन्हें उपयोगकर्ता देखने के लिए अधिकृत नहीं है। `subscribe_to_changes` को एक no-op बनाने के लिए जो `None` लौटाए, `disable_live_commenting=True` सेट करें।
 
 ### सामान्य समस्याएँ
 

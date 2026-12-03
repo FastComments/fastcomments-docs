@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Verwendung des Moderations-Dashboards (ModerationApi)
 
-Die `ModerationApi` bildet das Kernstück des Moderator-Dashboards. Methoden werden im Namen eines Moderators aufgerufen, indem ein `sso`-Token übergeben wird:
+Die `ModerationApi` betreibt das Moderator-Dashboard. Methoden werden im Namen eines Moderators aufgerufen, indem ein `sso`-Token übergeben wird:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -96,10 +96,10 @@ user_data = SecureSSOUserData(
 # Mit Ihrem API-Geheimnis signieren (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Das SSO-Token generieren, das an das Widget oder einen API-Aufruf übergeben wird
+# SSO-Token generieren, um ihn an das Widget oder einen API-Aufruf zu übergeben
 sso_token = sso.create_token()
 
-# Verwenden Sie dieses Token in Ihrem Frontend oder übergeben Sie es an API-Aufrufe
+# Verwenden Sie diesen Token in Ihrem Frontend oder übergeben Sie ihn an API-Aufrufe
 print(f"SSO Token: {sso_token}")
 ```
 
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Live-Abonnements (PubSub)
 
-Das `pubsub`-Modul ermöglicht es Ihnen, Echtzeit-Kommentarereignisse (neue Kommentare, Stimmen, Bearbeitungen, Benachrichtigungen usw.) über ein WebSocket zu abonnieren, analog zum `LiveEventSubscriber` des FastComments Java SDK. Es erfordert das `pubsub`-Extra, das einen WebSocket-Client über dem generierten API-Client hinzufügt:
+Das `pubsub`-Modul ermöglicht es Ihnen, Echtzeit-Kommentarereignisse (neue Kommentare, Votes, Bearbeitungen, Benachrichtigungen usw.) über einen WebSocket zu abonnieren, analog zum `LiveEventSubscriber` des FastComments Java SDK. Es erfordert das `pubsub`-Extra, das einen WebSocket-Client auf dem generierten API-Client hinzufügt:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,11 +151,11 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Der Subscriber betreibt die Verbindung in einem Hintergrund-Daemon-Thread, verbindet sich transparent mit Jitter neu und ruft beim Wiederverbinden alle verpassten Ereignisse vom Event-Log-Endpunkt ab. Übergeben Sie einen optionalen `can_see_comments`-Callback (`List[str] -> Dict[str, str]`, der die IDs zurückgibt, die der Benutzer NICHT sehen darf), um Ereignisse für Kommentare herauszufiltern, die der Benutzer nicht sehen darf. Setzen Sie `disable_live_commenting=True`, um `subscribe_to_changes` zu einem No-Op zu machen, das `None` zurückgibt.
+Der Subscriber betreibt die Verbindung in einem Hintergrund-Daemon-Thread, verbindet sich transparent mit Jitter neu und ruft beim Wiederverbinden alle Ereignisse ab, die während der Trennung vom Event-Log-Endpunkt verpasst wurden. Übergeben Sie einen optionalen `can_see_comments`-Callback (`List[str] -> Dict[str, str]`, der die IDs zurückgibt, die der Benutzer NICHT sehen darf), um Ereignisse für Kommentare herauszufiltern, die der Benutzer nicht sehen darf. Setzen Sie `disable_live_commenting=True`, um `subscribe_to_changes` zu einem No-Op zu machen, das `None` zurückgibt.
 
 ### Häufige Probleme
 
-1. **401-Fehler „missing-api-key"**: Stellen Sie sicher, dass Sie `config.api_key = {"api_key": "YOUR_KEY"}` festgelegt haben, bevor Sie die DefaultApi-Instanz erstellen.
+1. **401 "missing-api-key"-Fehler**: Stellen Sie sicher, dass Sie `config.api_key = {"api_key": "YOUR_KEY"}` festgelegt haben, bevor Sie die DefaultApi-Instanz erstellen.
 2. **Falsche API-Klasse**: Verwenden Sie `DefaultApi` für serverseitige authentifizierte Anfragen, `PublicApi` für clientseitige/öffentliche Anfragen und `ModerationApi` für Moderator-Dashboard-Anfragen.
 3. **Importfehler**: Stellen Sie sicher, dass Sie aus dem richtigen Modul importieren:
    - API-Client: `from client import ...`

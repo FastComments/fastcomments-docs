@@ -58,7 +58,7 @@ except Exception as e:
 
 ### שימוש בלוח הבקרה לפיקוח (ModerationApi)
 
-ה-`ModerationApi` מפעיל את לוח הבקרה למפקחים. מתודות נקראות בשם מפקח על ידי העברת טוקן `sso`:
+ה-`ModerationApi` מפעיל את לוח הבקרה למפקחים. מתודות נקראות בשם מפקח על ידי העברת אסימון `sso`:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -80,7 +80,7 @@ except Exception as e:
 
 ### שימוש ב-SSO (כניסה יחידה)
 
-ה-SDK כולל כלי עזר ליצירת טוקני SSO מאובטחים:
+ה-SDK כולל כלי עזר ליצירת אסימוני SSO מאובטחים:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### מנויים חיים (PubSub)
 
-מודול ה-`pubsub` מאפשר לך להירשם לאירועי תגובות בזמן אמת (תגובות חדשות, הצבעות, עריכות, התראות וכו') באמצעות WebSocket, בדומה ל-`LiveEventSubscriber` של ה-SDK של FastComments ל-Java. הוא דורש את התוסף `pubsub`, שמוסיף לקוח WebSocket מעל לקוח ה-API שנוצר:
+מודול ה-`pubsub` מאפשר לך להירשם לאירועי תגובות בזמן אמת (תגובות חדשות, הצבעות, עריכות, התראות וכו') באמצעות WebSocket, בדומה ל-`LiveEventSubscriber` של ה-FastComments Java SDK. הוא דורש את התוסף `pubsub`, המוסיף לקוח WebSocket מעל לקוח ה-API שנוצר:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-המנוי מריץ את החיבור ברקע ב-thread מסוג daemon, מתחבר מחדש באופן שקוף עם jitter, ומביא אירועים שהוחמצו בזמן הניתוק מנקודת הקצה של יומן האירועים בעת ההתחברות מחדש. ניתן להעביר callback אופציונלי `can_see_comments` (`List[str] -> Dict[str, str]`, שמחזיר את המזהים שהמשתמש אינו רשאי לראות) כדי לסנן אירועים עבור תגובות שהמשתמש אינו מורשה לצפות בהן. הגדרת `disable_live_commenting=True` הופכת את `subscribe_to_changes` לפעולה ריקה שמחזירה `None`.
+המנוי מריץ את החיבור ברקע ב-thread מסוג daemon, מתחבר מחדש באופן שקוף עם jitter, ומביא אירועים שהוחמצו בזמן הניתוק מנקודת הקצה של event-log בעת התחברות מחדש. ניתן להעביר callback אופציונלי `can_see_comments` (`List[str] -> Dict[str, str]`, המחזיר את המזהים שהמשתמש אינו רשאי לראות) כדי לסנן אירועים עבור תגובות שהמשתמש אינו מורשה לצפות בהן. הגדרת `disable_live_commenting=True` הופכת את `subscribe_to_changes` לפעולה ללא אפקט שמחזירה `None`.
 
 ### בעיות נפוצות
 
 1. **שגיאת 401 "missing-api-key"**: ודא שהגדרת `config.api_key = {"api_key": "YOUR_KEY"}` לפני יצירת מופע ה-DefaultApi.
-2. **מחלקת API שגויה**: השתמש ב-`DefaultApi` לבקשות מאומתות בצד השרת, ב-`PublicApi` לבקשות ציבוריות בצד הלקוח, וב-`ModerationApi` לבקשות של לוח הבקרה למפקחים.
+2. **מחלקת API שגויה**: השתמש ב-`DefaultApi` לבקשות מאומתות בצד השרת, ב-`PublicApi` לבקשות ציבוריות/בצד הלקוח, וב-`ModerationApi` לבקשות לוח בקרה למפקחים.
 3. **שגיאות ייבוא**: ודא שאתה מייבא מהמודול הנכון:
    - לקוח API: `from client import ...`
-   - כלי עזר של SSO: `from sso import ...`
+   - כלי עזר SSO: `from sso import ...`
    - מנויים חיים: `from pubsub import ...` (דורש את התוסף `pubsub`)

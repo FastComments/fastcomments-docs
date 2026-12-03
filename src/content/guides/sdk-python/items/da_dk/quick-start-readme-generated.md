@@ -1,6 +1,6 @@
 ### Brug af autentificerede API'er (DefaultApi)
 
-**Vigtigt:** Du skal angive din API-nøgle i Configuration, før du foretager autentificerede kald. Hvis du ikke gør det, vil kaldene fejle med en 401-fejl.
+**Vigtigt:** Du skal angive din API-nøgle i Configuration, før du laver autentificerede kald. Hvis du ikke gør det, vil kaldene fejle med en 401-fejl.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -17,7 +17,7 @@ config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Nu kan du foretage autentificerede API-kald
+# Nu kan du lave autentificerede API-kald
 try:
     # Eksempel: Tilføj en SSO-bruger
     user_data = CreateAPISSOUserData(
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### Brug af moderationsdashboardet (ModerationApi)
+### Brug af modereringsdashboardet (ModerationApi)
 
-`ModerationApi` driver moderationsdashboardet. Metoder kaldes på vegne af en moderator ved at sende et `sso`-token:
+`ModerationApi` driver moderatordashboardet. Metoder kaldes på vegne af en moderator ved at sende et `sso`-token:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Tæl de kommentarer, der venter på moderation
+    # Tæl de kommentarer, der venter på moderering
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 Live-abonnementer (PubSub)
 
-Modulet `pubsub` lader dig abonnere på realtidsbegivenheder for kommentarer (nye kommentarer, stemmer, redigeringer, notifikationer osv.) over en WebSocket og spejler FastComments Java SDK's `LiveEventSubscriber`. Det kræver `pubsub`-extra'en, som tilføjer en WebSocket-klient oven på den genererede API-klient:
+Modulet `pubsub` lader dig abonnere på realtidshændelser for kommentarer (nye kommentarer, stemmer, redigeringer, notifikationer osv.) over en WebSocket og spejler FastComments Java SDK's `LiveEventSubscriber`. Det kræver `pubsub`-extra'en, som tilføjer en WebSocket-klient oven på den genererede API-klient:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,12 +151,12 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Subscriber'en kører forbindelsen på en baggrunds-daemon-tråd, genopretter forbindelsen transparent med jitter og henter ved genoprettelse alle begivenheder, der er gået tabt, mens der ikke var forbindelse, fra event-log-endpointet. Send en valgfri `can_see_comments`-callback (`List[str] -> Dict[str, str]`, som returnerer de id'er, brugeren IKKE må se) for at filtrere begivenheder for kommentarer, som brugeren ikke har tilladelse til at se. Sæt `disable_live_commenting=True` for at gøre `subscribe_to_changes` til en no-op, der returnerer `None`.
+Subscriber'en kører forbindelsen på en baggrunds-daemon-tråd, genopretter forbindelsen transparent med jitter og henter ved genoprettelse alle hændelser, der er gået tabt, mens forbindelsen var nede, fra event-log-endpointet. Send en valgfri `can_see_comments`-callback (`List[str] -> Dict[str, str]`, som returnerer de id'er, brugeren IKKE må se) for at filtrere hændelser for kommentarer, som brugeren ikke har tilladelse til at se, væk. Sæt `disable_live_commenting=True` for at gøre `subscribe_to_changes` til en no-op, der returnerer `None`.
 
 ### Almindelige problemer
 
 1. **401 "missing-api-key"-fejl**: Sørg for, at du har sat `config.api_key = {"api_key": "YOUR_KEY"}`, før du opretter DefaultApi-instansen.
-2. **Forkert API-klasse**: Brug `DefaultApi` til server-side autentificerede kald, `PublicApi` til klient-side/offentlige kald og `ModerationApi` til kald fra moderationsdashboardet.
+2. **Forkert API-klasse**: Brug `DefaultApi` til autentificerede kald på serversiden, `PublicApi` til kald på klientsiden/offentlige kald og `ModerationApi` til moderatordashboard-kald.
 3. **Importfejl**: Sørg for, at du importerer fra det korrekte modul:
    - API-klient: `from client import ...`
    - SSO-værktøjer: `from sso import ...`

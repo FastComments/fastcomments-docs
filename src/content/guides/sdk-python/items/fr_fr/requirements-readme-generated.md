@@ -4,5 +4,5 @@ L'installation de base repose uniquement sur la bibliothèque standard et fourni
 `pydantic >= 2.0.0` et `typing-extensions >= 4.0.0` :
 
 ```bash
-pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```

@@ -1,22 +1,22 @@
 ### Installer fra GitHub
 
-Installer direkte fra et release-tag (anbefalet, fuldt reproducerbart):
+Installer direkte fra en release-tag (anbefalet, fuldt reproducerbart):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
 ```
 
-Fastlås tagget frem for en branch, så builds er deterministiske. Samme form virker i `requirements.txt`:
+Fastgør tagget frem for en branch, så builds er deterministiske. Samme form virker i `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
 ```
 
-Hvert taggede [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) har også en bygget wheel vedhæftet, hvis du foretrækker at installere en binær artefakt direkte.
+Hver tagget [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) har også en bygget wheel vedhæftet, hvis du foretrækker at installere en binær artefakt direkte.
 
 ### Bibliotekets indhold
 
-Dette bibliotek indeholder to moduler: den genererede API-klient og core Python-biblioteket, som indeholder håndskrevne utilities, der gør det lettere at arbejde med API'en, herunder SSO-understøttelse.
+Dette bibliotek indeholder to moduler: den genererede API-klient og core Python-biblioteket, som indeholder håndskrevne utilities, der gør det lettere at arbejde med API'en, herunder SSO-support.
 
 - [API Client Library Docs](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
 - [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)

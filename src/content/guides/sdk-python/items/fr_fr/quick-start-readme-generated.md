@@ -1,6 +1,6 @@
 ### Utilisation des API authentifiées (DefaultApi)
 
-**Important :** Vous devez définir votre clé API sur la Configuration avant d'effectuer des requêtes authentifiées. Sinon, les requêtes échoueront avec une erreur 401.
+**Important :** Vous devez définir votre clé API sur la Configuration avant de faire des requêtes authentifiées. Sinon, les requêtes échoueront avec une erreur 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Utilisation du tableau de bord de modération (ModerationApi)
 
-La `ModerationApi` alimente le tableau de bord du modérateur. Les méthodes sont appelées au nom d'un modérateur en passant un jeton `sso` :
+Le `ModerationApi` alimente le tableau de bord du modérateur. Les méthodes sont appelées au nom d'un modérateur en passant un jeton `sso` :
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -122,7 +122,7 @@ sso_token = sso.create_token()
 Le module `pubsub` vous permet de vous abonner aux événements de commentaires en temps réel (nouveaux commentaires, votes, modifications, notifications, etc.) via un WebSocket, à l'image du `LiveEventSubscriber` du SDK Java FastComments. Il nécessite l'extra `pubsub`, qui ajoute un client WebSocket au client API généré :
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,7 +151,7 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Le subscriber exécute la connexion sur un thread démon en arrière-plan, se reconnecte de manière transparente avec un jitter, et récupère les événements manqués pendant la déconnexion depuis le point de terminaison du journal d'événements lors de la reconnexion. Passez un callback optionnel `can_see_comments` (`List[str] -> Dict[str, str]`, retournant les ids que l'utilisateur ne doit PAS voir) pour filtrer les événements des commentaires que l'utilisateur n'est pas autorisé à consulter. Définissez `disable_live_commenting=True` pour que `subscribe_to_changes` devienne un no-op retournant `None`.
+Le subscriber exécute la connexion sur un thread daemon en arrière-plan, se reconnecte de manière transparente avec un jitter, et récupère les événements manqués pendant la déconnexion depuis le point de terminaison event-log lors de la reconnexion. Passez un callback optionnel `can_see_comments` (`List[str] -> Dict[str, str]`, retournant les ids que l'utilisateur ne peut PAS voir) pour filtrer les événements des commentaires que l'utilisateur n'est pas autorisé à consulter. Définissez `disable_live_commenting=True` pour transformer `subscribe_to_changes` en no-op qui retourne `None`.
 
 ### Problèmes courants
 

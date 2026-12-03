@@ -1,4 +1,4 @@
-### 認証付きAPIの使用 (DefaultApi)
+### 認証付きAPIの利用 (DefaultApi)
 
 **重要:** 認証付きリクエストを行う前に、ConfigurationにAPIキーを設定する必要があります。設定しない場合、リクエストは401エラーで失敗します。
 
@@ -6,20 +6,20 @@
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# APIクライアントを作成して設定
+# APIクライアントを作成・設定する
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# 必須: APIキーを設定（FastCommentsダッシュボードから取得してください）
+# 必須: APIキーを設定する(FastCommentsダッシュボードから取得してください)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# 設定済みのクライアントでAPIインスタンスを作成
+# 設定済みのクライアントでAPIインスタンスを作成する
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
 # これで認証付きAPI呼び出しが可能になります
 try:
-    # 例: SSOユーザーを追加
+    # 例: SSOユーザーを追加する
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -36,7 +36,7 @@ except Exception as e:
     # - 400: リクエストのバリデーションに失敗
 ```
 
-### 公開APIの使用 (PublicApi)
+### 公開APIの利用 (PublicApi)
 
 公開エンドポイントは認証を必要としません:
 
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### モデレーションダッシュボードの使用 (ModerationApi)
+### モデレーションダッシュボードの利用 (ModerationApi)
 
-`ModerationApi` はモデレーターダッシュボードを支えています。メソッドは `sso` トークンを渡すことでモデレーターに代わって呼び出されます:
+`ModerationApi` はモデレーターダッシュボードを支えています。メソッドは `sso` トークンを渡すことで、モデレーターの代理として呼び出されます:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,21 +71,21 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # モデレーション待ちのコメントをカウント
+    # モデレーション待ちのコメント数を取得する
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
     print(f"Error: {e}")
 ```
 
-### SSO (シングルサインオン) の使用
+### SSO (シングルサインオン) の利用
 
-SDKには安全なSSOトークンを生成するためのユーティリティが含まれています:
+SDKには、セキュアなSSOトークンを生成するユーティリティが含まれています:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# ユーザーデータを作成（id、email、usernameは必須）
+# ユーザーデータを作成する(id、email、usernameは必須)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,17 +93,17 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# APIシークレットで署名（HMAC-SHA256）
+# APIシークレットで署名する(HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# ウィジェットやAPI呼び出しに渡すSSOトークンを生成
+# ウィジェットやAPI呼び出しに渡すSSOトークンを生成する
 sso_token = sso.create_token()
 
 # このトークンをフロントエンドで使用するか、API呼び出しに渡してください
 print(f"SSO Token: {sso_token}")
 ```
 
-シンプルなSSO（セキュリティが低く、テスト用）の場合:
+シンプルなSSOの場合(セキュリティが低く、テスト用):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### ライブサブスクリプション (PubSub)
 
-`pubsub` モジュールを使用すると、WebSocket経由でリアルタイムのコメントイベント（新規コメント、投票、編集、通知など）を購読できます。これはFastComments Java SDKの `LiveEventSubscriber` をミラーリングしたものです。生成されたAPIクライアントの上にWebSocketクライアントを追加する `pubsub` エクストラが必要です:
+`pubsub` モジュールを使用すると、WebSocket経由でリアルタイムのコメントイベント(新規コメント、投票、編集、通知など)を購読できます。これはFastComments Java SDKの `LiveEventSubscriber` をミラーリングしたものです。生成されたAPIクライアントの上にWebSocketクライアントを追加する `pubsub` エクストラが必要です:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-サブスクライバーはバックグラウンドのデーモンスレッド上で接続を実行し、ジッター付きで透過的に再接続し、切断中に発生したイベントを再接続時にイベントログエンドポイントから取得します。ユーザーが閲覧を許可されていないコメントのイベントをフィルタリングするには、オプションの `can_see_comments` コールバック（`List[str] -> Dict[str, str]`、ユーザーが閲覧できないIDを返す）を渡します。`disable_live_commenting=True` を設定すると、`subscribe_to_changes` は `None` を返すno-opになります。
+サブスクライバーはバックグラウンドのデーモンスレッド上で接続を実行し、ジッター付きで透過的に再接続し、切断中に発生したイベントを再接続時にイベントログエンドポイントから取得します。ユーザーが閲覧を許可されていないコメントのイベントをフィルタリングするには、オプションの `can_see_comments` コールバック(`List[str] -> Dict[str, str]`、ユーザーが閲覧できないIDを返す)を渡します。`disable_live_commenting=True` を設定すると、`subscribe_to_changes` は `None` を返すno-opになります。
 
 ### よくある問題
 
 1. **401 "missing-api-key" エラー**: DefaultApiインスタンスを作成する前に `config.api_key = {"api_key": "YOUR_KEY"}` を設定していることを確認してください。
-2. **誤ったAPIクラスの使用**: サーバーサイドの認証付きリクエストには `DefaultApi`、クライアントサイド/公開リクエストには `PublicApi`、モデレーターダッシュボードのリクエストには `ModerationApi` を使用してください。
+2. **APIクラスの誤り**: サーバーサイドの認証付きリクエストには `DefaultApi` を、クライアントサイド/公開リクエストには `PublicApi` を、モデレーターダッシュボードのリクエストには `ModerationApi` を使用してください。
 3. **インポートエラー**: 正しいモジュールからインポートしていることを確認してください:
    - APIクライアント: `from client import ...`
    - SSOユーティリティ: `from sso import ...`
-   - ライブサブスクリプション: `from pubsub import ...`（`pubsub` エクストラが必要）
+   - ライブサブスクリプション: `from pubsub import ...` (`pubsub` エクストラが必要)

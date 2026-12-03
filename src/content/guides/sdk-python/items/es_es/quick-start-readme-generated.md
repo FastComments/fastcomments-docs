@@ -1,25 +1,25 @@
 ### Uso de APIs autenticadas (DefaultApi)
 
-**Importante:** Debe establecer su clave API en la Configuration antes de realizar solicitudes autenticadas. Si no lo hace, las solicitudes fallarán con un error 401.
+**Importante:** Debe configurar su clave API en la Configuration antes de realizar solicitudes autenticadas. Si no lo hace, las solicitudes fallarán con un error 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Crear y configurar el cliente de la API
+# Create and configure the API client
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# OBLIGATORIO: Establezca su clave API (obténgala desde su panel de FastComments)
+# REQUIRED: Set your API key (get this from your FastComments dashboard)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Crear la instancia de la API con el cliente configurado
+# Create the API instance with the configured client
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Ahora puede realizar llamadas autenticadas a la API
+# Now you can make authenticated API calls
 try:
-    # Ejemplo: Añadir un usuario SSO
+    # Example: Add an SSO user
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,9 +31,9 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # Errores comunes:
-    # - 401: La clave API falta o no es válida
-    # - 400: La validación de la solicitud falló
+    # Common errors:
+    # - 401: API key is missing or invalid
+    # - 400: Request validation failed
 ```
 
 ### Uso de APIs públicas (PublicApi)
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Contar los comentarios pendientes de moderación
+    # Count the comments awaiting moderation
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -85,7 +85,7 @@ El SDK incluye utilidades para generar tokens SSO seguros:
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Crear los datos del usuario (id, email y username son obligatorios)
+# Create user data (id, email, and username are required)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,13 +93,13 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Firmarlo con su secreto API (HMAC-SHA256)
+# Sign it with your API secret (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Generar el token SSO para pasarlo al widget o a una llamada de la API
+# Generate the SSO token to pass to the widget or an API call
 sso_token = sso.create_token()
 
-# Use este token en su frontend o páselo a las llamadas de la API
+# Use this token in your frontend or pass to API calls
 print(f"SSO Token: {sso_token}")
 ```
 
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Suscripciones en vivo (PubSub)
 
-El módulo `pubsub` le permite suscribirse a eventos de comentarios en tiempo real (nuevos comentarios, votos, ediciones, notificaciones, etc.) a través de un WebSocket, reflejando el `LiveEventSubscriber` del SDK de Java de FastComments. Requiere el extra `pubsub`, que añade un cliente WebSocket sobre el cliente de la API generado:
+El módulo `pubsub` le permite suscribirse a eventos de comentarios en tiempo real (nuevos comentarios, votos, ediciones, notificaciones, etc.) a través de un WebSocket, reflejando el `LiveEventSubscriber` del SDK de Java de FastComments. Requiere el extra `pubsub`, que añade un cliente WebSocket sobre el cliente API generado:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -139,25 +139,25 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # p. ej., un UUID para esta sesión
+    user_id_ws="a-unique-presence-id",  # e.g. a UUID for this session
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # establézcalo en "eu" para la región de la UE
+    region=None,  # set to "eu" for the EU region
 )
 
-# ...más tarde, cuando ya no desee recibir actualizaciones:
+# ...later, when you no longer want updates:
 result.close()
 ```
 
-El suscriptor ejecuta la conexión en un hilo daemon en segundo plano, se reconecta de forma transparente con jitter y obtiene cualquier evento perdido durante la desconexión desde el endpoint de event-log al reconectar. Pase un callback opcional `can_see_comments` (`List[str] -> Dict[str, str]`, que devuelve los ids que el usuario NO puede ver) para filtrar los eventos de comentarios que el usuario no tiene permitido ver. Establezca `disable_live_commenting=True` para que `subscribe_to_changes` sea una operación nula que devuelve `None`.
+El suscriptor ejecuta la conexión en un hilo daemon en segundo plano, se reconecta de forma transparente con jitter y obtiene cualquier evento perdido durante la desconexión desde el endpoint del registro de eventos al reconectar. Pase un callback opcional `can_see_comments` (`List[str] -> Dict[str, str]`, que devuelve los ids que el usuario NO puede ver) para filtrar los eventos de comentarios que el usuario no tiene permitido ver. Establezca `disable_live_commenting=True` para que `subscribe_to_changes` sea una operación nula que devuelve `None`.
 
 ### Problemas comunes
 
-1. **Error 401 "missing-api-key"**: Asegúrese de establecer `config.api_key = {"api_key": "YOUR_KEY"}` antes de crear la instancia de DefaultApi.
-2. **Clase de API incorrecta**: Use `DefaultApi` para solicitudes autenticadas del lado del servidor, `PublicApi` para solicitudes públicas/del lado del cliente, y `ModerationApi` para solicitudes del panel del moderador.
+1. **Error 401 "missing-api-key"**: Asegúrese de configurar `config.api_key = {"api_key": "YOUR_KEY"}` antes de crear la instancia de DefaultApi.
+2. **Clase API incorrecta**: Use `DefaultApi` para solicitudes autenticadas del lado del servidor, `PublicApi` para solicitudes públicas/del lado del cliente, y `ModerationApi` para solicitudes del panel del moderador.
 3. **Errores de importación**: Asegúrese de importar desde el módulo correcto:
-   - Cliente de la API: `from client import ...`
+   - Cliente API: `from client import ...`
    - Utilidades SSO: `from sso import ...`
    - Suscripciones en vivo: `from pubsub import ...` (necesita el extra `pubsub`)

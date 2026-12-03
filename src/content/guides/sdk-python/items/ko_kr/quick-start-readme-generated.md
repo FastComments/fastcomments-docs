@@ -1,6 +1,6 @@
 ### 인증 API 사용하기 (DefaultApi)
 
-**중요:** 인증이 필요한 요청을 보내기 전에 Configuration에 API 키를 설정해야 합니다. 설정하지 않으면 요청이 401 오류와 함께 실패합니다.
+**중요:** 인증이 필요한 요청을 보내기 전에 Configuration에 API 키를 설정해야 합니다. 설정하지 않으면 요청이 401 오류로 실패합니다.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### 검열 대시보드 사용하기 (ModerationApi)
+### 검토 대시보드 사용하기 (ModerationApi)
 
-`ModerationApi`는 검열자 대시보드를 구동합니다. 메서드는 `sso` 토큰을 전달하여 검열자를 대신해 호출됩니다:
+`ModerationApi`는 모더레이터 대시보드를 구동합니다. 메서드는 `sso` 토큰을 전달하여 모더레이터를 대신해 호출됩니다:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # 검열 대기 중인 댓글 수 세기
+    # 검토 대기 중인 댓글 수 조회
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -80,7 +80,7 @@ except Exception as e:
 
 ### SSO (Single Sign-On) 사용하기
 
-SDK에는 안전한 SSO 토큰을 생성하기 위한 유틸리티가 포함되어 있습니다:
+SDK에는 보안 SSO 토큰을 생성하기 위한 유틸리티가 포함되어 있습니다:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### 실시간 구독 (PubSub)
 
-`pubsub` 모듈을 사용하면 WebSocket을 통해 실시간 댓글 이벤트(새 댓글, 투표, 편집, 알림 등)를 구독할 수 있으며, FastComments Java SDK의 `LiveEventSubscriber`를 미러링합니다. 생성된 API 클라이언트 위에 WebSocket 클라이언트를 추가하는 `pubsub` extra가 필요합니다:
+`pubsub` 모듈을 사용하면 WebSocket을 통해 실시간 댓글 이벤트(새 댓글, 투표, 수정, 알림 등)를 구독할 수 있으며, FastComments Java SDK의 `LiveEventSubscriber`와 유사합니다. 생성된 API 클라이언트 위에 WebSocket 클라이언트를 추가하는 `pubsub` extra가 필요합니다:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -139,7 +139,7 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # 예: 이 세션을 위한 UUID
+    user_id_ws="a-unique-presence-id",  # 예: 이 세션용 UUID
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
@@ -156,7 +156,7 @@ result.close()
 ### 일반적인 문제
 
 1. **401 "missing-api-key" 오류**: DefaultApi 인스턴스를 생성하기 전에 `config.api_key = {"api_key": "YOUR_KEY"}`를 설정했는지 확인하세요.
-2. **잘못된 API 클래스**: 서버 측 인증 요청에는 `DefaultApi`, 클라이언트 측/공개 요청에는 `PublicApi`, 검열자 대시보드 요청에는 `ModerationApi`를 사용하세요.
+2. **잘못된 API 클래스**: 서버 측 인증 요청에는 `DefaultApi`, 클라이언트 측/공개 요청에는 `PublicApi`, 모더레이터 대시보드 요청에는 `ModerationApi`를 사용하세요.
 3. **임포트 오류**: 올바른 모듈에서 임포트하고 있는지 확인하세요:
    - API 클라이언트: `from client import ...`
    - SSO 유틸리티: `from sso import ...`

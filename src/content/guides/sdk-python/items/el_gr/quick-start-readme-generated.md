@@ -1,6 +1,6 @@
-### Χρήση πιστοποιημένων API (DefaultApi)
+### Χρήση Πιστοποιημένων APIs (DefaultApi)
 
-**Σημαντικό:** Πρέπει να ορίσετε το κλειδί API σας στη Configuration πριν κάνετε πιστοποιημένα αιτήματα. Αν δεν το κάνετε, τα αιτήματα θα αποτύχουν με σφάλμα 401.
+**Σημαντικό:** Πρέπει να ορίσετε το API key σας στο Configuration πριν κάνετε πιστοποιημένα αιτήματα. Αν δεν το κάνετε, τα αιτήματα θα αποτύχουν με σφάλμα 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -10,7 +10,7 @@ from client.models import CreateAPISSOUserData
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# ΑΠΑΙΤΗΤΟ: Ορίστε το κλειδί API σας (το λαμβάνετε από το dashboard του FastComments)
+# ΑΠΑΙΤΕΙΤΑΙ: Ορίστε το API key σας (το παίρνετε από το dashboard του FastComments)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
 # Δημιουργία του API instance με τον ρυθμισμένο client
@@ -32,11 +32,11 @@ try:
 except Exception as e:
     print(f"Error: {e}")
     # Συνηθισμένα σφάλματα:
-    # - 401: Το κλειδί API λείπει ή είναι άκυρο
+    # - 401: Το API key λείπει ή είναι άκυρο
     # - 400: Η επικύρωση του αιτήματος απέτυχε
 ```
 
-### Χρήση δημόσιων API (PublicApi)
+### Χρήση Δημόσιων APIs (PublicApi)
 
 Τα δημόσια endpoints δεν απαιτούν πιστοποίηση:
 
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Χρήση του Πίνακα Εποπτείας (ModerationApi)
 
-Το `ModerationApi` τροφοδοτεί τον πίνακα εποπτείας του moderator. Οι μέθοδοι καλούνται εκ μέρους ενός moderator περνώντας ένα token `sso`:
+Το `ModerationApi` τροφοδοτεί τον πίνακα εποπτείας (moderator dashboard). Οι μέθοδοι καλούνται εκ μέρους ενός moderator περνώντας ένα token `sso`:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -80,12 +80,12 @@ except Exception as e:
 
 ### Χρήση SSO (Single Sign-On)
 
-Το SDK περιλαμβάνει βοηθητικά εργαλεία για τη δημιουργία ασφαλών tokens SSO:
+Το SDK περιλαμβάνει βοηθητικά εργαλεία για τη δημιουργία ασφαλών SSO tokens:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Δημιουργία δεδομένων χρήστη (τα id, email και username είναι υποχρεωτικά)
+# Δημιουργία δεδομένων χρήστη (το id, το email και το username είναι υποχρεωτικά)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -96,7 +96,7 @@ user_data = SecureSSOUserData(
 # Υπογράψτε το με το API secret σας (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Δημιουργήστε το token SSO για να το περάσετε στο widget ή σε κλήση API
+# Δημιουργήστε το SSO token για να το περάσετε στο widget ή σε κλήση API
 sso_token = sso.create_token()
 
 # Χρησιμοποιήστε αυτό το token στο frontend σας ή περάστε το σε κλήσεις API
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Ζωντανές Συνδρομές (PubSub)
 
-Η ενότητα `pubsub` σας επιτρέπει να συνδρομηθείτε σε συμβάντα σχολίων σε πραγματικό χρόνο (νέα σχόλια, ψήφοι, επεξεργασίες, ειδοποιήσεις κ.λπ.) μέσω WebSocket, αντικατοπτρίζοντας το `LiveEventSubscriber` του Java SDK του FastComments. Απαιτεί το extra `pubsub`, το οποίο προσθέτει έναν WebSocket client πάνω στον δημιουργημένο API client:
+Η ενότητα `pubsub` σας επιτρέπει να συνδρομηθείτε σε γεγονότα σχολίων σε πραγματικό χρόνο (νέα σχόλια, ψήφοι, επεξεργασίες, ειδοποιήσεις κ.λπ.) μέσω WebSocket, αντικατοπτρίζοντας το `LiveEventSubscriber` του FastComments Java SDK. Απαιτεί το extra `pubsub`, το οποίο προσθέτει έναν WebSocket client πάνω στον δημιουργημένο API client:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Ο subscriber εκτελεί τη σύνδεση σε ένα background daemon thread, επανασυνδέεται διαφανώς με jitter, και ανακτά τυχόν συμβάντα που χάθηκαν όσο ήταν αποσυνδεδεμένος από το endpoint event-log κατά την επανασύνδεση. Περάστε μια προαιρετική callback `can_see_comments` (`List[str] -> Dict[str, str]`, που επιστρέφει τα ids που ο χρήστης ΔΕΝ μπορεί να δει) για να φιλτράρετε συμβάντα για σχόλια που ο χρήστης δεν επιτρέπεται να δει. Ορίστε `disable_live_commenting=True` για να κάνετε το `subscribe_to_changes` no-op που επιστρέφει `None`.
+Ο subscriber εκτελεί τη σύνδεση σε ένα background daemon thread, επανασυνδέεται διαφανώς με jitter, και ανακτά τυχόν γεγονότα που χάθηκαν όσο ήταν αποσυνδεδεμένος από το endpoint του event-log κατά την επανασύνδεση. Περάστε μια προαιρετική callback `can_see_comments` (`List[str] -> Dict[str, str]`, που επιστρέφει τα ids που ο χρήστης ΔΕΝ μπορεί να δει) για να φιλτράρετε γεγονότα για σχόλια που ο χρήστης δεν επιτρέπεται να δει. Ορίστε `disable_live_commenting=True` για να κάνετε το `subscribe_to_changes` no-op που επιστρέφει `None`.
 
 ### Συνηθισμένα Προβλήματα
 
-1. **Σφάλμα 401 "missing-api-key"**: Βεβαιωθείτε ότι ορίσατε `config.api_key = {"api_key": "YOUR_KEY"}` πριν δημιουργήσετε το instance DefaultApi.
-2. **Λάθος κλάση API**: Χρησιμοποιήστε `DefaultApi` για πιστοποιημένα αιτήματα server-side, `PublicApi` για αιτήματα client-side/δημόσια, και `ModerationApi` για αιτήματα του πίνακα εποπτείας moderator.
-3. **Σφάλματα εισαγωγής**: Βεβαιωθείτε ότι κάνετε εισαγωγή από το σωστό module:
+1. **Σφάλμα 401 "missing-api-key"**: Βεβαιωθείτε ότι ορίσατε `config.api_key = {"api_key": "YOUR_KEY"}` πριν δημιουργήσετε το instance του DefaultApi.
+2. **Λάθος κλάση API**: Χρησιμοποιήστε το `DefaultApi` για πιστοποιημένα αιτήματα server-side, το `PublicApi` για αιτήματα client-side/δημόσια, και το `ModerationApi` για αιτήματα του πίνακα εποπτείας moderator.
+3. **Σφάλματα εισαγωγής (import)**: Βεβαιωθείτε ότι κάνετε εισαγωγή από το σωστό module:
    - API client: `from client import ...`
    - Βοηθητικά εργαλεία SSO: `from sso import ...`
    - Ζωντανές συνδρομές: `from pubsub import ...` (απαιτεί το extra `pubsub`)

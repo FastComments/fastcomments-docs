@@ -1,18 +1,18 @@
 ### GitHubからのインストール
 
-リリースタグから直接インストールします(推奨、完全に再現可能):
+リリースタグから直接インストールします（推奨、完全に再現可能）:
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
 ```
 
 ブランチではなくタグを指定することで、ビルドが決定論的になります。同じ形式は `requirements.txt` でも使用できます:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
 ```
 
-タグ付けされた各[GitHubリリース](https://github.com/FastComments/fastcomments-python/releases)には、バイナリアーティファクトを直接インストールしたい場合に備えて、ビルド済みのwheelも添付されています。
+タグ付けされた各[GitHubリリース](https://github.com/FastComments/fastcomments-python/releases)には、バイナリ成果物を直接インストールしたい場合に備えて、ビルド済みのwheelも添付されています。
 
 ### ライブラリの内容
 
@@ -23,4 +23,4 @@ fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.
 
 ### 公開APIとセキュアAPI
 
-APIクライアントには、`DefaultApi`、`PublicApi`、`ModerationApi` の3つのクラスがあります。`DefaultApi` にはAPIキーを必要とするメソッドが含まれ、`PublicApi` には認証なしでブラウザ/モバイルデバイスなどから直接実行できるメソッドが含まれています。`ModerationApi` は、ライブかつ高速なモデレーションAPIの充実したスイートを提供します。すべての `ModerationApi` メソッドは `sso` パラメータを受け入れ、SSOまたはFastComments.comのセッションCookie経由で認証できます。
+APIクライアントには、`DefaultApi`、`PublicApi`、`ModerationApi` の3つのクラスがあります。`DefaultApi` にはAPIキーが必要なメソッドが含まれ、`PublicApi` には認証なしでブラウザ/モバイルデバイスなどから直接実行できるメソッドが含まれています。`ModerationApi` は、ライブかつ高速なモデレーションAPIの充実したスイートを提供します。すべての `ModerationApi` メソッドは `sso` パラメータを受け入れ、SSOまたはFastComments.comのセッションCookieによる認証が可能です。

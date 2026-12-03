@@ -38,7 +38,7 @@ except Exception as e:
 
 ### Korištenje javnih API-ja (PublicApi)
 
-Javne krajnje točke ne zahtijevaju autentifikaciju:
+Javni endpointi ne zahtijevaju autentifikaciju:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -103,7 +103,7 @@ sso_token = sso.create_token()
 print(f"SSO Token: {sso_token}")
 ```
 
-Za jednostavni SSO (manje siguran, za testiranje):
+Za jednostavni SSO (manje sigurno, za testiranje):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-### Live pretplate (PubSub)
+Live pretplate (PubSub)
 
 Modul `pubsub` omogućuje pretplatu na događaje komentara u stvarnom vremenu (novi komentari, glasovi, uređivanja, obavijesti itd.) putem WebSocket-a, oponašajući `LiveEventSubscriber` iz FastComments Java SDK-a. Zahtijeva `pubsub` dodatak, koji dodaje WebSocket klijent na generirani API klijent:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -151,12 +151,12 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Pretplatnik pokreće vezu na pozadinskoj daemon dretvi, transparentno se ponovno povezuje s jitterom i prilikom ponovnog povezivanja dohvaća sve događaje propuštene dok je veza bila prekinuta s event-log krajnje točke. Proslijedite opcionalni `can_see_comments` callback (`List[str] -> Dict[str, str]`, koji vraća id-jeve koje korisnik NE smije vidjeti) za filtriranje događaja za komentare koje korisnik nema dopuštenje pregledavati. Postavite `disable_live_commenting=True` da `subscribe_to_changes` postane no-op koji vraća `None`.
+Pretplatnik pokreće vezu na pozadinskoj daemon dretvi, transparentno se ponovno povezuje s jitterom i prilikom ponovnog povezivanja dohvaća sve događaje propuštene dok je veza bila prekinuta s event-log endpointa. Proslijedite opcionalni `can_see_comments` callback (`List[str] -> Dict[str, str]`, koji vraća id-ove koje korisnik NE smije vidjeti) za filtriranje događaja za komentare koje korisnik ne smije pregledavati. Postavite `disable_live_commenting=True` da `subscribe_to_changes` postane no-op koji vraća `None`.
 
 ### Česti problemi
 
 1. **401 "missing-api-key" greška**: Provjerite jeste li postavili `config.api_key = {"api_key": "YOUR_KEY"}` prije stvaranja DefaultApi instance.
-2. **Pogrešan API razred**: Koristite `DefaultApi` za poslužiteljske autentificirane zahtjeve, `PublicApi` za klijentske/javne zahtjeve, a `ModerationApi` za zahtjeve moderatorske nadzorne ploče.
+2. **Pogrešan API razred**: Koristite `DefaultApi` za poslužiteljske autentificirane zahtjeve, `PublicApi` za klijentske/javne zahtjeve, a `ModerationApi` za zahtjeve moderatorove nadzorne ploče.
 3. **Greške pri uvozu**: Provjerite uvozite li iz ispravnog modula:
    - API klijent: `from client import ...`
    - SSO pomoćne funkcije: `from sso import ...`

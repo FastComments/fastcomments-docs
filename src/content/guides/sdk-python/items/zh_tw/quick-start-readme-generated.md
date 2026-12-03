@@ -1,6 +1,6 @@
 ### 使用已驗證的 API(DefaultApi)
 
-**重要:** 在進行已驗證的請求之前,您必須先在 Configuration 上設定您的 API 金鑰。否則,請求將會失敗並回傳 401 錯誤。
+**重要:** 在進行已驗證的請求之前,您必須在 Configuration 上設定您的 API 金鑰。否則,請求將會失敗並回傳 401 錯誤。
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### 使用審核儀表板(ModerationApi)
 
-`ModerationApi` 為審核員儀表板提供支援。透過傳入 `sso` 權杖,方法會代表審核員被呼叫:
+`ModerationApi` 為審核員儀表板提供支援。透過傳遞 `sso` 權杖,方法會代表審核員被呼叫:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 即時訂閱(PubSub)
 
-`pubsub` 模組讓您可以透過 WebSocket 訂閱即時留言事件(新留言、投票、編輯、通知等),對應 FastComments Java SDK 的 `LiveEventSubscriber`。它需要 `pubsub` 額外依賴,該依賴會在產生的 API 用戶端之上加入一個 WebSocket 用戶端:
+`pubsub` 模組讓您可以透過 WebSocket 訂閱即時留言事件(新留言、投票、編輯、通知等),對應 FastComments Java SDK 的 `LiveEventSubscriber`。它需要 `pubsub` extra,該 extra 會在產生的 API 用戶端之上新增一個 WebSocket 用戶端:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
 
 ```python
@@ -144,20 +144,20 @@ result = subscriber.subscribe_to_changes(
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # 若為 EU 區域則設為 "eu"
+    region=None,  # 設定為 "eu" 以使用歐盟地區
 )
 
 # ...稍後,當您不再需要更新時:
 result.close()
 ```
 
-訂閱者會在背景守護執行緒上執行連線,以抖動方式透明地重新連線,並在重新連線時從事件日誌端點擷取斷線期間錯過的任何事件。傳入一個選用的 `can_see_comments` 回呼(`List[str] -> Dict[str, str]`,回傳使用者**不可**查看的 id)以過濾掉使用者無權查看的留言事件。設定 `disable_live_commenting=True` 可讓 `subscribe_to_changes` 變成回傳 `None` 的無操作。
+訂閱者會在背景守護執行緒上執行連線,以帶有抖動的方式透明地重新連線,並在重新連線時從事件日誌端點擷取斷線期間錯過的任何事件。傳遞一個選用的 `can_see_comments` 回呼(`List[str] -> Dict[str, str]`,回傳使用者「不可」看到的 id),以過濾掉使用者無權查看的留言事件。設定 `disable_live_commenting=True` 可讓 `subscribe_to_changes` 變成回傳 `None` 的無操作。
 
 ### 常見問題
 
 1. **401 "missing-api-key" 錯誤**:請確保在建立 DefaultApi 實例之前已設定 `config.api_key = {"api_key": "YOUR_KEY"}`。
-2. **錯誤的 API 類別**:伺服器端的已驗證請求請使用 `DefaultApi`,用戶端/公開請求請使用 `PublicApi`,審核員儀表板請求請使用 `ModerationApi`。
+2. **使用了錯誤的 API 類別**:伺服器端的已驗證請求請使用 `DefaultApi`,用戶端/公開請求請使用 `PublicApi`,審核員儀表板請求請使用 `ModerationApi`。
 3. **匯入錯誤**:請確保從正確的模組匯入:
    - API 用戶端:`from client import ...`
    - SSO 工具:`from sso import ...`
-   - 即時訂閱:`from pubsub import ...`(需要 `pubsub` 額外依賴)
+   - 即時訂閱:`from pubsub import ...`(需要 `pubsub` extra)

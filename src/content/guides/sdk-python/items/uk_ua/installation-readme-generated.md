@@ -3,16 +3,16 @@
 Встановлюйте безпосередньо з тегу релізу (рекомендовано, повністю відтворювано):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
 ```
 
-Фіксуйте тег, а не гілку, щоб збірки були детермінованими. Та сама форма працює в `requirements.txt`:
+Фіксуйте тег, а не гілку, щоб збірки були детермінованими. Та сама форма працює і в `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
 ```
 
-Кожен тегований [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) також має прикріплений зібраний wheel-файл, якщо ви віддаєте перевагу встановленню бінарного артефакту безпосередньо.
+До кожного тегованого [релізу на GitHub](https://github.com/FastComments/fastcomments-python/releases) також прикріплений зібраний wheel, якщо ви віддаєте перевагу встановленню бінарного артефакту напряму.
 
 ### Вміст бібліотеки
 
@@ -23,4 +23,4 @@ fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.
 
 ### Публічні та захищені API
 
-Для API-клієнта є три класи: `DefaultApi`, `PublicApi` та `ModerationApi`. `DefaultApi` містить методи, що вимагають ваш API-ключ, а `PublicApi` містить методи, які можна викликати безпосередньо з браузера/мобільного пристрою тощо без автентифікації. `ModerationApi` надає розширений набір швидких API для модерації в реальному часі. Кожен метод `ModerationApi` приймає параметр `sso` і може автентифікуватися через SSO або cookie сесії FastComments.com.
+Для API-клієнта є три класи: `DefaultApi`, `PublicApi` та `ModerationApi`. `DefaultApi` містить методи, які вимагають ваш API-ключ, а `PublicApi` — методи, які можна викликати безпосередньо з браузера/мобільного пристрою тощо без автентифікації. `ModerationApi` надає розширений набір швидких API для модерації в реальному часі. Кожен метод `ModerationApi` приймає параметр `sso` і може автентифікуватися через SSO або cookie сесії FastComments.com.

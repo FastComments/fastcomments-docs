@@ -6,5 +6,5 @@ API क्लाइंट (`DefaultApi`/`PublicApi`/`ModerationApi`) को `cli
 `pydantic >= 2.0.0`, और `typing-extensions >= 4.0.0` इंस्टॉल करता है:
 
 ```bash
-pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```

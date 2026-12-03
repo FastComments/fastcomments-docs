@@ -6,5 +6,5 @@ API 客户端（`DefaultApi`/`PublicApi`/`ModerationApi`）需要 `client` extra
 `pydantic >= 2.0.0` 和 `typing-extensions >= 4.0.0`：
 
 ```bash
-pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
+pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
 ```
