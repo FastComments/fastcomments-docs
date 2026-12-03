@@ -1,34 +1,48 @@
 ### Използване на публичния API
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::public_api;
 
 #[tokio::main]
 async fn main() {
-    // Създаване на конфигурация за API
+    // Създаване на API конфигурация
     let config = Configuration::new();
 
-    // Вземане на коментари за страница
+    // Извличане на коментари за страница
     let result = public_api::get_comments_public(
         &config,
         public_api::GetCommentsPublicParams {
             tenant_id: "your-tenant-id".to_string(),
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            count_only: None,
-            skip: None,
-            limit: None,
-            sort_dir: None,
+            url_id: "page-url-id".to_string(),
             page: None,
-            sso_hash: None,
-            simple_sso_hash: None,
-            has_no_comment: None,
-            has_comment: None,
-            comment_id_filter: None,
-            child_ids: None,
-            start_date_time: None,
-            starts_with: None,
+            direction: None,
+            sso: None, // подайте SSO токен, за да извлечете като този потребител
+            skip: None,
+            skip_children: None,
+            limit: None,
+            limit_children: None,
+            count_children: None,
+            fetch_page_for_comment_id: None,
+            include_config: None,
+            count_all: None,
+            includei10n: None,
+            locale: None,
+            modules: None,
+            is_crawler: None,
+            include_notification_count: None,
+            as_tree: None,
+            max_tree_depth: None,
+            use_full_translation_ids: None,
+            parent_id: None,
+            search_text: None,
+            hash_tags: None,
+            user_id: None,
+            custom_config_str: None,
+            after_comment_id: None,
+            before_comment_id: None,
+            question_id: None,
+            question_value: None,
         },
     )
     .await;
@@ -45,9 +59,9 @@ async fn main() {
 }
 ```
 
-### Използване на удостоверения API
+### Използване на автентикирания API
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
 use fastcomments_sdk::client::apis::default_api;
 
@@ -60,36 +74,34 @@ async fn main() {
         key: "your-api-key".to_string(),
     });
 
-    // Извличане на коментари с удостоверения API
+    // Извличане на коментари чрез автентикирания API
     let result = default_api::get_comments(
         &config,
         default_api::GetCommentsParams {
             tenant_id: "your-tenant-id".to_string(),
-            skip: None,
+            url_id: Some("page-url-id".to_string()),
+            page: None,
             limit: None,
-            sort_dir: None,
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            is_spam: None,
+            skip: None,
+            as_tree: None,
+            skip_children: None,
+            limit_children: None,
+            max_tree_depth: None,
             user_id: None,
-            all_comments: None,
-            for_moderation: None,
+            anon_user_id: None,
+            context_user_id: None,
+            hash_tag: None,
             parent_id: None,
-            is_flagged: None,
-            is_flagged_tag: None,
-            is_by_verified: None,
-            is_pinned: None,
-            asc: None,
-            include_imported: None,
-            origin: None,
-            tags: None,
+            direction: None,
+            from_date: None,
+            to_date: None,
         },
     )
     .await;
 
     match result {
         Ok(response) => {
-            println!("Total comments: {}", response.count);
+            println!("Found {} comments", response.comments.len());
             for comment in response.comments {
                 println!("Comment ID: {}, Text: {}", comment.id, comment.comment);
             }
@@ -99,33 +111,30 @@ async fn main() {
 }
 ```
 
-### Използване на модерационния API
+### Използване на API за модериране
 
-Методите за модерация захранват таблото на модератора. Те използват API-ключ `Configuration`, точно както удостоверения API, и всеки метод приема незадължителен `sso` токен, така че повикването може да се направи от името на модератор, удостоверен чрез SSO.
+Методите за модериране поддържат таблото на модератора. Те действат като модератор, а не с API ключ, затова подайте SSO токена на този модератор (вижте [Използване на SSO за автентикация](#quick-start-readme-generated)).
 
-```rust
-use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+```rust,no_run
+use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::moderation_api;
 
 #[tokio::main]
 async fn main() {
-    // Създаване на конфигурация с API ключ
-    let mut config = Configuration::new();
-    config.api_key = Some(ApiKey {
-        prefix: None,
-        key: "your-api-key".to_string(),
-    });
+    let config = Configuration::new();
+    let sso_token = "the-moderators-sso-token".to_string();
 
-    // Броене на коментари, чакащи в опашката за модерация
+    // Броене на коментарите, чакащи в опашката за модериране
     let result = moderation_api::get_count(
         &config,
         moderation_api::GetCountParams {
+            tenant_id: "your-tenant-id".to_string(),
             text_search: None,
             by_ip_from_comment: None,
             filter: None,
             search_filters: None,
             demo: None,
-            sso: None, // подайте SSO токен за да действате като модератор, удостоверен чрез SSO
+            sso: Some(sso_token),
         },
     )
     .await;
@@ -137,7 +146,7 @@ async fn main() {
 }
 ```
 
-### Използване на SSO за удостоверяване
+### Използване на SSO за автентикация
 
 ```rust
 use fastcomments_sdk::sso::{
@@ -148,9 +157,9 @@ use fastcomments_sdk::sso::{
 fn main() {
     let api_key = "your-api-key".to_string();
 
-    // Създаване на сигурни SSO данни за потребителя (само на сървърната страна!)
+    // Създаване на защитени SSO потребителски данни (само на сървъра!)
     let user_data = SecureSSOUserData::new(
-        "user-123".to_string(),           // Идентификатор на потребителя
+        "user-123".to_string(),           // Потребителски ID
         "user@example.com".to_string(),   // Имейл
         "John Doe".to_string(),            // Потребителско име
         "https://example.com/avatar.jpg".to_string(), // URL на аватара
@@ -161,6 +170,6 @@ fn main() {
     let token = sso.create_token().unwrap();
 
     println!("SSO Token: {}", token);
-    // Предайте този токен на своя фронтенд за удостоверяване
+    // Подайте този токен на вашия фронтенд за автентикация
 }
 ```

@@ -1,34 +1,48 @@
 ### Korištenje javnog API-ja
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::public_api;
 
 #[tokio::main]
 async fn main() {
-    // Kreiraj API konfiguraciju
+    // Stvaranje API konfiguracije
     let config = Configuration::new();
 
-    // Dohvati komentare za stranicu
+    // Dohvaćanje komentara za stranicu
     let result = public_api::get_comments_public(
         &config,
         public_api::GetCommentsPublicParams {
             tenant_id: "your-tenant-id".to_string(),
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            count_only: None,
-            skip: None,
-            limit: None,
-            sort_dir: None,
+            url_id: "page-url-id".to_string(),
             page: None,
-            sso_hash: None,
-            simple_sso_hash: None,
-            has_no_comment: None,
-            has_comment: None,
-            comment_id_filter: None,
-            child_ids: None,
-            start_date_time: None,
-            starts_with: None,
+            direction: None,
+            sso: None, // proslijedite SSO token za dohvaćanje kao taj korisnik
+            skip: None,
+            skip_children: None,
+            limit: None,
+            limit_children: None,
+            count_children: None,
+            fetch_page_for_comment_id: None,
+            include_config: None,
+            count_all: None,
+            includei10n: None,
+            locale: None,
+            modules: None,
+            is_crawler: None,
+            include_notification_count: None,
+            as_tree: None,
+            max_tree_depth: None,
+            use_full_translation_ids: None,
+            parent_id: None,
+            search_text: None,
+            hash_tags: None,
+            user_id: None,
+            custom_config_str: None,
+            after_comment_id: None,
+            before_comment_id: None,
+            question_id: None,
+            question_value: None,
         },
     )
     .await;
@@ -47,49 +61,47 @@ async fn main() {
 
 ### Korištenje autentificiranog API-ja
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
 use fastcomments_sdk::client::apis::default_api;
 
 #[tokio::main]
 async fn main() {
-    // Kreiraj konfiguraciju s API ključem
+    // Stvaranje konfiguracije s API ključem
     let mut config = Configuration::new();
     config.api_key = Some(ApiKey {
         prefix: None,
         key: "your-api-key".to_string(),
     });
 
-    // Dohvati komentare koristeći autentificirani API
+    // Dohvaćanje komentara putem autentificiranog API-ja
     let result = default_api::get_comments(
         &config,
         default_api::GetCommentsParams {
             tenant_id: "your-tenant-id".to_string(),
-            skip: None,
+            url_id: Some("page-url-id".to_string()),
+            page: None,
             limit: None,
-            sort_dir: None,
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            is_spam: None,
+            skip: None,
+            as_tree: None,
+            skip_children: None,
+            limit_children: None,
+            max_tree_depth: None,
             user_id: None,
-            all_comments: None,
-            for_moderation: None,
+            anon_user_id: None,
+            context_user_id: None,
+            hash_tag: None,
             parent_id: None,
-            is_flagged: None,
-            is_flagged_tag: None,
-            is_by_verified: None,
-            is_pinned: None,
-            asc: None,
-            include_imported: None,
-            origin: None,
-            tags: None,
+            direction: None,
+            from_date: None,
+            to_date: None,
         },
     )
     .await;
 
     match result {
         Ok(response) => {
-            println!("Total comments: {}", response.count);
+            println!("Found {} comments", response.comments.len());
             for comment in response.comments {
                 println!("Comment ID: {}, Text: {}", comment.id, comment.comment);
             }
@@ -101,31 +113,28 @@ async fn main() {
 
 ### Korištenje API-ja za moderaciju
 
-Metode za moderaciju podržavaju nadzornu ploču moderatora. Koriste `Configuration` s API ključem isto kao i autentificirani API, a svaka metoda prihvaća opcionalni `sso` token kako bi se poziv mogao izvršiti u ime SSO-autentificiranog moderatora.
+Metode za moderaciju podržavaju moderatorsku ploču. One djeluju kao moderator, a ne s API ključem, pa proslijedite SSO token tog moderatora (vidi [Korištenje SSO-a za autentifikaciju](#quick-start-readme-generated)).
 
-```rust
-use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+```rust,no_run
+use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::moderation_api;
 
 #[tokio::main]
 async fn main() {
-    // Kreiraj konfiguraciju s API ključem
-    let mut config = Configuration::new();
-    config.api_key = Some(ApiKey {
-        prefix: None,
-        key: "your-api-key".to_string(),
-    });
+    let config = Configuration::new();
+    let sso_token = "the-moderators-sso-token".to_string();
 
-    // Izbroji komentare koji čekaju u redu za moderaciju
+    // Brojanje komentara koji čekaju u redu za moderaciju
     let result = moderation_api::get_count(
         &config,
         moderation_api::GetCountParams {
+            tenant_id: "your-tenant-id".to_string(),
             text_search: None,
             by_ip_from_comment: None,
             filter: None,
             search_filters: None,
             demo: None,
-            sso: None, // proslijedi SSO token kako bi se postupalo kao SSO-autentificirani moderator
+            sso: Some(sso_token),
         },
     )
     .await;
@@ -137,7 +146,7 @@ async fn main() {
 }
 ```
 
-### Korištenje SSO za autentifikaciju
+### Korištenje SSO-a za autentifikaciju
 
 ```rust
 use fastcomments_sdk::sso::{
@@ -148,7 +157,7 @@ use fastcomments_sdk::sso::{
 fn main() {
     let api_key = "your-api-key".to_string();
 
-    // Kreiraj sigurne SSO korisničke podatke (samo na poslužitelju!)
+    // Stvaranje sigurnih SSO korisničkih podataka (samo na poslužitelju!)
     let user_data = SecureSSOUserData::new(
         "user-123".to_string(),           // ID korisnika
         "user@example.com".to_string(),   // E-pošta
@@ -156,11 +165,11 @@ fn main() {
         "https://example.com/avatar.jpg".to_string(), // URL avatara
     );
 
-    // Generiraj SSO token
+    // Generiranje SSO tokena
     let sso = FastCommentsSSO::new_secure(api_key, &user_data).unwrap();
     let token = sso.create_token().unwrap();
 
     println!("SSO Token: {}", token);
-    // Proslijedi ovaj token svom frontend-u za autentifikaciju
+    // Proslijedite ovaj token svom frontendu za autentifikaciju
 }
 ```

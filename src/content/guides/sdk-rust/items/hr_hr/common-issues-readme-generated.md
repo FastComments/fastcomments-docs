@@ -1,12 +1,14 @@
-### 401 Neautorizirane pogreške
+### 401 Neovlaštene greške
 
-Ako dobivate 401 pogreške prilikom korištenja autentificiranog API-ja:
+Ako dobivate 401 greške prilikom korištenja autentificiranog API-ja:
 
-1. **Provjerite svoj API key**: Uvjerite se da koristite ispravan API key iz vašeg FastComments dashboarda
-2. **Provjerite tenant ID**: Provjerite da tenant ID odgovara vašem računu
-3. **Format API ključa**: API key bi trebao biti proslijeđen u Configuration:
+1. **Provjerite svoj API ključ**: Provjerite koristite li ispravan API ključ sa svoje FastComments upravljačke ploče
+2. **Provjerite ID stanara (tenant ID)**: Provjerite odgovara li tenant ID vašem računu
+3. **Format API ključa**: API ključ treba biti proslijeđen u Configuration:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,
@@ -18,15 +20,15 @@ config.api_key = Some(ApiKey {
 
 Ako SSO tokeni ne rade:
 
-1. **Koristite siguran način za produkciju**: Uvijek koristite `FastCommentsSSO::new_secure()` s vašim API key u produkciji
-2. **Samo na serverskoj strani**: Generirajte SSO tokene na svom serveru, nikada ne izlažite svoj API key klijentima
-3. **Provjerite podatke korisnika**: Osigurajte da su sva obavezna polja (id, email, username) dostavljena
+1. **Koristite sigurni način za produkciju**: Uvijek koristite `FastCommentsSSO::new_secure()` sa svojim API ključem za produkciju
+2. **Samo na poslužitelju**: Generirajte SSO tokene na svojem poslužitelju, nikada ne izlažite svoj API ključ klijentima
+3. **Provjerite korisničke podatke**: Provjerite jesu li sva obavezna polja (id, email, username) isporučena
 
-### Pogreške asinkronog runtime-a
+### Greške asinkronog izvršavanja
 
-SDK koristi tokio za asinkrone operacije. Pobrinite se da:
+SDK koristi tokio za asinkrone operacije. Obavezno:
 
-1. Add tokio to your dependencies:
+1. Dodajte tokio u svoje ovisnosti:
 ```toml
 [dependencies]
 tokio = { version = "1", features = ["full"] }
@@ -36,6 +38,6 @@ tokio = { version = "1", features = ["full"] }
 ```rust
 #[tokio::main]
 async fn main() {
-    // Ovdje ide vaš asinkroni kod
+    // Vaš asinkroni kod ovdje
 }
 ```

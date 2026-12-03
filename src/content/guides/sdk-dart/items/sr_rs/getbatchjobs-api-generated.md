@@ -1,21 +1,21 @@
-Batch poslovi stanara (importi, exporti, migracije stranica...), od najnovijih.
+Batch послови закупца (увози, извози, миграције страница...), од најновијих.
 
-## Parametri
+## Параметри
 
-| Naziv | Tip | Lokacija | Obavezno | Opis |
+| Назив | Тип | Локација | Обавезно | Опис |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Da |  |
-| type | string | query | Ne | Samo poslovi ovog tipa, na primer migrate-pages. |
-| status | string | query | Ne | Samo poslovi u ovom statusu: requested, running, success ili failed. |
-| skip | integer | query | Ne | Koliko poslova preskočiti, za straničenje. |
+| tenantId | string | query | Да |  |
+| type | string | query | Не | Само послови овог типа, на пример migrate-pages. |
+| status | string | query | Не | Само послови у овом статусу: requested, running, success или failed. |
+| skip | integer | query | Не | Колико послова прескочити, за пагинацију. |
 
-## Odgovor
+## Одговор
 
-Vraća: `GetBatchJobsAPIResponse`
+Враћа: `GetBatchJobsAPIResponse`
 
-## Primer
+## Пример
 
-[inline-code-attrs-start title = 'getBatchJobs Primer'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за getBatchJobs'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 // TODO Configure API key authorization: api_key
@@ -25,9 +25,9 @@ import 'package:fastcomments_dart/api.dart';
 
 final api_instance = DefaultApi();
 final tenantId = tenantId_example; // String | 
-final type = type_example; // String | Samo poslovi ovog tipa, na primer migrate-pages.
-final status = status_example; // String | Samo poslovi u ovom statusu: requested, running, success ili failed.
-final skip = 56; // int | Koliko poslova preskočiti, za straničenje.
+final type = type_example; // String | Само послови овог типа, на пример migrate-pages.
+final status = status_example; // String | Само послови у овом статусу: requested, running, success или failed.
+final skip = 56; // int | Колико послова прескочити, за пагинацију.
 
 try {
     final result = api_instance.getBatchJobs(tenantId, GetBatchJobsOptions(type: type, status: status, skip: skip));

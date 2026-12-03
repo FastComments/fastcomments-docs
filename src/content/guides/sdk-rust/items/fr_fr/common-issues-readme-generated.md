@@ -1,12 +1,14 @@
 ### Erreurs 401 Unauthorized
 
-Si vous obtenez des erreurs 401 lors de l'utilisation de l'API authentifiée :
+Si vous recevez des erreurs 401 lors de l'utilisation de l'API authentifiée :
 
-1. **Vérifiez votre clé API** : Assurez-vous d'utiliser la bonne clé API depuis votre tableau de bord FastComments
+1. **Vérifiez votre clé API** : Assurez-vous d'utiliser la bonne clé API de votre tableau de bord FastComments
 2. **Vérifiez l'ID du tenant** : Assurez-vous que l'ID du tenant correspond à votre compte
-3. **Format de la clé API** : La clé API doit être transmise dans la Configuration :
+3. **Format de la clé API** : La clé API doit être passée dans la Configuration :
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,

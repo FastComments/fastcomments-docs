@@ -2,11 +2,13 @@
 
 Εάν λαμβάνετε σφάλματα 401 κατά τη χρήση του πιστοποιημένου API:
 
-1. **Ελέγξτε το API key σας**: Βεβαιωθείτε ότι χρησιμοποιείτε το σωστό API key από το dashboard του FastComments
+1. **Ελέγξτε το κλειδί API σας**: Βεβαιωθείτε ότι χρησιμοποιείτε το σωστό κλειδί API από τον πίνακα ελέγχου FastComments
 2. **Επαληθεύστε το tenant ID**: Βεβαιωθείτε ότι το tenant ID ταιριάζει με τον λογαριασμό σας
-3. **Μορφή API key**: Το API key πρέπει να περαστεί στο Configuration:
+3. **Μορφή κλειδιού API**: Το κλειδί API πρέπει να περαστεί στο Configuration:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,
@@ -14,12 +16,12 @@ config.api_key = Some(ApiKey {
 });
 ```
 
-### Προβλήματα SSO Token
+### Προβλήματα με SSO Tokens
 
 Εάν τα SSO tokens δεν λειτουργούν:
 
-1. **Χρησιμοποιήστε secure mode για παραγωγή**: Χρησιμοποιείτε πάντα το `FastCommentsSSO::new_secure()` με το API key σας για παραγωγή
-2. **Μόνο server-side**: Δημιουργήστε SSO tokens στον server σας, μην εκθέτετε ποτέ το API key σας σε clients
+1. **Χρησιμοποιήστε secure mode για παραγωγή**: Χρησιμοποιείτε πάντα το `FastCommentsSSO::new_secure()` με το κλειδί API σας για παραγωγή
+2. **Μόνο από τον διακομιστή**: Δημιουργήστε SSO tokens στον διακομιστή σας, μην εκθέτετε ποτέ το κλειδί API σε clients
 3. **Ελέγξτε τα δεδομένα χρήστη**: Βεβαιωθείτε ότι παρέχονται όλα τα απαιτούμενα πεδία (id, email, username)
 
 ### Σφάλματα Async Runtime

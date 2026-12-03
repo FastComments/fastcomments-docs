@@ -1,12 +1,14 @@
-### 401 Yetkisiz Hatalar
+### 401 Yetkisiz Hataları
 
-Yetkilendirilmiş API'yi kullanırken 401 hatası alıyorsanız:
+Kimlik doğrulamalı API'yi kullanırken 401 hataları alıyorsanız:
 
-1. **API anahtarınızı kontrol edin**: FastComments panelinizden doğru API anahtarını kullandığınızdan emin olun
-2. **Tenant ID'sini doğrulayın**: Tenant ID'sinin hesabınızla eşleştiğinden emin olun
-3. **API anahtarı formatı**: API anahtarı Configuration içinde geçirilmelidir:
+1. **API anahtarınızı kontrol edin**: FastComments panonuzdan doğru API anahtarını kullandığınızdan emin olun
+2. **Tenant ID'yi doğrulayın**: Tenant ID'nin hesabınızla eşleştiğinden emin olun
+3. **API anahtar formatı**: API anahtarı Configuration içinde iletilmelidir:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,
@@ -14,28 +16,28 @@ config.api_key = Some(ApiKey {
 });
 ```
 
-### SSO Jeton Sorunları
+### SSO Token Sorunları
 
-SSO jetonları çalışmıyorsa:
+SSO token'ları çalışmıyorsa:
 
-1. **Üretimde güvenli modu kullanın**: Üretimde API anahtarınızla birlikte her zaman `FastCommentsSSO::new_secure()` kullanın
-2. **Sadece sunucu tarafı**: SSO jetonlarını sunucunuzda oluşturun, API anahtarınızı asla istemcilere açığa çıkarmayın
-3. **Kullanıcı verilerini kontrol edin**: Gerekli tüm alanların (id, email, username) sağlandığından emin olun
+1. **Üretim için güvenli modu kullanın**: Üretim ortamında her zaman API anahtarınızla `FastCommentsSSO::new_secure()` kullanın
+2. **Yalnızca sunucu tarafı**: SSO token'larını sunucunuzda oluşturun, API anahtarınızı asla istemcilere göstermeyin
+3. **Kullanıcı verilerini kontrol edin**: Tüm zorunlu alanların (id, email, username) sağlandığından emin olun
 
-### Asenkron Çalışma Zamanı Hataları
+### Async Runtime Hataları
 
-SDK asenkron işlemler için tokio kullanır. Şunları yaptığınızdan emin olun:
+SDK, async işlemler için tokio kullanır. Şunları yaptığınızdan emin olun:
 
-1. Bağımlılıklarınıza tokio'yu ekleyin:
+1. Tokio'yu bağımlılıklarınıza ekleyin:
 ```toml
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 ```
 
-2. tokio çalışma zamanını kullanın:
+2. Tokio runtime'ını kullanın:
 ```rust
 #[tokio::main]
 async fn main() {
-    // Asenkron kodunuz burada
+    // Async kodunuz burada
 }
 ```

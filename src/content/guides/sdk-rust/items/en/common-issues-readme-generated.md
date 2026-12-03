@@ -7,6 +7,8 @@ If you're getting 401 errors when using the authenticated API:
 3. **API key format**: The API key should be passed in the Configuration:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,

@@ -1,12 +1,14 @@
-### Errores 401 — No autorizado
+### Errores 401 Unauthorized
 
-Si obtienes errores 401 al usar la API autenticada:
+Si obtiene errores 401 al usar la API autenticada:
 
-1. **Comprueba tu clave de API**: Asegúrate de que estás usando la clave de API correcta desde tu panel de FastComments
-2. **Verifica el tenant ID**: Asegúrate de que el tenant ID coincida con tu cuenta
-3. **Formato de la clave de API**: La clave de API debe pasarse en la Configuration:
+1. **Verifique su clave API**: Asegúrese de estar usando la clave API correcta de su panel de FastComments
+2. **Verifique el ID del tenant**: Asegúrese de que el ID del tenant coincida con su cuenta
+3. **Formato de la clave API**: La clave API debe pasarse en la Configuration:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,
@@ -18,24 +20,24 @@ config.api_key = Some(ApiKey {
 
 Si los tokens SSO no funcionan:
 
-1. **Usa el modo seguro en producción**: Siempre usa `FastCommentsSSO::new_secure()` con tu clave de API en producción
-2. **Sólo en el servidor**: Genera los tokens SSO en tu servidor, nunca expongas tu clave de API a los clientes
-3. **Verifica los datos del usuario**: Asegúrate de que se proporcionen todos los campos requeridos (id, email, username)
+1. **Use el modo seguro en producción**: Use siempre `FastCommentsSSO::new_secure()` con su clave API en producción
+2. **Solo en el servidor**: Genere los tokens SSO en su servidor, nunca exponga su clave API a los clientes
+3. **Verifique los datos del usuario**: Asegúrese de proporcionar todos los campos obligatorios (id, email, username)
 
 ### Errores del runtime asíncrono
 
-El SDK usa tokio para operaciones asíncronas. Asegúrate de:
+El SDK usa tokio para las operaciones asíncronas. Asegúrese de:
 
-1. Añade tokio a tus dependencias:
+1. Añadir tokio a sus dependencias:
 ```toml
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 ```
 
-2. Usa el runtime de tokio:
+2. Usar el runtime de tokio:
 ```rust
 #[tokio::main]
 async fn main() {
-    // Tu código asíncrono aquí
+    // Su código asíncrono aquí
 }
 ```

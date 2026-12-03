@@ -1,12 +1,14 @@
-### 401 Unauthorized エラー
+### 401 未認証エラー
 
-認証済み API を使用していて 401 エラーが発生している場合:
+認証付きAPIを使用している際に401エラーが発生する場合:
 
-1. **APIキーを確認する**: FastComments のダッシュボードにある正しい API キーを使用していることを確認してください
-2. **テナント ID を確認する**: テナント ID がアカウントと一致していることを確認してください
-3. **API キーの形式**: API キーは Configuration に渡す必要があります:
+1. **APIキーの確認**: FastCommentsダッシュボードから取得した正しいAPIキーを使用していることを確認してください
+2. **テナントIDの確認**: テナントIDがアカウントと一致していることを確認してください
+3. **APIキーの形式**: APIキーはConfigurationで渡す必要があります:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,
@@ -14,28 +16,28 @@ config.api_key = Some(ApiKey {
 });
 ```
 
-### SSO トークンの問題
+### SSOトークンの問題
 
-SSO トークンが機能していない場合:
+SSOトークンが機能しない場合:
 
-1. **本番環境ではセキュアモードを使用する**: 本番環境では必ず `FastCommentsSSO::new_secure()` を API キーとともに使用してください
-2. **サーバー側のみで生成する**: SSO トークンはサーバー上で生成し、API キーをクライアントに公開しないでください
-3. **ユーザーデータを確認する**: 必須フィールド (id, email, username) がすべて提供されていることを確認してください
+1. **本番環境ではセキュアモードを使用**: 本番環境では、APIキーを使用した `FastCommentsSSO::new_secure()` を必ず使用してください
+2. **サーバーサイドのみで実行**: SSOトークンはサーバー上で生成し、APIキーをクライアントに公開しないでください
+3. **ユーザーデータの確認**: 必須フィールド(id、email、username)がすべて提供されていることを確認してください
 
-### 非同期ランタイムのエラー
+### 非同期ランタイムエラー
 
-SDK は非同期処理に tokio を使用しています。次の点を確認してください:
+このSDKは非同期処理にtokioを使用しています。以下を確認してください:
 
-1. 依存関係に tokio を追加する:
+1. 依存関係にtokioを追加する:
 ```toml
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 ```
 
-2. tokio ランタイムを使用する:
+2. tokioランタイムを使用する:
 ```rust
 #[tokio::main]
 async fn main() {
-    // ここに非同期コードを記述してください
+    // ここに非同期コードを記述します
 }
 ```

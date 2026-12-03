@@ -1,138 +1,147 @@
 ### Використання публічного API
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::public_api;
 
 #[tokio::main]
 async fn main() {
-    // Створити конфігурацію API
+    // Створення конфігурації API
     let config = Configuration::new();
 
-    // Отримати коментарі для сторінки
+    // Отримання коментарів для сторінки
     let result = public_api::get_comments_public(
         &config,
         public_api::GetCommentsPublicParams {
             tenant_id: "your-tenant-id".to_string(),
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            count_only: None,
-            skip: None,
-            limit: None,
-            sort_dir: None,
+            url_id: "page-url-id".to_string(),
             page: None,
-            sso_hash: None,
-            simple_sso_hash: None,
-            has_no_comment: None,
-            has_comment: None,
-            comment_id_filter: None,
-            child_ids: None,
-            start_date_time: None,
-            starts_with: None,
+            direction: None,
+            sso: None, // передайте SSO-токен, щоб отримати коментарі від імені цього користувача
+            skip: None,
+            skip_children: None,
+            limit: None,
+            limit_children: None,
+            count_children: None,
+            fetch_page_for_comment_id: None,
+            include_config: None,
+            count_all: None,
+            includei10n: None,
+            locale: None,
+            modules: None,
+            is_crawler: None,
+            include_notification_count: None,
+            as_tree: None,
+            max_tree_depth: None,
+            use_full_translation_ids: None,
+            parent_id: None,
+            search_text: None,
+            hash_tags: None,
+            user_id: None,
+            custom_config_str: None,
+            after_comment_id: None,
+            before_comment_id: None,
+            question_id: None,
+            question_value: None,
         },
     )
     .await;
 
     match result {
         Ok(response) => {
-            println!("Found {} comments", response.comments.len());
+            println!("Знайдено {} коментарів", response.comments.len());
             for comment in response.comments {
-                println!("Comment: {:?}", comment);
+                println!("Коментар: {:?}", comment);
             }
         }
-        Err(e) => eprintln!("Error fetching comments: {:?}", e),
+        Err(e) => eprintln!("Помилка отримання коментарів: {:?}", e),
     }
 }
 ```
 
-### Використання аутентифікованого API
+### Використання автентифікованого API
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
 use fastcomments_sdk::client::apis::default_api;
 
 #[tokio::main]
 async fn main() {
-    // Створити конфігурацію з API-ключем
+    // Створення конфігурації з API-ключем
     let mut config = Configuration::new();
     config.api_key = Some(ApiKey {
         prefix: None,
         key: "your-api-key".to_string(),
     });
 
-    // Отримати коментарі за допомогою аутентифікованого API
+    // Отримання коментарів через автентифікований API
     let result = default_api::get_comments(
         &config,
         default_api::GetCommentsParams {
             tenant_id: "your-tenant-id".to_string(),
-            skip: None,
+            url_id: Some("page-url-id".to_string()),
+            page: None,
             limit: None,
-            sort_dir: None,
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            is_spam: None,
+            skip: None,
+            as_tree: None,
+            skip_children: None,
+            limit_children: None,
+            max_tree_depth: None,
             user_id: None,
-            all_comments: None,
-            for_moderation: None,
+            anon_user_id: None,
+            context_user_id: None,
+            hash_tag: None,
             parent_id: None,
-            is_flagged: None,
-            is_flagged_tag: None,
-            is_by_verified: None,
-            is_pinned: None,
-            asc: None,
-            include_imported: None,
-            origin: None,
-            tags: None,
+            direction: None,
+            from_date: None,
+            to_date: None,
         },
     )
     .await;
 
     match result {
         Ok(response) => {
-            println!("Total comments: {}", response.count);
+            println!("Знайдено {} коментарів", response.comments.len());
             for comment in response.comments {
-                println!("Comment ID: {}, Text: {}", comment.id, comment.comment);
+                println!("ID коментаря: {}, Текст: {}", comment.id, comment.comment);
             }
         }
-        Err(e) => eprintln!("Error: {:?}", e),
+        Err(e) => eprintln!("Помилка: {:?}", e),
     }
 }
 ```
 
 ### Використання API модерації
 
-Методи модерації підтримують панель модератора. Вони використовують `Configuration` з API-ключем так само, як і аутентифікований API, і кожен метод приймає необов'язковий токен `sso`, щоб виклик міг бути виконаний від імені модератора, автентифікованого через SSO.
+Методи модерації забезпечують роботу панелі модератора. Вони діють від імені модератора, а не з API-ключем, тому передайте SSO-токен цього модератора (див. [Використання SSO для автентифікації](#quick-start-readme-generated)).
 
-```rust
-use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+```rust,no_run
+use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::moderation_api;
 
 #[tokio::main]
 async fn main() {
-    // Створити конфігурацію з API-ключем
-    let mut config = Configuration::new();
-    config.api_key = Some(ApiKey {
-        prefix: None,
-        key: "your-api-key".to_string(),
-    });
+    let config = Configuration::new();
+    let sso_token = "the-moderators-sso-token".to_string();
 
-    // Порахувати коментарі, що очікують у черзі модерації
+    // Підрахунок коментарів, що очікують у черзі модерації
     let result = moderation_api::get_count(
         &config,
         moderation_api::GetCountParams {
+            tenant_id: "your-tenant-id".to_string(),
             text_search: None,
             by_ip_from_comment: None,
             filter: None,
             search_filters: None,
             demo: None,
-            sso: None, // передайте токен SSO, щоб діяти від імені модератора, автентифікованого через SSO
+            sso: Some(sso_token),
         },
     )
     .await;
 
     match result {
-        Ok(response) => println!("Comments to moderate: {}", response.count),
-        Err(e) => eprintln!("Error: {:?}", e),
+        Ok(response) => println!("Коментарів для модерації: {}", response.count),
+        Err(e) => eprintln!("Помилка: {:?}", e),
     }
 }
 ```
@@ -148,19 +157,19 @@ use fastcomments_sdk::sso::{
 fn main() {
     let api_key = "your-api-key".to_string();
 
-    // Створити захищені дані користувача SSO (тільки на сервері!)
+    // Створення захищених даних користувача SSO (лише на сервері!)
     let user_data = SecureSSOUserData::new(
-        "user-123".to_string(),           // Ідентифікатор користувача
-        "user@example.com".to_string(),   // Електронна пошта
+        "user-123".to_string(),           // ID користувача
+        "user@example.com".to_string(),   // Email
         "John Doe".to_string(),            // Ім'я користувача
-        "https://example.com/avatar.jpg".to_string(), // URL аватарки
+        "https://example.com/avatar.jpg".to_string(), // URL аватара
     );
 
-    // Згенерувати SSO-токен
+    // Генерація SSO-токена
     let sso = FastCommentsSSO::new_secure(api_key, &user_data).unwrap();
     let token = sso.create_token().unwrap();
 
-    println!("SSO Token: {}", token);
-    // Передайте цей токен на фронтенд для автентифікації
+    println!("SSO-токен: {}", token);
+    // Передайте цей токен на ваш фронтенд для автентифікації
 }
 ```

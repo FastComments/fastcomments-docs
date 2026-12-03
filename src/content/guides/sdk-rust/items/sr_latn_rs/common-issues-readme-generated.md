@@ -1,12 +1,14 @@
 ### 401 Neautorizovane greške
 
-Ako dobijate 401 greške pri korišćenju autentifikovanog API-ja:
+Ako dobijate 401 greške kada koristite autentifikovani API:
 
-1. **Proverite svoj API ključ**: Uverite se da koristite ispravan API ključ sa vaše FastComments kontrolne table
-2. **Proverite tenant ID**: Uverite se da tenant ID odgovara vašem nalogu
-3. **Format API ključa**: API ključ treba biti prosleđen u Configuration:
+1. **Proverite svoj API ključ**: Uverite se da koristite ispravan API ključ sa svog FastComments dashboard-a
+2. **Proverite tenant ID**: Uverite se da se tenant ID poklapa sa vašim nalogom
+3. **Format API ključa**: API ključ treba proslediti kroz Configuration:
 
 ```rust
+use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+
 let mut config = Configuration::new();
 config.api_key = Some(ApiKey {
     prefix: None,
@@ -16,26 +18,26 @@ config.api_key = Some(ApiKey {
 
 ### Problemi sa SSO tokenima
 
-Ako SSO tokeni ne funkcionišu:
+Ako SSO tokeni ne rade:
 
-1. **Koristite sigurni režim za produkciju**: Uvek koristite `FastCommentsSSO::new_secure()` sa vašim API ključem za produkciju
-2. **Samo na serverskoj strani**: Generišite SSO tokene na svom serveru, nikada ne izlažite svoj API ključ klijentima
-3. **Proverite korisničke podatke**: Uverite se da su svi obavezni podaci (id, email, username) obezbeđeni
+1. **Koristite secure mode za produkciju**: Uvek koristite `FastCommentsSSO::new_secure()` sa svojim API ključem za produkciju
+2. **Samo na serverskoj strani**: Generišite SSO tokene na svom serveru, nikada ne izlažite API ključ klijentima
+3. **Proverite korisničke podatke**: Uverite se da su sva obavezna polja (id, email, username) prosleđena
 
-### Greške asinhronog runtime-a
+### Greške async runtime-a
 
-SDK koristi tokio za asinhrone operacije. Uverite se da:
+SDK koristi tokio za async operacije. Obavezno:
 
-1. Add tokio to your dependencies:
+1. Dodajte tokio u svoje zavisnosti:
 ```toml
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 ```
 
-2. Use the tokio runtime:
+2. Koristite tokio runtime:
 ```rust
 #[tokio::main]
 async fn main() {
-    // Vaš asinhroni kod ovde
+    // Vaš async kod ovde
 }
 ```

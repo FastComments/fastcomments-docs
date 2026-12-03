@@ -1,6 +1,6 @@
 ### पब्लिक API का उपयोग करना
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::public_api;
 
@@ -14,21 +14,35 @@ async fn main() {
         &config,
         public_api::GetCommentsPublicParams {
             tenant_id: "your-tenant-id".to_string(),
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            count_only: None,
-            skip: None,
-            limit: None,
-            sort_dir: None,
+            url_id: "page-url-id".to_string(),
             page: None,
-            sso_hash: None,
-            simple_sso_hash: None,
-            has_no_comment: None,
-            has_comment: None,
-            comment_id_filter: None,
-            child_ids: None,
-            start_date_time: None,
-            starts_with: None,
+            direction: None,
+            sso: None, // उस यूज़र के रूप में प्राप्त करने के लिए SSO टोकन पास करें
+            skip: None,
+            skip_children: None,
+            limit: None,
+            limit_children: None,
+            count_children: None,
+            fetch_page_for_comment_id: None,
+            include_config: None,
+            count_all: None,
+            includei10n: None,
+            locale: None,
+            modules: None,
+            is_crawler: None,
+            include_notification_count: None,
+            as_tree: None,
+            max_tree_depth: None,
+            use_full_translation_ids: None,
+            parent_id: None,
+            search_text: None,
+            hash_tags: None,
+            user_id: None,
+            custom_config_str: None,
+            after_comment_id: None,
+            before_comment_id: None,
+            question_id: None,
+            question_value: None,
         },
     )
     .await;
@@ -47,7 +61,7 @@ async fn main() {
 
 ### ऑथेंटिकेटेड API का उपयोग करना
 
-```rust
+```rust,no_run
 use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
 use fastcomments_sdk::client::apis::default_api;
 
@@ -65,31 +79,29 @@ async fn main() {
         &config,
         default_api::GetCommentsParams {
             tenant_id: "your-tenant-id".to_string(),
-            skip: None,
+            url_id: Some("page-url-id".to_string()),
+            page: None,
             limit: None,
-            sort_dir: None,
-            urlid: Some("page-url-id".to_string()),
-            url: None,
-            is_spam: None,
+            skip: None,
+            as_tree: None,
+            skip_children: None,
+            limit_children: None,
+            max_tree_depth: None,
             user_id: None,
-            all_comments: None,
-            for_moderation: None,
+            anon_user_id: None,
+            context_user_id: None,
+            hash_tag: None,
             parent_id: None,
-            is_flagged: None,
-            is_flagged_tag: None,
-            is_by_verified: None,
-            is_pinned: None,
-            asc: None,
-            include_imported: None,
-            origin: None,
-            tags: None,
+            direction: None,
+            from_date: None,
+            to_date: None,
         },
     )
     .await;
 
     match result {
         Ok(response) => {
-            println!("Total comments: {}", response.count);
+            println!("Found {} comments", response.comments.len());
             for comment in response.comments {
                 println!("Comment ID: {}, Text: {}", comment.id, comment.comment);
             }
@@ -101,31 +113,28 @@ async fn main() {
 
 ### मॉडरेशन API का उपयोग करना
 
-मॉडरेशन मेथड्स मॉडरेटर डैशबोर्ड को सपोर्ट करते हैं। ये ऑथेंटिकेटेड API की तरह ही API-की वाले `Configuration` का उपयोग करते हैं, और प्रत्येक मेथड एक वैकल्पिक `sso` टोकन स्वीकार करता है ताकि कॉल को SSO-ऑथेंटिकेटेड मॉडरेटर की ओर से किया जा सके।
+मॉडरेशन मेथड्स मॉडरेटर डैशबोर्ड को सपोर्ट करते हैं। ये API की के बजाय एक मॉडरेटर के रूप में काम करते हैं, इसलिए उस मॉडरेटर का SSO टोकन पास करें ([ऑथेंटिकेशन के लिए SSO का उपयोग करना](#quick-start-readme-generated) देखें)।
 
-```rust
-use fastcomments_sdk::client::apis::configuration::{ApiKey, Configuration};
+```rust,no_run
+use fastcomments_sdk::client::apis::configuration::Configuration;
 use fastcomments_sdk::client::apis::moderation_api;
 
 #[tokio::main]
 async fn main() {
-    // API की के साथ कॉन्फ़िगरेशन बनाएँ
-    let mut config = Configuration::new();
-    config.api_key = Some(ApiKey {
-        prefix: None,
-        key: "your-api-key".to_string(),
-    });
+    let config = Configuration::new();
+    let sso_token = "the-moderators-sso-token".to_string();
 
     // मॉडरेशन क्यू में प्रतीक्षारत कमेंट्स की गिनती करें
     let result = moderation_api::get_count(
         &config,
         moderation_api::GetCountParams {
+            tenant_id: "your-tenant-id".to_string(),
             text_search: None,
             by_ip_from_comment: None,
             filter: None,
             search_filters: None,
             demo: None,
-            sso: None, // SSO-ऑथेंटिकेटेड मॉडरेटर के रूप में कार्य करने के लिए SSO टोकन पास करें
+            sso: Some(sso_token),
         },
     )
     .await;
@@ -156,7 +165,7 @@ fn main() {
         "https://example.com/avatar.jpg".to_string(), // अवतार URL
     );
 
-    // SSO टोकन जनरेट करें
+    // SSO टोकन जेनरेट करें
     let sso = FastCommentsSSO::new_secure(api_key, &user_data).unwrap();
     let token = sso.create_token().unwrap();
 
