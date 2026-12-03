@@ -1,4 +1,4 @@
-### Enostaven SSO
+### Preprost SSO
 
 ```nim
 import fastcomments/sso
@@ -6,7 +6,8 @@ import fastcomments/sso
 let user = newSimpleSSOUserData(
   userId = "user-123",
   email = "user@example.com",
-  avatar = "https://example.com/avatar.jpg"
+  avatar = "https://example.com/avatar.jpg",
+  username = "johndoe"
 )
 let sso = newSimple(simpleUserData = user)
 let token = sso.createToken()

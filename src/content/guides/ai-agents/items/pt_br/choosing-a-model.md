@@ -1,29 +1,23 @@
-Cada agente é executado contra um dos dois modelos LLM, escolhido na seção **Modelo** do formulário de edição.
+Todos os agentes executam no modelo mais recente z.ai GLM, exibido como **z.ai GLM (latest)** na seção **Model** do formulário de edição. Não há nada para escolher ou manter atualizado.
 
-### As duas opções
+### Como novos modelos são incorporados
 
-- **GLM 5.1 (DeepInfra) - Smarter, bit slower** - padrão. Qualidade de raciocínio mais alta, um pouco mais lenta por chamada. Recomendado para agentes no estilo de moderação (`Moderator` modelo, qualquer coisa que chame `ban_user` ou `mark_comment_spam`) onde o custo de uma chamada incorreta é alto.
+O FastComments verifica diariamente se há um novo lançamento do GLM. Uma nova versão é testada primeiro, incluindo em decisões de spam e chamadas de ferramentas, e os agentes só migram para ela depois que ela é aprovada. Seus prompts, ferramentas e orçamentos permanecem os mesmos.
 
-- **GPT-OSS 120B Turbo (DeepInfra) - Faster** - mais rápido por chamada, menor latência. Recomendado para agentes de alto volume e baixo risco (recepcionista de boas-vindas, fixador de tópicos) onde você quer respostas em segundos e as consequências de uma chamada incorreta são pequenas.
+Se o modelo mais recente estiver sobrecarregado, uma execução pode recorrer à versão anterior do GLM em vez de falhar.
 
-Ambos os modelos suportam chamada de função, ambos são executados através da mesma API compatível com OpenAI, e ambos compartilham os mesmos esquemas por ferramenta - portanto você pode alternar um agente salvo entre eles a qualquer momento sem outras alterações de configuração.
+### Custo
 
-### Diferenças de custo
-
-Os dois modelos têm custos por token diferentes. Os [limites de orçamento](#budgets-overview) do agente são denominados na moeda da sua conta, não em tokens, então a troca de um modelo para outro altera quantas execuções cabem nos seus limites diários e mensais. A página de [Histórico de Execuções](#run-history) mostra o custo por execução na sua moeda assim que uma execução é concluída - observar algumas execuções após uma troca é a maneira mais fácil de avaliar a nova taxa de consumo.
+A taxa por token depende do seu plano, não da versão do modelo. Os [limites de orçamento](#budgets-overview) do agente são denominados na moeda da sua conta, e a página [Run History](#run-history) exibe o custo por execução assim que uma execução é concluída.
 
 ### Tokens por execução
 
-O uso de tokens da resposta do modelo é registrado em cada gatilho como **tokensUsed**. Ele é incluído nos payloads de webhook `trigger.succeeded` e `trigger.failed` (veja [Carga útil do webhook](#webhook-payloads)) e mostrado na [Visualização de Detalhes da Execução](#run-detail-view). A quantidade depende de:
+O uso de tokens de resposta do modelo é registrado em cada gatilho como **tokensUsed**. Ele é incluído nos payloads dos webhooks `trigger.succeeded` e `trigger.failed` (veja [Webhook Payloads](#webhook-payloads)) e exibido em [Run Detail View](#run-detail-view). A quantidade depende de:
 
-- Quanto [Contexto](#context-options) você incluir - contexto do tópico, histórico do usuário e metadados da página adicionam tokens.
-- O quão longos são seu [prompt inicial](#personality-prompt) e as [diretrizes da comunidade](#community-guidelines).
-- Quantas ferramentas o agente chama em uma única execução (cada chamada de ferramenta e seu resultado fazem a ida e volta através do modelo).
+- Quanto [Context](#context-options) você inclui - contexto da thread, histórico do usuário e metadados da página adicionam tokens.
+- Quão longos são o seu [Initial prompt](#personality-prompt) e as [Community guidelines](#community-guidelines).
+- Quantas ferramentas o agente chama em uma única execução (cada chamada de ferramenta e seu resultado passam pelo modelo ida e volta).
 
 **Max Tokens Per Trigger** (padrão 20.000) é o limite superior por execução, definido por agente.
 
-### Alternando modelos
-
-Você pode alternar modelos no formulário de edição a qualquer momento. O histórico de execuções e as análises existentes mantêm seus números originais de tokens e custos - eles são registrados no momento da execução. O novo modelo só se aplica às execuções que começam após você salvar.
-
-Não existe a opção 'usar o modelo mais barato'. A escolha é explícita por agente.
+O histórico de execuções e as análises mantêm os números de tokens e custo registrados no momento da execução, de modo que eles não mudam quando um novo modelo é incorporado.

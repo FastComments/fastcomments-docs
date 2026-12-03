@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Δημιουργία token Απλού SSO
+    // Δημιουργία απλού SSO token
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // Χρησιμοποιήστε το token SSO για μια αυθεντικοποιημένη κλήση API
+    // Χρήση του SSO token για κληση API με πιστοποίηση
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Δημιουργία token Ασφαλούς SSO
+    // Δημιουργία ασφαλούς SSO token
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // Χρησιμοποιήστε το token SSO για μια αυθεντικοποιημένη κλήση API
+    // Χρήση του SSO token για κληση API με πιστοποίηση
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

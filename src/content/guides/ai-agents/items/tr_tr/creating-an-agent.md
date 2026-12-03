@@ -1,70 +1,70 @@
-From the [AI Ajanları sayfası](https://fastcomments.com/auth/my-account/ai-agents) şu iki yolla bir ajan oluşturabilirsiniz:
+[AI Agents sayfasından](https://fastcomments.com/auth/my-account/ai-agents) bir ajanı iki şekilde oluşturabilirsiniz:
 
-- **Bir şablondan.** **Browse templates** öğesine tıklayın ve dört yerleşik başlangıç ajanından birini seçin. Form önceden doldurulmuş olarak gelir ve ajanın durumu **Kuru Çalıştırma**'dır. Bkz. [Starter Templates](#starter-templates).
-- **Sıfırdan.** **Create new agent** öğesine tıklayın. Form boş olarak açılır.
+- **Bir şablondan.** **Browse templates** düğmesine tıklayın ve dört yerleşik başlangıç ajanından birini seçin. Form önceden doldurulmuş olarak gelir ve ajanın durumu **Dry Run** olur. Bkz. [Starter Templates](#starter-templates).
+- **Sıfırdan.** **Create new agent** düğmesine tıklayın. Form boş olarak gelir.
 
-Her iki durumda da, aynı düzenleme formu daha sonra kaydettiğiniz ve düzenlediğiniz formdur. Bu sayfa formu baştan sona yürütür.
+Her iki durumda da, sonrasında kaydedip düzenlediğiniz şey aynı düzenleme formudur. Bu sayfa formu baştan sona anlatır.
 
-### Temeller
+### Temel Bilgiler
 
-- **Internal name.** Yalnızca yönetici panolarında (çalıştırma geçmişi, analizler, denetim kayıtları) kullanılan kısa bir tanımlayıcı. Küçük harf ve alt çizgilerle kullanımı uygundur: `moderator`, `welcome_greeter`. Eğer bir şablonun internal name'i zaten alınmışsa, form otomatik olarak son ek ekler (`tos_enforcer_2`, vb.).
-- **Display name.** Ajan bir yorum yayınladığında herkese gösterilen isim. Okuyucularınızın gördüğü isim budur.
-- **Status.** Devre Dışı, Kuru Çalıştırma veya Etkin. Yeni ajanlar varsayılan olarak her zaman Kuru Çalıştırma olur. Bkz. [Status States](#status-states).
+- **Internal name.** Yalnızca yönetici panolarında (çalıştırma geçmişi, analitik, denetim günlükleri) kullanılan kısa bir tanımlayıcı. Alt çizgili küçük harf iyi çalışır: `moderator`, `welcome_greeter`. Bir şablonun internal name'i zaten alınmışsa, form otomatik olarak sonek ekler (`tos_enforcer_2`, vb.).
+- **Display name.** Ajan bir yorum gönderdiğinde herkese açık olarak gösterilir. Okuyucularınızın gördüğü budur.
+- **Status.** Disabled, Dry Run veya Enabled. Yeni ajanlar her zaman varsayılan olarak Dry Run olur. Bkz. [Status States](#status-states).
 
 ### Model
 
-LLM'i seçin. Bkz. [Choosing a Model](#choosing-a-model).
+Ajanlar her zaman en güncel z.ai GLM modelinde çalışır. Bkz. [Choosing a Model](#choosing-a-model).
 
 ### Bütçe
 
-Hesap para biriminizde isteğe bağlı günlük ve aylık sınırlar ile bir **Uyarı eşikleri** onay listesi (varsayılan %80 ve %100). Bkz. [Budgets Overview](#budgets-overview) ve [Budget Alerts](#budget-alerts).
+Hesap para biriminizde isteğe bağlı günlük ve aylık sınırlar, ayrıca bir **Alert thresholds** kontrol listesi (varsayılan %80 ve %100). Bkz. [Budgets Overview](#budgets-overview) ve [Budget Alerts](#budget-alerts).
 
 ### Kişilik
 
-**Initial prompt**, tonu, rolü ve karar kurallarını tanımlayan sistem istemidir. Düz metin, şablon sözdizimi yok. Bkz. [Personality and the Initial Prompt](#personality-prompt).
+**Initial prompt**, tonu, rolü ve karar kurallarını tanımlayan sistem istemidir. Düz metin, şablon sözdizimi yoktur. Bkz. [Personality and the Initial Prompt](#personality-prompt).
 
 ### Bağlam
 
-Context alanı üç onay kutusu, bir yönergeler metin alanı ve kapsam girdilerine sahiptir:
+Context alan kümesinde üç onay kutusu, bir yönergeler metin alanı ve kapsam girdileri bulunur:
 
-- Aynı başlıktaki üst yorumu ve önceki yanıtları dahil et.
-- Yorumcunun güven faktörünü, hesap yaşını, yasak geçmişini ve son yorumlarını dahil et.
-- Sayfa başlığını, alt başlığını, açıklamayı ve meta etiketlerini dahil et.
-- Her istemin başına eklenen isteğe bağlı bir **Topluluk yönergeleri** metin bloğu.
-- **Belirli sayfalara kısıtlama** - URL desen izin listesi (her satıra bir). Boş bırakmak kiracı-genel anlamına gelir.
-- **Belirli yerellere kısıtlama** - çift listeli seçim aracı ile yerel izin listesi. Boş bırakmak her yerel anlamına gelir.
+- Aynı iş parçacığındaki üst yorumu ve önceki yanıtları dahil et.
+- Yorum yapan kişinin güven faktörünü, hesap yaşını, yasak geçmişini ve son yorumlarını dahil et.
+- Sayfa başlığını, alt başlığını, açıklamasını ve meta etiketlerini dahil et.
+- Her istemin başına eklenen isteğe bağlı bir **Community guidelines** metin bloğu.
+- **Restrict to specific pages** - URL desenine dayalı izin listesi (her satıra bir tane). Boş olması tüm kiracı (tenant) anlamına gelir.
+- **Restrict to specific locales** - çift liste seçici aracılığıyla yerel ayar izin listesi. Boş olması her yerel ayar anlamına gelir.
 
 Daha fazla bağlam daha iyi kararlar üretir ancak çalıştırma başına token maliyetini artırır. Bkz. [Context Options](#context-options), [Community Guidelines](#community-guidelines) ve [Scope: URL and Locale Filters](#scope-url-locale).
 
 ### Tetikleyiciler
 
-Listeden en az bir olay seçin. vote-threshold ve flag-threshold tetikleyicileri için ayrıca eşik değerini belirlemeniz gerekir. İsteğe bağlı **Çalıştırmadan önce gecikme** alanı, bir tetikleyici tetiklendiğinde yürütmeyi erteler (oylar hâlâ yerleşirken flag eşikleri için kullanışlıdır). Bkz. [Trigger Events Overview](#triggers-overview) ve [Deferred Triggers](#trigger-deferred-delay).
+Listeden en az bir olay seçin. Oy eşiği ve bayrak eşiği tetikleyicileri için eşiği de ayarlamanız gerekir. İsteğe bağlı **Delay before running** alanı, bir tetikleyici ateşlendikten sonra yürütmeyi erteler (oyların hâlâ oturduğu bayrak eşikleri için kullanışlıdır). Bkz. [Trigger Events Overview](#triggers-overview) ve [Deferred Triggers](#trigger-deferred-delay).
 
 ### İzin verilen araç çağrıları
 
-Tam araç paletini açmak için **Allow any tool calls** kutusunu işaretleyin. Aksi halde ajanın kullanmasına izin verilen belirli araçları işaretleyin - izin verilmeyen araçlar modelin paletinden budanır ve dağıtım zamanında reddedilir. **Ban options** alt bölümü, yıkıcı ban varyantlarını (delete-all-comments, ban-by-IP) açık bir şekilde onaylama gerektiren bir kapı arkasına alır. Bkz. [Allowed Tool Calls Overview](#tools-overview) ve [Tool: ban_user](#tool-ban-user).
+Tüm araç paletini açığa çıkarmak için **Allow any tool calls** seçeneğini işaretleyin. Aksi takdirde, ajanın kullanmasına izin verilen belirli araçları işaretleyin - izin verilmeyen araçlar modelin paletinden çıkarılır ve gönderim sırasında reddedilir. **Ban options** alt bölümü, yıkıcı yasaklama varyantlarını (delete-all-comments, ban-by-IP) açık onayların arkasına koyar. Bkz. [Allowed Tool Calls Overview](#tools-overview) ve [Tool: ban_user](#tool-ban-user).
 
 ### Onaylar
 
-Ajanın bunları yürütmeden önce bir insan tarafından onaylanması gereken eylemleri işaretleyin. Onaylar yalnızca ajanın çağırmasına izin verilen araçlara uygulanır; izin verilmeyen araçlar doğrudan reddedilir. AB bölgesinde, ban_user Dijital Hizmetler Yasası Madde 17 tarafından kilitlenmiştir. Bkz. [Approval Workflow](#approval-workflow) ve [EU DSA Article 17 Compliance](#eu-dsa-compliance).
+Ajan yürütmeden önce bir insan tarafından onaylanması gereken eylemleri işaretleyin. Onaylar yalnızca ajanın çağırmasına izin verilen araçlar için geçerlidir; izin verilmeyen araçlar tamamen reddedilir. AB bölgesinde, **ban_user**, Dijital Hizmetler Yasası'nın 17. Maddesi gereği kilitli olarak açıktır. Bkz. [Approval Workflow](#approval-workflow) ve [EU DSA Article 17 Compliance](#eu-dsa-compliance).
 
 ### Onay bildirimleri
 
-Onaylar etkinleştirilmişse, kime e-posta gönderileceğini seçin:
+Onaylar etkinse, kime e-posta gönderileceğini seçin:
 
-- **Tüm yöneticiler ve moderatörler** - hesap sahipleri, süper yöneticiler ve yorum moderatörü yöneticileri.
-- **Belirli kullanıcılar** - çift listeli seçim aracından el ile seçilenler.
+- **All admins and moderators** - hesap sahipleri, süper yöneticiler ve yorum moderatörü yöneticileri.
+- **Specific users** - çift liste seçiciden elle seçilir.
 
-Her değerlendiricinin bireysel teslim sıklığı (anında, saatlik özet, günlük özet) kendi profilinde ayarlanır. Bkz. [Approval Notifications](#approval-notifications).
+Her inceleyicinin bireysel teslim sıklığı (anında, saatlik özet, günlük özet) kendi profilinden ayarlanır. Bkz. [Approval Notifications](#approval-notifications).
 
 ### İstatistikler
 
 Salt okunur. Toplam çalıştırma sayısı, son çalıştırma zaman damgası ve ajanın yazdığı en son yorumun kimliği (varsa).
 
-### Kaydet
+### Kaydetme
 
-**Save agent** öğesine tıklayın. Sayfa ajan listesine geri yönlendirilir. Yeni ajanlar kuru çalıştırmada tetiklemeleri almaya derhal uygun hale gelir.
+**Save agent** düğmesine tıklayın. Sayfa ajan listesine geri yönlendirir. Yeni ajanlar, dry-run modunda tetikleyicileri almaya hemen uygundur.
 
-### Daha sonra düzenleme
+### Sonradan düzenleme
 
-Ajan listesi sayfasındaki her satır ajana özel eylemleri gösterir: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals**, ve **Delete**. Bir ajanı düzenlemek, önceden kaydedilmiş çalıştırmaları geriye dönük etkilemez - geçmiş korunur. Replay anlık görüntüleri ayrıca repleyin başlatıldığı noktada ajanın yapılandırmasını dondurur, böylece kaydedilmiş bir repleyin sonuçları istemi düzenledikten sonra bile tekrarlanabilir kalır.
+Ajan listesi sayfasındaki her satır, ajana özgü eylemleri sunar: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals** ve **Delete**. Bir ajanı düzenlemek, halihazırda kaydedilmiş çalıştırmaları geriye dönük olarak etkilemez - geçmiş korunur. Replay anlık görüntüleri ayrıca ajanın yapılandırmasını, replay başlatıldığı andaki haliyle dondurur; böylece kaydedilmiş bir replay'in sonuçları, istemi düzenledikten sonra bile yeniden üretilebilir kalır.

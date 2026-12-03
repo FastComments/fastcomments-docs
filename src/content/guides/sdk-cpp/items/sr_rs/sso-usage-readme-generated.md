@@ -1,4 +1,4 @@
-### Jednostavan SSO
+### Једноставни SSO
 
 ```cpp
 #include <fastcomments/sso/fastcomments_sso.hpp>
@@ -7,7 +7,7 @@
 using namespace fastcomments::sso;
 
 int main() {
-    SimpleSSOUserData user("user-123", "user@example.com", "https://example.com/avatar.jpg");
+    SimpleSSOUserData user("user-123", "user@example.com", "https://example.com/avatar.jpg", "johndoe");
     FastCommentsSSO sso = FastCommentsSSO::newSimple(user);
     std::string token = sso.createToken();
 
@@ -16,7 +16,7 @@ int main() {
 }
 ```
 
-### Siguran SSO
+### Безбедни SSO
 
 ```cpp
 #include <fastcomments/sso/fastcomments_sso.hpp>

@@ -1,47 +1,47 @@
-Le coût des agents est **basé sur les jetons**. Chaque appel LLM retourne un décompte de jetons, la plateforme convertit cela en cents USD en utilisant le tarif par jeton du modèle, et les cents sont débités des budgets de l'agent et du tenant.
+Le coût des agents est basé sur les **tokens**. Chaque appel LLM renvoie un nombre de tokens, la plateforme convertit ce nombre en cents USD en utilisant le tarif par token du modèle, et ces cents sont facturés sur les budgets de l'agent et du tenant.
 
 ### Ce qui est facturé
 
-- **Tous les appels LLM**, y compris l'appel qui ne produit aucune action d'outil ("l'agent a décidé de ne rien faire"). L'inférence est payée même lorsqu'aucune action ne résulte.
-- **Les appels en dry-run**. Le dry-run signifie "ne pas agir, mais appeler quand même le LLM" - l'appel LLM coûte le même montant. Voir [Mode Dry-Run](#dry-run-mode).
-- **Les appels de replay**. Les replays sont des exécutions en dry-run contre des commentaires historiques. Ils coûtent des jetons. Voir [Test Runs (Replays)](#test-runs-replays).
+- **Tous les appels LLM**, y compris l'appel qui ne produit aucune action d'outil (« l'agent a décidé de ne rien faire »). L'inférence est payée même lorsqu'aucune action n'en résulte.
+- **Les appels en dry-run**. Le dry-run signifie « ne pas agir, mais appeler quand même le LLM » - l'appel LLM coûte pareil. Voir [Mode Dry-Run](#dry-run-mode).
+- **Les appels de replay**. Les replays sont des exécutions en dry-run sur des commentaires historiques. Ils coûtent des tokens. Voir [Exécutions de test (Replays)](#test-runs-replays).
 
 ### Ce qui n'est pas facturé
 
-- **Les triggers qui ne produisent jamais d'appel LLM.** Les cas "dropped-before-LLM" (budget dépassé, limitation de débit, inadéquation de portée, facturation invalide, prévention de boucle) coûtent zéro jeton. Voir [Drop Reasons](#drop-reasons).
-- **Le dispatch d'outils.** Appeler `pin_comment` ou tout autre outil ne coûte pas de jetons en soi - seul le aller-retour LLM est facturé.
-- **`search_memory`.** Il est en lecture seule et ne génère pas son propre aller-retour LLM.
+- **Les déclencheurs qui ne produisent jamais d'appel LLM.** Les cas abandonnés avant le LLM (dépassement de budget, limitation de débit, incompatibilité de périmètre, facturation invalide, prévention de boucles) coûtent zéro token. Voir [Raisons d'abandon](#drop-reasons).
+- **Le dispatch des outils.** Appeler `pin_comment` ou tout autre outil ne coûte pas de tokens en soi - seul l'aller-retour LLM en coûte.
+- **`search_memory`.** Il est en lecture seule et ne produit pas son propre aller-retour LLM.
 
 ### Coût par exécution
 
-Une seule exécution d'agent peut appeler le LLM plusieurs fois - chaque résultat d'appel d'outil est renvoyé au modèle afin qu'il puisse soit appeler un autre outil soit finir. Ainsi, `tokensUsed` sur une exécution est la somme de tous les aller-retours LLM dans cette exécution.
+Une seule exécution d'agent peut appeler le LLM plusieurs fois - le résultat de chaque appel d'outil est renvoyé au modèle afin qu'il puisse soit appeler un autre outil, soit terminer. Ainsi, `tokensUsed` sur une exécution est la somme de tous les aller-retours LLM de cette exécution.
 
-Les principaux contributeurs au coût par exécution :
+Les principaux contributeurs au coût en tokens par exécution :
 
-- **Longs [prompts initiaux](#personality-prompt) et [directives communautaires](#community-guidelines)** - ils sont inclus à chaque exécution.
-- **[Options de contexte](#context-options)** - contexte du fil, historique utilisateur, métadonnées de page. Chacun ajoute des jetons.
-- **Le texte du commentaire lui-même** - les commentaires longs coûtent plus.
-- **Multiples appels d'outils dans une même exécution** - le message de résultat de chaque outil est renvoyé au modèle.
-- **Lectures de la mémoire** - `search_memory` retourne jusqu'à 25 enregistrements (limité à 8000 caractères de contenu total). La plupart de ces octets sont inclus dans le prompt suivant.
+- **Les longs [prompts initiaux](#personality-prompt) et [règles communautaires](#community-guidelines)** - ils sont inclus à chaque exécution.
+- **Les [options de contexte](#context-options)** - contexte du fil, historique utilisateur, métadonnées de la page. Chacun ajoute des tokens.
+- **Le texte du commentaire lui-même** - les commentaires longs coûtent plus cher.
+- **Plusieurs appels d'outils en une exécution** - le message de résultat de chaque outil est renvoyé au modèle.
+- **Les lectures de mémoire** - `search_memory` renvoie jusqu'à 25 enregistrements (plafonnés à 8000 caractères de contenu au total). La plupart de ces octets vont dans le prompt suivant.
 
-**Max Tokens Per Trigger** (default 20,000) plafonne la taille de la **réponse** par appel LLM. Elle ne plafonne pas la taille de l'entrée.
+**Max Tokens Per Trigger** (20 000 par défaut) plafonne la taille de la **réponse** par appel LLM. Il ne plafonne pas la taille de l'entrée.
 
-### Conversion jetons -> cents
+### Conversion tokens en cents
 
-La plateforme applique un seul tarif par package du locataire (`flexLLMCostCents` par `flexLLMUnit` jetons). Le coût par jeton est défini au niveau du package, pas par modèle - les deux modèles disponibles ([GLM 5.1 and GPT-OSS Turbo](#choosing-a-model)) sont facturés au même tarif pour un package donné. La [Run Detail View](#run-detail-view) affiche le coût par exécution dans votre devise une fois qu'une exécution est terminée.
+La plateforme applique un tarif unique par package de tenant (`flexLLMCostCents` pour `flexLLMUnit` tokens). Le coût par token est au niveau du package, il ne change donc pas lorsque les agents passent à un [modèle plus récent](#choosing-a-model). La [Vue détaillée d'exécution](#run-detail-view) affiche le coût par exécution dans votre devise une fois l'exécution terminée.
 
 ### Où le coût est enregistré
 
-Chaque exécution enregistre son nombre brut de jetons et le coût par exécution. Les totaux journaliers et mensuels sont consolidés dans la [page Analytics](#analytics-page).
+Chaque exécution enregistre son nombre brut de tokens et son coût par exécution. Les totaux quotidiens et mensuels sont agrégés dans la [page Analytics](#analytics-page).
 
 ### Comment lire le coût
 
-- **Coût par exécution** : [Run Detail View](#run-detail-view) -> champ `Cost`.
-- **Agrégat journalier / mensuel** : [page Analytics](#analytics-page) -> Utilisation du budget et graphiques du coût journalier.
-- **Coût par action** : également sur la Run Detail View, utile pour l'optimisation lorsque la boucle d'outils d'un agent est anormalement longue.
+- **Coût par exécution** : [Vue détaillée d'exécution](#run-detail-view) -> champ `Cost`.
+- **Agrégat quotidien / mensuel** : [page Analytics](#analytics-page) -> graphiques d'utilisation du budget et de coût quotidien.
+- **Coût par action** : également sur la Vue détaillée d'exécution, utile pour ajuster lorsqu'une boucle d'outils d'un agent est anormalement longue.
 
 ### Voir aussi
 
-- [Choisir un modèle](#choosing-a-model) - le levier le plus important sur le coût.
-- [Options de contexte](#context-options) - d'où proviennent les coûts additionnels.
-- [Aperçu des budgets](#budgets-overview) - plafonds stricts qui empêchent les coûts de s'emballer.
+- [Choisir un modèle](#choosing-a-model) - sur quel modèle les agents s'exécutent.
+- [Options de contexte](#context-options) - d'où vient le coût supplémentaire.
+- [Vue d'ensemble des budgets](#budgets-overview) - les plafonds stricts qui empêchent les coûts incontrôlés.

@@ -1,47 +1,47 @@
-Agentomkostninger er **token-baseret**. Hvert LLM-kald returnerer et tokenantal, platformen konverterer dette til USD-cent ved hjælp af modellens per-token-rate, og centene faktureres mod agentens og lejerens budgetter.
+Agentomkostninger er **token-baserede**. Hvert LLM-kald returnerer et antal tokens, platformen konverterer det til USD cents med modellens pris pr. token, og cents faktureres mod agentens og tenantens budgetter.
 
 ### Hvad der faktureres
 
-- **Alle LLM-kald**, inklusive kaldet der producerer nul værktøjsaktioner ("agenten besluttede at gøre ingenting"). Inferens betales selv når der ikke er nogen handling som resultat.
-- **Dry-run-kald**. Dry-run er "ikke handle, men stadig kalde LLM" - LLM-kaldet koster det samme. Se [Dry-Run Mode](#dry-run-mode).
+- **Alle LLM-kald**, inklusive det kald, der producerer nul tool-handlinger ("agenten besluttede at gøre ingenting"). Inferens betales, selv når ingen handling følger.
+- **Dry-run-kald**. Dry-run er "handl ikke, men kald stadig LLM'en" - LLM-kaldet koster det samme. Se [Dry-Run Mode](#dry-run-mode).
 - **Replay-kald**. Replays er dry-run-kørsler mod historiske kommentarer. De koster tokens. Se [Test Runs (Replays)](#test-runs-replays).
 
 ### Hvad der ikke faktureres
 
-- **Udløsere der aldrig producerer et LLM-kald.** Dropped-before-LLM tilfælde (over budget, rate begrænset, scope mismatch, fakturering ugyldig, loop forebyggelse) koster nul tokens. Se [Drop Reasons](#drop-reasons).
-- **Værktøjsdisponering.** At kalde `pin_comment` eller et andet værktøj koster i sig selv ikke tokens - kun LLM-round-trippen gør.
-- **`search_memory`.** Det er skrivebeskyttet og producerer ikke sin egen LLM-round-trip.
+- **Triggere, der aldrig producerer et LLM-kald.** Cases, der droppes før LLM (over budget, rate limited, scope mismatch, billing invalid, loop prevention), koster nul tokens. Se [Drop Reasons](#drop-reasons).
+- **Tool dispatch.** At kalde `pin_comment` eller et hvilket som helst andet tool koster i sig selv ikke tokens - kun LLM-roundtrippet gør.
+- **`search_memory`.** Den er read-only og producerer ikke sit eget LLM-roundtrip.
 
 ### Omkostning pr. kørsel
 
-En enkelt agentkørsel kan kalde LLM flere gange - hvert værktøjskalds resultat føres tilbage til modellen, så den enten kan kalde et andet værktøj eller afslutte. Så `tokensUsed` på en kørsel er summen af alle LLM-round-trips i den kørsel.
+En enkelt agent-kørsel kan kalde LLM'en flere gange - resultatet af hvert tool-kald føres tilbage til modellen, så den enten kan kalde et andet tool eller afslutte. Så `tokensUsed` på en kørsel er summen på tværs af alle LLM-roundtrips i den kørsel.
 
-De største bidragydere til tokenomkostninger pr. kørsel:
+De største bidragydere til token-omkostninger pr. kørsel:
 
-- **Lange [initial prompts](#personality-prompt) og [community guidelines](#community-guidelines)** - de indgår i hver kørsel.
-- **[Context options](#context-options)** - trådkontekst, brugerhistorik, side metadata. Hver tilføjer tokens.
+- **[Initiale prompts](#personality-prompt) og [community guidelines](#community-guidelines)** - de sendes med ved hver kørsel.
+- **[Context options](#context-options)** - tråd-kontekst, brugerhistorik, side-metadata. Hver tilføjer tokens.
 - **Selve kommentarteksten** - lange kommentarer koster mere.
-- **Flere værktøjskald i én kørsel** - hver værktøjs resultatmeddelelse sendes tilbage til modellen.
-- **Læse fra hukommelse** - `search_memory` returnerer op til 25 poster (begrænset til 8000 tegn i samlet indhold). De fleste af disse bytes går ind i den næste prompt.
+- **Flere tool-kald i én kørsel** - hvert tools resultatbesked sendes tilbage til modellen.
+- **Memory-læsninger** - `search_memory` returnerer op til 25 records (begrænset til 8000 tegns samlet indhold). Det meste af det indhold går ind i den næste prompt.
 
-**Max Tokens Per Trigger** (standard 20.000) begrænser **respons**-størrelsen pr. LLM-kald. Den begrænser ikke inputstørrelsen.
+**Max Tokens Per Trigger** (standard 20.000) begrænser **responsens** størrelse pr. LLM-kald. Den begrænser ikke inputstørrelsen.
 
-### Token-til-cent konvertering
+### Token-til-cents-konvertering
 
-Platformen anvender en enkelt per-lejer-pakke rate (`flexLLMCostCents` per `flexLLMUnit` tokens). Omkostning-per-token er på pakkens niveau, ikke per model - begge tilgængelige modeller ([GLM 5.1 and GPT-OSS Turbo](#choosing-a-model)) fakturerer til samme rate på en given pakke. [Run Detail View](#run-detail-view) viser omkostningen pr. kørsel i din valuta, når en kørsel er afsluttet.
+Platformen anvender en enkelt sats pr. tenant-package (`flexLLMCostCents` pr. `flexLLMUnit` tokens). Prisen pr. token er på package-niveau, så den ændrer sig ikke, når agenter flytter til en [nyere model](#choosing-a-model). [Run Detail View](#run-detail-view) viser omkostningen pr. kørsel i din valuta, når en kørsel er fuldført.
 
 ### Hvor omkostninger registreres
 
-Hver kørsel registrerer sit rå tokenantal og omkostning pr. kørsel. Daglige og månedlige totaler samles på [Analytics page](#analytics-page).
+Hver kørsel registrerer sit rå token-antal og omkostning pr. kørsel. Daglige og månedlige totaler rulles op i [Analytics-siden](#analytics-page).
 
-### Sådan læses omkostninger
+### Sådan aflæses omkostninger
 
-- **Omkostning pr. kørsel**: [Run Detail View](#run-detail-view) -> `Cost`-feltet.
-- **Daglig / månedlig samlet**: [Analytics page](#analytics-page) -> Budgetforbrug og daglige omkostningsdiagrammer.
-- **Omkostning pr. handling**: også på Run Detail View, nyttig til justering når en agents værktøjs-loop er usædvanligt lang.
+- **Omkostning pr. kørsel**: [Run Detail View](#run-detail-view) -> feltet `Cost`.
+- **Dagligt/månedligt aggregat**: [Analytics-siden](#analytics-page) -> Budget usage- og Daily cost-grafer.
+- **Omkostning pr. handling**: også på Run Detail View, nyttig til tuning, når en agents tool-loop er usædvanligt lang.
 
 ### Se også
 
-- [Choosing a Model](#choosing-a-model) - den største indflydelse på omkostninger.
-- [Context Options](#context-options) - hvor de ekstra omkostninger kommer fra.
-- [Budgets Overview](#budgets-overview) - hårde grænser der forhindrer ukontrollerede omkostninger.
+- [Choosing a Model](#choosing-a-model) - hvilken model agenter kører på.
+- [Context Options](#context-options) - hvor den ekstra omkostning kommer fra.
+- [Budgets Overview](#budgets-overview) - hårde grænser, der forhindrer løbende omkostninger.

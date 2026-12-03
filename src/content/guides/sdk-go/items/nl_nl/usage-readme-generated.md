@@ -1,4 +1,4 @@
-### Eenvoudige SSO
+### Simple SSO
 
 ```go
 package main
@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Maak Eenvoudige SSO-token
+    // Simple SSO-token aanmaken
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -44,7 +45,7 @@ func main() {
 }
 ```
 
-### Beveiligde SSO
+### Secure SSO
 
 ```go
 package main
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Maak Beveiligde SSO-token
+    // Secure SSO-token aanmaken
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",

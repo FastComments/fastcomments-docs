@@ -1,13 +1,14 @@
-### 간단한 SSO
+### 간편 SSO
 
 ```ruby
 require 'fastcomments'
 
-# Simple SSO 토큰 생성
+# 간편 SSO 토큰 생성
 user = FastComments::SSO::SimpleSSOUserData.new(
   user_id: 'user-123',
   email: 'user@example.com',
-  avatar: 'https://example.com/avatar.jpg'
+  avatar: 'https://example.com/avatar.jpg',
+  username: 'johndoe'
 )
 
 sso = FastComments::SSO::FastCommentsSSO.new_simple(user)
@@ -15,7 +16,7 @@ token = sso.create_token
 
 puts "SSO Token: #{token}"
 
-# 인증된 API 호출을 위해 SSO 토큰 사용
+# SSO 토큰을 사용하여 인증된 API 호출 수행
 config = FastCommentsClient::Configuration.new
 api_client = FastCommentsClient::ApiClient.new(config)
 public_api = FastCommentsClient::PublicApi.new(api_client)
@@ -48,7 +49,7 @@ token = sso.create_token
 
 puts "Secure SSO Token: #{token}"
 
-# 인증된 API 호출을 위해 SSO 토큰 사용
+# SSO 토큰을 사용하여 인증된 API 호출 수행
 config = FastCommentsClient::Configuration.new
 api_client = FastCommentsClient::ApiClient.new(config)
 public_api = FastCommentsClient::PublicApi.new(api_client)

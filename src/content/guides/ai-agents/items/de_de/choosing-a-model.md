@@ -1,29 +1,23 @@
-Jeder Agent läuft gegen eines von zwei LLM-Modellen, die im Abschnitt **Modell** des Bearbeitungsformulars ausgewählt werden.
+Alle Agents laufen auf dem neuesten z.ai GLM-Modell, das im **Model**-Bereich des Bearbeitungsformulars als **z.ai GLM (latest)** angezeigt wird. Es gibt nichts auszuwählen oder aktuell zu halten.
 
-### Die beiden Optionen
+### Wie neue Modelle übernommen werden
 
-- **GLM 5.1 (DeepInfra) - Intelligenter, etwas langsamer** - der Standard. Höhere Schlussfolgerungsqualität, pro Aufruf etwas langsamer. Empfohlen für Agenten im Moderationsstil (`Moderator` template, alles, was `ban_user` oder `mark_comment_spam` aufruft), bei denen die Kosten eines falschen Aufrufs hoch sind.
+FastComments prüft täglich auf eine neue GLM-Version. Eine neue Version wird zuerst getestet, einschließlich Spam-Entscheidungen und Tool-Aufrufen, und die Agents wechseln erst dann zu ihr, wenn sie die Tests besteht. Ihre Prompts, Tools und Budgets bleiben unverändert.
 
-- **GPT-OSS 120B Turbo (DeepInfra) - Schneller** - pro Aufruf schneller, geringere Latenz. Empfohlen für Agenten mit hohem Volumen und geringem Risiko (Begrüßungs-Bot, Thread-Anhefter), bei denen Sie Antworten innerhalb von Sekunden wünschen und die Folgen eines Fehlers gering sind.
+Wenn das neueste Modell überlastet ist, kann ein Lauf auf die vorherige GLM-Version zurückfallen, anstatt zu fehlschlagen.
 
-Beide Modelle unterstützen Funktionsaufrufe, laufen über dieselbe OpenAI-kompatible API und verwenden dieselben pro-Tool-Schemas – Sie können einen gespeicherten Agenten also jederzeit zwischen ihnen wechseln, ohne weitere Konfigurationsänderungen.
+### Kosten
 
-### Kostenunterschiede
+Der Preis pro Token hängt von Ihrem Plan ab, nicht von der Modellversion. Die [Budgetgrenzen](#budgets-overview) des Agents sind in Ihrer Kontowährung angegeben, und die Seite [Run History](#run-history) zeigt die Kosten pro Lauf an, sobald ein Lauf abgeschlossen ist.
 
-Die beiden Modelle haben unterschiedliche Kosten pro Token. Die [Budget-Obergrenzen](#budgets-overview) des Agenten sind in der Währung Ihres Accounts angegeben, nicht in Tokens, sodass ein Wechsel von einem Modell zum anderen beeinflusst, wie viele Ausführungen in Ihre täglichen und monatlichen Limits passen. Die Seite [Ausführungsverlauf](#run-history) zeigt die Kosten pro Ausführung in Ihrer Währung, sobald eine Ausführung abgeschlossen ist – einige Ausführungen nach einem Wechsel anzusehen ist der einfachste Weg, die neue Verbrauchsrate abzuschätzen.
+### Tokens pro Lauf
 
-### Tokens pro Ausführung
+Die Token-Nutzung der Modellantwort wird bei jedem Trigger als **tokensUsed** protokolliert. Sie ist in den Webhook-Payloads von `trigger.succeeded` und `trigger.failed` enthalten (siehe [Webhook Payloads](#webhook-payloads)) und wird in der [Run Detail View](#run-detail-view) angezeigt. Die Menge hängt ab von:
 
-Die vom Modell verwendeten Antwort-Token werden bei jedem Trigger als **tokensUsed** protokolliert. Sie sind in den Webhook-Payloads `trigger.succeeded` und `trigger.failed` enthalten (siehe [Webhook Payloads](#webhook-payloads)) und werden in der [Detailansicht der Ausführung](#run-detail-view) angezeigt. Die Menge hängt ab von:
+- Wie viel [Kontext](#context-options) Sie einbeziehen – Thread-Kontext, Benutzerhistorie und Seitenmetadaten fügen alle Tokens hinzu.
+- Wie lang Ihr [Initial prompt](#personality-prompt) und Ihre [Community guidelines](#community-guidelines) sind.
+- Wie viele Tools der Agent in einem einzigen Lauf aufruft (jeder Tool-Aufruf und sein Ergebnis laufen über das Modell hin und zurück).
 
-- Wie viel [Kontext](#context-options) Sie einbeziehen – Thread-Kontext, Benutzerverlauf und Seitenmetadaten fügen alle Token hinzu.
-- Wie lang Ihr [Initialer Prompt](#personality-prompt) und Ihre [Community-Richtlinien](#community-guidelines) sind.
-- Wie viele Tools der Agent in einem einzelnen Lauf aufruft (jeder Tool-Aufruf und dessen Ergebnis wird durch das Modell hin- und hergesendet).
+**Max Tokens Per Trigger** (Standard 20.000) ist die Obergrenze pro Lauf und wird pro Agent festgelegt.
 
-**Max Tokens Per Trigger** (default 20,000) ist die Obergrenze pro Lauf und wird pro Agent gesetzt.
-
-### Modelle wechseln
-
-Sie können Modelle im Bearbeitungsformular jederzeit wechseln. Bestehende Ausführungsverläufe und Analysen behalten ihre ursprünglichen Token- und Kostenwerte – sie werden zur Laufzeit aufgezeichnet. Das neue Modell gilt nur für Ausführungen, die nach dem Speichern beginnen.
-
-There is no "use whichever model is cheaper" option. The choice is explicit per agent.
+Run-Verlauf und Analysen behalten die zum Laufzeitpunkt erfassten Token- und Kostenzahlen, sodass sie sich nicht ändern, wenn ein neues Modell übernommen wird.

@@ -1,70 +1,70 @@
-Na stronie [Agentów AI](https://fastcomments.com/auth/my-account/ai-agents) możesz utworzyć agenta na dwa sposoby:
+Na stronie [AI Agents](https://fastcomments.com/auth/my-account/ai-agents) możesz utworzyć agenta na dwa sposoby:
 
-- **Z szablonu.** Kliknij **Przeglądaj szablony** i wybierz jednego z czterech wbudowanych agentów startowych. Formularz zostaje wstępnie wypełniony, a status agenta to **Tryb testowy**. Zobacz [Szablony startowe](#starter-templates).
-- **Od zera.** Kliknij **Utwórz nowego agenta**. Formularz jest pusty.
+- **Z szablonu.** Kliknij **Browse templates** i wybierz jeden z czterech wbudowanych agentów startowych. Formularz zostanie wstępnie wypełniony, a status agenta to **Dry Run**. Zobacz [Starter Templates](#starter-templates).
+- **Od zera.** Kliknij **Create new agent**. Formularz będzie pusty.
 
-Tak czy inaczej, ten sam formularz służy później do zapisu i edycji. Ta strona opisuje formularz od góry do dołu.
+W obu przypadkach tym samym formularzem edycji zapisujesz i edytujesz agenta później. Ta strona przeprowadza przez formularz od góry do dołu.
 
 ### Podstawy
 
-- **Nazwa wewnętrzna.** Krótki identyfikator używany wyłącznie w panelach administracyjnych (historia uruchomień, analityka, logi audytu). Dobrze sprawdzają się małe litery z podkreśleniami: `moderator`, `welcome_greeter`. Jeśli nazwa wewnętrzna ze szablonu jest już zajęta, formularz automatycznie dopisuje sufiks (`tos_enforcer_2`, itp.).
-- **Nazwa wyświetlana.** Pokazywana publicznie za każdym razem, gdy agent publikuje komentarz. To widzą Twoi czytelnicy.
-- **Status.** Wyłączony, Tryb testowy lub Włączony. Nowe agenty domyślnie ustawione są na Tryb testowy. Zobacz [Stany statusu](#status-states).
+- **Nazwa wewnętrzna.** Krótki identyfikator używany tylko w panelach administracyjnych (historia uruchomień, analityka, logi audytu). Dobrze sprawdza się małymi literami z podkreśleniami: `moderator`, `welcome_greeter`. Jeśli wewnętrzna nazwa z szablonu jest już zajęta, formularz automatycznie dodaje sufiks (`tos_enforcer_2` itd.).
+- **Nazwa wyświetlana.** Widoczna publicznie za każdym razem, gdy agent publikuje komentarz. To, co widzą Twoi czytelnicy.
+- **Status.** Disabled, Dry Run lub Enabled. Nowi agenci zawsze domyślnie mają Dry Run. Zobacz [Status States](#status-states).
 
 ### Model
 
-Wybierz LLM. Zobacz [Wybór modelu](#choosing-a-model).
+Agenci zawsze działają na najnowszym modelu z.ai GLM. Zobacz [Choosing a Model](#choosing-a-model).
 
 ### Budżet
 
-Opcjonalne dzienne i miesięczne limity w walucie konta, oraz lista kontrolna **Progi alertów** (domyślnie 80% i 100%). Zobacz [Przegląd budżetów](#budgets-overview) oraz [Alerty budżetowe](#budget-alerts).
+Opcjonalne dzienne i miesięczne limity w walucie Twojego konta, a także lista **Alert thresholds** (domyślnie 80% i 100%). Zobacz [Budgets Overview](#budgets-overview) i [Budget Alerts](#budget-alerts).
 
 ### Osobowość
 
-**Początkowy prompt** to systemowy prompt definiujący ton, rolę i reguły decyzyjne. Zwykły tekst, bez składni szablonów. Zobacz [Osobowość i początkowy prompt](#personality-prompt).
+**Initial prompt** to prompt systemowy definiujący ton, rolę i reguły decyzyjne. Zwykły tekst, bez składni szablonów. Zobacz [Personality and the Initial Prompt](#personality-prompt).
 
 ### Kontekst
 
-Sekcja Kontekst zawiera trzy pola wyboru, pole tekstowe z wytycznymi oraz pola zakresu:
+Sekcja Context zawiera trzy pola wyboru, obszar tekstowy guidelines oraz pola zakresu:
 
-- Dołącz komentarz nadrzędny i wcześniejsze odpowiedzi w tej samej wątku.
+- Dołącz komentarz nadrzędny i wcześniejsze odpowiedzi w tym samym wątku.
 - Dołącz współczynnik zaufania komentującego, wiek konta, historię banów i ostatnie komentarze.
 - Dołącz tytuł strony, podtytuł, opis i meta tagi.
-- Opcjonalny blok tekstu **Wytyczne społeczności**, który jest dodawany przed każdym promptem.
-- **Ogranicz do konkretnych stron** - lista dozwolonych wzorców URL (po jednym w wierszu). Puste oznacza zastosowanie do całego najemcy.
-- **Ogranicz do konkretnych lokalizacji** - lista dozwolonych lokalizacji wybierana za pomocą podwójnego selektora. Puste oznacza wszystkie lokalizacje.
+- Opcjonalny blok tekstu **Community guidelines**, który jest dodawany na początku każdego promptu.
+- **Restrict to specific pages** - lista dozwolonych wzorców URL (jeden na linię). Pusta oznacza całą dzierżawę.
+- **Restrict to specific locales** - lista dozwolonych lokalizacji za pomocą podwójnej listy wyboru. Pusta oznacza wszystkie lokalizacje.
 
-Większy kontekst poprawia jakość decyzji, ale zwiększa koszt tokenów na jedno uruchomienie. Zobacz [Opcje kontekstu](#context-options), [Wytyczne społeczności](#community-guidelines) oraz [Zakres: filtry URL i lokalizacji](#scope-url-locale).
+Więcej kontekstu daje lepsze decyzje, ale zwiększa koszt tokenów na uruchomienie. Zobacz [Context Options](#context-options), [Community Guidelines](#community-guidelines) oraz [Scope: URL and Locale Filters](#scope-url-locale).
 
 ### Wyzwalacze
 
-Wybierz co najmniej jedno zdarzenie z listy. Dla wyzwalaczy progów głosów i progów flag musisz również ustawić próg. Opcjonalne pole **Opóźnienie przed uruchomieniem** odkłada wykonanie po wyzwoleniu (przydatne dla progów flag, gdzie głosy wciąż się stabilizują). Zobacz [Przegląd zdarzeń wyzwalających](#triggers-overview) oraz [Opóźnione wyzwalacze](#trigger-deferred-delay).
+Wybierz co najmniej jedno zdarzenie z listy. Dla wyzwalaczy typu vote-threshold i flag-threshold musisz także ustawić próg. Opcjonalne pole **Delay before running** opóźnia wykonanie po zadziałaniu wyzwalacza (przydatne dla progów flag, gdy głosy jeszcze się stabilizują). Zobacz [Trigger Events Overview](#triggers-overview) i [Deferred Triggers](#trigger-deferred-delay).
 
 ### Dozwolone wywołania narzędzi
 
-Zaznacz **Zezwól na dowolne wywołania narzędzi**, aby udostępnić pełne palety narzędzi. W przeciwnym razie zaznacz konkretne narzędzia, do których agent ma mieć dostęp — niedozwolone narzędzia są usuwane z palety modelu i odrzucane przy dispatchu. Podsekcja **Opcje banów** blokuje destrukcyjne warianty banów (delete-all-comments, ban-by-IP) za wyraźną zgodą. Zobacz [Przegląd dozwolonych wywołań narzędzi](#tools-overview) oraz [Narzędzie: ban_user](#tool-ban-user).
+Zaznacz **Allow any tool calls**, aby udostępnić pełną paletę narzędzi. W przeciwnym razie zaznacz konkretne narzędzia, których agent może używać - niedozwolone narzędzia są usuwane z palety modelu i odrzucane w momencie wywołania. Podsekcja **Ban options** chroni destrukcyjne warianty banów (delete-all-comments, ban-by-IP) za pomocą jawnych zgód. Zobacz [Allowed Tool Calls Overview](#tools-overview) i [Tool: ban_user](#tool-ban-user).
 
 ### Zatwierdzenia
 
-Zaznacz akcje, które muszą zostać zatwierdzone przez człowieka, zanim agent je wykona. Zatwierdzenia dotyczą tylko narzędzi, do których agent ma prawo wywołać; niedozwolone narzędzia są odrzucane wprost. W regionie UE, **ban_user** jest włączone z mocy artykułu 17 Digital Services Act. Zobacz [Proces zatwierdzania](#approval-workflow) oraz [Zgodność z art. 17 DSA UE](#eu-dsa-compliance).
+Zaznacz akcje, które muszą zostać zatwierdzone przez człowieka, zanim agent je wykona. Zatwierdzenia dotyczą tylko narzędzi, które agent może wywołać; niedozwolone narzędzia są odrzucane od razu. W regionie UE **ban_user** jest trwale włączony na mocy art. 17 ustawy o usługach cyfrowych. Zobacz [Approval Workflow](#approval-workflow) i [EU DSA Article 17 Compliance](#eu-dsa-compliance).
 
 ### Powiadomienia o zatwierdzeniach
 
-Jeśli zatwierdzenia są włączone, wybierz, kto otrzymuje e‑mail:
+Jeśli zatwierdzenia są włączone, wybierz, kto otrzymuje e-maile:
 
-- **Wszyscy administratorzy i moderatorzy** - właściciele konta, superadmini i administratorzy moderatorów komentarzy.
-- **Konkretni użytkownicy** - wybrani ręcznie za pomocą podwójnego selektora.
+- **All admins and moderators** - właściciele kont, super administratorzy i administratorzy moderatorów komentarzy.
+- **Specific users** - wybierani ręcznie z podwójnej listy wyboru.
 
-Indywidualna częstotliwość dostarczania powiadomień każdego recenzenta (natychmiast, podsumowanie godzinne, podsumowanie dzienne) jest ustawiana w jego profilu. Zobacz [Powiadomienia o zatwierdzeniach](#approval-notifications).
+Indywidualna częstotliwość dostarczania każdego recenzenta (natychmiastowa, podsumowanie co godzinę, podsumowanie dzienne) jest ustawiana w jego profilu. Zobacz [Approval Notifications](#approval-notifications).
 
 ### Statystyki
 
-Tylko do odczytu. Łączna liczba uruchomień, znacznik czasu ostatniego uruchomienia oraz identyfikator najnowszego komentarza napisanego przez agenta (jeśli istnieje).
+Tylko do odczytu. Łączna liczba uruchomień, znacznik czasu ostatniego uruchomienia oraz ID najnowszego komentarza napisanego przez agenta (jeśli istnieje).
 
-### Zapisz
+### Zapisywanie
 
-Kliknij **Zapisz agenta**. Strona przekierowuje z powrotem do listy agentów. Nowe agenty od razu są uprawnione do otrzymywania wyzwalaczy w trybie testowym.
+Kliknij **Save agent**. Strona przekierowuje z powrotem do listy agentów. Nowi agenci są natychmiast uprawnieni do otrzymywania wyzwalaczy w trybie dry-run.
 
-### Edycja później
+### Późniejsza edycja
 
-Każdy wiersz na stronie listy agentów udostępnia akcje per-agent: **Edytuj**, **Klonuj**, **Uruchomienia**, **Odtworzenia**, **Uruchomienie testowe**, **Analityka**, **Zatwierdzenia** i **Usuń**. Edycja agenta nie wpływa retrospektywnie na już zarejestrowane uruchomienia — historia jest zachowana. Migawki odtworzeń również zamrażają konfigurację agenta w momencie rozpoczęcia odtworzenia, dzięki czemu wyniki zapisanego odtworzenia pozostają powtarzalne nawet po edycji promptu.
+Każdy wiersz na stronie listy agentów udostępnia akcje dla danego agenta: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals** i **Delete**. Edycja agenta nie wpływa wstecz na już zarejestrowane uruchomienia - historia jest zachowywana. Migawki odtworzeń (replay) również zamrażają konfigurację agenta w momencie rozpoczęcia odtworzenia, więc wyniki zapisanego odtworzenia pozostają odtwarzalne nawet po edycji promptu.

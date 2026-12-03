@@ -3,11 +3,12 @@
 ```ruby
 require 'fastcomments'
 
-# 建立簡易 SSO 令牌
+# Create Simple SSO token
 user = FastComments::SSO::SimpleSSOUserData.new(
   user_id: 'user-123',
   email: 'user@example.com',
-  avatar: 'https://example.com/avatar.jpg'
+  avatar: 'https://example.com/avatar.jpg',
+  username: 'johndoe'
 )
 
 sso = FastComments::SSO::FastCommentsSSO.new_simple(user)
@@ -15,7 +16,7 @@ token = sso.create_token
 
 puts "SSO Token: #{token}"
 
-# 使用 SSO 令牌以進行已驗證的 API 呼叫
+# Use the SSO token to make an authenticated API call
 config = FastCommentsClient::Configuration.new
 api_client = FastCommentsClient::ApiClient.new(config)
 public_api = FastCommentsClient::PublicApi.new(api_client)
@@ -34,7 +35,7 @@ puts "Status: #{response}"
 ```ruby
 require 'fastcomments'
 
-# 建立安全 SSO 令牌
+# Create Secure SSO token
 user = FastComments::SSO::SecureSSOUserData.new(
   user_id: 'user-123',
   email: 'user@example.com',
@@ -48,7 +49,7 @@ token = sso.create_token
 
 puts "Secure SSO Token: #{token}"
 
-# 使用 SSO 令牌以進行已驗證的 API 呼叫
+# Use the SSO token to make an authenticated API call
 config = FastCommentsClient::Configuration.new
 api_client = FastCommentsClient::ApiClient.new(config)
 public_api = FastCommentsClient::PublicApi.new(api_client)

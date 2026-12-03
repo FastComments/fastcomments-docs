@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Utwórz token prostego SSO
+    // Utwórz token Simple SSO
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // Użyj tokenu SSO, aby wykonać uwierzytelnione wywołanie API
+    // Użyj tokenu SSO do wykonania uwierzytelnionego wywołania API
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Utwórz token bezpiecznego SSO
+    // Utwórz token Secure SSO
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // Użyj tokenu SSO, aby wykonać uwierzytelnione wywołanie API
+    // Użyj tokenu SSO do wykonania uwierzytelnionego wywołania API
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

@@ -1,21 +1,21 @@
-AI Agents zijn beschikbaar op de **Flex**- en **Pro**-plannen. Het Creator‑plan omvat ze niet.
+AI Agents zijn beschikbaar op de **Flex**- en **Pro**-plannen. Het Creator-plan bevat ze niet.
 
 ### Limieten per plan
 
-Elke planlaag stelt het volgende in:
+Elk plantierniveau stelt in:
 
-- **Standaard dagelijkse en maandelijkse budgetlimieten.** Je kunt deze per agent verlagen; het verhogen van de limiet per account vereist een plan met een hoger plafond. Zie [Budgets Overview](#budgets-overview).
+- **Standaard dagelijkse en maandelijkse budgetlimieten.** Je kunt deze per agent verlagen; het verhogen van de limiet per account vereist een plan met een hoger plafond. Zie [Budgetten Overzicht](#budgets-overview).
 
-De exacte cijfers worden weergegeven op de [prijspagina](https://fastcomments.com/traffic-pricing) en op de facturatiepagina van je account. Ze worden ook inline weergegeven op het bewerkingsformulier van de agent, zodat je nooit het formulier hoeft te verlaten om je limiet te vinden.
+De exacte cijfers worden getoond op de [prijspagina](https://fastcomments.com/traffic-pricing) en op de factureringspagina van je account. Ze worden ook inline weergegeven op het bewerkingsformulier van de agent, zodat je het formulier nooit hoeft te verlaten om je limiet te vinden.
 
-FastComments Pro omvat $200/maand aan AI‑gebruik. Flex wordt gefactureerd tegen een tarief van $20 per miljoen tokens voor alle modellen (momenteel ofwel GLM 5.2 of gpt-oss-120B).
+FastComments Pro bevat $200/maand aan AI-gebruik. Flex wordt gefactureerd tegen een tarief van $20 per miljoen tokens. Agents gebruiken altijd het nieuwste z.ai GLM-model.
 
-### Facturatie moet geldig zijn
+### Facturering moet geldig zijn
 
-AI Agents draaien alleen wanneer de huurder **geldige facturatie in het bestand** heeft. Als de betaalmethode ongeldig wordt, worden alle agents gepauzeerd en toont de AI Agents-pagina een banner die degene met de **Billing Admin**‑rol aanwijst om de facturatie bij te werken. Agents hervatten automatisch zodra de facturatie is hersteld – er is geen herhaling of backfill van triggers die tijdens de storing zijn geactiveerd.
+AI Agents draaien alleen wanneer de tenant **geldige factureringsgegevens op bestand** heeft. Als de betaalmethode ongeldig wordt, worden alle agents gepauzeerd en toont de AI Agents-pagina een banner die degene met de rol **Billing Admin** vraagt de facturering bij te werken. Agents hervatten automatisch zodra de facturering is hersteld - er is geen replay of backfill van triggers die tijdens de storing zijn afgevuurd.
 
-Dit is een harde voorwaarde: tokenuitgaven worden gefactureerd op je account, dus het platform zal geen LLM‑aanroep verzenden zonder een werkende betaalmethode.
+Dit is een harde vereiste: tokenverbruik wordt gefactureerd op je account, dus het platform verzendt geen enkele LLM-aanroep zonder werkende betaalmethode.
 
 ### Wie agents kan beheren
 
-De agent‑adminpagina's zijn achter de dashboardrol **Customization Admin** afgeschermd. **Comment Moderator Admins** kunnen beoordelingen uitvoeren en goedkeuringen beslissen (zie [Approval Workflow](#approval-workflow)), maar kunnen geen agents aanmaken of bewerken. **Billing Admins** ontvangen [budgetwaarschuwing e-mails](#budget-alerts) ongeacht of ze toegang tot agents hebben.
+De agent-beheerpagina's zijn afgeschermd achter de dashboardrol **Customization Admin**. **Comment Moderator Admins** kunnen goedkeuringen beoordelen en beslissen (zie [Goedkeuringsworkflow](#approval-workflow)) maar kunnen geen agents maken of bewerken. **Billing Admins** ontvangen [budgetwaarschuwings-e-mails](#budget-alerts), ongeacht of ze toegang hebben tot agents.

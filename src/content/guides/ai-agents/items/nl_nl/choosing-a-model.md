@@ -1,29 +1,23 @@
-Elke agent draait op een van twee LLM-modellen, gekozen in de sectie **Model** van het bewerkingsformulier.
+Alle agents draaien op het nieuwste z.ai GLM-model, weergegeven als **z.ai GLM (latest)** in de sectie **Model** van het bewerkingsformulier. Er is niets te kiezen of bij te houden.
 
-### De twee opties
+### Hoe nieuwe modellen worden opgepikt
 
-- **GLM 5.1 (DeepInfra) - Slimmer, iets langzamer** - de standaardkeuze. Hogere redeneerkwaliteit, iets langzamer per aanroep. Aanbevolen voor moderatie-achtige agents (`Moderator` template, alles dat `ban_user` of `mark_comment_spam` aanroept) waar de kosten van een verkeerde beslissing hoog zijn.
+FastComments controleert elke dag op een nieuwe GLM-release. Een nieuwe versie wordt eerst getest, inclusief op spam-beslissingen en tool-aanroepen, en agents schakelen pas over als deze slaagt. Je prompts, tools en budgets blijven hetzelfde.
 
-- **GPT-OSS 120B Turbo (DeepInfra) - Sneller** - sneller per aanroep, lagere latentie. Aanbevolen voor agents met hoog volume en lage inzet (welkomstgroeter, thread-pinner) waar je reacties binnen enkele seconden wilt en de gevolgen van een misser klein zijn.
+Als het nieuwste model overbelast is, kan een run terugvallen op de vorige GLM-versie in plaats van te mislukken.
 
-Beide modellen ondersteunen function calling, beide draaien via dezelfde OpenAI-compatibele API, en beide delen dezelfde per-tool schema's - dus je kunt een opgeslagen agent op elk moment tussen ze wisselen zonder andere configuratiewijzigingen.
+### Kosten
 
-### Kostenverschillen
-
-De twee modellen hebben verschillende per-token kosten. De [budgetlimieten](#budgets-overview) van de agent worden uitgedrukt in de valuta van je account, niet in tokens, dus een wissel van het ene model naar het andere verandert hoeveel runs binnen je dagelijkse en maandelijkse limieten passen. De pagina [Run History](#run-history) toont de kosten per run in jouw valuta zodra een run is voltooid - een paar runs in de gaten houden na een wissel is de makkelijkste manier om het nieuwe verbruikstempo in te schatten.
+Het tarief per token hangt af van je plan, niet van de modelversie. De [budgetlimieten](#budgets-overview) van de agent worden uitgedrukt in de valuta van je account, en de pagina [Run History](#run-history) toont de kosten per run zodra een run is voltooid.
 
 ### Tokens per run
 
-Het tokenverbruik van de reactie van het model wordt bij elke trigger gelogd als **tokensUsed**. Het is opgenomen in de `trigger.succeeded` en `trigger.failed` webhook payloads (zie [Webhook Payloads](#webhook-payloads)) en wordt getoond in [Run Detail View](#run-detail-view). De hoeveelheid hangt af van:
+Het tokenverbruik van de modelrespons wordt bij elke trigger geregistreerd als **tokensUsed**. Het is opgenomen in de `trigger.succeeded`- en `trigger.failed`-webhook-payloads (zie [Webhook Payloads](#webhook-payloads)) en wordt weergegeven in [Run Detail View](#run-detail-view). De hoeveelheid hangt af van:
 
-- Hoeveel [Context](#context-options) je opneemt - thread-context, gebruikersgeschiedenis en paginametadata voegen allemaal tokens toe.
-- Hoe lang je [Initiële prompt](#personality-prompt) en [Communityrichtlijnen](#community-guidelines) zijn.
-- Hoeveel tools de agent in één run aanroept (elke tool-aanroep en het resultaat gaan heen en weer door het model).
+- Hoeveel [Context](#context-options) je opneemt - threadcontext, gebruikersgeschiedenis en paginametadaten voegen allemaal tokens toe.
+- Hoe lang je [Initial prompt](#personality-prompt) en [Community guidelines](#community-guidelines) zijn.
+- Hoeveel tools de agent aanroept in een enkele run (elke tool-aanroep en het resultaat gaan via het model heen en weer).
 
 **Max Tokens Per Trigger** (standaard 20.000) is de bovengrens per run, ingesteld per agent.
 
-### Modellen wisselen
-
-Je kunt op elk moment van model wisselen op het bewerkingsformulier. Bestaande run-geschiedenis en analytics behouden hun oorspronkelijke token- en kostennummers - deze worden vastgelegd op het moment van de run. Het nieuwe model geldt alleen voor runs die starten nadat je hebt opgeslagen.
-
-Er is geen optie "gebruik welk model dan ook het goedkoopste is". De keuze is expliciet per agent.
+Run history en analytics bewaren de token- en kostenaantallen zoals geregistreerd tijdens de run, zodat deze niet veranderen wanneer een nieuw model wordt opgepikt.

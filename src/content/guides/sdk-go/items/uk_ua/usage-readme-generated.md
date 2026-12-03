@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Створення токена простого SSO
+    // Create Simple SSO token
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // Використайте SSO токен для виконання автентифікованого виклику API
+    // Use the SSO token to make an authenticated API call
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -44,7 +45,7 @@ func main() {
 }
 ```
 
-### Захищений SSO
+### Безпечний SSO
 
 ```go
 package main
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Створення токена захищеного SSO
+    // Create Secure SSO token
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // Використайте SSO токен для виконання автентифікованого виклику API
+    // Use the SSO token to make an authenticated API call
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

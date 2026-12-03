@@ -1,47 +1,47 @@
-代理的成本按 **token** 计费。每次 LLM 调用都会返回一个 token 数量，平台使用模型的每 token 费率将其转换为美元分（USD cents），然后这些分数计入代理和租户的预算。
+Agent 成本按 **token 计费**。每次 LLM 调用都会返回 token 数量，平台使用该模型的每 token 费率将其转换为美元美分，这些美分会计入 agent 和租户的预算。
 
-### 计费项
+### 计费内容
 
-- **所有 LLM 调用**，包括产生零工具动作的调用（“代理决定不执行任何操作”）。即便没有产生任何操作，推理也要付费。
-- **Dry-run 调用**。Dry-run 即“不要采取行动，但仍然调用 LLM”——LLM 调用的费用相同。参见 [Dry-Run 模式](#dry-run-mode)。
-- **重放（Replay）调用**。重放是针对历史评论的 dry-run 运行。它们会产生 token 成本。参见 [测试运行（重放）](#test-runs-replays)。
+- **所有 LLM 调用**，包括产生零工具操作的调用（“agent 决定不做任何事”）。即使没有产生任何操作，推理费用也已支付。
+- **Dry-run 调用**。Dry-run 是“不执行操作，但仍调用 LLM”——LLM 调用成本相同。参见 [Dry-Run Mode](#dry-run-mode)。
+- **Replay 调用**。Replay 是针对历史评论的 dry-run 运行。它们消耗 token。参见 [Test Runs (Replays)](#test-runs-replays)。
 
-### 不计费项
+### 不计费内容
 
-- **从未触发 LLM 调用的触发器。** 在到达 LLM 之前被丢弃的情况（超出预算、被限速、范围不匹配、计费无效、循环预防）不产生 token 成本。参见 [丢弃原因](#drop-reasons)。
-- **工具分发。** 调用 `pin_comment` 或任何其他工具本身不产生 token 成本——只有 LLM 的往返调用会产生费用。
-- **`search_memory`。** 它是只读的，不会产生单独的 LLM 往返调用。
+- **从未产生 LLM 调用的触发器。** 在 LLM 之前被丢弃的情况（超出预算、被限流、范围不匹配、计费无效、循环预防）消耗零 token。参见 [Drop Reasons](#drop-reasons)。
+- **工具分发。** 调用 `pin_comment` 或任何其他工具本身不消耗 token——只有 LLM 往返调用才消耗。
+- **`search_memory`。** 它是只读的，不会产生自己的 LLM 往返调用。
 
 ### 每次运行的成本
 
-一次代理运行可能会多次调用 LLM——每次工具调用的结果都会反馈给模型，以便模型可以调用另一个工具或结束。因此一次运行的 `tokensUsed` 是该运行中所有 LLM 往返调用的总和。
+单次 agent 运行可以多次调用 LLM——每次工具调用的结果都会反馈给模型，以便它可以调用另一个工具或结束。因此，一次运行中的 `tokensUsed` 是该运行中所有 LLM 往返调用的总和。
 
-单次运行 token 成本的主要来源：
+每次运行 token 成本的最大贡献因素：
 
-- **较长的[初始提示](#personality-prompt)和[社区指南](#community-guidelines)** ——它们会在每次运行中加入。
-- **[上下文选项](#context-options)** ——线程上下文、用户历史、页面元数据。每一项都会增加 token。
-- **评论文本本身** ——较长的评论成本更高。
-- **一次运行中的多次工具调用** ——每个工具的结果消息都会被发送回模型。
-- **内存读取** ——`search_memory` 返回最多 25 条记录（总内容上限为 8000 字符）。这些字节的大部分会进入下一个提示。
+- **较长的 [initial prompts](#personality-prompt) 和 [community guidelines](#community-guidelines)**——它们在每次运行中都会被输入。
+- **[Context options](#context-options)**——线程上下文、用户历史记录、页面元数据。每一项都会增加 token。
+- **评论文本本身**——长评论成本更高。
+- **一次运行中的多次工具调用**——每个工具的结果消息都会发送回模型。
+- **内存读取**——`search_memory` 最多返回 25 条记录（总内容上限为 8000 字符）。这些字节中的大部分会进入下一个提示词。
 
-**每个触发器的最大 Tokens**（默认 20,000）限制了每次 LLM 调用的**响应**大小。它不限制输入大小。
+**Max Tokens Per Trigger**（默认 20,000）限制每次 LLM 调用的**响应**大小。它不限制输入大小。
 
 ### Token 到美分的转换
 
-平台对每个租户包应用单一费率（`flexLLMCostCents` 每 `flexLLMUnit` tokens）。每 token 的费用按包级别设定，而不是按模型——在同一套餐下，两种可用模型（[GLM 5.1 and GPT-OSS Turbo](#choosing-a-model)）按相同费率计费。运行完成后，[运行详情视图](#run-detail-view) 会以你的货币显示每次运行的费用。
+平台应用单一的每租户套餐费率（每 `flexLLMUnit` token 对应 `flexLLMCostCents`）。每 token 成本是套餐级别的，因此当 agent 迁移到 [更新的模型](#choosing-a-model) 时不会改变。[Run Detail View](#run-detail-view) 在运行完成后以您的货币显示每次运行的成本。
 
 ### 成本记录位置
 
-每次运行都会记录其原始 token 数量和每次运行的费用。每日和每月总计会汇总到[分析页面](#analytics-page)。
+每次运行都会记录其原始 token 数量和每次运行的成本。每日和每月总计会汇总到 [Analytics page](#analytics-page)。
 
-### 如何查看费用
+### 如何查看成本
 
-- **每次运行费用**： [运行详情视图](#run-detail-view) -> `Cost` 字段。
-- **每日 / 每月汇总**： [分析页面](#analytics-page) -> 预算使用情况和每日费用图表。
-- **每个操作的费用**：也在运行详情视图中，当代理的工具循环异常冗长时，这对于调整非常有用。
+- **每次运行成本**：[Run Detail View](#run-detail-view) -> `Cost` 字段。
+- **每日 / 每月汇总**：[Analytics page](#analytics-page) -> 预算使用量和每日成本图表。
+- **每次操作成本**：同样在 Run Detail View 上，当 agent 的工具循环异常长时，可用于调优。
 
-### 参见
+### 另请参阅
 
-- [选择模型](#choosing-a-model) - 对成本影响更大的一项。
-- [上下文选项](#context-options) - 增加成本的来源。
-- [预算概述](#budgets-overview) - 防止成本失控的硬性上限。
+- [Choosing a Model](#choosing-a-model) - agent 运行所用的模型。
+- [Context Options](#context-options) - 额外成本的来源。
+- [Budgets Overview](#budgets-overview) - 防止成本失控的硬性上限。

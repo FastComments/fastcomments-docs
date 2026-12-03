@@ -13,9 +13,10 @@ import (
 func main() {
     // シンプルSSOトークンを作成
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // SSOトークンを使用して認証されたAPI呼び出しを行う
+    // SSOトークンを使用して認証済みAPI呼び出しを行う
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // SSOトークンを使用して認証されたAPI呼び出しを行う
+    // SSOトークンを使用して認証済みAPI呼び出しを行う
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

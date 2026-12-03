@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Basit SSO jetonu oluştur
+    // Basit SSO token'ı oluştur
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // Kimlik doğrulamalı bir API çağrısı yapmak için SSO jetonunu kullan
+    // Kimlik doğrulamalı bir API çağrısı yapmak için SSO token'ını kullan
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Güvenli SSO jetonu oluştur
+    // Güvenli SSO token'ı oluştur
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // Kimlik doğrulamalı bir API çağrısı yapmak için SSO jetonunu kullan
+    // Kimlik doğrulamalı bir API çağrısı yapmak için SSO token'ını kullan
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

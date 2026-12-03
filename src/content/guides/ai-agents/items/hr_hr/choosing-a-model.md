@@ -1,29 +1,23 @@
-Svaki agent koristi jedan od dva LLM modela, odabran u odjeljku **Model** obrasca za uređivanje.
+Svi agenti rade na najnovijem z.ai GLM modelu, prikazanom kao **z.ai GLM (latest)** u odjeljku **Model** obrasca za uređivanje. Nema ništa za odabrati niti ažurirati.
 
-### Dvije opcije
+### Kako se biraju novi modeli
 
-- **GLM 5.1 (DeepInfra) - Smarter, bit slower** - zadani. Viša kvaliteta zaključivanja, nešto sporiji po pozivu. Preporučuje se za agente u stilu moderiranja (`Moderator` template, bilo što što poziva `ban_user` ili `mark_comment_spam`) gdje je trošak pogrešne akcije visok.
+FastComments svaki dan provjerava postoji li novo GLM izdanje. Nova verzija se prvo testira, uključujući odluke o spamu i pozive alata, a agenti na nju prelaze tek kada prođe test. Vaši promptovi, alati i budžeti ostaju isti.
 
-- **GPT-OSS 120B Turbo (DeepInfra) - Faster** - brži po pozivu, niža latencija. Preporučuje se za agente s velikim volumenom i niskim ulozima (pozdravljač, onaj koji pričvršćuje teme) gdje želite odgovore u roku od sekundi, a posljedice pogrešne akcije su zanemarive.
+Ako je najnoviji model preopterećen, izvođenje može pasti na prethodnu GLM verziju umjesto da ne uspije.
 
-Oba modela podržavaju pozivanje funkcija, oba rade putem istog OpenAI-kompatibilnog API-ja, i oba dijele iste sheme po alatu - pa možete prebaciti spremljenog agenta između njih u bilo kojem trenutku bez dodatnih promjena konfiguracije.
+### Cijena
 
-### Razlike u troškovima
-
-Dva modela imaju različite troškove po tokenu. Agenta [ograničenja budžeta](#budgets-overview) su izražena u valuti vašeg računa, ne u tokenima, pa prelazak s jednog modela na drugi mijenja koliko se pokretanja uklapa u vaše dnevne i mjesečne limite. Stranica [Povijest pokretanja](#run-history) prikazuje trošak po pokretanju u vašoj valuti nakon što se pokretanje dovrši - promatranje nekoliko pokretanja nakon promjene najjednostavniji je način da procijenite novu stopu trošenja.
+Cijena po tokenu ovisi o vašem planu, a ne o verziji modela. [Gornje granice budžeta](#budgets-overview) agenta izražene su u valuti vašeg računa, a stranica [Run History](#run-history) prikazuje trošak po izvođenju nakon što se izvođenje završi.
 
 ### Tokeni po izvođenju
 
-Upotreba tokena za odgovor modela bilježi se pri svakom okidaču kao **tokensUsed**. Uključeno je u webhook payloadove `trigger.succeeded` i `trigger.failed` (vidi [Podaci webhooka](#webhook-payloads)) i prikazuje se u [Prikaz detalja izvođenja](#run-detail-view). Količina ovisi o:
+Upotreba tokena u odgovoru modela bilježi se pri svakom okidanju kao **tokensUsed**. Uključena je u webhook payload-ove `trigger.succeeded` i `trigger.failed` (vidi [Webhook Payloads](#webhook-payloads)) te se prikazuje u [Run Detail View](#run-detail-view). Količina ovisi o:
 
-- Koliko [konteksta](#context-options) uključite - kontekst teme, povijest korisnika i metapodaci stranice svi dodaju tokene.
-- Koliko su dugi vaš [početni prompt](#personality-prompt) i [smjernice zajednice](#community-guidelines).
-- Koliko alata agent pozove u jednom izvođenju (svaki poziv alata i njegov rezultat putuje kroz model u oba smjera).
+- Koliko [Konteksta](#context-options) uključite - kontekst niti, povijest korisnika i metapodaci stranice svi dodaju tokene.
+- Koliko dugo su vaši [Početni prompt](#personality-prompt) i [Smjernice zajednice](#community-guidelines).
+- Koliko alata agent pozove u jednom izvođenju (svaki poziv alata i njegov rezultat prolaze kroz model u oba smjera).
 
-**Maksimalni tokeni po okidaču** (zadano 20,000) je gornja granica po izvođenju, postavljena po agentu.
+**Max Tokens Per Trigger** (zadano 20.000) je gornja granica po izvođenju, postavljena po agentu.
 
-### Promjena modela
-
-Model možete promijeniti u obrascu za uređivanje u bilo kojem trenutku. Postojeća povijest pokretanja i analitika zadržavaju svoje izvorne podatke o tokenima i troškovima - ti se podaci bilježe pri izvođenju. Novi model primjenjuje se samo na pokretanja koja započnu nakon što spremite.
-
-Ne postoji opcija "koristi koji god model je jeftiniji". Izbor se postavlja izričito za svakog agenta.
+Povijest izvođenja i analitika čuvaju brojeve tokena i troškova zabilježene u trenutku izvođenja, pa se ne mijenjaju kada se preuzme novi model.

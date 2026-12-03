@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Ustvari token za preprost SSO
+    // Ustvari žeton Simple SSO
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // Uporabi SSO token za avtenticiran klic API-ja
+    // Uporabite žeton SSO za overjen API klic
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Ustvari token za varen SSO
+    // Ustvari žeton Secure SSO
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // Uporabi SSO token za avtenticiran klic API-ja
+    // Uporabite žeton SSO za overjen API klic
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

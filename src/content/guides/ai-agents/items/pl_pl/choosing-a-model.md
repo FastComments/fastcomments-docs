@@ -1,29 +1,23 @@
-Każdy agent działa w oparciu o jeden z dwóch modeli LLM, wybierany w sekcji **Model** formularza edycji.
+Wszyscy agenci działają na najnowszym modelu z.ai GLM, wyświetlanym jako **z.ai GLM (latest)** w sekcji **Model** formularza edycji. Nie ma nic do wyboru ani do aktualizowania.
 
-### Dwie opcje
+### Jak wybierane są nowe modele
 
-- **GLM 5.1 (DeepInfra) - Smarter, bit slower** - domyślny. Wyższa jakość rozumowania, nieco wolniejszy przy każdym wywołaniu. Zalecany dla agentów w stylu moderacji (`Moderator` template, anything that calls `ban_user` or `mark_comment_spam`) gdzie koszt błędnego wywołania jest wysoki.
+FastComments sprawdza codziennie, czy pojawiła się nowa wersja GLM. Nowa wersja jest najpierw testowana, w tym w decyzjach dotyczących spamu i wywołaniach narzędzi, a agenci przechodzą na nią dopiero po pomyślnym przejściu testów. Twoje prompty, narzędzia i budżety pozostają bez zmian.
 
-- **GPT-OSS 120B Turbo (DeepInfra) - Faster** - szybszy przy wywołaniu, niższa latencja. Zalecany dla agentów o dużym wolumenie i niskiej stawce (powitalny agent, przypinacz wątków), gdzie chcesz otrzymywać odpowiedzi w ciągu sekund, a konsekwencje błędnego wywołania są niewielkie.
+Jeśli najnowszy model jest przeciążony, wykonanie może wrócić do poprzedniej wersji GLM zamiast zakończyć się błędem.
 
-Oba modele obsługują wywoływanie funkcji, oba działają za pośrednictwem tego samego OpenAI-compatible API, i oba korzystają z tych samych schematów dla poszczególnych narzędzi - więc możesz przełączać zapisany agent między nimi w dowolnym momencie bez innych zmian konfiguracji.
+### Koszt
 
-### Różnice w kosztach
+Stawka za token zależy od Twojego planu, a nie od wersji modelu. [Limity budżetu](#budgets-overview) agenta są wyrażone w walucie Twojego konta, a strona [Run History](#run-history) pokazuje koszt pojedynczego wykonania po jego zakończeniu.
 
-Dwa modele mają różne koszty za token. [Limity budżetowe](#budgets-overview) agenta są denominowane w walucie Twojego konta, a nie w tokenach, więc przełączenie z jednego modelu na drugi zmienia, ile uruchomień mieści się w Twoich dziennych i miesięcznych limitach. Strona [Run History](#run-history) pokazuje koszt za uruchomienie w Twojej walucie po zakończeniu uruchomienia - obserwowanie kilku uruchomień po zmianie to najprostszy sposób, by ocenić nową szybkość spalania środków.
+### Tokeny na wykonanie
 
-### Tokeny na uruchomienie
+Zużycie tokenów odpowiedzi modelu jest rejestrowane przy każdym wyzwalaczu jako **tokensUsed**. Jest ono zawarte w danych webhook `trigger.succeeded` i `trigger.failed` (zobacz [Webhook Payloads](#webhook-payloads)) oraz wyświetlane w [Run Detail View](#run-detail-view). Ilość zależy od:
 
-Wykorzystanie tokenów przez odpowiedź modelu jest rejestrowane przy każdym wyzwalaczu jako **tokensUsed**. Jest ono zawarte w ładunkach webhooków `trigger.succeeded` i `trigger.failed` (zob. [Webhook Payloads](#webhook-payloads)) oraz pokazane w [Run Detail View](#run-detail-view). Ilość ta zależy od:
+- Ile [Kontekstu](#context-options) uwzględniasz - kontekst wątku, historia użytkownika i metadane strony wszystkie dodają tokeny.
+- Jak długie są Twój [Prompt początkowy](#personality-prompt) i [Zasady społeczności](#community-guidelines).
+- Ilu narzędzi agent używa w pojedynczym wykonaniu (każde wywołanie narzędzia i jego wynik przechodzą przez model w obie strony).
 
-- Ile [Kontekstu](#context-options) uwzględnisz - kontekst wątku, historia użytkownika i metadane strony wszystkie dodają tokeny.
-- Jak długi jest Twój [Początkowy prompt](#personality-prompt) i [Zasady społeczności](#community-guidelines).
-- Ile narzędzi agent wywołuje w jednym uruchomieniu (każde wywołanie narzędzia i jego wynik przechodzą tam i z powrotem przez model).
+**Max Tokens Per Trigger** (domyślnie 20 000) to górna granica na jedno wykonanie, ustawiana per agent.
 
-**Maksymalna liczba tokenów na wyzwalacz** (domyślnie 20,000) jest górnym limitem na uruchomienie, ustawianym dla każdego agenta.
-
-### Zmiana modeli
-
-Możesz zmienić model w formularzu edycji w dowolnym momencie. Istniejąca historia uruchomień i analizy zachowują swoje oryginalne liczby tokenów i kosztów - są one rejestrowane w czasie uruchamiania. Nowy model ma zastosowanie tylko do uruchomień, które rozpoczynają się po zapisaniu zmian.
-
-Nie ma opcji "użyj któregoś modelu, który jest tańszy". Wybór jest jawny dla każdego agenta.
+Historia wykonan i analityka zachowują wartości tokenów i kosztów zarejestrowane w momencie wykonania, więc nie zmieniają się one po przejściu na nowy model.

@@ -1,19 +1,21 @@
-AI Agents estão disponíveis nos planos **Flex** e **Pro**. O plano Creator não os inclui.
+Os AI Agents estão disponíveis nos planos **Flex** e **Pro**. O plano Creator não os inclui.
 
-### Limites de nível de plano
+### Limites por plano
 
-- **Limites padrão diários e mensais de orçamento.** Você pode reduzir esses limites por agente; aumentar o limite por conta requer um plano com um teto mais alto. Veja [Visão geral dos orçamentos](#budgets-overview).
+Cada nível de plano define:
 
-Os números exatos são exibidos na [página de preços](https://fastcomments.com/traffic-pricing) e na página de faturamento da sua conta. Eles também são mostrados inline no formulário de edição do agente, para que você nunca precise sair do formulário para encontrar seu limite.
+- **Limites padrão de orçamento diário e mensal.** Você pode reduzir esses valores por agente; aumentar o limite por conta requer um plano com um teto mais alto. Veja [Visão Geral de Orçamentos](#budgets-overview).
 
-O FastComments Pro inclui US$200/mês de uso de IA. O Flex é cobrado à taxa de US$20 por milhão de tokens para todos os modelos (atualmente GLM 5.2 ou gpt-oss-120B).
+Os números exatos são exibidos na [página de preços](https://fastcomments.com/traffic-pricing) e na página de faturamento da sua conta. Eles também são exibidos diretamente no formulário de edição do agente, para que você nunca precise sair do formulário para encontrar seu limite.
 
-### O faturamento deve ser válido
+O FastComments Pro inclui $200/mês em uso de IA. O Flex é cobrado à taxa de $20 por milhão de tokens. Os agentes sempre usam o modelo mais recente da z.ai GLM.
 
-Os Agentes de IA só funcionam quando o locatário tem **faturamento válido registrado**. Se o método de pagamento se tornar inválido, todos os agentes são pausados e a página de Agentes de IA exibe um banner direcionando quem tem a função **Administrador de Faturamento** a atualizar o faturamento. Os agentes retomam automaticamente assim que o faturamento for restaurado – sem reprodução ou preenchimento retroativo dos gatilhos que foram disparados durante a interrupção.
+### O faturamento deve estar válido
 
-Isso é um pré‑requisito rígido: o gasto de tokens é cobrado na sua conta, portanto a plataforma não enviará nenhuma chamada de LLM sem um método de pagamento funcional.
+Os AI Agents só são executados quando o tenant possui **faturamento válido registrado**. Se o método de pagamento se tornar inválido, todos os agentes são pausados e a página de AI Agents exibe um banner direcionando quem tem a função **Billing Admin** a atualizar o faturamento. Os agentes retomam automaticamente assim que o faturamento for restaurado - sem repetição ou preenchimento retroativo de gatilhos disparados durante a interrupção.
+
+Este é um pré-requisito rigoroso: o gasto de tokens é cobrado na sua conta, então a plataforma não despachará nenhuma chamada de LLM sem um método de pagamento funcional.
 
 ### Quem pode gerenciar agentes
 
-As páginas de administração de agentes são restritas à função de painel **Administrador de Personalização**. **Administradores de Moderação de Comentários** podem revisar e decidir aprovações (veja [Fluxo de aprovação](#approval-workflow)) mas não podem criar ou editar agentes. **Administradores de Faturamento** recebem [e‑mails de alerta de orçamento](#budget-alerts) independentemente de terem acesso aos agentes.
+As páginas de administração de agentes são restritas à função de dashboard **Customization Admin**. Os **Comment Moderator Admins** podem revisar e decidir aprovações (veja [Fluxo de Aprovação](#approval-workflow)), mas não podem criar ou editar agentes. Os **Billing Admins** recebem [e-mails de alerta de orçamento](#budget-alerts) independentemente de terem acesso aos agentes.

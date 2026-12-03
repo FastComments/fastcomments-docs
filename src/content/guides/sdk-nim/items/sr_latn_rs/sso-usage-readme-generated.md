@@ -6,7 +6,8 @@ import fastcomments/sso
 let user = newSimpleSSOUserData(
   userId = "user-123",
   email = "user@example.com",
-  avatar = "https://example.com/avatar.jpg"
+  avatar = "https://example.com/avatar.jpg",
+  username = "johndoe"
 )
 let sso = newSimple(simpleUserData = user)
 let token = sso.createToken()
@@ -14,7 +15,7 @@ let token = sso.createToken()
 echo "SSO Token: ", token
 ```
 
-### Siguran SSO
+### Bezbedan SSO
 
 ```nim
 import fastcomments/sso

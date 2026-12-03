@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // 建立簡單 SSO 令牌
+    // 建立 Simple SSO 權杖
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // 使用 SSO 令牌進行經過驗證的 API 呼叫
+    // 使用 SSO 權杖進行已驗證的 API 呼叫
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // 建立安全 SSO 令牌
+    // 建立 Secure SSO 權杖
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // 使用 SSO 令牌進行經過驗證的 API 呼叫
+    // 使用 SSO 權杖進行已驗證的 API 呼叫
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

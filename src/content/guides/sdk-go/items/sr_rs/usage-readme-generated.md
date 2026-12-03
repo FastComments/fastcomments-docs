@@ -1,4 +1,4 @@
-### Једноставан SSO
+### Једноставни SSO
 
 ```go
 package main
@@ -11,11 +11,12 @@ import (
 )
 
 func main() {
-    // Креирајте једноставан SSO токен
+    // Креирање токена за Једноставни SSO
     user := &sso.SimpleSSOUserData{
-        UserID: "user-123",
-        Email:  "user@example.com",
-        Avatar: "https://example.com/avatar.jpg",
+        UserID:   "user-123",
+        Email:    "user@example.com",
+        Avatar:   "https://example.com/avatar.jpg",
+        Username: "johndoe",
     }
 
     ssoInstance := sso.NewSimple(user)
@@ -26,7 +27,7 @@ func main() {
 
     fmt.Println("SSO Token:", token)
 
-    // Користите SSO токен за аутентификовани API позив
+    // Коришћење SSO токена за аутентификовани API позив
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 
@@ -44,7 +45,7 @@ func main() {
 }
 ```
 
-### Сигуран SSO
+### Безбедни SSO
 
 ```go
 package main
@@ -57,7 +58,7 @@ import (
 )
 
 func main() {
-    // Креирајте сигуран SSO токен
+    // Креирање токена за Безбедни SSO
     user := &sso.SecureSSOUserData{
         UserID:   "user-123",
         Email:    "user@example.com",
@@ -78,7 +79,7 @@ func main() {
 
     fmt.Println("Secure SSO Token:", token)
 
-    // Користите SSO токен за аутентификовани API позив
+    // Коришћење SSO токена за аутентификовани API позив
     config := client.NewConfiguration()
     apiClient := client.NewAPIClient(config)
 

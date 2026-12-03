@@ -1,13 +1,14 @@
-### Проста SSO
+### Simple SSO
 
 ```ruby
 require 'fastcomments'
 
-# Създаване на прост SSO токен
+# Създаване на Simple SSO токен
 user = FastComments::SSO::SimpleSSOUserData.new(
   user_id: 'user-123',
   email: 'user@example.com',
-  avatar: 'https://example.com/avatar.jpg'
+  avatar: 'https://example.com/avatar.jpg',
+  username: 'johndoe'
 )
 
 sso = FastComments::SSO::FastCommentsSSO.new_simple(user)
@@ -15,7 +16,7 @@ token = sso.create_token
 
 puts "SSO Token: #{token}"
 
-# Използване на SSO токена за извършване на удостоверен API повикване
+# Използване на SSO токена за извършване на автентикиран API повикване
 config = FastCommentsClient::Configuration.new
 api_client = FastCommentsClient::ApiClient.new(config)
 public_api = FastCommentsClient::PublicApi.new(api_client)
@@ -29,12 +30,12 @@ response = public_api.get_comments_public(
 puts "Status: #{response}"
 ```
 
-### Сигурен SSO
+### Secure SSO
 
 ```ruby
 require 'fastcomments'
 
-# Създаване на сигурен SSO токен
+# Създаване на Secure SSO токен
 user = FastComments::SSO::SecureSSOUserData.new(
   user_id: 'user-123',
   email: 'user@example.com',
@@ -48,7 +49,7 @@ token = sso.create_token
 
 puts "Secure SSO Token: #{token}"
 
-# Използване на SSO токена за извършване на удостоверен API повикване
+# Използване на SSO токена за извършване на автентикиран API повикване
 config = FastCommentsClient::Configuration.new
 api_client = FastCommentsClient::ApiClient.new(config)
 public_api = FastCommentsClient::PublicApi.new(api_client)
