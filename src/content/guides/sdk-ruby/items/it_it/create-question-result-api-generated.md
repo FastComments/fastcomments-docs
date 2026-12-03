@@ -1,7 +1,7 @@
 ## Parametri
 
-| Nome | Tipo | Posizione | Richiesto | Descrizione |
-|------|------|----------|----------|-------------|
+| Nome | Tipo | Posizione | Obbligatorio | Descrizione |
+|------|------|-----------|--------------|-------------|
 | tenantId | string | query | Sì |  |
 
 ## Risposta
@@ -14,17 +14,17 @@ Restituisce: [`CreateQuestionResultResponse`](https://github.com/FastComments/fa
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
-# configurazione dell'autorizzazione
+# configurazione autorizzazione
 FastCommentsClient.configure do |config|
-  # Configurare l'autorizzazione tramite API key: api_key
+  # Configura l'autorizzazione tramite API key: api_key
   config.api_key['x-api-key'] = 'YOUR API KEY'
-  # Decommentare la riga seguente per impostare un prefisso per la API key, es. 'Bearer' (valore predefinito nil)
+  # Decommenta la riga seguente per impostare un prefisso per la API key, ad es. 'Bearer' (predefinito: nil)
   # config.api_key_prefix['x-api-key'] = 'Bearer'
 end
 
 api_instance = FastCommentsClient::DefaultApi.new
-tenant_id = 'tenant_id_example' # Stringa | 
-create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', value: 3.56, question_id: 'question_id_example'}) # CreateQuestionResultBody | 
+tenant_id = 'tenant_id_example' # String | 
+create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', question_id: 'question_id_example'}) # CreateQuestionResultBody | 
 
 begin
   

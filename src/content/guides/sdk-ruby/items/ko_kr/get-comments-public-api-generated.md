@@ -1,10 +1,10 @@
-요청
+req
 tenantId
 urlId
 
 ## 매개변수
 
-| 이름 | 유형 | 위치 | 필수 | 설명 |
+| 이름 | 타입 | 위치 | 필수 | 설명 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | 예 |  |
 | urlId | string | query | 예 |  |
@@ -34,10 +34,12 @@ urlId
 | customConfigStr | string | query | 아니오 |  |
 | afterCommentId | string | query | 아니오 |  |
 | beforeCommentId | string | query | 아니오 |  |
+| questionId | string | query | 아니오 |  |
+| questionValue | integer | query | 아니오 |  |
 
 ## 응답
 
-반환: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
+반환값: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
 
 ## 예제
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

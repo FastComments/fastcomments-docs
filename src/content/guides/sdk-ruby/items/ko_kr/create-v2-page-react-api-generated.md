@@ -1,15 +1,16 @@
 ## 매개변수
 
-| Name | Type | Location | Required | Description |
+| 이름 | 타입 | 위치 | 필수 | 설명 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | 예 |  |
 | urlId | string | query | 예 |  |
 | id | string | query | 예 |  |
-| title | string | query | 아니오 |  |
+| title | string | query | 아니요 |  |
+| sso | string | query | 아니요 |  |
 
 ## 응답
 
-반환: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
+반환값: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
 
 ## 예제
 
@@ -19,11 +20,12 @@ require 'time'
 require 'fastcomments-client'
 
 api_instance = FastCommentsClient::PublicApi.new
-tenant_id = 'tenant_id_example' # 문자열 | 
-url_id = 'url_id_example' # 문자열 | 
-id = 'id_example' # 문자열 | 
+tenant_id = 'tenant_id_example' # String | 
+url_id = 'url_id_example' # String | 
+id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # 문자열 | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

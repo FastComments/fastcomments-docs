@@ -6,6 +6,7 @@
 | urlId | string | query | Da |  |
 | id | string | query | Da |  |
 | title | string | query | Ne |  |
+| sso | string | query | Ne |  |
 
 ## Odgovor
 
@@ -23,7 +24,8 @@ tenant_id = 'tenant_id_example' # String |
 url_id = 'url_id_example' # String | 
 id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

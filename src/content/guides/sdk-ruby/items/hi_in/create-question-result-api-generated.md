@@ -6,7 +6,7 @@
 
 ## प्रतिक्रिया
 
-लौटाता है: [`CreateQuestionResultResponse`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_question_result_response.rb)
+रिटर्न करता है: [`CreateQuestionResultResponse`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_question_result_response.rb)
 
 ## उदाहरण
 
@@ -16,15 +16,15 @@ require 'time'
 require 'fastcomments-client'
 # प्रमाणीकरण सेटअप करें
 FastCommentsClient.configure do |config|
-  # API की प्रमाणीकरण कॉन्फ़िगर करें: api_key
+  # API कुंजी प्रमाणीकरण कॉन्फ़िगर करें: api_key
   config.api_key['x-api-key'] = 'YOUR API KEY'
-  # API की के लिए एक प्रीफ़िक्स सेट करने के लिए निम्नलिखित पंक्ति को अनकमेंट करें, जैसे 'Bearer' (डिफ़ॉल्ट nil है)
+  # API कुंजी के लिए उपसर्ग सेट करने के लिए निम्नलिखित पंक्ति को अनकमेंट करें, जैसे 'Bearer' (डिफ़ॉल्ट nil है)
   # config.api_key_prefix['x-api-key'] = 'Bearer'
 end
 
 api_instance = FastCommentsClient::DefaultApi.new
 tenant_id = 'tenant_id_example' # String | 
-create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', value: 3.56, question_id: 'question_id_example'}) # CreateQuestionResultBody | 
+create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', question_id: 'question_id_example'}) # CreateQuestionResultBody | 
 
 begin
   

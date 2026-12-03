@@ -6,6 +6,7 @@
 | urlId | string | query | Да |  |
 | id | string | query | Да |  |
 | title | string | query | Не |  |
+| sso | string | query | Не |  |
 
 ## Одговор
 
@@ -13,7 +14,7 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Пример create_v2_page_react'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_v2_page_react пример'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -23,7 +24,8 @@ tenant_id = 'tenant_id_example' # String |
 url_id = 'url_id_example' # String | 
 id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

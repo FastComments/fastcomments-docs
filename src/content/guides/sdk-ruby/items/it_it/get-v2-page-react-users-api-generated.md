@@ -5,6 +5,7 @@
 | tenantId | string | path | Sì |  |
 | urlId | string | query | Sì |  |
 | id | string | query | Sì |  |
+| sso | string | query | No |  |
 
 ## Risposta
 
@@ -21,10 +22,13 @@ api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
 id = 'id_example' # String | 
+opts = {
+  sso: 'sso_example' # String | 
+}
 
 begin
   
-  result = api_instance.get_v2_page_react_users(tenant_id, url_id, id)
+  result = api_instance.get_v2_page_react_users(tenant_id, url_id, id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->get_v2_page_react_users: #{e}"

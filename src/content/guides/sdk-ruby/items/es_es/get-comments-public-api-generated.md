@@ -5,7 +5,7 @@ urlId
 ## Parámetros
 
 | Nombre | Tipo | Ubicación | Requerido | Descripción |
-|------|------|----------|----------|-------------|
+|--------|------|-----------|-----------|-------------|
 | tenantId | string | path | Sí |  |
 | urlId | string | query | Sí |  |
 | page | integer | query | No |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | No |  |
 | afterCommentId | string | query | No |  |
 | beforeCommentId | string | query | No |  |
+| questionId | string | query | No |  |
+| questionValue | integer | query | No |  |
 
 ## Respuesta
 
@@ -41,7 +43,7 @@ Devuelve: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/Fa
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'Ejemplo get_comments_public'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de get_comments_public'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

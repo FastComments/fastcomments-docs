@@ -1,9 +1,11 @@
 ## Параметри
 
-| Име | Тип | Местоположение | Задължително | Описание |
+| Име | Тип | Местоположение | Задължителен | Описание |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
+| sso | string | query | Не |  |
+| includeUserInfo | string | query | Не | Когато е зададено, връща потребителите, харесали страницата (аватари и потребителски имена). Приема се само "public", което пропуска частните профили. |
 
 ## Отговор
 
@@ -19,10 +21,14 @@ require 'fastcomments-client'
 api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
+opts = {
+  sso: 'sso_example', # String | 
+  include_user_info: FastCommentsClient::PageReactIncludeUserInfo::PUBLIC # PageReactIncludeUserInfo | Когато е зададено, връща потребителите, харесали страницата (аватари и потребителски имена). Приема се само \"public\", което пропуска частните профили.
+}
 
 begin
   
-  result = api_instance.get_v1_page_likes(tenant_id, url_id)
+  result = api_instance.get_v1_page_likes(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->get_v1_page_likes: #{e}"

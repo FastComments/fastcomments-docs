@@ -1,17 +1,18 @@
-## Parameters
+## Параметри
 
-| Name | Type | Location | Required | Description |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
 | id | string | query | Так |  |
 | title | string | query | Ні |  |
+| sso | string | query | Ні |  |
 
-## Response
+## Відповідь
 
 Повертає: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
 
-## Example
+## Приклад
 
 [inline-code-attrs-start title = 'Приклад create_v2_page_react'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -23,7 +24,8 @@ tenant_id = 'tenant_id_example' # String |
 url_id = 'url_id_example' # String | 
 id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

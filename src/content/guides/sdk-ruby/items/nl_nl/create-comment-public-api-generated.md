@@ -1,16 +1,17 @@
 ## Parameters
 
-| Naam | Type | Locatie | Vereist | Beschrijving |
+| Naam | Type | Locatie | Verplicht | Beschrijving |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
 | broadcastId | string | query | Ja |  |
 | sessionId | string | query | Nee |  |
 | sso | string | query | Nee |  |
+| locale | string | query | Nee |  |
 
-## Respons
+## Response
 
-Retourneert: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/save_comments_response_with_presence.rb)
+Geeft terug: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/save_comments_response_with_presence.rb)
 
 ## Voorbeeld
 
@@ -26,7 +27,8 @@ broadcast_id = 'broadcast_id_example' # String |
 comment_data = FastCommentsClient::CommentData.new({commenter_name: 'commenter_name_example', comment: 'comment_example', url: 'url_example', url_id: 'url_id_example'}) # CommentData | 
 opts = {
   session_id: 'session_id_example', # String | 
-  sso: 'sso_example' # String | 
+  sso: 'sso_example', # String | 
+  locale: 'locale_example' # String | 
 }
 
 begin

@@ -1,10 +1,11 @@
 ## Параметры
 
-| Name | Type | Location | Required | Description |
+| Имя | Тип | Расположение | Обязательный | Описание |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
 | title | string | query | Нет |  |
+| sso | string | query | Нет |  |
 
 ## Ответ
 
@@ -18,10 +19,11 @@ require 'time'
 require 'fastcomments-client'
 
 api_instance = FastCommentsClient::PublicApi.new
-tenant_id = 'tenant_id_example' # Строка | 
-url_id = 'url_id_example' # Строка | 
+tenant_id = 'tenant_id_example' # String | 
+url_id = 'url_id_example' # String | 
 opts = {
-  title: 'title_example' # Строка | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

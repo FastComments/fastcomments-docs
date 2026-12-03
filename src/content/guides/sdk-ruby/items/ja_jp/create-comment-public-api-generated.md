@@ -1,12 +1,13 @@
 ## パラメータ
 
-| Name | Type | Location | Required | Description |
+| 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | パス | はい |  |
-| urlId | string | クエリ | はい |  |
-| broadcastId | string | クエリ | はい |  |
-| sessionId | string | クエリ | いいえ |  |
-| sso | string | クエリ | いいえ |  |
+| tenantId | string | path | はい |  |
+| urlId | string | query | はい |  |
+| broadcastId | string | query | はい |  |
+| sessionId | string | query | いいえ |  |
+| sso | string | query | いいえ |  |
+| locale | string | query | いいえ |  |
 
 ## レスポンス
 
@@ -26,7 +27,8 @@ broadcast_id = 'broadcast_id_example' # String |
 comment_data = FastCommentsClient::CommentData.new({commenter_name: 'commenter_name_example', comment: 'comment_example', url: 'url_example', url_id: 'url_id_example'}) # CommentData | 
 opts = {
   session_id: 'session_id_example', # String | 
-  sso: 'sso_example' # String | 
+  sso: 'sso_example', # String | 
+  locale: 'locale_example' # String | 
 }
 
 begin

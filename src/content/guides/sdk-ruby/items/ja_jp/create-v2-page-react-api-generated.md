@@ -1,11 +1,12 @@
 ## パラメータ
 
-| 名前 | 型 | Location | 必須 | 説明 |
+| 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | はい |  |
 | urlId | string | query | はい |  |
 | id | string | query | はい |  |
 | title | string | query | いいえ |  |
+| sso | string | query | いいえ |  |
 
 ## レスポンス
 
@@ -19,11 +20,12 @@ require 'time'
 require 'fastcomments-client'
 
 api_instance = FastCommentsClient::PublicApi.new
-tenant_id = 'tenant_id_example' # 文字列 | 
-url_id = 'url_id_example' # 文字列 | 
-id = 'id_example' # 文字列 | 
+tenant_id = 'tenant_id_example' # String | 
+url_id = 'url_id_example' # String | 
+id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # 文字列 | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

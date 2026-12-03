@@ -1,10 +1,10 @@
 ### Swift Package Manager
 
-在您的 `Package.swift` 文件中添加以下内容：
+将以下内容添加到您的 `Package.swift` 文件中：
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "3.1.2")
+    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "4.0.0")
 ]
 ```
 

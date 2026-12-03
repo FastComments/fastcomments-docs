@@ -7,10 +7,11 @@
 | broadcastId | string | query | Oui |  |
 | sessionId | string | query | Non |  |
 | sso | string | query | Non |  |
+| locale | string | query | Non |  |
 
 ## Réponse
 
-Renvoie : [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/save_comments_response_with_presence.rb)
+Retourne : [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/save_comments_response_with_presence.rb)
 
 ## Exemple
 
@@ -26,7 +27,8 @@ broadcast_id = 'broadcast_id_example' # String |
 comment_data = FastCommentsClient::CommentData.new({commenter_name: 'commenter_name_example', comment: 'comment_example', url: 'url_example', url_id: 'url_id_example'}) # CommentData | 
 opts = {
   session_id: 'session_id_example', # String | 
-  sso: 'sso_example' # String | 
+  sso: 'sso_example', # String | 
+  locale: 'locale_example' # String | 
 }
 
 begin

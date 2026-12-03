@@ -1,9 +1,11 @@
 ## Параметри
 
-| Назва | Тип | Розташування | Обов'язково | Опис |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
+| sso | string | query | Ні |  |
+| includeUserInfo | string | query | Ні | Якщо встановлено, повертає користувачів для кожного id реакції (аватари та імена користувачів). Приймається лише "public", який пропускає приватні профілі. |
 
 ## Відповідь
 
@@ -19,10 +21,14 @@ require 'fastcomments-client'
 api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
+opts = {
+  sso: 'sso_example', # String | 
+  include_user_info: FastCommentsClient::PageReactIncludeUserInfo::PUBLIC # PageReactIncludeUserInfo | Якщо встановлено, повертає користувачів для кожного id реакції (аватари та імена користувачів). Приймається лише \"public\", який пропускає приватні профілі.
+}
 
 begin
   
-  result = api_instance.get_v2_page_reacts(tenant_id, url_id)
+  result = api_instance.get_v2_page_reacts(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->get_v2_page_reacts: #{e}"

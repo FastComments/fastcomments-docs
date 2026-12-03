@@ -4,7 +4,7 @@ urlId
 
 ## Parametry
 
-| Name | Type | Location | Required | Description |
+| Nazwa | Typ | Lokalizacja | Wymagany | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Tak |  |
 | urlId | string | query | Tak |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Nie |  |
 | afterCommentId | string | query | Nie |  |
 | beforeCommentId | string | query | Nie |  |
+| questionId | string | query | Nie |  |
+| questionValue | integer | query | Nie |  |
 
 ## Odpowiedź
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

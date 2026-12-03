@@ -1,6 +1,6 @@
 ## Parámetros
 
-| Name | Type | Location | Required | Description |
+| Nombre | Tipo | Ubicación | Requerido | Descripción |
 |------|------|----------|----------|-------------|
 | tenantId | string | query | Sí |  |
 
@@ -16,15 +16,15 @@ require 'time'
 require 'fastcomments-client'
 # configurar autorización
 FastCommentsClient.configure do |config|
-  # Configurar autorización de clave API: api_key
+  # Configurar la autorización de clave API: api_key
   config.api_key['x-api-key'] = 'YOUR API KEY'
-  # Descomentar la siguiente línea para establecer un prefijo para la clave API, p. ej. 'Bearer' (por defecto es nil)
+  # Descomente la siguiente línea para establecer un prefijo para la clave API, por ejemplo 'Bearer' (por defecto es nil)
   # config.api_key_prefix['x-api-key'] = 'Bearer'
 end
 
 api_instance = FastCommentsClient::DefaultApi.new
 tenant_id = 'tenant_id_example' # String | 
-create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', value: 3.56, question_id: 'question_id_example'}) # CreateQuestionResultBody | 
+create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', question_id: 'question_id_example'}) # CreateQuestionResultBody | 
 
 begin
   

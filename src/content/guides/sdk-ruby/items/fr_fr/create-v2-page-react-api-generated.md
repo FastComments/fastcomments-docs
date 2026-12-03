@@ -1,29 +1,31 @@
 ## Paramètres
 
-| Name | Type | Location | Required | Description |
+| Nom | Type | Emplacement | Requis | Description |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Oui |  |
 | urlId | string | query | Oui |  |
 | id | string | query | Oui |  |
 | title | string | query | Non |  |
+| sso | string | query | Non |  |
 
 ## Réponse
 
-Renvoie: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
+Retourne : [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
 
 ## Exemple
 
-[inline-code-attrs-start title = 'Exemple de create_v2_page_react'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple create_v2_page_react'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
 
 api_instance = FastCommentsClient::PublicApi.new
-tenant_id = 'tenant_id_example' # Chaîne | 
-url_id = 'url_id_example' # Chaîne | 
-id = 'id_example' # Chaîne | 
+tenant_id = 'tenant_id_example' # String | 
+url_id = 'url_id_example' # String | 
+id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # Chaîne | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

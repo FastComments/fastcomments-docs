@@ -1,12 +1,13 @@
 ## Parametry
 
-| Name | Typ | Lokalizacja | Wymagane | Opis |
+| Nazwa | Typ | Lokalizacja | Wymagany | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | ścieżka | Tak |  |
-| urlId | string | zapytanie | Tak |  |
-| broadcastId | string | zapytanie | Tak |  |
-| sessionId | string | zapytanie | Nie |  |
-| sso | string | zapytanie | Nie |  |
+| tenantId | string | path | Tak |  |
+| urlId | string | query | Tak |  |
+| broadcastId | string | query | Tak |  |
+| sessionId | string | query | Nie |  |
+| sso | string | query | Nie |  |
+| locale | string | query | Nie |  |
 
 ## Odpowiedź
 
@@ -14,7 +15,7 @@ Zwraca: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fas
 
 ## Przykład
 
-[inline-code-attrs-start title = 'Przykład create_comment_public'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_comment_public Przykład'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -26,7 +27,8 @@ broadcast_id = 'broadcast_id_example' # String |
 comment_data = FastCommentsClient::CommentData.new({commenter_name: 'commenter_name_example', comment: 'comment_example', url: 'url_example', url_id: 'url_id_example'}) # CommentData | 
 opts = {
   session_id: 'session_id_example', # String | 
-  sso: 'sso_example' # String | 
+  sso: 'sso_example', # String | 
+  locale: 'locale_example' # String | 
 }
 
 begin

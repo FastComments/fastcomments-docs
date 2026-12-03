@@ -4,7 +4,7 @@ urlId
 
 ## Параметри
 
-| Име | Тип | Локација | Обавезно | Опис |
+| Назив | Тип | Локација | Обавезно | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Не |  |
 | afterCommentId | string | query | Не |  |
 | beforeCommentId | string | query | Не |  |
+| questionId | string | query | Не |  |
+| questionValue | integer | query | Не |  |
 
 ## Одговор
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin
@@ -83,6 +87,6 @@ begin
   result = api_instance.get_comments_public(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
-  puts "Error when calling PublicApi->get_comments_public: #{e}"
+  puts "Грешка при позиву PublicApi->get_comments_public: #{e}"
 end
 [inline-code-end]

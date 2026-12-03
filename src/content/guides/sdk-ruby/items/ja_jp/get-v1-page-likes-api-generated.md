@@ -1,9 +1,11 @@
 ## パラメータ
 
-| 名前 | 型 | Location | 必須 | 説明 |
+| 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | はい |  |
 | urlId | string | query | はい |  |
+| sso | string | query | いいえ |  |
+| includeUserInfo | string | query | いいえ | 設定すると、ページに「いいね」したユーザー(アバターとユーザー名)を返します。「public」のみ受け付けます。非公開プロフィールは除外されます。 |
 
 ## レスポンス
 
@@ -19,10 +21,14 @@ require 'fastcomments-client'
 api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
+opts = {
+  sso: 'sso_example', # String | 
+  include_user_info: FastCommentsClient::PageReactIncludeUserInfo::PUBLIC # PageReactIncludeUserInfo | 設定すると、ページに「いいね」したユーザー(アバターとユーザー名)を返します。「public」のみ受け付けます。非公開プロフィールは除外されます。
+}
 
 begin
   
-  result = api_instance.get_v1_page_likes(tenant_id, url_id)
+  result = api_instance.get_v1_page_likes(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->get_v1_page_likes: #{e}"

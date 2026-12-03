@@ -6,76 +6,80 @@ urlId
 
 | Name | Type | Location | Required | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | כן |  |
-| urlId | string | query | כן |  |
-| page | integer | query | לא |  |
-| direction | string | query | לא |  |
-| sso | string | query | לא |  |
-| skip | integer | query | לא |  |
-| skipChildren | integer | query | לא |  |
-| limit | integer | query | לא |  |
-| limitChildren | integer | query | לא |  |
-| countChildren | boolean | query | לא |  |
-| fetchPageForCommentId | string | query | לא |  |
-| includeConfig | boolean | query | לא |  |
-| countAll | boolean | query | לא |  |
-| includei10n | boolean | query | לא |  |
-| locale | string | query | לא |  |
-| modules | string | query | לא |  |
-| isCrawler | boolean | query | לא |  |
-| includeNotificationCount | boolean | query | לא |  |
-| asTree | boolean | query | לא |  |
-| maxTreeDepth | integer | query | לא |  |
-| useFullTranslationIds | boolean | query | לא |  |
-| parentId | string | query | לא |  |
-| searchText | string | query | לא |  |
-| hashTags | array | query | לא |  |
-| userId | string | query | לא |  |
-| customConfigStr | string | query | לא |  |
-| afterCommentId | string | query | לא |  |
-| beforeCommentId | string | query | לא |  |
+| tenantId | string | path | Yes |  |
+| urlId | string | query | Yes |  |
+| page | integer | query | No |  |
+| direction | string | query | No |  |
+| sso | string | query | No |  |
+| skip | integer | query | No |  |
+| skipChildren | integer | query | No |  |
+| limit | integer | query | No |  |
+| limitChildren | integer | query | No |  |
+| countChildren | boolean | query | No |  |
+| fetchPageForCommentId | string | query | No |  |
+| includeConfig | boolean | query | No |  |
+| countAll | boolean | query | No |  |
+| includei10n | boolean | query | No |  |
+| locale | string | query | No |  |
+| modules | string | query | No |  |
+| isCrawler | boolean | query | No |  |
+| includeNotificationCount | boolean | query | No |  |
+| asTree | boolean | query | No |  |
+| maxTreeDepth | integer | query | No |  |
+| useFullTranslationIds | boolean | query | No |  |
+| parentId | string | query | No |  |
+| searchText | string | query | No |  |
+| hashTags | array | query | No |  |
+| userId | string | query | No |  |
+| customConfigStr | string | query | No |  |
+| afterCommentId | string | query | No |  |
+| beforeCommentId | string | query | No |  |
+| questionId | string | query | No |  |
+| questionValue | integer | query | No |  |
 
-## תשובה
+## תגובה
 
 מחזיר: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמה ל-get_comments_public'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמת get_comments_public'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
 
 api_instance = FastCommentsClient::PublicApi.new
-tenant_id = 'tenant_id_example' # מחרוזת | 
-url_id = 'url_id_example' # מחרוזת | 
+tenant_id = 'tenant_id_example' # String | 
+url_id = 'url_id_example' # String | 
 opts = {
-  page: 56, # מספר שלם | 
+  page: 56, # Integer | 
   direction: FastCommentsClient::SortDirections::OF, # SortDirections | 
-  sso: 'sso_example', # מחרוזת | 
-  skip: 56, # מספר שלם | 
-  skip_children: 56, # מספר שלם | 
-  limit: 56, # מספר שלם | 
-  limit_children: 56, # מספר שלם | 
-  count_children: true, # בוליאני | 
-  fetch_page_for_comment_id: 'fetch_page_for_comment_id_example', # מחרוזת | 
-  include_config: true, # בוליאני | 
-  count_all: true, # בוליאני | 
-  includei10n: true, # בוליאני | 
-  locale: 'locale_example', # מחרוזת | 
-  modules: 'modules_example', # מחרוזת | 
-  is_crawler: true, # בוליאני | 
-  include_notification_count: true, # בוליאני | 
-  as_tree: true, # בוליאני | 
-  max_tree_depth: 56, # מספר שלם | 
-  use_full_translation_ids: true, # בוליאני | 
-  parent_id: 'parent_id_example', # מחרוזת | 
-  search_text: 'search_text_example', # מחרוזת | 
-  hash_tags: ['inner_example'], # מערך<String> | 
-  user_id: 'user_id_example', # מחרוזת | 
-  custom_config_str: 'custom_config_str_example', # מחרוזת | 
-  after_comment_id: 'after_comment_id_example', # מחרוזת | 
-  before_comment_id: 'before_comment_id_example' # מחרוזת | 
+  sso: 'sso_example', # String | 
+  skip: 56, # Integer | 
+  skip_children: 56, # Integer | 
+  limit: 56, # Integer | 
+  limit_children: 56, # Integer | 
+  count_children: true, # Boolean | 
+  fetch_page_for_comment_id: 'fetch_page_for_comment_id_example', # String | 
+  include_config: true, # Boolean | 
+  count_all: true, # Boolean | 
+  includei10n: true, # Boolean | 
+  locale: 'locale_example', # String | 
+  modules: 'modules_example', # String | 
+  is_crawler: true, # Boolean | 
+  include_notification_count: true, # Boolean | 
+  as_tree: true, # Boolean | 
+  max_tree_depth: 56, # Integer | 
+  use_full_translation_ids: true, # Boolean | 
+  parent_id: 'parent_id_example', # String | 
+  search_text: 'search_text_example', # String | 
+  hash_tags: ['inner_example'], # Array<String> | 
+  user_id: 'user_id_example', # String | 
+  custom_config_str: 'custom_config_str_example', # String | 
+  after_comment_id: 'after_comment_id_example', # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

@@ -6,8 +6,9 @@
 | urlId | string | query | Sì |  |
 | id | string | query | Sì |  |
 | title | string | query | No |  |
+| sso | string | query | No |  |
 
-## Response
+## Risposta
 
 Restituisce: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
 
@@ -23,7 +24,8 @@ tenant_id = 'tenant_id_example' # String |
 url_id = 'url_id_example' # String | 
 id = 'id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

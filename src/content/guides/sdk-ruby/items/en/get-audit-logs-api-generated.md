@@ -2,12 +2,19 @@
 
 | Name | Type | Location | Required | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| tenantId | string | query | Yes | The tenant to read audit logs for. |
+| limit | integer | query | No | How many logs to return. Max 10000, defaults to 1000. |
+| skip | integer | query | No | How many logs to skip, for paging. |
+| order | string | query | No | Sort direction on the event time. Defaults to DESC (newest first). |
+| after | integer | query | No |  |
+| before | integer | query | No |  |
+| username | string | query | No | Only return events performed by this username. |
+| ip | string | query | No | Only return events from this IP address. |
+| crudType | string | query | No | Only return events of this type: c, r, u, d, or login. |
+| resourceName | string | query | No | Only return events for this resource, e.g. User or Moderator. |
+| targetId | string | query | No | Only return events whose affected object has this id. |
+| target | string | query | No | Case-insensitive substring match on the affected object's label, e.g. a username or email. |
+| includeManagedTenants | boolean | query | No | Also return events from tenants this tenant manages. |
 
 ## Response
 
@@ -28,13 +35,20 @@ FastCommentsClient.configure do |config|
 end
 
 api_instance = FastCommentsClient::DefaultApi.new
-tenant_id = 'tenant_id_example' # String | 
+tenant_id = 'tenant_id_example' # String | The tenant to read audit logs for.
 opts = {
-  limit: 1.2, # Float | 
-  skip: 1.2, # Float | 
-  order: FastCommentsClient::SORTDIR::ASC, # SORTDIR | 
-  after: 1.2, # Float | 
-  before: 1.2 # Float | 
+  limit: 56, # Integer | How many logs to return. Max 10000, defaults to 1000.
+  skip: 56, # Integer | How many logs to skip, for paging.
+  order: FastCommentsClient::SORTDIR::ASC, # SORTDIR | Sort direction on the event time. Defaults to DESC (newest first).
+  after: 789, # Integer | 
+  before: 789, # Integer | 
+  username: 'username_example', # String | Only return events performed by this username.
+  ip: 'ip_example', # String | Only return events from this IP address.
+  crud_type: 'crud_type_example', # String | Only return events of this type: c, r, u, d, or login.
+  resource_name: 'resource_name_example', # String | Only return events for this resource, e.g. User or Moderator.
+  target_id: 'target_id_example', # String | Only return events whose affected object has this id.
+  target: 'target_example', # String | Case-insensitive substring match on the affected object's label, e.g. a username or email.
+  include_managed_tenants: true # Boolean | Also return events from tenants this tenant manages.
 }
 
 begin

@@ -4,14 +4,14 @@ Aggiungi quanto segue al tuo file `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "3.1.2")
+    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "4.0.0")
 ]
 ```
 
 Oppure in Xcode:
 1. File > Add Packages...
 2. Inserisci l'URL del repository: `https://github.com/fastcomments/fastcomments-swift.git`
-3. Seleziona la versione che vuoi utilizzare
+3. Seleziona la versione che desideri utilizzare
 
 ### Requisiti
 

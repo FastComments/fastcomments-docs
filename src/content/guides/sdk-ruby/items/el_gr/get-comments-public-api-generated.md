@@ -4,44 +4,46 @@ urlId
 
 ## Παράμετροι
 
-| Όνομα | Τύπος | Τοποθεσία | Απαιτείται | Περιγραφή |
+| Name | Type | Location | Required | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Ναι |  |
-| urlId | string | query | Ναι |  |
-| page | integer | query | Όχι |  |
-| direction | string | query | Όχι |  |
-| sso | string | query | Όχι |  |
-| skip | integer | query | Όχι |  |
-| skipChildren | integer | query | Όχι |  |
-| limit | integer | query | Όχι |  |
-| limitChildren | integer | query | Όχι |  |
-| countChildren | boolean | query | Όχι |  |
-| fetchPageForCommentId | string | query | Όχι |  |
-| includeConfig | boolean | query | Όχι |  |
-| countAll | boolean | query | Όχι |  |
-| includei10n | boolean | query | Όχι |  |
-| locale | string | query | Όχι |  |
-| modules | string | query | Όχι |  |
-| isCrawler | boolean | query | Όχι |  |
-| includeNotificationCount | boolean | query | Όχι |  |
-| asTree | boolean | query | Όχι |  |
-| maxTreeDepth | integer | query | Όχι |  |
-| useFullTranslationIds | boolean | query | Όχι |  |
-| parentId | string | query | Όχι |  |
-| searchText | string | query | Όχι |  |
-| hashTags | array | query | Όχι |  |
-| userId | string | query | Όχι |  |
-| customConfigStr | string | query | Όχι |  |
-| afterCommentId | string | query | Όχι |  |
-| beforeCommentId | string | query | Όχι |  |
+| tenantId | string | path | Yes |  |
+| urlId | string | query | Yes |  |
+| page | integer | query | No |  |
+| direction | string | query | No |  |
+| sso | string | query | No |  |
+| skip | integer | query | No |  |
+| skipChildren | integer | query | No |  |
+| limit | integer | query | No |  |
+| limitChildren | integer | query | No |  |
+| countChildren | boolean | query | No |  |
+| fetchPageForCommentId | string | query | No |  |
+| includeConfig | boolean | query | No |  |
+| countAll | boolean | query | No |  |
+| includei10n | boolean | query | No |  |
+| locale | string | query | No |  |
+| modules | string | query | No |  |
+| isCrawler | boolean | query | No |  |
+| includeNotificationCount | boolean | query | No |  |
+| asTree | boolean | query | No |  |
+| maxTreeDepth | integer | query | No |  |
+| useFullTranslationIds | boolean | query | No |  |
+| parentId | string | query | No |  |
+| searchText | string | query | No |  |
+| hashTags | array | query | No |  |
+| userId | string | query | No |  |
+| customConfigStr | string | query | No |  |
+| afterCommentId | string | query | No |  |
+| beforeCommentId | string | query | No |  |
+| questionId | string | query | No |  |
+| questionValue | integer | query | No |  |
 
-## Απόκριση
+## Απάντηση
 
 Επιστρέφει: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'get_comments_public Παράδειγμα'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα get_comments_public'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

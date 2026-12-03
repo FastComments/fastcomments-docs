@@ -5,6 +5,7 @@
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
 | title | string | query | Не |  |
+| sso | string | query | Не |  |
 
 ## Одговор
 
@@ -12,7 +13,7 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'create_v1_page_react Пример'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_v1_page_react пример'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -21,7 +22,8 @@ api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

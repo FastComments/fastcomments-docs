@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Ne |  |
 | afterCommentId | string | query | Ne |  |
 | beforeCommentId | string | query | Ne |  |
+| questionId | string | query | Ne |  |
+| questionValue | integer | query | Ne |  |
 
 ## Odgovor
 
@@ -41,7 +43,7 @@ Vraća: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/Fast
 
 ## Primjer
 
-[inline-code-attrs-start title = 'get_comments_public Primjer'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_comments_public primjer'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

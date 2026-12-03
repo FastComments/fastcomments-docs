@@ -4,6 +4,8 @@
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
+| sso | string | query | Nein |  |
+| includeUserInfo | string | query | Nein | Wenn gesetzt, werden die Benutzer für jede React-ID zurückgegeben (Avatare und Benutzernamen). Nur „public" wird akzeptiert, wodurch private Profile ausgelassen werden. |
 
 ## Antwort
 
@@ -19,10 +21,14 @@ require 'fastcomments-client'
 api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
+opts = {
+  sso: 'sso_example', # String | 
+  include_user_info: FastCommentsClient::PageReactIncludeUserInfo::PUBLIC # PageReactIncludeUserInfo | Wenn gesetzt, werden die Benutzer für jede React-ID zurückgegeben (Avatare und Benutzernamen). Nur \"public\" wird akzeptiert, wodurch private Profile ausgelassen werden.
+}
 
 begin
   
-  result = api_instance.get_v2_page_reacts(tenant_id, url_id)
+  result = api_instance.get_v2_page_reacts(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->get_v2_page_reacts: #{e}"

@@ -1,15 +1,16 @@
 ## Parameters
 
-| Naam | Type | Locatie | Vereist | Beschrijving |
+| Naam | Type | Locatie | Verplicht | Beschrijving |
 |------|------|----------|----------|-------------|
-| tenantId | string | pad | Ja |  |
+| tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
+| sso | string | query | Nee |  |
 
 ## Response
 
-Retourneert: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
+Geeft terug: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
 
-## Example
+## Voorbeeld
 
 [inline-code-attrs-start title = 'delete_v1_page_react Voorbeeld'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -19,10 +20,13 @@ require 'fastcomments-client'
 api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
+opts = {
+  sso: 'sso_example' # String | 
+}
 
 begin
   
-  result = api_instance.delete_v1_page_react(tenant_id, url_id)
+  result = api_instance.delete_v1_page_react(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->delete_v1_page_react: #{e}"

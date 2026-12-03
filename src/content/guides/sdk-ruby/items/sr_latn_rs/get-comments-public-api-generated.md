@@ -4,7 +4,7 @@ urlId
 
 ## Parametri
 
-| Name | Type | Location | Required | Description |
+| Naziv | Tip | Lokacija | Obavezno | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Da |  |
 | urlId | string | query | Da |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Ne |  |
 | afterCommentId | string | query | Ne |  |
 | beforeCommentId | string | query | Ne |  |
+| questionId | string | query | Ne |  |
+| questionValue | integer | query | Ne |  |
 
 ## Odgovor
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin
@@ -83,6 +87,6 @@ begin
   result = api_instance.get_comments_public(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
-  puts "Greška prilikom poziva PublicApi->get_comments_public: #{e}"
+  puts "Error when calling PublicApi->get_comments_public: #{e}"
 end
 [inline-code-end]

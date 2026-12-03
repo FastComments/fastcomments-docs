@@ -3,34 +3,40 @@
   "pageHeader": "FastComments Ruby SDK",
   "itemsOrdered": [
     {
-      "name": "AI coding agents",
+      "name": "AI агенти за програмиране",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Документация",
       "type": "readme"
     },
     {
-      "name": "Installation",
+      "name": "Инсталация",
       "file": "installation-readme-generated.md",
-      "subCat": "Започване",
+      "subCat": "Първи стъпки",
       "type": "readme"
     },
     {
-      "name": "Quick Start",
+      "name": "Бърз старт",
       "file": "quick-start-readme-generated.md",
       "subCat": "Документация",
       "type": "readme"
     },
     {
-      "name": "Notes",
+      "name": "Бележки",
       "file": "notes-readme-generated.md",
       "subCat": "Документация",
       "type": "readme"
     },
     {
-      "name": "SSO Usage",
+      "name": "Използване на SSO",
       "file": "sso-usage-readme-generated.md",
-      "subCat": "Употреба",
+      "subCat": "Използване",
       "type": "readme"
+    },
+    {
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "Агентски наематели",
+      "type": "api"
     },
     {
       "name": "aggregate",
@@ -41,13 +47,25 @@
     {
       "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
-      "subCat": "Аудит логове",
+      "subCat": "Одитни дневници",
       "type": "api"
     },
     {
       "name": "logout_public",
       "file": "logout-public-api-generated.md",
-      "subCat": "Удостоверяване",
+      "subCat": "Автентикация",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "Пакетни задачи",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "Пакетни задачи",
       "type": "api"
     },
     {
@@ -101,7 +119,7 @@
     {
       "name": "flag_comment",
       "file": "flag-comment-api-generated.md",
-      "subCat": "Маркиране на коментар",
+      "subCat": "Коментари",
       "type": "api"
     },
     {
@@ -161,6 +179,12 @@
     {
       "name": "set_comment_text",
       "file": "set-comment-text-api-generated.md",
+      "subCat": "Коментари",
+      "type": "api"
+    },
+    {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
@@ -245,67 +269,67 @@
     {
       "name": "create_email_template",
       "file": "create-email-template-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "delete_email_template",
       "file": "delete-email-template-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "delete_email_template_render_error",
       "file": "delete-email-template-render-error-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "get_email_template",
       "file": "get-email-template-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "get_email_template_definitions",
       "file": "get-email-template-definitions-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "get_email_template_render_errors",
       "file": "get-email-template-render-errors-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "get_email_templates",
       "file": "get-email-templates-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "render_email_template",
       "file": "render-email-template-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "update_email_template",
       "file": "update-email-template-api-generated.md",
-      "subCat": "Шаблони за имейл",
+      "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
       "name": "get_event_log",
       "file": "get-event-log-api-generated.md",
-      "subCat": "Регистър на събития",
+      "subCat": "Дневник на събитията",
       "type": "api"
     },
     {
       "name": "get_global_event_log",
       "file": "get-global-event-log-api-generated.md",
-      "subCat": "Регистър на събития",
+      "subCat": "Дневник на събитията",
       "type": "api"
     },
     {
@@ -371,7 +395,7 @@
     {
       "name": "flag_comment_public",
       "file": "flag-comment-public-api-generated.md",
-      "subCat": "Маркиране на коментар",
+      "subCat": "Докладване на коментар",
       "type": "api"
     },
     {
@@ -395,31 +419,37 @@
     {
       "name": "add_hash_tag",
       "file": "add-hash-tag-api-generated.md",
-      "subCat": "Хаш тагове",
+      "subCat": "Хаштагове",
       "type": "api"
     },
     {
       "name": "add_hash_tags_bulk",
       "file": "add-hash-tags-bulk-api-generated.md",
-      "subCat": "Хаш тагове",
+      "subCat": "Хаштагове",
       "type": "api"
     },
     {
       "name": "delete_hash_tag",
       "file": "delete-hash-tag-api-generated.md",
-      "subCat": "Хаш тагове",
+      "subCat": "Хаштагове",
       "type": "api"
     },
     {
       "name": "get_hash_tags",
       "file": "get-hash-tags-api-generated.md",
-      "subCat": "Хаш тагове",
+      "subCat": "Хаштагове",
       "type": "api"
     },
     {
       "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
-      "subCat": "Хаш тагове",
+      "subCat": "Хаштагове",
+      "type": "api"
+    },
+    {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "Моят профил",
       "type": "api"
     },
     {
@@ -749,43 +779,43 @@
     {
       "name": "create_v1_page_react",
       "file": "create-v1-page-react-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
       "name": "create_v2_page_react",
       "file": "create-v2-page-react-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
       "name": "delete_v1_page_react",
       "file": "delete-v1-page-react-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
       "name": "delete_v2_page_react",
       "file": "delete-v2-page-react-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
       "name": "get_v1_page_likes",
       "file": "get-v1-page-likes-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
       "name": "get_v2_page_react_users",
       "file": "get-v2-page-react-users-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
       "name": "get_v2_page_reacts",
       "file": "get-v2-page-reacts-api-generated.md",
-      "subCat": "Реакции на страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "Страници",
@@ -837,27 +879,99 @@
       "type": "api"
     },
     {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
       "name": "delete_pending_webhook_event",
       "file": "delete-pending-webhook-event-api-generated.md",
-      "subCat": "Чакащи уебхук събития",
+      "subCat": "Чакащи webhook събития",
       "type": "api"
     },
     {
       "name": "get_pending_webhook_event_count",
       "file": "get-pending-webhook-event-count-api-generated.md",
-      "subCat": "Чакащи уебхук събития",
+      "subCat": "Чакащи webhook събития",
       "type": "api"
     },
     {
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
-      "subCat": "Чакащи уебхук събития",
+      "subCat": "Чакащи webhook събития",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "Гласувания в анкети",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "Гласувания в анкети",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "Гласувания в анкети",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "Гласувания в анкети",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "Анкети",
       "type": "api"
     },
     {
@@ -1007,85 +1121,85 @@
     {
       "name": "get_tenant_daily_usages",
       "file": "get-tenant-daily-usages-api-generated.md",
-      "subCat": "Дневно използване на наемател",
+      "subCat": "Дневна употреба на наемател",
       "type": "api"
     },
     {
       "name": "create_tenant_package",
       "file": "create-tenant-package-api-generated.md",
-      "subCat": "Пакети за наемател",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
       "name": "delete_tenant_package",
       "file": "delete-tenant-package-api-generated.md",
-      "subCat": "Пакети за наемател",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
       "name": "get_tenant_package",
       "file": "get-tenant-package-api-generated.md",
-      "subCat": "Пакети за наемател",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
       "name": "get_tenant_packages",
       "file": "get-tenant-packages-api-generated.md",
-      "subCat": "Пакети за наемател",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
       "name": "replace_tenant_package",
       "file": "replace-tenant-package-api-generated.md",
-      "subCat": "Пакети за наемател",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
       "name": "update_tenant_package",
       "file": "update-tenant-package-api-generated.md",
-      "subCat": "Пакети за наемател",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
       "name": "create_tenant_user",
       "file": "create-tenant-user-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
       "name": "delete_tenant_user",
       "file": "delete-tenant-user-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
       "name": "get_tenant_user",
       "file": "get-tenant-user-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
       "name": "get_tenant_users",
       "file": "get-tenant-users-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
       "name": "replace_tenant_user",
       "file": "replace-tenant-user-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
       "name": "send_login_link",
       "file": "send-login-link-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
       "name": "update_tenant_user",
       "file": "update-tenant-user-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
@@ -1121,25 +1235,25 @@
     {
       "name": "change_ticket_state",
       "file": "change-ticket-state-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
       "name": "create_ticket",
       "file": "create-ticket-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
       "name": "get_ticket",
       "file": "get-ticket-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
       "name": "get_tickets",
       "file": "get-tickets-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
@@ -1157,19 +1271,19 @@
     {
       "name": "get_user_badge_progress_by_id",
       "file": "get-user-badge-progress-by-id-api-generated.md",
-      "subCat": "Прогрес на потребителски значки",
+      "subCat": "Напредък в потребителски значки",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_user_id",
       "file": "get-user-badge-progress-by-user-id-api-generated.md",
-      "subCat": "Прогрес на потребителски значки",
+      "subCat": "Напредък в потребителски значки",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_list",
       "file": "get-user-badge-progress-list-api-generated.md",
-      "subCat": "Прогрес на потребителски значки",
+      "subCat": "Напредък в потребителски значки",
       "type": "api"
     },
     {
@@ -1247,7 +1361,7 @@
     {
       "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "Статус на присъствие на потребителя",
+      "subCat": "Статус на присъствие на потребител",
       "type": "api"
     },
     {
@@ -1265,25 +1379,49 @@
     {
       "name": "create_vote",
       "file": "create-vote-api-generated.md",
-      "subCat": "Гласове",
+      "subCat": "Гласувания",
       "type": "api"
     },
     {
       "name": "delete_vote",
       "file": "delete-vote-api-generated.md",
-      "subCat": "Гласове",
+      "subCat": "Гласувания",
       "type": "api"
     },
     {
       "name": "get_votes",
       "file": "get-votes-api-generated.md",
-      "subCat": "Гласове",
+      "subCat": "Гласувания",
       "type": "api"
     },
     {
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
-      "subCat": "Гласове",
+      "subCat": "Гласувания",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

@@ -1,10 +1,11 @@
 ## Parámetros
 
-| Name | Type | Location | Required | Description |
+| Nombre | Tipo | Ubicación | Requerido | Descripción |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Sí |  |
 | urlId | string | query | Sí |  |
 | id | string | query | Sí |  |
+| sso | string | query | No |  |
 
 ## Respuesta
 
@@ -21,10 +22,13 @@ api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
 id = 'id_example' # String | 
+opts = {
+  sso: 'sso_example' # String | 
+}
 
 begin
   
-  result = api_instance.delete_v2_page_react(tenant_id, url_id, id)
+  result = api_instance.delete_v2_page_react(tenant_id, url_id, id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->delete_v2_page_react: #{e}"

@@ -4,40 +4,42 @@ urlId
 
 ## Paramètres
 
-| Name | Type | Emplacement | Obligatoire | Description |
-|------|------|-------------|------------|-------------|
-| tenantId | string | chemin | Oui |  |
-| urlId | string | requête | Oui |  |
-| page | integer | requête | Non |  |
-| direction | string | requête | Non |  |
-| sso | string | requête | Non |  |
-| skip | integer | requête | Non |  |
-| skipChildren | integer | requête | Non |  |
-| limit | integer | requête | Non |  |
-| limitChildren | integer | requête | Non |  |
-| countChildren | boolean | requête | Non |  |
-| fetchPageForCommentId | string | requête | Non |  |
-| includeConfig | boolean | requête | Non |  |
-| countAll | boolean | requête | Non |  |
-| includei10n | boolean | requête | Non |  |
-| locale | string | requête | Non |  |
-| modules | string | requête | Non |  |
-| isCrawler | boolean | requête | Non |  |
-| includeNotificationCount | boolean | requête | Non |  |
-| asTree | boolean | requête | Non |  |
-| maxTreeDepth | integer | requête | Non |  |
-| useFullTranslationIds | boolean | requête | Non |  |
-| parentId | string | requête | Non |  |
-| searchText | string | requête | Non |  |
-| hashTags | array | requête | Non |  |
-| userId | string | requête | Non |  |
-| customConfigStr | string | requête | Non |  |
-| afterCommentId | string | requête | Non |  |
-| beforeCommentId | string | requête | Non |  |
+| Nom | Type | Emplacement | Requis | Description |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Oui |  |
+| urlId | string | query | Oui |  |
+| page | integer | query | Non |  |
+| direction | string | query | Non |  |
+| sso | string | query | Non |  |
+| skip | integer | query | Non |  |
+| skipChildren | integer | query | Non |  |
+| limit | integer | query | Non |  |
+| limitChildren | integer | query | Non |  |
+| countChildren | boolean | query | Non |  |
+| fetchPageForCommentId | string | query | Non |  |
+| includeConfig | boolean | query | Non |  |
+| countAll | boolean | query | Non |  |
+| includei10n | boolean | query | Non |  |
+| locale | string | query | Non |  |
+| modules | string | query | Non |  |
+| isCrawler | boolean | query | Non |  |
+| includeNotificationCount | boolean | query | Non |  |
+| asTree | boolean | query | Non |  |
+| maxTreeDepth | integer | query | Non |  |
+| useFullTranslationIds | boolean | query | Non |  |
+| parentId | string | query | Non |  |
+| searchText | string | query | Non |  |
+| hashTags | array | query | Non |  |
+| userId | string | query | Non |  |
+| customConfigStr | string | query | Non |  |
+| afterCommentId | string | query | Non |  |
+| beforeCommentId | string | query | Non |  |
+| questionId | string | query | Non |  |
+| questionValue | integer | query | Non |  |
 
 ## Réponse
 
-Retourne: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
+Retourne : [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
 
 ## Exemple
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

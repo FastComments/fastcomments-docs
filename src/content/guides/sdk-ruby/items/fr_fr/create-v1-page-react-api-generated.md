@@ -1,14 +1,15 @@
 ## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
+| Nom | Type | Emplacement | Requis | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | chemin | Oui |  |
-| urlId | string | requête | Oui |  |
-| title | string | requête | Non |  |
+| tenantId | string | path | Oui |  |
+| urlId | string | query | Oui |  |
+| title | string | query | Non |  |
+| sso | string | query | Non |  |
 
 ## Réponse
 
-Retourne: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
+Retourne : [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/create_v1_page_react.rb)
 
 ## Exemple
 
@@ -21,7 +22,8 @@ api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin

@@ -34,10 +34,12 @@ urlId
 | customConfigStr | string | query | नहीं |  |
 | afterCommentId | string | query | नहीं |  |
 | beforeCommentId | string | query | नहीं |  |
+| questionId | string | query | नहीं |  |
+| questionValue | integer | query | नहीं |  |
 
 ## प्रतिक्रिया
 
-रिटर्न करता है: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
+लौटाता है: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-ruby/blob/master/client/lib/fastcomments-client/models/get_comments_response_with_presence_public_comment.rb)
 
 ## उदाहरण
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

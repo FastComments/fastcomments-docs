@@ -4,7 +4,7 @@ urlId
 
 ## Параметри
 
-| Name | Type | Location | Required | Description |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Ні |  |
 | afterCommentId | string | query | Ні |  |
 | beforeCommentId | string | query | Ні |  |
+| questionId | string | query | Ні |  |
+| questionValue | integer | query | Ні |  |
 
 ## Відповідь
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

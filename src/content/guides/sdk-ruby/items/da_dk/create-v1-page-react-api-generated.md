@@ -1,10 +1,11 @@
 ## Parametre
 
-| Name | Type | Location | Required | Description |
+| Navn | Type | Placering | Påkrævet | Beskrivelse |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
 | title | string | query | Nej |  |
+| sso | string | query | Nej |  |
 
 ## Svar
 
@@ -21,7 +22,8 @@ api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin
@@ -29,6 +31,6 @@ begin
   result = api_instance.create_v1_page_react(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
-  puts "Fejl ved kald til PublicApi->create_v1_page_react: #{e}"
+  puts "Error when calling PublicApi->create_v1_page_react: #{e}"
 end
 [inline-code-end]

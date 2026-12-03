@@ -14,17 +14,17 @@
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
-# 認証の設定
+# 認証のセットアップ
 FastCommentsClient.configure do |config|
-  # APIキー認証の設定: api_key
+  # APIキー認証を設定: api_key
   config.api_key['x-api-key'] = 'YOUR API KEY'
-  # 以下の行のコメントを解除すると API キーのプレフィックス（例: 'Bearer'、デフォルトは nil）を設定できます
+  # APIキーにプレフィックスを設定する場合は以下の行のコメントを解除してください。例: 'Bearer' (デフォルトは nil)
   # config.api_key_prefix['x-api-key'] = 'Bearer'
 end
 
 api_instance = FastCommentsClient::DefaultApi.new
 tenant_id = 'tenant_id_example' # String | 
-create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', value: 3.56, question_id: 'question_id_example'}) # CreateQuestionResultBody | 
+create_question_result_body = FastCommentsClient::CreateQuestionResultBody.new({url_id: 'url_id_example', question_id: 'question_id_example'}) # CreateQuestionResultBody | 
 
 begin
   

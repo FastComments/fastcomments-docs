@@ -4,14 +4,14 @@
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "3.1.2")
+    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "4.0.0")
 ]
 ```
 
 Або в Xcode:
 1. File > Add Packages...
 2. Введіть URL репозиторію: `https://github.com/fastcomments/fastcomments-swift.git`
-3. Виберіть потрібну версію
+3. Виберіть потрібну вам версію
 
 ### Вимоги
 

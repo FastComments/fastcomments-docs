@@ -4,7 +4,7 @@ Fügen Sie Folgendes zu Ihrer `Package.swift`-Datei hinzu:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "3.1.2")
+    .package(url: "https://github.com/fastcomments/fastcomments-swift.git", from: "4.0.0")
 ]
 ```
 

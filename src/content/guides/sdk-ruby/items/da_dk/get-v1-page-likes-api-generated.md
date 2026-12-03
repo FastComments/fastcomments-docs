@@ -2,8 +2,10 @@
 
 | Navn | Type | Placering | Påkrævet | Beskrivelse |
 |------|------|----------|----------|-------------|
-| tenantId | string | sti | Ja |  |
-| urlId | string | forespørgsel | Ja |  |
+| tenantId | string | path | Ja |  |
+| urlId | string | query | Ja |  |
+| sso | string | query | Nej |  |
+| includeUserInfo | string | query | Nej | Når den er sat, returneres de brugere, der har liket siden (avatarer og brugernavne). Kun "public" accepteres, hvilket udelader private profiler. |
 
 ## Svar
 
@@ -19,10 +21,14 @@ require 'fastcomments-client'
 api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
+opts = {
+  sso: 'sso_example', # String | 
+  include_user_info: FastCommentsClient::PageReactIncludeUserInfo::PUBLIC # PageReactIncludeUserInfo | Når den er sat, returneres de brugere, der har liket siden (avatarer og brugernavne). Kun \"public\" accepteres, hvilket udelader private profiler.
+}
 
 begin
   
-  result = api_instance.get_v1_page_likes(tenant_id, url_id)
+  result = api_instance.get_v1_page_likes(tenant_id, url_id, opts)
   p result
 rescue FastCommentsClient::ApiError => e
   puts "Error when calling PublicApi->get_v1_page_likes: #{e}"

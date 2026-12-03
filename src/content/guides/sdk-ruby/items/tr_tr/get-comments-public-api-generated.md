@@ -4,7 +4,7 @@ urlId
 
 ## Parametreler
 
-| Name | Type | Location | Required | Description |
+| Ad | Tür | Konum | Zorunlu | Açıklama |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Evet |  |
 | urlId | string | query | Evet |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Hayır |  |
 | afterCommentId | string | query | Hayır |  |
 | beforeCommentId | string | query | Hayır |  |
+| questionId | string | query | Hayır |  |
+| questionValue | integer | query | Hayır |  |
 
 ## Yanıt
 
@@ -75,7 +77,9 @@ opts = {
   user_id: 'user_id_example', # String | 
   custom_config_str: 'custom_config_str_example', # String | 
   after_comment_id: 'after_comment_id_example', # String | 
-  before_comment_id: 'before_comment_id_example' # String | 
+  before_comment_id: 'before_comment_id_example', # String | 
+  question_id: 'question_id_example', # String | 
+  question_value: 56 # Integer | 
 }
 
 begin

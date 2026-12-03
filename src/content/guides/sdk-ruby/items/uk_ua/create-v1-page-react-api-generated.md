@@ -1,10 +1,11 @@
 ## Параметри
 
-| Назва | Type | Location | Обов'язковий | Опис |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
 | title | string | query | Ні |  |
+| sso | string | query | Ні |  |
 
 ## Відповідь
 
@@ -12,7 +13,7 @@
 
 ## Приклад
 
-[inline-code-attrs-start title = 'create_v1_page_react Приклад'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад create_v1_page_react'; type = 'ruby'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 require 'time'
 require 'fastcomments-client'
@@ -21,7 +22,8 @@ api_instance = FastCommentsClient::PublicApi.new
 tenant_id = 'tenant_id_example' # String | 
 url_id = 'url_id_example' # String | 
 opts = {
-  title: 'title_example' # String | 
+  title: 'title_example', # String | 
+  sso: 'sso_example' # String | 
 }
 
 begin
