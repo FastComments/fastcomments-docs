@@ -1,9 +1,9 @@
 ## Parametry
 
-| Nazwa | Typ | Wymagane | Opis |
-|------|------|----------|------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| Nazwa | Typ | Wymagany | Opis |
+|------|------|----------|-------------|
+| tenant_id | String | Tak |  |
+| id | String | Tak |  |
 
 ## Odpowiedź
 
@@ -13,12 +13,21 @@ Zwraca: [`GetModeratorResponse`](https://github.com/FastComments/fastcomments-ru
 
 [inline-code-attrs-start title = 'Przykład get_moderator'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params = GetModeratorParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "moderator-123".to_string(),
-    };
-    let _response: GetModeratorResponse = get_moderator(configuration, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetModeratorParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    id: "moderator-123456".to_string(),
+};
+
+let moderator_response = get_moderator(&configuration, params).await?;
+
+if let Some(status) = moderator_response.status {
+    if status == "success" {
+        println!(
+            "Pobrano moderatora: {:?}",
+            moderator_response.moderator
+        );
+    }
 }
 [inline-code-end]

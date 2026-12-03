@@ -1,7 +1,7 @@
 ## Parameter
 
 | Name | Typ | Erforderlich | Beschreibung |
-|------|------|--------------|--------------|
+|------|------|----------|-------------|
 | tenantId | string | Ja |  |
 | id | string | Ja |  |
 | updateAPISSOUserData | UpdateAPISSOUserData | Ja |  |
@@ -9,22 +9,25 @@
 
 ## Antwort
 
-Rückgabe: [`PutSSOUserAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/PutSSOUserAPIResponse.ts)
+Gibt zurück: [`PutSSOUserAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/PutSSOUserAPIResponse.ts)
 
 ## Beispiel
 
 [inline-code-attrs-start title = 'putSSOUser Beispiel'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_abc123";
-  const userId: string = "user_456def";
+const tenantId: string = "demo-demo-tenant";
 
-  const updateData: UpdateAPISSOUserData = {
-    email: "jane.doe@example.com",
-    displayName: "Jane Doe",
-    isActive: true,
-  };
+const ssoUserData: UpdateAPISSOUserData = {
+  email: "jane.doe@acme.com",
+  username: "jane.doe",
+  avatar: "https://acme.com/avatars/jane-doe.png",
+  isAdmin: false
+};
 
-  const response: PutSSOUserAPIResponse = await putSSOUser(tenantId, userId, updateData, true);
-})();
+const result: PutSSOUserAPIResponse = await putSSOUser(
+  tenantId,
+  "user-8842f100",
+  ssoUserData,
+  true
+);
 [inline-code-end]

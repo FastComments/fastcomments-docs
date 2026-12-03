@@ -1,9 +1,10 @@
 ## פרמטרים
 
-| שם | סוג | נדרש | תיאור |
+| Name | Type | Required | Description |
 |------|------|----------|-------------|
-| tenantId | string | כן |  |
-| urlId | string | כן |  |
+| tenantId | string | Yes |  |
+| urlId | string | Yes |  |
+| options | GetV1PageLikesOptions | No |  |
 
 ## תגובה
 
@@ -11,10 +12,17 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמה ל‑getV1PageLikes'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getV1PageLikes'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (response, httpResponse) = client.getV1PageLikes(tenantId = "my-tenant-123", urlId = "news/article-title")
+let (response, httpResponse) = client.getV1PageLikes(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV1PageLikesOptions()
+)
+
 if response.isSome:
   let pageLikes = response.get()
-  # השתמש ב‑pageLikes לפי הצורך
+  echo "Page likes retrieved successfully"
+else:
+  echo "Failed to retrieve page likes: ", httpResponse.status
 [inline-code-end]

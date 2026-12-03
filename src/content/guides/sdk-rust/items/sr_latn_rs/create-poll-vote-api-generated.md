@@ -1,0 +1,35 @@
+Registrujte glas na anketi ili premestite postojeći glas na drugu opciju. Glasač ima najviše jedan glas po
+anketi, tako da ponovni poziv za istog glasača premešta njegov glas umesto da dodaje novi.
+
+Ovo poštuje podešavanja ankete sajta: ako je glasanje ograničeno samo na prijavljene korisnike, glas sa samo
+anonUserId se odbija, a anonimni glasovi su ograničeni po IP adresi po anketi.
+
+## Parametri
+
+| Naziv | Tip | Obavezno | Opis |
+|------|------|----------|-------------|
+| tenant_id | String | Da |  |
+| create_poll_vote_body | models::CreatePollVoteBody | Da |  |
+
+## Odgovor
+
+Vraća: [`CreatePollVoteResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_poll_vote_response.rs)
+
+## Primer
+
+[inline-code-attrs-start title = 'create_poll_vote Primer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+let params = CreatePollVoteParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_poll_vote_body: models::CreatePollVoteBody {
+        poll_id: "poll_8f2b7c9d".to_string(),
+        option_id: "option_blue_theme".to_string(),
+        comment_id: Some("comment_1a2b3c4d".to_string()),
+        url: Some("news/article".to_string()),
+        user_id: Some("user_9d8e7f".to_string()),
+    },
+};
+
+let response = create_poll_vote(&configuration, params).await?;
+println!("Vote recorded: {:?}", response);
+[inline-code-end]

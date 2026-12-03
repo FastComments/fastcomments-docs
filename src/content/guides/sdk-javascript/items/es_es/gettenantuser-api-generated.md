@@ -1,9 +1,9 @@
 ## Parámetros
 
-| Nombre | Tipo | Obligatorio | Descripción |
+| Nombre | Tipo | Requerido | Descripción |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | Sí |  |
+| id | string | Sí |  |
 
 ## Respuesta
 
@@ -11,12 +11,16 @@ Devuelve: [`GetTenantUserResponse`](https://github.com/FastComments/fastcomments
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'getTenantUser Ejemplo'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de getTenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-tenant-001";
-    const userId: string = "user-12345";
-    const response: GetTenantUserResponse = await getTenantUser(tenantId, userId);
-    console.log(response);
-})();
+const tenantId: string = 'example-tenant';
+const userId: string = 'user-abc-123';
+
+const response: GetTenantUserResponse = await getTenantUser(tenantId, userId);
+
+if (response.status === 'success') {
+  const user: APITenantUser | undefined = response.user;
+  console.log(`Tenant user ${userId} retrieved for tenant ${tenantId}`);
+  console.log(`Email frequency: ${user?.digestEmailFrequency ?? 'not set'}`);
+}
 [inline-code-end]

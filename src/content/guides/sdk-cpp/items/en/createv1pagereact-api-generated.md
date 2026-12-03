@@ -4,7 +4,7 @@
 |------|------|----------|-------------|
 | tenantId | string | Yes |  |
 | urlId | string | Yes |  |
-| title | string | No |  |
+| options | const CreateV1PageReactOptions& | Yes |  |
 
 ## Response
 
@@ -14,13 +14,18 @@ Returns: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-cpp/
 
 [inline-code-attrs-start title = 'createV1PageReact Example'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-auto tenantId = utility::string_t(U("my-tenant-123"));
-auto urlId = utility::string_t(U("https://example.com/articles/789"));
-boost::optional<utility::string_t> title = utility::string_t(U("Understanding Async C++"));
-api->createV1PageReact(tenantId, urlId, title).then([](pplx::task<std::shared_ptr<CreateV1PageReact>> task) {
-    try {
-        auto response = task.get();
-    } catch (const std::exception&) {
-    }
-});
+utility::string_t tenantId = U("my-tenant-123");
+utility::string_t urlId = U("https://example.com/blog/my-post");
+
+CreateV1PageReactOptions options;
+options.reactionId = utility::string_t(U("thumbs-up"));
+options.userDisplayName = utility::string_t(U("Jane Doe"));
+
+api->createV1PageReact(tenantId, urlId, options)
+    .then([](std::shared_ptr<CreateV1PageReact> result) {
+        if (result->status == U("success")) {
+            std::wcout << U("Reaction recorded: ") << result->reactionId->c_str() << std::endl;
+        }
+    })
+    .wait();
 [inline-code-end]

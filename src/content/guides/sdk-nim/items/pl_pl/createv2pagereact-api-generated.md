@@ -1,11 +1,11 @@
 ## Parametry
 
-| Name | Type | Required | Description |
+| Nazwa | Typ | Wymagany | Opis |
 |------|------|----------|-------------|
 | tenantId | string | Tak |  |
 | urlId | string | Tak |  |
 | id | string | Nie |  |
-| title | string = "" | Nie |  |
+| options | CreateV2PageReactOptions | Nie |  |
 
 ## Odpowiedź
 
@@ -13,16 +13,18 @@ Zwraca: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcommen
 
 ## Przykład
 
-[inline-code-attrs-start title = 'createV2PageReact Przykład'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład createV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # użyj `page` w razie potrzeby
+  let reactPage = pageResult.get()
+  echo "Page reaction created successfully"
+else:
+  echo "Failed to create page reaction: ", httpResponse.status
 [inline-code-end]

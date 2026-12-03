@@ -1,19 +1,26 @@
-## Parameters
+## Parâmetros
 
-| Name | Type | Location | Required | Description |
+| Nome | Tipo | Local | Obrigatório | Descrição |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| tenantId | string | query | Sim | O tenant para o qual ler os logs de auditoria. |
+| limit | integer | query | Não | Quantos logs retornar. Máximo 10000, padrão 1000. |
+| skip | integer | query | Não | Quantos logs pular, para paginação. |
+| order | string | query | Não | Direção de ordenação pelo horário do evento. Padrão DESC (mais recentes primeiro). |
+| after | integer | query | Não |  |
+| before | integer | query | Não |  |
+| username | string | query | Não | Retornar apenas eventos realizados por este nome de usuário. |
+| ip | string | query | Não | Retornar apenas eventos deste endereço IP. |
+| crudType | string | query | Não | Retornar apenas eventos deste tipo: c, r, u, d ou login. |
+| resourceName | string | query | Não | Retornar apenas eventos deste recurso, ex.: User ou Moderator. |
+| targetId | string | query | Não | Retornar apenas eventos cujo objeto afetado tenha este id. |
+| target | string | query | Não | Correspondência de substring sem diferenciar maiúsculas/minúsculas no rótulo do objeto afetado, ex.: um nome de usuário ou email. |
+| includeManagedTenants | boolean | query | Não | Também retornar eventos dos tenants gerenciados por este tenant. |
 
-## Response
+## Resposta
 
-Returns: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetAuditLogsResponse.php)
+Retorna: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetAuditLogsResponse.php)
 
-## Example
+## Exemplo
 
 [inline-code-attrs-start title = 'Exemplo de getAuditLogs'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -34,13 +41,20 @@ $apiInstance = new FastComments\Client\Api\DefaultApi(
     $config
 );
 
-$tenant_id = 'tenant_id_example'; // string
+$tenant_id = 'tenant_id_example'; // string | O tenant para o qual ler os logs de auditoria.
 $options = [
-    'limit' => 3.4, // float
-    'skip' => 3.4, // float
-    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR
-    'after' => 3.4, // float
-    'before' => 3.4, // float
+    'limit' => 56, // int | Quantos logs retornar. Máximo 10000, padrão 1000.
+    'skip' => 56, // int | Quantos logs pular, para paginação.
+    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR | Direção de ordenação pelo horário do evento. Padrão DESC (mais recentes primeiro).
+    'after' => 56, // int
+    'before' => 56, // int
+    'username' => 'username_example', // string | Retornar apenas eventos realizados por este nome de usuário.
+    'ip' => 'ip_example', // string | Retornar apenas eventos deste endereço IP.
+    'crud_type' => 'crud_type_example', // string | Retornar apenas eventos deste tipo: c, r, u, d ou login.
+    'resource_name' => 'resource_name_example', // string | Retornar apenas eventos deste recurso, ex.: User ou Moderator.
+    'target_id' => 'target_id_example', // string | Retornar apenas eventos cujo objeto afetado tenha este id.
+    'target' => 'target_example', // string | Correspondência de substring sem diferenciar maiúsculas/minúsculas no rótulo do objeto afetado, ex.: um nome de usuário ou email.
+    'include_managed_tenants' => True, // bool | Também retornar eventos dos tenants gerenciados por este tenant.
 ];
 
 

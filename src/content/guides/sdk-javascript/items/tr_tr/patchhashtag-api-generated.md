@@ -1,6 +1,6 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenantId | string | Evet |  |
 | tag | string | Evet |  |
@@ -14,19 +14,17 @@ Döndürür: [`UpdateHashTagResponse`](https://github.com/FastComments/fastcomme
 
 [inline-code-attrs-start title = 'patchHashTag Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const tag: string = "news";
+const tenantId: string = 'demo_muMbxsnPP';
 
-  // Opsiyonel gövde olmadan çağır
-  const responseWithoutBody: UpdateHashTagResponse = await patchHashTag(tenantId, tag);
+const updateHashTagBody: UpdateHashTagBody = {
+    newTag: 'support',
+    urlId: 'https://example.com/blog/post-123'
+};
 
-  // Güncelleme için gövde hazırla
-  const updateBody: UpdateHashTagBody = {
-    name: "Latest News",
-    description: "Tag for the most recent news articles"
-  };
+const result: UpdateHashTagResponse = await patchHashTag(tenantId, 'general', updateHashTagBody);
 
-  const responseWithBody: UpdateHashTagResponse = await patchHashTag(tenantId, tag, updateBody);
-})();
+const status: APIStatus = result.status;
+const updatedTag: APIHashTag = result.hashTag;
+
+const minimalUpdate: UpdateHashTagResponse = await patchHashTag(tenantId, 'bug-reports');
 [inline-code-end]

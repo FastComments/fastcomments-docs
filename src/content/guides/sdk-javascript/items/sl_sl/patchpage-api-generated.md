@@ -1,6 +1,6 @@
 ## Parametri
 
-| Name | Type | Required | Description |
+| Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
 | tenantId | string | Da |  |
 | id | string | Da |  |
@@ -12,17 +12,23 @@ Vrne: [`PatchPageAPIResponse`](https://github.com/FastComments/fastcomments-sdk-
 
 ## Primer
 
-[inline-code-attrs-start title = 'patchPage Primer'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer patchPage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const pageId: string = "page_98765";
+// Posodobi metapodatke obstoječe strani za najemnika
+const tenantId: string = '5a3d5e2f8f3c1a2b3c4d5e6f';
+const pageId: string = 'page-blog-post-42';
 
-  const updateData: UpdateAPIPageData = {
-    title: "Updated FAQ Page"
-    // description?: string lahko izpustimo
-  };
+const updateData: UpdateAPIPageData = {
+  url: 'https://example.com/blog/typescript-generics-guide',
+  title: 'TypeScript Generics Guide',
+  isPrivate: false
+};
 
-  const response: PatchPageAPIResponse = await patchPage(tenantId, pageId, updateData);
-})();
+const response: PatchPageAPIResponse = await patchPage(tenantId, pageId, updateData);
+
+// Po želji preveri posodobljeno stran, ki jo vrne API
+const updatedPage: APIPage | undefined = response.page;
+if (updatedPage) {
+  console.log(`Posodobljena stran "${updatedPage.title}" z ID-jem: ${updatedPage.id}`);
+}
 [inline-code-end]

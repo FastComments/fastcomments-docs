@@ -1,6 +1,6 @@
 {
-  "name": "SDK PHP",
-  "pageHeader": "FastComments SDK PHP",
+  "name": "PHP SDK",
+  "pageHeader": "FastComments PHP SDK",
   "itemsOrdered": [
     {
       "name": "Agenti di codifica AI",
@@ -11,13 +11,13 @@
     {
       "name": "Installazione e utilizzo",
       "file": "installation-usage-readme-generated.md",
-      "subCat": "Iniziare",
+      "subCat": "Per iniziare",
       "type": "readme"
     },
     {
-      "name": "Iniziare",
+      "name": "Per iniziare",
       "file": "getting-started-readme-generated.md",
-      "subCat": "Iniziare",
+      "subCat": "Per iniziare",
       "type": "readme"
     },
     {
@@ -51,1257 +51,1395 @@
       "type": "readme"
     },
     {
-      "name": "Aggregazione",
+      "name": "createAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Tenant degli agenti",
+      "type": "api"
+    },
+    {
+      "name": "aggregate",
       "file": "aggregate-api-generated.md",
       "subCat": "Aggregazione",
       "type": "api"
     },
     {
-      "name": "ottieniLogAudit",
+      "name": "getAuditLogs",
       "file": "getauditlogs-api-generated.md",
       "subCat": "Log di audit",
       "type": "api"
     },
     {
-      "name": "logoutPubblico",
+      "name": "logoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "Autenticazione",
       "type": "api"
     },
     {
-      "name": "bloccaDaCommentoPubblico",
+      "name": "getBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Job batch",
+      "type": "api"
+    },
+    {
+      "name": "getBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Job batch",
+      "type": "api"
+    },
+    {
+      "name": "blockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
       "subCat": "Blocco da commento",
       "type": "api"
     },
     {
-      "name": "sbloccaCommentoPubblico",
+      "name": "unBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
       "subCat": "Blocco da commento",
       "type": "api"
     },
     {
-      "name": "commentiVerificatiPerBloccati",
+      "name": "checkedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
       "subCat": "Verifica commenti bloccati",
       "type": "api"
     },
     {
-      "name": "bloccaUtenteDaCommento",
+      "name": "blockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "creaCommentoPubblico",
+      "name": "createCommentPublic",
       "file": "createcommentpublic-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "eliminaCommento",
+      "name": "deleteComment",
       "file": "deletecomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "eliminaCommentoPubblico",
+      "name": "deleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "eliminaVotoCommento",
+      "name": "deleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "segnalaCommento",
+      "name": "flagComment",
       "file": "flagcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "ottieniCommento",
+      "name": "getComment",
       "file": "getcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "ottieniCommenti",
+      "name": "getComments",
       "file": "getcomments-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "ottieniCommentiPubblici",
+      "name": "getCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "ottieniTestoCommento",
+      "name": "getCommentText",
       "file": "getcommenttext-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "ottieniNomiUtentiVotoCommento",
+      "name": "getCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "bloccaCommento",
+      "name": "lockComment",
       "file": "lockcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "fissaCommento",
+      "name": "pinComment",
       "file": "pincomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "salvaCommento",
+      "name": "saveComment",
       "file": "savecomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "salvaCommentiInBlocchi",
+      "name": "saveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "impostaTestoCommento",
+      "name": "setCommentText",
       "file": "setcommenttext-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "sbloccaUtenteDaCommento",
+      "name": "translateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Commenti",
+      "type": "api"
+    },
+    {
+      "name": "unBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "rimuoviSegnalazioneCommento",
+      "name": "unFlagComment",
       "file": "unflagcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "sbloccaCommento",
+      "name": "unLockComment",
       "file": "unlockcomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "rimuoviFissaggioCommento",
+      "name": "unPinComment",
       "file": "unpincomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "aggiornaCommento",
+      "name": "updateComment",
       "file": "updatecomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "votaCommento",
+      "name": "voteComment",
       "file": "votecomment-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
     {
-      "name": "ottieniCommentiPerUtente",
+      "name": "getCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
       "subCat": "Commenti per utente",
       "type": "api"
     },
     {
-      "name": "aggiungiConfigurazioneDominio",
+      "name": "addDomainConfig",
       "file": "adddomainconfig-api-generated.md",
       "subCat": "Configurazioni dominio",
       "type": "api"
     },
     {
-      "name": "eliminaConfigurazioneDominio",
+      "name": "deleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
       "subCat": "Configurazioni dominio",
       "type": "api"
     },
     {
-      "name": "ottieniConfigurazioneDominio",
+      "name": "getDomainConfig",
       "file": "getdomainconfig-api-generated.md",
       "subCat": "Configurazioni dominio",
       "type": "api"
     },
     {
-      "name": "ottieniConfigurazioniDominio",
+      "name": "getDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
       "subCat": "Configurazioni dominio",
       "type": "api"
     },
     {
-      "name": "modificaParzialmenteConfigurazioneDominio",
+      "name": "patchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
       "subCat": "Configurazioni dominio",
       "type": "api"
     },
     {
-      "name": "sostituisciConfigurazioneDominio",
+      "name": "putDomainConfig",
       "file": "putdomainconfig-api-generated.md",
       "subCat": "Configurazioni dominio",
       "type": "api"
     },
     {
-      "name": "creaModelloEmail",
+      "name": "createEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "eliminaModelloEmail",
+      "name": "deleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "eliminaErroreRenderingModelloEmail",
+      "name": "deleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "ottieniModelloEmail",
+      "name": "getEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "ottieniDefinizioniModelloEmail",
+      "name": "getEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "ottieniErroriRenderingModelloEmail",
+      "name": "getEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "ottieniModelliEmail",
+      "name": "getEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "renderizzaModelloEmail",
+      "name": "renderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "aggiornaModelloEmail",
+      "name": "updateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
       "subCat": "Modelli email",
       "type": "api"
     },
     {
-      "name": "ottieniLogEventi",
+      "name": "getEventLog",
       "file": "geteventlog-api-generated.md",
       "subCat": "Log eventi",
       "type": "api"
     },
     {
-      "name": "ottieniLogEventiGlobale",
+      "name": "getGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
       "subCat": "Log eventi",
       "type": "api"
     },
     {
-      "name": "creaPostFeed",
+      "name": "createFeedPost",
       "file": "createfeedpost-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "creaPostFeedPubblico",
+      "name": "createFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "eliminaPostFeedPubblico",
+      "name": "deleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "ottieniPostFeed",
+      "name": "getFeedPosts",
       "file": "getfeedposts-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "ottieniPostFeedPubblici",
+      "name": "getFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "ottieniStatistichePostFeed",
+      "name": "getFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "ottieniReazioniUtentePubbliche",
+      "name": "getUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "reagisciPostFeedPubblico",
+      "name": "reactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "aggiornaPostFeed",
+      "name": "updateFeedPost",
       "file": "updatefeedpost-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "aggiornaPostFeedPubblico",
+      "name": "updateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
-      "subCat": "Post feed",
+      "subCat": "Post del feed",
       "type": "api"
     },
     {
-      "name": "segnalaCommentoPubblico",
+      "name": "flagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
       "subCat": "Segnala commento",
       "type": "api"
     },
     {
-      "name": "ottieniGifGrande",
+      "name": "getGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "Gif",
+      "subCat": "GIF",
       "type": "api"
     },
     {
-      "name": "cercaGif",
+      "name": "getGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "Gif",
+      "subCat": "GIF",
       "type": "api"
     },
     {
-      "name": "ottieniGifDiTendenza",
+      "name": "getGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "Gif",
+      "subCat": "GIF",
       "type": "api"
     },
     {
-      "name": "aggiungiHashtag",
+      "name": "addHashTag",
       "file": "addhashtag-api-generated.md",
       "subCat": "Hashtag",
       "type": "api"
     },
     {
-      "name": "aggiungiHashtagInBlocchi",
+      "name": "addHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
       "subCat": "Hashtag",
       "type": "api"
     },
     {
-      "name": "eliminaHashtag",
+      "name": "deleteHashTag",
       "file": "deletehashtag-api-generated.md",
       "subCat": "Hashtag",
       "type": "api"
     },
     {
-      "name": "ottieniHashtag",
+      "name": "getHashTags",
       "file": "gethashtags-api-generated.md",
       "subCat": "Hashtag",
       "type": "api"
     },
     {
-      "name": "modificaParzialmenteHashtag",
+      "name": "patchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "Hashtag",
       "type": "api"
     },
     {
-      "name": "eliminaVotoModerazione",
+      "name": "getMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Profilo",
+      "type": "api"
+    },
+    {
+      "name": "deleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniCommentiApi",
+      "name": "getApiComments",
       "file": "getapicomments-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniStatoEsportazioneApi",
+      "name": "getApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniIdApi",
+      "name": "getApiIds",
       "file": "getapiids-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiBannatiDaCommento",
+      "name": "getBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniStatoBanCommento",
+      "name": "getCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniFigliCommento",
+      "name": "getCommentChildren",
       "file": "getcommentchildren-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniConteggio",
+      "name": "getCount",
       "file": "getcount-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniConteggi",
+      "name": "getCounts",
       "file": "getcounts-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniLog",
+      "name": "getLogs",
       "file": "getlogs-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniBadgeManuali",
+      "name": "getManualBadges",
       "file": "getmanualbadges-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniBadgeManualiPerUtente",
+      "name": "getManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniCommentoModerazione",
+      "name": "getModerationComment",
       "file": "getmoderationcomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniTestoCommentoModerazione",
+      "name": "getModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniRiepilogoPreBan",
+      "name": "getPreBanSummary",
       "file": "getprebansummary-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniRiepilogoRicercaCommenti",
+      "name": "getSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniPagineRicerca",
+      "name": "getSearchPages",
       "file": "getsearchpages-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniSitiRicerca",
+      "name": "getSearchSites",
       "file": "getsearchsites-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniSuggerimentiRicerca",
+      "name": "getSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiRicerca",
+      "name": "getSearchUsers",
       "file": "getsearchusers-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniFattoreFiducia",
+      "name": "getTrustFactor",
       "file": "gettrustfactor-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniPreferenzaBanUtente",
+      "name": "getUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ottieniProfiloInternoUtente",
+      "name": "getUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "regolaVotiCommento",
+      "name": "postAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "esportaApi",
+      "name": "postApiExport",
       "file": "postapiexport-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "bannaUtenteDaCommento",
+      "name": "postBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "annullaBanUtente",
+      "name": "postBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "riepilogoPreBanInBlocchi",
+      "name": "postBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "commentiPerId",
+      "name": "postCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "segnalaCommento",
+      "name": "postFlagComment",
       "file": "postflagcomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "rimuoviCommento",
+      "name": "postRemoveComment",
       "file": "postremovecomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "ripristinaCommentoEliminato",
+      "name": "postRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "impostaStatoApprovazioneCommento",
+      "name": "postSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "impostaStatoRevisioneCommento",
+      "name": "postSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "impostaStatoSpamCommento",
+      "name": "postSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "impostaTestoCommento",
+      "name": "postSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "rimuoviSegnalazioneCommento",
+      "name": "postUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "vota",
+      "name": "postVote",
       "file": "postvote-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "assegnaBadge",
+      "name": "putAwardBadge",
       "file": "putawardbadge-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "chiudiThread",
+      "name": "putCloseThread",
       "file": "putclosethread-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "rimuoviBadge",
+      "name": "putRemoveBadge",
       "file": "putremovebadge-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "riapriThread",
+      "name": "putReopenThread",
       "file": "putreopenthread-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "impostaFattoreFiducia",
+      "name": "setTrustFactor",
       "file": "settrustfactor-api-generated.md",
       "subCat": "Moderazione",
       "type": "api"
     },
     {
-      "name": "creaModeratore",
+      "name": "createModerator",
       "file": "createmoderator-api-generated.md",
       "subCat": "Moderatori",
       "type": "api"
     },
     {
-      "name": "eliminaModeratore",
+      "name": "deleteModerator",
       "file": "deletemoderator-api-generated.md",
       "subCat": "Moderatori",
       "type": "api"
     },
     {
-      "name": "ottieniModeratore",
+      "name": "getModerator",
       "file": "getmoderator-api-generated.md",
       "subCat": "Moderatori",
       "type": "api"
     },
     {
-      "name": "ottieniModeratori",
+      "name": "getModerators",
       "file": "getmoderators-api-generated.md",
       "subCat": "Moderatori",
       "type": "api"
     },
     {
-      "name": "inviaInvito",
+      "name": "sendInvite",
       "file": "sendinvite-api-generated.md",
       "subCat": "Moderatori",
       "type": "api"
     },
     {
-      "name": "aggiornaModeratore",
+      "name": "updateModerator",
       "file": "updatemoderator-api-generated.md",
       "subCat": "Moderatori",
       "type": "api"
     },
     {
-      "name": "eliminaConteggioNotifiche",
+      "name": "deleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
       "subCat": "Conteggio notifiche",
       "type": "api"
     },
     {
-      "name": "ottieniConteggioNotificheCache",
+      "name": "getCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
       "subCat": "Conteggio notifiche",
       "type": "api"
     },
     {
-      "name": "ottieniConteggioNotifiche",
+      "name": "getNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "Notifiche",
       "type": "api"
     },
     {
-      "name": "ottieniNotifiche",
+      "name": "getNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "Notifiche",
       "type": "api"
     },
     {
-      "name": "aggiornaNotifica",
+      "name": "updateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "Notifiche",
       "type": "api"
     },
     {
-      "name": "creaReazionePaginaV1",
+      "name": "createV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "creaReazionePaginaV2",
+      "name": "createV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "eliminaReazionePaginaV1",
+      "name": "deleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "eliminaReazionePaginaV2",
+      "name": "deleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "ottieniMiPiacePaginaV1",
+      "name": "getV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "ottieniReazioniPaginaV2",
+      "name": "getV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiReazionePaginaV2",
+      "name": "getV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
-      "name": "aggiungiPagina",
+      "name": "addPage",
       "file": "addpage-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "eliminaPagina",
+      "name": "deletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiOffline",
+      "name": "getOfflineUsers",
       "file": "getofflineusers-api-generated.md",
-      "subCat": "Utenti offline",
+      "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiOnline",
+      "name": "getOnlineUsers",
       "file": "getonlineusers-api-generated.md",
-      "subCat": "Utenti online",
+      "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "ottieniPaginaPerIdURL",
+      "name": "getPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "ottieniPagine",
+      "name": "getPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "getPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "getPages",
       "file": "getpages-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "ottieniPaginePubbliche",
+      "name": "getPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "ottieniInfoUtenti",
+      "name": "getUsersInfo",
       "file": "getusersinfo-api-generated.md",
-      "subCat": "Informazioni utenti",
+      "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "modificaParzialmentePagina",
+      "name": "migratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "patchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
     {
-      "name": "eliminaEventoWebhookInAttesa",
+      "name": "undoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "deletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "Eventi webhook in attesa",
+      "subCat": "Eventi webhook in sospeso",
       "type": "api"
     },
     {
-      "name": "ottieniConteggioEventiWebhookInAttesa",
+      "name": "getPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "Eventi webhook in attesa",
+      "subCat": "Eventi webhook in sospeso",
       "type": "api"
     },
     {
-      "name": "ottieniEventiWebhookInAttesa",
+      "name": "getPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "Eventi webhook in attesa",
+      "subCat": "Eventi webhook in sospeso",
       "type": "api"
     },
     {
-      "name": "creaConfigurazioneDomanda",
+      "name": "createPollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Voti sondaggio",
+      "type": "api"
+    },
+    {
+      "name": "deletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Voti sondaggio",
+      "type": "api"
+    },
+    {
+      "name": "getPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Voti sondaggio",
+      "type": "api"
+    },
+    {
+      "name": "getPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Voti sondaggio",
+      "type": "api"
+    },
+    {
+      "name": "deletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "getPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "getPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "patchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "putPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "votePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "createQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
       "subCat": "Configurazioni domande",
       "type": "api"
     },
     {
-      "name": "eliminaConfigurazioneDomanda",
+      "name": "deleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
       "subCat": "Configurazioni domande",
       "type": "api"
     },
     {
-      "name": "ottieniConfigurazioneDomanda",
+      "name": "getQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
       "subCat": "Configurazioni domande",
       "type": "api"
     },
     {
-      "name": "ottieniConfigurazioniDomande",
+      "name": "getQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
       "subCat": "Configurazioni domande",
       "type": "api"
     },
     {
-      "name": "aggiornaConfigurazioneDomanda",
+      "name": "updateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
       "subCat": "Configurazioni domande",
       "type": "api"
     },
     {
-      "name": "creaRisultatoDomanda",
+      "name": "createQuestionResult",
       "file": "createquestionresult-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
-      "name": "eliminaRisultatoDomanda",
+      "name": "deleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
-      "name": "ottieniRisultatoDomanda",
+      "name": "getQuestionResult",
       "file": "getquestionresult-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
-      "name": "ottieniRisultatiDomande",
+      "name": "getQuestionResults",
       "file": "getquestionresults-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
-      "name": "aggiornaRisultatoDomanda",
+      "name": "updateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
-      "name": "aggregareRisultatiDomande",
+      "name": "aggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
       "subCat": "Aggregazione risultati domande",
       "type": "api"
     },
     {
-      "name": "aggregazioneMassivaRisultatiDomande",
+      "name": "bulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
       "subCat": "Aggregazione risultati domande",
       "type": "api"
     },
     {
-      "name": "combinaCommentiConRisultatiDomande",
+      "name": "combineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
       "subCat": "Aggregazione risultati domande",
       "type": "api"
     },
     {
-      "name": "aggiungiUtenteSSO",
+      "name": "addSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "eliminaUtenteSSO",
+      "name": "deleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "ottieniUtenteSSOPerEmail",
+      "name": "getSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "ottieniUtenteSSOPerId",
+      "name": "getSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiSSO",
+      "name": "getSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "modificaParzialmenteUtenteSSO",
+      "name": "patchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "sostituisciUtenteSSO",
+      "name": "putSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "Utenti SSO",
       "type": "api"
     },
     {
-      "name": "creaSottoscrizione",
+      "name": "createSubscription",
       "file": "createsubscription-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
-      "name": "eliminaSottoscrizione",
+      "name": "deleteSubscription",
       "file": "deletesubscription-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
-      "name": "ottieniSottoscrizioni",
+      "name": "getSubscriptions",
       "file": "getsubscriptions-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
-      "name": "aggiornaSottoscrizione",
+      "name": "updateSubscription",
       "file": "updatesubscription-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
-      "name": "ottieniUtilizziGiornalieriTenant",
+      "name": "getTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "Utilizzo giornaliero tenant",
+      "subCat": "Utilizzo giornaliero del tenant",
       "type": "api"
     },
     {
-      "name": "creaPacchettoTenant",
+      "name": "createTenantPackage",
       "file": "createtenantpackage-api-generated.md",
       "subCat": "Pacchetti tenant",
       "type": "api"
     },
     {
-      "name": "eliminaPacchettoTenant",
+      "name": "deleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
       "subCat": "Pacchetti tenant",
       "type": "api"
     },
     {
-      "name": "ottieniPacchettoTenant",
+      "name": "getTenantPackage",
       "file": "gettenantpackage-api-generated.md",
       "subCat": "Pacchetti tenant",
       "type": "api"
     },
     {
-      "name": "ottieniPacchettiTenant",
+      "name": "getTenantPackages",
       "file": "gettenantpackages-api-generated.md",
       "subCat": "Pacchetti tenant",
       "type": "api"
     },
     {
-      "name": "sostituisciPacchettoTenant",
+      "name": "replaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
       "subCat": "Pacchetti tenant",
       "type": "api"
     },
     {
-      "name": "aggiornaPacchettoTenant",
+      "name": "updateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
       "subCat": "Pacchetti tenant",
       "type": "api"
     },
     {
-      "name": "creaUtenteTenant",
+      "name": "createTenantUser",
       "file": "createtenantuser-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "eliminaUtenteTenant",
+      "name": "deleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "ottieniUtenteTenant",
+      "name": "getTenantUser",
       "file": "gettenantuser-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "ottieniUtentiTenant",
+      "name": "getTenantUsers",
       "file": "gettenantusers-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "sostituisciUtenteTenant",
+      "name": "replaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "inviaLinkLogin",
+      "name": "sendLoginLink",
       "file": "sendloginlink-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "aggiornaUtenteTenant",
+      "name": "updateTenantUser",
       "file": "updatetenantuser-api-generated.md",
       "subCat": "Utenti tenant",
       "type": "api"
     },
     {
-      "name": "creaTenant",
+      "name": "createTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "Tenant",
       "type": "api"
     },
     {
-      "name": "eliminaTenant",
+      "name": "deleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "Tenant",
       "type": "api"
     },
     {
-      "name": "ottieniTenant",
+      "name": "getTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "Tenant",
       "type": "api"
     },
     {
-      "name": "ottieniTenant",
+      "name": "getTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "Tenant",
       "type": "api"
     },
     {
-      "name": "aggiornaTenant",
+      "name": "updateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "Tenant",
       "type": "api"
     },
     {
-      "name": "cambiaStatoTicket",
+      "name": "changeTicketState",
       "file": "changeticketstate-api-generated.md",
       "subCat": "Ticket",
       "type": "api"
     },
     {
-      "name": "creaTicket",
+      "name": "createTicket",
       "file": "createticket-api-generated.md",
       "subCat": "Ticket",
       "type": "api"
     },
     {
-      "name": "ottieniTicket",
+      "name": "getTicket",
       "file": "getticket-api-generated.md",
       "subCat": "Ticket",
       "type": "api"
     },
     {
-      "name": "ottieniTicket",
+      "name": "getTickets",
       "file": "gettickets-api-generated.md",
       "subCat": "Ticket",
       "type": "api"
     },
     {
-      "name": "ottieniTraduzioni",
+      "name": "getTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "Traduzioni",
       "type": "api"
     },
     {
-      "name": "caricaImmagine",
+      "name": "uploadImage",
       "file": "uploadimage-api-generated.md",
-      "subCat": "Caricamento immagine",
+      "subCat": "Caricamento immagini",
       "type": "api"
     },
     {
-      "name": "ottieniProgressoBadgeUtentePerId",
+      "name": "getUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Avanzamento badge utente",
       "type": "api"
     },
     {
-      "name": "ottieniProgressoBadgeUtentePerUserId",
+      "name": "getUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Avanzamento badge utente",
       "type": "api"
     },
     {
-      "name": "ottieniListaProgressoBadgeUtente",
+      "name": "getUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Avanzamento badge utente",
       "type": "api"
     },
     {
-      "name": "creaBadgeUtente",
+      "name": "createUserBadge",
       "file": "createuserbadge-api-generated.md",
       "subCat": "Badge utente",
       "type": "api"
     },
     {
-      "name": "eliminaBadgeUtente",
+      "name": "deleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
       "subCat": "Badge utente",
       "type": "api"
     },
     {
-      "name": "ottieniBadgeUtente",
+      "name": "getUserBadge",
       "file": "getuserbadge-api-generated.md",
       "subCat": "Badge utente",
       "type": "api"
     },
     {
-      "name": "ottieniBadgeUtente",
+      "name": "getUserBadges",
       "file": "getuserbadges-api-generated.md",
       "subCat": "Badge utente",
       "type": "api"
     },
     {
-      "name": "aggiornaBadgeUtente",
+      "name": "updateUserBadge",
       "file": "updateuserbadge-api-generated.md",
       "subCat": "Badge utente",
       "type": "api"
     },
     {
-      "name": "ottieniConteggioNotificheUtente",
+      "name": "getUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "ottieniNotificheUtente",
+      "name": "getUserNotifications",
       "file": "getusernotifications-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "resettaConteggioNotificheUtente",
+      "name": "resetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "resettaNotificheUtente",
+      "name": "resetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "aggiornaStatoSottoscrizioneNotificaCommentoUtente",
+      "name": "updateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "aggiornaStatoSottoscrizioneNotificaPaginaUtente",
+      "name": "updateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "aggiornaStatoNotificaUtente",
+      "name": "updateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
       "subCat": "Notifiche utente",
       "type": "api"
     },
     {
-      "name": "ottieniStatiPresenzaUtente",
+      "name": "getUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Stato presenza utente",
+      "subCat": "Stato di presenza utente",
       "type": "api"
     },
     {
-      "name": "cercaUtenti",
+      "name": "searchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "Ricerca utenti",
       "type": "api"
     },
     {
-      "name": "ottieniUtente",
+      "name": "getUser",
       "file": "getuser-api-generated.md",
       "subCat": "Utenti",
       "type": "api"
     },
     {
-      "name": "creaVoto",
+      "name": "createVote",
       "file": "createvote-api-generated.md",
       "subCat": "Voti",
       "type": "api"
     },
     {
-      "name": "eliminaVoto",
+      "name": "deleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "Voti",
       "type": "api"
     },
     {
-      "name": "ottieniVoti",
+      "name": "getVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "Voti",
       "type": "api"
     },
     {
-      "name": "ottieniVotiPerUtente",
+      "name": "getVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Voti",
+      "type": "api"
+    },
+    {
+      "name": "createWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "deleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "getWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "getWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhook",
       "type": "api"
     }
   ]

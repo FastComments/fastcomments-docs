@@ -11,11 +11,15 @@ Vrne: [`GetTenantUsersResponse`](https://github.com/FastComments/fastcomments-sd
 
 ## Primer
 
-[inline-code-attrs-start title = 'getTenantUsers Primer'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer getTenantUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
-const skip: number = 20;
+const tenantId: string = 'abc123def456';
 
-const firstPage: GetTenantUsersResponse = await getTenantUsers(tenantId);
-const secondPage: GetTenantUsersResponse = await getTenantUsers(tenantId, skip);
+// Klic samo z obveznim parametrom
+const response: GetTenantUsersResponse = await getTenantUsers(tenantId);
+
+// Klic z neobveznim parametrom skip
+const paginatedResponse: GetTenantUsersResponse = await getTenantUsers(tenantId, 10);
+
+console.log(`Pridobljenih ${paginatedResponse.users?.length ?? 0} uporabnikov najemnika`);
 [inline-code-end]

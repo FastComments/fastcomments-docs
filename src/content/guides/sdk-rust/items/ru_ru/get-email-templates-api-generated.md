@@ -1,6 +1,6 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
+| Имя | Тип | Обязательный | Описание |
 |------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | skip | f64 | Нет |  |
@@ -13,12 +13,22 @@
 
 [inline-code-attrs-start title = 'Пример get_email_templates'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
+async fn fetch_templates() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetEmailTemplatesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0.0),
     };
-    let _response = get_email_templates(&configuration, params).await?;
+
+    let response: GetEmailTemplatesResponse = get_email_templates(&configuration, params).await?;
+
+    if let Some(templates) = &response.templates {
+        for template in templates {
+            println!("Template: {} ({})", template.name, template.id);
+        }
+    }
+
     Ok(())
 }
 [inline-code-end]

@@ -5,13 +5,13 @@ userIdWS
 
 ## Параметри
 
-| Назва | Тип | Обов’язково | Опис |
+| Назва | Тип | Обов'язковий | Опис |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| user_id_ws | String | Yes |  |
-| start_time | i64 | Yes |  |
-| end_time | i64 | No |  |
+| tenant_id | String | Так |  |
+| url_id | String | Так |  |
+| user_id_ws | String | Так |  |
+| start_time | i64 | Так |  |
+| end_time | i64 | Ні |  |
 
 ## Відповідь
 
@@ -21,15 +21,19 @@ userIdWS
 
 [inline-code-attrs-start title = 'Приклад get_global_event_log'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_global_event_log(
+    configuration: &configuration::Configuration,
+) -> Result<GetEventLogResponse, Error> {
     let params = GetGlobalEventLogParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        user_id_ws: "user-12345".to_string(),
-        start_time: 1_680_000_000,
-        end_time: Some(1_680_864_000),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/quarterly-earnings-report"),
+        user_id_ws: String::from("user-ws-8f3a2b"),
+        start_time: 1717200000000_i64,
+        end_time: Some(1717286400000_i64),
     };
-    let _response = get_global_event_log(configuration, params).await?;
-    Ok(())
+
+    let response = get_global_event_log(configuration, params).await?;
+
+    Ok(response)
 }
 [inline-code-end]

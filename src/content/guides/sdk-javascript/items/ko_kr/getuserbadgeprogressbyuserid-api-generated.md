@@ -1,28 +1,26 @@
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
 | tenantId | string | 예 |  |
 | userId | string | 예 |  |
 
 ## 응답
 
-반환: [`APIGetUserBadgeProgressResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/APIGetUserBadgeProgressResponse.ts)
+반환값: [`APIGetUserBadgeProgressResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/APIGetUserBadgeProgressResponse.ts)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'getUserBadgeProgressByUserId 예시'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getUserBadgeProgressByUserId 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp";
-const userId: string = "user-42";
+const tenantId: string = '5a34c8d4f7a4c92f3c4b1234';
+const userId: string = 'user_8f3d21a9bc47';
 
-const badgeProgress: APIGetUserBadgeProgressResponse = await getUserBadgeProgressByUserId(tenantId, userId);
+const response: APIGetUserBadgeProgressResponse = await getUserBadgeProgressByUserId(tenantId, userId);
 
-if (badgeProgress.status?.code !== undefined) {
-  const statusCode: number = badgeProgress.status.code;
-}
+const status: APIStatus = response.status;
+const progress: APIUserBadgeProgress = response.badgeProgress;
 
-if (badgeProgress.progress?.length) {
-  const firstProgress: UserBadgeProgress = badgeProgress.progress[0];
-}
+console.log(`사용자 ${userId}의 배지 진행 상황: ${progress.badgesEarned}개 획득`);
+console.log(`요청 상태: ${status.success}`);
 [inline-code-end]

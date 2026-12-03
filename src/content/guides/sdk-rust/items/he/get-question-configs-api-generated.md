@@ -1,6 +1,6 @@
 ## פרמטרים
 
-| שם | סוג | חובה | תיאור |
+| שם | סוג | נדרש | תיאור |
 |------|------|----------|-------------|
 | tenant_id | String | כן |  |
 | skip | f64 | לא |  |
@@ -11,14 +11,17 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת get_question_configs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-get_question_configs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetQuestionConfigsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
-    };
-    let _response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionConfigsParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    skip: Some(0.0),
+};
+
+let response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
+
+let status: &ApiStatus = &response.status;
+let question_configs: &Vec<ApiQuestionConfig> = &response.question_configs;
 [inline-code-end]

@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Live-abonnementen (PubSub)
 
-Met de `pubsub`-module kunt u zich abonneren op real-time commentaargebeurtenissen (nieuwe reacties, stemmen, bewerkingen, meldingen, enz.) via een WebSocket, vergelijkbaar met de `LiveEventSubscriber` van de FastComments Java SDK. Hiervoor is de `pubsub`-extra vereist, die een WebSocket-client toevoegt bovenop de gegenereerde API-client:
+De `pubsub`-module laat u abonneren op real-time commentaargebeurtenissen (nieuwe reacties, stemmen, bewerkingen, meldingen, enz.) via een WebSocket, vergelijkbaar met de `LiveEventSubscriber` van de FastComments Java SDK. Hiervoor is de `pubsub`-extra vereist, die een WebSocket-client toevoegt bovenop de gegenereerde API-client:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,12 +151,12 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-De subscriber draait de verbinding op een achtergronddaemon-thread, maakt automatisch opnieuw verbinding met jitter en haalt bij het opnieuw verbinden gemiste gebeurtenissen op via het event-log-endpoint. Geef een optionele `can_see_comments`-callback mee (`List[str] -> Dict[str, str]`, die de ids teruggeeft die de gebruiker NIET mag zien) om gebeurtenissen voor reacties te filteren die de gebruiker niet mag bekijken. Stel `disable_live_commenting=True` in om van `subscribe_to_changes` een no-op te maken die `None` teruggeeft.
+De subscriber draait de verbinding op een achtergronddaemon-thread, verbindt transparant opnieuw met jitter en haalt bij het opnieuw verbinden gemiste gebeurtenissen op via het event-log-endpoint. Geef een optionele `can_see_comments`-callback mee (`List[str] -> Dict[str, str]`, die de ids teruggeeft die de gebruiker NIET mag zien) om gebeurtenissen voor reacties die de gebruiker niet mag bekijken te filteren. Stel `disable_live_commenting=True` in om `subscribe_to_changes` een no-op te maken die `None` teruggeeft.
 
 ### Veelvoorkomende problemen
 
 1. **401 "missing-api-key"-fout**: Zorg ervoor dat u `config.api_key = {"api_key": "YOUR_KEY"}` instelt voordat u de DefaultApi-instantie aanmaakt.
-2. **Verkeerde API-klasse**: Gebruik `DefaultApi` voor geauthenticeerde server-side verzoeken, `PublicApi` voor client-side/publieke verzoeken en `ModerationApi` voor verzoeken van het moderatoren-dashboard.
+2. **Verkeerde API-klasse**: Gebruik `DefaultApi` voor server-side geauthenticeerde verzoeken, `PublicApi` voor client-side/publieke verzoeken en `ModerationApi` voor verzoeken van het moderatoren-dashboard.
 3. **Importfouten**: Zorg ervoor dat u uit de juiste module importeert:
    - API-client: `from client import ...`
    - SSO-hulpprogramma's: `from sso import ...`

@@ -5,6 +5,7 @@
 | tenantId | string | path | हाँ |  |
 | urlId | string | query | हाँ |  |
 | id | string | query | हाँ |  |
+| sso | string | query | नहीं |  |
 
 ## प्रतिक्रिया
 
@@ -19,23 +20,24 @@ from client.models.create_v1_page_react import CreateV1PageReact
 from client.rest import ApiException
 from pprint import pprint
 
-# होस्ट को परिभाषित करना वैकल्पिक है और इसका डिफ़ॉल्ट https://fastcomments.com है
-# सभी समर्थित कॉन्फ़िगरेशन पैरामीटर की सूची के लिए configuration.py देखें।
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# API क्लाइंट के इंस्टेंस के साथ एक कॉन्टेक्स्ट दर्ज करें
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # API क्लास का एक इंस्टेंस बनाएं
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
     id = 'id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
 
     try:
-        api_response = api_instance.delete_v2_page_react(tenant_id, url_id, id)
+        api_response = api_instance.delete_v2_page_react(tenant_id, url_id, id, sso=sso)
         print("The response of PublicApi->delete_v2_page_react:\n")
         pprint(api_response)
     except Exception as e:

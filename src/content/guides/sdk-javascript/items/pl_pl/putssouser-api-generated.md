@@ -1,6 +1,6 @@
 ## Parametry
 
-| Name | Type | Required | Description |
+| Nazwa | Typ | Wymagany | Opis |
 |------|------|----------|-------------|
 | tenantId | string | Tak |  |
 | id | string | Tak |  |
@@ -13,18 +13,21 @@ Zwraca: [`PutSSOUserAPIResponse`](https://github.com/FastComments/fastcomments-s
 
 ## Przykład
 
-[inline-code-attrs-start title = 'putSSOUser Przykład'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład putSSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_abc123";
-  const userId: string = "user_456def";
+const tenantId: string = "demo-demo-tenant";
 
-  const updateData: UpdateAPISSOUserData = {
-    email: "jane.doe@example.com",
-    displayName: "Jane Doe",
-    isActive: true,
-  };
+const ssoUserData: UpdateAPISSOUserData = {
+  email: "jane.doe@acme.com",
+  username: "jane.doe",
+  avatar: "https://acme.com/avatars/jane-doe.png",
+  isAdmin: false
+};
 
-  const response: PutSSOUserAPIResponse = await putSSOUser(tenantId, userId, updateData, true);
-})();
+const result: PutSSOUserAPIResponse = await putSSOUser(
+  tenantId,
+  "user-8842f100",
+  ssoUserData,
+  true
+);
 [inline-code-end]

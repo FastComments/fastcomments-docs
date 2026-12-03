@@ -11,13 +11,13 @@
     {
       "name": "Namestitev in uporaba",
       "file": "installation-usage-readme-generated.md",
-      "subCat": "Začetek",
+      "subCat": "Uvod",
       "type": "readme"
     },
     {
-      "name": "Začetek",
+      "name": "Uvod",
       "file": "getting-started-readme-generated.md",
-      "subCat": "Začetek",
+      "subCat": "Uvod",
       "type": "readme"
     },
     {
@@ -51,1257 +51,1395 @@
       "type": "readme"
     },
     {
-      "name": "agregacija",
-      "file": "aggregate-api-generated.md",
-      "subCat": "Agregacija",
+      "name": "createAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Agent najemniki",
       "type": "api"
     },
     {
-      "name": "pridobi revizijske dnevnike",
+      "name": "aggregate",
+      "file": "aggregate-api-generated.md",
+      "subCat": "Združevanje",
+      "type": "api"
+    },
+    {
+      "name": "getAuditLogs",
       "file": "getauditlogs-api-generated.md",
       "subCat": "Revizijski dnevniki",
       "type": "api"
     },
     {
-      "name": "odjava javna",
+      "name": "logoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "Avtentikacija",
       "type": "api"
     },
     {
-      "name": "blokiraj iz komentarja javno",
+      "name": "getBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Paketna opravila",
+      "type": "api"
+    },
+    {
+      "name": "getBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Paketna opravila",
+      "type": "api"
+    },
+    {
+      "name": "blockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "Blokiranje iz komentarja",
+      "subCat": "Blokiraj iz komentarja",
       "type": "api"
     },
     {
-      "name": "odblokiraj komentar javno",
+      "name": "unBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "Blokiranje iz komentarja",
+      "subCat": "Blokiraj iz komentarja",
       "type": "api"
     },
     {
-      "name": "preverjeni komentarji za blokirane",
+      "name": "checkedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
       "subCat": "Preveri blokirane komentarje",
       "type": "api"
     },
     {
-      "name": "blokiraj uporabnika iz komentarja",
+      "name": "blockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "ustvari komentar javno",
+      "name": "createCommentPublic",
       "file": "createcommentpublic-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "izbriši komentar",
+      "name": "deleteComment",
       "file": "deletecomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "izbriši komentar javno",
+      "name": "deleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "izbriši glas komentarja",
+      "name": "deleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "označi komentar",
+      "name": "flagComment",
       "file": "flagcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pridobi komentar",
+      "name": "getComment",
       "file": "getcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pridobi komentarje",
+      "name": "getComments",
       "file": "getcomments-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pridobi komentarje javno",
+      "name": "getCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pridobi besedilo komentarja",
+      "name": "getCommentText",
       "file": "getcommenttext-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pridobi imena uporabnikov glasov komentarja",
+      "name": "getCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "zakleni komentar",
+      "name": "lockComment",
       "file": "lockcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pripni komentar",
+      "name": "pinComment",
       "file": "pincomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "shrani komentar",
+      "name": "saveComment",
       "file": "savecomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "shranjevanje komentarjev v paketih",
+      "name": "saveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "nastavi besedilo komentarja",
+      "name": "setCommentText",
       "file": "setcommenttext-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "odblokiraj uporabnika iz komentarja",
+      "name": "translateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Komentarji",
+      "type": "api"
+    },
+    {
+      "name": "unBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "odstrani oznako komentarja",
+      "name": "unFlagComment",
       "file": "unflagcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "odzakleni komentar",
+      "name": "unLockComment",
       "file": "unlockcomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "odpripi komentar",
+      "name": "unPinComment",
       "file": "unpincomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "posodobi komentar",
+      "name": "updateComment",
       "file": "updatecomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "glasuj za komentar",
+      "name": "voteComment",
       "file": "votecomment-api-generated.md",
       "subCat": "Komentarji",
       "type": "api"
     },
     {
-      "name": "pridobi komentarje za uporabnika",
+      "name": "getCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "Komentarji za uporabnika",
+      "subCat": "Komentarji uporabnika",
       "type": "api"
     },
     {
-      "name": "dodaj konfiguracijo domene",
+      "name": "addDomainConfig",
       "file": "adddomainconfig-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
-      "name": "izbriši konfiguracijo domene",
+      "name": "deleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
-      "name": "pridobi konfiguracijo domene",
+      "name": "getDomainConfig",
       "file": "getdomainconfig-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
-      "name": "pridobi konfiguracije domene",
+      "name": "getDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
-      "name": "popravi konfiguracijo domene",
+      "name": "patchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
-      "name": "nastavi konfiguracijo domene",
+      "name": "putDomainConfig",
       "file": "putdomainconfig-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
-      "name": "ustvari predlogo e-pošte",
+      "name": "createEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "izbriši predlogo e-pošte",
+      "name": "deleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "izbriši napako pri izrisu predloge e-pošte",
+      "name": "deleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "pridobi predlogo e-pošte",
+      "name": "getEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "pridobi definicije predloge e-pošte",
+      "name": "getEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "pridobi napake pri izrisu predloge e-pošte",
+      "name": "getEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "pridobi predloge e-pošte",
+      "name": "getEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "izriši predlogo e-pošte",
+      "name": "renderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "posodobi predlogo e-pošte",
+      "name": "updateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
-      "name": "pridobi dnevnik dogodkov",
+      "name": "getEventLog",
       "file": "geteventlog-api-generated.md",
       "subCat": "Dnevnik dogodkov",
       "type": "api"
     },
     {
-      "name": "pridobi globalni dnevnik dogodkov",
+      "name": "getGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
       "subCat": "Dnevnik dogodkov",
       "type": "api"
     },
     {
-      "name": "ustvari objavo v viru",
+      "name": "createFeedPost",
       "file": "createfeedpost-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "ustvari javno objavo v viru",
+      "name": "createFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "izbriši javno objavo v viru",
+      "name": "deleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "pridobi objave v viru",
+      "name": "getFeedPosts",
       "file": "getfeedposts-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "pridobi javne objave v viru",
+      "name": "getFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "pridobi statistiko objav v viru",
+      "name": "getFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "pridobi javne reakcije uporabnika",
+      "name": "getUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "reagiraj na javno objavo v viru",
+      "name": "reactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "posodobi objavo v viru",
+      "name": "updateFeedPost",
       "file": "updatefeedpost-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "posodobi javno objavo v viru",
+      "name": "updateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
       "subCat": "Objave v viru",
       "type": "api"
     },
     {
-      "name": "označi komentar javno",
+      "name": "flagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
       "subCat": "Označi komentar",
       "type": "api"
     },
     {
-      "name": "pridobi velik GIF",
+      "name": "getGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "GIF-ji",
+      "subCat": "Gifi",
       "type": "api"
     },
     {
-      "name": "iskanje GIF-jev",
+      "name": "getGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "GIF-ji",
+      "subCat": "Gifi",
       "type": "api"
     },
     {
-      "name": "priljubljeni GIF-ji",
+      "name": "getGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "GIF-ji",
+      "subCat": "Gifi",
       "type": "api"
     },
     {
-      "name": "dodaj hashtag",
+      "name": "addHashTag",
       "file": "addhashtag-api-generated.md",
       "subCat": "Hashtagi",
       "type": "api"
     },
     {
-      "name": "dodaj hashtage v paketih",
+      "name": "addHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
       "subCat": "Hashtagi",
       "type": "api"
     },
     {
-      "name": "izbriši hashtag",
+      "name": "deleteHashTag",
       "file": "deletehashtag-api-generated.md",
       "subCat": "Hashtagi",
       "type": "api"
     },
     {
-      "name": "pridobi hashtage",
+      "name": "getHashTags",
       "file": "gethashtags-api-generated.md",
       "subCat": "Hashtagi",
       "type": "api"
     },
     {
-      "name": "popravi hashtag",
+      "name": "patchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "Hashtagi",
       "type": "api"
     },
     {
-      "name": "izbriši glas moderacije",
+      "name": "getMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Jaz",
+      "type": "api"
+    },
+    {
+      "name": "deleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi API komentarje",
+      "name": "getApiComments",
       "file": "getapicomments-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi status izvoza API",
+      "name": "getApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi API ID-je",
+      "name": "getApiIds",
       "file": "getapiids-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi blokirane uporabnike iz komentarja",
+      "name": "getBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi status blokade komentarja",
+      "name": "getCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi podkomentarje",
+      "name": "getCommentChildren",
       "file": "getcommentchildren-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi število",
+      "name": "getCount",
       "file": "getcount-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi števila",
+      "name": "getCounts",
       "file": "getcounts-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi dnevnike",
+      "name": "getLogs",
       "file": "getlogs-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi ročne značke",
+      "name": "getManualBadges",
       "file": "getmanualbadges-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi ročne značke za uporabnika",
+      "name": "getManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi moderacijski komentar",
+      "name": "getModerationComment",
       "file": "getmoderationcomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi besedilo moderacijskega komentarja",
+      "name": "getModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi povzetek pred blokado",
+      "name": "getPreBanSummary",
       "file": "getprebansummary-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi povzetek iskanja komentarjev",
+      "name": "getSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi iskalne strani",
+      "name": "getSearchPages",
       "file": "getsearchpages-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi iskalna mesta",
+      "name": "getSearchSites",
       "file": "getsearchsites-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi predloge iskanja",
+      "name": "getSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi iskalne uporabnike",
+      "name": "getSearchUsers",
       "file": "getsearchusers-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi faktor zaupanja",
+      "name": "getTrustFactor",
       "file": "gettrustfactor-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi nastavitve blokade uporabnika",
+      "name": "getUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "pridobi notranji profil uporabnika",
+      "name": "getUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi prilagoditev glasov komentarja",
+      "name": "postAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi izvoz API",
+      "name": "postApiExport",
       "file": "postapiexport-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi blokado uporabnika iz komentarja",
+      "name": "postBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi razveljavitev blokade uporabnika",
+      "name": "postBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi paketni povzetek pred blokado",
+      "name": "postBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi komentarje po ID-jih",
+      "name": "postCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi označitev komentarja",
+      "name": "postFlagComment",
       "file": "postflagcomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi odstranitev komentarja",
+      "name": "postRemoveComment",
       "file": "postremovecomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi obnovitev izbrisanega komentarja",
+      "name": "postRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi nastavitev statusa odobritve komentarja",
+      "name": "postSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi nastavitev statusa pregleda komentarja",
+      "name": "postSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi nastavitev statusa spama komentarja",
+      "name": "postSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi nastavitev besedila komentarja",
+      "name": "postSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi odstranitev oznake komentarja",
+      "name": "postUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "objavi glas",
+      "name": "postVote",
       "file": "postvote-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "dodeli značko",
+      "name": "putAwardBadge",
       "file": "putawardbadge-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "zapri nit",
+      "name": "putCloseThread",
       "file": "putclosethread-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "odstrani značko",
+      "name": "putRemoveBadge",
       "file": "putremovebadge-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "ponovno odpri nit",
+      "name": "putReopenThread",
       "file": "putreopenthread-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "nastavi faktor zaupanja",
+      "name": "setTrustFactor",
       "file": "settrustfactor-api-generated.md",
-      "subCat": "Moderacija",
+      "subCat": "Moderiranje",
       "type": "api"
     },
     {
-      "name": "ustvari moderatorja",
+      "name": "createModerator",
       "file": "createmoderator-api-generated.md",
       "subCat": "Moderatorji",
       "type": "api"
     },
     {
-      "name": "izbriši moderatorja",
+      "name": "deleteModerator",
       "file": "deletemoderator-api-generated.md",
       "subCat": "Moderatorji",
       "type": "api"
     },
     {
-      "name": "pridobi moderatorja",
+      "name": "getModerator",
       "file": "getmoderator-api-generated.md",
       "subCat": "Moderatorji",
       "type": "api"
     },
     {
-      "name": "pridobi moderatorje",
+      "name": "getModerators",
       "file": "getmoderators-api-generated.md",
       "subCat": "Moderatorji",
       "type": "api"
     },
     {
-      "name": "pošlji povabilo",
+      "name": "sendInvite",
       "file": "sendinvite-api-generated.md",
       "subCat": "Moderatorji",
       "type": "api"
     },
     {
-      "name": "posodobi moderatorja",
+      "name": "updateModerator",
       "file": "updatemoderator-api-generated.md",
       "subCat": "Moderatorji",
       "type": "api"
     },
     {
-      "name": "izbriši število obvestil",
+      "name": "deleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
-      "subCat": "Število obvestil",
+      "subCat": "Števec obvestil",
       "type": "api"
     },
     {
-      "name": "pridobi predpomnjeno število obvestil",
+      "name": "getCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
-      "subCat": "Število obvestil",
+      "subCat": "Števec obvestil",
       "type": "api"
     },
     {
-      "name": "pridobi število obvestil",
+      "name": "getNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "Obvestila",
       "type": "api"
     },
     {
-      "name": "pridobi obvestila",
+      "name": "getNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "Obvestila",
       "type": "api"
     },
     {
-      "name": "posodobi obvestilo",
+      "name": "updateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "Obvestila",
       "type": "api"
     },
     {
-      "name": "ustvari V1 reakcijo strani",
+      "name": "createV1PageReact",
       "file": "createv1pagereact-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "ustvari V2 reakcijo strani",
+      "name": "createV2PageReact",
       "file": "createv2pagereact-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "izbriši V1 reakcijo strani",
+      "name": "deleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "izbriši V2 reakcijo strani",
+      "name": "deleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "pridobi V1 všečke strani",
+      "name": "getV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "pridobi V2 reakcije strani",
+      "name": "getV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "pridobi uporabnike V2 reakcij strani",
+      "name": "getV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
       "subCat": "Reakcije strani",
       "type": "api"
     },
     {
-      "name": "dodaj stran",
+      "name": "addPage",
       "file": "addpage-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "izbriši stran",
+      "name": "deletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "pridobi offline uporabnike",
+      "name": "getOfflineUsers",
       "file": "getofflineusers-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "pridobi online uporabnike",
+      "name": "getOnlineUsers",
       "file": "getonlineusers-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "pridobi stran po URL ID",
+      "name": "getPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "pridobi strani",
+      "name": "getPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
+      "name": "getPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
+      "name": "getPages",
       "file": "getpages-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "pridobi javne strani",
+      "name": "getPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "pridobi informacije o uporabnikih",
+      "name": "getUsersInfo",
       "file": "getusersinfo-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "popravi stran",
+      "name": "migratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
+      "name": "patchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
     {
-      "name": "izbriši čakajoči webhook dogodek",
+      "name": "undoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
+      "name": "deletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
       "subCat": "Čakajoči webhook dogodki",
       "type": "api"
     },
     {
-      "name": "pridobi število čakajočih webhook dogodkov",
+      "name": "getPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
       "subCat": "Čakajoči webhook dogodki",
       "type": "api"
     },
     {
-      "name": "pridobi čakajoče webhook dogodke",
+      "name": "getPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
       "subCat": "Čakajoči webhook dogodki",
       "type": "api"
     },
     {
-      "name": "ustvari konfiguracijo vprašanja",
+      "name": "createPollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Glasovi v anketah",
+      "type": "api"
+    },
+    {
+      "name": "deletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Glasovi v anketah",
+      "type": "api"
+    },
+    {
+      "name": "getPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Glasovi v anketah",
+      "type": "api"
+    },
+    {
+      "name": "getPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Glasovi v anketah",
+      "type": "api"
+    },
+    {
+      "name": "deletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "getPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "getPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "patchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "putPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "votePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "createQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
       "subCat": "Konfiguracije vprašanj",
       "type": "api"
     },
     {
-      "name": "izbriši konfiguracijo vprašanja",
+      "name": "deleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
       "subCat": "Konfiguracije vprašanj",
       "type": "api"
     },
     {
-      "name": "pridobi konfiguracijo vprašanja",
+      "name": "getQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
       "subCat": "Konfiguracije vprašanj",
       "type": "api"
     },
     {
-      "name": "pridobi konfiguracije vprašanj",
+      "name": "getQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
       "subCat": "Konfiguracije vprašanj",
       "type": "api"
     },
     {
-      "name": "posodobi konfiguracijo vprašanja",
+      "name": "updateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
       "subCat": "Konfiguracije vprašanj",
       "type": "api"
     },
     {
-      "name": "ustvari rezultat vprašanja",
+      "name": "createQuestionResult",
       "file": "createquestionresult-api-generated.md",
       "subCat": "Rezultati vprašanj",
       "type": "api"
     },
     {
-      "name": "izbriši rezultat vprašanja",
+      "name": "deleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
       "subCat": "Rezultati vprašanj",
       "type": "api"
     },
     {
-      "name": "pridobi rezultat vprašanja",
+      "name": "getQuestionResult",
       "file": "getquestionresult-api-generated.md",
       "subCat": "Rezultati vprašanj",
       "type": "api"
     },
     {
-      "name": "pridobi rezultate vprašanj",
+      "name": "getQuestionResults",
       "file": "getquestionresults-api-generated.md",
       "subCat": "Rezultati vprašanj",
       "type": "api"
     },
     {
-      "name": "posodobi rezultat vprašanja",
+      "name": "updateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
       "subCat": "Rezultati vprašanj",
       "type": "api"
     },
     {
-      "name": "agregiraj rezultate vprašanj",
+      "name": "aggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
-      "subCat": "Agregacija rezultatov vprašanj",
+      "subCat": "Združevanje rezultatov vprašanj",
       "type": "api"
     },
     {
-      "name": "paketna agregacija rezultatov vprašanj",
+      "name": "bulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
-      "subCat": "Agregacija rezultatov vprašanj",
+      "subCat": "Združevanje rezultatov vprašanj",
       "type": "api"
     },
     {
-      "name": "združi komentarje z rezultati vprašanj",
+      "name": "combineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
-      "subCat": "Agregacija rezultatov vprašanj",
+      "subCat": "Združevanje rezultatov vprašanj",
       "type": "api"
     },
     {
-      "name": "dodaj SSO uporabnika",
+      "name": "addSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "izbriši SSO uporabnika",
+      "name": "deleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "pridobi SSO uporabnika po e-pošti",
+      "name": "getSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "pridobi SSO uporabnika po ID",
+      "name": "getSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "pridobi SSO uporabnike",
+      "name": "getSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "popravi SSO uporabnika",
+      "name": "patchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "nastavi SSO uporabnika",
+      "name": "putSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "SSO uporabniki",
       "type": "api"
     },
     {
-      "name": "ustvari naročnino",
+      "name": "createSubscription",
       "file": "createsubscription-api-generated.md",
       "subCat": "Naročnine",
       "type": "api"
     },
     {
-      "name": "izbriši naročnino",
+      "name": "deleteSubscription",
       "file": "deletesubscription-api-generated.md",
       "subCat": "Naročnine",
       "type": "api"
     },
     {
-      "name": "pridobi naročnine",
+      "name": "getSubscriptions",
       "file": "getsubscriptions-api-generated.md",
       "subCat": "Naročnine",
       "type": "api"
     },
     {
-      "name": "posodobi naročnino",
+      "name": "updateSubscription",
       "file": "updatesubscription-api-generated.md",
       "subCat": "Naročnine",
       "type": "api"
     },
     {
-      "name": "pridobi dnevno uporabo najemnika",
+      "name": "getTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
       "subCat": "Dnevna uporaba najemnika",
       "type": "api"
     },
     {
-      "name": "ustvari paket najemnika",
+      "name": "createTenantPackage",
       "file": "createtenantpackage-api-generated.md",
       "subCat": "Paketi najemnika",
       "type": "api"
     },
     {
-      "name": "izbriši paket najemnika",
+      "name": "deleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
       "subCat": "Paketi najemnika",
       "type": "api"
     },
     {
-      "name": "pridobi paket najemnika",
+      "name": "getTenantPackage",
       "file": "gettenantpackage-api-generated.md",
       "subCat": "Paketi najemnika",
       "type": "api"
     },
     {
-      "name": "pridobi pakete najemnika",
+      "name": "getTenantPackages",
       "file": "gettenantpackages-api-generated.md",
       "subCat": "Paketi najemnika",
       "type": "api"
     },
     {
-      "name": "zamenjaj paket najemnika",
+      "name": "replaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
       "subCat": "Paketi najemnika",
       "type": "api"
     },
     {
-      "name": "posodobi paket najemnika",
+      "name": "updateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
       "subCat": "Paketi najemnika",
       "type": "api"
     },
     {
-      "name": "ustvari uporabnika najemnika",
+      "name": "createTenantUser",
       "file": "createtenantuser-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "izbriši uporabnika najemnika",
+      "name": "deleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "pridobi uporabnika najemnika",
+      "name": "getTenantUser",
       "file": "gettenantuser-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "pridobi uporabnike najemnika",
+      "name": "getTenantUsers",
       "file": "gettenantusers-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "zamenjaj uporabnika najemnika",
+      "name": "replaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "pošlji povezavo za prijavo",
+      "name": "sendLoginLink",
       "file": "sendloginlink-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "posodobi uporabnika najemnika",
+      "name": "updateTenantUser",
       "file": "updatetenantuser-api-generated.md",
       "subCat": "Uporabniki najemnika",
       "type": "api"
     },
     {
-      "name": "ustvari najemnika",
+      "name": "createTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "Najemniki",
       "type": "api"
     },
     {
-      "name": "izbriši najemnika",
+      "name": "deleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "Najemniki",
       "type": "api"
     },
     {
-      "name": "pridobi najemnika",
+      "name": "getTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "Najemniki",
       "type": "api"
     },
     {
-      "name": "pridobi najemnike",
+      "name": "getTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "Najemniki",
       "type": "api"
     },
     {
-      "name": "posodobi najemnika",
+      "name": "updateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "Najemniki",
       "type": "api"
     },
     {
-      "name": "spremeni stanje vstopnice",
+      "name": "changeTicketState",
       "file": "changeticketstate-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
-      "name": "ustvari vstopnico",
+      "name": "createTicket",
       "file": "createticket-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
-      "name": "pridobi vstopnico",
+      "name": "getTicket",
       "file": "getticket-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
-      "name": "pridobi vstopnice",
+      "name": "getTickets",
       "file": "gettickets-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
-      "name": "pridobi prevode",
+      "name": "getTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "Prevodi",
       "type": "api"
     },
     {
-      "name": "naloži sliko",
+      "name": "uploadImage",
       "file": "uploadimage-api-generated.md",
       "subCat": "Nalaganje slike",
       "type": "api"
     },
     {
-      "name": "pridobi napredek značke uporabnika po ID",
+      "name": "getUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "Napredek uporabniške značke",
+      "subCat": "Napredek značk uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi napredek značke uporabnika po uporabniškem ID",
+      "name": "getUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "Napredek uporabniške značke",
+      "subCat": "Napredek značk uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi seznam napredka uporabniških značk",
+      "name": "getUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "Napredek uporabniške značke",
+      "subCat": "Napredek značk uporabnika",
       "type": "api"
     },
     {
-      "name": "ustvari uporabniško značko",
+      "name": "createUserBadge",
       "file": "createuserbadge-api-generated.md",
-      "subCat": "Uporabniške značke",
+      "subCat": "Značke uporabnika",
       "type": "api"
     },
     {
-      "name": "izbriši uporabniško značko",
+      "name": "deleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
-      "subCat": "Uporabniške značke",
+      "subCat": "Značke uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi uporabniško značko",
+      "name": "getUserBadge",
       "file": "getuserbadge-api-generated.md",
-      "subCat": "Uporabniške značke",
+      "subCat": "Značke uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi uporabniške značke",
+      "name": "getUserBadges",
       "file": "getuserbadges-api-generated.md",
-      "subCat": "Uporabniške značke",
+      "subCat": "Značke uporabnika",
       "type": "api"
     },
     {
-      "name": "posodobi uporabniško značko",
+      "name": "updateUserBadge",
       "file": "updateuserbadge-api-generated.md",
-      "subCat": "Uporabniške značke",
+      "subCat": "Značke uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi število uporabniških obvestil",
+      "name": "getUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi uporabniška obvestila",
+      "name": "getUserNotifications",
       "file": "getusernotifications-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "ponastavi število uporabniških obvestil",
+      "name": "resetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "ponastavi uporabniška obvestila",
+      "name": "resetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "posodobi status naročnine na komentarje uporabniškega obvestila",
+      "name": "updateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "posodobi status naročnine na strani uporabniškega obvestila",
+      "name": "updateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "posodobi status uporabniškega obvestila",
+      "name": "updateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
-      "subCat": "Uporabniška obvestila",
+      "subCat": "Obvestila uporabnika",
       "type": "api"
     },
     {
-      "name": "pridobi status prisotnosti uporabnika",
+      "name": "getUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
       "subCat": "Status prisotnosti uporabnika",
       "type": "api"
     },
     {
-      "name": "išči uporabnike",
+      "name": "searchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "Iskanje uporabnikov",
       "type": "api"
     },
     {
-      "name": "pridobi uporabnika",
+      "name": "getUser",
       "file": "getuser-api-generated.md",
       "subCat": "Uporabniki",
       "type": "api"
     },
     {
-      "name": "ustvari glas",
+      "name": "createVote",
       "file": "createvote-api-generated.md",
       "subCat": "Glasovi",
       "type": "api"
     },
     {
-      "name": "izbriši glas",
+      "name": "deleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "Glasovi",
       "type": "api"
     },
     {
-      "name": "pridobi glasove",
+      "name": "getVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "Glasovi",
       "type": "api"
     },
     {
-      "name": "pridobi glasove za uporabnika",
+      "name": "getVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Glasovi",
+      "type": "api"
+    },
+    {
+      "name": "createWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhooki",
+      "type": "api"
+    },
+    {
+      "name": "deleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhooki",
+      "type": "api"
+    },
+    {
+      "name": "getWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhooki",
+      "type": "api"
+    },
+    {
+      "name": "getWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhooki",
       "type": "api"
     }
   ]

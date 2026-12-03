@@ -1,9 +1,9 @@
 ## Parametri
 
-| Naziv | Tip | Obavezno | Opis |
-|------|------|----------|------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| Naziv | Vrsta | Obavezno | Opis |
+|------|------|----------|-------------|
+| tenantId | string | Da |  |
+| id | string | Da |  |
 
 ## Odgovor
 
@@ -11,13 +11,18 @@ Vraća: [`APIGetUserBadgeProgressResponse`](https://github.com/FastComments/fast
 
 ## Primjer
 
-[inline-code-attrs-start title = 'Primjer getUserBadgeProgressById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primjer za getUserBadgeProgressById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const badgeId: string = "badge-2024-07";
+const tenantId: string = '5a3a5f8a6c1a2b3c4d5e6f7a';
 
-const result: APIGetUserBadgeProgressResponse = await getUserBadgeProgressById(tenantId, badgeId);
+async function run(): Promise<void> {
+  const response: APIGetUserBadgeProgressResponse = await getUserBadgeProgressById(tenantId, 'user-9f8e7d6c');
 
-const progress: UserBadgeProgress | undefined = result?.progress;
-const status: APIStatus | undefined = result?.status;
+  const status: APIStatus = response.status;
+  const progress: APIUserBadgeProgress = response.userBadgeProgress;
+
+  console.log(`Napredak znački dohvaćen sa statusom ${status.code}: ${progress.badgeCount} osvojenih znački`);
+}
+
+void run();
 [inline-code-end]

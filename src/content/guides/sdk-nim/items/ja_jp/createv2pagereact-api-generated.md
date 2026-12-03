@@ -2,14 +2,14 @@
 
 | 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
-| title | string = "" | No |  |
+| tenantId | string | はい |  |
+| urlId | string | はい |  |
+| id | string | いいえ |  |
+| options | CreateV2PageReactOptions | いいえ |  |
 
 ## レスポンス
 
-返り値: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
+戻り値: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
 ## 例
 
@@ -18,11 +18,13 @@
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # 必要に応じて `page` を使用
+  let reactPage = pageResult.get()
+  echo "Page reaction created successfully"
+else:
+  echo "Failed to create page reaction: ", httpResponse.status
 [inline-code-end]

@@ -7,10 +7,11 @@
 | broadcastId | string | query | हाँ |  |
 | sessionId | string | query | नहीं |  |
 | sso | string | query | नहीं |  |
+| locale | string | query | नहीं |  |
 
 ## प्रतिक्रिया
 
-रिटर्न: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/SaveCommentsResponseWithPresence.php)
+लौटाता है: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/SaveCommentsResponseWithPresence.php)
 
 ## उदाहरण
 
@@ -34,6 +35,7 @@ $comment_data = new \FastComments\Client\Model\CommentData(); // \FastComments\C
 $options = [
     'session_id' => 'session_id_example', // string
     'sso' => 'sso_example', // string
+    'locale' => 'locale_example', // string
 ];
 
 

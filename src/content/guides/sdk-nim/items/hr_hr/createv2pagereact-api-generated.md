@@ -2,10 +2,10 @@
 
 | Naziv | Tip | Obavezno | Opis |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
-| title | string = "" | No |  |
+| tenantId | string | Da |  |
+| urlId | string | Da |  |
+| id | string | Ne |  |
+| options | CreateV2PageReactOptions | Ne |  |
 
 ## Odgovor
 
@@ -13,16 +13,18 @@ Vraća: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcommen
 
 ## Primjer
 
-[inline-code-attrs-start title = 'Primjer createV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'createV2PageReact primjer'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # koristite `page` prema potrebi
+  let reactPage = pageResult.get()
+  echo "Page reaction created successfully"
+else:
+  echo "Failed to create page reaction: ", httpResponse.status
 [inline-code-end]

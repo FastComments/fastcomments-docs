@@ -4,7 +4,7 @@ urlId
 
 ## Параметри
 
-| Назва | Тип | Розташування | Обов'язково | Опис |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Ні |  |
 | afterCommentId | string | query | Ні |  |
 | beforeCommentId | string | query | Ні |  |
+| questionId | string | query | Ні |  |
+| questionValue | integer | query | Ні |  |
 
 ## Відповідь
 
@@ -41,7 +43,7 @@ urlId
 
 ## Приклад
 
-[inline-code-attrs-start title = 'getCommentsPublic Приклад'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,7 +51,7 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Якщо ви хочете використовувати власний HTTP-клієнт, передайте ваш клієнт, який реалізує `GuzzleHttp\ClientInterface`.
+    // Якщо хочете використовувати власний http-клієнт, передайте свій клієнт, який реалізує `GuzzleHttp\ClientInterface`.
     // Це необов'язково, за замовчуванням буде використано `GuzzleHttp\Client`.
     new GuzzleHttp\Client()
 );
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

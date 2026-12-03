@@ -1,7 +1,7 @@
 ## Parâmetros
 
 | Nome | Tipo | Obrigatório | Descrição |
-|------|------|-------------|-----------|
+|------|------|----------|-------------|
 | tenantId | string | Sim |  |
 | id | string | Sim |  |
 
@@ -11,12 +11,15 @@ Retorna: [`GetSSOUserByIdAPIResponse`](https://github.com/FastComments/fastcomme
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'getSSOUserById Exemplo'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de getSSOUserById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchUser() {
-  const tenantId: string = "tenant-987654321";
-  const userId: string = "sso-user-abc123";
-  const result: GetSSOUserByIdAPIResponse = await getSSOUserById(tenantId, userId);
-  const ssoUser: APISSOUser = result.user;
+const tenantId: string = 'abc123456';
+const ssoUserId: string = 'user_98765';
+
+const response: GetSSOUserByIdAPIResponse = await getSSOUserById(tenantId, ssoUserId);
+
+const user: APISSOUser | undefined = response.user;
+if (user) {
+  console.log(`SSO user email: ${user.email}`);
 }
 [inline-code-end]

@@ -1,6 +1,6 @@
 ## パラメータ
 
-| 名前 | タイプ | 必須 | 説明 |
+| 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
 | tenantId | string | はい |  |
 | skip | number | いいえ |  |
@@ -13,17 +13,15 @@
 
 [inline-code-attrs-start title = 'getSSOUsers の例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function runExample(): Promise<void> {
-    const tenantId: string = "tenant_12345";
+const tenantId: string = '55a76a5ab6571c2b567bc4f7';
 
-    // オプションの `skip` を指定せずに呼び出す
-    const firstPage: GetSSOUsersResponse = await getSSOUsers(tenantId);
+const response: GetSSOUsersResponse = await getSSOUsers(tenantId);
 
-    // オプションの `skip` を指定して呼び出す
-    const secondPage: GetSSOUsersResponse = await getSSOUsers(tenantId, 100);
+const paginatedResponse: GetSSOUsersResponse = await getSSOUsers(tenantId, 20);
 
-    console.log(firstPage, secondPage);
+const firstUser: APISSOUser | undefined = paginatedResponse.users?.[0];
+
+if (firstUser) {
+    console.log(firstUser.email);
 }
-
-runExample();
 [inline-code-end]

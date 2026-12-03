@@ -1,13 +1,14 @@
-## パラメータ
+## パラメーター
 
-| 名前 | タイプ | ロケーション | 必須 | 説明 |
+| 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | はい |  |
+| urlId | string | query | はい |  |
+| sso | string | query | いいえ |  |
 
-## 応答
+## レスポンス
 
-返却: `CreateV1PageReact`
+戻り値: `CreateV1PageReact`
 
 ## 例
 
@@ -18,9 +19,10 @@ import 'package:fastcomments_dart/api.dart';
 final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.deleteV1PageReact(tenantId, urlId);
+    final result = api_instance.deleteV1PageReact(tenantId, urlId, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->deleteV1PageReact: $e\n');

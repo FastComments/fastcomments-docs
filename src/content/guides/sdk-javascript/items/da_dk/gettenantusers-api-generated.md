@@ -13,9 +13,13 @@ Returnerer: [`GetTenantUsersResponse`](https://github.com/FastComments/fastcomme
 
 [inline-code-attrs-start title = 'getTenantUsers Eksempel'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
-const skip: number = 20;
+const tenantId: string = 'abc123def456';
 
-const firstPage: GetTenantUsersResponse = await getTenantUsers(tenantId);
-const secondPage: GetTenantUsersResponse = await getTenantUsers(tenantId, skip);
+// Kald kun med påkrævet parameter
+const response: GetTenantUsersResponse = await getTenantUsers(tenantId);
+
+// Kald med valgfri skip-parameter
+const paginatedResponse: GetTenantUsersResponse = await getTenantUsers(tenantId, 10);
+
+console.log(`Fetched ${paginatedResponse.users?.length ?? 0} tenant users`);
 [inline-code-end]

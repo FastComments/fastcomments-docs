@@ -13,20 +13,18 @@ Gibt zurück: [`BulkCreateHashTagsResponse`](https://github.com/FastComments/fas
 
 [inline-code-attrs-start title = 'addHashTagsBulk Beispiel'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = '54f2c8d9a1b2c3d4e5f60718';
+const tenantId: string = "5a2c4104e4b0e4f8a9c1d2e3";
 
 const bulkCreateHashTagsBody: BulkCreateHashTagsBody = {
   tags: [
-    { tag: 'customer-support' },
-    { tag: 'product-feedback' }
+    { name: "javascript", description: "JavaScript related comments" },
+    { name: "announcements" }
   ]
 };
 
-const response: BulkCreateHashTagsResponse = await addHashTagsBulk(tenantId, bulkCreateHashTagsBody);
+const response: BulkCreateHashTagsResponse = await addHashTagsBulk(tenantId, bulkCreateHashTagsResponsePlaceholder);
 
-const status: APIStatus = response.status;
-const createdTags: TenantHashTag[] = response.results.map(
-  (result: BulkCreateHashTagsResponseResultsInner) => result.hashTag as TenantHashTag
-);
-console.log(status, createdTags.length);
+const responseTyped: BulkCreateHashTagsResponse = response;
+
+console.log(response.status);
 [inline-code-end]

@@ -1,13 +1,13 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| user_id | String | No |  |
-| badge_id | String | No |  |
-| displayed_on_comments | bool | No |  |
-| limit | f64 | No |  |
-| skip | f64 | No |  |
+| tenant_id | String | Evet |  |
+| user_id | String | Hayır |  |
+| badge_id | String | Hayır |  |
+| displayed_on_comments | bool | Hayır |  |
+| limit | f64 | Hayır |  |
+| skip | f64 | Hayır |  |
 
 ## Yanıt
 
@@ -17,16 +17,20 @@ Döndürür: [`ApiGetUserBadgesResponse`](https://github.com/FastComments/fastco
 
 [inline-code-attrs-start title = 'get_user_badges Örneği'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_badges(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetUserBadgesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        user_id: Some("user-12345".to_string()),
-        badge_id: Some("top-commenter".to_string()),
-        displayed_on_comments: Some(true),
-        limit: Some(50.0),
-        skip: Some(0.0),
-    };
-    let _response = get_user_badges(configuration, params).await?;
-    Ok(())
+let configuration: configuration::Configuration = configuration::Configuration::default();
+
+let params = GetUserBadgesParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    user_id: Some(String::from("user_8f3a9b21c4")),
+    badge_id: Some(String::from("badge_top_commenter")),
+    displayed_on_comments: Some(true),
+    limit: Some(20.0),
+    skip: Some(0.0),
+};
+
+let badges: ApiGetUserBadgesResponse = get_user_badges(&configuration, params).await?;
+
+for badge in badges.badges.unwrap_or_default() {
+    println!("Badge: {} ({})", badge.name, badge.badge_id);
 }
 [inline-code-end]

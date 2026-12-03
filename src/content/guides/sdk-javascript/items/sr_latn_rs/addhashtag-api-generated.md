@@ -13,13 +13,24 @@ Vraća: [`CreateHashTagResponse`](https://github.com/FastComments/fastcomments-s
 
 [inline-code-attrs-start title = 'addHashTag Primer'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "c3f5e8b2-9d4a-4f6a-8b2c-1a2b3c4d5e6f";
+// Kreiranje heštaga za zakupca (tenant)
+const tenantId: string = '5a9d3d2c7b6f4e001234abcd';
 
-const tagPayload: CreateHashTagBody = {
-  tag: "typescript",
-  description: "Discussions about TypeScript"
+const createHashTagBody: CreateHashTagBody = {
+  hashTag: {
+    tag: 'product-updates',
+    url: 'https://www.fastcomments.com/blog/product-updates'
+  }
 };
 
-const responseWithBody: CreateHashTagResponse = await addHashTag(tenantId, tagPayload);
-const responseWithoutBody: CreateHashTagResponse = await addHashTag(tenantId);
+const response: CreateHashTagResponse = await addHashTag(tenantId, createHashTagBody);
+
+// Provera rezultujućeg statusa
+const createdTag: APIHashTag | undefined = response.hashTag;
+if (createdTag) {
+  console.log(`Created hashtag: ${createdTag.tag}`);
+}
+
+// Opciono: poziv bez tela za kreiranje radi korišćenja podrazumevanih vrednosti
+const defaultResponse: CreateHashTagResponse = await addHashTag(tenantId);
 [inline-code-end]

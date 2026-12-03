@@ -6,6 +6,7 @@
 | urlId | string | query | Yes |  |
 | id | string | query | Yes |  |
 | title | string | query | No |  |
+| sso | string | query | No |  |
 
 ## Response
 
@@ -29,11 +30,14 @@ $apiInstance = new FastComments\Client\Api\PublicApi(
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
 $id = 'id_example'; // string
-$title = 'title_example'; // string
+$options = [
+    'title' => 'title_example', // string
+    'sso' => 'sso_example', // string
+];
 
 
 try {
-    $result = $apiInstance->createV2PageReact($tenant_id, $url_id, $id, $title);
+    $result = $apiInstance->createV2PageReact($tenant_id, $url_id, $id, $options);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->createV2PageReact: ', $e->getMessage(), PHP_EOL;

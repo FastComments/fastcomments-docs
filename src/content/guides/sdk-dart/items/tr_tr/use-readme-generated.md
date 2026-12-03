@@ -1,15 +1,15 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
-SSO yardımcıları paket içinde dahil edilmiştir (`package:fastcomments_dart/sso/...`).
+SSO yardımcıları pakete dahildir (`package:fastcomments_dart/sso/...`).
 
 İstemci üç API sınıfı sunar:
 
-- `DefaultApi` - Sunucu tarafı kullanım için API anahtarıyla kimliği doğrulanmış yöntemler.
-- `PublicApi` - API anahtarı gerektirmeyen genel yöntemler, tarayıcı ve mobil istemciler için güvenlidir.
-- `ModerationApi` - Canlı ve hızlı moderasyon API'lerinin kapsamlı bir paketi. Her `ModerationApi` yöntemi bir `sso` parametresi alır ve SSO veya bir FastComments.com oturum çereziyle kimlik doğrulaması yapabilir.
+- `DefaultApi` - Sunucu tarafı kullanım için API anahtarı ile kimlik doğrulayan metotlar.
+- `PublicApi` - API anahtarı gerektirmeyen, tarayıcı ve mobil istemciler için güvenli genel metotlar.
+- `ModerationApi` - Canlı ve hızlı moderasyon için kapsamlı bir API paketi. Her `ModerationApi` metodu bir `sso` parametresi alır ve SSO veya bir FastComments.com oturum çerezi ile kimlik doğrulayabilir.
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

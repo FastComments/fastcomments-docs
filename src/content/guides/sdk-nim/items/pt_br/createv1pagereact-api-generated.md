@@ -1,10 +1,10 @@
 ## Parâmetros
 
 | Nome | Tipo | Obrigatório | Descrição |
-|------|------|-------------|-----------|
+|------|------|----------|-------------|
 | tenantId | string | Sim |  |
 | urlId | string | Sim |  |
-| title | string = "" | Não |  |
+| options | CreateV1PageReactOptions | Não |  |
 
 ## Resposta
 
@@ -12,16 +12,17 @@ Retorna: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomme
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'Exemplo createV1PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de createV1PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (pageOpt, httpResp) = client.createV1PageReact(
+let (pageReactResult, httpResponse) = client.createV1PageReact(
   tenantId = "my-tenant-123",
-  urlId = "news/article-456",
-  title = "Breaking News: Nim Takes Over"
+  urlId = "news/article-title",
+  options = CreateV1PageReactOptions()
 )
 
-if pageOpt.isSome:
-  let page = pageOpt.get()
-  discard page
-  discard httpResp
+if pageReactResult.isSome:
+  let pageReact = pageReactResult.get()
+  echo "Page react created successfully"
+else:
+  echo "Failed to create page react: ", httpResponse.status
 [inline-code-end]

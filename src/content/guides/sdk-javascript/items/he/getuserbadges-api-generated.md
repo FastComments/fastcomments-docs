@@ -1,6 +1,6 @@
 ## פרמטרים
 
-| שם | סוג | נדרש | תיאור |
+| שם | סוג | חובה | תיאור |
 |------|------|----------|-------------|
 | tenantId | string | כן |  |
 | userId | string | לא |  |
@@ -16,32 +16,25 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת getUserBadges'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getUserBadges'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "acme-corp";
+const tenantId: string = '5a  1a9a8a7a6a5a4a3a2a1a0a9a8a7a6a';
 
-  // כל הפרמטרים סופקו
-  const fullResponse: APIGetUserBadgesResponse = await getUserBadges(
-    tenantId,
-    "user-42",
-    "badge-premium",
-    1,
-    true,
-    10,
-    0
-  );
+// שליפת כל העיטורים עבור משתמש
+const response: APIGetUserBadgesResponse = await getUserBadges(tenantId, '65f2a8b7c9d1e4a3b2c1d0e9');
 
-  // רק הפרמטרים הדרושים ופרמטר אופציונלי אחד (limit)
-  const limitedResponse: APIGetUserBadgesResponse = await getUserBadges(
-    tenantId,
-    undefined,
-    undefined,
-    undefined,
-    undefined,
-    5
-  );
+const status: APIStatus = response.status;
+const badges: APIUserBadge[] = response.badges ?? [];
+console.log(status.success, badges.length);
 
-  console.log(fullResponse, limitedResponse);
-})();
+// שליפת עיטור ספציפי עם סינון ועימוד
+const filtered: APIGetUserBadgesResponse = await getUserBadges(
+  tenantId,
+  '65f2a8b7c9d1e4a3b2c1d0e9',
+  'top-commenter',
+  1,
+  true,
+  10,
+  0
+);
 [inline-code-end]

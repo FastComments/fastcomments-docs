@@ -1,9 +1,9 @@
 ## Параметри
 
-| Назва | Тип | Обов’язково | Опис |
+| Назва | Тип | Обов'язково | Опис |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| create_user_badge_params | models::CreateUserBadgeParams | Yes |  |
+| tenant_id | String | Так |  |
+| create_user_badge_params | models::CreateUserBadgeParams | Так |  |
 
 ## Відповідь
 
@@ -11,19 +11,18 @@
 
 ## Приклад
 
-[inline-code-attrs-start title = 'create_user_badge Приклад'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад create_user_badge'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = CreateUserBadgeParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_user_badge_params: models::CreateUserBadgeParams {
-            badge_type: "premium".to_string(),
-            user_id: "user-123".to_string(),
-            description: Some("Top contributor".to_string()),
-            expires_at: None,
-        },
-    };
-    let _response = create_user_badge(&configuration, params).await?;
-    Ok(())
-}
+let params = CreateUserBadgeParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_user_badge_params: models::CreateUserBadgeParams {
+        badge_id: "top-contributor".to_string(),
+        user_id: "user-8f3a2b".to_string(),
+        notify_user: Some(true),
+    },
+};
+
+let response = create_user_badge(&configuration, params).await?;
+
+println!("Badge created: {:?}", response);
 [inline-code-end]

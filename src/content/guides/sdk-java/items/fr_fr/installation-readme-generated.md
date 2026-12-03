@@ -20,21 +20,21 @@ Ajoutez ensuite les dépendances dont vous avez besoin :
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- Bibliothèque Core (inclut SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- Bibliothèque PubSub (pour les événements en direct) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,13 +53,13 @@ repositories {
 
 dependencies {
     // Client API
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
     // Bibliothèque Core (inclut SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    implementation "com.fastcomments:core:4.0.0"
     
     // Bibliothèque PubSub (pour les événements en direct)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
@@ -68,8 +68,8 @@ dependencies {
 Cette bibliothèque contient trois modules : le client API généré, la bibliothèque Java core qui contient des utilitaires écrits à la main
 pour faciliter le travail avec l'API, et le module `pubsub` qui est une bibliothèque pour s'abonner aux flux de changements.
 
-- [Documentation de la bibliothèque client API](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
-- [Documentation de la bibliothèque core, y compris des exemples SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
+- [Documentation de la bibliothèque Client API](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
+- [Documentation de la bibliothèque Core, y compris des exemples SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
 - [Documentation de la bibliothèque PubSub](https://github.com/FastComments/fastcomments-java/blob/main/pubsub/README.md)
 
 ### API publiques vs API sécurisées

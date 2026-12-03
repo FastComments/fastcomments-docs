@@ -7,6 +7,7 @@
 | broadcastId | string | query | हाँ |  |
 | sessionId | string | query | नहीं |  |
 | sso | string | query | नहीं |  |
+| locale | string | query | नहीं |  |
 
 ## प्रतिक्रिया
 
@@ -30,7 +31,7 @@ configuration = client.Configuration(
 )
 
 
-# API क्लाइंट के इंस्टेंस के साथ एक कॉन्टेक्स्ट दर्ज करें
+# API क्लाइंट के एक इंस्टेंस के साथ एक कॉन्टेक्स्ट दर्ज करें
 with client.ApiClient(configuration) as api_client:
     # API क्लास का एक इंस्टेंस बनाएं
     api_instance = client.PublicApi(api_client)
@@ -40,9 +41,10 @@ with client.ApiClient(configuration) as api_client:
     comment_data = client.CommentData() # CommentData | 
     session_id = 'session_id_example' # str |  (वैकल्पिक)
     sso = 'sso_example' # str |  (वैकल्पिक)
+    locale = 'locale_example' # str |  (वैकल्पिक)
 
     try:
-        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso))
+        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso, locale=locale))
         print("The response of PublicApi->create_comment_public:\n")
         pprint(api_response)
     except Exception as e:

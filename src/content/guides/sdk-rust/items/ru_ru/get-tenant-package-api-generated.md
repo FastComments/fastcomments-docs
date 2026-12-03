@@ -1,9 +1,9 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
+| Имя | Тип | Обязательный | Описание |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | Да |  |
+| id | String | Да |  |
 
 ## Ответ
 
@@ -13,12 +13,18 @@
 
 [inline-code-attrs-start title = 'Пример get_tenant_package'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetTenantPackageParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let _response: GetTenantPackageResponse = get_tenant_package(configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetTenantPackageParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("pkg-premium-annual"),
+};
+
+let response: GetTenantPackageResponse = get_tenant_package(&configuration, params).await?;
+
+let status: ApiStatus = response.status;
+let package: ApiTenantPackage = response.tenant_package;
+
+println!("Package status: {:?}", status);
+println!("Package ID: {}", package.id);
 [inline-code-end]

@@ -1,9 +1,10 @@
 ## Parametri
 
-| Ime | Tip | Potrebno | Opis |
+| Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
+| tenantId | string | Da |  |
+| urlId | string | Da |  |
+| options | const GetV1PageLikesOptions& | Da |  |
 
 ## Odgovor
 
@@ -11,18 +12,22 @@ Vrne: [`GetV1PageLikes`](https://github.com/FastComments/fastcomments-cpp/blob/m
 
 ## Primer
 
-[inline-code-attrs-start title = 'getV1PageLikes Primer'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer getV1PageLikes'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-auto tenantId = utility::conversions::to_string_t("my-tenant-123");
-auto urlId = utility::conversions::to_string_t("article-789");
-boost::optional<utility::string_t> filter;
+utility::string_t tenantId = U("my-tenant-123");
+utility::string_t urlId = U("https://mysite.com/blog/my-article");
 
-api->getV1PageLikes(tenantId, urlId).then([=](pplx::task<std::shared_ptr<GetV1PageLikes>> task){
-    try{
-        auto raw = task.get();
-        auto likes = std::make_shared<GetV1PageLikes>(*raw);
-        auto total = likes->totalLikes;
-    }catch(...){
-    }
-});
+GetV1PageLikesOptions options;
+options.page = boost::optional<int>(1);
+options.itemsPerPage = boost::optional<int>(25);
+
+api->getV1PageLikes(tenantId, urlId, options)
+    .then([](pplx::task<std::shared_ptr<GetV1PageLikes>> task) {
+        try {
+            auto result = task.get();
+            utility::cout << U("Page likes retrieved successfully") << std::endl;
+        } catch (const std::exception& e) {
+            utility::cerr << U("Error: ") << utility::conversions::to_string_t(e.what()) << std::endl;
+        }
+    });
 [inline-code-end]

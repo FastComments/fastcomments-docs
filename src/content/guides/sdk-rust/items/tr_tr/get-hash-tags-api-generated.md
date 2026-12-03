@@ -1,6 +1,6 @@
 ## Parametreler
 
-| Ad | Tip | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenant_id | String | Evet |  |
 | page | f64 | Hayır |  |
@@ -13,12 +13,18 @@ Döndürür: [`GetHashTagsResponse`](https://github.com/FastComments/fastcomment
 
 [inline-code-attrs-start title = 'get_hash_tags Örneği'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetHashTagsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        page: Some(1.0),
-    };
-    let _response = get_hash_tags(&config, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetHashTagsParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    page: Some(1.0),
+};
+
+let response: GetHashTagsResponse = get_hash_tags(&configuration, params).await?;
+
+if let Some(hashtags) = response.hashtags {
+    for tag in hashtags {
+        println!("tag: {}, count: {}", tag.tag, tag.count.unwrap_or(0.0));
+    }
 }
 [inline-code-end]

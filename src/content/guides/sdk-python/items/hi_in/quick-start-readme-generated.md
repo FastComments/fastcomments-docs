@@ -1,4 +1,4 @@
-### प्रमाणित APIs का उपयोग (DefaultApi)
+### प्रमाणित APIs का उपयोग करना (DefaultApi)
 
 **महत्वपूर्ण:** प्रमाणित अनुरोध करने से पहले आपको Configuration पर अपनी API key सेट करनी होगी। यदि आप ऐसा नहीं करते, तो अनुरोध 401 त्रुटि के साथ विफल हो जाएंगे।
 
@@ -36,7 +36,7 @@ except Exception as e:
     # - 400: अनुरोध सत्यापन विफल रहा
 ```
 
-### सार्वजनिक APIs का उपयोग (PublicApi)
+### सार्वजनिक APIs का उपयोग करना (PublicApi)
 
 सार्वजनिक एंडपॉइंट्स को प्रमाणीकरण की आवश्यकता नहीं होती:
 
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### मॉडरेशन डैशबोर्ड का उपयोग (ModerationApi)
+### मॉडरेशन डैशबोर्ड का उपयोग करना (ModerationApi)
 
-`ModerationApi` मॉडरेटर डैशबोर्ड को संचालित करती है। मेथड्स को एक `sso` टोकन पास करके मॉडरेटर की ओर से कॉल किया जाता है:
+`ModerationApi` मॉडरेटर डैशबोर्ड को संचालित करता है। मेथड्स को एक `sso` टोकन पास करके मॉडरेटर की ओर से कॉल किया जाता है:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,16 +71,16 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # मॉडरेशन के लिए प्रतीक्षित टिप्पणियों की गिनती करें
+    # मॉडरेशन के लिए प्रतीक्षारत टिप्पणियों की गिनती करें
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
     print(f"Error: {e}")
 ```
 
-### SSO का उपयोग (Single Sign-On)
+### SSO (Single Sign-On) का उपयोग करना
 
-SDK में सुरक्षित SSO टोकन जनरेट करने के लिए यूटिलिटीज़ शामिल हैं:
+SDK में सुरक्षित SSO टोकन जेनरेट करने के लिए यूटिलिटीज़ शामिल हैं:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
@@ -93,10 +93,10 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# इसे अपनी API secret से साइन करें (HMAC-SHA256)
+# इसे अपनी API secret के साथ साइन करें (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# विजेट या API कॉल को पास करने के लिए SSO टोकन जनरेट करें
+# विजेट या API कॉल को पास करने के लिए SSO टोकन जेनरेट करें
 sso_token = sso.create_token()
 
 # इस टोकन का उपयोग अपने फ्रंटएंड में करें या API कॉल को पास करें
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### लाइव सब्सक्रिप्शन (PubSub)
 
-`pubsub` मॉड्यूल आपको WebSocket के माध्यम से रीयल-टाइम टिप्पणी घटनाओं (नई टिप्पणियाँ, वोट, संपादन, सूचनाएँ आदि) की सदस्यता लेने की सुविधा देता है, जो FastComments Java SDK के `LiveEventSubscriber` को दर्शाता है। इसके लिए `pubsub` एक्स्ट्रा आवश्यक है, जो जनरेट किए गए API क्लाइंट के ऊपर एक WebSocket क्लाइंट जोड़ता है:
+`pubsub` मॉड्यूल आपको WebSocket के माध्यम से रियल-टाइम टिप्पणी घटनाओं (नई टिप्पणियाँ, वोट, संपादन, सूचनाएँ आदि) की सदस्यता लेने देता है, जो FastComments Java SDK के `LiveEventSubscriber` के समान है। इसे `pubsub` एक्स्ट्रा की आवश्यकता होती है, जो जेनरेट किए गए API क्लाइंट के ऊपर एक WebSocket क्लाइंट जोड़ता है:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-सब्सक्राइबर कनेक्शन को एक बैकग्राउंड डेमन थ्रेड पर चलाता है, जिटर के साथ पारदर्शी रूप से पुनः कनेक्ट होता है, और पुनः कनेक्ट होने पर डिस्कनेक्ट के दौरान छूटी हुई घटनाओं को event-log एंडपॉइंट से प्राप्त करता है। उन टिप्पणियों की घटनाओं को फ़िल्टर करने के लिए एक वैकल्पिक `can_see_comments` कॉलबैक (`List[str] -> Dict[str, str]`, जो उन ids को लौटाता है जिन्हें उपयोगकर्ता नहीं देख सकता) पास करें जिन्हें उपयोगकर्ता देखने के लिए अधिकृत नहीं है। `subscribe_to_changes` को एक no-op बनाने के लिए जो `None` लौटाए, `disable_live_commenting=True` सेट करें।
+सब्सक्राइबर कनेक्शन को एक बैकग्राउंड डेमन थ्रेड पर चलाता है, जिटर के साथ पारदर्शी रूप से पुनः कनेक्ट होता है, और पुनः कनेक्ट होने पर डिस्कनेक्ट के दौरान छूटी हुई घटनाओं को event-log एंडपॉइंट से प्राप्त करता है। उन टिप्पणियों के लिए घटनाओं को फ़िल्टर करने के लिए एक वैकल्पिक `can_see_comments` कॉलबैक (`List[str] -> Dict[str, str]`, जो उन ids को लौटाता है जिन्हें उपयोगकर्ता नहीं देख सकता) पास करें जिन्हें उपयोगकर्ता देखने के लिए अधिकृत नहीं है। `subscribe_to_changes` को एक no-op बनाने के लिए जो `None` लौटाए, `disable_live_commenting=True` सेट करें।
 
 ### सामान्य समस्याएँ
 
 1. **401 "missing-api-key" त्रुटि**: सुनिश्चित करें कि आपने DefaultApi इंस्टेंस बनाने से पहले `config.api_key = {"api_key": "YOUR_KEY"}` सेट किया है।
 2. **गलत API क्लास**: सर्वर-साइड प्रमाणित अनुरोधों के लिए `DefaultApi`, क्लाइंट-साइड/सार्वजनिक अनुरोधों के लिए `PublicApi`, और मॉडरेटर डैशबोर्ड अनुरोधों के लिए `ModerationApi` का उपयोग करें।
-3. **इंपोर्ट त्रुटियाँ**: सुनिश्चित करें कि आप सही मॉड्यूल से इंपोर्ट कर रहे हैं:
+3. **इम्पोर्ट त्रुटियाँ**: सुनिश्चित करें कि आप सही मॉड्यूल से इम्पोर्ट कर रहे हैं:
    - API क्लाइंट: `from client import ...`
    - SSO यूटिलिटीज़: `from sso import ...`
    - लाइव सब्सक्रिप्शन: `from pubsub import ...` (`pubsub` एक्स्ट्रा की आवश्यकता है)

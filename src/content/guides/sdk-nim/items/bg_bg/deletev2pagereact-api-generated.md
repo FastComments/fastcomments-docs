@@ -1,26 +1,30 @@
-## Parameters
+## Параметри
 
-| Име | Тип | Задължително | Описание |
+| Име | Тип | Задължителен | Описание |
 |------|------|----------|-------------|
 | tenantId | string | Да |  |
 | urlId | string | Да |  |
 | id | string | Не |  |
+| sso | string = "" | Не |  |
 
-## Response
+## Отговор
 
 Връща: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
-## Example
+## Пример
 
-[inline-code-attrs-start title = 'deleteV2PageReact Пример'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за deleteV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeReact, httpResp) = client.deleteV2PageReact(
+let (response, httpResponse) = client.deleteV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "react-456",
+  id = "react-98765",
+  sso = ""
 )
 
-if maybeReact.isSome:
-  let react = maybeReact.get()
-  echo react
+if response.isSome:
+  let pageReact = response.get()
+  echo "Page reaction removed: ", pageReact
+else:
+  echo "Failed to remove page reaction: ", httpResponse.status
 [inline-code-end]

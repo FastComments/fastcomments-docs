@@ -21,27 +21,33 @@
       "type": "readme"
     },
     {
-      "name": "備註",
+      "name": "注意事項",
       "file": "notes-readme-generated.md",
       "subCat": "文件",
       "type": "readme"
     },
     {
-      "name": "需求",
+      "name": "系統需求",
       "file": "requirements-readme-generated.md",
       "subCat": "文件",
       "type": "readme"
     },
     {
-      "name": "聚合",
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "代理租戶",
+      "type": "api"
+    },
+    {
+      "name": "aggregate",
       "file": "aggregate-api-generated.md",
-      "subCat": "聚合",
+      "subCat": "彙總",
       "type": "api"
     },
     {
       "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
-      "subCat": "審核日誌",
+      "subCat": "稽核日誌",
       "type": "api"
     },
     {
@@ -51,159 +57,177 @@
       "type": "api"
     },
     {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "批次工作",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "批次工作",
+      "type": "api"
+    },
+    {
       "name": "block_from_comment_public",
       "file": "block-from-comment-public-api-generated.md",
-      "subCat": "從評論阻止",
+      "subCat": "從留言封鎖",
       "type": "api"
     },
     {
       "name": "un_block_comment_public",
       "file": "un-block-comment-public-api-generated.md",
-      "subCat": "從評論阻止",
+      "subCat": "從留言封鎖",
       "type": "api"
     },
     {
       "name": "checked_comments_for_blocked",
       "file": "checked-comments-for-blocked-api-generated.md",
-      "subCat": "檢查被阻止的評論",
+      "subCat": "檢查被封鎖的留言",
       "type": "api"
     },
     {
       "name": "block_user_from_comment",
       "file": "block-user-from-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "create_comment_public",
       "file": "create-comment-public-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "delete_comment",
       "file": "delete-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "delete_comment_public",
       "file": "delete-comment-public-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "delete_comment_vote",
       "file": "delete-comment-vote-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "flag_comment",
       "file": "flag-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "get_comment",
       "file": "get-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "get_comment_text",
       "file": "get-comment-text-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "get_comment_vote_user_names",
       "file": "get-comment-vote-user-names-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "get_comments",
       "file": "get-comments-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "get_comments_public",
       "file": "get-comments-public-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "lock_comment",
       "file": "lock-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "pin_comment",
       "file": "pin-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "save_comment",
       "file": "save-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "save_comments_bulk",
       "file": "save-comments-bulk-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "set_comment_text",
       "file": "set-comment-text-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
+      "type": "api"
+    },
+    {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "un_block_user_from_comment",
       "file": "un-block-user-from-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "un_flag_comment",
       "file": "un-flag-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "un_lock_comment",
       "file": "un-lock-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "un_pin_comment",
       "file": "un-pin-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "update_comment",
       "file": "update-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "vote_comment",
       "file": "vote-comment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
       "name": "get_comments_for_user",
       "file": "get-comments-for-user-api-generated.md",
-      "subCat": "使用者評論",
+      "subCat": "使用者的留言",
       "type": "api"
     },
     {
@@ -371,55 +395,61 @@
     {
       "name": "flag_comment_public",
       "file": "flag-comment-public-api-generated.md",
-      "subCat": "標記評論",
+      "subCat": "檢舉留言",
       "type": "api"
     },
     {
       "name": "get_gif_large",
       "file": "get-gif-large-api-generated.md",
-      "subCat": "GIF",
+      "subCat": "GIF 動圖",
       "type": "api"
     },
     {
       "name": "get_gifs_search",
       "file": "get-gifs-search-api-generated.md",
-      "subCat": "GIF",
+      "subCat": "GIF 動圖",
       "type": "api"
     },
     {
       "name": "get_gifs_trending",
       "file": "get-gifs-trending-api-generated.md",
-      "subCat": "GIF",
+      "subCat": "GIF 動圖",
       "type": "api"
     },
     {
       "name": "add_hash_tag",
       "file": "add-hash-tag-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
       "name": "add_hash_tags_bulk",
       "file": "add-hash-tags-bulk-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
       "name": "delete_hash_tag",
       "file": "delete-hash-tag-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
       "name": "get_hash_tags",
       "file": "get-hash-tags-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
       "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
+      "type": "api"
+    },
+    {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "我的資料",
       "type": "api"
     },
     {
@@ -749,43 +779,43 @@
     {
       "name": "create_v1_page_react",
       "file": "create-v1-page-react-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
       "name": "create_v2_page_react",
       "file": "create-v2-page-react-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
       "name": "delete_v1_page_react",
       "file": "delete-v1-page-react-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
       "name": "delete_v2_page_react",
       "file": "delete-v2-page-react-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
       "name": "get_v1_page_likes",
       "file": "get-v1-page-likes-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
       "name": "get_v2_page_react_users",
       "file": "get-v2-page-react-users-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
       "name": "get_v2_page_reacts",
       "file": "get-v2-page-reacts-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "頁面",
@@ -837,8 +879,20 @@
       "type": "api"
     },
     {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
@@ -858,6 +912,66 @@
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
       "subCat": "待處理 Webhook 事件",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "投票表決",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "投票表決",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "投票表決",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "投票表決",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "投票",
       "type": "api"
     },
     {
@@ -923,61 +1037,61 @@
     {
       "name": "aggregate_question_results",
       "file": "aggregate-question-results-api-generated.md",
-      "subCat": "問題結果聚合",
+      "subCat": "問題結果彙總",
       "type": "api"
     },
     {
       "name": "bulk_aggregate_question_results",
       "file": "bulk-aggregate-question-results-api-generated.md",
-      "subCat": "問題結果聚合",
+      "subCat": "問題結果彙總",
       "type": "api"
     },
     {
       "name": "combine_comments_with_question_results",
       "file": "combine-comments-with-question-results-api-generated.md",
-      "subCat": "問題結果聚合",
+      "subCat": "問題結果彙總",
       "type": "api"
     },
     {
       "name": "add_sso_user",
       "file": "add-sso-user-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
       "name": "delete_sso_user",
       "file": "delete-sso-user-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
       "name": "get_sso_user_by_email",
       "file": "get-sso-user-by-email-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
       "name": "get_sso_user_by_id",
       "file": "get-sso-user-by-id-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
       "name": "get_sso_users",
       "file": "get-sso-users-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
       "name": "patch_sso_user",
       "file": "patch-sso-user-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
       "name": "put_sso_user",
       "file": "put-sso-user-api-generated.md",
-      "subCat": "單一登入使用者",
+      "subCat": "SSO 使用者",
       "type": "api"
     },
     {
@@ -1007,43 +1121,43 @@
     {
       "name": "get_tenant_daily_usages",
       "file": "get-tenant-daily-usages-api-generated.md",
-      "subCat": "租戶每日使用量",
+      "subCat": "租戶每日用量",
       "type": "api"
     },
     {
       "name": "create_tenant_package",
       "file": "create-tenant-package-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
       "name": "delete_tenant_package",
       "file": "delete-tenant-package-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
       "name": "get_tenant_package",
       "file": "get-tenant-package-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
       "name": "get_tenant_packages",
       "file": "get-tenant-packages-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
       "name": "replace_tenant_package",
       "file": "replace-tenant-package-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
       "name": "update_tenant_package",
       "file": "update-tenant-package-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
@@ -1247,7 +1361,7 @@
     {
       "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "使用者在線狀態",
+      "subCat": "使用者線上狀態",
       "type": "api"
     },
     {
@@ -1284,6 +1398,30 @@
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhook",
       "type": "api"
     }
   ]

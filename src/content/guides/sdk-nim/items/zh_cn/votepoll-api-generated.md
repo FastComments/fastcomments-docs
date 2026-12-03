@@ -1,0 +1,30 @@
+## 参数
+
+| 名称 | 类型 | 必填 | 描述 |
+|------|------|----------|-------------|
+| tenantId | string | 是 |  |
+| commentId | string | 是 |  |
+| votePollBody | VotePollBody | 否 |  |
+| options | VotePollOptions | 否 |  |
+
+## 响应
+
+返回：[`Option[VotePollResponse]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_vote_poll_response.nim)
+
+## 示例
+
+[inline-code-attrs-start title = 'votePoll 示例'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+let (response, httpResponse) = client.votePoll(
+  tenantId = "my-tenant-123",
+  commentId = "comment-abc-456",
+  votePollBody = VotePollBody(optionId = "option-1"),
+  options = VotePollOptions()
+)
+
+if response.isSome:
+  let pollResponse = response.get()
+  echo "投票记录成功"
+else:
+  echo "投票失败：", httpResponse.status
+[inline-code-end]

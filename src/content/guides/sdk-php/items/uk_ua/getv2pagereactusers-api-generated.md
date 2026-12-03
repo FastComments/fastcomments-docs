@@ -2,9 +2,10 @@
 
 | Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| id | string | query | Yes |  |
+| tenantId | string | path | Так |  |
+| urlId | string | query | Так |  |
+| id | string | query | Так |  |
+| sso | string | query | Ні |  |
 
 ## Відповідь
 
@@ -20,18 +21,19 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Якщо ви хочете використовувати власний HTTP-клієнт, передайте ваш клієнт, який реалізує `GuzzleHttp\ClientInterface`.
-    // Це необов’язково, за замовчуванням буде використано `GuzzleHttp\Client`.
+    // Якщо хочете використати власний http-клієнт, передайте свій клієнт, який реалізує `GuzzleHttp\ClientInterface`.
+    // Це необов'язково, за замовчуванням буде використано `GuzzleHttp\Client`.
     new GuzzleHttp\Client()
 );
 
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
 $id = 'id_example'; // string
+$sso = 'sso_example'; // string
 
 
 try {
-    $result = $apiInstance->getV2PageReactUsers($tenant_id, $url_id, $id);
+    $result = $apiInstance->getV2PageReactUsers($tenant_id, $url_id, $id, $sso);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->getV2PageReactUsers: ', $e->getMessage(), PHP_EOL;

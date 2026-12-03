@@ -2,11 +2,12 @@
 
 | Navn | Type | Placering | Påkrævet | Beskrivelse |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| broadcastId | string | query | Yes |  |
-| sessionId | string | query | No |  |
-| sso | string | query | No |  |
+| tenantId | string | path | Ja |  |
+| urlId | string | query | Ja |  |
+| broadcastId | string | query | Ja |  |
+| sessionId | string | query | Nej |  |
+| sso | string | query | Nej |  |
+| locale | string | query | Nej |  |
 
 ## Svar
 
@@ -22,8 +23,8 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Hvis du vil bruge en tilpasset HTTP-klient, skal du videregive din klient, som implementerer `GuzzleHttp\ClientInterface`.
-    // Dette er valgfrit, `GuzzleHttp\Client` vil blive brugt som standard.
+    // Hvis du vil bruge en brugerdefineret http-klient, skal du sende din klient, som implementerer `GuzzleHttp\ClientInterface`.
+    // Dette er valgfrit, `GuzzleHttp\Client` bruges som standard.
     new GuzzleHttp\Client()
 );
 
@@ -34,6 +35,7 @@ $comment_data = new \FastComments\Client\Model\CommentData(); // \FastComments\C
 $options = [
     'session_id' => 'session_id_example', // string
     'sso' => 'sso_example', // string
+    'locale' => 'locale_example', // string
 ];
 
 

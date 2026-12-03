@@ -1,6 +1,6 @@
 ## 参数
 
-| 名称 | 类型 | 必需 | 描述 |
+| 名称 | 类型 | 必填 | 描述 |
 |------|------|----------|-------------|
 | tenantId | string | 是 |  |
 | id | string | 是 |  |
@@ -15,20 +15,19 @@
 
 [inline-code-attrs-start title = 'deleteSSOUser 示例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const userId: string = "sso-user-42";
-const deleteComments: boolean = true;
-const commentDeleteMode: string = "hard";
+const tenantId: string = '5620fd5bcb298994246e45f9';
+const ssoUserId: string = 'user-8842';
 
-const detailedResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
+// 删除一个 SSO 用户，但不删除其评论
+const response: DeleteSSOUserAPIResponse = await deleteSSOUser(tenantId, ssoUserId);
+
+// 删除一个 SSO 用户，同时删除其评论
+const deleteComments: boolean = true;
+const commentDeleteMode: string = 'hard-delete';
+const fullResponse: DeleteSSOUserAPIResponse = await deleteSSOUser(
   tenantId,
-  userId,
+  ssoUserId,
   deleteComments,
   commentDeleteMode
-);
-
-const simpleResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
-  tenantId,
-  userId
 );
 [inline-code-end]

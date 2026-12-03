@@ -2,8 +2,10 @@
 
 | Όνομα | Τύπος | Απαιτείται | Περιγραφή |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
+| tenant_id | String | Ναι |  |
+| url_id | String | Ναι |  |
+| sso | String | Όχι |  |
+| include_user_info | models::PageReactIncludeUserInfo | Όχι |  |
 
 ## Απάντηση
 
@@ -13,14 +15,17 @@
 
 [inline-code-attrs-start title = 'Παράδειγμα get_v2_page_reacts'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
+async fn fetch_page_reacts() -> Result<(), Error> {
     let params = GetV2PageReactsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        page: Some(1),
-        page_size: Some(50),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/article-2024-launch"),
+        sso: Some(String::from("sso-token-from-jwt")),
+        include_user_info: Some(models::PageReactIncludeUserInfo::All),
     };
-    let _reacts = get_v2_page_reacts(&configuration, params).await?;
+
+    let reacts = get_v2_page_reacts(&configuration, params).await?;
+    println!("{:#?}", reacts);
+
     Ok(())
 }
 [inline-code-end]

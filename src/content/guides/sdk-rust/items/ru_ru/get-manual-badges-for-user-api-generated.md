@@ -1,7 +1,7 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
-|------|------|--------------|----------|
+| Имя | Тип | Обязательный | Описание |
+|------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | badges_user_id | String | Нет |  |
 | comment_id | String | Нет |  |
@@ -15,14 +15,23 @@
 
 [inline-code-attrs-start title = 'Пример get_manual_badges_for_user'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_badges(config: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_manual_badges(
+    configuration: &configuration::Configuration,
+) -> Result<(), Error> {
     let params = GetManualBadgesForUserParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        badges_user_id: Some("user-42".to_string()),
-        comment_id: Some("comment-987".to_string()),
-        sso: Some("sso-abc123".to_string()),
+        tenant_id: String::from("63e1f2c8a1b9d4e5f6a7b8c9"),
+        badges_user_id: Some(String::from("user-48210")),
+        comment_id: Some(String::from("comment_9f8e7d6c")),
+        sso: Some(String::from("3f8b1a2c9d4e")),
     };
-    let _response: GetUserManualBadgesResponse = get_manual_badges_for_user(config, params).await?;
+
+    let response: GetUserManualBadgesResponse =
+        get_manual_badges_for_user(configuration, params).await?;
+
+    for badge in &response.badges {
+        println!("badge: {}", badge.id);
+    }
+
     Ok(())
 }
 [inline-code-end]

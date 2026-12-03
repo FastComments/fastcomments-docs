@@ -1,9 +1,10 @@
 ## Параметри
 
-| Назва | Тип | Обов'язково | Опис |
-|------|------|-------------|------|
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
 | tenantId | string | Так |  |
 | urlId | string | Так |  |
+| sso | string = "" | Ні |  |
 
 ## Відповідь
 
@@ -11,9 +12,16 @@
 
 ## Приклад
 
-[inline-code-attrs-start title = 'deleteV1PageReact Приклад'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад deleteV1PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (reactOpt, httpResp) = client.deleteV1PageReact(tenantId = "my-tenant-123", urlId = "news/article-title")
-if reactOpt.isSome:
-  let react = reactOpt.get()
+let (response, httpResponse) = client.deleteV1PageReact(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  sso = ""
+)
+
+if response.isSome:
+  echo "Page react deleted: ", response.get()
+else:
+  echo "Failed to delete page react: ", httpResponse.status
 [inline-code-end]

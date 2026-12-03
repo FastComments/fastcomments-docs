@@ -1,25 +1,25 @@
 ### Korišćenje autentifikovanih API-ja (DefaultApi)
 
-**Važno:** Morate postaviti svoj API ključ na Configuration pre nego što pošaljete autentifikovane zahteve. Ako to ne uradite, zahtevi će pasti sa greškom 401.
+**Važno:** Morate postaviti svoj API ključ na Configuration pre slanja autentifikovanih zahteva. Ako to ne uradite, zahtevi će pasti sa 401 greškom.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Kreirajte i konfigurišite API klijenta
+# Create and configure the API client
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# OBAVEZNO: Postavite svoj API ključ (preuzmite ga sa FastComments dashboard-a)
+# REQUIRED: Set your API key (get this from your FastComments dashboard)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Kreirajte API instancu sa konfigurisanim klijentom
+# Create the API instance with the configured client
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Sada možete slati autentifikovane API pozive
+# Now you can make authenticated API calls
 try:
-    # Primer: Dodavanje SSO korisnika
+    # Example: Add an SSO user
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,9 +31,9 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # Česte greške:
-    # - 401: API ključ nedostaje ili je nevažeći
-    # - 400: Validacija zahteva nije uspela
+    # Common errors:
+    # - 401: API key is missing or invalid
+    # - 400: Request validation failed
 ```
 
 ### Korišćenje javnih API-ja (PublicApi)
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Prebroj komentare koji čekaju moderaciju
+    # Count the comments awaiting moderation
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -80,12 +80,12 @@ except Exception as e:
 
 ### Korišćenje SSO-a (Single Sign-On)
 
-SDK uključuje alate za generisanje sigurnih SSO tokena:
+SDK uključuje pomoćne funkcije za generisanje sigurnih SSO tokena:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Kreirajte korisničke podatke (id, email i username su obavezni)
+# Create user data (id, email, and username are required)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,13 +93,13 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Potpišite ih svojim API secret-om (HMAC-SHA256)
+# Sign it with your API secret (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Generišite SSO token koji ćete proslediti widget-u ili API pozivu
+# Generate the SSO token to pass to the widget or an API call
 sso_token = sso.create_token()
 
-# Koristite ovaj token u svom frontend-u ili ga prosledite API pozivima
+# Use this token in your frontend or pass to API calls
 print(f"SSO Token: {sso_token}")
 ```
 
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Live pretplate (PubSub)
 
-`pubsub` modul vam omogućava da se pretplatite na real-time događaje komentara (novi komentari, glasovi, izmene, notifikacije itd.) preko WebSocket-a, oponašajući `LiveEventSubscriber` iz FastComments Java SDK-a. Zahteva `pubsub` extra, koji dodaje WebSocket klijent preko generisanog API klijenta:
+`pubsub` modul vam omogućava da se pretplatite na real-time događaje komentara (novi komentari, glasovi, izmene, notifikacije itd.) preko WebSocket-a, oponašajući `LiveEventSubscriber` iz FastComments Java SDK-a. Zahteva `pubsub` extra, koji dodaje WebSocket klijent na generisani API klijent:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -139,25 +139,25 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # npr. UUID za ovu sesiju
+    user_id_ws="a-unique-presence-id",  # e.g. a UUID for this session
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # postavite na "eu" za EU region
+    region=None,  # set to "eu" for the EU region
 )
 
-# ...kasnije, kada više ne želite ažuriranja:
+# ...later, when you no longer want updates:
 result.close()
 ```
 
-Subscriber pokreće konekciju na pozadinskom daemon thread-u, transparentno se ponovo povezuje sa jitter-om, i prilikom ponovnog povezivanja preuzima sve događaje propuštene tokom prekida konekcije sa event-log endpoint-a. Prosledite opcioni `can_see_comments` callback (`List[str] -> Dict[str, str]`, koji vraća id-jeve koje korisnik NE sme videti) da filtrirate događaje za komentare koje korisnik nema pravo da vidi. Postavite `disable_live_commenting=True` da `subscribe_to_changes` postane no-op koji vraća `None`.
+Subscriber pokreće konekciju na pozadinskom daemon thread-u, transparentno se ponovo povezuje sa jitter-om, i pri ponovnom povezivanju preuzima sve događaje propuštene tokom prekida konekcije sa event-log endpoint-a. Prosledite opcioni `can_see_comments` callback (`List[str] -> Dict[str, str]`, koji vraća id-jeve koje korisnik NE sme da vidi) da biste filtrirali događaje za komentare koje korisnik nema pravo da vidi. Postavite `disable_live_commenting=True` da `subscribe_to_changes` postane no-op koji vraća `None`.
 
 ### Česti problemi
 
 1. **401 "missing-api-key" greška**: Proverite da ste postavili `config.api_key = {"api_key": "YOUR_KEY"}` pre kreiranja DefaultApi instance.
 2. **Pogrešna API klasa**: Koristite `DefaultApi` za server-side autentifikovane zahteve, `PublicApi` za client-side/javne zahteve, i `ModerationApi` za zahteve moderator dashboard-a.
-3. **Greške pri import-u**: Proverite da importujete iz ispravnog modula:
+3. **Import greške**: Proverite da li uvozite iz ispravnog modula:
    - API klijent: `from client import ...`
-   - SSO alati: `from sso import ...`
+   - SSO pomoćne funkcije: `from sso import ...`
    - Live pretplate: `from pubsub import ...` (potreban je `pubsub` extra)

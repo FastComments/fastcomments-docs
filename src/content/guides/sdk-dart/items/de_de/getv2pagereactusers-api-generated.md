@@ -2,13 +2,14 @@
 
 | Name | Typ | Ort | Erforderlich | Beschreibung |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| id | string | query | Yes |  |
+| tenantId | string | path | Ja |  |
+| urlId | string | query | Ja |  |
+| id | string | query | Ja |  |
+| sso | string | query | Nein |  |
 
 ## Antwort
 
-Rückgabe: `GetV2PageReactUsersResponse`
+Gibt zurück: `GetV2PageReactUsersResponse`
 
 ## Beispiel
 
@@ -20,9 +21,10 @@ final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
 final id = id_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.getV2PageReactUsers(tenantId, urlId, id);
+    final result = api_instance.getV2PageReactUsers(tenantId, urlId, id, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getV2PageReactUsers: $e\n');

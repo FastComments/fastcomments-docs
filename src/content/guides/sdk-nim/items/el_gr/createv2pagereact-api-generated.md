@@ -1,11 +1,11 @@
 ## Παράμετροι
 
-| Name | Type | Required | Description |
+| Όνομα | Τύπος | Απαιτείται | Περιγραφή |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
-| title | string = "" | No |  |
+| tenantId | string | Ναι |  |
+| urlId | string | Ναι |  |
+| id | string | Όχι |  |
+| options | CreateV2PageReactOptions | Όχι |  |
 
 ## Απάντηση
 
@@ -13,16 +13,18 @@
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'createV2PageReact Παράδειγμα'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα createV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # χρησιμοποιήστε `page` όπως χρειάζεται
+  let reactPage = pageResult.get()
+  echo "Page reaction created successfully"
+else:
+  echo "Failed to create page reaction: ", httpResponse.status
 [inline-code-end]

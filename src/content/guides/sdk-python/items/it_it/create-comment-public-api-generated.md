@@ -1,12 +1,13 @@
 ## Parametri
 
 | Nome | Tipo | Posizione | Obbligatorio | Descrizione |
-|------|------|-----------|--------------|-------------|
+|------|------|----------|----------|-------------|
 | tenantId | string | path | Sì |  |
 | urlId | string | query | Sì |  |
 | broadcastId | string | query | Sì |  |
 | sessionId | string | query | No |  |
 | sso | string | query | No |  |
+| locale | string | query | No |  |
 
 ## Risposta
 
@@ -14,7 +15,7 @@ Restituisce: [`SaveCommentsResponseWithPresence`](https://github.com/FastComment
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio create_comment_public'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di create_comment_public'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
 from client.api.public_api import CreateCommentPublicOptions
@@ -23,16 +24,16 @@ from client.models.save_comments_response_with_presence import SaveCommentsRespo
 from client.rest import ApiException
 from pprint import pprint
 
-# Definire l'host è facoltativo e il valore predefinito è https://fastcomments.com
-# Vedere configuration.py per un elenco di tutti i parametri di configurazione supportati.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Inserire un contesto con un'istanza del client API
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Creare un'istanza della classe API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
@@ -40,9 +41,10 @@ with client.ApiClient(configuration) as api_client:
     comment_data = client.CommentData() # CommentData | 
     session_id = 'session_id_example' # str |  (optional)
     sso = 'sso_example' # str |  (optional)
+    locale = 'locale_example' # str |  (optional)
 
     try:
-        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso))
+        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso, locale=locale))
         print("The response of PublicApi->create_comment_public:\n")
         pprint(api_response)
     except Exception as e:

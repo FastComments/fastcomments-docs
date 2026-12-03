@@ -7,25 +7,30 @@
 
 ## प्रतिक्रिया
 
-रिटर्न करता है: [`CreateTenantUserResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/CreateTenantUserResponse.ts)
+लौटाता है: [`CreateTenantUserResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/CreateTenantUserResponse.ts)
 
 ## उदाहरण
 
 [inline-code-attrs-start title = 'createTenantUser उदाहरण'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function addTenantUser() {
-  const tenantId: string = '123e4567-e89b-12d3-a456-426614174000';
-  const digestFreq: DigestEmailFrequency = 'daily';
-  const body: CreateTenantUserBody = {
-    email: 'jane.doe@example.com',
-    firstName: 'Jane',
-    lastName: 'Doe',
-    role: 'admin',
-    digestEmailFrequency: digestFreq,
-    phoneNumber: '+15551234567' // वैकल्पिक
-  };
-  const response: CreateTenantUserResponse = await createTenantUser(tenantId, body);
-  console.log(response);
+const tenantId: string = "5a2fe910c45f3a4b8c9d0e1f";
+
+const createTenantUserBody: CreateTenantUserBody = {
+  email: "jane.smith@acmecorp.com",
+  name: "Jane Smith",
+  password: "S3cureP@ssw0rd!",
+  role: "admin",
+  ssoId: "sso-jane-8837",
+  avatar: "https://cdn.acmecorp.com/avatars/jane.png",
+  notifyOnModeration: true,
+  digestEmailFrequency: DigestEmailFrequency.DAILY,
+  verified: true
+};
+
+const response: CreateTenantUserResponse = await createTenantUser(tenantId, createTenantUserBody);
+
+if (response.status === APIStatus.SUCCESS) {
+  const createdUser: APITenantUser = response.tenantUser;
+  console.log(`Created user ${createdUser.name} (${createdUser.email})`);
 }
-addTenantUser();
 [inline-code-end]

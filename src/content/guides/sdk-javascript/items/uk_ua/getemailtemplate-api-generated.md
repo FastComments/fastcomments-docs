@@ -1,9 +1,9 @@
 ## Параметри
 
 | Назва | Тип | Обов'язковий | Опис |
-|------|------|--------------|------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+|------|------|----------|-------------|
+| tenantId | string | Так |  |
+| id | string | Так |  |
 
 ## Відповідь
 
@@ -11,13 +11,19 @@
 
 ## Приклад
 
-[inline-code-attrs-start title = 'getEmailTemplate Приклад'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад getEmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchTemplate() {
-  const tenantId: string = "acme-corp-123";
-  const templateId: string = "welcome-email-456";
-  const response: GetEmailTemplateResponse = await getEmailTemplate(tenantId, templateId);
-  const status: APIStatus | undefined = response.status;
-  const customTemplate: CustomEmailTemplate | undefined = response.template;
+const tenantId: string = '53fb4a4cf9a41f2e1f6a9d8c';
+const templateId: string = 'custom-welcome-email';
+
+const response: GetEmailTemplateResponse = await getEmailTemplate(tenantId, templateId);
+
+if (response.status === 'success') {
+  const template: APICustomEmailTemplate = response.emailTemplate;
+  console.log(`Template: ${template.name}`);
+  console.log(`Subject: ${template.subjectLine}`);
+  console.log(`Body:\n${template.body}`);
+} else {
+  console.log(`Failed to fetch email template: ${response.reason}`);
 }
 [inline-code-end]

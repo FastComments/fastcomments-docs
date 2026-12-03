@@ -1,7 +1,7 @@
 ## Параметри
 
-| Назва | Тип | Обов’язковий | Опис |
-|------|------|--------------|------|
+| Назва | Тип | Обов'язково | Опис |
+|------|------|----------|-------------|
 | tenantId | string | Так |  |
 | skip | number | Ні |  |
 
@@ -13,10 +13,16 @@
 
 [inline-code-attrs-start title = 'Приклад getEmailTemplates'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchEmailTemplates() {
-  const tenantId: string = "acme-corp-123";
-  const skip: number = 20;
-  const templatesWithSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, skip);
-  const templatesWithoutSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
-}
+// Отримати шаблони електронних листів для тенанта
+const tenantId: string = '5a2b6c3f8f9d1e2a3b4c5d6e';
+
+// Виклик з необов'язковим параметром skip для пагінації
+const response: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, 0);
+const templates: APICustomEmailTemplate[] = response.templates;
+console.log(`Status: ${response.status}, Templates: ${templates.length}`);
+
+// Виклик без необов'язкового параметра skip
+const firstPage: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
+const firstPageStatus: APIStatus = firstPage.status;
+console.log(`First page fetched with status: ${firstPageStatus}`);
 [inline-code-end]

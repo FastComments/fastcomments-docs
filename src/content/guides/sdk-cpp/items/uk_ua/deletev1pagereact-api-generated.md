@@ -1,9 +1,10 @@
 ## Параметри
 
-| Name | Type | Required | Description |
+| Назва | Тип | Обов'язковий | Опис |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
+| tenantId | string | Так |  |
+| urlId | string | Так |  |
+| sso | string | Ні |  |
 
 ## Відповідь
 
@@ -11,15 +12,23 @@
 
 ## Приклад
 
-[inline-code-attrs-start title = 'deleteV1PageReact Приклад'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад deleteV1PageReact'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-auto tenantId = utility::conversions::to_string_t("my-tenant-123");
-auto urlId = utility::conversions::to_string_t("page-abc-456");
-api->deleteV1PageReact(tenantId, urlId).then([](pplx::task<std::shared_ptr<CreateV1PageReact>> task){
-    try{
-        auto response = task.get();
-        boost::optional<std::shared_ptr<CreateV1PageReact>> optResponse = response;
-    }catch(...){
-    }
-});
+utility::string_t tenantId = U("my-tenant-123");
+utility::string_t urlId = U("my-blog-post");
+boost::optional<utility::string_t> sso = utility::string_t(U("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.example-token"));
+
+api->deleteV1PageReact(tenantId, urlId, sso)
+    .then([](std::shared_ptr<CreateV1PageReact> result) {
+        if (result) {
+            std::wcout << U("Page reaction deleted successfully") << std::endl;
+        }
+    })
+    .then([](pplx::task<void> previousTask) {
+        try {
+            previousTask.get();
+        } catch (const std::exception& e) {
+            std::cerr << "Error deleting page reaction: " << e.what() << std::endl;
+        }
+    });
 [inline-code-end]

@@ -1,6 +1,6 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenant_id | String | Evet |  |
 | id | String | Evet |  |
@@ -13,13 +13,21 @@ Döndürür: [`GetCachedNotificationCountResponse`](https://github.com/FastComme
 
 [inline-code-attrs-start title = 'get_cached_notification_count Örneği'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_notification_count() -> Result<(), Error> {
-    let params = GetCachedNotificationCountParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let response = get_cached_notification_count(&configuration, params).await?;
-    let _ = response.user_notification_count;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetCachedNotificationCountParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("user-8f4c2a91"),
+};
+
+match get_cached_notification_count(&configuration, params).await {
+    Ok(response) => {
+        if let Some(count) = response.count {
+            println!("Notification count: {}", count);
+        }
+    }
+    Err(err) => {
+        eprintln!("Failed to fetch notification count: {:?}", err);
+    }
 }
 [inline-code-end]

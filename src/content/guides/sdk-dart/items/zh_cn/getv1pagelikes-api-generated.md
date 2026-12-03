@@ -1,13 +1,15 @@
 ## 参数
 
-| 名称 | 类型 | 位置 | 必需 | 描述 |
+| 名称 | 类型 | 位置 | 必填 | 描述 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | 是 |  |
 | urlId | string | query | 是 |  |
+| sso | string | query | 否 |  |
+| includeUserInfo | string | query | 否 | 设置后，返回点赞该页面的用户（头像和用户名）。仅接受 "public"，即省略私密个人资料。 |
 
 ## 响应
 
-返回: `GetV1PageLikes`
+返回：`GetV1PageLikes`
 
 ## 示例
 
@@ -18,9 +20,11 @@ import 'package:fastcomments_dart/api.dart';
 final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
+final sso = sso_example; // String | 
+final includeUserInfo = ; // PageReactIncludeUserInfo | 设置后，返回点赞该页面的用户（头像和用户名）。仅接受 \"public\"，即省略私密个人资料。
 
 try {
-    final result = api_instance.getV1PageLikes(tenantId, urlId);
+    final result = api_instance.getV1PageLikes(tenantId, urlId, GetV1PageLikesOptions(sso: sso, includeUserInfo: includeUserInfo));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getV1PageLikes: $e\n');

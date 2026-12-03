@@ -1,27 +1,27 @@
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
+| tenant_id | String | 예 |  |
+| url_id | String | 예 |  |
+| sso | String | 아니요 |  |
 
 ## 응답
 
-반환: `CreateV1PageReact`
+반환값: `CreateV1PageReact`
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'delete_v1_page_react 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'delete_v1_page_react 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run_example(cfg: &configuration::Configuration) -> Result<(), Error> {
-    let tenant_id: String = Some("acme-corp-tenant".to_string()).unwrap();
-    let url_id: String = "news/article".to_string();
-    let params: DeleteV1PageReactParams = DeleteV1PageReactParams {
-        tenant_id,
-        url_id,
-        ..Default::default()
-    };
-    let _result = delete_v1_page_react(cfg, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = DeleteV1PageReactParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    url_id: "news/article-12345".to_string(),
+    sso: Some("eyJhbGciOiJIUzI1NiJ9.user-session-token".to_string()),
+};
+
+let deleted_page_reaction = delete_v1_page_react(&configuration, params).await?;
+println!("Page reaction deleted: {:?}", deleted_page_reaction);
 [inline-code-end]

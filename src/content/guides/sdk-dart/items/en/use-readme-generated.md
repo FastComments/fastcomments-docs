@@ -1,6 +1,6 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
 SSO helpers are included in the package (`package:fastcomments_dart/sso/...`).

@@ -1,10 +1,10 @@
 ## Parametri
 
 | Nome | Tipo | Obbligatorio | Descrizione |
-|------|------|--------------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
-| updateAPISSOUserData | UpdateAPISSOUserData | Yes |  |
+|------|------|----------|-------------|
+| tenantId | string | Sì |  |
+| id | string | Sì |  |
+| updateAPISSOUserData | UpdateAPISSOUserData | Sì |  |
 | updateComments | boolean | No |  |
 
 ## Risposta
@@ -13,26 +13,19 @@ Restituisce: [`PatchSSOUserAPIResponse`](https://github.com/FastComments/fastcom
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio patchSSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di patchSSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "c1f2a3b4-5678-90ab-cdef-1234567890ab";
-const userId: string = "user-987654321";
+const tenantId: string = 'abc123def456';
+const ssoUserId: string = 'user-8842';
 const updateData: UpdateAPISSOUserData = {
-  email: "jane.smith@enterprise.com",
-  displayName: "Jane Smith",
-  role: "editor"
+  username: 'jane.doe92',
+  email: 'jane.doe@acmecorp.com',
+  avatar: 'https://cdn.acmecorp.com/avatars/janedoe.png',
+  isAdmin: false
 };
 
-const responseWithComments: PatchSSOUserAPIResponse = await patchSSOUser(
-  tenantId,
-  userId,
-  updateData,
-  true
-);
+const response: PatchSSOUserAPIResponse = await patchSSOUser(tenantId, ssoUserId, updateData, true);
 
-const responseWithoutComments: PatchSSOUserAPIResponse = await patchSSOUser(
-  tenantId,
-  userId,
-  updateData
-);
+const updatedUser: APISSOUser = response.user;
+console.log(`Updated SSO user: ${updatedUser.username}`);
 [inline-code-end]

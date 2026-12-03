@@ -1,7 +1,7 @@
 ## Parametri
 
 | Naziv | Tip | Obavezno | Opis |
-|------|------|----------|------|
+|------|------|----------|-------------|
 | tenantId | string | Da |  |
 | id | string | Da |  |
 
@@ -11,11 +11,14 @@ Vraća: [`GetCachedNotificationCountResponse`](https://github.com/FastComments/f
 
 ## Primer
 
-[inline-code-attrs-start title = 'Primer getCachedNotificationCount'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer za getCachedNotificationCount'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const id: string = "user_9876";
-  const response: GetCachedNotificationCountResponse = await getCachedNotificationCount(tenantId, id);
-})();
+const tenantId: string = 'abc123def456';
+const notificationId: string = 'viewer_7890';
+
+const response: GetCachedNotificationCountResponse = await getCachedNotificationCount(tenantId, notificationId);
+const notificationCount: APIUserNotificationCount = response.count;
+const status: APIStatus = response.status;
+
+console.log(`Unread notifications: ${notificationCount.count} for user ${notificationCount.userId}`);
 [inline-code-end]

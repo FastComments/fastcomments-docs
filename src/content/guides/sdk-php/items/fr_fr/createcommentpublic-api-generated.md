@@ -1,12 +1,13 @@
 ## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
+| Nom | Type | Emplacement | Requis | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| broadcastId | string | query | Yes |  |
-| sessionId | string | query | No |  |
-| sso | string | query | No |  |
+| tenantId | string | path | Oui |  |
+| urlId | string | query | Oui |  |
+| broadcastId | string | query | Oui |  |
+| sessionId | string | query | Non |  |
+| sso | string | query | Non |  |
+| locale | string | query | Non |  |
 
 ## Réponse
 
@@ -14,7 +15,7 @@ Retourne : [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/
 
 ## Exemple
 
-[inline-code-attrs-start title = 'createCommentPublic Exemple'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple de createCommentPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -22,18 +23,19 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Si vous voulez utiliser un client HTTP personnalisé, passez votre client qui implémente `GuzzleHttp\ClientInterface`.
+    // Si vous souhaitez utiliser un client http personnalisé, passez votre client qui implémente `GuzzleHttp\ClientInterface`.
     // Ceci est optionnel, `GuzzleHttp\Client` sera utilisé par défaut.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // chaîne
-$url_id = 'url_id_example'; // chaîne
-$broadcast_id = 'broadcast_id_example'; // chaîne
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
+$broadcast_id = 'broadcast_id_example'; // string
 $comment_data = new \FastComments\Client\Model\CommentData(); // \FastComments\Client\Model\CommentData
 $options = [
-    'session_id' => 'session_id_example', // chaîne
-    'sso' => 'sso_example', // chaîne
+    'session_id' => 'session_id_example', // string
+    'sso' => 'sso_example', // string
+    'locale' => 'locale_example', // string
 ];
 
 

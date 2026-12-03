@@ -5,7 +5,7 @@
 | tenantId | string | Yes |  |
 | urlId | string | Yes |  |
 | id | string | No |  |
-| title | string = "" | No |  |
+| options | CreateV2PageReactOptions | No |  |
 
 ## Response
 
@@ -18,11 +18,13 @@ Returns: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomme
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # use `page` as needed
+  let reactPage = pageResult.get()
+  echo "Page reaction created successfully"
+else:
+  echo "Failed to create page reaction: ", httpResponse.status
 [inline-code-end]

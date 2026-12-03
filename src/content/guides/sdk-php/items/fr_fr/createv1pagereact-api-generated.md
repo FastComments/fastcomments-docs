@@ -1,14 +1,15 @@
 ## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
-|------|------|-------------|--------------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| title | string | query | No |  |
+| Nom | Type | Emplacement | Requis | Description |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Oui |  |
+| urlId | string | query | Oui |  |
+| title | string | query | Non |  |
+| sso | string | query | Non |  |
 
 ## Réponse
 
-Renvoie : [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/CreateV1PageReact.php)
+Retourne : [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/CreateV1PageReact.php)
 
 ## Exemple
 
@@ -20,18 +21,21 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Si vous souhaitez utiliser un client HTTP personnalisé, passez votre client qui implémente `GuzzleHttp\ClientInterface`.
-    // Ceci est facultatif, `GuzzleHttp\Client` sera utilisé par défaut.
+    // Si vous souhaitez utiliser un client http personnalisé, passez votre client qui implémente `GuzzleHttp\ClientInterface`.
+    // Ceci est optionnel, `GuzzleHttp\Client` sera utilisé par défaut.
     new GuzzleHttp\Client()
 );
 
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
-$title = 'title_example'; // string
+$options = [
+    'title' => 'title_example', // string
+    'sso' => 'sso_example', // string
+];
 
 
 try {
-    $result = $apiInstance->createV1PageReact($tenant_id, $url_id, $title);
+    $result = $apiInstance->createV1PageReact($tenant_id, $url_id, $options);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->createV1PageReact: ', $e->getMessage(), PHP_EOL;

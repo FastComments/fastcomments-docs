@@ -4,7 +4,7 @@ urlId
 
 ## פרמטרים
 
-| שם | סוג | מיקום | נדרש | תיאור |
+| Name | Type | Location | Required | Description |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Yes |  |
 | urlId | string | query | Yes |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | No |  |
 | afterCommentId | string | query | No |  |
 | beforeCommentId | string | query | No |  |
+| questionId | string | query | No |  |
+| questionValue | integer | query | No |  |
 
 ## תגובה
 
@@ -41,7 +43,7 @@ urlId
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,7 +51,7 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // אם ברצונך להשתמש בלקוח HTTP מותאם, העבר את הלקוח שלך המיישם `GuzzleHttp\ClientInterface`.
+    // אם ברצונך להשתמש בלקוח http מותאם אישית, העבר את הלקוח שלך המממש את `GuzzleHttp\ClientInterface`.
     // זה אופציונלי, `GuzzleHttp\Client` ישמש כברירת מחדל.
     new GuzzleHttp\Client()
 );
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

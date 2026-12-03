@@ -1,16 +1,17 @@
 ## Параметри
 
-| Name | Type | Location | Required | Description |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| id | string | query | Yes |  |
+| tenantId | string | path | Так |  |
+| urlId | string | query | Так |  |
+| id | string | query | Так |  |
+| sso | string | query | Ні |  |
 
-## Response
+## Відповідь
 
 Повертає: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-python/blob/main/client/models/create_v1_page_react.py)
 
-## Example
+## Приклад
 
 [inline-code-attrs-start title = 'Приклад delete_v2_page_react'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -19,23 +20,24 @@ from client.models.create_v1_page_react import CreateV1PageReact
 from client.rest import ApiException
 from pprint import pprint
 
-# Визначення host є необов'язковим і за замовчуванням https://fastcomments.com
-# Див. configuration.py для списку всіх підтримуваних параметрів конфігурації.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Відкрийте контекст з екземпляром клієнта API
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Створіть екземпляр класу API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
     id = 'id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
 
     try:
-        api_response = api_instance.delete_v2_page_react(tenant_id, url_id, id)
+        api_response = api_instance.delete_v2_page_react(tenant_id, url_id, id, sso=sso)
         print("The response of PublicApi->delete_v2_page_react:\n")
         pprint(api_response)
     except Exception as e:

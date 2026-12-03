@@ -1,7 +1,7 @@
 ## Parametri
 
 | Naziv | Tip | Obavezno | Opis |
-|------|------|----------|------|
+|------|------|----------|-------------|
 | tenantId | string | Da |  |
 | skip | number | Ne |  |
 
@@ -11,12 +11,18 @@ Vraća: [`GetEmailTemplatesResponse`](https://github.com/FastComments/fastcommen
 
 ## Primjer
 
-[inline-code-attrs-start title = 'getEmailTemplates Primjer'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primjer za getEmailTemplates'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchEmailTemplates() {
-  const tenantId: string = "acme-corp-123";
-  const skip: number = 20;
-  const templatesWithSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, skip);
-  const templatesWithoutSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
-}
+// Dohvaća predloške e-pošte za najmoprimca
+const tenantId: string = '5a2b6c3f8f9d1e2a3b4c5d6e';
+
+// Poziv s neobaveznim parametrom skip za paginaciju
+const response: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, 0);
+const templates: APICustomEmailTemplate[] = response.templates;
+console.log(`Status: ${response.status}, Templates: ${templates.length}`);
+
+// Poziv bez neobaveznog parametra skip
+const firstPage: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
+const firstPageStatus: APIStatus = firstPage.status;
+console.log(`Prva stranica dohvaćena sa statusom: ${firstPageStatus}`);
 [inline-code-end]

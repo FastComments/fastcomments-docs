@@ -1,11 +1,11 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
-| deleteComments | boolean | No |  |
-| commentDeleteMode | string | No |  |
+| tenantId | string | Evet |  |
+| id | string | Evet |  |
+| deleteComments | boolean | Hayır |  |
+| commentDeleteMode | string | Hayır |  |
 
 ## Yanıt
 
@@ -15,20 +15,19 @@ Döndürür: [`DeleteSSOUserAPIResponse`](https://github.com/FastComments/fastco
 
 [inline-code-attrs-start title = 'deleteSSOUser Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const userId: string = "sso-user-42";
-const deleteComments: boolean = true;
-const commentDeleteMode: string = "hard";
+const tenantId: string = '5620fd5bcb298994246e45f9';
+const ssoUserId: string = 'user-8842';
 
-const detailedResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
+// Yorumlarını silmeden bir SSO kullanıcısını sil
+const response: DeleteSSOUserAPIResponse = await deleteSSOUser(tenantId, ssoUserId);
+
+// Bir SSO kullanıcısını yorumlarıyla birlikte sil
+const deleteComments: boolean = true;
+const commentDeleteMode: string = 'hard-delete';
+const fullResponse: DeleteSSOUserAPIResponse = await deleteSSOUser(
   tenantId,
-  userId,
+  ssoUserId,
   deleteComments,
   commentDeleteMode
-);
-
-const simpleResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
-  tenantId,
-  userId
 );
 [inline-code-end]

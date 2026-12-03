@@ -1,10 +1,10 @@
 ## Parâmetros
 
-| Name | Type | Required | Description |
+| Nome | Tipo | Obrigatório | Descrição |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| tag | string | Yes |  |
-| updateHashTagBody | UpdateHashTagBody | No |  |
+| tenantId | string | Sim |  |
+| tag | string | Sim |  |
+| updateHashTagBody | UpdateHashTagBody | Não |  |
 
 ## Resposta
 
@@ -12,21 +12,19 @@ Retorna: [`UpdateHashTagResponse`](https://github.com/FastComments/fastcomments-
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'patchHashTag Exemplo'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de patchHashTag'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const tag: string = "news";
+const tenantId: string = 'demo_muMbxsnPP';
 
-  // Chamada sem corpo opcional
-  const responseWithoutBody: UpdateHashTagResponse = await patchHashTag(tenantId, tag);
+const updateHashTagBody: UpdateHashTagBody = {
+    newTag: 'support',
+    urlId: 'https://example.com/blog/post-123'
+};
 
-  // Preparar corpo para atualização
-  const updateBody: UpdateHashTagBody = {
-    name: "Latest News",
-    description: "Tag for the most recent news articles"
-  };
+const result: UpdateHashTagResponse = await patchHashTag(tenantId, 'general', updateHashTagBody);
 
-  const responseWithBody: UpdateHashTagResponse = await patchHashTag(tenantId, tag, updateBody);
-})();
+const status: APIStatus = result.status;
+const updatedTag: APIHashTag = result.hashTag;
+
+const minimalUpdate: UpdateHashTagResponse = await patchHashTag(tenantId, 'bug-reports');
 [inline-code-end]

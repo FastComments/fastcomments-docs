@@ -20,21 +20,21 @@ Luego añade las dependencias que necesites:
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
-    <!-- Biblioteca Core (incluye SSO) -->
+    <!-- Librería Core (incluye SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
-    <!-- Biblioteca PubSub (para eventos en vivo) -->
+    <!-- Librería PubSub (para eventos en vivo) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,28 +53,28 @@ repositories {
 
 dependencies {
     // Cliente de API
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
-    // Biblioteca Core (incluye SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    // Librería Core (incluye SSO)
+    implementation "com.fastcomments:core:4.0.0"
     
-    // Biblioteca PubSub (para eventos en vivo)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    // Librería PubSub (para eventos en vivo)
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
-### Contenido de la Biblioteca
+### Contenido de la Librería
 
-Esta biblioteca contiene tres módulos: el cliente de API generado, la biblioteca core de Java que contiene utilidades escritas a mano
-para facilitar el trabajo con la API, y el módulo `pubsub`, que es una biblioteca para suscribirse a feeds de cambios.
+Esta librería contiene tres módulos: el cliente de API generado, la librería Java core que contiene utilidades escritas a mano
+para facilitar el trabajo con la API, y el módulo `pubsub`, que es una librería para suscribirse a feeds de cambios.
 
-- [Documentación de la Biblioteca de Cliente de API](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
-- [Documentación de la Biblioteca Core, Incluyendo Ejemplos de SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
-- [Documentación de la Biblioteca PubSub](https://github.com/FastComments/fastcomments-java/blob/main/pubsub/README.md)
+- [Documentación de la Librería Cliente de API](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
+- [Documentación de la Librería Core, Incluyendo Ejemplos de SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
+- [Documentación de la Librería PubSub](https://github.com/FastComments/fastcomments-java/blob/main/pubsub/README.md)
 
-### APIs Públicas vs Aseguradas
+### APIs Públicas vs APIs Seguras
 
 Para el cliente de API, hay tres clases: `DefaultApi`, `PublicApi` y `ModerationApi`. La `DefaultApi` contiene métodos que requieren tu clave de API, y la `PublicApi` contiene métodos
-que pueden llamarse directamente desde un navegador/dispositivo móvil/etc. sin autenticación.
+que pueden llamarse directamente desde un navegador/dispositivo móvil/etc sin autenticación.
 
-La `ModerationApi` ofrece un extenso conjunto de APIs de moderación en vivo y rápida. Cada método de `ModerationApi` acepta un parámetro `sso` y puede autenticarse mediante SSO o una cookie de sesión de FastComments.com.
+La `ModerationApi` ofrece un amplio conjunto de APIs de moderación en vivo y rápidas. Cada método de `ModerationApi` acepta un parámetro `sso` y puede autenticarse mediante SSO o una cookie de sesión de FastComments.com.

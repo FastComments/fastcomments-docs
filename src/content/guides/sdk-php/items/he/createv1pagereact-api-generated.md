@@ -1,10 +1,11 @@
 ## פרמטרים
 
-| שם | סוג | מיקום | נדרש | תיאור |
+| שם | סוג | מיקום | חובה | תיאור |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| title | string | query | No |  |
+| tenantId | string | path | כן |  |
+| urlId | string | query | כן |  |
+| title | string | query | לא |  |
+| sso | string | query | לא |  |
 
 ## תגובה
 
@@ -12,7 +13,7 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת createV1PageReact'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-createV1PageReact'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -20,18 +21,21 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // אם ברצונך להשתמש בלקוח HTTP מותאם אישית, העבר את הלקוח שלך שמיישם `GuzzleHttp\ClientInterface`.
-    // זה אופציונלי, `GuzzleHttp\Client` ישמש ברירת מחדל.
+    // אם ברצונך להשתמש בלקוח http מותאם אישית, העבר את הלקוח שלך המיישם את `GuzzleHttp\ClientInterface`.
+    // זה אופציונלי, `GuzzleHttp\Client` ישמש כברירת מחדל.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // מחרוזת
-$url_id = 'url_id_example'; // מחרוזת
-$title = 'title_example'; // מחרוזת
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
+$options = [
+    'title' => 'title_example', // string
+    'sso' => 'sso_example', // string
+];
 
 
 try {
-    $result = $apiInstance->createV1PageReact($tenant_id, $url_id, $title);
+    $result = $apiInstance->createV1PageReact($tenant_id, $url_id, $options);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->createV1PageReact: ', $e->getMessage(), PHP_EOL;

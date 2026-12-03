@@ -4,40 +4,42 @@ urlId
 
 ## Parameter
 
-| Name | Type | Required | Description |
+| Name | Typ | Erforderlich | Beschreibung |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| page | i32 | No |  |
-| direction | models::SortDirections | No |  |
-| sso | String | No |  |
-| skip | i32 | No |  |
-| skip_children | i32 | No |  |
-| limit | i32 | No |  |
-| limit_children | i32 | No |  |
-| count_children | bool | No |  |
-| fetch_page_for_comment_id | String | No |  |
-| include_config | bool | No |  |
-| count_all | bool | No |  |
-| includei10n | bool | No |  |
-| locale | String | No |  |
-| modules | String | No |  |
-| is_crawler | bool | No |  |
-| include_notification_count | bool | No |  |
-| as_tree | bool | No |  |
-| max_tree_depth | i32 | No |  |
-| use_full_translation_ids | bool | No |  |
-| parent_id | String | No |  |
-| search_text | String | No |  |
-| hash_tags | Vec<String> | No |  |
-| user_id | String | No |  |
-| custom_config_str | String | No |  |
-| after_comment_id | String | No |  |
-| before_comment_id | String | No |  |
+| tenant_id | String | Ja |  |
+| url_id | String | Ja |  |
+| page | i32 | Nein |  |
+| direction | models::SortDirections | Nein |  |
+| sso | String | Nein |  |
+| skip | i32 | Nein |  |
+| skip_children | i32 | Nein |  |
+| limit | i32 | Nein |  |
+| limit_children | i32 | Nein |  |
+| count_children | bool | Nein |  |
+| fetch_page_for_comment_id | String | Nein |  |
+| include_config | bool | Nein |  |
+| count_all | bool | Nein |  |
+| includei10n | bool | Nein |  |
+| locale | String | Nein |  |
+| modules | String | Nein |  |
+| is_crawler | bool | Nein |  |
+| include_notification_count | bool | Nein |  |
+| as_tree | bool | Nein |  |
+| max_tree_depth | i32 | Nein |  |
+| use_full_translation_ids | bool | Nein |  |
+| parent_id | String | Nein |  |
+| search_text | String | Nein |  |
+| hash_tags | Vec<String> | Nein |  |
+| user_id | String | Nein |  |
+| custom_config_str | String | Nein |  |
+| after_comment_id | String | Nein |  |
+| before_comment_id | String | Nein |  |
+| question_id | String | Nein |  |
+| question_value | i32 | Nein |  |
 
 ## Antwort
 
-Returns: `GetCommentsResponseWithPresencePublicComment`
+Gibt zurück: `GetCommentsResponseWithPresencePublicComment`
 
 ## Beispiel
 
@@ -49,15 +51,35 @@ async fn fetch_comments() -> Result<(), Error> {
         url_id: "news/article".to_string(),
         page: Some(1),
         direction: Some(models::SortDirections::Desc),
-        limit: Some(20),
-        includei10n: Some(true),
-        locale: Some("en-US".to_string()),
+        limit: Some(25),
+        limit_children: Some(5),
+        count_children: Some(true),
+        count_all: Some(true),
         as_tree: Some(true),
         max_tree_depth: Some(3),
-        hash_tags: Some(vec!["rust".to_string(), "programming".to_string()]),
-        ..Default::default()
+        include_notification_count: Some(true),
+        locale: Some("en-US".to_string()),
+        sso: None,
+        skip: None,
+        skip_children: None,
+        fetch_page_for_comment_id: None,
+        include_config: None,
+        includei10n: None,
+        is_crawler: None,
+        use_full_translation_ids: None,
+        parent_id: None,
+        search_text: None,
+        hash_tags: None,
+        user_id: None,
+        custom_config_str: None,
+        after_comment_id: None,
+        before_comment_id: None,
+        question_id: None,
+        question_value: None,
     };
-    let _response = get_comments_public(&configuration, params).await?;
+
+    let comments = get_comments_public(&configuration, params).await?;
+    println!("Fetched {} comments", comments.comments.len());
     Ok(())
 }
 [inline-code-end]

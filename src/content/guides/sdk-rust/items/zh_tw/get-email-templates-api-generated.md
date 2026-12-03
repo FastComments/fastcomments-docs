@@ -1,24 +1,34 @@
 ## 參數
 
 | 名稱 | 類型 | 必填 | 說明 |
-|------|------|------|------|
+|------|------|----------|-------------|
 | tenant_id | String | 是 |  |
 | skip | f64 | 否 |  |
 
 ## 回應
 
-返回：[`GetEmailTemplatesResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_email_templates_response.rs)
+回傳:[`GetEmailTemplatesResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_email_templates_response.rs)
 
 ## 範例
 
-[inline-code-attrs-start title = 'get_email_templates 示例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_email_templates 範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
+async fn fetch_templates() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetEmailTemplatesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0.0),
     };
-    let _response = get_email_templates(&configuration, params).await?;
+
+    let response: GetEmailTemplatesResponse = get_email_templates(&configuration, params).await?;
+
+    if let Some(templates) = &response.templates {
+        for template in templates {
+            println!("Template: {} ({})", template.name, template.id);
+        }
+    }
+
     Ok(())
 }
 [inline-code-end]

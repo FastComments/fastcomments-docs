@@ -1,12 +1,13 @@
 ## Параметри
 
 | Име | Тип | Локација | Обавезно | Опис |
-|------|------|----------|----------|------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| broadcastId | string | query | Yes |  |
-| sessionId | string | query | No |  |
-| sso | string | query | No |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Да |  |
+| urlId | string | query | Да |  |
+| broadcastId | string | query | Да |  |
+| sessionId | string | query | Не |  |
+| sso | string | query | Не |  |
+| locale | string | query | Не |  |
 
 ## Одговор
 
@@ -14,7 +15,7 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'create_comment_public Primer'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_comment_public пример'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
 from client.api.public_api import CreateCommentPublicOptions
@@ -23,26 +24,27 @@ from client.models.save_comments_response_with_presence import SaveCommentsRespo
 from client.rest import ApiException
 from pprint import pprint
 
-# Дефинисање хоста је опционално и подразумева https://fastcomments.com
-# Погледајте configuration.py за листу свих подржаних параметара конфигурације.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Улаз у контекст са инстанцом API клијента
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Креирајте инстанцу API класе
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
     broadcast_id = 'broadcast_id_example' # str | 
     comment_data = client.CommentData() # CommentData | 
-    session_id = 'session_id_example' # str |  (опционално)
-    sso = 'sso_example' # str |  (опционално)
+    session_id = 'session_id_example' # str |  (optional)
+    sso = 'sso_example' # str |  (optional)
+    locale = 'locale_example' # str |  (optional)
 
     try:
-        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso))
+        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso, locale=locale))
         print("The response of PublicApi->create_comment_public:\n")
         pprint(api_response)
     except Exception as e:

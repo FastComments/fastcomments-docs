@@ -13,12 +13,13 @@
 
 [inline-code-attrs-start title = 'getTenantPackage 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = '5a5b1e4d4f3c2b1a0c9d8e7f';
-const packageId: string = 'pkg_64f2c9e8a1b3d4';
+const tenantId: string = "507f1f77bcf86cd799439011";
+const packageId: string = "pkg_100_monthly_professional";
 
 const response: GetTenantPackageResponse = await getTenantPackage(tenantId, packageId);
 
-console.log(`Status: ${response.status}`);
-console.log(`Package plan: ${response.package.plan}`);
-console.log(`Comments per month: ${response.package.commentsPerMonth}`);
+const status: APIStatus = response.status;
+const tenantPackage: APITenantPackage = response.tenantPackage;
+
+console.log(`Package ${tenantPackage.name} for tenant status: ${status}`);
 [inline-code-end]

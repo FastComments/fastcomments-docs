@@ -1,9 +1,11 @@
 ## Παράμετροι
 
-| Όνομα | Τύπος | Θέση | Απαραίτητο | Περιγραφή |
+| Όνομα | Τύπος | Τοποθεσία | Απαιτείται | Περιγραφή |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ναι |  |
 | urlId | string | query | Ναι |  |
+| sso | string | query | Όχι |  |
+| includeUserInfo | string | query | Όχι | Όταν ορίζεται, επιστρέφει τους χρήστες που έκαναν like στη σελίδα (avatars και ονόματα χρηστών). Αποδέχεται μόνο το "public", το οποίο παραλείπει τα ιδιωτικά προφίλ. |
 
 ## Απάντηση
 
@@ -11,29 +13,33 @@
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'get_v1_page_likes Παράδειγμα'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα get_v1_page_likes'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import GetV1PageLikesOptions
 from client.models.get_v1_page_likes import GetV1PageLikes
+from client.models.page_react_include_user_info import PageReactIncludeUserInfo
 from client.rest import ApiException
 from pprint import pprint
 
-# Ορισμός του host είναι προαιρετικός και προεπιλογή το https://fastcomments.com
-# Δείτε το configuration.py για λίστα όλων των υποστηριζόμενων παραμέτρων διαμόρφωσης.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Εισέλθετε σε context με ένα instance του API client
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Δημιουργήστε ένα instance της κλάσης API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
+    include_user_info = client.PageReactIncludeUserInfo() # PageReactIncludeUserInfo | When set, returns the users who liked the page (avatars and usernames). Only \"public\" is accepted, which omits private profiles. (optional)
 
     try:
-        api_response = api_instance.get_v1_page_likes(tenant_id, url_id)
+        api_response = api_instance.get_v1_page_likes(tenant_id, url_id, GetV1PageLikesOptions(sso=sso, include_user_info=include_user_info))
         print("The response of PublicApi->get_v1_page_likes:\n")
         pprint(api_response)
     except Exception as e:

@@ -1,25 +1,34 @@
 ## パラメータ
 
-| Name | Type | Required | Description |
+| 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | はい |  |
+| id | String | はい |  |
 
 ## レスポンス
 
-返り値: [`GetQuestionResultResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_result_response.rs)
+戻り値: [`GetQuestionResultResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_result_response.rs)
 
 ## 例
 
 [inline-code-attrs-start title = 'get_question_result の例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_question_result(config: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetQuestionResultParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "question-12345".to_string(),
-        locale: Some("en-US".to_string()),
-    };
-    let _response: GetQuestionResultResponse = get_question_result(config, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionResultParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("poll-8932-user-satisfaction"),
+};
+
+match get_question_result(&configuration, params).await {
+    Ok(GetQuestionResultResponse { status: ApiStatus::SUCCESS, question_result }) => {
+        if let Some(result) = question_result {
+            println!("Question results: {:?}", result);
+        } else {
+            println!("No question result returned");
+        }
+    }
+    Ok(response) => println!("Request returned non-success status: {:?}", response.status),
+    Err(error) => eprintln!("Failed to fetch question result: {}", error),
 }
 [inline-code-end]

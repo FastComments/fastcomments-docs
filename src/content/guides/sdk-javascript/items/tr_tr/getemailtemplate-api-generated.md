@@ -1,6 +1,6 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenantId | string | Evet |  |
 | id | string | Evet |  |
@@ -13,11 +13,17 @@ Döndürür: [`GetEmailTemplateResponse`](https://github.com/FastComments/fastco
 
 [inline-code-attrs-start title = 'getEmailTemplate Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchTemplate() {
-  const tenantId: string = "acme-corp-123";
-  const templateId: string = "welcome-email-456";
-  const response: GetEmailTemplateResponse = await getEmailTemplate(tenantId, templateId);
-  const status: APIStatus | undefined = response.status;
-  const customTemplate: CustomEmailTemplate | undefined = response.template;
+const tenantId: string = '53fb4a4cf9a41f2e1f6a9d8c';
+const templateId: string = 'custom-welcome-email';
+
+const response: GetEmailTemplateResponse = await getEmailTemplate(tenantId, templateId);
+
+if (response.status === 'success') {
+  const template: APICustomEmailTemplate = response.emailTemplate;
+  console.log(`Şablon: ${template.name}`);
+  console.log(`Konu: ${template.subjectLine}`);
+  console.log(`Gövde:\n${template.body}`);
+} else {
+  console.log(`E-posta şablonu alınamadı: ${response.reason}`);
 }
 [inline-code-end]

@@ -1,22 +1,28 @@
 ## Parameter
 
 | Name | Typ | Erforderlich | Beschreibung |
-|------|------|--------------|--------------|
+|------|------|----------|-------------|
 | tenantId | string | Ja |  |
 | page | number | Nein |  |
 
 ## Antwort
 
-Rückgabe: [`GetHashTagsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetHashTagsResponse.ts)
+Gibt zurück: [`GetHashTagsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetHashTagsResponse.ts)
 
 ## Beispiel
 
 [inline-code-attrs-start title = 'getHashTags Beispiel'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-corp-123";
-    const page: number = 1;
-    const result: GetHashTagsResponse = await getHashTags(tenantId, page);
-    console.log(result);
-})();
+const tenantId: string = '5a2a5e5d5b6f7a0001234567';
+
+// Aufruf ohne optionalen page-Parameter
+const allHashTags: GetHashTagsResponse = await getHashTags(tenantId);
+
+// Aufruf mit optionalem page-Parameter
+const pageTwoHashTags: GetHashTagsResponse = await getHashTags(tenantId, 2);
+
+// Zugriff auf die Antwortdaten mit korrekten Typen
+const status: APIStatus = allHashTags.status;
+const firstHashTag: APIHashTag | undefined = allHashTags.hashTags?.[0];
+console.log(status, firstHashTag?.name);
 [inline-code-end]

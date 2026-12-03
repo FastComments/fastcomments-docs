@@ -3,16 +3,16 @@
 Zainstaluj bezpośrednio z tagu wydania (zalecane, w pełni odtwarzalne):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0
 ```
 
 Przypinaj tag zamiast gałęzi, aby buildy były deterministyczne. Ta sama forma działa w `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0
 ```
 
-Każde otagowane [wydanie GitHub](https://github.com/FastComments/fastcomments-python/releases) ma również dołączony zbudowany plik wheel, jeśli wolisz zainstalować artefakt binarny bezpośrednio.
+Każde oznaczone [wydanie na GitHub](https://github.com/FastComments/fastcomments-python/releases) zawiera również załączony zbudowany plik wheel, jeśli wolisz zainstalować artefakt binarny bezpośrednio.
 
 ### Zawartość biblioteki
 
@@ -23,4 +23,4 @@ Ta biblioteka zawiera dwa moduły: wygenerowanego klienta API oraz podstawową b
 
 ### API publiczne vs zabezpieczone
 
-W przypadku klienta API istnieją trzy klasy: `DefaultApi`, `PublicApi` i `ModerationApi`. `DefaultApi` zawiera metody wymagające Twojego klucza API, a `PublicApi` zawiera metody, które mogą być wywoływane bezpośrednio z przeglądarki/urządzenia mobilnego itp. bez uwierzytelniania. `ModerationApi` zapewnia rozbudowany zestaw szybkich API do moderacji na żywo. Każda metoda `ModerationApi` przyjmuje parametr `sso` i może uwierzytelniać za pomocą SSO lub ciasteczka sesji FastComments.com.
+W kliencie API istnieją trzy klasy: `DefaultApi`, `PublicApi` i `ModerationApi`. `DefaultApi` zawiera metody wymagające Twojego klucza API, a `PublicApi` zawiera metody, które mogą być wywoływane bezpośrednio z przeglądarki/urządzenia mobilnego itp. bez uwierzytelniania. `ModerationApi` zapewnia rozbudowany zestaw szybkich API do moderacji na żywo. Każda metoda `ModerationApi` przyjmuje parametr `sso` i może uwierzytelniać za pomocą SSO lub ciasteczka sesji FastComments.com.

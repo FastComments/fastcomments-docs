@@ -1,14 +1,14 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| userId | string | No |  |
-| badgeId | string | No |  |
-| type | number | No |  |
-| displayedOnComments | boolean | No |  |
-| limit | number | No |  |
-| skip | number | No |  |
+| tenantId | string | Да |  |
+| userId | string | Не |  |
+| badgeId | string | Не |  |
+| type | number | Не |  |
+| displayedOnComments | boolean | Не |  |
+| limit | number | Не |  |
+| skip | number | Не |  |
 
 ## Одговор
 
@@ -16,32 +16,25 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Primer getUserBadges'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getUserBadges пример'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "acme-corp";
+const tenantId: string = '5a  1a9a8a7a6a5a4a3a2a1a0a9a8a7a6a';
 
-  // Сви параметри достављени
-  const fullResponse: APIGetUserBadgesResponse = await getUserBadges(
-    tenantId,
-    "user-42",
-    "badge-premium",
-    1,
-    true,
-    10,
-    0
-  );
+// Преузми све значке за корисника
+const response: APIGetUserBadgesResponse = await getUserBadges(tenantId, '65f2a8b7c9d1e4a3b2c1d0e9');
 
-  // Само обавезни и један опциона параметар (limit)
-  const limitedResponse: APIGetUserBadgesResponse = await getUserBadges(
-    tenantId,
-    undefined,
-    undefined,
-    undefined,
-    undefined,
-    5
-  );
+const status: APIStatus = response.status;
+const badges: APIUserBadge[] = response.badges ?? [];
+console.log(status.success, badges.length);
 
-  console.log(fullResponse, limitedResponse);
-})();
+// Преузми одређену значку са филтрирањем и пагинацијом
+const filtered: APIGetUserBadgesResponse = await getUserBadges(
+  tenantId,
+  '65f2a8b7c9d1e4a3b2c1d0e9',
+  'top-commenter',
+  1,
+  true,
+  10,
+  0
+);
 [inline-code-end]

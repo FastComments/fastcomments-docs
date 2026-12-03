@@ -5,7 +5,7 @@ urlId
 ## Parâmetros
 
 | Nome | Tipo | Localização | Obrigatório | Descrição |
-|------|------|--------------|-------------|-----------|
+|------|------|-------------|-------------|-----------|
 | tenantId | string | path | Sim |  |
 | urlId | string | query | Sim |  |
 | page | integer | query | Não |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Não |  |
 | afterCommentId | string | query | Não |  |
 | beforeCommentId | string | query | Não |  |
+| questionId | string | query | Não |  |
+| questionValue | integer | query | Não |  |
 
 ## Resposta
 
@@ -41,7 +43,7 @@ Retorna: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/Fas
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'Exemplo getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,8 +51,8 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Se você quiser usar um cliente HTTP personalizado, passe seu cliente que implementa `GuzzleHttp\ClientInterface`.
-    // Isto é opcional, `GuzzleHttp\Client` será usado como padrão.
+    // Se você quiser usar um cliente http personalizado, passe o seu cliente que implementa `GuzzleHttp\ClientInterface`.
+    // Isso é opcional, `GuzzleHttp\Client` será usado como padrão.
     new GuzzleHttp\Client()
 );
 
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

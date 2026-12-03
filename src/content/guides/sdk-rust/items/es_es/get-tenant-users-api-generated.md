@@ -11,14 +11,22 @@ Devuelve: [`GetTenantUsersResponse`](https://github.com/FastComments/fastcomment
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'get_tenant_users Ejemplo'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de get_tenant_users'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn fetch_tenant_users() {
+    let configuration = configuration::Configuration::default();
+
     let params = GetTenantUsersParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0.0),
     };
-    let _response = get_tenant_users(&configuration, params).await?;
-    Ok(())
+
+    let response: GetTenantUsersResponse = get_tenant_users(&configuration, params).await?;
+
+    if let Some(users) = response.users {
+        for user in users.iter() {
+            println!("Tenant user: {} ({})", user.name, user.email);
+        }
+    }
 }
 [inline-code-end]

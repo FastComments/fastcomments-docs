@@ -3,7 +3,7 @@
   "pageHeader": "FastComments Rust SDK",
   "itemsOrdered": [
     {
-      "name": "AI programerski agenti",
+      "name": "AI kodirni agenti",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Dokumentacija",
       "type": "readme"
@@ -11,7 +11,7 @@
     {
       "name": "Namestitev",
       "file": "installation-readme-generated.md",
-      "subCat": "Začetek",
+      "subCat": "Uvod",
       "type": "readme"
     },
     {
@@ -21,13 +21,13 @@
       "type": "readme"
     },
     {
-      "name": "Hiter začetek",
+      "name": "Hitri začetek",
       "file": "quick-start-readme-generated.md",
       "subCat": "Dokumentacija",
       "type": "readme"
     },
     {
-      "name": "Pogosti problemi",
+      "name": "Pogoste težave",
       "file": "common-issues-readme-generated.md",
       "subCat": "Dokumentacija",
       "type": "readme"
@@ -39,9 +39,15 @@
       "type": "readme"
     },
     {
-      "name": "agregat",
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "Agent Tenants",
+      "type": "api"
+    },
+    {
+      "name": "aggregate",
       "file": "aggregate-api-generated.md",
-      "subCat": "Agregat",
+      "subCat": "Agregacija",
       "type": "api"
     },
     {
@@ -71,25 +77,37 @@
     {
       "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
-      "subCat": "Revizijski dnevniki",
+      "subCat": "Revizijski dnevnik",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "Paketna opravila",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "Paketna opravila",
       "type": "api"
     },
     {
       "name": "block_from_comment_public",
       "file": "block-from-comment-public-api-generated.md",
-      "subCat": "Blokiranje iz komentarja",
+      "subCat": "Blokiraj iz komentarja",
       "type": "api"
     },
     {
       "name": "un_block_comment_public",
       "file": "un-block-comment-public-api-generated.md",
-      "subCat": "Blokiranje iz komentarja",
+      "subCat": "Blokiraj iz komentarja",
       "type": "api"
     },
     {
       "name": "checked_comments_for_blocked",
       "file": "checked-comments-for-blocked-api-generated.md",
-      "subCat": "Preverjanje blokiranih komentarjev",
+      "subCat": "Preveri blokirane komentarje",
       "type": "api"
     },
     {
@@ -189,6 +207,12 @@
       "type": "api"
     },
     {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
+      "subCat": "Komentarji",
+      "type": "api"
+    },
+    {
       "name": "un_block_user_from_comment",
       "file": "un-block-user-from-comment-api-generated.md",
       "subCat": "Komentarji",
@@ -233,91 +257,91 @@
     {
       "name": "add_domain_config",
       "file": "add-domain-config-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
       "name": "delete_domain_config",
       "file": "delete-domain-config-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
       "name": "get_domain_config",
       "file": "get-domain-config-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
       "name": "get_domain_configs",
       "file": "get-domain-configs-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
       "name": "patch_domain_config",
       "file": "patch-domain-config-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
       "name": "put_domain_config",
       "file": "put-domain-config-api-generated.md",
-      "subCat": "Konfiguracije domene",
+      "subCat": "Konfiguracije domen",
       "type": "api"
     },
     {
       "name": "create_email_template",
       "file": "create-email-template-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "delete_email_template",
       "file": "delete-email-template-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "delete_email_template_render_error",
       "file": "delete-email-template-render-error-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "get_email_template",
       "file": "get-email-template-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "get_email_template_definitions",
       "file": "get-email-template-definitions-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "get_email_template_render_errors",
       "file": "get-email-template-render-errors-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "get_email_templates",
       "file": "get-email-templates-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "render_email_template",
       "file": "render-email-template-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
       "name": "update_email_template",
       "file": "update-email-template-api-generated.md",
-      "subCat": "Predloge e-pošte",
+      "subCat": "E-poštni predlogi",
       "type": "api"
     },
     {
@@ -395,25 +419,25 @@
     {
       "name": "flag_comment_public",
       "file": "flag-comment-public-api-generated.md",
-      "subCat": "Označevanje komentarja",
+      "subCat": "Označi komentar",
       "type": "api"
     },
     {
       "name": "get_gif_large",
       "file": "get-gif-large-api-generated.md",
-      "subCat": "GIF-ji",
+      "subCat": "Gifi",
       "type": "api"
     },
     {
       "name": "get_gifs_search",
       "file": "get-gifs-search-api-generated.md",
-      "subCat": "GIF-ji",
+      "subCat": "Gifi",
       "type": "api"
     },
     {
       "name": "get_gifs_trending",
       "file": "get-gifs-trending-api-generated.md",
-      "subCat": "GIF-ji",
+      "subCat": "Gifi",
       "type": "api"
     },
     {
@@ -444,6 +468,12 @@
       "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
       "subCat": "Hashtagi",
+      "type": "api"
+    },
+    {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "Jaz",
       "type": "api"
     },
     {
@@ -719,13 +749,13 @@
     {
       "name": "delete_notification_count",
       "file": "delete-notification-count-api-generated.md",
-      "subCat": "Število obvestil",
+      "subCat": "Števec obvestil",
       "type": "api"
     },
     {
       "name": "get_cached_notification_count",
       "file": "get-cached-notification-count-api-generated.md",
-      "subCat": "Število obvestil",
+      "subCat": "Števec obvestil",
       "type": "api"
     },
     {
@@ -749,43 +779,43 @@
     {
       "name": "create_v1_page_react",
       "file": "create-v1-page-react-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
       "name": "create_v2_page_react",
       "file": "create-v2-page-react-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
       "name": "delete_v1_page_react",
       "file": "delete-v1-page-react-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
       "name": "delete_v2_page_react",
       "file": "delete-v2-page-react-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
       "name": "get_v1_page_likes",
       "file": "get-v1-page-likes-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
       "name": "get_v2_page_react_users",
       "file": "get-v2-page-react-users-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
       "name": "get_v2_page_reacts",
       "file": "get-v2-page-reacts-api-generated.md",
-      "subCat": "Reakcije na strani",
+      "subCat": "Reakcije strani",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "Strani",
@@ -837,8 +879,20 @@
       "type": "api"
     },
     {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
+      "subCat": "Strani",
+      "type": "api"
+    },
+    {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
       "subCat": "Strani",
       "type": "api"
     },
@@ -858,6 +912,66 @@
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
       "subCat": "Čakajoči webhook dogodki",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "Glasovi ankete",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "Glasovi ankete",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "Glasovi ankete",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "Glasovi ankete",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "Ankete",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "Ankete",
       "type": "api"
     },
     {
@@ -1121,25 +1235,25 @@
     {
       "name": "change_ticket_state",
       "file": "change-ticket-state-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
       "name": "create_ticket",
       "file": "create-ticket-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
       "name": "get_ticket",
       "file": "get-ticket-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
       "name": "get_tickets",
       "file": "get-tickets-api-generated.md",
-      "subCat": "Vstopnice",
+      "subCat": "Zahtevki",
       "type": "api"
     },
     {
@@ -1151,7 +1265,7 @@
     {
       "name": "upload_image",
       "file": "upload-image-api-generated.md",
-      "subCat": "Naloži sliko",
+      "subCat": "Nalaganje slike",
       "type": "api"
     },
     {
@@ -1284,6 +1398,30 @@
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "Glasovi",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhooki",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhooki",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhooki",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhooki",
       "type": "api"
     }
   ]

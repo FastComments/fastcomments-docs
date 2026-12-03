@@ -1,6 +1,6 @@
 ## 參數
 
-| Name | Type | Required | Description |
+| 名稱 | 類型 | 必填 | 說明 |
 |------|------|----------|-------------|
 | namespace | String | 是 |  |
 | component | String | 是 |  |
@@ -9,20 +9,21 @@
 
 ## 回應
 
-返回: [`GetTranslationsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_translations_response.rs)
+回傳:[`GetTranslationsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_translations_response.rs)
 
 ## 範例
 
 [inline-code-attrs-start title = 'get_translations 範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_translations() -> Result<(), Error> {
+async fn example() -> Result<GetTranslationsResponse, Error> {
     let params = GetTranslationsParams {
-        namespace: "acme-corp-tenant".to_string(),
-        component: "news/article".to_string(),
-        locale: Some("en-US".to_string()),
+        namespace: "fastcomments".to_string(),
+        component: "comment-widget".to_string(),
+        locale: Some("es-MX".to_string()),
         use_full_translation_ids: Some(true),
     };
-    let _response: GetTranslationsResponse = get_translations(&configuration, params).await?;
-    Ok(())
+
+    let response = get_translations(&configuration, params).await?;
+    Ok(response)
 }
 [inline-code-end]

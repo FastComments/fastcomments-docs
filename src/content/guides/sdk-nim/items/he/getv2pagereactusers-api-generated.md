@@ -1,10 +1,11 @@
 ## פרמטרים
 
-| שם | סוג | נדרש | תיאור |
+| שם | סוג | חובה | תיאור |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
+| tenantId | string | כן |  |
+| urlId | string | כן |  |
+| id | string | לא |  |
+| sso | string = "" | לא |  |
 
 ## תגובה
 
@@ -12,15 +13,18 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמא getV2PageReactUsers'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getV2PageReactUsers'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeResponse, httpResponse) = client.getV2PageReactUsers(
+let (response, httpResponse) = client.getV2PageReactUsers(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "user-456"
+  id = "",
+  sso = ""
 )
 
-if maybeResponse.isSome:
-  let resp = maybeResponse.get()
-  echo resp
+if response.isSome:
+  let reactUsers = response.get()
+  echo "Fetched page reactions users successfully"
+else:
+  echo "Failed to fetch page reaction users: ", httpResponse.status
 [inline-code-end]

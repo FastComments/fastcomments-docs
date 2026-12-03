@@ -1,13 +1,14 @@
 ## Параметри
 
-| Назва | Тип | Обов’язковий | Опис |
-|------|------|--------------|------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| broadcast_id | String | Yes |  |
-| comment_data | models::CommentData | Yes |  |
-| session_id | String | No |  |
-| sso | String | No |  |
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
+| tenant_id | String | Так |  |
+| url_id | String | Так |  |
+| broadcast_id | String | Так |  |
+| comment_data | models::CommentData | Так |  |
+| session_id | String | Ні |  |
+| sso | String | Ні |  |
+| locale | String | Ні |  |
 
 ## Відповідь
 
@@ -17,15 +18,31 @@
 
 [inline-code-attrs-start title = 'Приклад create_comment_public'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
+let configuration = configuration::Configuration::default();
+
+let comment_data = models::CommentData {
+    content: "This is a great article, thanks for sharing!".to_string(),
+    url_id: "news/best-rust-practices-2024".to_string(),
+    page_id: None,
+    mentions: None,
+    hash_tags: None,
+    poll: None,
+    parent_comment_id: None,
+    anonymous: Some(false),
+};
+
 let params = CreateCommentPublicParams {
     tenant_id: "acme-corp-tenant".to_string(),
-    url_id: "news/article-123".to_string(),
-    broadcast_id: "broadcast-2023-09-01".to_string(),
-    comment_data: models::CommentData {
-        text: "Great read!".to_string(),
-    },
-    session_id: Some("session-abc123".to_string()),
-    sso: Some("sso-token-xyz".to_string()),
+    url_id: "news/best-rust-practices-2024".to_string(),
+    broadcast_id: "live-qa-session-789".to_string(),
+    comment_data,
+    session_id: Some("sess_9f8e7d6c5b4a".to_string()),
+    sso: Some("sso-token-jwt-payload-here".to_string()),
+    locale: Some("en-US".to_string()),
 };
-let response = create_comment_public(&configuration, params).await?;
+
+let response: models::SaveCommentsResponseWithPresence =
+    create_comment_public(&configuration, params).await?;
+
+println!("Comment status: {:?}", response.status);
 [inline-code-end]

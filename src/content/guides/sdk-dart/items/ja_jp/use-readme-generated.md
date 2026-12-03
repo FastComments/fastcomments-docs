@@ -1,15 +1,15 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
-SSOヘルパーはパッケージ（`package:fastcomments_dart/sso/...`）に含まれています。
+SSO ヘルパーはパッケージに含まれています (`package:fastcomments_dart/sso/...`)。
 
-クライアントは3つのAPIクラスを公開します:
+クライアントは 3 つの API クラスを公開しています:
 
-- `DefaultApi` - サーバーサイドでの使用を想定した、APIキーで認証されたメソッド。
-- `PublicApi` - APIキーが不要な公開メソッドで、ブラウザやモバイルクライアントでも安全に使用できます。
-- `ModerationApi` - 大規模なライブ・高速モデレーションAPIのスイートです。すべての`ModerationApi`メソッドは`sso`パラメータを取り、SSOまたはFastComments.comのセッションクッキーで認証できます。
+- `DefaultApi` - サーバーサイドで使用するための API キー認証メソッド。
+- `PublicApi` - API キーが不要な公開メソッドで、ブラウザやモバイルクライアントでも安全に使用できます。
+- `ModerationApi` - ライブおよび高速モデレーション API の充実したスイート。すべての `ModerationApi` メソッドは `sso` パラメーターを受け取り、SSO または FastComments.com のセッションクッキーで認証できます。
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

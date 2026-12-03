@@ -1,28 +1,34 @@
-## Parameters
+## Παράμετροι
 
 | Όνομα | Τύπος | Απαιτείται | Περιγραφή |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
-| updateAPIPageData | UpdateAPIPageData | Yes |  |
+| tenantId | string | Ναι |  |
+| id | string | Ναι |  |
+| updateAPIPageData | UpdateAPIPageData | Ναι |  |
 
-## Απόκριση
+## Απάντηση
 
 Επιστρέφει: [`PatchPageAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/PatchPageAPIResponse.ts)
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'patchPage Παράδειγμα'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα patchPage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const pageId: string = "page_98765";
+// Ενημέρωση των μεταδεδομένων μιας υπάρχουσας σελίδας για έναν tenant
+const tenantId: string = '5a3d5e2f8f3c1a2b3c4d5e6f';
+const pageId: string = 'page-blog-post-42';
 
-  const updateData: UpdateAPIPageData = {
-    title: "Updated FAQ Page"
-    // description?: string μπορεί να παραλειφθεί
-  };
+const updateData: UpdateAPIPageData = {
+  url: 'https://example.com/blog/typescript-generics-guide',
+  title: 'TypeScript Generics Guide',
+  isPrivate: false
+};
 
-  const response: PatchPageAPIResponse = await patchPage(tenantId, pageId, updateData);
-})();
+const response: PatchPageAPIResponse = await patchPage(tenantId, pageId, updateData);
+
+// Προαιρετικά, εξετάστε την ενημερωμένη σελίδα που επιστρέφει το API
+const updatedPage: APIPage | undefined = response.page;
+if (updatedPage) {
+  console.log(`Updated page "${updatedPage.title}" with ID: ${updatedPage.id}`);
+}
 [inline-code-end]

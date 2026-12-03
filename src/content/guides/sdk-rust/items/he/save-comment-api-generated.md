@@ -1,36 +1,43 @@
-## Parameters
+## פרמטרים
 
 | שם | סוג | נדרש | תיאור |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| create_comment_params | models::CreateCommentParams | Yes |  |
-| is_live | bool | No |  |
-| do_spam_check | bool | No |  |
-| send_emails | bool | No |  |
-| populate_notifications | bool | No |  |
+| tenant_id | String | כן |  |
+| create_comment_params | models::CreateCommentParams | כן |  |
+| is_live | bool | לא |  |
+| do_spam_check | bool | לא |  |
+| send_emails | bool | לא |  |
+| populate_notifications | bool | לא |  |
 
-## תגובה
+## תשובה
 
 מחזיר: [`ApiSaveCommentResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/api_save_comment_response.rs)
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת save_comment'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-save_comment'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params = SaveCommentParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_comment_params: models::CreateCommentParams {
-            body: "Great insights on the latest tech trends.".to_string(),
-            user_id: "user-789".to_string(),
-            ..Default::default()
-        },
-        is_live: Some(true),
-        do_spam_check: Some(true),
-        send_emails: Some(false),
-        populate_notifications: Some(true),
-    };
-    let _response = save_comment(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let create_comment_params = models::CreateCommentParams {
+    url: "https://example.com/news/article/2024-trends".to_string(),
+    page_id: Some("news/article/2024-trends".to_string()),
+    comment: "Really enjoyed this article! Any plans for a follow-up piece?".to_string(),
+    user_name: Some("jane_doe".to_string()),
+    user_email: Some("jane.doe@example.com".to_string()),
+    ..Default::default()
+};
+
+let params = SaveCommentParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_comment_params,
+    is_live: Some(true),
+    do_spam_check: Some(true),
+    send_emails: Some(true),
+    populate_notifications: Some(false),
+};
+
+let response: ApiSaveCommentResponse = save_comment(&configuration, params).await?;
+let comment = response.comment.unwrap();
+println!("Saved comment: {:?}", comment.id);
 [inline-code-end]

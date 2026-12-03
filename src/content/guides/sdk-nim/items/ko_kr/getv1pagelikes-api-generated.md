@@ -1,20 +1,28 @@
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
 | tenantId | string | 예 |  |
 | urlId | string | 예 |  |
+| options | GetV1PageLikesOptions | 아니오 |  |
 
 ## 응답
 
-반환: [`Option[GetV1PageLikes]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_get_v1_page_likes.nim)
+반환값: [`Option[GetV1PageLikes]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_get_v1_page_likes.nim)
 
-## 예시
+## 예제
 
 [inline-code-attrs-start title = 'getV1PageLikes 예제'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (response, httpResponse) = client.getV1PageLikes(tenantId = "my-tenant-123", urlId = "news/article-title")
+let (response, httpResponse) = client.getV1PageLikes(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV1PageLikesOptions()
+)
+
 if response.isSome:
   let pageLikes = response.get()
-  # 필요에 따라 pageLikes 사용
+  echo "페이지 좋아요를 성공적으로 가져왔습니다"
+else:
+  echo "페이지 좋아요를 가져오지 못했습니다: ", httpResponse.status
 [inline-code-end]

@@ -1,6 +1,6 @@
 {
-  "name": "Rust SDK",
-  "pageHeader": "FastComments Rust SDK",
+  "name": "SDK Rust",
+  "pageHeader": "SDK Rust di FastComments",
   "itemsOrdered": [
     {
       "name": "Agenti di codifica AI",
@@ -11,7 +11,7 @@
     {
       "name": "Installazione",
       "file": "installation-readme-generated.md",
-      "subCat": "Iniziare",
+      "subCat": "Per iniziare",
       "type": "readme"
     },
     {
@@ -21,7 +21,7 @@
       "type": "readme"
     },
     {
-      "name": "Avvio rapido",
+      "name": "Guida rapida",
       "file": "quick-start-readme-generated.md",
       "subCat": "Documentazione",
       "type": "readme"
@@ -39,9 +39,15 @@
       "type": "readme"
     },
     {
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "Tenant degli agenti",
+      "type": "api"
+    },
+    {
       "name": "aggregate",
       "file": "aggregate-api-generated.md",
-      "subCat": "Aggregato",
+      "subCat": "Aggregazione",
       "type": "api"
     },
     {
@@ -71,25 +77,37 @@
     {
       "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
-      "subCat": "Registri di audit",
+      "subCat": "Log di audit",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "Job batch",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "Job batch",
       "type": "api"
     },
     {
       "name": "block_from_comment_public",
       "file": "block-from-comment-public-api-generated.md",
-      "subCat": "Blocco dal commento",
+      "subCat": "Blocco da commento",
       "type": "api"
     },
     {
       "name": "un_block_comment_public",
       "file": "un-block-comment-public-api-generated.md",
-      "subCat": "Blocco dal commento",
+      "subCat": "Blocco da commento",
       "type": "api"
     },
     {
       "name": "checked_comments_for_blocked",
       "file": "checked-comments-for-blocked-api-generated.md",
-      "subCat": "Controlla commenti bloccati",
+      "subCat": "Verifica commenti bloccati",
       "type": "api"
     },
     {
@@ -185,6 +203,12 @@
     {
       "name": "set_comment_text",
       "file": "set-comment-text-api-generated.md",
+      "subCat": "Commenti",
+      "type": "api"
+    },
+    {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
       "subCat": "Commenti",
       "type": "api"
     },
@@ -323,13 +347,13 @@
     {
       "name": "get_event_log",
       "file": "get-event-log-api-generated.md",
-      "subCat": "Registro eventi",
+      "subCat": "Log eventi",
       "type": "api"
     },
     {
       "name": "get_global_event_log",
       "file": "get-global-event-log-api-generated.md",
-      "subCat": "Registro eventi",
+      "subCat": "Log eventi",
       "type": "api"
     },
     {
@@ -444,6 +468,12 @@
       "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
       "subCat": "Hashtag",
+      "type": "api"
+    },
+    {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "Profilo",
       "type": "api"
     },
     {
@@ -749,43 +779,43 @@
     {
       "name": "create_v1_page_react",
       "file": "create-v1-page-react-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
       "name": "create_v2_page_react",
       "file": "create-v2-page-react-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
       "name": "delete_v1_page_react",
       "file": "delete-v1-page-react-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
       "name": "delete_v2_page_react",
       "file": "delete-v2-page-react-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
       "name": "get_v1_page_likes",
       "file": "get-v1-page-likes-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
       "name": "get_v2_page_react_users",
       "file": "get-v2-page-react-users-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
       "name": "get_v2_page_reacts",
       "file": "get-v2-page-reacts-api-generated.md",
-      "subCat": "Reazioni pagina",
+      "subCat": "Reazioni alle pagine",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "Pagine",
@@ -831,14 +873,26 @@
       "type": "api"
     },
     {
-      "name": "get_user_badge_progress_by_id",
+      "name": "get_users_info",
       "file": "get-users-info-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "Pagine",
       "type": "api"
     },
     {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
+      "subCat": "Pagine",
+      "type": "api"
+    },
+    {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
       "subCat": "Pagine",
       "type": "api"
     },
@@ -858,6 +912,66 @@
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
       "subCat": "Eventi webhook in sospeso",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "Voti dei sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "Voti dei sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "Voti dei sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "Voti dei sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "Sondaggi",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "Sondaggi",
       "type": "api"
     },
     {
@@ -893,31 +1007,31 @@
     {
       "name": "create_question_result",
       "file": "create-question-result-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
       "name": "delete_question_result",
       "file": "delete-question-result-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
       "name": "get_question_result",
       "file": "get-question-result-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
       "name": "get_question_results",
       "file": "get-question-results-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
       "name": "update_question_result",
       "file": "update-question-result-api-generated.md",
-      "subCat": "Risultati domande",
+      "subCat": "Risultati delle domande",
       "type": "api"
     },
     {
@@ -983,31 +1097,31 @@
     {
       "name": "create_subscription",
       "file": "create-subscription-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
       "name": "delete_subscription",
       "file": "delete-subscription-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
       "name": "get_subscriptions",
       "file": "get-subscriptions-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
       "name": "update_subscription",
       "file": "update-subscription-api-generated.md",
-      "subCat": "Sottoscrizioni",
+      "subCat": "Abbonamenti",
       "type": "api"
     },
     {
       "name": "get_tenant_daily_usages",
       "file": "get-tenant-daily-usages-api-generated.md",
-      "subCat": "Utilizzo giornaliero tenant",
+      "subCat": "Utilizzo giornaliero del tenant",
       "type": "api"
     },
     {
@@ -1151,25 +1265,25 @@
     {
       "name": "upload_image",
       "file": "upload-image-api-generated.md",
-      "subCat": "Carica immagine",
+      "subCat": "Caricamento immagini",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_id",
       "file": "get-user-badge-progress-by-id-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Avanzamento badge utente",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_user_id",
       "file": "get-user-badge-progress-by-user-id-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Avanzamento badge utente",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_list",
       "file": "get-user-badge-progress-list-api-generated.md",
-      "subCat": "Progresso badge utente",
+      "subCat": "Avanzamento badge utente",
       "type": "api"
     },
     {
@@ -1247,7 +1361,7 @@
     {
       "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "Stato presenza utente",
+      "subCat": "Stato di presenza utente",
       "type": "api"
     },
     {
@@ -1284,6 +1398,30 @@
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "Voti",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhook",
       "type": "api"
     }
   ]

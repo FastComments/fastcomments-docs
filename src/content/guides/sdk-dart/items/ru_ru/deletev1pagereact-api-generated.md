@@ -1,9 +1,10 @@
 ## Параметры
 
-| Имя | Тип | Расположение | Обязательно | Описание |
+| Имя | Тип | Расположение | Обязательный | Описание |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | Да |  |
+| urlId | string | query | Да |  |
+| sso | string | query | Нет |  |
 
 ## Ответ
 
@@ -18,9 +19,10 @@ import 'package:fastcomments_dart/api.dart';
 final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.deleteV1PageReact(tenantId, urlId);
+    final result = api_instance.deleteV1PageReact(tenantId, urlId, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->deleteV1PageReact: $e\n');

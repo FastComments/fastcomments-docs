@@ -3,7 +3,7 @@
   "pageHeader": "FastComments C++ SDK",
   "itemsOrdered": [
     {
-      "name": "Yapay Zeka kodlama ajanları",
+      "name": "AI kodlama ajanları",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Dokümantasyon",
       "type": "readme"
@@ -45,1257 +45,1395 @@
       "type": "readme"
     },
     {
-      "name": "FastComments için Dokümantasyon",
+      "name": "fastcomments Dokümantasyonu",
       "file": "documentation-for-fastcomments-readme-generated.md",
       "subCat": "Dokümantasyon",
       "type": "readme"
     },
     {
-      "name": "Toplama",
+      "name": "createAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Ajan Kiracıları",
+      "type": "api"
+    },
+    {
+      "name": "aggregate",
       "file": "aggregate-api-generated.md",
       "subCat": "Toplama",
       "type": "api"
     },
     {
-      "name": "Audit Kayıtlarını Al",
+      "name": "getAuditLogs",
       "file": "getauditlogs-api-generated.md",
-      "subCat": "Denetim Kayıtları",
+      "subCat": "Denetim Günlükleri",
       "type": "api"
     },
     {
-      "name": "Public Çıkış",
+      "name": "logoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "Kimlik Doğrulama",
       "type": "api"
     },
     {
-      "name": "Public Yorum Engelleme",
+      "name": "getBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Toplu İşler",
+      "type": "api"
+    },
+    {
+      "name": "getBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Toplu İşler",
+      "type": "api"
+    },
+    {
+      "name": "blockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
       "subCat": "Yorumdan Engelleme",
       "type": "api"
     },
     {
-      "name": "Public Yorum Engelleme Kaldırma",
+      "name": "unBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
       "subCat": "Yorumdan Engelleme",
       "type": "api"
     },
     {
-      "name": "Engellenen Yorumlar İçin Kontrol",
+      "name": "checkedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "Engellenen Yorumları Kontrol Et",
+      "subCat": "Engellenen Yorumları Kontrol Etme",
       "type": "api"
     },
     {
-      "name": "Kullanıcıyı Yorumdan Engelle",
+      "name": "blockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Public Yorum Oluştur",
+      "name": "createCommentPublic",
       "file": "createcommentpublic-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Sil",
+      "name": "deleteComment",
       "file": "deletecomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Public Yorum Sil",
+      "name": "deleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorum Oylamasını Sil",
+      "name": "deleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu İşaretle",
+      "name": "flagComment",
       "file": "flagcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Al",
+      "name": "getComment",
       "file": "getcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumları Al",
+      "name": "getComments",
       "file": "getcomments-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Public Yorumları Al",
+      "name": "getCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorum Metnini Al",
+      "name": "getCommentText",
       "file": "getcommenttext-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorum Oylama Kullanıcı İsimlerini Al",
+      "name": "getCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Kilitle",
+      "name": "lockComment",
       "file": "lockcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Sabitle",
+      "name": "pinComment",
       "file": "pincomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Kaydet",
+      "name": "saveComment",
       "file": "savecomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorum Metnini Ayarla",
+      "name": "setCommentText",
       "file": "setcommenttext-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Yorum Engellemesini Kaldır",
+      "name": "translateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Yorumlar",
+      "type": "api"
+    },
+    {
+      "name": "unBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorum İşaretini Kaldır",
+      "name": "unFlagComment",
       "file": "unflagcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Kilit Aç",
+      "name": "unLockComment",
       "file": "unlockcomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Sabitlemeyi Kaldır",
+      "name": "unPinComment",
       "file": "unpincomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yorumu Güncelle",
+      "name": "updateComment",
       "file": "updatecomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Yoruma Oy Ver",
+      "name": "voteComment",
       "file": "votecomment-api-generated.md",
       "subCat": "Yorumlar",
       "type": "api"
     },
     {
-      "name": "Kullanıcı İçin Yorumları Al",
+      "name": "getCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "Kullanıcı İçin Yorumlar",
+      "subCat": "Kullanıcı Yorumları",
       "type": "api"
     },
     {
-      "name": "Domain Yapılandırması Ekle",
+      "name": "addDomainConfig",
       "file": "adddomainconfig-api-generated.md",
-      "subCat": "Domain Yapılandırmaları",
+      "subCat": "Alan Adı Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Domain Yapılandırmasını Sil",
+      "name": "deleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
-      "subCat": "Domain Yapılandırmaları",
+      "subCat": "Alan Adı Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Domain Yapılandırmasını Al",
+      "name": "getDomainConfig",
       "file": "getdomainconfig-api-generated.md",
-      "subCat": "Domain Yapılandırmaları",
+      "subCat": "Alan Adı Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Domain Yapılandırmalarını Al",
+      "name": "getDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
-      "subCat": "Domain Yapılandırmaları",
+      "subCat": "Alan Adı Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Domain Yapılandırmasını Güncelle",
+      "name": "patchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
-      "subCat": "Domain Yapılandırmaları",
+      "subCat": "Alan Adı Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Domain Yapılandırmasını Yerleştir",
+      "name": "putDomainConfig",
       "file": "putdomainconfig-api-generated.md",
-      "subCat": "Domain Yapılandırmaları",
+      "subCat": "Alan Adı Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonu Oluştur",
+      "name": "createEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonunu Sil",
+      "name": "deleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonu Render Hatasını Sil",
+      "name": "deleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonunu Al",
+      "name": "getEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonu Tanımlarını Al",
+      "name": "getEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonu Render Hatalarını Al",
+      "name": "getEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonlarını Al",
+      "name": "getEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonunu Render Et",
+      "name": "renderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "E-posta Şablonunu Güncelle",
+      "name": "updateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
       "subCat": "E-posta Şablonları",
       "type": "api"
     },
     {
-      "name": "Olay Günlüğünü Al",
+      "name": "getEventLog",
       "file": "geteventlog-api-generated.md",
       "subCat": "Olay Günlüğü",
       "type": "api"
     },
     {
-      "name": "Genel Olay Günlüğünü Al",
+      "name": "getGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
       "subCat": "Olay Günlüğü",
       "type": "api"
     },
     {
-      "name": "Feed Gönderisi Oluştur",
+      "name": "createFeedPost",
       "file": "createfeedpost-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Feed Gönderisi Oluştur",
+      "name": "createFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Feed Gönderisini Sil",
+      "name": "deleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Feed Gönderilerini Al",
+      "name": "getFeedPosts",
       "file": "getfeedposts-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Feed Gönderilerini Al",
+      "name": "getFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Feed Gönderi İstatistiklerini Al",
+      "name": "getFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Kullanıcı Tepkilerini Al",
+      "name": "getUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Feed Gönderisine Tepki Ver",
+      "name": "reactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Feed Gönderisini Güncelle",
+      "name": "updateFeedPost",
       "file": "updatefeedpost-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Feed Gönderisini Güncelle",
+      "name": "updateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
-      "subCat": "Feed Gönderileri",
+      "subCat": "Akış Gönderileri",
       "type": "api"
     },
     {
-      "name": "Public Yorum İşaretle",
+      "name": "flagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "Yorum İşaretleme",
+      "subCat": "Yorum Bildirme",
       "type": "api"
     },
     {
-      "name": "Büyük GIF Al",
+      "name": "getGifLarge",
       "file": "getgiflarge-api-generated.md",
       "subCat": "GIF'ler",
       "type": "api"
     },
     {
-      "name": "GIF Arama Al",
+      "name": "getGifsSearch",
       "file": "getgifssearch-api-generated.md",
       "subCat": "GIF'ler",
       "type": "api"
     },
     {
-      "name": "Trend GIF'leri Al",
+      "name": "getGifsTrending",
       "file": "getgifstrending-api-generated.md",
       "subCat": "GIF'ler",
       "type": "api"
     },
     {
-      "name": "Hashtag Ekle",
+      "name": "addHashTag",
       "file": "addhashtag-api-generated.md",
       "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
-      "name": "Hashtag'leri Toplu Ekle",
+      "name": "addHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
       "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
-      "name": "Hashtag Sil",
+      "name": "deleteHashTag",
       "file": "deletehashtag-api-generated.md",
       "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
-      "name": "Hashtag'leri Al",
+      "name": "getHashTags",
       "file": "gethashtags-api-generated.md",
       "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
-      "name": "Hashtag Güncelle",
+      "name": "patchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
-      "name": "Moderatör Oylamasını Sil",
+      "name": "getMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Ben",
+      "type": "api"
+    },
+    {
+      "name": "deleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "API Yorumlarını Al",
+      "name": "getApiComments",
       "file": "getapicomments-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "API Dışa Aktarım Durumunu Al",
+      "name": "getApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "API ID'lerini Al",
+      "name": "getApiIds",
       "file": "getapiids-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorumdan Kullanıcı Yasaklarını Al",
+      "name": "getBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Yasak Durumunu Al",
+      "name": "getCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Çocuklarını Al",
+      "name": "getCommentChildren",
       "file": "getcommentchildren-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Sayımı Al",
+      "name": "getCount",
       "file": "getcount-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Sayımları Al",
+      "name": "getCounts",
       "file": "getcounts-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Kayıtları Al",
+      "name": "getLogs",
       "file": "getlogs-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Manuel Rozetleri Al",
+      "name": "getManualBadges",
       "file": "getmanualbadges-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Kullanıcı İçin Manuel Rozetleri Al",
+      "name": "getManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Moderatör Yorumunu Al",
+      "name": "getModerationComment",
       "file": "getmoderationcomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Moderatör Yorum Metnini Al",
+      "name": "getModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Ön Yasak Özeti Al",
+      "name": "getPreBanSummary",
       "file": "getprebansummary-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Arama Özeti Al",
+      "name": "getSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Sayfa Arama Al",
+      "name": "getSearchPages",
       "file": "getsearchpages-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Site Arama Al",
+      "name": "getSearchSites",
       "file": "getsearchsites-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Arama Önerisini Al",
+      "name": "getSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Arama Al",
+      "name": "getSearchUsers",
       "file": "getsearchusers-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Güven Faktörünü Al",
+      "name": "getTrustFactor",
       "file": "gettrustfactor-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Yasak Tercihini Al",
+      "name": "getUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Kullanıcı İç Profilini Al",
+      "name": "getUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Oylamalarını Ayarla",
+      "name": "postAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "API Dışa Aktar",
+      "name": "postApiExport",
       "file": "postapiexport-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorumdan Kullanıcıyı Yasakla",
+      "name": "postBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Yasaklamasını Geri Al",
+      "name": "postBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Toplu Ön Yasak Özeti Gönder",
+      "name": "postBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "ID'lere Göre Yorumları Gönder",
+      "name": "postCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorumu İşaretle",
+      "name": "postFlagComment",
       "file": "postflagcomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorumu Kaldır",
+      "name": "postRemoveComment",
       "file": "postremovecomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Silinen Yorumu Geri Yükle",
+      "name": "postRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Onay Durumunu Ayarla",
+      "name": "postSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum İnceleme Durumunu Ayarla",
+      "name": "postSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Spam Durumunu Ayarla",
+      "name": "postSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum Metnini Ayarla",
+      "name": "postSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Yorum İşaretini Kaldır",
+      "name": "postUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Oy Ver",
+      "name": "postVote",
       "file": "postvote-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Rozet Ödülünü Yerleştir",
+      "name": "putAwardBadge",
       "file": "putawardbadge-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Konu Kapat",
+      "name": "putCloseThread",
       "file": "putclosethread-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Rozeti Kaldır",
+      "name": "putRemoveBadge",
       "file": "putremovebadge-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Konu Yeniden Aç",
+      "name": "putReopenThread",
       "file": "putreopenthread-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Güven Faktörünü Ayarla",
+      "name": "setTrustFactor",
       "file": "settrustfactor-api-generated.md",
-      "subCat": "Moderatör",
+      "subCat": "Moderasyon",
       "type": "api"
     },
     {
-      "name": "Moderatör Oluştur",
+      "name": "createModerator",
       "file": "createmoderator-api-generated.md",
       "subCat": "Moderatörler",
       "type": "api"
     },
     {
-      "name": "Moderatörü Sil",
+      "name": "deleteModerator",
       "file": "deletemoderator-api-generated.md",
       "subCat": "Moderatörler",
       "type": "api"
     },
     {
-      "name": "Moderatörü Al",
+      "name": "getModerator",
       "file": "getmoderator-api-generated.md",
       "subCat": "Moderatörler",
       "type": "api"
     },
     {
-      "name": "Moderatörleri Al",
+      "name": "getModerators",
       "file": "getmoderators-api-generated.md",
       "subCat": "Moderatörler",
       "type": "api"
     },
     {
-      "name": "Davet Gönder",
+      "name": "sendInvite",
       "file": "sendinvite-api-generated.md",
       "subCat": "Moderatörler",
       "type": "api"
     },
     {
-      "name": "Moderatörü Güncelle",
+      "name": "updateModerator",
       "file": "updatemoderator-api-generated.md",
       "subCat": "Moderatörler",
       "type": "api"
     },
     {
-      "name": "Bildirim Sayısını Sil",
+      "name": "deleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
       "subCat": "Bildirim Sayısı",
       "type": "api"
     },
     {
-      "name": "Önbelleklenmiş Bildirim Sayısını Al",
+      "name": "getCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
       "subCat": "Bildirim Sayısı",
       "type": "api"
     },
     {
-      "name": "Bildirim Sayısını Al",
+      "name": "getNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "Bildirimler",
       "type": "api"
     },
     {
-      "name": "Bildirimleri Al",
+      "name": "getNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "Bildirimler",
       "type": "api"
     },
     {
-      "name": "Bildirim Güncelle",
+      "name": "updateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "Bildirimler",
       "type": "api"
     },
     {
-      "name": "V1 Sayfa Tepkisi Oluştur",
+      "name": "createV1PageReact",
       "file": "createv1pagereact-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "V2 Sayfa Tepkisi Oluştur",
+      "name": "createV2PageReact",
       "file": "createv2pagereact-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "V1 Sayfa Tepkisini Sil",
+      "name": "deleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "V2 Sayfa Tepkisini Sil",
+      "name": "deleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "V1 Sayfa Beğenilerini Al",
+      "name": "getV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "V2 Sayfa Tepkilerini Al",
+      "name": "getV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "V2 Sayfa Tepki Kullanıcılarını Al",
+      "name": "getV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
       "subCat": "Sayfa Tepkileri",
       "type": "api"
     },
     {
-      "name": "Sayfa Ekle",
+      "name": "addPage",
       "file": "addpage-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Sayfa Sil",
+      "name": "deletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Çevrimdışı Kullanıcıları Al",
+      "name": "getOfflineUsers",
       "file": "getofflineusers-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Çevrimiçi Kullanıcıları Al",
+      "name": "getOnlineUsers",
       "file": "getonlineusers-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "URL ID'ye Göre Sayfayı Al",
+      "name": "getPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Sayfaları Al",
+      "name": "getPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
+      "name": "getPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
+      "name": "getPages",
       "file": "getpages-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Public Sayfaları Al",
+      "name": "getPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bilgilerini Al",
+      "name": "getUsersInfo",
       "file": "getusersinfo-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Sayfayı Güncelle",
+      "name": "migratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
+      "name": "patchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
     {
-      "name": "Bekleyen Webhook Olayını Sil",
+      "name": "undoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
+      "name": "deletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
       "subCat": "Bekleyen Webhook Olayları",
       "type": "api"
     },
     {
-      "name": "Bekleyen Webhook Olay Sayısını Al",
+      "name": "getPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
       "subCat": "Bekleyen Webhook Olayları",
       "type": "api"
     },
     {
-      "name": "Bekleyen Webhook Olaylarını Al",
+      "name": "getPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
       "subCat": "Bekleyen Webhook Olayları",
       "type": "api"
     },
     {
-      "name": "Soru Yapılandırması Oluştur",
+      "name": "createPollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "deletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "getPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "getPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "deletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "getPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "getPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "patchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "putPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "votePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "createQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
       "subCat": "Soru Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Soru Yapılandırmasını Sil",
+      "name": "deleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
       "subCat": "Soru Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Soru Yapılandırmasını Al",
+      "name": "getQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
       "subCat": "Soru Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Soru Yapılandırmalarını Al",
+      "name": "getQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
       "subCat": "Soru Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Soru Yapılandırmasını Güncelle",
+      "name": "updateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
       "subCat": "Soru Yapılandırmaları",
       "type": "api"
     },
     {
-      "name": "Soru Sonucu Oluştur",
+      "name": "createQuestionResult",
       "file": "createquestionresult-api-generated.md",
       "subCat": "Soru Sonuçları",
       "type": "api"
     },
     {
-      "name": "Soru Sonucunu Sil",
+      "name": "deleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
       "subCat": "Soru Sonuçları",
       "type": "api"
     },
     {
-      "name": "Soru Sonucunu Al",
+      "name": "getQuestionResult",
       "file": "getquestionresult-api-generated.md",
       "subCat": "Soru Sonuçları",
       "type": "api"
     },
     {
-      "name": "Soru Sonuçlarını Al",
+      "name": "getQuestionResults",
       "file": "getquestionresults-api-generated.md",
       "subCat": "Soru Sonuçları",
       "type": "api"
     },
     {
-      "name": "Soru Sonucunu Güncelle",
+      "name": "updateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
       "subCat": "Soru Sonuçları",
       "type": "api"
     },
     {
-      "name": "Soru Sonuçlarını Topla",
+      "name": "aggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
-      "subCat": "Soru Sonuçları Toplama",
+      "subCat": "Soru Sonuçlarının Toplanması",
       "type": "api"
     },
     {
-      "name": "Toplu Soru Sonuçları Toplama",
+      "name": "bulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
-      "subCat": "Soru Sonuçları Toplama",
+      "subCat": "Soru Sonuçlarının Toplanması",
       "type": "api"
     },
     {
-      "name": "Yorumları Soru Sonuçlarıyla Birleştir",
+      "name": "combineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
-      "subCat": "Soru Sonuçları Toplama",
+      "subCat": "Soru Sonuçlarının Toplanması",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcısı Ekle",
+      "name": "addSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcısını Sil",
+      "name": "deleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcısını E-posta ile Al",
+      "name": "getSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcısını ID ile Al",
+      "name": "getSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcılarını Al",
+      "name": "getSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcısını Güncelle",
+      "name": "patchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "SSO Kullanıcısını Yerleştir",
+      "name": "putSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "SSO Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Abonelik Oluştur",
+      "name": "createSubscription",
       "file": "createsubscription-api-generated.md",
       "subCat": "Abonelikler",
       "type": "api"
     },
     {
-      "name": "Aboneliği Sil",
+      "name": "deleteSubscription",
       "file": "deletesubscription-api-generated.md",
       "subCat": "Abonelikler",
       "type": "api"
     },
     {
-      "name": "Abonelikleri Al",
+      "name": "getSubscriptions",
       "file": "getsubscriptions-api-generated.md",
       "subCat": "Abonelikler",
       "type": "api"
     },
     {
-      "name": "Aboneliği Güncelle",
+      "name": "updateSubscription",
       "file": "updatesubscription-api-generated.md",
       "subCat": "Abonelikler",
       "type": "api"
     },
     {
-      "name": "Kiracı Günlük Kullanımlarını Al",
+      "name": "getTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
       "subCat": "Kiracı Günlük Kullanımı",
       "type": "api"
     },
     {
-      "name": "Kiracı Paketi Oluştur",
+      "name": "createTenantPackage",
       "file": "createtenantpackage-api-generated.md",
       "subCat": "Kiracı Paketleri",
       "type": "api"
     },
     {
-      "name": "Kiracı Paketini Sil",
+      "name": "deleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
       "subCat": "Kiracı Paketleri",
       "type": "api"
     },
     {
-      "name": "Kiracı Paketini Al",
+      "name": "getTenantPackage",
       "file": "gettenantpackage-api-generated.md",
       "subCat": "Kiracı Paketleri",
       "type": "api"
     },
     {
-      "name": "Kiracı Paketlerini Al",
+      "name": "getTenantPackages",
       "file": "gettenantpackages-api-generated.md",
       "subCat": "Kiracı Paketleri",
       "type": "api"
     },
     {
-      "name": "Kiracı Paketini Değiştir",
+      "name": "replaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
       "subCat": "Kiracı Paketleri",
       "type": "api"
     },
     {
-      "name": "Kiracı Paketini Güncelle",
+      "name": "updateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
       "subCat": "Kiracı Paketleri",
       "type": "api"
     },
     {
-      "name": "Kiracı Kullanıcısı Oluştur",
+      "name": "createTenantUser",
       "file": "createtenantuser-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Kiracı Kullanıcısını Sil",
+      "name": "deleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Kiracı Kullanıcısını Al",
+      "name": "getTenantUser",
       "file": "gettenantuser-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Kiracı Kullanıcılarını Al",
+      "name": "getTenantUsers",
       "file": "gettenantusers-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Kiracı Kullanıcısını Değiştir",
+      "name": "replaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Giriş Bağlantısı Gönder",
+      "name": "sendLoginLink",
       "file": "sendloginlink-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Kiracı Kullanıcısını Güncelle",
+      "name": "updateTenantUser",
       "file": "updatetenantuser-api-generated.md",
       "subCat": "Kiracı Kullanıcıları",
       "type": "api"
     },
     {
-      "name": "Kiracı Oluştur",
+      "name": "createTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "Kiracılar",
       "type": "api"
     },
     {
-      "name": "Kiracıyı Sil",
+      "name": "deleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "Kiracılar",
       "type": "api"
     },
     {
-      "name": "Kiracıyı Al",
+      "name": "getTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "Kiracılar",
       "type": "api"
     },
     {
-      "name": "Kiracıları Al",
+      "name": "getTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "Kiracılar",
       "type": "api"
     },
     {
-      "name": "Kiracıyı Güncelle",
+      "name": "updateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "Kiracılar",
       "type": "api"
     },
     {
-      "name": "Bilet Durumunu Değiştir",
+      "name": "changeTicketState",
       "file": "changeticketstate-api-generated.md",
-      "subCat": "Biletler",
+      "subCat": "Destek Talepleri",
       "type": "api"
     },
     {
-      "name": "Bilet Oluştur",
+      "name": "createTicket",
       "file": "createticket-api-generated.md",
-      "subCat": "Biletler",
+      "subCat": "Destek Talepleri",
       "type": "api"
     },
     {
-      "name": "Bileti Al",
+      "name": "getTicket",
       "file": "getticket-api-generated.md",
-      "subCat": "Biletler",
+      "subCat": "Destek Talepleri",
       "type": "api"
     },
     {
-      "name": "Biletleri Al",
+      "name": "getTickets",
       "file": "gettickets-api-generated.md",
-      "subCat": "Biletler",
+      "subCat": "Destek Talepleri",
       "type": "api"
     },
     {
-      "name": "Çevirileri Al",
+      "name": "getTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "Çeviriler",
       "type": "api"
     },
     {
-      "name": "Resim Yükle",
+      "name": "uploadImage",
       "file": "uploadimage-api-generated.md",
-      "subCat": "Resim Yükleme",
+      "subCat": "Görsel Yükleme",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozet İlerlemesini ID ile Al",
+      "name": "getUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
       "subCat": "Kullanıcı Rozet İlerlemesi",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozet İlerlemesini Kullanıcı ID ile Al",
+      "name": "getUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
       "subCat": "Kullanıcı Rozet İlerlemesi",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozet İlerleme Listesini Al",
+      "name": "getUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
       "subCat": "Kullanıcı Rozet İlerlemesi",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozeti Oluştur",
+      "name": "createUserBadge",
       "file": "createuserbadge-api-generated.md",
       "subCat": "Kullanıcı Rozetleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozetini Sil",
+      "name": "deleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
       "subCat": "Kullanıcı Rozetleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozetini Al",
+      "name": "getUserBadge",
       "file": "getuserbadge-api-generated.md",
       "subCat": "Kullanıcı Rozetleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozetlerini Al",
+      "name": "getUserBadges",
       "file": "getuserbadges-api-generated.md",
       "subCat": "Kullanıcı Rozetleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Rozetini Güncelle",
+      "name": "updateUserBadge",
       "file": "updateuserbadge-api-generated.md",
       "subCat": "Kullanıcı Rozetleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirim Sayısını Al",
+      "name": "getUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirimlerini Al",
+      "name": "getUserNotifications",
       "file": "getusernotifications-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirim Sayısını Sıfırla",
+      "name": "resetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirimlerini Sıfırla",
+      "name": "resetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirim Yorum Abonelik Durumunu Güncelle",
+      "name": "updateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirim Sayfa Abonelik Durumunu Güncelle",
+      "name": "updateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Bildirim Durumunu Güncelle",
+      "name": "updateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
       "subCat": "Kullanıcı Bildirimleri",
       "type": "api"
     },
     {
-      "name": "Kullanıcı Durumlarını Al",
+      "name": "getUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Kullanıcı Durumları",
+      "subCat": "Kullanıcı Çevrimiçi Durumu",
       "type": "api"
     },
     {
-      "name": "Kullanıcıları Ara",
+      "name": "searchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "Kullanıcı Arama",
       "type": "api"
     },
     {
-      "name": "Kullanıcıyı Al",
+      "name": "getUser",
       "file": "getuser-api-generated.md",
       "subCat": "Kullanıcılar",
       "type": "api"
     },
     {
-      "name": "Oy Oluştur",
+      "name": "createVote",
       "file": "createvote-api-generated.md",
       "subCat": "Oylar",
       "type": "api"
     },
     {
-      "name": "Oy Sil",
+      "name": "deleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "Oylar",
       "type": "api"
     },
     {
-      "name": "Oyları Al",
+      "name": "getVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "Oylar",
       "type": "api"
     },
     {
-      "name": "Kullanıcı İçin Oyları Al",
+      "name": "getVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Oylar",
+      "type": "api"
+    },
+    {
+      "name": "createWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhook'lar",
+      "type": "api"
+    },
+    {
+      "name": "deleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhook'lar",
+      "type": "api"
+    },
+    {
+      "name": "getWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhook'lar",
+      "type": "api"
+    },
+    {
+      "name": "getWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhook'lar",
       "type": "api"
     }
   ]

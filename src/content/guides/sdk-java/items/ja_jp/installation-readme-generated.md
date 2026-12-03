@@ -20,21 +20,21 @@
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- コアライブラリ(SSOを含む) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- PubSubライブラリ(ライブイベント用) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,13 +53,13 @@ repositories {
 
 dependencies {
     // APIクライアント
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
     // コアライブラリ(SSOを含む)
-    implementation "com.fastcomments:core:3.1.2"
+    implementation "com.fastcomments:core:4.0.0"
     
     // PubSubライブラリ(ライブイベント用)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
@@ -71,7 +71,7 @@ dependencies {
 - [SSOの例を含むコアライブラリのドキュメント](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
 - [PubSubライブラリのドキュメント](https://github.com/FastComments/fastcomments-java/blob/main/pubsub/README.md)
 
-### 公開APIとセキュアAPI
+### 公開APIと保護されたAPI
 
 APIクライアントには、`DefaultApi`、`PublicApi`、`ModerationApi`の3つのクラスがあります。`DefaultApi`にはAPIキーが必要なメソッドが含まれており、`PublicApi`には認証なしでブラウザやモバイルデバイスなどから直接実行できるメソッドが含まれています。
 

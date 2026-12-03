@@ -4,6 +4,7 @@
 |------|------|----------|-------------|
 | tenantId | string | हाँ |  |
 | urlId | string | हाँ |  |
+| options | GetV1PageLikesOptions | नहीं |  |
 
 ## प्रतिक्रिया
 
@@ -13,8 +14,15 @@
 
 [inline-code-attrs-start title = 'getV1PageLikes उदाहरण'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (response, httpResponse) = client.getV1PageLikes(tenantId = "my-tenant-123", urlId = "news/article-title")
+let (response, httpResponse) = client.getV1PageLikes(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV1PageLikesOptions()
+)
+
 if response.isSome:
   let pageLikes = response.get()
-  # pageLikes का आवश्यकतानुसार उपयोग करें
+  echo "Page likes retrieved successfully"
+else:
+  echo "Failed to retrieve page likes: ", httpResponse.status
 [inline-code-end]

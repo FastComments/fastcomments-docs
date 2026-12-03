@@ -1,16 +1,17 @@
-## Parameters
+## Parametreler
 
-| İsim | Tür | Konum | Gerekli | Açıklama |
+| Ad | Tür | Konum | Zorunlu | Açıklama |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Evet |  |
 | urlId | string | query | Evet |  |
 | title | string | query | Hayır |  |
+| sso | string | query | Hayır |  |
 
-## Response
+## Yanıt
 
 Döndürür: `CreateV1PageReact`
 
-## Example
+## Örnek
 
 [inline-code-attrs-start title = 'createV1PageReact Örneği'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -20,9 +21,10 @@ final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
 final title = title_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.createV1PageReact(tenantId, urlId, title);
+    final result = api_instance.createV1PageReact(tenantId, urlId, CreateV1PageReactOptions(title: title, sso: sso));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createV1PageReact: $e\n');

@@ -1,15 +1,16 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
-SSO pomoćnici su uključeni u paket (`package:fastcomments_dart/sso/...`).
+SSO pomoćne funkcije uključene su u paket (`package:fastcomments_dart/sso/...`).
 
 Klijent izlaže tri API klase:
 
-- `DefaultApi` – metode autentificirane API ključem za upotrebu na poslužitelju.
-- `PublicApi` – javne metode koje ne zahtijevaju API ključ, sigurne za preglednike i mobilne klijente.
-- `ModerationApi` – opsežan skup API-ja za moderaciju u stvarnom vremenu i brzu moderaciju. Svaka metoda `ModerationApi` prima parametar `sso` i može se autentificirati putem SSO-a ili kolačića sesije FastComments.com.
+- `DefaultApi` - metode autentificirane API ključem za upotrebu na strani poslužitelja.
+- `PublicApi` - javne metode kojima nije potreban API ključ, sigurne za preglednik i
+  mobilne klijente.
+- `ModerationApi` - opsežan skup API-ja za moderaciju u stvarnom vremenu i brzu moderaciju. Svaka metoda `ModerationApi` prima `sso` parametar i može se autentificirati putem SSO-a ili FastComments.com kolačića sesije.
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

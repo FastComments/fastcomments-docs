@@ -1,31 +1,35 @@
-요청
+req
 tenantId
 afterId
 
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| afterId | string | No |  |
-| limit | number | No |  |
-| tags | Array<string> | No |  |
+| tenantId | string | 예 |  |
+| afterId | string | 아니요 |  |
+| limit | number | 아니요 |  |
+| tags | Array<string> | 아니요 |  |
 
 ## 응답
 
-반환: [`GetFeedPostsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetFeedPostsResponse.ts)
+반환값: [`GetFeedPostsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetFeedPostsResponse.ts)
 
-## 예시
+## 예제
 
 [inline-code-attrs-start title = 'getFeedPosts 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function loadFeed() {
-  const tenantId: string = '123e4567-e89b-12d3-a456-426614174000';
-  const afterId: string = 'post_987654321';
-  const limit: number = 25;
-  const tags: string[] = ['technology', 'innovation'];
-  const response: GetFeedPostsResponse = await getFeedPosts(tenantId, afterId, limit, tags);
-  console.log(response);
-}
-loadFeed();
+const tenantId: string = 'signin-titan-space';
+
+const response: GetFeedPostsResponse = await getFeedPosts(tenantId, 'post-987654', 20, ['announcement', 'tech']);
+
+const status: APIStatus = response.status;
+
+const posts: APIFeedPost[] = response.posts;
+
+const firstMedia: FeedPostMediaItem | undefined = posts[0]?.media?.[0];
+
+const firstLink: FeedPostLink | undefined = posts[0]?.links?.[0];
+
+console.log(status, posts.length, firstMedia, firstLink);
 [inline-code-end]

@@ -2,39 +2,32 @@
 
 | 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| userId | string | No |  |
-| urlId | string | No |  |
-| fromCommentId | string | No |  |
-| viewed | boolean | No |  |
-| type | string | No |  |
-| skip | number | No |  |
+| tenantId | string | はい |  |
+| userId | string | いいえ |  |
+| urlId | string | いいえ |  |
+| fromCommentId | string | いいえ |  |
+| viewed | boolean | いいえ |  |
+| type | string | いいえ |  |
+| skip | number | いいえ |  |
 
 ## レスポンス
 
-返却: [`GetNotificationsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetNotificationsResponse.ts)
+戻り値: [`GetNotificationsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetNotificationsResponse.ts)
 
 ## 例
 
 [inline-code-attrs-start title = 'getNotifications の例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchNotifications(): Promise<void> {
-  const tenantId: string = "tenant_42";
-  const userId: string = "user_1001";
-  const urlId: string = "url_2023";
-  const viewed: boolean = true;
-  const skip: number = 0;
+const tenantId: string = '5620fd2b9d35b01234c98765';
 
-  const notifications: GetNotificationsResponse = await getNotifications(
-    tenantId,
-    userId,
-    urlId,
-    undefined,
-    viewed,
-    undefined,
-    skip
-  );
+const response: GetNotificationsResponse = await getNotifications(tenantId, 'user_abc123', 'https://example.com/blog/post-1', undefined, false, 'reply', 10);
 
-  console.log(notifications);
+const notifications: APIUserNotification[] = response.notifications;
+const status: APIStatus = response.status;
+
+for (const notification of notifications) {
+  const objectType: NotificationObjectType = notification.objectType;
+  const type: NotificationType = notification.type;
+  console.log(`${type} notification on ${objectType}: ${notification.commentHTML ?? ''}`);
 }
 [inline-code-end]

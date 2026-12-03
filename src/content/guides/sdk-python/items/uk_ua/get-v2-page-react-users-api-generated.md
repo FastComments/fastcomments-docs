@@ -1,10 +1,11 @@
 ## Параметри
 
-| Назва | Тип | Location | Обов'язково | Опис |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
 | id | string | query | Так |  |
+| sso | string | query | Ні |  |
 
 ## Відповідь
 
@@ -19,23 +20,24 @@ from client.models.get_v2_page_react_users_response import GetV2PageReactUsersRe
 from client.rest import ApiException
 from pprint import pprint
 
-# Визначення хоста необов'язкове і за замовчуванням встановлено на https://fastcomments.com
-# Див. configuration.py для списку всіх підтримуваних параметрів конфігурації.
+# Визначення хоста є необов'язковим і за замовчуванням використовується https://fastcomments.com
+# Дивіться configuration.py для списку всіх підтримуваних параметрів конфігурації.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Відкрийте контекст із екземпляром API-клієнта
+# Увійдіть у контекст з екземпляром API-клієнта
 with client.ApiClient(configuration) as api_client:
     # Створіть екземпляр класу API
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
     id = 'id_example' # str | 
+    sso = 'sso_example' # str |  (необов'язково)
 
     try:
-        api_response = api_instance.get_v2_page_react_users(tenant_id, url_id, id)
+        api_response = api_instance.get_v2_page_react_users(tenant_id, url_id, id, sso=sso)
         print("The response of PublicApi->get_v2_page_react_users:\n")
         pprint(api_response)
     except Exception as e:

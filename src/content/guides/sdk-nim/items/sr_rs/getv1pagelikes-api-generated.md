@@ -1,9 +1,10 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
-|------|------|----------|------|
+| Назив | Тип | Обавезно | Опис |
+|------|------|----------|-------------|
 | tenantId | string | Да |  |
 | urlId | string | Да |  |
+| options | GetV1PageLikesOptions | Не |  |
 
 ## Одговор
 
@@ -11,10 +12,17 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Пример getV1PageLikes'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за getV1PageLikes'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (response, httpResponse) = client.getV1PageLikes(tenantId = "my-tenant-123", urlId = "news/article-title")
+let (response, httpResponse) = client.getV1PageLikes(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV1PageLikesOptions()
+)
+
 if response.isSome:
   let pageLikes = response.get()
-  # користите pageLikes по потреби
+  echo "Page likes retrieved successfully"
+else:
+  echo "Failed to retrieve page likes: ", httpResponse.status
 [inline-code-end]

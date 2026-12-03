@@ -1,11 +1,12 @@
 ## パラメータ
 
-| 名前 | タイプ | 場所 | 必須 | 説明 |
+| 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| id | string | query | Yes |  |
-| title | string | query | No |  |
+| tenantId | string | path | はい |  |
+| urlId | string | query | はい |  |
+| id | string | query | はい |  |
+| title | string | query | いいえ |  |
+| sso | string | query | いいえ |  |
 
 ## レスポンス
 
@@ -22,18 +23,21 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
     // カスタム HTTP クライアントを使用したい場合は、`GuzzleHttp\ClientInterface` を実装したクライアントを渡してください。
-    // これはオプションで、デフォルトでは `GuzzleHttp\Client` が使用されます。
+    // これは省略可能で、デフォルトでは `GuzzleHttp\Client` が使用されます。
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // 文字列
-$url_id = 'url_id_example'; // 文字列
-$id = 'id_example'; // 文字列
-$title = 'title_example'; // 文字列
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
+$id = 'id_example'; // string
+$options = [
+    'title' => 'title_example', // string
+    'sso' => 'sso_example', // string
+];
 
 
 try {
-    $result = $apiInstance->createV2PageReact($tenant_id, $url_id, $id, $title);
+    $result = $apiInstance->createV2PageReact($tenant_id, $url_id, $id, $options);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->createV2PageReact: ', $e->getMessage(), PHP_EOL;

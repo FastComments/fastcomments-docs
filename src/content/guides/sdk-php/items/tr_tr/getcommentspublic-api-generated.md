@@ -4,7 +4,7 @@ urlId
 
 ## Parametreler
 
-| Ad | Tür | Konum | Gerekli | Açıklama |
+| Ad | Tür | Konum | Zorunlu | Açıklama |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Evet |  |
 | urlId | string | query | Evet |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Hayır |  |
 | afterCommentId | string | query | Hayır |  |
 | beforeCommentId | string | query | Hayır |  |
+| questionId | string | query | Hayır |  |
+| questionValue | integer | query | Hayır |  |
 
 ## Yanıt
 
@@ -49,7 +51,7 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Özel bir HTTP istemcisi kullanmak istiyorsanız, `GuzzleHttp\ClientInterface`'i uygulayan istemcinizi geçirin.
+    // Özel bir http istemcisi kullanmak isterseniz, `GuzzleHttp\ClientInterface` uygulayan istemcinizi iletin.
     // Bu isteğe bağlıdır, varsayılan olarak `GuzzleHttp\Client` kullanılacaktır.
     new GuzzleHttp\Client()
 );
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

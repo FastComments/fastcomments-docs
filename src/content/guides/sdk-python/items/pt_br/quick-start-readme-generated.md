@@ -122,7 +122,7 @@ sso_token = sso.create_token()
 O módulo `pubsub` permite assinar eventos de comentários em tempo real (novos comentários, votos, edições, notificações, etc.) por meio de um WebSocket, espelhando o `LiveEventSubscriber` do SDK Java do FastComments. Ele requer o extra `pubsub`, que adiciona um cliente WebSocket sobre o cliente de API gerado:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -156,7 +156,7 @@ O subscriber executa a conexão em uma thread daemon em segundo plano, reconecta
 ### Problemas Comuns
 
 1. **Erro 401 "missing-api-key"**: Certifique-se de ter definido `config.api_key = {"api_key": "YOUR_KEY"}` antes de criar a instância do DefaultApi.
-2. **Classe de API errada**: Use `DefaultApi` para requisições autenticadas do lado do servidor, `PublicApi` para requisições públicas/do lado do cliente e `ModerationApi` para requisições do painel do moderador.
+2. **Classe de API errada**: Use `DefaultApi` para requisições autenticadas no lado do servidor, `PublicApi` para requisições públicas/do lado do cliente e `ModerationApi` para requisições do painel do moderador.
 3. **Erros de importação**: Certifique-se de estar importando do módulo correto:
    - Cliente da API: `from client import ...`
    - Utilitários SSO: `from sso import ...`

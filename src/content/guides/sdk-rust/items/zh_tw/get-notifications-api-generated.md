@@ -1,32 +1,34 @@
 ## 參數
 
-| 名稱 | 類型 | 必需 | 描述 |
+| 名稱 | 類型 | 必填 | 說明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| user_id | String | No |  |
-| url_id | String | No |  |
-| from_comment_id | String | No |  |
-| viewed | bool | No |  |
-| skip | f64 | No |  |
+| tenant_id | String | 是 |  |
+| user_id | String | 否 |  |
+| url_id | String | 否 |  |
+| from_comment_id | String | 否 |  |
+| viewed | bool | 否 |  |
+| skip | f64 | 否 |  |
 
 ## 回應
 
-返回：[`GetNotificationsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_notifications_response.rs)
+回傳：[`GetNotificationsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_notifications_response.rs)
 
 ## 範例
 
 [inline-code-attrs-start title = 'get_notifications 範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_notifications(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetNotificationsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        user_id: Some("user-123".to_string()),
-        url_id: Some("news/article".to_string()),
-        from_comment_id: Some("cmt-456".to_string()),
-        viewed: Some(true),
-        skip: Some(0.0),
-    };
-    let _response = get_notifications(configuration, params).await?;
-    Ok(())
+let params = GetNotificationsParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    user_id: Some("user_88273".to_string()),
+    url_id: Some("news/article".to_string()),
+    from_comment_id: Some("comment_52910".to_string()),
+    viewed: Some(false),
+    skip: Some(0.0),
+};
+
+let notifications = get_notifications(&configuration, params).await?;
+
+for notification in notifications.notifications.iter() {
+    println!("Notification {}: {:?}", notification.id, notification.notification_type);
 }
 [inline-code-end]

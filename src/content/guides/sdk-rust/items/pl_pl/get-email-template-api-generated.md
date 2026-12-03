@@ -1,9 +1,9 @@
 ## Parametry
 
-| Name | Type | Required | Description |
+| Nazwa | Typ | Wymagany | Opis |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | Tak |  |
+| id | String | Tak |  |
 
 ## Odpowiedź
 
@@ -11,14 +11,25 @@ Zwraca: [`GetEmailTemplateResponse`](https://github.com/FastComments/fastcomment
 
 ## Przykład
 
-[inline-code-attrs-start title = 'get_email_template Przykład'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład get_email_template'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_template() -> Result<(), Error> {
-    let params: GetEmailTemplateParams = GetEmailTemplateParams {
+async fn fetch_email_template_example() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
+    let params = GetEmailTemplateParams {
         tenant_id: "acme-corp-tenant".to_string(),
-        id: "welcome-email".to_string(),
+        id: "new-comment-notification".to_string(),
     };
-    let _response = get_email_template(&configuration, params).await?;
+
+    let response: GetEmailTemplateResponse = get_email_template(&configuration, params).await?;
+    let status = response.status;
+    let template = response.custom_email_template;
+
+    println!("template status: {}", status == "success");
+    if let Some(subject) = template.subject {
+        println!("template subject: {}", subject);
+    }
+
     Ok(())
 }
 [inline-code-end]

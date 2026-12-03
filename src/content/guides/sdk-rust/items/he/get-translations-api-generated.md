@@ -1,28 +1,29 @@
 ## פרמטרים
 
-| שם | סוג | נדרש | תיאור |
+| שם | סוג | חובה | תיאור |
 |------|------|----------|-------------|
-| namespace | String | Yes |  |
-| component | String | Yes |  |
-| locale | String | No |  |
-| use_full_translation_ids | bool | No |  |
+| namespace | String | כן |  |
+| component | String | כן |  |
+| locale | String | לא |  |
+| use_full_translation_ids | bool | לא |  |
 
-## תגובה
+## תשובה
 
-Returns: [`GetTranslationsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_translations_response.rs)
+מחזיר: [`GetTranslationsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_translations_response.rs)
 
 ## דוגמה
 
 [inline-code-attrs-start title = 'דוגמת get_translations'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_translations() -> Result<(), Error> {
+async fn example() -> Result<GetTranslationsResponse, Error> {
     let params = GetTranslationsParams {
-        namespace: "acme-corp-tenant".to_string(),
-        component: "news/article".to_string(),
-        locale: Some("en-US".to_string()),
+        namespace: "fastcomments".to_string(),
+        component: "comment-widget".to_string(),
+        locale: Some("es-MX".to_string()),
         use_full_translation_ids: Some(true),
     };
-    let _response: GetTranslationsResponse = get_translations(&configuration, params).await?;
-    Ok(())
+
+    let response = get_translations(&configuration, params).await?;
+    Ok(response)
 }
 [inline-code-end]

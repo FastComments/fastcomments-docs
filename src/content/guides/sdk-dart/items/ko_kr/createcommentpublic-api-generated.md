@@ -1,20 +1,21 @@
 ## 매개변수
 
-| 이름 | 유형 | 위치 | 필수 | 설명 |
+| 이름 | 타입 | 위치 | 필수 | 설명 |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| broadcastId | string | query | Yes |  |
-| sessionId | string | query | No |  |
-| sso | string | query | No |  |
+| tenantId | string | path | 예 |  |
+| urlId | string | query | 예 |  |
+| broadcastId | string | query | 예 |  |
+| sessionId | string | query | 아니요 |  |
+| sso | string | query | 아니요 |  |
+| locale | string | query | 아니요 |  |
 
 ## 응답
 
-반환: `SaveCommentsResponseWithPresence`
+반환값: `SaveCommentsResponseWithPresence`
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'createCommentPublic 예시'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'createCommentPublic 예제'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
@@ -25,9 +26,10 @@ final broadcastId = broadcastId_example; // String |
 final commentData = CommentData(); // CommentData | 
 final sessionId = sessionId_example; // String | 
 final sso = sso_example; // String | 
+final locale = locale_example; // String | 
 
 try {
-    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso));
+    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso, locale: locale));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createCommentPublic: $e\n');

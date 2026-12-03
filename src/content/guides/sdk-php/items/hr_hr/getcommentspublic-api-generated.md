@@ -5,35 +5,37 @@ urlId
 ## Parametri
 
 | Naziv | Tip | Lokacija | Obavezno | Opis |
-|------|------|----------|----------|------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| page | integer | query | No |  |
-| direction | string | query | No |  |
-| sso | string | query | No |  |
-| skip | integer | query | No |  |
-| skipChildren | integer | query | No |  |
-| limit | integer | query | No |  |
-| limitChildren | integer | query | No |  |
-| countChildren | boolean | query | No |  |
-| fetchPageForCommentId | string | query | No |  |
-| includeConfig | boolean | query | No |  |
-| countAll | boolean | query | No |  |
-| includei10n | boolean | query | No |  |
-| locale | string | query | No |  |
-| modules | string | query | No |  |
-| isCrawler | boolean | query | No |  |
-| includeNotificationCount | boolean | query | No |  |
-| asTree | boolean | query | No |  |
-| maxTreeDepth | integer | query | No |  |
-| useFullTranslationIds | boolean | query | No |  |
-| parentId | string | query | No |  |
-| searchText | string | query | No |  |
-| hashTags | array | query | No |  |
-| userId | string | query | No |  |
-| customConfigStr | string | query | No |  |
-| afterCommentId | string | query | No |  |
-| beforeCommentId | string | query | No |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Da |  |
+| urlId | string | query | Da |  |
+| page | integer | query | Ne |  |
+| direction | string | query | Ne |  |
+| sso | string | query | Ne |  |
+| skip | integer | query | Ne |  |
+| skipChildren | integer | query | Ne |  |
+| limit | integer | query | Ne |  |
+| limitChildren | integer | query | Ne |  |
+| countChildren | boolean | query | Ne |  |
+| fetchPageForCommentId | string | query | Ne |  |
+| includeConfig | boolean | query | Ne |  |
+| countAll | boolean | query | Ne |  |
+| includei10n | boolean | query | Ne |  |
+| locale | string | query | Ne |  |
+| modules | string | query | Ne |  |
+| isCrawler | boolean | query | Ne |  |
+| includeNotificationCount | boolean | query | Ne |  |
+| asTree | boolean | query | Ne |  |
+| maxTreeDepth | integer | query | Ne |  |
+| useFullTranslationIds | boolean | query | Ne |  |
+| parentId | string | query | Ne |  |
+| searchText | string | query | Ne |  |
+| hashTags | array | query | Ne |  |
+| userId | string | query | Ne |  |
+| customConfigStr | string | query | Ne |  |
+| afterCommentId | string | query | Ne |  |
+| beforeCommentId | string | query | Ne |  |
+| questionId | string | query | Ne |  |
+| questionValue | integer | query | Ne |  |
 
 ## Odgovor
 
@@ -41,7 +43,7 @@ Vraća: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/Fast
 
 ## Primjer
 
-[inline-code-attrs-start title = 'getCommentsPublic Primjer'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getCommentsPublic primjer'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,8 +51,8 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Ako želite koristiti prilagođeni HTTP klijent, proslijedite svoj klijent koji implementira `GuzzleHttp\ClientInterface`.
-    // Ovo je opcionalno, `GuzzleHttp\Client` će se koristiti kao zadano.
+    // Ako želite koristiti vlastiti http klijent, proslijedite svoj klijent koji implementira `GuzzleHttp\ClientInterface`.
+    // Ovo je opcionalno, `GuzzleHttp\Client` će se koristiti kao zadani.
     new GuzzleHttp\Client()
 );
 
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

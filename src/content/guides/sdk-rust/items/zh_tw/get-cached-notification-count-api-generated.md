@@ -2,24 +2,32 @@
 
 | 名稱 | 類型 | 必填 | 說明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | 是 |  |
+| id | String | 是 |  |
 
 ## 回應
 
-回傳: [`GetCachedNotificationCountResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_cached_notification_count_response.rs)
+回傳:[`GetCachedNotificationCountResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_cached_notification_count_response.rs)
 
 ## 範例
 
-[inline-code-attrs-start title = '取得快取通知計數範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_cached_notification_count 範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_notification_count() -> Result<(), Error> {
-    let params = GetCachedNotificationCountParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let response = get_cached_notification_count(&configuration, params).await?;
-    let _ = response.user_notification_count;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetCachedNotificationCountParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("user-8f4c2a91"),
+};
+
+match get_cached_notification_count(&configuration, params).await {
+    Ok(response) => {
+        if let Some(count) = response.count {
+            println!("Notification count: {}", count);
+        }
+    }
+    Err(err) => {
+        eprintln!("Failed to fetch notification count: {:?}", err);
+    }
 }
 [inline-code-end]

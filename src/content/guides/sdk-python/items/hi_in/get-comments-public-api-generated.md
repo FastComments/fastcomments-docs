@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | नहीं |  |
 | afterCommentId | string | query | नहीं |  |
 | beforeCommentId | string | query | नहीं |  |
+| questionId | string | query | नहीं |  |
+| questionValue | integer | query | नहीं |  |
 
 ## प्रतिक्रिया
 
@@ -50,48 +52,50 @@ from client.models.sort_directions import SortDirections
 from client.rest import ApiException
 from pprint import pprint
 
-# होस्ट को परिभाषित करना वैकल्पिक है और यह डिफ़ॉल्ट रूप से https://fastcomments.com होता है
-# सभी समर्थित कॉन्फ़िगरेशन पैरामीटर की सूची के लिए configuration.py देखें।
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# API क्लाइंट के इंस्टेंस के साथ एक कॉन्टेक्स्ट दर्ज करें
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # API क्लास का एक इंस्टेंस बनाएं
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
-    page = 56 # int |  (वैकल्पिक)
-    direction = client.SortDirections() # SortDirections |  (वैकल्पिक)
-    sso = 'sso_example' # str |  (वैकल्पिक)
-    skip = 56 # int |  (वैकल्पिक)
-    skip_children = 56 # int |  (वैकल्पिक)
-    limit = 56 # int |  (वैकल्पिक)
-    limit_children = 56 # int |  (वैकल्पिक)
-    count_children = True # bool |  (वैकल्पिक)
-    fetch_page_for_comment_id = 'fetch_page_for_comment_id_example' # str |  (वैकल्पिक)
-    include_config = True # bool |  (वैकल्पिक)
-    count_all = True # bool |  (वैकल्पिक)
-    includei10n = True # bool |  (वैकल्पिक)
-    locale = 'locale_example' # str |  (वैकल्पिक)
-    modules = 'modules_example' # str |  (वैकल्पिक)
-    is_crawler = True # bool |  (वैकल्पिक)
-    include_notification_count = True # bool |  (वैकल्पिक)
-    as_tree = True # bool |  (वैकल्पिक)
-    max_tree_depth = 56 # int |  (वैकल्पिक)
-    use_full_translation_ids = True # bool |  (वैकल्पिक)
-    parent_id = 'parent_id_example' # str |  (वैकल्पिक)
-    search_text = 'search_text_example' # str |  (वैकल्पिक)
-    hash_tags = ['hash_tags_example'] # List[str] |  (वैकल्पिक)
-    user_id = 'user_id_example' # str |  (वैकल्पिक)
-    custom_config_str = 'custom_config_str_example' # str |  (वैकल्पिक)
-    after_comment_id = 'after_comment_id_example' # str |  (वैकल्पिक)
-    before_comment_id = 'before_comment_id_example' # str |  (वैकल्पिक)
+    page = 56 # int |  (optional)
+    direction = client.SortDirections() # SortDirections |  (optional)
+    sso = 'sso_example' # str |  (optional)
+    skip = 56 # int |  (optional)
+    skip_children = 56 # int |  (optional)
+    limit = 56 # int |  (optional)
+    limit_children = 56 # int |  (optional)
+    count_children = True # bool |  (optional)
+    fetch_page_for_comment_id = 'fetch_page_for_comment_id_example' # str |  (optional)
+    include_config = True # bool |  (optional)
+    count_all = True # bool |  (optional)
+    includei10n = True # bool |  (optional)
+    locale = 'locale_example' # str |  (optional)
+    modules = 'modules_example' # str |  (optional)
+    is_crawler = True # bool |  (optional)
+    include_notification_count = True # bool |  (optional)
+    as_tree = True # bool |  (optional)
+    max_tree_depth = 56 # int |  (optional)
+    use_full_translation_ids = True # bool |  (optional)
+    parent_id = 'parent_id_example' # str |  (optional)
+    search_text = 'search_text_example' # str |  (optional)
+    hash_tags = ['hash_tags_example'] # List[str] |  (optional)
+    user_id = 'user_id_example' # str |  (optional)
+    custom_config_str = 'custom_config_str_example' # str |  (optional)
+    after_comment_id = 'after_comment_id_example' # str |  (optional)
+    before_comment_id = 'before_comment_id_example' # str |  (optional)
+    question_id = 'question_id_example' # str |  (optional)
+    question_value = 56 # int |  (optional)
 
     try:
-        api_response = api_instance.get_comments_public(tenant_id, url_id, GetCommentsPublicOptions(page=page, direction=direction, sso=sso, skip=skip, skip_children=skip_children, limit=limit, limit_children=limit_children, count_children=count_children, fetch_page_for_comment_id=fetch_page_for_comment_id, include_config=include_config, count_all=count_all, includei10n=includei10n, locale=locale, modules=modules, is_crawler=is_crawler, include_notification_count=include_notification_count, as_tree=as_tree, max_tree_depth=max_tree_depth, use_full_translation_ids=use_full_translation_ids, parent_id=parent_id, search_text=search_text, hash_tags=hash_tags, user_id=user_id, custom_config_str=custom_config_str, after_comment_id=after_comment_id, before_comment_id=before_comment_id))
+        api_response = api_instance.get_comments_public(tenant_id, url_id, GetCommentsPublicOptions(page=page, direction=direction, sso=sso, skip=skip, skip_children=skip_children, limit=limit, limit_children=limit_children, count_children=count_children, fetch_page_for_comment_id=fetch_page_for_comment_id, include_config=include_config, count_all=count_all, includei10n=includei10n, locale=locale, modules=modules, is_crawler=is_crawler, include_notification_count=include_notification_count, as_tree=as_tree, max_tree_depth=max_tree_depth, use_full_translation_ids=use_full_translation_ids, parent_id=parent_id, search_text=search_text, hash_tags=hash_tags, user_id=user_id, custom_config_str=custom_config_str, after_comment_id=after_comment_id, before_comment_id=before_comment_id, question_id=question_id, question_value=question_value))
         print("The response of PublicApi->get_comments_public:\n")
         pprint(api_response)
     except Exception as e:

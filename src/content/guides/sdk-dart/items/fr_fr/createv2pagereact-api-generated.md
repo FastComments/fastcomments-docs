@@ -1,15 +1,16 @@
 ## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
+| Nom | Type | Emplacement | Requis | Description |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Oui |  |
 | urlId | string | query | Oui |  |
 | id | string | query | Oui |  |
 | title | string | query | Non |  |
+| sso | string | query | Non |  |
 
 ## Réponse
 
-Retourne : `CreateV1PageReact`
+Retourne : `CreateV1PageReact`
 
 ## Exemple
 
@@ -22,9 +23,10 @@ final tenantId = tenantId_example; // String |
 final urlId = urlId_example; // String | 
 final id = id_example; // String | 
 final title = title_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.createV2PageReact(tenantId, urlId, id, title);
+    final result = api_instance.createV2PageReact(tenantId, urlId, id, CreateV2PageReactOptions(title: title, sso: sso));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createV2PageReact: $e\n');

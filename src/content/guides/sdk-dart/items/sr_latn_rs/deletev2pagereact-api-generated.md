@@ -1,10 +1,11 @@
 ## Parametri
 
-| Ime | Tip | Lokacija | Obavezno | Opis |
+| Naziv | Tip | Lokacija | Obavezno | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | putanja | Da |  |
-| urlId | string | upit | Da |  |
-| id | string | upit | Da |  |
+| tenantId | string | path | Da |  |
+| urlId | string | query | Da |  |
+| id | string | query | Da |  |
+| sso | string | query | Ne |  |
 
 ## Odgovor
 
@@ -20,9 +21,10 @@ final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
 final id = id_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.deleteV2PageReact(tenantId, urlId, id);
+    final result = api_instance.deleteV2PageReact(tenantId, urlId, id, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->deleteV2PageReact: $e\n');

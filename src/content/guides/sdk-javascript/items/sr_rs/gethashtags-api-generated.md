@@ -1,6 +1,6 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
 | tenantId | string | Да |  |
 | page | number | Не |  |
@@ -11,12 +11,18 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'getHashTags Пример'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getHashTags пример'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-corp-123";
-    const page: number = 1;
-    const result: GetHashTagsResponse = await getHashTags(tenantId, page);
-    console.log(result);
-})();
+const tenantId: string = '5a2a5e5d5b6f7a0001234567';
+
+// Позив без опционог page параметра
+const allHashTags: GetHashTagsResponse = await getHashTags(tenantId);
+
+// Позив са опционим page параметром
+const pageTwoHashTags: GetHashTagsResponse = await getHashTags(tenantId, 2);
+
+// Приступ подацима одговора са одговарајућим типовима
+const status: APIStatus = allHashTags.status;
+const firstHashTag: APIHashTag | undefined = allHashTags.hashTags?.[0];
+console.log(status, firstHashTag?.name);
 [inline-code-end]

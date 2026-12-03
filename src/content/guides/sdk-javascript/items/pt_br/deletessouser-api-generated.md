@@ -1,7 +1,7 @@
 ## Parâmetros
 
 | Nome | Tipo | Obrigatório | Descrição |
-|------|------|-------------|-----------|
+|------|------|----------|-------------|
 | tenantId | string | Sim |  |
 | id | string | Sim |  |
 | deleteComments | boolean | Não |  |
@@ -13,22 +13,21 @@ Retorna: [`DeleteSSOUserAPIResponse`](https://github.com/FastComments/fastcommen
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'Exemplo deleteSSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de deleteSSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const userId: string = "sso-user-42";
-const deleteComments: boolean = true;
-const commentDeleteMode: string = "hard";
+const tenantId: string = '5620fd5bcb298994246e45f9';
+const ssoUserId: string = 'user-8842';
 
-const detailedResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
+// Excluir um usuário SSO sem excluir os comentários dele
+const response: DeleteSSOUserAPIResponse = await deleteSSOUser(tenantId, ssoUserId);
+
+// Excluir um usuário SSO junto com os comentários dele
+const deleteComments: boolean = true;
+const commentDeleteMode: string = 'hard-delete';
+const fullResponse: DeleteSSOUserAPIResponse = await deleteSSOUser(
   tenantId,
-  userId,
+  ssoUserId,
   deleteComments,
   commentDeleteMode
-);
-
-const simpleResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
-  tenantId,
-  userId
 );
 [inline-code-end]

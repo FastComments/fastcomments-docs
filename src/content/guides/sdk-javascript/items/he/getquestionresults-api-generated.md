@@ -1,6 +1,6 @@
 ## פרמטרים
 
-| שם | סוג | חובה | תיאור |
+| שם | סוג | נדרש | תיאור |
 |------|------|----------|-------------|
 | tenantId | string | כן |  |
 | urlId | string | לא |  |
@@ -10,39 +10,35 @@
 | questionIds | string | לא |  |
 | skip | number | לא |  |
 
-## תשובה
+## תגובה
 
 מחזיר: [`GetQuestionResultsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetQuestionResultsResponse.ts)
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמה ל-getQuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמת getQuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-declare const getQuestionResults: (
-  tenantId: string,
-  urlId?: string,
-  userId?: string,
-  startDate?: string,
-  questionId?: string,
-  questionIds?: string,
-  skip?: number
-) => Promise<GetQuestionResultsResponse>;
-
-const tenantId: string = 'abc123def456';
-const urlId: string = 'https://example.com/blog/my-post';
-const userId: string = 'user_98765';
-const startDate: string = '2024-01-01T00:00:00.000Z';
+const tenantId: string = '5a5b6a8c9f2d1a3b4c5d6e7f';
+const urlId: string = 'blog-post-123';
+const userId: string = 'user_48291';
+const startDate: string = '2024-01-01';
 const skip: number = 0;
 
-const results: GetQuestionResultsResponse = await getQuestionResults(
+const response: GetQuestionResultsResponse = await getQuestionResults(
   tenantId,
   urlId,
   userId,
   startDate,
   undefined,
-  'question_1,question_2',
+  undefined,
   skip
 );
 
-const firstResult: QuestionResult | undefined = results[0];
+const status: string = response.status;
+const results: APIQuestionResult[] = response.results ?? [];
+const firstResult: APIQuestionResult | undefined = results[0];
+
+if (firstResult) {
+  console.log(`Question ${firstResult.questionId}: ${firstResult.count} responses`);
+}
 [inline-code-end]

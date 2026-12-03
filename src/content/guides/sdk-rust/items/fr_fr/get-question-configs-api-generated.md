@@ -1,24 +1,27 @@
 ## Paramètres
 
-| Nom | Type | Obligatoire | Description |
-|------|------|-------------|-------------|
+| Nom | Type | Requis | Description |
+|------|------|----------|-------------|
 | tenant_id | String | Oui |  |
 | skip | f64 | Non |  |
 
 ## Réponse
 
-Retourne : [`GetQuestionConfigsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_configs_response.rs)
+Renvoie : [`GetQuestionConfigsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_configs_response.rs)
 
 ## Exemple
 
-[inline-code-attrs-start title = 'Exemple get_question_configs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple de get_question_configs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetQuestionConfigsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
-    };
-    let _response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionConfigsParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    skip: Some(0.0),
+};
+
+let response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
+
+let status: &ApiStatus = &response.status;
+let question_configs: &Vec<ApiQuestionConfig> = &response.question_configs;
 [inline-code-end]

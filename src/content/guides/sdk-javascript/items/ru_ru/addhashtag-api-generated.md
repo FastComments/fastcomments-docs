@@ -1,7 +1,7 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
-|------|------|--------------|----------|
+| Имя | Тип | Обязательный | Описание |
+|------|------|----------|-------------|
 | tenantId | string | Да |  |
 | createHashTagBody | CreateHashTagBody | Нет |  |
 
@@ -13,13 +13,24 @@
 
 [inline-code-attrs-start title = 'Пример addHashTag'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "c3f5e8b2-9d4a-4f6a-8b2c-1a2b3c4d5e6f";
+// Создание хэштега для тенанта
+const tenantId: string = '5a9d3d2c7b6f4e001234abcd';
 
-const tagPayload: CreateHashTagBody = {
-  tag: "typescript",
-  description: "Discussions about TypeScript"
+const createHashTagBody: CreateHashTagBody = {
+  hashTag: {
+    tag: 'product-updates',
+    url: 'https://www.fastcomments.com/blog/product-updates'
+  }
 };
 
-const responseWithBody: CreateHashTagResponse = await addHashTag(tenantId, tagPayload);
-const responseWithoutBody: CreateHashTagResponse = await addHashTag(tenantId);
+const response: CreateHashTagResponse = await addHashTag(tenantId, createHashTagBody);
+
+// Проверка итогового статуса
+const createdTag: APIHashTag | undefined = response.hashTag;
+if (createdTag) {
+  console.log(`Created hashtag: ${createdTag.tag}`);
+}
+
+// Опционально: вызов без тела создания для использования значений по умолчанию
+const defaultResponse: CreateHashTagResponse = await addHashTag(tenantId);
 [inline-code-end]

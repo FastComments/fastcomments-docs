@@ -1,34 +1,33 @@
 ## 매개변수
 
-| Name | Type | Required | Description |
+| 이름 | 타입 | 필수 여부 | 설명 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
-| deleteComments | boolean | No |  |
-| commentDeleteMode | string | No |  |
+| tenantId | string | 예 |  |
+| id | string | 예 |  |
+| deleteComments | boolean | 아니요 |  |
+| commentDeleteMode | string | 아니요 |  |
 
 ## 응답
 
-Returns: [`DeleteSSOUserAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/DeleteSSOUserAPIResponse.ts)
+반환값: [`DeleteSSOUserAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/DeleteSSOUserAPIResponse.ts)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'deleteSSOUser 예시'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'deleteSSOUser 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const userId: string = "sso-user-42";
-const deleteComments: boolean = true;
-const commentDeleteMode: string = "hard";
+const tenantId: string = '5620fd5bcb298994246e45f9';
+const ssoUserId: string = 'user-8842';
 
-const detailedResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
+// 댓글을 삭제하지 않고 SSO 사용자 삭제
+const response: DeleteSSOUserAPIResponse = await deleteSSOUser(tenantId, ssoUserId);
+
+// SSO 사용자와 해당 사용자의 댓글을 함께 삭제
+const deleteComments: boolean = true;
+const commentDeleteMode: string = 'hard-delete';
+const fullResponse: DeleteSSOUserAPIResponse = await deleteSSOUser(
   tenantId,
-  userId,
+  ssoUserId,
   deleteComments,
   commentDeleteMode
-);
-
-const simpleResult: DeleteSSOUserAPIResponse = await deleteSSOUser(
-  tenantId,
-  userId
 );
 [inline-code-end]

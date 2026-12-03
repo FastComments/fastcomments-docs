@@ -36,9 +36,9 @@ except Exception as e:
     # - 400: İstek doğrulaması başarısız oldu
 ```
 
-### Genel API'lerin Kullanımı (PublicApi)
+### Herkese Açık API'lerin Kullanımı (PublicApi)
 
-Genel uç noktalar kimlik doğrulaması gerektirmez:
+Herkese açık uç noktalar kimlik doğrulaması gerektirmez:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Moderasyon Panosunun Kullanımı (ModerationApi)
 
-`ModerationApi`, moderatör panosunu çalıştırır. Metotlar, bir `sso` token'ı geçirilerek moderatör adına çağrılır:
+`ModerationApi`, moderatör panosunu çalıştırır. Metotlar, bir `sso` token'ı geçirilerek bir moderatör adına çağrılır:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Moderasyonu bekleyen yorumları sayın
+    # Moderasyon bekleyen yorumları sayın
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Canlı Abonelikler (PubSub)
 
-`pubsub` modülü, gerçek zamanlı yorum olaylarına (yeni yorumlar, oylar, düzenlemeler, bildirimler vb.) bir WebSocket üzerinden abone olmanızı sağlar ve FastComments Java SDK'sındaki `LiveEventSubscriber`'ı yansıtır. Oluşturulan API istemcisinin üzerine bir WebSocket istemcisi ekleyen `pubsub` ekstra bileşenini gerektirir:
+`pubsub` modülü, gerçek zamanlı yorum olaylarına (yeni yorumlar, oylar, düzenlemeler, bildirimler vb.) WebSocket üzerinden abone olmanızı sağlar ve FastComments Java SDK'sındaki `LiveEventSubscriber`'ı yansıtır. Oluşturulan API istemcisinin üzerine bir WebSocket istemcisi ekleyen `pubsub` ekstra (extra) paketini gerektirir:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Abone, bağlantıyı bir arka plan daemon iş parçacığında çalıştırır, jitter ile şeffaf bir şekilde yeniden bağlanır ve bağlantı kesildiği sırada kaçırılan olayları yeniden bağlanma sırasında event-log uç noktasından çeker. Kullanıcının görme yetkisi olmayan yorumlara ait olayları filtrelemek için isteğe bağlı bir `can_see_comments` geri çağrımı (`List[str] -> Dict[str, str]`, kullanıcının GÖREMEYECEĞİ id'leri döndürür) geçirin. `subscribe_to_changes` metodunun `None` döndüren bir no-op olması için `disable_live_commenting=True` ayarlayın.
+Abone, bağlantıyı bir arka plan daemon thread'inde çalıştırır, jitter ile şeffaf bir şekilde yeniden bağlanır ve bağlantı kesildiği sırada kaçırılan olayları yeniden bağlanma sırasında event-log uç noktasından çeker. Kullanıcının görme izni olmayan yorumlara ait olayları filtrelemek için isteğe bağlı bir `can_see_comments` geri çağrımı (`List[str] -> Dict[str, str]`, kullanıcının GÖREMEYECEĞİ id'leri döndürür) geçebilirsiniz. `subscribe_to_changes` metodunun `None` döndüren bir no-op olmasını sağlamak için `disable_live_commenting=True` ayarlayın.
 
 ### Sık Karşılaşılan Sorunlar
 
 1. **401 "missing-api-key" hatası**: DefaultApi örneğini oluşturmadan önce `config.api_key = {"api_key": "YOUR_KEY"}` ayarladığınızdan emin olun.
-2. **Yanlış API sınıfı**: Sunucu tarafı kimlik doğrulamalı istekler için `DefaultApi`, istemci tarafı/genel istekler için `PublicApi` ve moderatör panosu istekleri için `ModerationApi` kullanın.
-3. **İçe aktarma hataları**: Doğru modülden içe aktardığınızdan emin olun:
+2. **Yanlış API sınıfı**: Sunucu tarafı kimlik doğrulamalı istekler için `DefaultApi`, istemci tarafı/herkese açık istekler için `PublicApi` ve moderatör panosu istekleri için `ModerationApi` kullanın.
+3. **İçe aktarma (import) hataları**: Doğru modülden içe aktardığınızdan emin olun:
    - API istemcisi: `from client import ...`
    - SSO yardımcı araçları: `from sso import ...`
-   - Canlı abonelikler: `from pubsub import ...` (`pubsub` ekstra bileşenini gerektirir)
+   - Canlı abonelikler: `from pubsub import ...` (`pubsub` ekstra paketini gerektirir)

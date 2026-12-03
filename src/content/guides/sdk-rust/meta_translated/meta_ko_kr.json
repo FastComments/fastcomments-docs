@@ -15,7 +15,7 @@
       "type": "readme"
     },
     {
-      "name": "라이브러리 내용",
+      "name": "라이브러리 구성",
       "file": "library-contents-readme-generated.md",
       "subCat": "문서",
       "type": "readme"
@@ -33,13 +33,19 @@
       "type": "readme"
     },
     {
-      "name": "노트",
+      "name": "참고 사항",
       "file": "notes-readme-generated.md",
       "subCat": "문서",
       "type": "readme"
     },
     {
-      "name": "집계",
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "에이전트 테넌트",
+      "type": "api"
+    },
+    {
+      "name": "aggregate",
       "file": "aggregate-api-generated.md",
       "subCat": "집계",
       "type": "api"
@@ -72,6 +78,18 @@
       "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
       "subCat": "감사 로그",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "배치 작업",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "배치 작업",
       "type": "api"
     },
     {
@@ -189,6 +207,12 @@
       "type": "api"
     },
     {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
+      "subCat": "댓글",
+      "type": "api"
+    },
+    {
       "name": "un_block_user_from_comment",
       "file": "un-block-user-from-comment-api-generated.md",
       "subCat": "댓글",
@@ -227,7 +251,7 @@
     {
       "name": "get_comments_for_user",
       "file": "get-comments-for-user-api-generated.md",
-      "subCat": "댓글 사용자",
+      "subCat": "사용자별 댓글",
       "type": "api"
     },
     {
@@ -447,273 +471,279 @@
       "type": "api"
     },
     {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "내 정보",
+      "type": "api"
+    },
+    {
       "name": "delete_moderation_vote",
       "file": "delete-moderation-vote-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_ban_users_from_comment",
       "file": "get-ban-users-from-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_comment_ban_status",
       "file": "get-comment-ban-status-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_comment_children",
       "file": "get-comment-children-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_count",
       "file": "get-count-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_counts",
       "file": "get-counts-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_logs",
       "file": "get-logs-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_manual_badges",
       "file": "get-manual-badges-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_manual_badges_for_user",
       "file": "get-manual-badges-for-user-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_moderation_comment",
       "file": "get-moderation-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_moderation_comment_text",
       "file": "get-moderation-comment-text-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_pre_ban_summary",
       "file": "get-pre-ban-summary-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_search_comments_summary",
       "file": "get-search-comments-summary-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_search_pages",
       "file": "get-search-pages-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_search_sites",
       "file": "get-search-sites-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_search_suggest",
       "file": "get-search-suggest-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_search_users",
       "file": "get-search-users-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_trust_factor",
       "file": "get-trust-factor-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_user_ban_preference",
       "file": "get-user-ban-preference-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "get_user_internal_profile",
       "file": "get-user-internal-profile-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_adjust_comment_votes",
       "file": "post-adjust-comment-votes-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_ban_user_from_comment",
       "file": "post-ban-user-from-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_ban_user_undo",
       "file": "post-ban-user-undo-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_bulk_pre_ban_summary",
       "file": "post-bulk-pre-ban-summary-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_comments_by_ids",
       "file": "post-comments-by-ids-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_flag_comment",
       "file": "post-flag-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_remove_comment",
       "file": "post-remove-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_restore_deleted_comment",
       "file": "post-restore-deleted-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_set_comment_approval_status",
       "file": "post-set-comment-approval-status-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_set_comment_review_status",
       "file": "post-set-comment-review-status-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_set_comment_spam_status",
       "file": "post-set-comment-spam-status-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_set_comment_text",
       "file": "post-set-comment-text-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_un_flag_comment",
       "file": "post-un-flag-comment-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "post_vote",
       "file": "post-vote-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "put_award_badge",
       "file": "put-award-badge-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "put_close_thread",
       "file": "put-close-thread-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "put_remove_badge",
       "file": "put-remove-badge-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "put_reopen_thread",
       "file": "put-reopen-thread-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "set_trust_factor",
       "file": "set-trust-factor-api-generated.md",
-      "subCat": "중재",
+      "subCat": "검토",
       "type": "api"
     },
     {
       "name": "create_moderator",
       "file": "create-moderator-api-generated.md",
-      "subCat": "중재자",
+      "subCat": "검토자",
       "type": "api"
     },
     {
       "name": "delete_moderator",
       "file": "delete-moderator-api-generated.md",
-      "subCat": "중재자",
+      "subCat": "검토자",
       "type": "api"
     },
     {
       "name": "get_moderator",
       "file": "get-moderator-api-generated.md",
-      "subCat": "중재자",
+      "subCat": "검토자",
       "type": "api"
     },
     {
       "name": "get_moderators",
       "file": "get-moderators-api-generated.md",
-      "subCat": "중재자",
+      "subCat": "검토자",
       "type": "api"
     },
     {
       "name": "send_invite",
       "file": "send-invite-api-generated.md",
-      "subCat": "중재자",
+      "subCat": "검토자",
       "type": "api"
     },
     {
       "name": "update_moderator",
       "file": "update-moderator-api-generated.md",
-      "subCat": "중재자",
+      "subCat": "검토자",
       "type": "api"
     },
     {
@@ -749,43 +779,43 @@
     {
       "name": "create_v1_page_react",
       "file": "create-v1-page-react-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
       "name": "create_v2_page_react",
       "file": "create-v2-page-react-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
       "name": "delete_v1_page_react",
       "file": "delete-v1-page-react-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
       "name": "delete_v2_page_react",
       "file": "delete-v2-page-react-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
       "name": "get_v1_page_likes",
       "file": "get-v1-page-likes-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
       "name": "get_v2_page_react_users",
       "file": "get-v2-page-react-users-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
       "name": "get_v2_page_reacts",
       "file": "get-v2-page-reacts-api-generated.md",
-      "subCat": "페이지 반응",
+      "subCat": "페이지 리액션",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "페이지",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "페이지",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "페이지",
@@ -837,27 +879,99 @@
       "type": "api"
     },
     {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "페이지",
+      "type": "api"
+    },
+    {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
       "subCat": "페이지",
       "type": "api"
     },
     {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
+      "subCat": "페이지",
+      "type": "api"
+    },
+    {
       "name": "delete_pending_webhook_event",
       "file": "delete-pending-webhook-event-api-generated.md",
-      "subCat": "보류 중인 웹훅 이벤트",
+      "subCat": "대기 중인 웹훅 이벤트",
       "type": "api"
     },
     {
       "name": "get_pending_webhook_event_count",
       "file": "get-pending-webhook-event-count-api-generated.md",
-      "subCat": "보류 중인 웹훅 이벤트",
+      "subCat": "대기 중인 웹훅 이벤트",
       "type": "api"
     },
     {
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
-      "subCat": "보류 중인 웹훅 이벤트",
+      "subCat": "대기 중인 웹훅 이벤트",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "투표 응답",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "투표 응답",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "투표 응답",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "투표 응답",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "설문조사",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "설문조사",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "설문조사",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "설문조사",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "설문조사",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "설문조사",
       "type": "api"
     },
     {
@@ -1157,19 +1271,19 @@
     {
       "name": "get_user_badge_progress_by_id",
       "file": "get-user-badge-progress-by-id-api-generated.md",
-      "subCat": "사용자 배지 진행",
+      "subCat": "사용자 배지 진행 상황",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_user_id",
       "file": "get-user-badge-progress-by-user-id-api-generated.md",
-      "subCat": "사용자 배지 진행",
+      "subCat": "사용자 배지 진행 상황",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_list",
       "file": "get-user-badge-progress-list-api-generated.md",
-      "subCat": "사용자 배지 진행",
+      "subCat": "사용자 배지 진행 상황",
       "type": "api"
     },
     {
@@ -1247,7 +1361,7 @@
     {
       "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "사용자 상태",
+      "subCat": "사용자 접속 상태",
       "type": "api"
     },
     {
@@ -1284,6 +1398,30 @@
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "투표",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "웹훅",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "웹훅",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "웹훅",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "웹훅",
       "type": "api"
     }
   ]

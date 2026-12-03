@@ -1,9 +1,10 @@
 ## Parametri
 
-| Nome | Tipo | Obbligatorio | Descrizione |
-|------|------|--------------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
+| Nome | Tipo | Richiesto | Descrizione |
+|------|------|----------|-------------|
+| tenantId | string | Sì |  |
+| urlId | string | Sì |  |
+| options | GetV2PageReactsOptions | No |  |
 
 ## Risposta
 
@@ -11,10 +12,17 @@ Restituisce: [`Option[GetV2PageReacts]`](https://github.com/FastComments/fastcom
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio getV2PageReacts'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di getV2PageReacts'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (reactsOpt, httpResp) = client.getV2PageReacts(tenantId = "my-tenant-123", urlId = "news/article-title")
-if reactsOpt.isSome:
-  let reacts = reactsOpt.get()
-  echo reacts
+let (response, httpResponse) = client.getV2PageReacts(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV2PageReactsOptions()
+)
+
+if response.isSome:
+  let pageReacts = response.get()
+  echo "Page reacts fetched successfully"
+else:
+  echo "Failed to fetch page reacts: ", httpResponse.status
 [inline-code-end]

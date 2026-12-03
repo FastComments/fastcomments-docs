@@ -1,0 +1,37 @@
+Користувацькі лічильники реакцій для сторінки, опціонально з користувачами, які відреагували.
+
+## Параметри
+
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
+| tenant_id | String | Так |  |
+| url_id | String | Так |  |
+| include_user_info | models::PageReactIncludeUserInfo | Ні |  |
+
+## Відповідь
+
+Повертає: [`GetPageReactsApiResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_page_reacts_api_response.rs)
+
+## Приклад
+
+[inline-code-attrs-start title = 'Приклад get_page_reacts'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+let configuration = configuration::Configuration::default();
+
+let params = GetPageReactsParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    url_id: String::from("news/announcements"),
+    include_user_info: Some(models::PageReactIncludeUserInfo::True),
+};
+
+let response = get_page_reacts(&configuration, params).await?;
+
+println!(
+    "Total reacts: {}",
+    response
+        .page_reacts
+        .as_ref()
+        .map(|r| r.total_count.unwrap_or(0))
+        .unwrap_or(0)
+);
+[inline-code-end]

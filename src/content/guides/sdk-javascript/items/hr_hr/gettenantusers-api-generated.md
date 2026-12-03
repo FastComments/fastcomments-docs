@@ -1,7 +1,7 @@
 ## Parametri
 
 | Naziv | Tip | Obavezno | Opis |
-|------|------|----------|------|
+|------|------|----------|-------------|
 | tenantId | string | Da |  |
 | skip | number | Ne |  |
 
@@ -11,11 +11,15 @@ Vraća: [`GetTenantUsersResponse`](https://github.com/FastComments/fastcomments-
 
 ## Primjer
 
-[inline-code-attrs-start title = 'Primjer getTenantUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getTenantUsers primjer'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
-const skip: number = 20;
+const tenantId: string = 'abc123def456';
 
-const firstPage: GetTenantUsersResponse = await getTenantUsers(tenantId);
-const secondPage: GetTenantUsersResponse = await getTenantUsers(tenantId, skip);
+// Poziv samo s obaveznim parametrom
+const response: GetTenantUsersResponse = await getTenantUsers(tenantId);
+
+// Poziv s neobaveznim parametrom skip
+const paginatedResponse: GetTenantUsersResponse = await getTenantUsers(tenantId, 10);
+
+console.log(`Dohvaćeno ${paginatedResponse.users?.length ?? 0} korisnika najmoprimca`);
 [inline-code-end]

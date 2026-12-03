@@ -1,0 +1,32 @@
+## Parametreler
+
+| Ad | Tür | Konum | Zorunlu | Açıklama |
+|------|------|----------|----------|-------------|
+| tenantId | string | query | Evet |  |
+| id | string | path | Evet |  |
+
+## Yanıt
+
+Döndürür: `GetPollVoteResponse`
+
+## Örnek
+
+[inline-code-attrs-start title = 'getPollVote Örneği'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+import 'package:fastcomments_dart/api.dart';
+// TODO API anahtar yetkilendirmesini yapılandırın: api_key
+//defaultApiClient.getAuthentication<ApiKeyAuth>('api_key').apiKey = 'YOUR_API_KEY';
+// gerekirse API anahtarı için önek (örn. Bearer) ayarlamak üzere aşağıdakinin yorumunu kaldırın
+//defaultApiClient.getAuthentication<ApiKeyAuth>('api_key').apiKeyPrefix = 'Bearer';
+
+final api_instance = DefaultApi();
+final tenantId = tenantId_example; // String | 
+final id = id_example; // String | 
+
+try {
+    final result = api_instance.getPollVote(tenantId, id);
+    print(result);
+} catch (e) {
+    print('Exception when calling DefaultApi->getPollVote: $e\n');
+}
+[inline-code-end]

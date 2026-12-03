@@ -1,37 +1,39 @@
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
-| userId | string | No |  |
-| direction | SortDirections | No |  |
-| repliesToUserId | string | No |  |
-| page | number | No |  |
-| includei10n | boolean | No |  |
-| locale | string | No |  |
-| isCrawler | boolean | No |  |
+| userId | string | 아니요 |  |
+| direction | SortDirections | 아니요 |  |
+| repliesToUserId | string | 아니요 |  |
+| page | number | 아니요 |  |
+| includei10n | boolean | 아니요 |  |
+| locale | string | 아니요 |  |
+| isCrawler | boolean | 아니요 |  |
 
 ## 응답
 
-반환: [`GetCommentsForUserResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetCommentsForUserResponse.ts)
+반환값: [`GetCommentsForUserResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetCommentsForUserResponse.ts)
 
-## 예시
+## 예제
 
 [inline-code-attrs-start title = 'getCommentsForUser 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const userId: string = '550e8400-e29b-41d4-a716-446655440000';
-const direction: SortDirections = SortDirections.Descending;
-const page: number = 3;
-const includei10n: boolean = true;
-const locale: string = 'fr-FR';
-const isCrawler: boolean = false;
+const userId: string = 'user_4821a9f3e2';
+const direction: SortDirections = 'DESC';
+const page: number = 1;
+const locale: string = 'en';
 
-const commentsResponse: GetCommentsForUserResponse = await getCommentsForUser(
-  userId,
-  direction,
-  undefined,
-  page,
-  includei10n,
-  locale,
-  isCrawler
-);
+const response: GetCommentsForUserResponse = await getCommentsForUser({
+    userId,
+    direction,
+    page,
+    locale,
+    includei10n: true
+});
+
+const comments: PublicCommentWithPage[] = response.comments;
+comments.forEach((comment: PublicCommentWithPage) => {
+    const commenterName: string = comment.user && comment.user.name ? comment.user.name : 'Anonymous';
+    console.log(`${commenterName}: ${comment.comment}`);
+});
 [inline-code-end]

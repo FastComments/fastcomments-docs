@@ -4,36 +4,38 @@ urlId
 
 ## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
-|------|------|--------------|-------------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| page | integer | query | No |  |
-| direction | string | query | No |  |
-| sso | string | query | No |  |
-| skip | integer | query | No |  |
-| skipChildren | integer | query | No |  |
-| limit | integer | query | No |  |
-| limitChildren | integer | query | No |  |
-| countChildren | boolean | query | No |  |
-| fetchPageForCommentId | string | query | No |  |
-| includeConfig | boolean | query | No |  |
-| countAll | boolean | query | No |  |
-| includei10n | boolean | query | No |  |
-| locale | string | query | No |  |
-| modules | string | query | No |  |
-| isCrawler | boolean | query | No |  |
-| includeNotificationCount | boolean | query | No |  |
-| asTree | boolean | query | No |  |
-| maxTreeDepth | integer | query | No |  |
-| useFullTranslationIds | boolean | query | No |  |
-| parentId | string | query | No |  |
-| searchText | string | query | No |  |
-| hashTags | array | query | No |  |
-| userId | string | query | No |  |
-| customConfigStr | string | query | No |  |
-| afterCommentId | string | query | No |  |
-| beforeCommentId | string | query | No |  |
+| Nom | Type | Emplacement | Requis | Description |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Oui |  |
+| urlId | string | query | Oui |  |
+| page | integer | query | Non |  |
+| direction | string | query | Non |  |
+| sso | string | query | Non |  |
+| skip | integer | query | Non |  |
+| skipChildren | integer | query | Non |  |
+| limit | integer | query | Non |  |
+| limitChildren | integer | query | Non |  |
+| countChildren | boolean | query | Non |  |
+| fetchPageForCommentId | string | query | Non |  |
+| includeConfig | boolean | query | Non |  |
+| countAll | boolean | query | Non |  |
+| includei10n | boolean | query | Non |  |
+| locale | string | query | Non |  |
+| modules | string | query | Non |  |
+| isCrawler | boolean | query | Non |  |
+| includeNotificationCount | boolean | query | Non |  |
+| asTree | boolean | query | Non |  |
+| maxTreeDepth | integer | query | Non |  |
+| useFullTranslationIds | boolean | query | Non |  |
+| parentId | string | query | Non |  |
+| searchText | string | query | Non |  |
+| hashTags | array | query | Non |  |
+| userId | string | query | Non |  |
+| customConfigStr | string | query | Non |  |
+| afterCommentId | string | query | Non |  |
+| beforeCommentId | string | query | Non |  |
+| questionId | string | query | Non |  |
+| questionValue | integer | query | Non |  |
 
 ## Réponse
 
@@ -49,7 +51,7 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Si vous souhaitez utiliser un client HTTP personnalisé, passez votre client qui implémente `GuzzleHttp\ClientInterface`.
+    // Si vous souhaitez utiliser un client http personnalisé, passez votre client qui implémente `GuzzleHttp\ClientInterface`.
     // Ceci est optionnel, `GuzzleHttp\Client` sera utilisé par défaut.
     new GuzzleHttp\Client()
 );
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

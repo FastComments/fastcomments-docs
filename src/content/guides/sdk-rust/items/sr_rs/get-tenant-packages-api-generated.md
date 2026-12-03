@@ -2,8 +2,8 @@
 
 | Име | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| skip | f64 | No |  |
+| tenant_id | String | Да |  |
+| skip | f64 | Не |  |
 
 ## Одговор
 
@@ -11,14 +11,12 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_tenant_packages Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_tenant_packages пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetTenantPackagesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(5.0),
-    };
-    let _resp = get_tenant_packages(&config, params).await?;
-    Ok(())
-}
+let params = GetTenantPackagesParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    skip: Some(0.0),
+};
+
+let packages: GetTenantPackagesResponse = get_tenant_packages(&configuration, params).await?;
 [inline-code-end]

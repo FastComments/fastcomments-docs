@@ -5,9 +5,9 @@ urlId
 ## Parametri
 
 | Nome | Tipo | Posizione | Obbligatorio | Descrizione |
-|------|------|-----------|--------------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Sì |  |
+| urlId | string | query | Sì |  |
 | page | integer | query | No |  |
 | direction | string | query | No |  |
 | sso | string | query | No |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | No |  |
 | afterCommentId | string | query | No |  |
 | beforeCommentId | string | query | No |  |
+| questionId | string | query | No |  |
+| questionValue | integer | query | No |  |
 
 ## Risposta
 
@@ -41,7 +43,7 @@ Restituisce: `GetCommentsResponseWithPresencePublicComment`
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio getCommentsPublic'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di getCommentsPublic'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
@@ -74,9 +76,11 @@ final userId = userId_example; // String |
 final customConfigStr = customConfigStr_example; // String | 
 final afterCommentId = afterCommentId_example; // String | 
 final beforeCommentId = beforeCommentId_example; // String | 
+final questionId = questionId_example; // String | 
+final questionValue = 56; // int | 
 
 try {
-    final result = api_instance.getCommentsPublic(tenantId, urlId, GetCommentsPublicOptions(page: page, direction: direction, sso: sso, skip: skip, skipChildren: skipChildren, limit: limit, limitChildren: limitChildren, countChildren: countChildren, fetchPageForCommentId: fetchPageForCommentId, includeConfig: includeConfig, countAll: countAll, includei10n: includei10n, locale: locale, modules: modules, isCrawler: isCrawler, includeNotificationCount: includeNotificationCount, asTree: asTree, maxTreeDepth: maxTreeDepth, useFullTranslationIds: useFullTranslationIds, parentId: parentId, searchText: searchText, hashTags: hashTags, userId: userId, customConfigStr: customConfigStr, afterCommentId: afterCommentId, beforeCommentId: beforeCommentId));
+    final result = api_instance.getCommentsPublic(tenantId, urlId, GetCommentsPublicOptions(page: page, direction: direction, sso: sso, skip: skip, skipChildren: skipChildren, limit: limit, limitChildren: limitChildren, countChildren: countChildren, fetchPageForCommentId: fetchPageForCommentId, includeConfig: includeConfig, countAll: countAll, includei10n: includei10n, locale: locale, modules: modules, isCrawler: isCrawler, includeNotificationCount: includeNotificationCount, asTree: asTree, maxTreeDepth: maxTreeDepth, useFullTranslationIds: useFullTranslationIds, parentId: parentId, searchText: searchText, hashTags: hashTags, userId: userId, customConfigStr: customConfigStr, afterCommentId: afterCommentId, beforeCommentId: beforeCommentId, questionId: questionId, questionValue: questionValue));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getCommentsPublic: $e\n');

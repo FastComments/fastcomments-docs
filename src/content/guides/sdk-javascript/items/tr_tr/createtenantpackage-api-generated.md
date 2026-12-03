@@ -13,29 +13,21 @@ Döndürür: [`CreateTenantPackageResponse`](https://github.com/FastComments/fas
 
 [inline-code-attrs-start title = 'createTenantPackage Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function createTenantPackageExample(): Promise<void> {
-  const tenantId: string = '5f2a9b3c8e4d1a2b3c4d5e6f';
+const tenantId: string = '5c1b2a3d4e5f6a7b8c9d0e1f';
 
-  const createTenantPackageBody: CreateTenantPackageBody = {
-    name: 'Premium Support Package',
-    packageId: 'tenant-premium-annual',
-    billingInterval: 'yearly',
-    price: 499.99,
-    currency: 'USD',
-    maxSeats: 25,
-    status: 'active'
-  };
+const createTenantPackageBody: CreateTenantPackageBody = {
+  packageId: 'pkg-pro-monthly',
+  seats: 25,
+  billingCycle: 'MONTHLY',
+  priceOverride: 99.99,
+  currency: 'USD',
+  notes: 'Q2 pazarlama kampanyası için yükseltilmiş paket'
+};
 
-  const result: CreateTenantPackageResponse = await createTenantPackage(
-    tenantId,
-    createTenantPackageBody
-  );
+const response: CreateTenantPackageResponse = await createTenantPackage(tenantId, createTenantPackageBody);
 
-  const status: APIStatus = result.status;
-  const createdPackage: TenantPackage | undefined = result.tenantPackage;
+const status: APIStatus = response.status;
+const tenantPackage: APITenantPackage | undefined = response.tenantPackage;
 
-  if (createdPackage) {
-    console.log(`Created package ${createdPackage.name} with status ${status}`);
-  }
-}
+console.log(`Paket oluşturma durumu: ${status}`);
 [inline-code-end]

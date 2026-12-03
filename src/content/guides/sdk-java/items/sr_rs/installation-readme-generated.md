@@ -12,7 +12,7 @@
 </repositories>
 ```
 
-Затим додајте зависности које су вам потребне:
+Затим додајте потребне зависности:
 
 ```xml
 <dependencies>
@@ -20,21 +20,21 @@
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
-    <!-- Core Library (includes SSO) -->
+    <!-- Core Library (укључује SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
-    <!-- PubSub Library (for live events) -->
+    <!-- PubSub Library (за догађаје у реалном времену) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,20 +53,20 @@ repositories {
 
 dependencies {
     // API Client
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
-    // Core Library (includes SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    // Core Library (укључује SSO)
+    implementation "com.fastcomments:core:4.0.0"
     
-    // PubSub Library (for live events)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    // PubSub Library (за догађаје у реалном времену)
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
 ### Садржај библиотеке
 
 Ова библиотека садржи три модула: генерисани API клијент, основну Java библиотеку која садржи ручно писане услужне функције
-које олакшавају рад са API-јем, и модул `pubsub` који је библиотека за претплату на фидове промена.
+за лакши рад са API-јем, и `pubsub` модул који је библиотека за претплату на фидове промена.
 
 - [Документација API клијент библиотеке](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
 - [Документација основне библиотеке, укључујући SSO примере](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
@@ -77,4 +77,4 @@ dependencies {
 За API клијент постоје три класе: `DefaultApi`, `PublicApi` и `ModerationApi`. `DefaultApi` садржи методе које захтевају ваш API кључ, а `PublicApi` садржи методе
 које се могу позивати директно из прегледача/мобилног уређаја/итд. без аутентификације.
 
-`ModerationApi` пружа опсежан скуп брзих API-ја за модерацију у реалном времену. Свака метода `ModerationApi` прихвата `sso` параметар и може се аутентификовати путем SSO-а или колачића сесије FastComments.com.
+`ModerationApi` пружа опсежан скуп API-ја за брзу модерацију у реалном времену. Сваки метод `ModerationApi` прихвата `sso` параметар и може се аутентификовати путем SSO-а или FastComments.com колачића сесије.

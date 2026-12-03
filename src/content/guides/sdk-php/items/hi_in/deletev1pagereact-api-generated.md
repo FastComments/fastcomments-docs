@@ -4,6 +4,7 @@
 |------|------|----------|----------|-------------|
 | tenantId | string | path | हाँ |  |
 | urlId | string | query | हाँ |  |
+| sso | string | query | नहीं |  |
 
 ## प्रतिक्रिया
 
@@ -26,10 +27,11 @@ $apiInstance = new FastComments\Client\Api\PublicApi(
 
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
+$sso = 'sso_example'; // string
 
 
 try {
-    $result = $apiInstance->deleteV1PageReact($tenant_id, $url_id);
+    $result = $apiInstance->deleteV1PageReact($tenant_id, $url_id, $sso);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->deleteV1PageReact: ', $e->getMessage(), PHP_EOL;

@@ -3,45 +3,51 @@
   "pageHeader": "FastComments Python SDK",
   "itemsOrdered": [
     {
-      "name": "AI coding agents",
+      "name": "AI-codeeragents",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Documentatie",
       "type": "readme"
     },
     {
-      "name": "Installation",
+      "name": "Installatie",
       "file": "installation-readme-generated.md",
       "subCat": "Aan de slag",
       "type": "readme"
     },
     {
-      "name": "Quick Start",
+      "name": "Snelle start",
       "file": "quick-start-readme-generated.md",
       "subCat": "Documentatie",
       "type": "readme"
     },
     {
-      "name": "Notes",
+      "name": "Opmerkingen",
       "file": "notes-readme-generated.md",
       "subCat": "Documentatie",
       "type": "readme"
     },
     {
-      "name": "Requirements",
+      "name": "Vereisten",
       "file": "requirements-readme-generated.md",
       "subCat": "Documentatie",
       "type": "readme"
     },
     {
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "Agent-tenants",
+      "type": "api"
+    },
+    {
       "name": "aggregate",
       "file": "aggregate-api-generated.md",
-      "subCat": "Aggregatie",
+      "subCat": "Aggregeren",
       "type": "api"
     },
     {
       "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
-      "subCat": "Auditlogboeken",
+      "subCat": "Auditlogs",
       "type": "api"
     },
     {
@@ -51,21 +57,33 @@
       "type": "api"
     },
     {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "Batchtaken",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "Batchtaken",
+      "type": "api"
+    },
+    {
       "name": "block_from_comment_public",
       "file": "block-from-comment-public-api-generated.md",
-      "subCat": "Blokkeren vanuit reactie",
+      "subCat": "Blokkeren vanaf reactie",
       "type": "api"
     },
     {
       "name": "un_block_comment_public",
       "file": "un-block-comment-public-api-generated.md",
-      "subCat": "Blokkeren vanuit reactie",
+      "subCat": "Blokkeren vanaf reactie",
       "type": "api"
     },
     {
       "name": "checked_comments_for_blocked",
       "file": "checked-comments-for-blocked-api-generated.md",
-      "subCat": "Controleer geblokkeerde reacties",
+      "subCat": "Geblokkeerde reacties controleren",
       "type": "api"
     },
     {
@@ -101,7 +119,7 @@
     {
       "name": "flag_comment",
       "file": "flag-comment-api-generated.md",
-      "subCat": "Markeer reactie",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
@@ -161,6 +179,12 @@
     {
       "name": "set_comment_text",
       "file": "set-comment-text-api-generated.md",
+      "subCat": "Reacties",
+      "type": "api"
+    },
+    {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
       "subCat": "Reacties",
       "type": "api"
     },
@@ -299,13 +323,13 @@
     {
       "name": "get_event_log",
       "file": "get-event-log-api-generated.md",
-      "subCat": "Evenementlogboek",
+      "subCat": "Gebeurtenissenlog",
       "type": "api"
     },
     {
       "name": "get_global_event_log",
       "file": "get-global-event-log-api-generated.md",
-      "subCat": "Evenementlogboek",
+      "subCat": "Gebeurtenissenlog",
       "type": "api"
     },
     {
@@ -371,25 +395,25 @@
     {
       "name": "flag_comment_public",
       "file": "flag-comment-public-api-generated.md",
-      "subCat": "Markeer reactie",
+      "subCat": "Reactie rapporteren",
       "type": "api"
     },
     {
       "name": "get_gif_large",
       "file": "get-gif-large-api-generated.md",
-      "subCat": "GIF's",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
       "name": "get_gifs_search",
       "file": "get-gifs-search-api-generated.md",
-      "subCat": "GIF's",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
       "name": "get_gifs_trending",
       "file": "get-gifs-trending-api-generated.md",
-      "subCat": "GIF's",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
@@ -420,6 +444,12 @@
       "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
       "subCat": "Hashtags",
+      "type": "api"
+    },
+    {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "Ik",
       "type": "api"
     },
     {
@@ -719,13 +749,13 @@
     {
       "name": "delete_notification_count",
       "file": "delete-notification-count-api-generated.md",
-      "subCat": "Meldingsaantal",
+      "subCat": "Meldingteller",
       "type": "api"
     },
     {
       "name": "get_cached_notification_count",
       "file": "get-cached-notification-count-api-generated.md",
-      "subCat": "Meldingsaantal",
+      "subCat": "Meldingteller",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "Pagina's",
@@ -837,27 +879,99 @@
       "type": "api"
     },
     {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
       "name": "delete_pending_webhook_event",
       "file": "delete-pending-webhook-event-api-generated.md",
-      "subCat": "In afwachting webhookgebeurtenissen",
+      "subCat": "In behandeling zijnde webhookgebeurtenissen",
       "type": "api"
     },
     {
       "name": "get_pending_webhook_event_count",
       "file": "get-pending-webhook-event-count-api-generated.md",
-      "subCat": "In afwachting webhookgebeurtenissen",
+      "subCat": "In behandeling zijnde webhookgebeurtenissen",
       "type": "api"
     },
     {
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
-      "subCat": "In afwachting webhookgebeurtenissen",
+      "subCat": "In behandeling zijnde webhookgebeurtenissen",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "Peilingen",
       "type": "api"
     },
     {
@@ -1007,7 +1121,7 @@
     {
       "name": "get_tenant_daily_usages",
       "file": "get-tenant-daily-usages-api-generated.md",
-      "subCat": "Dagelijks gebruik van tenant",
+      "subCat": "Dagelijks tenantgebruik",
       "type": "api"
     },
     {
@@ -1157,49 +1271,49 @@
     {
       "name": "get_user_badge_progress_by_id",
       "file": "get-user-badge-progress-by-id-api-generated.md",
-      "subCat": "Voortgang gebruikersbadge",
+      "subCat": "Voortgang gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_user_id",
       "file": "get-user-badge-progress-by-user-id-api-generated.md",
-      "subCat": "Voortgang gebruikersbadge",
+      "subCat": "Voortgang gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_list",
       "file": "get-user-badge-progress-list-api-generated.md",
-      "subCat": "Voortgang gebruikersbadge",
+      "subCat": "Voortgang gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "create_user_badge",
       "file": "create-user-badge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "delete_user_badge",
       "file": "delete-user-badge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "get_user_badge",
       "file": "get-user-badge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "get_user_badges",
       "file": "get-user-badges-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
       "name": "update_user_badge",
       "file": "update-user-badge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
@@ -1247,7 +1361,7 @@
     {
       "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "Aanwezigheidsstatus van gebruiker",
+      "subCat": "Aanwezigheidsstatus gebruiker",
       "type": "api"
     },
     {
@@ -1284,6 +1398,30 @@
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "Stemmen",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

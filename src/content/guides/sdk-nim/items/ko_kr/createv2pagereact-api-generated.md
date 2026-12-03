@@ -1,28 +1,30 @@
-## Parameters
+## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
 | tenantId | string | 예 |  |
 | urlId | string | 예 |  |
-| id | string | 아니오 |  |
-| title | string = "" | 아니오 |  |
+| id | string | 아니요 |  |
+| options | CreateV2PageReactOptions | 아니요 |  |
 
-## Response
+## 응답
 
-반환: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
+반환값: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
-## Example
+## 예제
 
-[inline-code-attrs-start title = 'createV2PageReact 예시'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'createV2PageReact 예제'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # 필요에 따라 `page` 사용
+  let reactPage = pageResult.get()
+  echo "페이지 반응이 성공적으로 생성되었습니다"
+else:
+  echo "페이지 반응 생성 실패: ", httpResponse.status
 [inline-code-end]

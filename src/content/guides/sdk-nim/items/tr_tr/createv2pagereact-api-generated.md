@@ -1,11 +1,11 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenantId | string | Evet |  |
 | urlId | string | Evet |  |
 | id | string | Hayır |  |
-| title | string = "" | Hayır |  |
+| options | CreateV2PageReactOptions | Hayır |  |
 
 ## Yanıt
 
@@ -18,11 +18,13 @@ Döndürür: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastc
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # use `page` as needed
+  let reactPage = pageResult.get()
+  echo "Sayfa tepkisi başarıyla oluşturuldu"
+else:
+  echo "Sayfa tepkisi oluşturulamadı: ", httpResponse.status
 [inline-code-end]

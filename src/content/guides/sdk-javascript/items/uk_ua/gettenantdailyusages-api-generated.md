@@ -1,12 +1,12 @@
 ## Параметри
 
-| Назва | Тип | Обов’язковий | Опис |
-|------|------|--------------|------|
-| tenantId | string | Yes |  |
-| yearNumber | number | No |  |
-| monthNumber | number | No |  |
-| dayNumber | number | No |  |
-| skip | number | No |  |
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
+| tenantId | string | Так |  |
+| yearNumber | number | Ні |  |
+| monthNumber | number | Ні |  |
+| dayNumber | number | Ні |  |
+| skip | number | Ні |  |
 
 ## Відповідь
 
@@ -16,24 +16,17 @@
 
 [inline-code-attrs-start title = 'Приклад getTenantDailyUsages'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function demoGetTenantDailyUsages() {
-  const tenantId: string = "tenant_9876";
-  const yearNumber: number = 2024;
-  const monthNumber: number = 2;
-  const dayNumber: number = 28;
-  const skip: number = 10;
+const tenantId: string = 'abc123def456';
 
-  const fullResult: GetTenantDailyUsagesResponse = await getTenantDailyUsages(
-    tenantId,
-    yearNumber,
-    monthNumber,
-    dayNumber,
-    skip
-  );
+const response: GetTenantDailyUsagesResponse = await getTenantDailyUsages(tenantId, 2024, 6, 15);
 
-  const partialResult: GetTenantDailyUsagesResponse = await getTenantDailyUsages(
-    tenantId,
-    yearNumber
-  );
+const status: APIStatus = response.status;
+if (status === 'success') {
+    const usages: APITenantDailyUsage[] = response.usages || [];
+    usages.forEach((usage: APITenantDailyUsage) => {
+        console.log(`Дата: ${usage.yearNumber}-${usage.monthNumber}-${usage.dayNumber}, Переглядів: ${usage.count}`);
+    });
 }
+
+const paginated: GetTenantDailyUsagesResponse = await getTenantDailyUsages(tenantId, 2024, 6, undefined, 10);
 [inline-code-end]

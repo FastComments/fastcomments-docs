@@ -1,10 +1,11 @@
 ## Parametri
 
-| Naziv | Tip | Location | Obavezno | Opis |
+| Naziv | Tip | Lokacija | Obavezno | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Da |  |
 | urlId | string | query | Da |  |
 | title | string | query | Ne |  |
+| sso | string | query | Ne |  |
 
 ## Odgovor
 
@@ -12,30 +13,32 @@ Vraća: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-pytho
 
 ## Primer
 
-[inline-code-attrs-start title = 'Primer create_v1_page_react'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer za create_v1_page_react'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import CreateV1PageReactOptions
 from client.models.create_v1_page_react import CreateV1PageReact
 from client.rest import ApiException
 from pprint import pprint
 
-# Postavljanje hosta je opciono i podrazumevano je https://fastcomments.com
-# Pogledajte configuration.py za listu svih podržanih parametara konfiguracije.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Uđite u kontekst sa instancom API klijenta
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Kreirajte instancu API klase
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
-    title = 'title_example' # str |  (opciono)
+    title = 'title_example' # str |  (optional)
+    sso = 'sso_example' # str |  (optional)
 
     try:
-        api_response = api_instance.create_v1_page_react(tenant_id, url_id, title=title)
+        api_response = api_instance.create_v1_page_react(tenant_id, url_id, CreateV1PageReactOptions(title=title, sso=sso))
         print("The response of PublicApi->create_v1_page_react:\n")
         pprint(api_response)
     except Exception as e:

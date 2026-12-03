@@ -1,6 +1,6 @@
-### 使用经过身份验证的 API（DefaultApi）
+### 使用经过身份验证的 API (DefaultApi)
 
-**重要提示：** 在发起经过身份验证的请求之前，您必须在 Configuration 上设置您的 API 密钥。否则，请求将失败并返回 401 错误。
+**重要提示：** 在发起经过身份验证的请求之前，您必须在 Configuration 上设置您的 API 密钥。否则，请求将返回 401 错误。
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -36,7 +36,7 @@ except Exception as e:
     # - 400：请求验证失败
 ```
 
-### 使用公共 API（PublicApi）
+### 使用公共 API (PublicApi)
 
 公共端点不需要身份验证：
 
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### 使用审核控制面板（ModerationApi）
+### 使用审核控制面板 (ModerationApi)
 
-`ModerationApi` 为审核员控制面板提供支持。通过传递 `sso` 令牌，可以代表审核员调用这些方法：
+`ModerationApi` 为审核员控制面板提供支持。通过传递 `sso` 令牌，可以代表审核员调用方法：
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-### 实时订阅（PubSub）
+### 实时订阅 (PubSub)
 
-`pubsub` 模块允许您通过 WebSocket 订阅实时评论事件（新评论、投票、编辑、通知等），与 FastComments Java SDK 的 `LiveEventSubscriber` 类似。它需要 `pubsub` 额外依赖，该依赖在生成的 API 客户端之上添加了一个 WebSocket 客户端：
+`pubsub` 模块允许您通过 WebSocket 订阅实时评论事件（新评论、投票、编辑、通知等），与 FastComments Java SDK 的 `LiveEventSubscriber` 类似。它需要 `pubsub` extra，该 extra 会在生成的 API 客户端之上添加一个 WebSocket 客户端：
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -144,14 +144,14 @@ result = subscriber.subscribe_to_changes(
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # 设置为 "eu" 以使用欧盟区域
+    region=None,  # 对于欧盟区域，设置为 "eu"
 )
 
 # ...稍后，当您不再需要更新时：
 result.close()
 ```
 
-订阅者在后台守护线程中运行连接，透明地进行带抖动的重连，并在重连时从事件日志端点获取断开连接期间错过的任何事件。您可以传入一个可选的 `can_see_comments` 回调（`List[str] -> Dict[str, str]`，返回用户**不可**查看的评论 id），以过滤掉用户无权查看的评论事件。设置 `disable_live_commenting=True` 可使 `subscribe_to_changes` 成为返回 `None` 的空操作。
+订阅者在后台守护线程上运行连接，透明地进行带抖动的重连，并在重连时从事件日志端点获取断开连接期间错过的任何事件。您可以传递一个可选的 `can_see_comments` 回调（`List[str] -> Dict[str, str]`，返回用户不允许查看的 id），以过滤掉用户无权查看的评论的事件。设置 `disable_live_commenting=True` 可使 `subscribe_to_changes` 成为返回 `None` 的空操作。
 
 ### 常见问题
 
@@ -160,4 +160,4 @@ result.close()
 3. **导入错误**：请确保从正确的模块导入：
    - API 客户端：`from client import ...`
    - SSO 工具：`from sso import ...`
-   - 实时订阅：`from pubsub import ...`（需要 `pubsub` 额外依赖）
+   - 实时订阅：`from pubsub import ...`（需要 `pubsub` extra）

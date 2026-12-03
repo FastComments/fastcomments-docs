@@ -1,7 +1,7 @@
 ## 参数
 
 | 名称 | 类型 | 必填 | 描述 |
-|------|------|------|------|
+|------|------|----------|-------------|
 | tenant_id | String | 是 |  |
 | skip | f64 | 否 |  |
 
@@ -13,12 +13,20 @@
 
 [inline-code-attrs-start title = 'get_moderators 示例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn list_moderators() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetModeratorsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(20.0),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0.0),
     };
-    let _response = get_moderators(&configuration, params).await?;
+
+    let response: GetModeratorsResponse = get_moderators(&configuration, params).await?;
+
+    for moderator in response.moderators.iter() {
+        println!("Moderator: {}", moderator.name);
+    }
+
     Ok(())
 }
 [inline-code-end]

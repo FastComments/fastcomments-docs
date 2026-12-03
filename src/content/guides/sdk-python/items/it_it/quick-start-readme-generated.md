@@ -103,7 +103,7 @@ sso_token = sso.create_token()
 print(f"SSO Token: {sso_token}")
 ```
 
-Per un SSO semplice (meno sicuro, per i test):
+Per l'SSO semplice (meno sicuro, per i test):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Sottoscrizioni live (PubSub)
 
-Il modulo `pubsub` ti permette di sottoscriverti agli eventi dei commenti in tempo reale (nuovi commenti, voti, modifiche, notifiche, ecc.) tramite WebSocket, replicando il `LiveEventSubscriber` dell'SDK Java di FastComments. Richiede l'extra `pubsub`, che aggiunge un client WebSocket sopra il client API generato:
+Il modulo `pubsub` ti permette di sottoscrivere eventi di commenti in tempo reale (nuovi commenti, voti, modifiche, notifiche, ecc.) tramite WebSocket, replicando il `LiveEventSubscriber` dell'SDK Java di FastComments. Richiede l'extra `pubsub`, che aggiunge un client WebSocket sopra il client API generato:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,12 +151,12 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Il subscriber esegue la connessione su un thread daemon in background, si riconnette in modo trasparente con jitter e recupera dalla endpoint event-log tutti gli eventi persi durante la disconnessione. Passa una callback opzionale `can_see_comments` (`List[str] -> Dict[str, str]`, che restituisce gli id che l'utente NON può vedere) per filtrare gli eventi dei commenti che l'utente non è autorizzato a visualizzare. Imposta `disable_live_commenting=True` per rendere `subscribe_to_changes` un no-op che restituisce `None`.
+Il subscriber esegue la connessione su un thread daemon in background, si riconnette in modo trasparente con jitter e recupera dalla endpoint event-log gli eventi persi durante la disconnessione al momento della riconnessione. Passa una callback opzionale `can_see_comments` (`List[str] -> Dict[str, str]`, che restituisce gli id che l'utente NON può vedere) per filtrare gli eventi relativi ai commenti che l'utente non è autorizzato a visualizzare. Imposta `disable_live_commenting=True` per rendere `subscribe_to_changes` una no-op che restituisce `None`.
 
 ### Problemi comuni
 
 1. **Errore 401 "missing-api-key"**: Assicurati di aver impostato `config.api_key = {"api_key": "YOUR_KEY"}` prima di creare l'istanza DefaultApi.
-2. **Classe API errata**: Usa `DefaultApi` per le richieste autenticate lato server, `PublicApi` per le richieste pubbliche/lato client e `ModerationApi` per le richieste della dashboard del moderatore.
+2. **Classe API errata**: Usa `DefaultApi` per le richieste autenticate lato server, `PublicApi` per le richieste lato client/pubbliche e `ModerationApi` per le richieste della dashboard del moderatore.
 3. **Errori di importazione**: Assicurati di importare dal modulo corretto:
    - Client API: `from client import ...`
    - Utilità SSO: `from sso import ...`

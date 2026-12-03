@@ -4,36 +4,38 @@ urlId
 
 ## Параметри
 
-| Име | Тип | Локација | Обавезно | Опис |
+| Назив | Тип | Локација | Обавезно | Опис |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| page | integer | query | No |  |
-| direction | string | query | No |  |
-| sso | string | query | No |  |
-| skip | integer | query | No |  |
-| skipChildren | integer | query | No |  |
-| limit | integer | query | No |  |
-| limitChildren | integer | query | No |  |
-| countChildren | boolean | query | No |  |
-| fetchPageForCommentId | string | query | No |  |
-| includeConfig | boolean | query | No |  |
-| countAll | boolean | query | No |  |
-| includei10n | boolean | query | No |  |
-| locale | string | query | No |  |
-| modules | string | query | No |  |
-| isCrawler | boolean | query | No |  |
-| includeNotificationCount | boolean | query | No |  |
-| asTree | boolean | query | No |  |
-| maxTreeDepth | integer | query | No |  |
-| useFullTranslationIds | boolean | query | No |  |
-| parentId | string | query | No |  |
-| searchText | string | query | No |  |
-| hashTags | array | query | No |  |
-| userId | string | query | No |  |
-| customConfigStr | string | query | No |  |
-| afterCommentId | string | query | No |  |
-| beforeCommentId | string | query | No |  |
+| tenantId | string | path | Да |  |
+| urlId | string | query | Да |  |
+| page | integer | query | Не |  |
+| direction | string | query | Не |  |
+| sso | string | query | Не |  |
+| skip | integer | query | Не |  |
+| skipChildren | integer | query | Не |  |
+| limit | integer | query | Не |  |
+| limitChildren | integer | query | Не |  |
+| countChildren | boolean | query | Не |  |
+| fetchPageForCommentId | string | query | Не |  |
+| includeConfig | boolean | query | Не |  |
+| countAll | boolean | query | Не |  |
+| includei10n | boolean | query | Не |  |
+| locale | string | query | Не |  |
+| modules | string | query | Не |  |
+| isCrawler | boolean | query | Не |  |
+| includeNotificationCount | boolean | query | Не |  |
+| asTree | boolean | query | Не |  |
+| maxTreeDepth | integer | query | Не |  |
+| useFullTranslationIds | boolean | query | Не |  |
+| parentId | string | query | Не |  |
+| searchText | string | query | Не |  |
+| hashTags | array | query | Не |  |
+| userId | string | query | Не |  |
+| customConfigStr | string | query | Не |  |
+| afterCommentId | string | query | Не |  |
+| beforeCommentId | string | query | Не |  |
+| questionId | string | query | Не |  |
+| questionValue | integer | query | Не |  |
 
 ## Одговор
 
@@ -41,7 +43,7 @@ urlId
 
 ## Пример
 
-[inline-code-attrs-start title = 'Пример getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getCommentsPublic пример'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,8 +51,8 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Ако желите да користите прилагођени HTTP клијент, проследите ваш клијент који имплементира `GuzzleHttp\ClientInterface`.
-    // Ово је опционо, `GuzzleHttp\Client` ће се користити као подразумевано.
+    // Ако желите да користите прилагођени http клијент, проследите свој клијент који имплементира `GuzzleHttp\ClientInterface`.
+    // Ово је опционално, `GuzzleHttp\Client` ће се користити као подразумевани.
     new GuzzleHttp\Client()
 );
 
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

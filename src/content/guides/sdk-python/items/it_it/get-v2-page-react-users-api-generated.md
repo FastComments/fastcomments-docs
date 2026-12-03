@@ -1,12 +1,13 @@
 ## Parametri
 
-| Name | Type | Location | Required | Description |
+| Nome | Tipo | Posizione | Obbligatorio | Descrizione |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Sì |  |
 | urlId | string | query | Sì |  |
 | id | string | query | Sì |  |
+| sso | string | query | No |  |
 
-## Response
+## Risposta
 
 Restituisce: [`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-python/blob/main/client/models/get_v2_page_react_users_response.py)
 
@@ -19,23 +20,24 @@ from client.models.get_v2_page_react_users_response import GetV2PageReactUsersRe
 from client.rest import ApiException
 from pprint import pprint
 
-# La definizione dell'host è opzionale e il valore predefinito è https://fastcomments.com
-# Vedi configuration.py per l'elenco di tutti i parametri di configurazione supportati.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Entra in un contesto con un'istanza del client API
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Crea un'istanza della classe API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
     id = 'id_example' # str | 
+    sso = 'sso_example' # str |  (opzionale)
 
     try:
-        api_response = api_instance.get_v2_page_react_users(tenant_id, url_id, id)
+        api_response = api_instance.get_v2_page_react_users(tenant_id, url_id, id, sso=sso)
         print("The response of PublicApi->get_v2_page_react_users:\n")
         pprint(api_response)
     except Exception as e:

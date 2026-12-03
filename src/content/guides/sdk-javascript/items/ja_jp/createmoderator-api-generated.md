@@ -5,21 +5,26 @@
 | tenantId | string | はい |  |
 | createModeratorBody | CreateModeratorBody | はい |  |
 
-## 応答
+## レスポンス
 
-返却: [`CreateModeratorResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/CreateModeratorResponse.ts)
+戻り値: [`CreateModeratorResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/CreateModeratorResponse.ts)
 
 ## 例
 
 [inline-code-attrs-start title = 'createModerator の例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
+const tenantId: string = 'headless_5f2a9c8e1b3d4a7f9e0c';
 
-const moderatorPayload: CreateModeratorBody = {
-  userId: "user_9876",
-  // 任意フィールド; 必要なければ省略可能
-  notes: "Temporary moderator for event"
+const createModeratorBody: CreateModeratorBody = {
+  email: 'sarah.chen@fastcomments.com',
+  name: 'Sarah Chen',
+  permissions: ['moderate-comments', 'ban-users'],
+  notifyOnNewComments: true
 };
 
-const response: CreateModeratorResponse = await createModerator(tenantId, moderatorPayload);
+const response: CreateModeratorResponse = await createModerator(tenantId, createModeratorBody);
+
+const status: APIStatus = response.status;
+const moderator: APIModerator | undefined = response.moderator;
+console.log(`ステータス: ${status} でモデレーターを作成しました`);
 [inline-code-end]

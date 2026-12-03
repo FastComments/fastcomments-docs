@@ -1,6 +1,6 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | sso | String | Не |  |
@@ -11,14 +11,19 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_manual_badges Primer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_manual_badges Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_badges(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetManualBadgesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        sso: Some("news/article".to_string()),
-    };
-    let _response = get_manual_badges(configuration, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetManualBadgesParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    sso: Some(String::from("abc123def456")),
+};
+
+let badges_response: GetTenantManualBadgesResponse =
+    get_manual_badges(&configuration, params).await?;
+
+for badge in &badges_response.badges {
+    println!("Badge: {} (awarded to {})", badge.name, badge.user_id);
 }
 [inline-code-end]

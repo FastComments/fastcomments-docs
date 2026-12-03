@@ -7,6 +7,7 @@
 | broadcastId | string | query | Yes |  |
 | sessionId | string | query | No |  |
 | sso | string | query | No |  |
+| locale | string | query | No |  |
 
 ## Response
 
@@ -34,6 +35,7 @@ $comment_data = new \FastComments\Client\Model\CommentData(); // \FastComments\C
 $options = [
     'session_id' => 'session_id_example', // string
     'sso' => 'sso_example', // string
+    'locale' => 'locale_example', // string
 ];
 
 

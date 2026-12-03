@@ -1,11 +1,11 @@
-заявка  
-tenantId  
-urlId  
+req
+tenantId
+urlId
 
 ## Параметри
 
-| Име | Тип | Местоположение | Задължително | Описание |
-|------|------|----------------|--------------|----------|
+| Име | Тип | Местоположение | Задължителен | Описание |
+|------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
 | page | integer | query | Не |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Не |  |
 | afterCommentId | string | query | Не |  |
 | beforeCommentId | string | query | Не |  |
+| questionId | string | query | Не |  |
+| questionValue | integer | query | Не |  |
 
 ## Отговор
 
@@ -74,9 +76,11 @@ final userId = userId_example; // String |
 final customConfigStr = customConfigStr_example; // String | 
 final afterCommentId = afterCommentId_example; // String | 
 final beforeCommentId = beforeCommentId_example; // String | 
+final questionId = questionId_example; // String | 
+final questionValue = 56; // int | 
 
 try {
-    final result = api_instance.getCommentsPublic(tenantId, urlId, GetCommentsPublicOptions(page: page, direction: direction, sso: sso, skip: skip, skipChildren: skipChildren, limit: limit, limitChildren: limitChildren, countChildren: countChildren, fetchPageForCommentId: fetchPageForCommentId, includeConfig: includeConfig, countAll: countAll, includei10n: includei10n, locale: locale, modules: modules, isCrawler: isCrawler, includeNotificationCount: includeNotificationCount, asTree: asTree, maxTreeDepth: maxTreeDepth, useFullTranslationIds: useFullTranslationIds, parentId: parentId, searchText: searchText, hashTags: hashTags, userId: userId, customConfigStr: customConfigStr, afterCommentId: afterCommentId, beforeCommentId: beforeCommentId));
+    final result = api_instance.getCommentsPublic(tenantId, urlId, GetCommentsPublicOptions(page: page, direction: direction, sso: sso, skip: skip, skipChildren: skipChildren, limit: limit, limitChildren: limitChildren, countChildren: countChildren, fetchPageForCommentId: fetchPageForCommentId, includeConfig: includeConfig, countAll: countAll, includei10n: includei10n, locale: locale, modules: modules, isCrawler: isCrawler, includeNotificationCount: includeNotificationCount, asTree: asTree, maxTreeDepth: maxTreeDepth, useFullTranslationIds: useFullTranslationIds, parentId: parentId, searchText: searchText, hashTags: hashTags, userId: userId, customConfigStr: customConfigStr, afterCommentId: afterCommentId, beforeCommentId: beforeCommentId, questionId: questionId, questionValue: questionValue));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getCommentsPublic: $e\n');

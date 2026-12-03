@@ -4,36 +4,38 @@ urlId
 
 ## Параметри
 
-| Име | Тип | Местоположение | Задължително | Описание |
+| Име | Тип | Местоположение | Задължителен | Описание |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| page | integer | query | No |  |
-| direction | string | query | No |  |
-| sso | string | query | No |  |
-| skip | integer | query | No |  |
-| skipChildren | integer | query | No |  |
-| limit | integer | query | No |  |
-| limitChildren | integer | query | No |  |
-| countChildren | boolean | query | No |  |
-| fetchPageForCommentId | string | query | No |  |
-| includeConfig | boolean | query | No |  |
-| countAll | boolean | query | No |  |
-| includei10n | boolean | query | No |  |
-| locale | string | query | No |  |
-| modules | string | query | No |  |
-| isCrawler | boolean | query | No |  |
-| includeNotificationCount | boolean | query | No |  |
-| asTree | boolean | query | No |  |
-| maxTreeDepth | integer | query | No |  |
-| useFullTranslationIds | boolean | query | No |  |
-| parentId | string | query | No |  |
-| searchText | string | query | No |  |
-| hashTags | array | query | No |  |
-| userId | string | query | No |  |
-| customConfigStr | string | query | No |  |
-| afterCommentId | string | query | No |  |
-| beforeCommentId | string | query | No |  |
+| tenantId | string | path | Да |  |
+| urlId | string | query | Да |  |
+| page | integer | query | Не |  |
+| direction | string | query | Не |  |
+| sso | string | query | Не |  |
+| skip | integer | query | Не |  |
+| skipChildren | integer | query | Не |  |
+| limit | integer | query | Не |  |
+| limitChildren | integer | query | Не |  |
+| countChildren | boolean | query | Не |  |
+| fetchPageForCommentId | string | query | Не |  |
+| includeConfig | boolean | query | Не |  |
+| countAll | boolean | query | Не |  |
+| includei10n | boolean | query | Не |  |
+| locale | string | query | Не |  |
+| modules | string | query | Не |  |
+| isCrawler | boolean | query | Не |  |
+| includeNotificationCount | boolean | query | Не |  |
+| asTree | boolean | query | Не |  |
+| maxTreeDepth | integer | query | Не |  |
+| useFullTranslationIds | boolean | query | Не |  |
+| parentId | string | query | Не |  |
+| searchText | string | query | Не |  |
+| hashTags | array | query | Не |  |
+| userId | string | query | Не |  |
+| customConfigStr | string | query | Не |  |
+| afterCommentId | string | query | Не |  |
+| beforeCommentId | string | query | Не |  |
+| questionId | string | query | Не |  |
+| questionValue | integer | query | Не |  |
 
 ## Отговор
 
@@ -49,40 +51,42 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Ако желаете да използвате персонализиран HTTP клиент, предайте вашия клиент, който имплементира `GuzzleHttp\ClientInterface`.
+    // Ако искате да използвате собствен http клиент, подайте клиент, който имплементира `GuzzleHttp\ClientInterface`.
     // Това е по избор, `GuzzleHttp\Client` ще се използва по подразбиране.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // низ
-$url_id = 'url_id_example'; // низ
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
 $options = [
     'page' => 56, // int
     'direction' => new \FastComments\Client\Model\\FastComments\Client\Model\SortDirections(), // \FastComments\Client\Model\SortDirections
-    'sso' => 'sso_example', // низ
+    'sso' => 'sso_example', // string
     'skip' => 56, // int
     'skip_children' => 56, // int
     'limit' => 56, // int
     'limit_children' => 56, // int
     'count_children' => True, // bool
-    'fetch_page_for_comment_id' => 'fetch_page_for_comment_id_example', // низ
+    'fetch_page_for_comment_id' => 'fetch_page_for_comment_id_example', // string
     'include_config' => True, // bool
     'count_all' => True, // bool
     'includei10n' => True, // bool
-    'locale' => 'locale_example', // низ
-    'modules' => 'modules_example', // низ
+    'locale' => 'locale_example', // string
+    'modules' => 'modules_example', // string
     'is_crawler' => True, // bool
     'include_notification_count' => True, // bool
     'as_tree' => True, // bool
     'max_tree_depth' => 56, // int
     'use_full_translation_ids' => True, // bool
-    'parent_id' => 'parent_id_example', // низ
-    'search_text' => 'search_text_example', // низ
+    'parent_id' => 'parent_id_example', // string
+    'search_text' => 'search_text_example', // string
     'hash_tags' => array('hash_tags_example'), // string[]
-    'user_id' => 'user_id_example', // низ
-    'custom_config_str' => 'custom_config_str_example', // низ
-    'after_comment_id' => 'after_comment_id_example', // низ
-    'before_comment_id' => 'before_comment_id_example', // низ
+    'user_id' => 'user_id_example', // string
+    'custom_config_str' => 'custom_config_str_example', // string
+    'after_comment_id' => 'after_comment_id_example', // string
+    'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

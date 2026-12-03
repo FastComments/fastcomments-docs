@@ -1,6 +1,6 @@
 ## Parámetros
 
-| Nombre | Tipo | Obligatorio | Descripción |
+| Nombre | Tipo | Requerido | Descripción |
 |------|------|----------|-------------|
 | tenantId | string | Sí |  |
 | email | string | Sí |  |
@@ -11,13 +11,17 @@ Devuelve: [`GetSSOUserByEmailAPIResponse`](https://github.com/FastComments/fastc
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'Ejemplo getSSOUserByEmail'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de getSSOUserByEmail'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchSSOUser() {
-  const tenantId: string = "tenant_12345";
-  const email: string = "john.doe@example.com";
+const tenantId: string = '58af2a6f0c5e42123becf7c6';
 
-  const result: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);
-  const user: APISSOUser | undefined = result?.user;
-}
+const email: string = 'jane.doe@acmecorp.com';
+
+const response: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);
+
+const user: APISSOUser = response.user;
+
+const userEmail: string = user.email;
+
+const userName: string = user.name;
 [inline-code-end]

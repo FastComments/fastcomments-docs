@@ -1,9 +1,9 @@
 ## פרמטרים
 
-| Name | Type | Required | Description |
+| שם | סוג | נדרש | תיאור |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| skip | number | No |  |
+| tenantId | string | כן |  |
+| skip | number | לא |  |
 
 ## תגובה
 
@@ -11,12 +11,18 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת getEmailTemplates'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getEmailTemplates'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchEmailTemplates() {
-  const tenantId: string = "acme-corp-123";
-  const skip: number = 20;
-  const templatesWithSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, skip);
-  const templatesWithoutSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
-}
+// Fetch email templates for a tenant
+const tenantId: string = '5a2b6c3f8f9d1e2a3b4c5d6e';
+
+// Call with optional skip parameter for pagination
+const response: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, 0);
+const templates: APICustomEmailTemplate[] = response.templates;
+console.log(`Status: ${response.status}, Templates: ${templates.length}`);
+
+// Call without the optional skip parameter
+const firstPage: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
+const firstPageStatus: APIStatus = firstPage.status;
+console.log(`First page fetched with status: ${firstPageStatus}`);
 [inline-code-end]

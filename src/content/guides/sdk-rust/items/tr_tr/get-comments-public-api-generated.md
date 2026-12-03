@@ -4,7 +4,7 @@ urlId
 
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenant_id | String | Evet |  |
 | url_id | String | Evet |  |
@@ -34,6 +34,8 @@ urlId
 | custom_config_str | String | Hayır |  |
 | after_comment_id | String | Hayır |  |
 | before_comment_id | String | Hayır |  |
+| question_id | String | Hayır |  |
+| question_value | i32 | Hayır |  |
 
 ## Yanıt
 
@@ -49,15 +51,35 @@ async fn fetch_comments() -> Result<(), Error> {
         url_id: "news/article".to_string(),
         page: Some(1),
         direction: Some(models::SortDirections::Desc),
-        limit: Some(20),
-        includei10n: Some(true),
-        locale: Some("en-US".to_string()),
+        limit: Some(25),
+        limit_children: Some(5),
+        count_children: Some(true),
+        count_all: Some(true),
         as_tree: Some(true),
         max_tree_depth: Some(3),
-        hash_tags: Some(vec!["rust".to_string(), "programming".to_string()]),
-        ..Default::default()
+        include_notification_count: Some(true),
+        locale: Some("en-US".to_string()),
+        sso: None,
+        skip: None,
+        skip_children: None,
+        fetch_page_for_comment_id: None,
+        include_config: None,
+        includei10n: None,
+        is_crawler: None,
+        use_full_translation_ids: None,
+        parent_id: None,
+        search_text: None,
+        hash_tags: None,
+        user_id: None,
+        custom_config_str: None,
+        after_comment_id: None,
+        before_comment_id: None,
+        question_id: None,
+        question_value: None,
     };
-    let _response = get_comments_public(&configuration, params).await?;
+
+    let comments = get_comments_public(&configuration, params).await?;
+    println!("Fetched {} comments", comments.comments.len());
     Ok(())
 }
 [inline-code-end]

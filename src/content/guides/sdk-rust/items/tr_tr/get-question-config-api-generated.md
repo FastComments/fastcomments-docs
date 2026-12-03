@@ -1,6 +1,6 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenant_id | String | Evet |  |
 | id | String | Evet |  |
@@ -13,12 +13,15 @@ Döndürür: [`GetQuestionConfigResponse`](https://github.com/FastComments/fastc
 
 [inline-code-attrs-start title = 'get_question_config Örneği'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetQuestionConfigParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let _response = get_question_config(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionConfigParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("q-8f3b2c1a"),
+};
+
+let question_config = get_question_config(&configuration, params).await?;
+
+println!("Question: {}", question_config.question.unwrap_or_default());
+println!("Status: {:?}", question_config.status);
 [inline-code-end]

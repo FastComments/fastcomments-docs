@@ -1,9 +1,9 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
+| Имя | Тип | Обязательный | Описание |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| skip | f64 | No |  |
+| tenant_id | String | Да |  |
+| skip | f64 | Нет |  |
 
 ## Ответ
 
@@ -11,14 +11,17 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_question_configs Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример get_question_configs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetQuestionConfigsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
-    };
-    let _response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionConfigsParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    skip: Some(0.0),
+};
+
+let response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
+
+let status: &ApiStatus = &response.status;
+let question_configs: &Vec<ApiQuestionConfig> = &response.question_configs;
 [inline-code-end]

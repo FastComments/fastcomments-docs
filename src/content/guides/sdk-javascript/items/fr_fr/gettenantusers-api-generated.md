@@ -1,7 +1,7 @@
 ## Paramètres
 
-| Nom | Type | Obligatoire | Description |
-|------|------|-------------|-------------|
+| Nom | Type | Requis | Description |
+|------|------|----------|-------------|
 | tenantId | string | Oui |  |
 | skip | number | Non |  |
 
@@ -13,9 +13,13 @@ Retourne : [`GetTenantUsersResponse`](https://github.com/FastComments/fastcommen
 
 [inline-code-attrs-start title = 'Exemple getTenantUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
-const skip: number = 20;
+const tenantId: string = 'abc123def456';
 
-const firstPage: GetTenantUsersResponse = await getTenantUsers(tenantId);
-const secondPage: GetTenantUsersResponse = await getTenantUsers(tenantId, skip);
+// Appel avec uniquement le paramètre requis
+const response: GetTenantUsersResponse = await getTenantUsers(tenantId);
+
+// Appel avec le paramètre optionnel skip
+const paginatedResponse: GetTenantUsersResponse = await getTenantUsers(tenantId, 10);
+
+console.log(`Fetched ${paginatedResponse.users?.length ?? 0} tenant users`);
 [inline-code-end]

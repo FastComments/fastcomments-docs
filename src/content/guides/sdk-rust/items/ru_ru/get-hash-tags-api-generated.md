@@ -1,7 +1,7 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
-|------|------|--------------|----------|
+| Имя | Тип | Обязательный | Описание |
+|------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | page | f64 | Нет |  |
 
@@ -11,14 +11,20 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_hash_tags Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример get_hash_tags'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetHashTagsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        page: Some(1.0),
-    };
-    let _response = get_hash_tags(&config, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetHashTagsParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    page: Some(1.0),
+};
+
+let response: GetHashTagsResponse = get_hash_tags(&configuration, params).await?;
+
+if let Some(hashtags) = response.hashtags {
+    for tag in hashtags {
+        println!("tag: {}, count: {}", tag.tag, tag.count.unwrap_or(0.0));
+    }
 }
 [inline-code-end]

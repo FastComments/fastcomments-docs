@@ -7,25 +7,30 @@
 
 ## प्रतिक्रिया
 
-लौटाता है: [`GetQuestionConfigsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetQuestionConfigsResponse.ts)
+रिटर्न करता है: [`GetQuestionConfigsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetQuestionConfigsResponse.ts)
 
 ## उदाहरण
 
 [inline-code-attrs-start title = 'getQuestionConfigs उदाहरण'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = '5a4cd2f75d6b3b001e4b3c2a';
+const tenantId: string = '52d9dcd1e4b0a1f2c3d4e5f6';
 const skip: number = 10;
 
 const response: GetQuestionConfigsResponse = await getQuestionConfigs(tenantId, skip);
 
-const configs: QuestionConfig[] = response.configs;
-const status: string = response.status;
+const status: APIStatus = response.status;
+const configs: APIQuestionConfig[] = response.configs ?? [];
 
-console.log(`Fetched ${configs.length} question configs`);
-configs.forEach((config: QuestionConfig): void => {
-    const customOptions: QuestionConfigCustomOptionsInner[] | undefined = config.customOptions;
-    const conditions: QuestionCondition[] | undefined = config.conditions;
-    const subConditions: SubQuestionCondition[] | undefined = config.subQuestionConditions;
-    console.log(`Question ${config.id}: status=${status}, options=${customOptions?.length ?? 0}, subQuestions=${subConditions?.length ?? 0}`);
-});
+const firstConfig: APIQuestionConfig | undefined = configs[0];
+if (firstConfig) {
+  const questionText: string = firstConfig.questionText;
+  const isActive: boolean = firstConfig.isActive;
+  const options: APIQuestionConfigOption[] = firstConfig.options;
+  const conditions: QuestionCondition[] = firstConfig.conditions ?? [];
+  const subConditions: SubQuestionCondition[] = firstConfig.subQuestionConditions ?? [];
+  console.log(questionText, isActive, options.length, conditions.length, subConditions.length);
+}
+
+const defaultResponse: GetQuestionConfigsResponse = await getQuestionConfigs(tenantId);
+console.log(defaultResponse.status);
 [inline-code-end]

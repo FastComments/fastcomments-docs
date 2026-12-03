@@ -1,7 +1,7 @@
 ## Parametry
 
-| Nazwa | Typ | Wymagane | Opis |
-|------|------|----------|------|
+| Nazwa | Typ | Wymagany | Opis |
+|------|------|----------|-------------|
 | tenantId | string | Tak |  |
 | skip | number | Nie |  |
 
@@ -13,10 +13,16 @@ Zwraca: [`GetEmailTemplatesResponse`](https://github.com/FastComments/fastcommen
 
 [inline-code-attrs-start title = 'Przykład getEmailTemplates'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchEmailTemplates() {
-  const tenantId: string = "acme-corp-123";
-  const skip: number = 20;
-  const templatesWithSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, skip);
-  const templatesWithoutSkip: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
-}
+// Pobierz szablony e-mail dla tenanta
+const tenantId: string = '5a2b6c3f8f9d1e2a3b4c5d6e';
+
+// Wywołanie z opcjonalnym parametrem skip dla paginacji
+const response: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, 0);
+const templates: APICustomEmailTemplate[] = response.templates;
+console.log(`Status: ${response.status}, Templates: ${templates.length}`);
+
+// Wywołanie bez opcjonalnego parametru skip
+const firstPage: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);
+const firstPageStatus: APIStatus = firstPage.status;
+console.log(`First page fetched with status: ${firstPageStatus}`);
 [inline-code-end]

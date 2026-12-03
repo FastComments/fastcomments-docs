@@ -5,31 +5,35 @@ userIdWS
 
 ## Parameter
 
-| Name | Type | Required | Description |
+| Name | Typ | Erforderlich | Beschreibung |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| user_id_ws | String | Yes |  |
-| start_time | i64 | Yes |  |
-| end_time | i64 | No |  |
+| tenant_id | String | Ja |  |
+| url_id | String | Ja |  |
+| user_id_ws | String | Ja |  |
+| start_time | i64 | Ja |  |
+| end_time | i64 | Nein |  |
 
 ## Antwort
 
-Rückgabe: [`GetEventLogResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_event_log_response.rs)
+Gibt zurück: [`GetEventLogResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_event_log_response.rs)
 
 ## Beispiel
 
-[inline-code-attrs-start title = 'Beispiel für get_global_event_log'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_global_event_log Beispiel'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_global_event_log(
+    configuration: &configuration::Configuration,
+) -> Result<GetEventLogResponse, Error> {
     let params = GetGlobalEventLogParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        user_id_ws: "user-12345".to_string(),
-        start_time: 1_680_000_000,
-        end_time: Some(1_680_864_000),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/quarterly-earnings-report"),
+        user_id_ws: String::from("user-ws-8f3a2b"),
+        start_time: 1717200000000_i64,
+        end_time: Some(1717286400000_i64),
     };
-    let _response = get_global_event_log(configuration, params).await?;
-    Ok(())
+
+    let response = get_global_event_log(configuration, params).await?;
+
+    Ok(response)
 }
 [inline-code-end]

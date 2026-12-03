@@ -19,14 +19,23 @@
 
 [inline-code-attrs-start title = 'getPendingWebhookEvents 範例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = '5a2f4d3c8b9e1a2b3c4d5e6f';
+const tenantId: string = 'abc123def456';
 
-const pendingEvents: GetPendingWebhookEventsResponse = await getPendingWebhookEvents(tenantId, {
-    commentId: 'abc123def456',
+const response: GetPendingWebhookEventsResponse = await getPendingWebhookEvents(tenantId, {
+    commentId: 'cmt_8842f0a1',
     eventType: 'comment-created',
     attemptCountGT: 2,
     skip: 0
 });
 
-console.log(`Found ${pendingEvents.items.length} pending webhook events`);
+const status: APIStatus = response.status;
+const events: APIPendingWebhookEvent[] = response.events;
+
+for (const event of events) {
+    const comment: APIPendingWebhookEventComment = event.comment;
+    console.log(`Event ${event.id} for comment ${comment.rawValue} (attempts: ${event.attemptCount})`);
+}
+
+// 取得所有待處理事件,不使用任何篩選條件
+const allResponse: GetPendingWebhookEventsResponse = await getPendingWebhookEvents(tenantId);
 [inline-code-end]

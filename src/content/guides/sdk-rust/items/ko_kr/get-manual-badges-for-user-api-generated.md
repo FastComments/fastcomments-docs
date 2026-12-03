@@ -1,28 +1,37 @@
-## Parameters
+## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 여부 | 설명 |
 |------|------|----------|-------------|
 | tenant_id | String | 예 |  |
-| badges_user_id | String | 아니오 |  |
-| comment_id | String | 아니오 |  |
-| sso | String | 아니오 |  |
+| badges_user_id | String | 아니요 |  |
+| comment_id | String | 아니요 |  |
+| sso | String | 아니요 |  |
 
-## Response
+## 응답
 
-반환: [`GetUserManualBadgesResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_user_manual_badges_response.rs)
+반환값: [`GetUserManualBadgesResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_user_manual_badges_response.rs)
 
-## Example
+## 예제
 
-[inline-code-attrs-start title = 'get_manual_badges_for_user 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_manual_badges_for_user 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_badges(config: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_manual_badges(
+    configuration: &configuration::Configuration,
+) -> Result<(), Error> {
     let params = GetManualBadgesForUserParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        badges_user_id: Some("user-42".to_string()),
-        comment_id: Some("comment-987".to_string()),
-        sso: Some("sso-abc123".to_string()),
+        tenant_id: String::from("63e1f2c8a1b9d4e5f6a7b8c9"),
+        badges_user_id: Some(String::from("user-48210")),
+        comment_id: Some(String::from("comment_9f8e7d6c")),
+        sso: Some(String::from("3f8b1a2c9d4e")),
     };
-    let _response: GetUserManualBadgesResponse = get_manual_badges_for_user(config, params).await?;
+
+    let response: GetUserManualBadgesResponse =
+        get_manual_badges_for_user(configuration, params).await?;
+
+    for badge in &response.badges {
+        println!("badge: {}", badge.id);
+    }
+
     Ok(())
 }
 [inline-code-end]

@@ -1,38 +1,31 @@
-## Parameters
+## Parametre
 
 | Navn | Type | Påkrævet | Beskrivelse |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
-| updateAPISSOUserData | UpdateAPISSOUserData | Yes |  |
-| updateComments | boolean | No |  |
+| tenantId | string | Ja |  |
+| id | string | Ja |  |
+| updateAPISSOUserData | UpdateAPISSOUserData | Ja |  |
+| updateComments | boolean | Nej |  |
 
-## Response
+## Svar
 
 Returnerer: [`PatchSSOUserAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/PatchSSOUserAPIResponse.ts)
 
-## Example
+## Eksempel
 
 [inline-code-attrs-start title = 'patchSSOUser Eksempel'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "c1f2a3b4-5678-90ab-cdef-1234567890ab";
-const userId: string = "user-987654321";
+const tenantId: string = 'abc123def456';
+const ssoUserId: string = 'user-8842';
 const updateData: UpdateAPISSOUserData = {
-  email: "jane.smith@enterprise.com",
-  displayName: "Jane Smith",
-  role: "editor"
+  username: 'jane.doe92',
+  email: 'jane.doe@acmecorp.com',
+  avatar: 'https://cdn.acmecorp.com/avatars/janedoe.png',
+  isAdmin: false
 };
 
-const responseWithComments: PatchSSOUserAPIResponse = await patchSSOUser(
-  tenantId,
-  userId,
-  updateData,
-  true
-);
+const response: PatchSSOUserAPIResponse = await patchSSOUser(tenantId, ssoUserId, updateData, true);
 
-const responseWithoutComments: PatchSSOUserAPIResponse = await patchSSOUser(
-  tenantId,
-  userId,
-  updateData
-);
+const updatedUser: APISSOUser = response.user;
+console.log(`Updated SSO user: ${updatedUser.username}`);
 [inline-code-end]

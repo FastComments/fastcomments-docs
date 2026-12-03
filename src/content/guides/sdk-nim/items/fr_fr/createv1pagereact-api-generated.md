@@ -1,10 +1,10 @@
 ## Paramètres
 
-| Nom | Type | Obligatoire | Description |
-|------|------|-------------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| title | string = "" | No |  |
+| Nom | Type | Requis | Description |
+|------|------|----------|-------------|
+| tenantId | string | Oui |  |
+| urlId | string | Oui |  |
+| options | CreateV1PageReactOptions | Non |  |
 
 ## Réponse
 
@@ -12,16 +12,17 @@ Retourne : [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcom
 
 ## Exemple
 
-[inline-code-attrs-start title = 'Exemple createV1PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple de createV1PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (pageOpt, httpResp) = client.createV1PageReact(
+let (pageReactResult, httpResponse) = client.createV1PageReact(
   tenantId = "my-tenant-123",
-  urlId = "news/article-456",
-  title = "Breaking News: Nim Takes Over"
+  urlId = "news/article-title",
+  options = CreateV1PageReactOptions()
 )
 
-if pageOpt.isSome:
-  let page = pageOpt.get()
-  discard page
-  discard httpResp
+if pageReactResult.isSome:
+  let pageReact = pageReactResult.get()
+  echo "Page react created successfully"
+else:
+  echo "Failed to create page react: ", httpResponse.status
 [inline-code-end]

@@ -1,12 +1,13 @@
 ## Параметри
 
-| Назва | Тип | Розташування | Обов'язково | Опис |
+| Назва | Тип | Розташування | Обов'язковий | Опис |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Так |  |
 | urlId | string | query | Так |  |
 | broadcastId | string | query | Так |  |
 | sessionId | string | query | Ні |  |
 | sso | string | query | Ні |  |
+| locale | string | query | Ні |  |
 
 ## Відповідь
 
@@ -22,18 +23,19 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Якщо ви хочете використовувати власний HTTP-клієнт, передайте ваш клієнт, який реалізує `GuzzleHttp\ClientInterface`.
-    // Це не обов'язково, за замовчуванням буде використано `GuzzleHttp\Client`.
+    // Якщо хочете використати власний http-клієнт, передайте свій клієнт, який реалізує `GuzzleHttp\ClientInterface`.
+    // Це необов'язково, за замовчуванням буде використано `GuzzleHttp\Client`.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // рядок
-$url_id = 'url_id_example'; // рядок
-$broadcast_id = 'broadcast_id_example'; // рядок
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
+$broadcast_id = 'broadcast_id_example'; // string
 $comment_data = new \FastComments\Client\Model\CommentData(); // \FastComments\Client\Model\CommentData
 $options = [
-    'session_id' => 'session_id_example', // рядок
-    'sso' => 'sso_example', // рядок
+    'session_id' => 'session_id_example', // string
+    'sso' => 'sso_example', // string
+    'locale' => 'locale_example', // string
 ];
 
 

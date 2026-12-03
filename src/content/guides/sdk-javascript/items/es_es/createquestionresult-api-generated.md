@@ -16,18 +16,19 @@ Devuelve: [`CreateQuestionResultResponse`](https://github.com/FastComments/fastc
 const tenantId: string = 'abc123def456';
 
 const createQuestionResultBody: CreateQuestionResultBody = {
-  questionId: 'q-789',
-  voterId: 'user-456',
-  answerId: 'answer-yes',
-  meta: { itemId: 'post-1234', itemType: 'blog-post' } as MetaItem
-};
+  questionId: 'q-9921',
+  userId: 'user_5f2e88c1',
+  answer: 'Very satisfied',
+  meta: {
+    source: 'survey-widget' as MetaItem extends never ? string : string,
+    sessionId: 'sess_8d21f0'
+  } as { [key: string]: MetaItem }
+} as CreateQuestionResultBody;
 
 const response: CreateQuestionResultResponse = await createQuestionResult(
   tenantId,
   createQuestionResultBody
 );
 
-const status: APIStatus = response.status;
-const questionResult: QuestionResult | undefined = response.questionResult;
-console.log(`Created question result with status: ${status}`);
+console.log(response.status === APIStatus.SUCCESS ? 'Resultado guardado' : 'Falló');
 [inline-code-end]

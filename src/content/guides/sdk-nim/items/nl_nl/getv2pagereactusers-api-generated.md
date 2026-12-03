@@ -1,26 +1,30 @@
 ## Parameters
 
-| Name | Type | Required | Description |
+| Naam | Type | Verplicht | Beschrijving |
 |------|------|----------|-------------|
 | tenantId | string | Ja |  |
 | urlId | string | Ja |  |
 | id | string | Nee |  |
+| sso | string = "" | Nee |  |
 
-## Reactie
+## Response
 
-Returns: [`Option[GetV2PageReactUsersResponse]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_get_v2_page_react_users_response.nim)
+Geeft terug: [`Option[GetV2PageReactUsersResponse]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_get_v2_page_react_users_response.nim)
 
 ## Voorbeeld
 
 [inline-code-attrs-start title = 'getV2PageReactUsers Voorbeeld'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeResponse, httpResponse) = client.getV2PageReactUsers(
+let (response, httpResponse) = client.getV2PageReactUsers(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "user-456"
+  id = "",
+  sso = ""
 )
 
-if maybeResponse.isSome:
-  let resp = maybeResponse.get()
-  echo resp
+if response.isSome:
+  let reactUsers = response.get()
+  echo "Paginareactie-gebruikers succesvol opgehaald"
+else:
+  echo "Ophalen van paginareactie-gebruikers mislukt: ", httpResponse.status
 [inline-code-end]

@@ -7,18 +7,26 @@
 
 ## प्रतिक्रिया
 
-रिटर्न करता है: [`GetModeratorsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_moderators_response.rs)
+लौटाता है: [`GetModeratorsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_moderators_response.rs)
 
 ## उदाहरण
 
 [inline-code-attrs-start title = 'get_moderators उदाहरण'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn list_moderators() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetModeratorsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(20.0),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0.0),
     };
-    let _response = get_moderators(&configuration, params).await?;
+
+    let response: GetModeratorsResponse = get_moderators(&configuration, params).await?;
+
+    for moderator in response.moderators.iter() {
+        println!("Moderator: {}", moderator.name);
+    }
+
     Ok(())
 }
 [inline-code-end]

@@ -1,20 +1,21 @@
-## Parameters
+## Parametri
 
-| Name | Type | Location | Required | Description |
+| Ime | Vrsta | Lokacija | Obvezno | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| broadcastId | string | query | Yes |  |
-| sessionId | string | query | No |  |
-| sso | string | query | No |  |
+| tenantId | string | path | Da |  |
+| urlId | string | query | Da |  |
+| broadcastId | string | query | Da |  |
+| sessionId | string | query | Ne |  |
+| sso | string | query | Ne |  |
+| locale | string | query | Ne |  |
 
-## Response
+## Odgovor
 
-Returns: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-python/blob/main/client/models/save_comments_response_with_presence.py)
+Vrne: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-python/blob/main/client/models/save_comments_response_with_presence.py)
 
-## Example
+## Primer
 
-[inline-code-attrs-start title = 'create_comment_public Primer'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer za create_comment_public'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
 from client.api.public_api import CreateCommentPublicOptions
@@ -23,26 +24,27 @@ from client.models.save_comments_response_with_presence import SaveCommentsRespo
 from client.rest import ApiException
 from pprint import pprint
 
-# Definiranje gostitelja je neobvezno in privzeto je https://fastcomments.com
-# Glej configuration.py za seznam vseh podprtih konfiguracijskih parametrov.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Vstopi v kontekst s primerek API odjemalca
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Ustvari primerek razreda API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
     broadcast_id = 'broadcast_id_example' # str | 
     comment_data = client.CommentData() # CommentData | 
-    session_id = 'session_id_example' # str |  (neobvezno)
-    sso = 'sso_example' # str |  (neobvezno)
+    session_id = 'session_id_example' # str |  (optional)
+    sso = 'sso_example' # str |  (optional)
+    locale = 'locale_example' # str |  (optional)
 
     try:
-        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso))
+        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso, locale=locale))
         print("The response of PublicApi->create_comment_public:\n")
         pprint(api_response)
     except Exception as e:

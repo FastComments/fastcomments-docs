@@ -1,0 +1,33 @@
+## パラメータ
+
+| 名前 | 型 | 必須 | 説明 |
+|------|------|----------|-------------|
+| tenantId | string | はい |  |
+| commentId | string | はい |  |
+
+## レスポンス
+
+戻り値: [`GetPollResponse`](https://github.com/FastComments/fastcomments-cpp/blob/master/client/include/FastCommentsClient/model/GetPollResponse.h)
+
+## 例
+
+[inline-code-attrs-start title = 'getPoll の例'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+utility::string_t tenantId = utility::conversions::to_string_t("my-tenant-123");
+utility::string_t commentId = utility::conversions::to_string_t("comment-8f3a2b");
+
+api->getPoll(tenantId, commentId)
+    .then([](std::shared_ptr<GetPollResponse> response) {
+        if (response != nullptr) {
+            ucout << U("Poll retrieved successfully.") << std::endl;
+        }
+    })
+    .then([](pplx::task<void> previousTask) {
+        try {
+            previousTask.get();
+        } catch (const std::exception& e) {
+            ucerr << U("Error: ") << e.what() << std::endl;
+        }
+    })
+    .wait();
+[inline-code-end]

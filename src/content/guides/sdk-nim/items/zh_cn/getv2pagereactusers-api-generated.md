@@ -2,9 +2,10 @@
 
 | 名称 | 类型 | 必填 | 描述 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
+| tenantId | string | 是 |  |
+| urlId | string | 是 |  |
+| id | string | 否 |  |
+| sso | string = "" | 否 |  |
 
 ## 响应
 
@@ -14,13 +15,16 @@
 
 [inline-code-attrs-start title = 'getV2PageReactUsers 示例'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeResponse, httpResponse) = client.getV2PageReactUsers(
+let (response, httpResponse) = client.getV2PageReactUsers(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "user-456"
+  id = "",
+  sso = ""
 )
 
-if maybeResponse.isSome:
-  let resp = maybeResponse.get()
-  echo resp
+if response.isSome:
+  let reactUsers = response.get()
+  echo "成功获取页面反应用户"
+else:
+  echo "获取页面反应用户失败: ", httpResponse.status
 [inline-code-end]

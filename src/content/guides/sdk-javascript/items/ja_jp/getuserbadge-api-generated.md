@@ -2,20 +2,22 @@
 
 | 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | はい |  |
+| id | string | はい |  |
 
 ## レスポンス
 
-返り値: [`APIGetUserBadgeResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/APIGetUserBadgeResponse.ts)
+戻り値: [`APIGetUserBadgeResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/APIGetUserBadgeResponse.ts)
 
 ## 例
 
 [inline-code-attrs-start title = 'getUserBadge の例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function demoGetUserBadge() {
-    const tenantId: string = "tenant-9f8b7c6d";
-    const userId: string = "user-123456";
-    const badgeResponse: APIGetUserBadgeResponse = await getUserBadge(tenantId, userId);
-}
+const tenantId: string = '5a2d4e8f9b1c2d3e4f5a6b7c';
+const badgeId: string = 'badge-top-commenter-2024';
+
+const response: APIGetUserBadgeResponse = await getUserBadge(tenantId, badgeId);
+
+const badge: APIUserBadge = response.badge;
+console.log(`Badge: ${badge.name}, awarded on ${badge.awardedDate}`);
 [inline-code-end]

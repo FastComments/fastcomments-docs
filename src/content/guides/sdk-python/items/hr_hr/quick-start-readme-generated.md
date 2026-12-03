@@ -1,6 +1,6 @@
 ### Korištenje autentificiranih API-ja (DefaultApi)
 
-**Važno:** Morate postaviti svoj API ključ na Configuration prije slanja autentificiranih zahtjeva. Ako to ne učinite, zahtjevi će propasti s 401 greškom.
+**Važno:** Prije slanja autentificiranih zahtjeva morate postaviti svoj API ključ na Configuration objektu. Ako to ne učinite, zahtjevi će propasti s greškom 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Korištenje nadzorne ploče za moderaciju (ModerationApi)
 
-`ModerationApi` pokreće moderatorovu nadzornu ploču. Metode se pozivaju u ime moderatora prosljeđivanjem `sso` tokena:
+`ModerationApi` pokreće nadzornu ploču moderatora. Metode se pozivaju u ime moderatora prosljeđivanjem `sso` tokena:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -103,7 +103,7 @@ sso_token = sso.create_token()
 print(f"SSO Token: {sso_token}")
 ```
 
-Za jednostavni SSO (manje sigurno, za testiranje):
+Za jednostavni SSO (manje siguran, za testiranje):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-Live pretplate (PubSub)
+### Live pretplate (PubSub)
 
-Modul `pubsub` omogućuje pretplatu na događaje komentara u stvarnom vremenu (novi komentari, glasovi, uređivanja, obavijesti itd.) putem WebSocket-a, oponašajući `LiveEventSubscriber` iz FastComments Java SDK-a. Zahtijeva `pubsub` dodatak, koji dodaje WebSocket klijent na generirani API klijent:
+Modul `pubsub` omogućuje pretplatu na događaje komentara u stvarnom vremenu (novi komentari, glasovi, uređivanja, obavijesti itd.) putem WebSocketa, oponašajući `LiveEventSubscriber` iz FastComments Java SDK-a. Zahtijeva `pubsub` dodatak (extra), koji dodaje WebSocket klijent na generirani API klijent:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,12 +151,12 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Pretplatnik pokreće vezu na pozadinskoj daemon dretvi, transparentno se ponovno povezuje s jitterom i prilikom ponovnog povezivanja dohvaća sve događaje propuštene dok je veza bila prekinuta s event-log endpointa. Proslijedite opcionalni `can_see_comments` callback (`List[str] -> Dict[str, str]`, koji vraća id-ove koje korisnik NE smije vidjeti) za filtriranje događaja za komentare koje korisnik ne smije pregledavati. Postavite `disable_live_commenting=True` da `subscribe_to_changes` postane no-op koji vraća `None`.
+Pretplatnik izvršava vezu na pozadinskoj daemon dretvi, transparentno se ponovno povezuje uz jitter te prilikom ponovnog povezivanja dohvaća sve događaje propuštene tijekom prekida veze s event-log endpointa. Proslijedite opcionalni `can_see_comments` callback (`List[str] -> Dict[str, str]`, koji vraća id-jeve koje korisnik NE smije vidjeti) kako biste filtrirali događaje za komentare koje korisnik nema dopuštenje pregledavati. Postavite `disable_live_commenting=True` da `subscribe_to_changes` postane no-op koji vraća `None`.
 
 ### Česti problemi
 
-1. **401 "missing-api-key" greška**: Provjerite jeste li postavili `config.api_key = {"api_key": "YOUR_KEY"}` prije stvaranja DefaultApi instance.
-2. **Pogrešan API razred**: Koristite `DefaultApi` za poslužiteljske autentificirane zahtjeve, `PublicApi` za klijentske/javne zahtjeve, a `ModerationApi` za zahtjeve moderatorove nadzorne ploče.
+1. **Greška 401 "missing-api-key"**: Provjerite jeste li postavili `config.api_key = {"api_key": "YOUR_KEY"}` prije stvaranja DefaultApi instance.
+2. **Pogrešan API razred**: Koristite `DefaultApi` za poslužiteljske autentificirane zahtjeve, `PublicApi` za klijentske/javne zahtjeve, a `ModerationApi` za zahtjeve nadzorne ploče moderatora.
 3. **Greške pri uvozu**: Provjerite uvozite li iz ispravnog modula:
    - API klijent: `from client import ...`
    - SSO pomoćne funkcije: `from sso import ...`

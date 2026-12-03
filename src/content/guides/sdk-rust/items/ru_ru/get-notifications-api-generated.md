@@ -1,13 +1,13 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
+| Имя | Тип | Обязательный | Описание |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| user_id | String | No |  |
-| url_id | String | No |  |
-| from_comment_id | String | No |  |
-| viewed | bool | No |  |
-| skip | f64 | No |  |
+| tenant_id | String | Да |  |
+| user_id | String | Нет |  |
+| url_id | String | Нет |  |
+| from_comment_id | String | Нет |  |
+| viewed | bool | Нет |  |
+| skip | f64 | Нет |  |
 
 ## Ответ
 
@@ -17,16 +17,18 @@
 
 [inline-code-attrs-start title = 'Пример get_notifications'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_notifications(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetNotificationsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        user_id: Some("user-123".to_string()),
-        url_id: Some("news/article".to_string()),
-        from_comment_id: Some("cmt-456".to_string()),
-        viewed: Some(true),
-        skip: Some(0.0),
-    };
-    let _response = get_notifications(configuration, params).await?;
-    Ok(())
+let params = GetNotificationsParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    user_id: Some("user_88273".to_string()),
+    url_id: Some("news/article".to_string()),
+    from_comment_id: Some("comment_52910".to_string()),
+    viewed: Some(false),
+    skip: Some(0.0),
+};
+
+let notifications = get_notifications(&configuration, params).await?;
+
+for notification in notifications.notifications.iter() {
+    println!("Notification {}: {:?}", notification.id, notification.notification_type);
 }
 [inline-code-end]

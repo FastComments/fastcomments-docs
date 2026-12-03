@@ -1,32 +1,42 @@
-## Parameters
+## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
-|------|------|------|------|
+| 이름 | 타입 | 필수 | 설명 |
+|------|------|----------|-------------|
 | tenant_id | String | 예 |  |
 | create_tenant_user_body | models::CreateTenantUserBody | 예 |  |
 
-## Response
+## 응답
 
-반환: [`CreateTenantUserResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_tenant_user_response.rs)
+반환값: [`CreateTenantUserResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_tenant_user_response.rs)
 
-## Example
+## 예제
 
-[inline-code-attrs-start title = 'create_tenant_user 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_tenant_user 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = CreateTenantUserParams {
-        tenant_id: "acme-corp".to_string(),
-        create_tenant_user_body: models::CreateTenantUserBody {
-            email: "john.doe@example.com".to_string(),
-            role: "admin".to_string(),
-            first_name: Some("John".to_string()),
-            last_name: Some("Doe".to_string()),
-            digest_email_frequency: Some(DigestEmailFrequency::Daily),
-            imported_agent_approval_notification_frequency: Some(ImportedAgentApprovalNotificationFrequency::Weekly),
-            ..Default::default()
-        },
-    };
-    let _response: CreateTenantUserResponse = create_tenant_user(&configuration, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let body = models::CreateTenantUserBody {
+    username: Some(String::from("jane.doe")),
+    email: Some(String::from("jane.doe@acme-corp.com")),
+    password: Some(String::from("S3cureP@ss!")),
+    display_name: Some(String::from("Jane Doe")),
+    role: Some(String::from("admin")),
+    notes: Some(String::from("Site administrator account")),
+};
+
+let params = CreateTenantUserParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    create_tenant_user_body: body,
+};
+
+match create_tenant_user(&configuration, params).await {
+    Ok(response) => {
+        if let Some(user) = response.user {
+            println!("Created user: {}", user.id);
+        }
+    }
+    Err(error) => {
+        eprintln!("Failed to create tenant user: {}", error);
+    }
 }
 [inline-code-end]

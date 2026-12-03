@@ -13,13 +13,18 @@
 
 [inline-code-attrs-start title = 'createModerator उदाहरण'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
+const tenantId: string = 'headless_5f2a9c8e1b3d4a7f9e0c';
 
-const moderatorPayload: CreateModeratorBody = {
-  userId: "user_9876",
-  // वैकल्पिक फ़ील्ड; आवश्यकता न होने पर छोड़ा जा सकता है
-  notes: "Temporary moderator for event"
+const createModeratorBody: CreateModeratorBody = {
+  email: 'sarah.chen@fastcomments.com',
+  name: 'Sarah Chen',
+  permissions: ['moderate-comments', 'ban-users'],
+  notifyOnNewComments: true
 };
 
-const response: CreateModeratorResponse = await createModerator(tenantId, moderatorPayload);
+const response: CreateModeratorResponse = await createModerator(tenantId, createModeratorBody);
+
+const status: APIStatus = response.status;
+const moderator: APIModerator | undefined = response.moderator;
+console.log(`Created moderator with status: ${status}`);
 [inline-code-end]

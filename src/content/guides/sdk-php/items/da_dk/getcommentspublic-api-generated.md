@@ -1,11 +1,11 @@
-req  
-tenantId  
-urlId  
+req
+tenantId
+urlId
 
 ## Parametre
 
-| Navn | Type | Placering | Påkrævet | Beskrivelse |
-|------|------|-----------|----------|-------------|
+| Name | Type | Location | Required | Description |
+|------|------|----------|----------|-------------|
 | tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
 | page | integer | query | Nej |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Nej |  |
 | afterCommentId | string | query | Nej |  |
 | beforeCommentId | string | query | Nej |  |
+| questionId | string | query | Nej |  |
+| questionValue | integer | query | Nej |  |
 
 ## Svar
 
@@ -49,8 +51,8 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Hvis du vil bruge en brugerdefineret HTTP-klient, skal du videregive din klient, der implementerer `GuzzleHttp\ClientInterface`.
-    // Dette er valgfrit, `GuzzleHttp\Client` vil blive brugt som standard.
+    // Hvis du vil bruge en tilpasset http-klient, skal du sende din klient, som implementerer `GuzzleHttp\ClientInterface`.
+    // Dette er valgfrit, `GuzzleHttp\Client` bruges som standard.
     new GuzzleHttp\Client()
 );
 
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

@@ -1,6 +1,6 @@
 ## Параметри
 
-| Име | Тип | Задължително | Описание |
+| Име | Тип | Задължителен | Описание |
 |------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | id | String | Да |  |
@@ -11,15 +11,23 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_cached_notification_count пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за get_cached_notification_count'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_notification_count() -> Result<(), Error> {
-    let params = GetCachedNotificationCountParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let response = get_cached_notification_count(&configuration, params).await?;
-    let _ = response.user_notification_count;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetCachedNotificationCountParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("user-8f4c2a91"),
+};
+
+match get_cached_notification_count(&configuration, params).await {
+    Ok(response) => {
+        if let Some(count) = response.count {
+            println!("Notification count: {}", count);
+        }
+    }
+    Err(err) => {
+        eprintln!("Failed to fetch notification count: {:?}", err);
+    }
 }
 [inline-code-end]

@@ -2,12 +2,19 @@
 
 | Name | Type | Location | Required | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| tenantId | string | query | Yes | The tenant to read audit logs for. |
+| limit | integer | query | No | How many logs to return. Max 10000, defaults to 1000. |
+| skip | integer | query | No | How many logs to skip, for paging. |
+| order | string | query | No | Sort direction on the event time. Defaults to DESC (newest first). |
+| after | integer | query | No |  |
+| before | integer | query | No |  |
+| username | string | query | No | Only return events performed by this username. |
+| ip | string | query | No | Only return events from this IP address. |
+| crudType | string | query | No | Only return events of this type: c, r, u, d, or login. |
+| resourceName | string | query | No | Only return events for this resource, e.g. User or Moderator. |
+| targetId | string | query | No | Only return events whose affected object has this id. |
+| target | string | query | No | Case-insensitive substring match on the affected object's label, e.g. a username or email. |
+| includeManagedTenants | boolean | query | No | Also return events from tenants this tenant manages. |
 
 ## Response
 
@@ -34,13 +41,20 @@ $apiInstance = new FastComments\Client\Api\DefaultApi(
     $config
 );
 
-$tenant_id = 'tenant_id_example'; // string
+$tenant_id = 'tenant_id_example'; // string | The tenant to read audit logs for.
 $options = [
-    'limit' => 3.4, // float
-    'skip' => 3.4, // float
-    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR
-    'after' => 3.4, // float
-    'before' => 3.4, // float
+    'limit' => 56, // int | How many logs to return. Max 10000, defaults to 1000.
+    'skip' => 56, // int | How many logs to skip, for paging.
+    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR | Sort direction on the event time. Defaults to DESC (newest first).
+    'after' => 56, // int
+    'before' => 56, // int
+    'username' => 'username_example', // string | Only return events performed by this username.
+    'ip' => 'ip_example', // string | Only return events from this IP address.
+    'crud_type' => 'crud_type_example', // string | Only return events of this type: c, r, u, d, or login.
+    'resource_name' => 'resource_name_example', // string | Only return events for this resource, e.g. User or Moderator.
+    'target_id' => 'target_id_example', // string | Only return events whose affected object has this id.
+    'target' => 'target_example', // string | Case-insensitive substring match on the affected object's label, e.g. a username or email.
+    'include_managed_tenants' => True, // bool | Also return events from tenants this tenant manages.
 ];
 
 

@@ -1,24 +1,27 @@
 ## Paramètres
 
-| Nom | Type | Obligatoire | Description |
-|------|------|-------------|-------------|
+| Nom | Type | Requis | Description |
+|------|------|----------|-------------|
 | tenant_id | String | Oui |  |
 | id | String | Oui |  |
 
 ## Réponse
 
-Renvoie : [`GetQuestionConfigResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_config_response.rs)
+Retourne : [`GetQuestionConfigResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_config_response.rs)
 
 ## Exemple
 
 [inline-code-attrs-start title = 'Exemple get_question_config'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetQuestionConfigParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let _response = get_question_config(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionConfigParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("q-8f3b2c1a"),
+};
+
+let question_config = get_question_config(&configuration, params).await?;
+
+println!("Question: {}", question_config.question.unwrap_or_default());
+println!("Status: {:?}", question_config.status);
 [inline-code-end]

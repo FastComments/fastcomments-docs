@@ -4,5 +4,5 @@ A instalação base é pura stdlib e fornece os utilitários de SSO. O cliente d
 `pydantic >= 2.0.0` e `typing-extensions >= 4.0.0`:
 
 ```bash
-pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```

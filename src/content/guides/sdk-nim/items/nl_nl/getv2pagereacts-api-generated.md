@@ -1,20 +1,28 @@
 ## Parameters
 
-| Naam | Type | Vereist | Beschrijving |
+| Naam | Type | Verplicht | Beschrijving |
 |------|------|----------|-------------|
 | tenantId | string | Ja |  |
 | urlId | string | Ja |  |
+| options | GetV2PageReactsOptions | Nee |  |
 
-## Respons
+## Response
 
-Retourneert: [`Option[GetV2PageReacts]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_get_v2_page_reacts.nim)
+Geeft terug: [`Option[GetV2PageReacts]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_get_v2_page_reacts.nim)
 
 ## Voorbeeld
 
 [inline-code-attrs-start title = 'getV2PageReacts Voorbeeld'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (reactsOpt, httpResp) = client.getV2PageReacts(tenantId = "my-tenant-123", urlId = "news/article-title")
-if reactsOpt.isSome:
-  let reacts = reactsOpt.get()
-  echo reacts
+let (response, httpResponse) = client.getV2PageReacts(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV2PageReactsOptions()
+)
+
+if response.isSome:
+  let pageReacts = response.get()
+  echo "Page reacts fetched successfully"
+else:
+  echo "Failed to fetch page reacts: ", httpResponse.status
 [inline-code-end]

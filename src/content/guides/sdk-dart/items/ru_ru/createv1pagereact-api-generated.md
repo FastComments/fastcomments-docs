@@ -1,10 +1,11 @@
 ## Параметры
 
-| Имя | Тип | Расположение | Обязательно | Описание |
+| Имя | Тип | Расположение | Обязательный | Описание |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
 | title | string | query | Нет |  |
+| sso | string | query | Нет |  |
 
 ## Ответ
 
@@ -20,11 +21,12 @@ final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
 final title = title_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.createV1PageReact(tenantId, urlId, title);
+    final result = api_instance.createV1PageReact(tenantId, urlId, CreateV1PageReactOptions(title: title, sso: sso));
     print(result);
 } catch (e) {
-    print('Исключение при вызове PublicApi->createV1PageReact: $e\n');
+    print('Exception when calling PublicApi->createV1PageReact: $e\n');
 }
 [inline-code-end]

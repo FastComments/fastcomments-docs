@@ -13,43 +13,28 @@ Retourne : [`CreateQuestionConfigResponse`](https://github.com/FastComments/fast
 
 [inline-code-attrs-start title = 'Exemple createQuestionConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = 'demo_fastcomments';
+const tenantId: string = 'abc123def456';
 
-const questionConfigBody: CreateQuestionConfigBody = {
-  label: 'How would you rate this article?',
-  type: 'RATING'
+const createQuestionConfigBody: CreateQuestionConfigBody = {
+  config: [
+    {
+      question: 'How would you rate this article?',
+      required: true,
+      customOptions: [
+        { label: 'Very helpful', value: '5' },
+        { label: 'Somewhat helpful', value: '3' }
+      ],
+      subQuestions: [
+        {
+          question: 'What did you find most useful?',
+          type: 'text',
+          condition: { optionValue: '5', operator: 'contains' as QuestionConditionOperator }
+        }
+      ]
+    }
+  ]
 };
 
-const customOptions: QuestionConfigCustomOptionsInner[] = [
-  { label: 'Very helpful', score: 5 },
-  { label: 'Not helpful', score: 1 }
-];
-
-const subQuestionCondition: SubQuestionCondition = {
-  questionId: 'q-101',
-  operator: 'EQUALS' as QuestionConditionOperator,
-  value: 5
-};
-
-const questionConfig: QuestionConfig = {
-  id: 'qc-8842',
-  tenantId,
-  body: questionConfigBody,
-  customOptions,
-  condition: {
-    operator: 'GREATER_THAN' as QuestionConditionOperator,
-    subQuestionCondition
-  } as QuestionCondition
-};
-
-const response: CreateQuestionConfigResponse = await createQuestionConfig(tenantId, {
-  label: questionConfig.body.label,
-  type: questionConfig.body.type,
-  customOptions,
-  condition: questionConfig.condition
-});
-
+const response: CreateQuestionConfigResponse = await createQuestionConfig(tenantId, createQuestionConfigBody);
 const status: APIStatus = response.status;
-const createdConfigId: string = response.questionConfig.id;
-console.log(`Question config created: ${createdConfigId} (${status})`);
 [inline-code-end]

@@ -1,18 +1,19 @@
 ## 參數
 
-| Name | Type | Location | Required | Description |
+| 名稱 | 類型 | 位置 | 必填 | 說明 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | 是 |  |
 | urlId | string | query | 是 |  |
 | broadcastId | string | query | 是 |  |
 | sessionId | string | query | 否 |  |
 | sso | string | query | 否 |  |
+| locale | string | query | 否 |  |
 
 ## 回應
 
-Returns: `SaveCommentsResponseWithPresence`
+回傳:`SaveCommentsResponseWithPresence`
 
-## 示例
+## 範例
 
 [inline-code-attrs-start title = 'createCommentPublic 範例'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -25,9 +26,10 @@ final broadcastId = broadcastId_example; // String |
 final commentData = CommentData(); // CommentData | 
 final sessionId = sessionId_example; // String | 
 final sso = sso_example; // String | 
+final locale = locale_example; // String | 
 
 try {
-    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso));
+    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso, locale: locale));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createCommentPublic: $e\n');

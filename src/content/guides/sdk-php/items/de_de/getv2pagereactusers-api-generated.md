@@ -1,14 +1,15 @@
 ## Parameter
 
 | Name | Typ | Ort | Erforderlich | Beschreibung |
-|------|-----|-----|--------------|--------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| id | string | query | Yes |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Ja |  |
+| urlId | string | query | Ja |  |
+| id | string | query | Ja |  |
+| sso | string | query | Nein |  |
 
 ## Antwort
 
-Rückgabe: [`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetV2PageReactUsersResponse.php)
+Gibt zurück: [`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetV2PageReactUsersResponse.php)
 
 ## Beispiel
 
@@ -28,10 +29,11 @@ $apiInstance = new FastComments\Client\Api\PublicApi(
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
 $id = 'id_example'; // string
+$sso = 'sso_example'; // string
 
 
 try {
-    $result = $apiInstance->getV2PageReactUsers($tenant_id, $url_id, $id);
+    $result = $apiInstance->getV2PageReactUsers($tenant_id, $url_id, $id, $sso);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->getV2PageReactUsers: ', $e->getMessage(), PHP_EOL;

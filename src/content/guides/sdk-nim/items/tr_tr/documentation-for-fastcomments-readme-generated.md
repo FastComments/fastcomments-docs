@@ -16,9 +16,11 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **bulkAggregateQuestionResults** | **POST** /api/v1/question-results-aggregation/bulk |  |
 *DefaultApi* | **changeTicketState** | **PATCH** /api/v1/tickets/{id}/state |  |
 *DefaultApi* | **combineCommentsWithQuestionResults** | **GET** /api/v1/question-results-aggregation/combine/comments |  |
+*DefaultApi* | **createAgentTenant** | **POST** /api/v1/agent-tenants | Creates a new trial account for an AI agent without a human signup. No API key is needed to call this.  The response contains the tenant id, an API key that works immediately against the REST API and the MCP server, and a claim URL. Give the claim URL to the human you are working for: opening it while logged in to FastComments attaches the account to them. Unclaimed accounts, and their keys, are deleted 72 hours after creation. Until claimed, the account has the standard trial limits. |
 *DefaultApi* | **createEmailTemplate** | **POST** /api/v1/email-templates |  |
 *DefaultApi* | **createFeedPost** | **POST** /api/v1/feed-posts |  |
 *DefaultApi* | **createModerator** | **POST** /api/v1/moderators |  |
+*DefaultApi* | **createPollVote** | **POST** /api/v1/poll-votes | Record a vote on a poll, or move an existing one to a different option. A voter has at most one vote per poll, so calling this again for the same voter moves their vote rather than adding one.  This obeys the site's poll settings: if voting is set to logged-in users only, a vote with just an anonUserId is rejected, and anonymous votes are rate limited per IP per poll. |
 *DefaultApi* | **createQuestionConfig** | **POST** /api/v1/question-configs |  |
 *DefaultApi* | **createQuestionResult** | **POST** /api/v1/question-results |  |
 *DefaultApi* | **createSubscription** | **POST** /api/v1/subscriptions |  |
@@ -28,6 +30,7 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **createTicket** | **POST** /api/v1/tickets |  |
 *DefaultApi* | **createUserBadge** | **POST** /api/v1/user-badges |  |
 *DefaultApi* | **createVote** | **POST** /api/v1/votes |  |
+*DefaultApi* | **createWebhook** | **POST** /api/v1/webhooks | Subscribes a URL to a comment event (REST hook subscribe). Subscribing the same URL to the same event and domain again returns the existing subscription. Deliveries are HMAC signed, see the webhooks guide; the legacy `token` header is never sent to API subscriptions. |
 *DefaultApi* | **deleteComment** | **DELETE** /api/v1/comments/{id} |  |
 *DefaultApi* | **deleteDomainConfig** | **DELETE** /api/v1/domain-configs/{domain} |  |
 *DefaultApi* | **deleteEmailTemplate** | **DELETE** /api/v1/email-templates/{id} |  |
@@ -37,6 +40,8 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **deleteNotificationCount** | **DELETE** /api/v1/notification-count/{id} |  |
 *DefaultApi* | **deletePage** | **DELETE** /api/v1/pages/{id} |  |
 *DefaultApi* | **deletePendingWebhookEvent** | **DELETE** /api/v1/pending-webhook-events/{id} |  |
+*DefaultApi* | **deletePoll** | **DELETE** /api/v1/polls/{commentId} | Remove a poll from its comment, along with every vote cast on it. The comment itself is left alone. |
+*DefaultApi* | **deletePollVote** | **DELETE** /api/v1/poll-votes/{id} | Retract a vote. The option it was cast on gives its tally back. |
 *DefaultApi* | **deleteQuestionConfig** | **DELETE** /api/v1/question-configs/{id} |  |
 *DefaultApi* | **deleteQuestionResult** | **DELETE** /api/v1/question-results/{id} |  |
 *DefaultApi* | **deleteSSOUser** | **DELETE** /api/v1/sso-users/{id} |  |
@@ -46,8 +51,11 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **deleteTenantUser** | **DELETE** /api/v1/tenant-users/{id} |  |
 *DefaultApi* | **deleteUserBadge** | **DELETE** /api/v1/user-badges/{id} |  |
 *DefaultApi* | **deleteVote** | **DELETE** /api/v1/votes/{id} |  |
+*DefaultApi* | **deleteWebhook** | **DELETE** /api/v1/webhooks/{id} | Unsubscribes (REST hook unsubscribe). Only subscriptions created through this API can be deleted here; dashboard-managed webhooks are edited in the dashboard. |
 *DefaultApi* | **flagComment** | **POST** /api/v1/comments/{id}/flag |  |
 *DefaultApi* | **getAuditLogs** | **GET** /api/v1/audit-logs |  |
+*DefaultApi* | **getBatchJob** | **GET** /api/v1/batch-jobs/{id} | Status, progress and, once done, the result of one batch job. |
+*DefaultApi* | **getBatchJobs** | **GET** /api/v1/batch-jobs | The tenant's batch jobs (imports, exports, page migrations...), newest first. |
 *DefaultApi* | **getCachedNotificationCount** | **GET** /api/v1/notification-count/{id} |  |
 *DefaultApi* | **getComment** | **GET** /api/v1/comments/{id} |  |
 *DefaultApi* | **getComments** | **GET** /api/v1/comments |  |
@@ -59,14 +67,20 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **getEmailTemplates** | **GET** /api/v1/email-templates |  |
 *DefaultApi* | **getFeedPosts** | **GET** /api/v1/feed-posts |  req tenantId afterId |
 *DefaultApi* | **getHashTags** | **GET** /api/v1/hash-tags |  |
+*DefaultApi* | **getMe** | **GET** /api/v1/me | Identifies the credential in use: the tenant it belongs to and, for OAuth tokens, the user who authorized it. Integrations use this to test a connection and label it. |
 *DefaultApi* | **getModerator** | **GET** /api/v1/moderators/{id} |  |
 *DefaultApi* | **getModerators** | **GET** /api/v1/moderators |  |
 *DefaultApi* | **getNotificationCount** | **GET** /api/v1/notifications/count |  |
 *DefaultApi* | **getNotifications** | **GET** /api/v1/notifications |  |
 *DefaultApi* | **getPageByURLId** | **GET** /api/v1/pages/by-url-id |  |
+*DefaultApi* | **getPageLikes** | **GET** /api/v1/pages/likes | Like count for a page, optionally with the users who liked it. |
+*DefaultApi* | **getPageReacts** | **GET** /api/v1/pages/reacts | Custom react counts for a page, optionally with the users who reacted. |
 *DefaultApi* | **getPages** | **GET** /api/v1/pages |  |
 *DefaultApi* | **getPendingWebhookEventCount** | **GET** /api/v1/pending-webhook-events/count |  |
 *DefaultApi* | **getPendingWebhookEvents** | **GET** /api/v1/pending-webhook-events |  |
+*DefaultApi* | **getPoll** | **GET** /api/v1/polls/{commentId} |  |
+*DefaultApi* | **getPollVote** | **GET** /api/v1/poll-votes/{id} |  |
+*DefaultApi* | **getPollVotes** | **GET** /api/v1/poll-votes | The individual votes behind one poll's tallies, oldest first.  A poll belongs to a comment, so votes are always read one poll at a time - commentId is required. That keeps every query on the indexes the collection already has.  Obeys the poll's privacy: an anonymous poll's votes cannot be read (poll-anonymous), here or by id. |
 *DefaultApi* | **getQuestionConfig** | **GET** /api/v1/question-configs/{id} |  |
 *DefaultApi* | **getQuestionConfigs** | **GET** /api/v1/question-configs |  |
 *DefaultApi* | **getQuestionResult** | **GET** /api/v1/question-results/{id} |  |
@@ -92,11 +106,16 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **getUserBadges** | **GET** /api/v1/user-badges |  |
 *DefaultApi* | **getVotes** | **GET** /api/v1/votes |  |
 *DefaultApi* | **getVotesForUser** | **GET** /api/v1/votes/for-user |  |
+*DefaultApi* | **getWebhookSamplePayloads** | **GET** /api/v1/webhooks/sample-payloads | Recent comments in exactly the shape webhook deliveries use, for building integrations (for example Zapier sample data). Every event delivers the same comment object, so `event` only has to be valid. |
+*DefaultApi* | **getWebhooks** | **GET** /api/v1/webhooks | Lists the webhooks configured for the tenant, both dashboard-managed rows and API subscriptions. |
+*DefaultApi* | **migratePages** | **POST** /api/v1/pages/migrations | Queues a batch job that moves comments, pages and related records from one urlId or domain to another. \"urlId\" migrations only match the exact urlId. \"domain\" migrations find/replace the value inside every urlId and url. Poll GET /api/v1/batch-jobs/{batchJobId}: once it is done it carries per-migration results and an undoId. |
 *DefaultApi* | **patchDomainConfig** | **PATCH** /api/v1/domain-configs/{domainToUpdate} |  |
 *DefaultApi* | **patchHashTag** | **PATCH** /api/v1/hash-tags/{tag} |  |
 *DefaultApi* | **patchPage** | **PATCH** /api/v1/pages/{id} |  |
+*DefaultApi* | **patchPoll** | **PATCH** /api/v1/polls/{commentId} | Edit a poll in place, keeping its tallies: change the question, relabel an option, close or reopen it, or change who may see the voters. Options are addressed by id - to add, remove or reorder them, PUT the full list. |
 *DefaultApi* | **patchSSOUser** | **PATCH** /api/v1/sso-users/{id} |  |
 *DefaultApi* | **putDomainConfig** | **PUT** /api/v1/domain-configs/{domainToUpdate} |  |
+*DefaultApi* | **putPoll** | **PUT** /api/v1/polls/{commentId} | Attach a poll to a comment, or set the full state of the poll it already has.  Options are matched by id: an option sent with the id of an existing option keeps its votes (and takes the new label and position), an option sent without an id is added, and existing options left out of the list are removed along with the votes cast on them.  Keeping no existing option ids on a poll that has votes deletes all of them, so that needs replaceVotes=true. |
 *DefaultApi* | **putSSOUser** | **PUT** /api/v1/sso-users/{id} |  |
 *DefaultApi* | **renderEmailTemplate** | **POST** /api/v1/email-templates/render |  |
 *DefaultApi* | **replaceTenantPackage** | **PUT** /api/v1/tenant-packages/{id} |  |
@@ -107,6 +126,7 @@ All URIs are relative to *https://fastcomments.com*
 *DefaultApi* | **sendLoginLink** | **POST** /api/v1/tenant-users/{id}/send-login-link |  |
 *DefaultApi* | **unBlockUserFromComment** | **POST** /api/v1/comments/{id}/un-block |  |
 *DefaultApi* | **unFlagComment** | **POST** /api/v1/comments/{id}/un-flag |  |
+*DefaultApi* | **undoPageMigrations** | **POST** /api/v1/pages/migrations/{undoId}/undo | Queues a batch job that reverses every migration from one migrate-pages job, newest first. Available for 90 days. Records changed since the migration are left alone, so a later edit is never overwritten. Poll GET /api/v1/batch-jobs/{batchJobId} for the restored/skipped counts. |
 *DefaultApi* | **updateComment** | **PATCH** /api/v1/comments/{id} |  |
 *DefaultApi* | **updateEmailTemplate** | **PATCH** /api/v1/email-templates/{id} |  |
 *DefaultApi* | **updateFeedPost** | **PATCH** /api/v1/feed-posts/{id} |  |
@@ -188,6 +208,7 @@ All URIs are relative to *https://fastcomments.com*
 *PublicApi* | **getOfflineUsers** | **GET** /pages/{tenantId}/users/offline | Past commenters on the page who are NOT currently online. Sorted by displayName. Use this after exhausting /users/online to render a \"Members\" section. Cursor pagination on commenterName: server walks the partial {tenantId, urlId, commenterName} index from afterName forward via $gt, no $skip cost. |
 *PublicApi* | **getOnlineUsers** | **GET** /pages/{tenantId}/users/online | Currently-online viewers of a page: people whose websocket session is subscribed to the page right now. Returns anonCount + totalCount (room-wide subscribers, including anon viewers we don't enumerate). |
 *PublicApi* | **getPagesPublic** | **GET** /pages/{tenantId} | List pages for a tenant. Used by the FChat desktop client to populate its room list. Requires `enableFChat` to be true on the resolved custom config for each page. Pages that require SSO are filtered against the requesting user's group access. |
+*PublicApi* | **getPollVoters** | **GET** /polls/{tenantId}/{commentId}/voters | Who voted for which option. Anonymous polls never answer, admins-only polls answer only for an admin or moderator. |
 *PublicApi* | **getTranslations** | **GET** /translations/{namespace}/{component} |  |
 *PublicApi* | **getUserNotificationCount** | **GET** /user-notifications/get-count |  |
 *PublicApi* | **getUserNotifications** | **GET** /user-notifications |  |
@@ -205,6 +226,7 @@ All URIs are relative to *https://fastcomments.com*
 *PublicApi* | **resetUserNotifications** | **POST** /user-notifications/reset |  |
 *PublicApi* | **searchUsers** | **GET** /user-search/{tenantId} |  |
 *PublicApi* | **setCommentText** | **POST** /comments/{tenantId}/{commentId}/update-text |  |
+*PublicApi* | **translateComments** | **POST** /comments/{tenantId}/translations | Translates the given comments into the widget locale. Only available when the matching widget customization rule has Comment Translation set to Automatic or Manual. |
 *PublicApi* | **unBlockCommentPublic** | **DELETE** /block-from-comment/{commentId} |  |
 *PublicApi* | **unLockComment** | **POST** /comments/{tenantId}/{commentId}/unlock |  |
 *PublicApi* | **unPinComment** | **POST** /comments/{tenantId}/{commentId}/unpin |  |
@@ -214,6 +236,7 @@ All URIs are relative to *https://fastcomments.com*
 *PublicApi* | **updateUserNotificationStatus** | **POST** /user-notifications/{notificationId}/mark/{newStatus} |  |
 *PublicApi* | **uploadImage** | **POST** /upload-image/{tenantId} | Upload and resize an image |
 *PublicApi* | **voteComment** | **POST** /comments/{tenantId}/{commentId}/vote |  |
+*PublicApi* | **votePoll** | **PUT** /polls/{tenantId}/{commentId}/vote |  |
 
 
 <a name="documentation-for-models"></a>
@@ -224,32 +247,54 @@ All URIs are relative to *https://fastcomments.com*
  - [APIBanUserChangedValues](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIBanUserChangedValues.md)
  - [APIBannedUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIBannedUser.md)
  - [APIBannedUserWithMultiMatchInfo](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIBannedUserWithMultiMatchInfo.md)
+ - [APIBatchJob](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIBatchJob.md)
+ - [APIBatchJob_pageMigrationResults_inner](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIBatchJob_pageMigrationResults_inner.md)
  - [APIComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIComment.md)
  - [APICommentBase](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APICommentBase.md)
  - [APICommentBase_meta](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APICommentBase_meta.md)
  - [APICommentCommonBannedUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APICommentCommonBannedUser.md)
  - [APICreateUserBadgeResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APICreateUserBadgeResponse.md)
+ - [APICustomEmailTemplate](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APICustomEmailTemplate.md)
  - [APIDomainConfiguration](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIDomainConfiguration.md)
  - [APIEmptyResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIEmptyResponse.md)
  - [APIEmptySuccessResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIEmptySuccessResponse.md)
  - [APIError](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIError.md)
+ - [APIFeedPost](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIFeedPost.md)
  - [APIGetCommentResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIGetCommentResponse.md)
  - [APIGetCommentsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIGetCommentsResponse.md)
  - [APIGetUserBadgeProgressListResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIGetUserBadgeProgressListResponse.md)
  - [APIGetUserBadgeProgressResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIGetUserBadgeProgressResponse.md)
  - [APIGetUserBadgeResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIGetUserBadgeResponse.md)
  - [APIGetUserBadgesResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIGetUserBadgesResponse.md)
+ - [APIHashTag](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIHashTag.md)
  - [APIModerateGetUserBanPreferencesResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIModerateGetUserBanPreferencesResponse.md)
  - [APIModerateUserBanPreferences](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIModerateUserBanPreferences.md)
+ - [APIModerator](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIModerator.md)
  - [APIPage](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIPage.md)
+ - [APIPendingWebhookEvent](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIPendingWebhookEvent.md)
+ - [APIPendingWebhookEventComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIPendingWebhookEventComment.md)
+ - [APIQuestionConfig](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionConfig.md)
+ - [APIQuestionConfigOption](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionConfigOption.md)
+ - [APIQuestionResult](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionResult.md)
+ - [APIQuestionResultComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionResultComment.md)
+ - [APIQuestionResultValue](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionResultValue.md)
+ - [APIQuestionResultWithComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionResultWithComment.md)
+ - [APIQuestionResultsWithComments](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIQuestionResultsWithComments.md)
  - [APISSOUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APISSOUser.md)
  - [APISaveCommentResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APISaveCommentResponse.md)
  - [APIStatus](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIStatus.md)
  - [APITenant](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITenant.md)
  - [APITenantDailyUsage](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITenantDailyUsage.md)
+ - [APITenantPackage](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITenantPackage.md)
+ - [APITenantUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITenantUser.md)
  - [APITicket](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITicket.md)
  - [APITicketDetail](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITicketDetail.md)
  - [APITicketFile](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APITicketFile.md)
+ - [APIUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIUser.md)
+ - [APIUserBadge](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIUserBadge.md)
+ - [APIUserBadgeProgress](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIUserBadgeProgress.md)
+ - [APIUserNotification](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIUserNotification.md)
+ - [APIUserNotificationCount](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIUserNotificationCount.md)
  - [APIUserSubscription](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/APIUserSubscription.md)
  - [AddDomainConfigParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/AddDomainConfigParams.md)
  - [AddDomainConfigResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/AddDomainConfigResponse.md)
@@ -297,13 +342,22 @@ All URIs are relative to *https://fastcomments.com*
  - [CombineQuestionResultsWithCommentsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CombineQuestionResultsWithCommentsResponse.md)
  - [CommentData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentData.md)
  - [CommentHTMLRenderingMode](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentHTMLRenderingMode.md)
- - [CommentLogData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentLogData.md)
- - [CommentLogEntry](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentLogEntry.md)
- - [CommentLogType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentLogType.md)
+ - [CommentPoll](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPoll.md)
+ - [CommentPollInput](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollInput.md)
+ - [CommentPollOption](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollOption.md)
+ - [CommentPollOptionInput](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollOptionInput.md)
+ - [CommentPollPatch](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollPatch.md)
+ - [CommentPollPatch_options_inner](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollPatch_options_inner.md)
+ - [CommentPollPutInput](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollPutInput.md)
+ - [CommentPollUpdate](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentPollUpdate.md)
  - [CommentQuestionResultsRenderingType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentQuestionResultsRenderingType.md)
  - [CommentQuestionsRequired](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentQuestionsRequired.md)
  - [CommentTextUpdateRequest](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentTextUpdateRequest.md)
  - [CommentThreadDeletionMode](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentThreadDeletionMode.md)
+ - [CommentTranslationMode](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentTranslationMode.md)
+ - [CommentTranslationPublic](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentTranslationPublic.md)
+ - [CommentTranslationsRequest](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentTranslationsRequest.md)
+ - [CommentTranslationsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentTranslationsResponse.md)
  - [CommentUserBadgeInfo](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentUserBadgeInfo.md)
  - [CommentUserHashTagInfo](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentUserHashTagInfo.md)
  - [CommentUserMentionInfo](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CommentUserMentionInfo.md)
@@ -312,6 +366,8 @@ All URIs are relative to *https://fastcomments.com*
  - [CreateAPIPageData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateAPIPageData.md)
  - [CreateAPISSOUserData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateAPISSOUserData.md)
  - [CreateAPIUserSubscriptionData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateAPIUserSubscriptionData.md)
+ - [CreateAgentTenantBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateAgentTenantBody.md)
+ - [CreateAgentTenantResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateAgentTenantResponse.md)
  - [CreateCommentParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateCommentParams.md)
  - [CreateEmailTemplateBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateEmailTemplateBody.md)
  - [CreateEmailTemplateResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateEmailTemplateResponse.md)
@@ -322,7 +378,10 @@ All URIs are relative to *https://fastcomments.com*
  - [CreateHashTagResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateHashTagResponse.md)
  - [CreateModeratorBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateModeratorBody.md)
  - [CreateModeratorResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateModeratorResponse.md)
+ - [CreatePollVoteBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreatePollVoteBody.md)
+ - [CreatePollVoteResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreatePollVoteResponse.md)
  - [CreateQuestionConfigBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateQuestionConfigBody.md)
+ - [CreateQuestionConfigBody_customOptions_inner](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateQuestionConfigBody_customOptions_inner.md)
  - [CreateQuestionConfigResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateQuestionConfigResponse.md)
  - [CreateQuestionResultBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateQuestionResultBody.md)
  - [CreateQuestionResultResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateQuestionResultResponse.md)
@@ -337,14 +396,16 @@ All URIs are relative to *https://fastcomments.com*
  - [CreateTicketResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateTicketResponse.md)
  - [CreateUserBadgeParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateUserBadgeParams.md)
  - [CreateV1PageReact](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateV1PageReact.md)
+ - [CreateWebhookParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateWebhookParams.md)
+ - [CreateWebhookResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CreateWebhookResponse.md)
  - [CustomConfigParameters](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CustomConfigParameters.md)
- - [CustomEmailTemplate](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/CustomEmailTemplate.md)
  - [DeleteCommentAction](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteCommentAction.md)
  - [DeleteCommentResult](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteCommentResult.md)
  - [DeleteDomainConfigResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteDomainConfigResponse.md)
  - [DeleteFeedPostPublicResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteFeedPostPublicResponse.md)
  - [DeleteHashTagRequestBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteHashTagRequestBody.md)
  - [DeletePageAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeletePageAPIResponse.md)
+ - [DeletePollVoteResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeletePollVoteResponse.md)
  - [DeleteSSOUserAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteSSOUserAPIResponse.md)
  - [DeleteSubscriptionAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeleteSubscriptionAPIResponse.md)
  - [DeletedCommentResultComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/DeletedCommentResultComment.md)
@@ -352,20 +413,18 @@ All URIs are relative to *https://fastcomments.com*
  - [EmailTemplateDefinition](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/EmailTemplateDefinition.md)
  - [EmailTemplateRenderErrorResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/EmailTemplateRenderErrorResponse.md)
  - [EventLogEntry](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/EventLogEntry.md)
- - [FComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FComment.md)
- - [FComment_meta](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FComment_meta.md)
  - [FeedPost](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FeedPost.md)
  - [FeedPostLink](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FeedPostLink.md)
  - [FeedPostMediaItem](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FeedPostMediaItem.md)
  - [FeedPostMediaItemAsset](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FeedPostMediaItemAsset.md)
  - [FeedPostStats](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FeedPostStats.md)
  - [FeedPostsStatsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FeedPostsStatsResponse.md)
- - [FindCommentsByRangeItem](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FindCommentsByRangeItem.md)
- - [FindCommentsByRangeResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FindCommentsByRangeResponse.md)
  - [FlagCommentResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/FlagCommentResponse.md)
  - [GetAuditLogsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetAuditLogsResponse.md)
  - [GetBannedUsersCountResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetBannedUsersCountResponse.md)
  - [GetBannedUsersFromCommentResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetBannedUsersFromCommentResponse.md)
+ - [GetBatchJobAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetBatchJobAPIResponse.md)
+ - [GetBatchJobsAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetBatchJobsAPIResponse.md)
  - [GetCachedNotificationCountResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetCachedNotificationCountResponse.md)
  - [GetCommentBanStatusResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetCommentBanStatusResponse.md)
  - [GetCommentTextResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetCommentTextResponse.md)
@@ -386,15 +445,22 @@ All URIs are relative to *https://fastcomments.com*
  - [GetGifsSearchResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetGifsSearchResponse.md)
  - [GetGifsTrendingResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetGifsTrendingResponse.md)
  - [GetHashTagsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetHashTagsResponse.md)
+ - [GetMeResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetMeResponse.md)
  - [GetModeratorResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetModeratorResponse.md)
  - [GetModeratorsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetModeratorsResponse.md)
  - [GetMyNotificationsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetMyNotificationsResponse.md)
  - [GetNotificationCountResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetNotificationCountResponse.md)
  - [GetNotificationsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetNotificationsResponse.md)
  - [GetPageByURLIdAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPageByURLIdAPIResponse.md)
+ - [GetPageLikesAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPageLikesAPIResponse.md)
+ - [GetPageReactsAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPageReactsAPIResponse.md)
  - [GetPagesAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPagesAPIResponse.md)
  - [GetPendingWebhookEventCountResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPendingWebhookEventCountResponse.md)
  - [GetPendingWebhookEventsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPendingWebhookEventsResponse.md)
+ - [GetPollResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPollResponse.md)
+ - [GetPollVoteResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPollVoteResponse.md)
+ - [GetPollVoterNamesSuccessResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPollVoterNamesSuccessResponse.md)
+ - [GetPollVotesResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPollVotesResponse.md)
  - [GetPublicFeedPostsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPublicFeedPostsResponse.md)
  - [GetPublicPagesResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetPublicPagesResponse.md)
  - [GetQuestionConfigResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetQuestionConfigResponse.md)
@@ -428,6 +494,8 @@ All URIs are relative to *https://fastcomments.com*
  - [GetV2PageReacts](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetV2PageReacts.md)
  - [GetVotesForUserResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetVotesForUserResponse.md)
  - [GetVotesResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetVotesResponse.md)
+ - [GetWebhookSamplePayloadsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetWebhookSamplePayloadsResponse.md)
+ - [GetWebhooksResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GetWebhooksResponse.md)
  - [GifGetLargeResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GifGetLargeResponse.md)
  - [GifRating](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GifRating.md)
  - [GifSearchInternalError](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/GifSearchInternalError.md)
@@ -437,14 +505,15 @@ All URIs are relative to *https://fastcomments.com*
  - [HeaderState](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/HeaderState.md)
  - [IgnoredResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/IgnoredResponse.md)
  - [ImageContentProfanityLevel](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ImageContentProfanityLevel.md)
- - [ImportedAgentApprovalNotificationFrequency](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ImportedAgentApprovalNotificationFrequency.md)
  - [ImportedSiteType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ImportedSiteType.md)
  - [LiveEvent](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/LiveEvent.md)
  - [LiveEventType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/LiveEventType.md)
  - [LiveEvent_extraInfo](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/LiveEvent_extraInfo.md)
+ - [MeAuthType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/MeAuthType.md)
  - [MediaAsset](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/MediaAsset.md)
  - [MentionAutoCompleteMode](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/MentionAutoCompleteMode.md)
  - [MetaItem](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/MetaItem.md)
+ - [MigrateAPIPagesData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/MigrateAPIPagesData.md)
  - [ModerationAPIChildCommentsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationAPIChildCommentsResponse.md)
  - [ModerationAPIComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationAPIComment.md)
  - [ModerationAPICommentLog](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationAPICommentLog.md)
@@ -462,12 +531,22 @@ All URIs are relative to *https://fastcomments.com*
  - [ModerationSiteSearchProjected](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationSiteSearchProjected.md)
  - [ModerationSiteSearchResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationSiteSearchResponse.md)
  - [ModerationSuggestResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationSuggestResponse.md)
+ - [ModerationTenantBadge](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationTenantBadge.md)
+ - [ModerationUserBadge](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationUserBadge.md)
  - [ModerationUserSearchProjected](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationUserSearchProjected.md)
  - [ModerationUserSearchResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ModerationUserSearchResponse.md)
- - [Moderator](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/Moderator.md)
  - [NotificationAndCount](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/NotificationAndCount.md)
  - [NotificationObjectType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/NotificationObjectType.md)
  - [NotificationType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/NotificationType.md)
+ - [OAuthScope](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/OAuthScope.md)
+ - [PageCustomReactUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageCustomReactUser.md)
+ - [PageMigration](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageMigration.md)
+ - [PageMigrationFailure](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageMigrationFailure.md)
+ - [PageMigrationSuccess](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageMigrationSuccess.md)
+ - [PageMigrationType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageMigrationType.md)
+ - [PageMigrationUndoCounts](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageMigrationUndoCounts.md)
+ - [PageReactIncludeUserInfo](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageReactIncludeUserInfo.md)
+ - [PageReactUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageReactUser.md)
  - [PageUserEntry](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageUserEntry.md)
  - [PageUsersInfoResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageUsersInfoResponse.md)
  - [PageUsersOfflineResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PageUsersOfflineResponse.md)
@@ -477,7 +556,10 @@ All URIs are relative to *https://fastcomments.com*
  - [PatchDomainConfigResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PatchDomainConfigResponse.md)
  - [PatchPageAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PatchPageAPIResponse.md)
  - [PatchSSOUserAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PatchSSOUserAPIResponse.md)
- - [PendingCommentToSyncOutbound](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PendingCommentToSyncOutbound.md)
+ - [PollCreationMode](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PollCreationMode.md)
+ - [PollPrivacy](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PollPrivacy.md)
+ - [PollVoterEntry](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PollVoterEntry.md)
+ - [PollVotingMode](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PollVotingMode.md)
  - [PostRemoveCommentApiResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PostRemoveCommentApiResponse.md)
  - [PreBanSummary](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PreBanSummary.md)
  - [PubSubComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PubSubComment.md)
@@ -489,31 +571,33 @@ All URIs are relative to *https://fastcomments.com*
  - [PublicBlockFromCommentParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicBlockFromCommentParams.md)
  - [PublicComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicComment.md)
  - [PublicCommentBase](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicCommentBase.md)
+ - [PublicCommentWithPage](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicCommentWithPage.md)
  - [PublicFeedPostsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicFeedPostsResponse.md)
  - [PublicPage](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicPage.md)
+ - [PublicPollVote](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicPollVote.md)
  - [PublicVote](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicVote.md)
+ - [PublicWebhook](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PublicWebhook.md)
  - [PutDomainConfigResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PutDomainConfigResponse.md)
  - [PutSSOUserAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/PutSSOUserAPIResponse.md)
  - [QueryPredicate](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QueryPredicate.md)
  - [QueryPredicate_value](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QueryPredicate_value.md)
- - [QuestionConfig](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionConfig.md)
- - [QuestionConfig_customOptions_inner](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionConfig_customOptions_inner.md)
+ - [QuestionCondition](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionCondition.md)
+ - [QuestionConditionOperator](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionConditionOperator.md)
  - [QuestionDatum](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionDatum.md)
  - [QuestionRenderingType](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionRenderingType.md)
- - [QuestionResult](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionResult.md)
  - [QuestionResultAggregationOverall](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionResultAggregationOverall.md)
  - [QuestionSubQuestionVisibility](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionSubQuestionVisibility.md)
  - [QuestionWhenSave](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QuestionWhenSave.md)
+ - [QueuePageMigrationJobAPIResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/QueuePageMigrationJobAPIResponse.md)
  - [ReactBodyParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ReactBodyParams.md)
  - [ReactFeedPostResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ReactFeedPostResponse.md)
  - [Record_string__before_string_or_null__after_string_or_null___value](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/Record_string__before_string_or_null__after_string_or_null___value.md)
+ - [Record_string_string_or_number_or_number_Array__value](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/Record_string_string_or_number_or_number_Array__value.md)
  - [RemoveCommentActionResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RemoveCommentActionResponse.md)
  - [RemoveUserBadgeResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RemoveUserBadgeResponse.md)
  - [RenderEmailTemplateBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RenderEmailTemplateBody.md)
  - [RenderEmailTemplateResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RenderEmailTemplateResponse.md)
  - [RenderableUserNotification](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RenderableUserNotification.md)
- - [RepeatCommentCheckIgnoredReason](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RepeatCommentCheckIgnoredReason.md)
- - [RepeatCommentHandlingAction](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/RepeatCommentHandlingAction.md)
  - [ReplaceTenantPackageBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ReplaceTenantPackageBody.md)
  - [ReplaceTenantUserBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ReplaceTenantUserBody.md)
  - [ResetUserNotificationsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/ResetUserNotificationsResponse.md)
@@ -522,6 +606,10 @@ All URIs are relative to *https://fastcomments.com*
  - [SaveCommentResponseOptimized](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SaveCommentResponseOptimized.md)
  - [SaveCommentsBulkResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SaveCommentsBulkResponse.md)
  - [SaveCommentsResponseWithPresence](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SaveCommentsResponseWithPresence.md)
+ - [SaveCustomEmailTemplateData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SaveCustomEmailTemplateData.md)
+ - [SaveCustomEmailTemplateParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SaveCustomEmailTemplateParams.md)
+ - [SaveCustomEmailTemplateResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SaveCustomEmailTemplateResponse.md)
+ - [SavePollResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SavePollResponse.md)
  - [SearchUsersResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SearchUsersResponse.md)
  - [SearchUsersResult](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SearchUsersResult.md)
  - [SearchUsersSectionedResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SearchUsersSectionedResponse.md)
@@ -533,10 +621,8 @@ All URIs are relative to *https://fastcomments.com*
  - [SizePreset](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SizePreset.md)
  - [SortDirections](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SortDirections.md)
  - [SpamRule](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SpamRule.md)
+ - [SubQuestionCondition](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/SubQuestionCondition.md)
  - [TOSConfig](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/TOSConfig.md)
- - [TenantBadge](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/TenantBadge.md)
- - [TenantHashTag](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/TenantHashTag.md)
- - [TenantPackage](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/TenantPackage.md)
  - [UnBlockFromCommentParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UnBlockFromCommentParams.md)
  - [UnblockSuccess](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UnblockSuccess.md)
  - [UpdatableCommentParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UpdatableCommentParams.md)
@@ -561,11 +647,7 @@ All URIs are relative to *https://fastcomments.com*
  - [UpdateUserNotificationPageSubscriptionStatusResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UpdateUserNotificationPageSubscriptionStatusResponse.md)
  - [UpdateUserNotificationStatusResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UpdateUserNotificationStatusResponse.md)
  - [UploadImageResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UploadImageResponse.md)
- - [User](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/User.md)
- - [UserBadge](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserBadge.md)
- - [UserBadgeProgress](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserBadgeProgress.md)
  - [UserNotification](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserNotification.md)
- - [UserNotificationCount](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserNotificationCount.md)
  - [UserNotificationWriteResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserNotificationWriteResponse.md)
  - [UserPresenceData](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserPresenceData.md)
  - [UserReactsResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UserReactsResponse.md)
@@ -576,9 +658,15 @@ All URIs are relative to *https://fastcomments.com*
  - [UsersListLocation](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/UsersListLocation.md)
  - [VoteBodyParams](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VoteBodyParams.md)
  - [VoteDeleteResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VoteDeleteResponse.md)
+ - [VotePollBody](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VotePollBody.md)
+ - [VotePollResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VotePollResponse.md)
  - [VoteResponse](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VoteResponse.md)
  - [VoteResponseUser](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VoteResponseUser.md)
  - [VoteStyle](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/VoteStyle.md)
+ - [WebhookComment](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/WebhookComment.md)
+ - [WebhookEventName](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/WebhookEventName.md)
+ - [WebhookHTTPMethod](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/WebhookHTTPMethod.md)
+ - [WebhookSource](https://github.com/FastComments/fastcomments-nim/blob/master/docs/Models/WebhookSource.md)
 
 
 <a name="documentation-for-authorization"></a>

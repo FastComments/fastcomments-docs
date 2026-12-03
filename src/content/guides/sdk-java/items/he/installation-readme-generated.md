@@ -20,21 +20,21 @@
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- Core Library (includes SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- PubSub Library (for live events) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,28 +53,28 @@ repositories {
 
 dependencies {
     // API Client
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
     // Core Library (includes SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    implementation "com.fastcomments:core:4.0.0"
     
     // PubSub Library (for live events)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
 ### תוכן הספרייה
 
-ספרייה זו מכילה שלושה מודולים: את לקוח ה-API שנוצר באופן אוטומטי, את ספריית הליבה של Java המכילה כלים שנכתבו באופן ידני
-כדי להקל על העבודה עם ה-API, ואת מודול `pubsub` שהוא ספרייה להרשמה לעדכוני שינויים (change feeds).
+ספרייה זו מכילה שלושה מודולים: לקוח ה-API שנוצר באופן אוטומטי, ספריית הליבה ב-Java המכילה כלים שנכתבו באופן ידני
+כדי להקל על העבודה עם ה-API, ומודול ה-`pubsub` שהוא ספרייה להרשמה לפידים של שינויים.
 
 - [תיעוד ספריית לקוח ה-API](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
 - [תיעוד ספריית הליבה, כולל דוגמאות SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
 - [תיעוד ספריית PubSub](https://github.com/FastComments/fastcomments-java/blob/main/pubsub/README.md)
 
-### APIs ציבוריים מול APIs מאובטחים
+### APIs ציבוריים מול מאובטחים
 
-בלקוח ה-API ישנן שלוש מחלקות: `DefaultApi`, `PublicApi`, ו-`ModerationApi`. ה-`DefaultApi` מכיל שיטות הדורשות את מפתח ה-API שלכם, וה-`PublicApi` מכיל שיטות
+עבור לקוח ה-API קיימות שלוש מחלקות: `DefaultApi`, `PublicApi`, ו-`ModerationApi`. ה-`DefaultApi` מכיל שיטות הדורשות את מפתח ה-API שלכם, וה-`PublicApi` מכיל שיטות
 שניתן לקרוא להן ישירות מדפדפן/מכשיר נייד/כו' ללא אימות.
 
-ה-`ModerationApi` מספק חבילה נרחבת של APIs לניהול תגובות (moderation) מהיר ובזמן אמת. כל שיטה של `ModerationApi` מקבלת פרמטר `sso` ויכולה לבצע אימות באמצעות SSO או באמצעות עוגיית סשן של FastComments.com.
+ה-`ModerationApi` מספק חבילה נרחבת של APIs לניהול (moderation) מהיר ובזמן אמת. כל שיטה של `ModerationApi` מקבלת פרמטר `sso` ויכולה לבצע אימות באמצעות SSO או באמצעות קוקי של סשן ב-FastComments.com.

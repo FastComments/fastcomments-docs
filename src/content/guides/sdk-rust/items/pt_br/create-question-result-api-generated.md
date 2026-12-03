@@ -1,7 +1,7 @@
 ## Parâmetros
 
 | Nome | Tipo | Obrigatório | Descrição |
-|------|------|-------------|-----------|
+|------|------|----------|-------------|
 | tenant_id | String | Sim |  |
 | create_question_result_body | models::CreateQuestionResultBody | Sim |  |
 
@@ -11,22 +11,23 @@ Retorna: [`CreateQuestionResultResponse`](https://github.com/FastComments/fastco
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'Exemplo create_question_result'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de create_question_result'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let mut metadata = std::collections::HashMap::new();
-metadata.insert("source".to_string(), "web".to_string());
+let configuration = configuration::Configuration::default();
 
-let body = models::CreateQuestionResultBody {
-    question_id: "q-987".to_string(),
-    user_id: "user-42".to_string(),
-    answer: "Positive".to_string(),
-    metadata: Some(metadata),
+let create_question_result_body = models::CreateQuestionResultBody {
+    question_id: Some("qst_102938475".to_string()),
+    answer: Some("The integration guide resolved my issue.".to_string()),
+    sentiment: Some("positive".to_string()),
+    ..Default::default()
 };
 
 let params = CreateQuestionResultParams {
     tenant_id: "acme-corp-tenant".to_string(),
-    create_question_result_body: body,
+    create_question_result_body,
 };
 
-let response = create_question_result(&configuration, params).await?;
+let result = create_question_result(&configuration, params).await?;
+
+println!("Question result created with status: {:?}", result.status);
 [inline-code-end]

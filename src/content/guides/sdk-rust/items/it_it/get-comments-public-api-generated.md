@@ -5,9 +5,9 @@ urlId
 ## Parametri
 
 | Nome | Tipo | Obbligatorio | Descrizione |
-|------|------|--------------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
+|------|------|----------|-------------|
+| tenant_id | String | Sì |  |
+| url_id | String | Sì |  |
 | page | i32 | No |  |
 | direction | models::SortDirections | No |  |
 | sso | String | No |  |
@@ -34,6 +34,8 @@ urlId
 | custom_config_str | String | No |  |
 | after_comment_id | String | No |  |
 | before_comment_id | String | No |  |
+| question_id | String | No |  |
+| question_value | i32 | No |  |
 
 ## Risposta
 
@@ -41,7 +43,7 @@ Restituisce: `GetCommentsResponseWithPresencePublicComment`
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio get_comments_public'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di get_comments_public'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 async fn fetch_comments() -> Result<(), Error> {
     let params = GetCommentsPublicParams {
@@ -49,15 +51,35 @@ async fn fetch_comments() -> Result<(), Error> {
         url_id: "news/article".to_string(),
         page: Some(1),
         direction: Some(models::SortDirections::Desc),
-        limit: Some(20),
-        includei10n: Some(true),
-        locale: Some("en-US".to_string()),
+        limit: Some(25),
+        limit_children: Some(5),
+        count_children: Some(true),
+        count_all: Some(true),
         as_tree: Some(true),
         max_tree_depth: Some(3),
-        hash_tags: Some(vec!["rust".to_string(), "programming".to_string()]),
-        ..Default::default()
+        include_notification_count: Some(true),
+        locale: Some("en-US".to_string()),
+        sso: None,
+        skip: None,
+        skip_children: None,
+        fetch_page_for_comment_id: None,
+        include_config: None,
+        includei10n: None,
+        is_crawler: None,
+        use_full_translation_ids: None,
+        parent_id: None,
+        search_text: None,
+        hash_tags: None,
+        user_id: None,
+        custom_config_str: None,
+        after_comment_id: None,
+        before_comment_id: None,
+        question_id: None,
+        question_value: None,
     };
-    let _response = get_comments_public(&configuration, params).await?;
+
+    let comments = get_comments_public(&configuration, params).await?;
+    println!("Fetched {} comments", comments.comments.len());
     Ok(())
 }
 [inline-code-end]

@@ -1,9 +1,9 @@
 ## Parametri
 
-| Naziv | Tip | Potrebno | Opis |
-|------|------|----------|------|
-| tenant_id | String | Yes |  |
-| create_tenant_user_body | models::CreateTenantUserBody | Yes |  |
+| Naziv | Tip | Obavezno | Opis |
+|------|------|----------|-------------|
+| tenant_id | String | Da |  |
+| create_tenant_user_body | models::CreateTenantUserBody | Da |  |
 
 ## Odgovor
 
@@ -11,22 +11,32 @@ Vraća: [`CreateTenantUserResponse`](https://github.com/FastComments/fastcomment
 
 ## Primjer
 
-[inline-code-attrs-start title = 'Primjer create_tenant_user'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_tenant_user primjer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = CreateTenantUserParams {
-        tenant_id: "acme-corp".to_string(),
-        create_tenant_user_body: models::CreateTenantUserBody {
-            email: "john.doe@example.com".to_string(),
-            role: "admin".to_string(),
-            first_name: Some("John".to_string()),
-            last_name: Some("Doe".to_string()),
-            digest_email_frequency: Some(DigestEmailFrequency::Daily),
-            imported_agent_approval_notification_frequency: Some(ImportedAgentApprovalNotificationFrequency::Weekly),
-            ..Default::default()
-        },
-    };
-    let _response: CreateTenantUserResponse = create_tenant_user(&configuration, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let body = models::CreateTenantUserBody {
+    username: Some(String::from("jane.doe")),
+    email: Some(String::from("jane.doe@acme-corp.com")),
+    password: Some(String::from("S3cureP@ss!")),
+    display_name: Some(String::from("Jane Doe")),
+    role: Some(String::from("admin")),
+    notes: Some(String::from("Site administrator account")),
+};
+
+let params = CreateTenantUserParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    create_tenant_user_body: body,
+};
+
+match create_tenant_user(&configuration, params).await {
+    Ok(response) => {
+        if let Some(user) = response.user {
+            println!("Created user: {}", user.id);
+        }
+    }
+    Err(error) => {
+        eprintln!("Failed to create tenant user: {}", error);
+    }
 }
 [inline-code-end]

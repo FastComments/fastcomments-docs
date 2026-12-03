@@ -1,28 +1,30 @@
-## Parameters
+## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
+| Nom | Type | Emplacement | Requis | Description |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Oui |  |
 | urlId | string | query | Oui |  |
 | id | string | query | Oui |  |
+| sso | string | query | Non |  |
 
-## Response
+## Réponse
 
 Retourne : `GetV2PageReactUsersResponse`
 
-## Example
+## Exemple
 
 [inline-code-attrs-start title = 'Exemple getV2PageReactUsers'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
 final api_instance = PublicApi();
-final tenantId = tenantId_example; // Chaîne |
-final urlId = urlId_example; // Chaîne |
-final id = id_example; // Chaîne |
+final tenantId = tenantId_example; // String | 
+final urlId = urlId_example; // String | 
+final id = id_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.getV2PageReactUsers(tenantId, urlId, id);
+    final result = api_instance.getV2PageReactUsers(tenantId, urlId, id, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getV2PageReactUsers: $e\n');

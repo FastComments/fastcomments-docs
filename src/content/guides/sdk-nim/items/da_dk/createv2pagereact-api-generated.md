@@ -5,9 +5,9 @@
 | tenantId | string | Ja |  |
 | urlId | string | Ja |  |
 | id | string | Nej |  |
-| title | string = "" | Nej |  |
+| options | CreateV2PageReactOptions | Nej |  |
 
-## Respons
+## Svar
 
 Returnerer: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
@@ -18,11 +18,13 @@ Returnerer: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastco
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # brug `page` efter behov
+  let reactPage = pageResult.get()
+  echo "Page reaction created successfully"
+else:
+  echo "Failed to create page reaction: ", httpResponse.status
 [inline-code-end]

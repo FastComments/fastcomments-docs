@@ -1,7 +1,7 @@
 ## Parametri
 
 | Naziv | Tip | Obavezno | Opis |
-|------|------|----------|------|
+|------|------|----------|-------------|
 | tenant_id | String | Da |  |
 | create_email_template_body | models::CreateEmailTemplateBody | Da |  |
 
@@ -13,17 +13,20 @@ Vraća: [`CreateEmailTemplateResponse`](https://github.com/FastComments/fastcomm
 
 [inline-code-attrs-start title = 'create_email_template Primer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = CreateEmailTemplateParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_email_template_body: models::CreateEmailTemplateBody {
-            name: "welcome".to_string(),
-            subject: "Welcome to Acme".to_string(),
-            html_content: "<h1>Welcome</h1>".to_string(),
-            plain_text_content: Some("Welcome to Acme".to_string()),
+let params = CreateEmailTemplateParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_email_template_body: models::CreateEmailTemplateBody {
+        name: "New Comment Notification".to_string(),
+        email_template_type: "new-comment".to_string(),
+        template: models::ApiCustomEmailTemplate {
+            subject: "You have a new comment on \{{ page_url }}".to_string(),
+            body: "<p>Hi \{{ user_name }}, a new comment was posted!</p>".to_string(),
+            from_email: "notifications@acme-corp.com".to_string(),
+            from_name: Some("Acme Corp Comments".to_string()),
         },
-    };
-    let _response = create_email_template(&configuration, params).await?;
-    Ok(())
-}
+    },
+};
+
+let response = create_email_template(&configuration, params).await?;
+println!("Created template with status: {:?}", response.status);
 [inline-code-end]

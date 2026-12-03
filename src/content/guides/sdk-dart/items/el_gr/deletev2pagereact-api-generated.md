@@ -1,12 +1,13 @@
 ## Παράμετροι
 
-| Name | Type | Location | Required | Description |
+| Όνομα | Τύπος | Τοποθεσία | Απαιτείται | Περιγραφή |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ναι |  |
 | urlId | string | query | Ναι |  |
 | id | string | query | Ναι |  |
+| sso | string | query | Όχι |  |
 
-## Απόκριση
+## Απάντηση
 
 Επιστρέφει: `CreateV1PageReact`
 
@@ -20,9 +21,10 @@ final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
 final id = id_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.deleteV2PageReact(tenantId, urlId, id);
+    final result = api_instance.deleteV2PageReact(tenantId, urlId, id, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->deleteV2PageReact: $e\n');

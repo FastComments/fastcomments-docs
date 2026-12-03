@@ -4,6 +4,7 @@
 |------|------|----------|-------------|
 | tenantId | string | Da |  |
 | urlId | string | Da |  |
+| options | GetV2PageReactsOptions | Ne |  |
 
 ## Odgovor
 
@@ -11,10 +12,17 @@ Vraća: [`Option[GetV2PageReacts]`](https://github.com/FastComments/fastcomments
 
 ## Primjer
 
-[inline-code-attrs-start title = 'Primjer getV2PageReacts'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getV2PageReacts primjer'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (reactsOpt, httpResp) = client.getV2PageReacts(tenantId = "my-tenant-123", urlId = "news/article-title")
-if reactsOpt.isSome:
-  let reacts = reactsOpt.get()
-  echo reacts
+let (response, httpResponse) = client.getV2PageReacts(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV2PageReactsOptions()
+)
+
+if response.isSome:
+  let pageReacts = response.get()
+  echo "Page reacts fetched successfully"
+else:
+  echo "Failed to fetch page reacts: ", httpResponse.status
 [inline-code-end]

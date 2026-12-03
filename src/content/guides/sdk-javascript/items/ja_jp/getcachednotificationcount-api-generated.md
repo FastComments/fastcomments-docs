@@ -7,15 +7,18 @@
 
 ## レスポンス
 
-返却: [`GetCachedNotificationCountResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetCachedNotificationCountResponse.ts)
+戻り値: [`GetCachedNotificationCountResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetCachedNotificationCountResponse.ts)
 
 ## 例
 
-[inline-code-attrs-start title = 'getCachedNotificationCount 例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getCachedNotificationCount の例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const id: string = "user_9876";
-  const response: GetCachedNotificationCountResponse = await getCachedNotificationCount(tenantId, id);
-})();
+const tenantId: string = 'abc123def456';
+const notificationId: string = 'viewer_7890';
+
+const response: GetCachedNotificationCountResponse = await getCachedNotificationCount(tenantId, notificationId);
+const notificationCount: APIUserNotificationCount = response.count;
+const status: APIStatus = response.status;
+
+console.log(`未読通知: ${notificationCount.count} 件 (ユーザー ${notificationCount.userId})`);
 [inline-code-end]

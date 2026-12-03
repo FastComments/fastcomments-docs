@@ -1,7 +1,7 @@
 ## Параметри
 
-| Назва | Тип | Обов’язковий | Опис |
-|------|------|--------------|------|
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
 | tenantId | string | Так |  |
 | skip | number | Ні |  |
 
@@ -13,17 +13,15 @@
 
 [inline-code-attrs-start title = 'Приклад getSSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function runExample(): Promise<void> {
-    const tenantId: string = "tenant_12345";
+const tenantId: string = '55a76a5ab6571c2b567bc4f7';
 
-    // Виклик без необов’язкового `skip`
-    const firstPage: GetSSOUsersResponse = await getSSOUsers(tenantId);
+const response: GetSSOUsersResponse = await getSSOUsers(tenantId);
 
-    // Виклик з необов’язковим `skip`
-    const secondPage: GetSSOUsersResponse = await getSSOUsers(tenantId, 100);
+const paginatedResponse: GetSSOUsersResponse = await getSSOUsers(tenantId, 20);
 
-    console.log(firstPage, secondPage);
+const firstUser: APISSOUser | undefined = paginatedResponse.users?.[0];
+
+if (firstUser) {
+    console.log(firstUser.email);
 }
-
-runExample();
 [inline-code-end]

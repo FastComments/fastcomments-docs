@@ -1,6 +1,6 @@
 ## Parámetros
 
-| Nombre | Tipo | Obligatorio | Descripción |
+| Nombre | Tipo | Requerido | Descripción |
 |------|------|----------|-------------|
 | tenantId | string | Sí |  |
 | skip | number | No |  |
@@ -11,19 +11,17 @@ Devuelve: [`GetSSOUsersResponse`](https://github.com/FastComments/fastcomments-s
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'getSSOUsers Ejemplo'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de getSSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function runExample(): Promise<void> {
-    const tenantId: string = "tenant_12345";
+const tenantId: string = '55a76a5ab6571c2b567bc4f7';
 
-    // Llamada sin `skip` opcional
-    const firstPage: GetSSOUsersResponse = await getSSOUsers(tenantId);
+const response: GetSSOUsersResponse = await getSSOUsers(tenantId);
 
-    // Llamada con `skip` opcional
-    const secondPage: GetSSOUsersResponse = await getSSOUsers(tenantId, 100);
+const paginatedResponse: GetSSOUsersResponse = await getSSOUsers(tenantId, 20);
 
-    console.log(firstPage, secondPage);
+const firstUser: APISSOUser | undefined = paginatedResponse.users?.[0];
+
+if (firstUser) {
+    console.log(firstUser.email);
 }
-
-runExample();
 [inline-code-end]

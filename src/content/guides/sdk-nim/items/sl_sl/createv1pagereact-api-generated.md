@@ -1,27 +1,28 @@
-## Parameters
+## Parametri
 
-| Ime | Tip | Obvezno | Opis |
+| Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| title | string = "" | No |  |
+| tenantId | string | Da |  |
+| urlId | string | Da |  |
+| options | CreateV1PageReactOptions | Ne |  |
 
-## Odziv
+## Odgovor
 
 Vrne: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
 ## Primer
 
-[inline-code-attrs-start title = 'createV1PageReact Primer'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer createV1PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (pageOpt, httpResp) = client.createV1PageReact(
+let (pageReactResult, httpResponse) = client.createV1PageReact(
   tenantId = "my-tenant-123",
-  urlId = "news/article-456",
-  title = "Breaking News: Nim Takes Over"
+  urlId = "news/article-title",
+  options = CreateV1PageReactOptions()
 )
 
-if pageOpt.isSome:
-  let page = pageOpt.get()
-  discard page
-  discard httpResp
+if pageReactResult.isSome:
+  let pageReact = pageReactResult.get()
+  echo "Page react created successfully"
+else:
+  echo "Failed to create page react: ", httpResponse.status
 [inline-code-end]

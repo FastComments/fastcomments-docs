@@ -1,9 +1,10 @@
 ## Параметри
 
-| Назва | Тип | Обов’язково | Опис |
-|------|------|----------|------|
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
 | tenant_id | String | Так |  |
 | url_id | String | Так |  |
+| sso | String | Ні |  |
 
 ## Відповідь
 
@@ -13,15 +14,14 @@
 
 [inline-code-attrs-start title = 'Приклад delete_v1_page_react'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run_example(cfg: &configuration::Configuration) -> Result<(), Error> {
-    let tenant_id: String = Some("acme-corp-tenant".to_string()).unwrap();
-    let url_id: String = "news/article".to_string();
-    let params: DeleteV1PageReactParams = DeleteV1PageReactParams {
-        tenant_id,
-        url_id,
-        ..Default::default()
-    };
-    let _result = delete_v1_page_react(cfg, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = DeleteV1PageReactParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    url_id: "news/article-12345".to_string(),
+    sso: Some("eyJhbGciOiJIUzI1NiJ9.user-session-token".to_string()),
+};
+
+let deleted_page_reaction = delete_v1_page_react(&configuration, params).await?;
+println!("Page reaction deleted: {:?}", deleted_page_reaction);
 [inline-code-end]

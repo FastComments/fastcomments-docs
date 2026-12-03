@@ -2,8 +2,8 @@
 
 | 名称 | 类型 | 必填 | 描述 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| createAPISSOUserData | CreateAPISSOUserData | Yes |  |
+| tenantId | string | 是 |  |
+| createAPISSOUserData | CreateAPISSOUserData | 是 |  |
 
 ## 响应
 
@@ -13,15 +13,18 @@
 
 [inline-code-attrs-start title = 'addSSOUser 示例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
+const tenantId: string = '5a3a4b6c8f9d1e2f3a4b5c6d';
 
-const newUser: CreateAPISSOUserData = {
-  userId: "sso_user_987",
-  name: "Jane Doe",
-  email: "jane.doe@example.com",
-  // 可选字段
-  avatarUrl: "https://example.com/avatars/jane.jpg",
+const ssoUserData: CreateAPISSOUserData = {
+  id: 'user-12345',
+  username: 'jane_doe',
+  email: 'jane.doe@acmecorp.com',
+  avatar: 'https://acmecorp.com/avatars/jane-doe.png',
+  isAdmin: false
 };
 
-const result: AddSSOUserAPIResponse = await addSSOUser(tenantId, newUser);
+const response: AddSSOUserAPIResponse = await addSSOUser(tenantId, ssoUserData);
+
+const createdUser: APISSOUser | undefined = response.user;
+console.log(`SSO user created: ${createdUser?.id ?? 'unknown'}`);
 [inline-code-end]

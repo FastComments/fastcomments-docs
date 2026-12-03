@@ -1,7 +1,7 @@
 ## Параметри
 
-| Назва | Тип | Обов'язково | Опис |
-|------|------|-------------|------|
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
 | tenantId | string | Так |  |
 | page | number | Ні |  |
 
@@ -13,10 +13,16 @@
 
 [inline-code-attrs-start title = 'Приклад getHashTags'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-corp-123";
-    const page: number = 1;
-    const result: GetHashTagsResponse = await getHashTags(tenantId, page);
-    console.log(result);
-})();
+const tenantId: string = '5a2a5e5d5b6f7a0001234567';
+
+// Виклик без необов'язкового параметра page
+const allHashTags: GetHashTagsResponse = await getHashTags(tenantId);
+
+// Виклик з необов'язковим параметром page
+const pageTwoHashTags: GetHashTagsResponse = await getHashTags(tenantId, 2);
+
+// Доступ до даних відповіді з правильними типами
+const status: APIStatus = allHashTags.status;
+const firstHashTag: APIHashTag | undefined = allHashTags.hashTags?.[0];
+console.log(status, firstHashTag?.name);
 [inline-code-end]

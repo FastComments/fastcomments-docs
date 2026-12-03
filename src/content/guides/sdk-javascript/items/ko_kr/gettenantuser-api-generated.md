@@ -1,22 +1,26 @@
-## Parameters
+## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | 예 |  |
+| id | string | 예 |  |
 
-## Response
+## 응답
 
-반환: [`GetTenantUserResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetTenantUserResponse.ts)
+반환값: [`GetTenantUserResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetTenantUserResponse.ts)
 
-## Example
+## 예제
 
-[inline-code-attrs-start title = 'getTenantUser 예시'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getTenantUser 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-tenant-001";
-    const userId: string = "user-12345";
-    const response: GetTenantUserResponse = await getTenantUser(tenantId, userId);
-    console.log(response);
-})();
+const tenantId: string = 'example-tenant';
+const userId: string = 'user-abc-123';
+
+const response: GetTenantUserResponse = await getTenantUser(tenantId, userId);
+
+if (response.status === 'success') {
+  const user: APITenantUser | undefined = response.user;
+  console.log(`Tenant user ${userId} retrieved for tenant ${tenantId}`);
+  console.log(`Email frequency: ${user?.digestEmailFrequency ?? 'not set'}`);
+}
 [inline-code-end]

@@ -1,6 +1,6 @@
 ## 参数
 
-| 名称 | 类型 | 必需 | 描述 |
+| 名称 | 类型 | 必填 | 描述 |
 |------|------|----------|-------------|
 | namespace | String | 是 |  |
 | component | String | 是 |  |
@@ -15,14 +15,15 @@
 
 [inline-code-attrs-start title = 'get_translations 示例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_translations() -> Result<(), Error> {
+async fn example() -> Result<GetTranslationsResponse, Error> {
     let params = GetTranslationsParams {
-        namespace: "acme-corp-tenant".to_string(),
-        component: "news/article".to_string(),
-        locale: Some("en-US".to_string()),
+        namespace: "fastcomments".to_string(),
+        component: "comment-widget".to_string(),
+        locale: Some("es-MX".to_string()),
         use_full_translation_ids: Some(true),
     };
-    let _response: GetTranslationsResponse = get_translations(&configuration, params).await?;
-    Ok(())
+
+    let response = get_translations(&configuration, params).await?;
+    Ok(response)
 }
 [inline-code-end]

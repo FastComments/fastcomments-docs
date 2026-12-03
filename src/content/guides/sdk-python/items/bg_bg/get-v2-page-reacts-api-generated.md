@@ -1,9 +1,11 @@
 ## Параметри
 
-| Име | Тип | Местоположение | Задължително | Описание |
+| Име | Тип | Местоположение | Задължителен | Описание |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
+| sso | string | query | Не |  |
+| includeUserInfo | string | query | Не | Когато е зададено, връща потребителите за всеки react id (аватари и потребителски имена). Приема се само "public", което пропуска личните профили. |
 
 ## Отговор
 
@@ -11,29 +13,33 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_v2_page_reacts Пример'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за get_v2_page_reacts'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import GetV2PageReactsOptions
 from client.models.get_v2_page_reacts import GetV2PageReacts
+from client.models.page_react_include_user_info import PageReactIncludeUserInfo
 from client.rest import ApiException
 from pprint import pprint
 
-# Дефинирането на хоста е по избор и по подразбиране е https://fastcomments.com
-# Вижте configuration.py за списък на всички поддържани параметри за конфигурация.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Използвайте контекст с екземпляр на API клиента
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Създайте екземпляр на класа API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
+    include_user_info = client.PageReactIncludeUserInfo() # PageReactIncludeUserInfo | When set, returns the users for each react id (avatars and usernames). Only \"public\" is accepted, which omits private profiles. (optional)
 
     try:
-        api_response = api_instance.get_v2_page_reacts(tenant_id, url_id)
+        api_response = api_instance.get_v2_page_reacts(tenant_id, url_id, GetV2PageReactsOptions(sso=sso, include_user_info=include_user_info))
         print("The response of PublicApi->get_v2_page_reacts:\n")
         pprint(api_response)
     except Exception as e:

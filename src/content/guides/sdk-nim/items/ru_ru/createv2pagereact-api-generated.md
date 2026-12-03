@@ -1,11 +1,11 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
-|------|------|-------------|----------|
+| Имя | Тип | Обязательный | Описание |
+|------|------|----------|-------------|
 | tenantId | string | Да |  |
 | urlId | string | Да |  |
 | id | string | Нет |  |
-| title | string = "" | Нет |  |
+| options | CreateV2PageReactOptions | Нет |  |
 
 ## Ответ
 
@@ -13,16 +13,18 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'createV2PageReact Пример'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример createV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # использовать `page` по необходимости
+  let reactPage = pageResult.get()
+  echo "Реакция на страницу успешно создана"
+else:
+  echo "Не удалось создать реакцию на страницу: ", httpResponse.status
 [inline-code-end]

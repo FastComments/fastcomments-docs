@@ -2,8 +2,10 @@
 
 | 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | はい |  |
+| urlId | string | query | はい |  |
+| sso | string | query | いいえ |  |
+| includeUserInfo | string | query | いいえ | 設定すると、各リアクションID(アバターとユーザー名)のユーザーを返します。「public」のみ指定可能で、非公開プロフィールは除外されます。 |
 
 ## レスポンス
 
@@ -14,7 +16,9 @@
 [inline-code-attrs-start title = 'get_v2_page_reacts の例'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import GetV2PageReactsOptions
 from client.models.get_v2_page_reacts import GetV2PageReacts
+from client.models.page_react_include_user_info import PageReactIncludeUserInfo
 from client.rest import ApiException
 from pprint import pprint
 
@@ -25,15 +29,17 @@ configuration = client.Configuration(
 )
 
 
-# API クライアントのインスタンスを使ってコンテキストに入ります
+# APIクライアントのインスタンスを持つコンテキストに入ります
 with client.ApiClient(configuration) as api_client:
-    # API クラスのインスタンスを作成します
+    # APIクラスのインスタンスを作成します
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (任意)
+    include_user_info = client.PageReactIncludeUserInfo() # PageReactIncludeUserInfo | 設定すると、各リアクションID(アバターとユーザー名)のユーザーを返します。「public」のみ指定可能で、非公開プロフィールは除外されます。 (任意)
 
     try:
-        api_response = api_instance.get_v2_page_reacts(tenant_id, url_id)
+        api_response = api_instance.get_v2_page_reacts(tenant_id, url_id, GetV2PageReactsOptions(sso=sso, include_user_info=include_user_info))
         print("The response of PublicApi->get_v2_page_reacts:\n")
         pprint(api_response)
     except Exception as e:

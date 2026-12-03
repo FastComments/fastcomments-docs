@@ -3,11 +3,18 @@
 | Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
 | tenant_id | String | Да |  |
-| limit | f64 | Не |  |
-| skip | f64 | Не |  |
+| limit | i32 | Не |  |
+| skip | i32 | Не |  |
 | order | models::SortDir | Не |  |
-| after | f64 | Не |  |
-| before | f64 | Не |  |
+| after | i64 | Не |  |
+| before | i64 | Не |  |
+| username | String | Не |  |
+| ip | String | Не |  |
+| crud_type | String | Не |  |
+| resource_name | String | Не |  |
+| target_id | String | Не |  |
+| target | String | Не |  |
+| include_managed_tenants | bool | Не |  |
 
 ## Одговор
 
@@ -15,20 +22,27 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'get_audit_logs пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_audit_logs Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let params = GetAuditLogsParams {
     tenant_id: "acme-corp-tenant".to_string(),
-    limit: Some(50.0),
-    skip: Some(0.0),
+    limit: Some(50),
+    skip: Some(0),
     order: Some(models::SortDir::Desc),
-    after: Some(1704067200000.0),
-    before: Some(1735689600000.0),
+    after: Some(1704067200000),
+    before: Some(1706745600000),
+    username: Some("admin@acme-corp.com".to_string()),
+    ip: None,
+    crud_type: Some("update".to_string()),
+    resource_name: Some("user".to_string()),
+    target_id: Some("usr_7f3a9b2c".to_string()),
+    target: None,
+    include_managed_tenants: Some(false),
 };
 
 let response: GetAuditLogsResponse = get_audit_logs(&configuration, params).await?;
 
-for log in response.logs {
-    println!("action: {}, user: {}", log.action, log.user_name);
+for log in response.logs.iter() {
+    println!("{}: {} {}", log.time, log.crud_type, log.resource_name);
 }
 [inline-code-end]

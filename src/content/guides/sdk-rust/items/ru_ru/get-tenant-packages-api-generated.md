@@ -1,6 +1,6 @@
 ## Параметры
 
-| Имя | Тип | Обязательно | Описание |
+| Имя | Тип | Обязательный | Описание |
 |------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | skip | f64 | Нет |  |
@@ -13,12 +13,10 @@
 
 [inline-code-attrs-start title = 'Пример get_tenant_packages'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetTenantPackagesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(5.0),
-    };
-    let _resp = get_tenant_packages(&config, params).await?;
-    Ok(())
-}
+let params = GetTenantPackagesParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    skip: Some(0.0),
+};
+
+let packages: GetTenantPackagesResponse = get_tenant_packages(&configuration, params).await?;
 [inline-code-end]

@@ -11,13 +11,18 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת getUserBadgeProgressById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getUserBadgeProgressById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const badgeId: string = "badge-2024-07";
+const tenantId: string = '5a3a5f8a6c1a2b3c4d5e6f7a';
 
-const result: APIGetUserBadgeProgressResponse = await getUserBadgeProgressById(tenantId, badgeId);
+async function run(): Promise<void> {
+  const response: APIGetUserBadgeProgressResponse = await getUserBadgeProgressById(tenantId, 'user-9f8e7d6c');
 
-const progress: UserBadgeProgress | undefined = result?.progress;
-const status: APIStatus | undefined = result?.status;
+  const status: APIStatus = response.status;
+  const progress: APIUserBadgeProgress = response.userBadgeProgress;
+
+  console.log(`Badge progress retrieved with status ${status.code}: ${progress.badgeCount} badges earned`);
+}
+
+void run();
 [inline-code-end]

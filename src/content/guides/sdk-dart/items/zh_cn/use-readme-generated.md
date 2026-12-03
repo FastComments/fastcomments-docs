@@ -1,15 +1,15 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
-SSO 帮助程序已包含在该包中（`package:fastcomments_dart/sso/...`）。
+该软件包中包含 SSO 辅助工具（`package:fastcomments_dart/sso/...`）。
 
-客户端公开了三个 API 类：
+该客户端提供三个 API 类：
 
-- `DefaultApi` - 用于服务器端的 API 密钥认证方法。
-- `PublicApi` - 无需 API 密钥的公共方法，适用于浏览器和移动客户端。
-- `ModerationApi` - 一个全面的实时快速审核 API 套件。每个 `ModerationApi` 方法都接受 `sso` 参数，并且可以通过 SSO 或 FastComments.com 会话 Cookie 进行认证。
+- `DefaultApi` - 基于 API 密钥认证的方法，适用于服务器端使用。
+- `PublicApi` - 无需 API 密钥的公开方法，可安全用于浏览器和移动客户端。
+- `ModerationApi` - 一套全面的实时和快速审核 API。每个 `ModerationApi` 方法都接受一个 `sso` 参数，并可通过 SSO 或 FastComments.com 会话 cookie 进行认证。
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

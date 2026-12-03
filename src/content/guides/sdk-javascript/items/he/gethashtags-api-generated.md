@@ -1,11 +1,11 @@
 ## פרמטרים
 
-| שם | סוג | נדרש | תיאור |
+| שם | סוג | חובה | תיאור |
 |------|------|----------|-------------|
 | tenantId | string | כן |  |
 | page | number | לא |  |
 
-## תגובה
+## תשובה
 
 מחזיר: [`GetHashTagsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetHashTagsResponse.ts)
 
@@ -13,10 +13,16 @@
 
 [inline-code-attrs-start title = 'דוגמת getHashTags'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-corp-123";
-    const page: number = 1;
-    const result: GetHashTagsResponse = await getHashTags(tenantId, page);
-    console.log(result);
-})();
+const tenantId: string = '5a2a5e5d5b6f7a0001234567';
+
+// קריאה ללא פרמטר ה-page האופציונלי
+const allHashTags: GetHashTagsResponse = await getHashTags(tenantId);
+
+// קריאה עם פרמטר ה-page האופציונלי
+const pageTwoHashTags: GetHashTagsResponse = await getHashTags(tenantId, 2);
+
+// גישה לנתוני התשובה עם הטיפוסים המתאימים
+const status: APIStatus = allHashTags.status;
+const firstHashTag: APIHashTag | undefined = allHashTags.hashTags?.[0];
+console.log(status, firstHashTag?.name);
 [inline-code-end]

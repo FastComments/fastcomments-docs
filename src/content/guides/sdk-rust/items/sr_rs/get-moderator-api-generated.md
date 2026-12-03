@@ -2,8 +2,8 @@
 
 | Име | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | Да |  |
+| id | String | Да |  |
 
 ## Одговор
 
@@ -11,14 +11,23 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Пример get_moderator'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_moderator пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params = GetModeratorParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "moderator-123".to_string(),
-    };
-    let _response: GetModeratorResponse = get_moderator(configuration, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetModeratorParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    id: "moderator-123456".to_string(),
+};
+
+let moderator_response = get_moderator(&configuration, params).await?;
+
+if let Some(status) = moderator_response.status {
+    if status == "success" {
+        println!(
+            "Fetched moderator: {:?}",
+            moderator_response.moderator
+        );
+    }
 }
 [inline-code-end]

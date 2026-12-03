@@ -1,11 +1,12 @@
 ## Параметры
 
-| Имя | Тип | Местоположение | Обязательно | Описание |
-|------|------|----------------|-------------|----------|
+| Имя | Тип | Расположение | Обязательный | Описание |
+|------|------|----------|----------|-------------|
 | tenantId | string | path | Да |  |
 | urlId | string | query | Да |  |
 | id | string | query | Да |  |
 | title | string | query | Нет |  |
+| sso | string | query | Нет |  |
 
 ## Ответ
 
@@ -13,7 +14,7 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'createV2PageReact Пример'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример createV2PageReact'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
@@ -22,9 +23,10 @@ final tenantId = tenantId_example; // String |
 final urlId = urlId_example; // String | 
 final id = id_example; // String | 
 final title = title_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.createV2PageReact(tenantId, urlId, id, title);
+    final result = api_instance.createV2PageReact(tenantId, urlId, id, CreateV2PageReactOptions(title: title, sso: sso));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createV2PageReact: $e\n');

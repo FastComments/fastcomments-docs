@@ -2,8 +2,8 @@
 
 | Navn | Type | Påkrævet | Beskrivelse |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | Ja |  |
+| id | String | Ja |  |
 
 ## Svar
 
@@ -13,12 +13,13 @@ Returnerer: [`ApiGetUserBadgeResponse`](https://github.com/FastComments/fastcomm
 
 [inline-code-attrs-start title = 'get_user_badge Eksempel'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_badge() -> Result<(), Error> {
-    let params = GetUserBadgeParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "badge-42".to_string(),
-    };
-    let _response: ApiGetUserBadgeResponse = get_user_badge(&configuration, params).await?;
-    Ok(())
-}
+let params = GetUserBadgeParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("verified-contributor"),
+};
+
+let badge_status = get_user_badge(&configuration, params).await?;
+
+let badge: ApiUserBadge = badge_status.badge.unwrap_or_default();
+println!("Badge name: {}", badge.name);
 [inline-code-end]

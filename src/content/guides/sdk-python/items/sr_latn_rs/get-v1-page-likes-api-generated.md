@@ -1,9 +1,11 @@
 ## Parametri
 
-| Ime | Tip | Lokacija | Obavezno | Opis |
+| Naziv | Tip | Lokacija | Obavezno | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Da |  |
 | urlId | string | query | Da |  |
+| sso | string | query | Ne |  |
+| includeUserInfo | string | query | Ne | Kada je postavljeno, vraća korisnike koji su lajkovali stranicu (avatari i korisnička imena). Prihvaćena je samo vrednost "public", koja izostavlja privatne profile. |
 
 ## Odgovor
 
@@ -11,29 +13,33 @@ Vraća: [`GetV1PageLikes`](https://github.com/FastComments/fastcomments-python/b
 
 ## Primer
 
-[inline-code-attrs-start title = 'Primer get_v1_page_likes'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer za get_v1_page_likes'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import GetV1PageLikesOptions
 from client.models.get_v1_page_likes import GetV1PageLikes
+from client.models.page_react_include_user_info import PageReactIncludeUserInfo
 from client.rest import ApiException
 from pprint import pprint
 
-# Definisanje hosta je opciono i podrazumevano je https://fastcomments.com
-# Pogledajte configuration.py za listu svih podržanih parametara konfiguracije.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Uđite u kontekst sa instancom API klijenta
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Kreirajte instancu API klase
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
+    include_user_info = client.PageReactIncludeUserInfo() # PageReactIncludeUserInfo | When set, returns the users who liked the page (avatars and usernames). Only \"public\" is accepted, which omits private profiles. (optional)
 
     try:
-        api_response = api_instance.get_v1_page_likes(tenant_id, url_id)
+        api_response = api_instance.get_v1_page_likes(tenant_id, url_id, GetV1PageLikesOptions(sso=sso, include_user_info=include_user_info))
         print("The response of PublicApi->get_v1_page_likes:\n")
         pprint(api_response)
     except Exception as e:

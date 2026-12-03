@@ -2,33 +2,33 @@
 
 | 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| badgesUserId | string | No |  |
-| commentId | string | No |  |
-| sso | string | No |  |
+| tenantId | string | はい |  |
+| badgesUserId | string | いいえ |  |
+| commentId | string | いいえ |  |
+| sso | string | いいえ |  |
 
 ## レスポンス
 
-返却: [`GetUserManualBadgesResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetUserManualBadgesResponse.ts)
+戻り値: [`GetUserManualBadgesResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetUserManualBadgesResponse.ts)
 
 ## 例
 
-[inline-code-attrs-start title = 'getManualBadgesForUser 例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getManualBadgesForUser の例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async () => {
-  const tenantId: string = "tenant_12345";
-  const badgesUserId: string | undefined = "user_98765";
-  const commentId: string | undefined = "comment_abcde";
-  const sso: string | undefined = "sso_token_xyz";
+const tenantId: string = '5a1b2c3d4e5f6g7h8i9j';
 
-  const basicResponse: GetUserManualBadgesResponse = await getManualBadgesForUser(tenantId);
-  const fullResponse: GetUserManualBadgesResponse = await getManualBadgesForUser(
-    tenantId,
-    badgesUserId,
-    commentId,
-    sso
-  );
+const response: GetUserManualBadgesResponse = await getManualBadgesForUser({
+  tenantId,
+  badgesUserId: 'user-abc-123'
+});
 
-  console.log(basicResponse, fullResponse);
-}();
+console.log(response.status, response.badges);
+
+const commentScoped: GetUserManualBadgesResponse = await getManualBadgesForUser({
+  tenantId,
+  commentId: 'comment-xyz-789',
+  sso: 'ey.abc.example-sso-token'
+});
+
+console.log(commentScoped.status);
 [inline-code-end]

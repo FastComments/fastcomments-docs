@@ -1,6 +1,6 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
 פונקציות עזר ל-SSO כלולות בחבילה (`package:fastcomments_dart/sso/...`).
@@ -9,7 +9,7 @@ dependencies:
 
 - `DefaultApi` - מתודות המאומתות באמצעות מפתח API לשימוש בצד השרת.
 - `PublicApi` - מתודות ציבוריות שאינן דורשות מפתח API, בטוחות לשימוש בדפדפן ובלקוחות מובייל.
-- `ModerationApi` - סוויטה נרחבת של ממשקי API לניהול (מודרציה) מהיר ובזמן אמת. כל מתודה של `ModerationApi` מקבלת פרמטר `sso` ויכולה לאמת באמצעות SSO או עוגיית סשן של FastComments.com.
+- `ModerationApi` - חבילה נרחבת של ממשקי API לניהול (moderation) מהיר ובזמן אמת. כל מתודה של `ModerationApi` מקבלת פרמטר `sso` ויכולה לבצע אימות באמצעות SSO או קוקי סשן של FastComments.com.
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

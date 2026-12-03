@@ -4,6 +4,8 @@
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
+| sso | string | query | Nej |  |
+| includeUserInfo | string | query | Nej | Når den er sat, returneres brugerne for hver react-id (avatars og brugernavne). Kun "public" accepteres, hvilket udelader private profiler. |
 
 ## Svar
 
@@ -19,17 +21,21 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Hvis du vil bruge en brugerdefineret http-klient, skal du videregive din klient, som implementerer `GuzzleHttp\ClientInterface`.
-    // Dette er valgfrit, `GuzzleHttp\Client` vil blive brugt som standard.
+    // Hvis du vil bruge en tilpasset http-klient, skal du sende din klient, som implementerer `GuzzleHttp\ClientInterface`.
+    // Dette er valgfrit, `GuzzleHttp\Client` bruges som standard.
     new GuzzleHttp\Client()
 );
 
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
+$options = [
+    'sso' => 'sso_example', // string
+    'include_user_info' => new \FastComments\Client\Model\\FastComments\Client\Model\PageReactIncludeUserInfo(), // \FastComments\Client\Model\PageReactIncludeUserInfo | Når den er sat, returneres brugerne for hver react-id (avatars og brugernavne). Kun \"public\" accepteres, hvilket udelader private profiler.
+];
 
 
 try {
-    $result = $apiInstance->getV2PageReacts($tenant_id, $url_id);
+    $result = $apiInstance->getV2PageReacts($tenant_id, $url_id, $options);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->getV2PageReacts: ', $e->getMessage(), PHP_EOL;

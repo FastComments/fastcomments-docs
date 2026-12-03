@@ -14,13 +14,19 @@
 
 [inline-code-attrs-start title = 'get_tenants の例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(config: &configuration::Configuration) -> Result<(), Error> {
+async fn example_get_tenants(configuration: &configuration::Configuration) -> Result<(), Error> {
     let params = GetTenantsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        meta: Some("news/article".to_string()),
-        skip: Some(10.0),
+        tenant_id: String::from("demo_tenant_id"),
+        meta: Some(String::from("true")),
+        skip: Some(0.0),
     };
-    let _response = get_tenants(config, params).await?;
+
+    let tenants = get_tenants(configuration, params).await?;
+
+    for tenant in tenants.tenants.iter() {
+        println!("Tenant: {}", tenant.name.clone().unwrap_or_default());
+    }
+
     Ok(())
 }
 [inline-code-end]

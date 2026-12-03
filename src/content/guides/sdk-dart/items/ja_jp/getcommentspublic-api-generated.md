@@ -2,42 +2,44 @@ req
 tenantId
 urlId
 
-## パラメーター
+## パラメータ
 
 | 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| page | integer | query | No |  |
-| direction | string | query | No |  |
-| sso | string | query | No |  |
-| skip | integer | query | No |  |
-| skipChildren | integer | query | No |  |
-| limit | integer | query | No |  |
-| limitChildren | integer | query | No |  |
-| countChildren | boolean | query | No |  |
-| fetchPageForCommentId | string | query | No |  |
-| includeConfig | boolean | query | No |  |
-| countAll | boolean | query | No |  |
-| includei10n | boolean | query | No |  |
-| locale | string | query | No |  |
-| modules | string | query | No |  |
-| isCrawler | boolean | query | No |  |
-| includeNotificationCount | boolean | query | No |  |
-| asTree | boolean | query | No |  |
-| maxTreeDepth | integer | query | No |  |
-| useFullTranslationIds | boolean | query | No |  |
-| parentId | string | query | No |  |
-| searchText | string | query | No |  |
-| hashTags | array | query | No |  |
-| userId | string | query | No |  |
-| customConfigStr | string | query | No |  |
-| afterCommentId | string | query | No |  |
-| beforeCommentId | string | query | No |  |
+| tenantId | string | path | はい |  |
+| urlId | string | query | はい |  |
+| page | integer | query | いいえ |  |
+| direction | string | query | いいえ |  |
+| sso | string | query | いいえ |  |
+| skip | integer | query | いいえ |  |
+| skipChildren | integer | query | いいえ |  |
+| limit | integer | query | いいえ |  |
+| limitChildren | integer | query | いいえ |  |
+| countChildren | boolean | query | いいえ |  |
+| fetchPageForCommentId | string | query | いいえ |  |
+| includeConfig | boolean | query | いいえ |  |
+| countAll | boolean | query | いいえ |  |
+| includei10n | boolean | query | いいえ |  |
+| locale | string | query | いいえ |  |
+| modules | string | query | いいえ |  |
+| isCrawler | boolean | query | いいえ |  |
+| includeNotificationCount | boolean | query | いいえ |  |
+| asTree | boolean | query | いいえ |  |
+| maxTreeDepth | integer | query | いいえ |  |
+| useFullTranslationIds | boolean | query | いいえ |  |
+| parentId | string | query | いいえ |  |
+| searchText | string | query | いいえ |  |
+| hashTags | array | query | いいえ |  |
+| userId | string | query | いいえ |  |
+| customConfigStr | string | query | いいえ |  |
+| afterCommentId | string | query | いいえ |  |
+| beforeCommentId | string | query | いいえ |  |
+| questionId | string | query | いいえ |  |
+| questionValue | integer | query | いいえ |  |
 
 ## レスポンス
 
-返却: `GetCommentsResponseWithPresencePublicComment`
+戻り値: `GetCommentsResponseWithPresencePublicComment`
 
 ## 例
 
@@ -74,9 +76,11 @@ final userId = userId_example; // String |
 final customConfigStr = customConfigStr_example; // String | 
 final afterCommentId = afterCommentId_example; // String | 
 final beforeCommentId = beforeCommentId_example; // String | 
+final questionId = questionId_example; // String | 
+final questionValue = 56; // int | 
 
 try {
-    final result = api_instance.getCommentsPublic(tenantId, urlId, GetCommentsPublicOptions(page: page, direction: direction, sso: sso, skip: skip, skipChildren: skipChildren, limit: limit, limitChildren: limitChildren, countChildren: countChildren, fetchPageForCommentId: fetchPageForCommentId, includeConfig: includeConfig, countAll: countAll, includei10n: includei10n, locale: locale, modules: modules, isCrawler: isCrawler, includeNotificationCount: includeNotificationCount, asTree: asTree, maxTreeDepth: maxTreeDepth, useFullTranslationIds: useFullTranslationIds, parentId: parentId, searchText: searchText, hashTags: hashTags, userId: userId, customConfigStr: customConfigStr, afterCommentId: afterCommentId, beforeCommentId: beforeCommentId));
+    final result = api_instance.getCommentsPublic(tenantId, urlId, GetCommentsPublicOptions(page: page, direction: direction, sso: sso, skip: skip, skipChildren: skipChildren, limit: limit, limitChildren: limitChildren, countChildren: countChildren, fetchPageForCommentId: fetchPageForCommentId, includeConfig: includeConfig, countAll: countAll, includei10n: includei10n, locale: locale, modules: modules, isCrawler: isCrawler, includeNotificationCount: includeNotificationCount, asTree: asTree, maxTreeDepth: maxTreeDepth, useFullTranslationIds: useFullTranslationIds, parentId: parentId, searchText: searchText, hashTags: hashTags, userId: userId, customConfigStr: customConfigStr, afterCommentId: afterCommentId, beforeCommentId: beforeCommentId, questionId: questionId, questionValue: questionValue));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getCommentsPublic: $e\n');

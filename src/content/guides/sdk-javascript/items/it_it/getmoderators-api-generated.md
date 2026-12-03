@@ -1,7 +1,7 @@
 ## Parametri
 
 | Nome | Tipo | Obbligatorio | Descrizione |
-|------|------|--------------|-------------|
+|------|------|----------|-------------|
 | tenantId | string | Sì |  |
 | skip | number | No |  |
 
@@ -11,12 +11,21 @@ Restituisce: [`GetModeratorsResponse`](https://github.com/FastComments/fastcomme
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio getModerators'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di getModerators'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_987654321";
+async function demonstrateGetModerators(): Promise<void> {
+  const tenantId: string = "5a7fa6a2f2d3b41d88fed72c";
 
-const moderators: GetModeratorsResponse = await getModerators(tenantId);
+  // Utilizzo di base
+  const response: GetModeratorsResponse = await getModerators(tenantId);
 
-const skip: number = 20;
-const moreModerators: GetModeratorsResponse = await getModerators(tenantId, skip);
+  console.log(`Status: ${response.status}`);
+  response.moderators.forEach((moderator: APIModerator) => {
+    console.log(`Moderator: ${moderator.name} (${moderator.email})`);
+  });
+
+  // Con il parametro opzionale skip (paginazione)
+  const paginatedResponse: GetModeratorsResponse = await getModerators(tenantId, 50);
+  console.log(`Fetched ${paginatedResponse.moderators.length} moderators with skip=50`);
+}
 [inline-code-end]

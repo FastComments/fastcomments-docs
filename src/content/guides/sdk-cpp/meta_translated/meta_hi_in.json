@@ -3,52 +3,58 @@
   "pageHeader": "FastComments C++ SDK",
   "itemsOrdered": [
     {
-      "name": "AI coding agents",
+      "name": "AI कोडिंग एजेंट",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "दस्तावेज़ीकरण",
       "type": "readme"
     },
     {
-      "name": "Requirements",
+      "name": "आवश्यकताएँ",
       "file": "requirements-readme-generated.md",
       "subCat": "दस्तावेज़ीकरण",
       "type": "readme"
     },
     {
-      "name": "Installation",
+      "name": "इंस्टॉलेशन",
       "file": "installation-readme-generated.md",
-      "subCat": "शुरू करें",
+      "subCat": "शुरू करना",
       "type": "readme"
     },
     {
-      "name": "Quick Start",
+      "name": "क्विक स्टार्ट",
       "file": "quick-start-readme-generated.md",
       "subCat": "दस्तावेज़ीकरण",
       "type": "readme"
     },
     {
-      "name": "Making API Calls: Synchronous vs Asynchronous",
+      "name": "API कॉल करना: सिंक्रोनस बनाम एसिंक्रोनस",
       "file": "making-api-calls-synchronous-vs-asynchronous-readme-generated.md",
       "subCat": "API संदर्भ",
       "type": "readme"
     },
     {
-      "name": "Notes",
+      "name": "नोट्स",
       "file": "notes-readme-generated.md",
       "subCat": "दस्तावेज़ीकरण",
       "type": "readme"
     },
     {
-      "name": "SSO Usage",
+      "name": "SSO उपयोग",
       "file": "sso-usage-readme-generated.md",
       "subCat": "उपयोग",
       "type": "readme"
     },
     {
-      "name": "Documentation for fastcomments",
+      "name": "fastcomments के लिए दस्तावेज़ीकरण",
       "file": "documentation-for-fastcomments-readme-generated.md",
       "subCat": "दस्तावेज़ीकरण",
       "type": "readme"
+    },
+    {
+      "name": "createAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "एजेंट टेनेंट",
+      "type": "api"
     },
     {
       "name": "aggregate",
@@ -69,6 +75,18 @@
       "type": "api"
     },
     {
+      "name": "getBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "बैच जॉब",
+      "type": "api"
+    },
+    {
+      "name": "getBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "बैच जॉब",
+      "type": "api"
+    },
+    {
       "name": "blockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
       "subCat": "कमेंट से ब्लॉक",
@@ -83,139 +101,145 @@
     {
       "name": "checkedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "ब्लॉक किए गए कमेंट जांचें",
+      "subCat": "ब्लॉक किए गए कमेंट जाँचें",
       "type": "api"
     },
     {
       "name": "blockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "createCommentPublic",
       "file": "createcommentpublic-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "deleteComment",
       "file": "deletecomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "deleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "deleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "flagComment",
       "file": "flagcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "getComment",
       "file": "getcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "getComments",
       "file": "getcomments-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "getCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "getCommentText",
       "file": "getcommenttext-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "getCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "lockComment",
       "file": "lockcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "pinComment",
       "file": "pincomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "saveComment",
       "file": "savecomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "setCommentText",
       "file": "setcommenttext-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
+      "type": "api"
+    },
+    {
+      "name": "translateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "unBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "unFlagComment",
       "file": "unflagcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "unLockComment",
       "file": "unlockcomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "unPinComment",
       "file": "unpincomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "updateComment",
       "file": "updatecomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "voteComment",
       "file": "votecomment-api-generated.md",
-      "subCat": "कमेंट्स",
+      "subCat": "कमेंट",
       "type": "api"
     },
     {
       "name": "getCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "उपयोगकर्ता के लिए कमेंट्स",
+      "subCat": "उपयोगकर्ता के लिए कमेंट",
       "type": "api"
     },
     {
@@ -389,19 +413,19 @@
     {
       "name": "getGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "GIFs",
+      "subCat": "GIF",
       "type": "api"
     },
     {
       "name": "getGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "GIFs",
+      "subCat": "GIF",
       "type": "api"
     },
     {
       "name": "getGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "GIFs",
+      "subCat": "GIF",
       "type": "api"
     },
     {
@@ -432,6 +456,12 @@
       "name": "patchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "हैश टैग",
+      "type": "api"
+    },
+    {
+      "name": "getMe",
+      "file": "getme-api-generated.md",
+      "subCat": "मेरी जानकारी",
       "type": "api"
     },
     {
@@ -731,31 +761,31 @@
     {
       "name": "deleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
-      "subCat": "सूचना संख्या",
+      "subCat": "नोटिफिकेशन संख्या",
       "type": "api"
     },
     {
       "name": "getCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
-      "subCat": "सूचना संख्या",
+      "subCat": "नोटिफिकेशन संख्या",
       "type": "api"
     },
     {
       "name": "getNotificationCount",
       "file": "getnotificationcount-api-generated.md",
-      "subCat": "सूचनाएं",
+      "subCat": "नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "getNotifications",
       "file": "getnotifications-api-generated.md",
-      "subCat": "सूचनाएं",
+      "subCat": "नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "updateNotification",
       "file": "updatenotification-api-generated.md",
-      "subCat": "सूचनाएं",
+      "subCat": "नोटिफिकेशन",
       "type": "api"
     },
     {
@@ -831,6 +861,18 @@
       "type": "api"
     },
     {
+      "name": "getPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "पेज",
+      "type": "api"
+    },
+    {
+      "name": "getPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "पेज",
+      "type": "api"
+    },
+    {
       "name": "getPages",
       "file": "getpages-api-generated.md",
       "subCat": "पेज",
@@ -849,8 +891,20 @@
       "type": "api"
     },
     {
+      "name": "migratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "पेज",
+      "type": "api"
+    },
+    {
       "name": "patchPage",
       "file": "patchpage-api-generated.md",
+      "subCat": "पेज",
+      "type": "api"
+    },
+    {
+      "name": "undoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
       "subCat": "पेज",
       "type": "api"
     },
@@ -870,6 +924,66 @@
       "name": "getPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
       "subCat": "लंबित वेबहुक इवेंट",
+      "type": "api"
+    },
+    {
+      "name": "createPollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "पोल वोट",
+      "type": "api"
+    },
+    {
+      "name": "deletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "पोल वोट",
+      "type": "api"
+    },
+    {
+      "name": "getPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "पोल वोट",
+      "type": "api"
+    },
+    {
+      "name": "getPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "पोल वोट",
+      "type": "api"
+    },
+    {
+      "name": "deletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "पोल",
+      "type": "api"
+    },
+    {
+      "name": "getPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "पोल",
+      "type": "api"
+    },
+    {
+      "name": "getPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "पोल",
+      "type": "api"
+    },
+    {
+      "name": "patchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "पोल",
+      "type": "api"
+    },
+    {
+      "name": "putPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "पोल",
+      "type": "api"
+    },
+    {
+      "name": "votePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "पोल",
       "type": "api"
     },
     {
@@ -995,25 +1109,25 @@
     {
       "name": "createSubscription",
       "file": "createsubscription-api-generated.md",
-      "subCat": "सदस्यताएं",
+      "subCat": "सदस्यताएँ",
       "type": "api"
     },
     {
       "name": "deleteSubscription",
       "file": "deletesubscription-api-generated.md",
-      "subCat": "सदस्यताएं",
+      "subCat": "सदस्यताएँ",
       "type": "api"
     },
     {
       "name": "getSubscriptions",
       "file": "getsubscriptions-api-generated.md",
-      "subCat": "सदस्यताएं",
+      "subCat": "सदस्यताएँ",
       "type": "api"
     },
     {
       "name": "updateSubscription",
       "file": "updatesubscription-api-generated.md",
-      "subCat": "सदस्यताएं",
+      "subCat": "सदस्यताएँ",
       "type": "api"
     },
     {
@@ -1163,7 +1277,7 @@
     {
       "name": "uploadImage",
       "file": "uploadimage-api-generated.md",
-      "subCat": "छवि अपलोड करें",
+      "subCat": "इमेज अपलोड करें",
       "type": "api"
     },
     {
@@ -1217,43 +1331,43 @@
     {
       "name": "getUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "getUserNotifications",
       "file": "getusernotifications-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "resetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "resetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "updateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "updateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
       "name": "updateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
-      "subCat": "उपयोगकर्ता सूचनाएं",
+      "subCat": "उपयोगकर्ता नोटिफिकेशन",
       "type": "api"
     },
     {
@@ -1296,6 +1410,30 @@
       "name": "getVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "वोट",
+      "type": "api"
+    },
+    {
+      "name": "createWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "वेबहुक",
+      "type": "api"
+    },
+    {
+      "name": "deleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "वेबहुक",
+      "type": "api"
+    },
+    {
+      "name": "getWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "वेबहुक",
+      "type": "api"
+    },
+    {
+      "name": "getWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "वेबहुक",
       "type": "api"
     }
   ]

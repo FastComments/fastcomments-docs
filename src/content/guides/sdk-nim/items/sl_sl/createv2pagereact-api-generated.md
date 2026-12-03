@@ -1,28 +1,30 @@
 ## Parametri
 
-| Name | Type | Required | Description |
+| Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
-| title | string = "" | No |  |
+| tenantId | string | Da |  |
+| urlId | string | Da |  |
+| id | string | Ne |  |
+| options | CreateV2PageReactOptions | Ne |  |
 
 ## Odgovor
 
-Returns: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
+Vrne: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
 ## Primer
 
-[inline-code-attrs-start title = 'createV2PageReact Primer'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer createV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # uporabite `page` po potrebi
+  let reactPage = pageResult.get()
+  echo "Reakcija na stran je bila uspešno ustvarjena"
+else:
+  echo "Ustvarjanje reakcije na stran ni uspelo: ", httpResponse.status
 [inline-code-end]

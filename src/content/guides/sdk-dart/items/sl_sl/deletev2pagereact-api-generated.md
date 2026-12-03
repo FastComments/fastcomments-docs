@@ -2,17 +2,18 @@
 
 | Ime | Vrsta | Lokacija | Obvezno | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| id | string | query | Yes |  |
+| tenantId | string | path | Da |  |
+| urlId | string | query | Da |  |
+| id | string | query | Da |  |
+| sso | string | query | Ne |  |
 
-## Odgovor
+## Odziv
 
 Vrne: `CreateV1PageReact`
 
 ## Primer
 
-[inline-code-attrs-start title = 'deleteV2PageReact Primer'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer deleteV2PageReact'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
@@ -20,9 +21,10 @@ final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
 final id = id_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.deleteV2PageReact(tenantId, urlId, id);
+    final result = api_instance.deleteV2PageReact(tenantId, urlId, id, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->deleteV2PageReact: $e\n');

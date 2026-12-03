@@ -6,5 +6,5 @@ API-клієнт (`DefaultApi`/`PublicApi`/`ModerationApi`) потребує д�
 `pydantic >= 2.0.0` та `typing-extensions >= 4.0.0`:
 
 ```bash
-pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```

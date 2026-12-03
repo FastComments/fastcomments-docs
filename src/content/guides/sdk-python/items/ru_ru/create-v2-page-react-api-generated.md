@@ -6,6 +6,7 @@
 | urlId | string | query | Да |  |
 | id | string | query | Да |  |
 | title | string | query | Нет |  |
+| sso | string | query | Нет |  |
 
 ## Ответ
 
@@ -13,21 +14,22 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'create_v2_page_react Пример'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример create_v2_page_react'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import CreateV2PageReactOptions
 from client.models.create_v1_page_react import CreateV1PageReact
 from client.rest import ApiException
 from pprint import pprint
 
-# Определение хоста необязательно и по умолчанию равно https://fastcomments.com
-# Смотрите configuration.py для списка всех поддерживаемых параметров конфигурации.
+# Определение хоста не обязательно, по умолчанию используется https://fastcomments.com
+# Список всех поддерживаемых параметров конфигурации см. в configuration.py.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Откройте контекст с экземпляром API-клиента
+# Войдите в контекст с экземпляром API-клиента
 with client.ApiClient(configuration) as api_client:
     # Создайте экземпляр класса API
     api_instance = client.PublicApi(api_client)
@@ -35,9 +37,10 @@ with client.ApiClient(configuration) as api_client:
     url_id = 'url_id_example' # str | 
     id = 'id_example' # str | 
     title = 'title_example' # str |  (необязательно)
+    sso = 'sso_example' # str |  (необязательно)
 
     try:
-        api_response = api_instance.create_v2_page_react(tenant_id, url_id, id, title=title)
+        api_response = api_instance.create_v2_page_react(tenant_id, url_id, id, CreateV2PageReactOptions(title=title, sso=sso))
         print("The response of PublicApi->create_v2_page_react:\n")
         pprint(api_response)
     except Exception as e:

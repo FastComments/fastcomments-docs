@@ -1,50 +1,43 @@
 ## Parameter
 
 | Name | Typ | Erforderlich | Beschreibung |
-|------|------|--------------|--------------|
-| tenantId | string | Yes |  |
-| questionId | string | No |  |
-| questionIds | Array<string> | No |  |
-| urlId | string | No |  |
-| startDate | Date | No |  |
-| forceRecalculate | boolean | No |  |
-| minValue | number | No |  |
-| maxValue | number | No |  |
-| limit | number | No |  |
+|------|------|----------|-------------|
+| tenantId | string | Ja |  |
+| questionId | string | Nein |  |
+| questionIds | Array<string> | Nein |  |
+| urlId | string | Nein |  |
+| startDate | Date | Nein |  |
+| forceRecalculate | boolean | Nein |  |
+| minValue | number | Nein |  |
+| maxValue | number | Nein |  |
+| limit | number | Nein |  |
 
 ## Antwort
 
-Rückgabe: [`CombineQuestionResultsWithCommentsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/CombineQuestionResultsWithCommentsResponse.ts)
+Gibt zurück: [`CombineQuestionResultsWithCommentsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/CombineQuestionResultsWithCommentsResponse.ts)
 
 ## Beispiel
 
 [inline-code-attrs-start title = 'combineCommentsWithQuestionResults Beispiel'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function runExample() {
-  const tenantId: string = "tenant_12345";
-  const questionId: string | undefined = "q_987";
-  const questionIds: string[] = ["q_001", "q_002"];
-  const urlId: string | undefined = "url_abc";
-  const startDate: Date = new Date("2023-01-01T00:00:00Z");
-  const forceRecalculate: boolean = true;
-  const minValue: number = 0;
-  const maxValue: number = 100;
-  const limit: number = 50;
+const tenantId: string = '5a3a8b7c9d1e2f3a4b5c6d7e';
 
-  const result: CombineQuestionResultsWithCommentsResponse = await combineCommentsWithQuestionResults(
+const response: CombineQuestionResultsWithCommentsResponse = await combineCommentsWithQuestionResults({
     tenantId,
-    questionId,
-    questionIds,
-    urlId,
-    startDate,
-    forceRecalculate,
-    minValue,
-    maxValue,
-    limit
-  );
+    questionId: 'poll-2024-q3',
+    questionIds: ['poll-2024-q3', 'poll-2024-q4'],
+    urlId: 'blog-season-recap',
+    startDate: new Date('2024-07-01T00:00:00Z'),
+    forceRecalculate: false,
+    minValue: 1,
+    maxValue: 10,
+    limit: 50
+});
 
-  console.log(result);
+const results: APIQuestionResultsWithComments = response.results;
+const firstResult: APIQuestionResultWithComment | undefined = results.results?.[0];
+console.log('Recalculated:', `${results.count} results`);
+if (firstResult) {
+    console.log(firstResult.comment.comment.html);
 }
-
-runExample();
 [inline-code-end]

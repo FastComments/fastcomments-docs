@@ -1,29 +1,38 @@
 ## 参数
 
 | 名称 | 类型 | 必填 | 描述 |
-|------|------|------|------|
+|------|------|----------|-------------|
 | tenantId | string | 是 |  |
 | urlId | string | 是 |  |
 | id | string | 是 |  |
+| sso | string | 否 |  |
 
 ## 响应
 
-Returns: [`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-cpp/blob/master/client/include/FastCommentsClient/model/GetV2PageReactUsersResponse.h)
+返回：[`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-cpp/blob/master/client/include/FastCommentsClient/model/GetV2PageReactUsersResponse.h)
 
 ## 示例
 
 [inline-code-attrs-start title = 'getV2PageReactUsers 示例'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-auto tenantId = utility::conversions::to_string_t("my-tenant-123");
-auto urlId = utility::conversions::to_string_t("page-456");
-auto id = utility::conversions::to_string_t("react-789");
-boost::optional<utility::string_t> maybeFilter;
-api->getV2PageReactUsers(tenantId, urlId, id).then([](pplx::task<std::shared_ptr<GetV2PageReactUsersResponse>> task){
-    try{
-        auto response = task.get();
-        // 根据需要使用响应
-    }catch(const std::exception&){
-        // 处理错误
-    }
-});
+utility::string_t tenantId = U("my-tenant-123");
+utility::string_t urlId = U("https://myblog.com/posts/react-getting-started");
+utility::string_t id = U("comment-987654321");
+boost::optional<utility::string_t> sso = utility::string_t(U("verified:sso:token-abc123"));
+
+api->getV2PageReactUsers(tenantId, urlId, id, sso)
+    .then([](pplx::task<std::shared_ptr<GetV2PageReactUsersResponse>> task) {
+        try {
+            auto response = task.get();
+            if (response->getStatus() == GetV2PageReactUsersResponse::SUCCESS) {
+                for (const auto& user : response->getUsers()) {
+                    std::wcout << U("User ID: ") << user.getId() << std::endl;
+                    std::wcout << U("Username: ") << user.getUsername() << std::endl;
+                }
+            }
+        } catch (const std::exception& e) {
+            std::cerr << U("Error: ") << e.what() << std::endl;
+        }
+    })
+    .wait();
 [inline-code-end]

@@ -1,15 +1,15 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
 SSO हेल्पर्स पैकेज में शामिल हैं (`package:fastcomments_dart/sso/...`)।
 
-क्लाइंट तीन API क्लासेस उपलब्ध कराता है:
+क्लाइंट तीन API क्लासेस एक्सपोज़ करता है:
 
-- `DefaultApi` - सर्वर-साइड उपयोग के लिए API-की-प्रमाणीकृत मेथड्स।
+- `DefaultApi` - सर्वर-साइड उपयोग के लिए API-की-प्रमाणित मेथड्स।
 - `PublicApi` - सार्वजनिक मेथड्स जिन्हें API की की आवश्यकता नहीं है, ब्राउज़र और मोबाइल क्लाइंट्स के लिए सुरक्षित।
-- `ModerationApi` - लाइव और तेज़ मॉडरेशन API का एक विस्तृत सेट। `ModerationApi` का हर मेथड एक `sso` पैरामीटर लेता है और SSO या FastComments.com सेशन कुकी के माध्यम से प्रमाणित हो सकता है।
+- `ModerationApi` - लाइव और तेज़ मॉडरेशन API का एक विस्तृत सूट। हर `ModerationApi` मेथड एक `sso` पैरामीटर लेती है और SSO या FastComments.com सेशन कुकी के माध्यम से प्रमाणित हो सकती है।
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

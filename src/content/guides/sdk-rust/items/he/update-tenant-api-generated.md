@@ -1,29 +1,39 @@
 ## פרמטרים
 
-| שם | סוג | נדרש | תיאור |
+| Name | Type | Required | Description |
 |------|------|----------|-------------|
 | tenant_id | String | Yes |  |
 | id | String | Yes |  |
 | update_tenant_body | models::UpdateTenantBody | Yes |  |
 
-## תגובה
+## תשובה
 
 מחזיר: [`ApiEmptyResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/api_empty_response.rs)
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'update_tenant דוגמה'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-update_tenant'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params = UpdateTenantParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "tenant-001".to_string(),
-        update_tenant_body: UpdateTenantBody {
-            description: Some("Primary tenant for Acme Corp".to_string()),
-            ..Default::default()
-        },
-    };
-    let _ = update_tenant(&configuration, params).await?;
-    Ok(())
-}
+let update_tenant_body = models::UpdateTenantBody {
+    billing_info: Some(models::BillingInfo {
+        company_name: Some("Acme Corporation".to_string()),
+        email: Some("billing@acme-corp.com".to_string()),
+        ..Default::default()
+    }),
+    domain: Some(models::ApiDomainConfiguration {
+        domain: "comments.acme-corp.com".to_string(),
+        ssl_configured: Some(true),
+    }),
+    imported_site_type: Some(models::ImportedSiteType::WordPress),
+    name: Some("Acme Corp Blog".to_string()),
+};
+
+let params = UpdateTenantParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    id: "5a3f8c2e9b1e4.29384756".to_string(),
+    update_tenant_body,
+};
+
+let response = update_tenant(&configuration, params).await?;
+println!("Tenant updated: {}", response.status);
 [inline-code-end]

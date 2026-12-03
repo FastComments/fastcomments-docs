@@ -1,9 +1,9 @@
 ## Parametri
 
-| Ime | Tip | Obvezno | Opis |
+| Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | Da |  |
+| id | String | Da |  |
 
 ## Odgovor
 
@@ -11,15 +11,20 @@ Vrne: [`GetTenantUserResponse`](https://github.com/FastComments/fastcomments-rus
 
 ## Primer
 
-[inline-code-attrs-start title = 'get_tenant_user Primer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer get_tenant_user'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let config = configuration::Configuration::default();
-    let params = GetTenantUserParams {
-        tenant_id: "acme-corp-tenant".into(),
-        id: "user-42".into(),
-    };
-    let _response = get_tenant_user(&config, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetTenantUserParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("user-8f3a2b1c"),
+};
+
+let tenant_user: GetTenantUserResponse = get_tenant_user(&configuration, params).await?;
+
+if tenant_user.status == "success" {
+    if let Some(user) = tenant_user.user {
+        println!("Tenant user: {}", user.id.unwrap_or_default());
+    }
 }
 [inline-code-end]

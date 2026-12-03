@@ -4,6 +4,8 @@
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Yes |  |
 | urlId | string | query | Yes |  |
+| sso | string | query | No |  |
+| includeUserInfo | string | query | No | When set, returns the users for each react id (avatars and usernames). Only "public" is accepted, which omits private profiles. |
 
 ## Response
 
@@ -14,7 +16,9 @@ Returns: [`GetV2PageReacts`](https://github.com/FastComments/fastcomments-python
 [inline-code-attrs-start title = 'get_v2_page_reacts Example'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import GetV2PageReactsOptions
 from client.models.get_v2_page_reacts import GetV2PageReacts
+from client.models.page_react_include_user_info import PageReactIncludeUserInfo
 from client.rest import ApiException
 from pprint import pprint
 
@@ -31,9 +35,11 @@ with client.ApiClient(configuration) as api_client:
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
+    include_user_info = client.PageReactIncludeUserInfo() # PageReactIncludeUserInfo | When set, returns the users for each react id (avatars and usernames). Only \"public\" is accepted, which omits private profiles. (optional)
 
     try:
-        api_response = api_instance.get_v2_page_reacts(tenant_id, url_id)
+        api_response = api_instance.get_v2_page_reacts(tenant_id, url_id, GetV2PageReactsOptions(sso=sso, include_user_info=include_user_info))
         print("The response of PublicApi->get_v2_page_reacts:\n")
         pprint(api_response)
     except Exception as e:

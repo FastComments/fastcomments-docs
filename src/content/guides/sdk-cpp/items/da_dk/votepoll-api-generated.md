@@ -1,0 +1,32 @@
+## Parametre
+
+| Navn | Type | Påkrævet | Beskrivelse |
+|------|------|----------|-------------|
+| tenantId | string | Ja |  |
+| commentId | string | Ja |  |
+| votePollBody | VotePollBody | Ja |  |
+| options | const VotePollOptions& | Ja |  |
+
+## Svar
+
+Returnerer: [`VotePollResponse`](https://github.com/FastComments/fastcomments-cpp/blob/master/client/include/FastCommentsClient/model/VotePollResponse.h)
+
+## Eksempel
+
+[inline-code-attrs-start title = 'votePoll Eksempel'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+VotePollBody votePollBody;
+votePollBody.setVote(1);
+
+VotePollOptions options;
+options.setIpHash(L"a1b2c3d4e5f6");
+
+api->votePoll(
+    utility::string_t(UT("my-tenant-123")),
+    utility::string_t(UT("comment-8f3a2b1c")),
+    votePollBody,
+    options
+).then([](std::shared_ptr<VotePollResponse> response) {
+    ucout << UT("Poll vote recorded, new totals: ") << response->toString() << std::endl;
+});
+[inline-code-end]

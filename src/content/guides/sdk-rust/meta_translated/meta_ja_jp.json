@@ -3,7 +3,7 @@
   "pageHeader": "FastComments Rust SDK",
   "itemsOrdered": [
     {
-      "name": "AI コーディングエージェント",
+      "name": "AIコーディングエージェント",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "ドキュメント",
       "type": "readme"
@@ -15,7 +15,7 @@
       "type": "readme"
     },
     {
-      "name": "ライブラリ内容",
+      "name": "ライブラリの内容",
       "file": "library-contents-readme-generated.md",
       "subCat": "ドキュメント",
       "type": "readme"
@@ -27,19 +27,25 @@
       "type": "readme"
     },
     {
-      "name": "一般的な問題",
+      "name": "よくある問題",
       "file": "common-issues-readme-generated.md",
       "subCat": "ドキュメント",
       "type": "readme"
     },
     {
-      "name": "ノート",
+      "name": "注意事項",
       "file": "notes-readme-generated.md",
       "subCat": "ドキュメント",
       "type": "readme"
     },
     {
-      "name": "集計",
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "エージェントテナント",
+      "type": "api"
+    },
+    {
+      "name": "aggregate",
       "file": "aggregate-api-generated.md",
       "subCat": "集計",
       "type": "api"
@@ -75,6 +81,18 @@
       "type": "api"
     },
     {
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "バッチジョブ",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "バッチジョブ",
+      "type": "api"
+    },
+    {
       "name": "block_from_comment_public",
       "file": "block-from-comment-public-api-generated.md",
       "subCat": "コメントからのブロック",
@@ -89,7 +107,7 @@
     {
       "name": "checked_comments_for_blocked",
       "file": "checked-comments-for-blocked-api-generated.md",
-      "subCat": "ブロックされたコメントの確認",
+      "subCat": "ブロック済みコメントの確認",
       "type": "api"
     },
     {
@@ -189,6 +207,12 @@
       "type": "api"
     },
     {
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
+      "subCat": "コメント",
+      "type": "api"
+    },
+    {
       "name": "un_block_user_from_comment",
       "file": "un-block-user-from-comment-api-generated.md",
       "subCat": "コメント",
@@ -227,7 +251,7 @@
     {
       "name": "get_comments_for_user",
       "file": "get-comments-for-user-api-generated.md",
-      "subCat": "コメント For User",
+      "subCat": "ユーザーのコメント",
       "type": "api"
     },
     {
@@ -444,6 +468,12 @@
       "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
       "subCat": "ハッシュタグ",
+      "type": "api"
+    },
+    {
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "自分の情報",
       "type": "api"
     },
     {
@@ -819,6 +849,18 @@
       "type": "api"
     },
     {
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "ページ",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "ページ",
+      "type": "api"
+    },
+    {
       "name": "get_pages",
       "file": "get-pages-api-generated.md",
       "subCat": "ページ",
@@ -837,8 +879,20 @@
       "type": "api"
     },
     {
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "ページ",
+      "type": "api"
+    },
+    {
       "name": "patch_page",
       "file": "patch-page-api-generated.md",
+      "subCat": "ページ",
+      "type": "api"
+    },
+    {
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
       "subCat": "ページ",
       "type": "api"
     },
@@ -858,6 +912,66 @@
       "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
       "subCat": "保留中のWebhookイベント",
+      "type": "api"
+    },
+    {
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "アンケート",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "アンケート",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "アンケート",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "アンケート",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "アンケート",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "アンケート",
       "type": "api"
     },
     {
@@ -923,19 +1037,19 @@
     {
       "name": "aggregate_question_results",
       "file": "aggregate-question-results-api-generated.md",
-      "subCat": "質問結果集計",
+      "subCat": "質問結果の集計",
       "type": "api"
     },
     {
       "name": "bulk_aggregate_question_results",
       "file": "bulk-aggregate-question-results-api-generated.md",
-      "subCat": "質問結果集計",
+      "subCat": "質問結果の集計",
       "type": "api"
     },
     {
       "name": "combine_comments_with_question_results",
       "file": "combine-comments-with-question-results-api-generated.md",
-      "subCat": "質問結果集計",
+      "subCat": "質問結果の集計",
       "type": "api"
     },
     {
@@ -1007,7 +1121,7 @@
     {
       "name": "get_tenant_daily_usages",
       "file": "get-tenant-daily-usages-api-generated.md",
-      "subCat": "テナント日次使用量",
+      "subCat": "テナントの日次使用量",
       "type": "api"
     },
     {
@@ -1151,25 +1265,25 @@
     {
       "name": "upload_image",
       "file": "upload-image-api-generated.md",
-      "subCat": "画像アップロード",
+      "subCat": "画像のアップロード",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_id",
       "file": "get-user-badge-progress-by-id-api-generated.md",
-      "subCat": "ユーザーバッジ進捗",
+      "subCat": "ユーザーバッジの進捗",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_by_user_id",
       "file": "get-user-badge-progress-by-user-id-api-generated.md",
-      "subCat": "ユーザーバッジ進捗",
+      "subCat": "ユーザーバッジの進捗",
       "type": "api"
     },
     {
       "name": "get_user_badge_progress_list",
       "file": "get-user-badge-progress-list-api-generated.md",
-      "subCat": "ユーザーバッジ進捗",
+      "subCat": "ユーザーバッジの進捗",
       "type": "api"
     },
     {
@@ -1247,7 +1361,7 @@
     {
       "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "ユーザー在席状態",
+      "subCat": "ユーザーの在席状況",
       "type": "api"
     },
     {
@@ -1284,6 +1398,30 @@
       "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhook",
       "type": "api"
     }
   ]

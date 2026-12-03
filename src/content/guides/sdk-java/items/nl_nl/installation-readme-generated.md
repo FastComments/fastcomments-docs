@@ -12,7 +12,7 @@ Voeg de Repsy-repository toe aan de POM van je project:
 </repositories>
 ```
 
-Voeg vervolgens de dependencies toe die je nodig hebt:
+Voeg vervolgens de benodigde dependencies toe:
 
 ```xml
 <dependencies>
@@ -20,21 +20,21 @@ Voeg vervolgens de dependencies toe die je nodig hebt:
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- Core Library (includes SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- PubSub Library (for live events) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,19 +53,19 @@ repositories {
 
 dependencies {
     // API Client
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
     // Core Library (includes SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    implementation "com.fastcomments:core:4.0.0"
     
     // PubSub Library (for live events)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
-### Inhoud van de bibliotheek
+### Inhoud van de Library
 
-Deze bibliotheek bevat drie modules: de gegenereerde API-client, de core Java-bibliotheek die handgeschreven hulpprogramma's bevat om het werken met de API eenvoudiger te maken, en de `pubsub`-module, een bibliotheek voor het abonneren op change feeds.
+Deze library bevat drie modules: de gegenereerde API-client, de core Java-library met handgeschreven utilities om het werken met de API eenvoudiger te maken, en de `pubsub`-module, een library voor het abonneren op change feeds.
 
 - [API Client Library Docs](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
 - [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
@@ -73,7 +73,6 @@ Deze bibliotheek bevat drie modules: de gegenereerde API-client, de core Java-bi
 
 ### Publieke versus beveiligde API's
 
-Voor de API-client zijn er drie klassen: `DefaultApi`, `PublicApi` en `ModerationApi`. De `DefaultApi` bevat methoden die je API-sleutel vereisen, en `PublicApi` bevat methoden
-die direct vanuit een browser/mobiel apparaat/enz. kunnen worden aangeroepen zonder authenticatie.
+Voor de API-client zijn er drie klassen: `DefaultApi`, `PublicApi` en `ModerationApi`. De `DefaultApi` bevat methodes die je API-sleutel vereisen, en `PublicApi` bevat methodes die direct vanuit een browser/mobiel apparaat/enz. kunnen worden aangeroepen zonder authenticatie.
 
-De `ModerationApi` biedt een uitgebreide reeks live en snelle moderatie-API's. Elke `ModerationApi`-methode accepteert een `sso`-parameter en kan authenticeren via SSO of een FastComments.com-sessiecookie.
+De `ModerationApi` biedt een uitgebreide suite van live en snelle moderatie-API's. Elke `ModerationApi`-methode accepteert een `sso`-parameter en kan authenticeren via SSO of een FastComments.com-sessiecookie.

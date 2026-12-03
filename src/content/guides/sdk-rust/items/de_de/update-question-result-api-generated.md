@@ -1,30 +1,34 @@
 ## Parameter
 
 | Name | Typ | Erforderlich | Beschreibung |
-|------|------|--------------|--------------|
+|------|------|----------|-------------|
 | tenant_id | String | Ja |  |
 | id | String | Ja |  |
 | update_question_result_body | models::UpdateQuestionResultBody | Ja |  |
 
 ## Antwort
 
-Rückgabe: [`ApiEmptyResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/api_empty_response.rs)
+Gibt zurück: [`ApiEmptyResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/api_empty_response.rs)
 
 ## Beispiel
 
 [inline-code-attrs-start title = 'update_question_result Beispiel'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn mark_question_resolved(
+    configuration: &configuration::Configuration,
+) -> Result<(), Error> {
     let params = UpdateQuestionResultParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "question-9876".to_string(),
+        tenant_id: String::from("acme-corp-tenant"),
+        id: String::from("question-8f3a2b1c"),
         update_question_result_body: models::UpdateQuestionResultBody {
-            status: Some("approved".to_string()),
-            score: Some(95),
-            ..Default::default()
+            status: Some(models::ApiStatus::Resolved),
         },
     };
-    let _ = update_question_result(&configuration, params).await?;
+
+    let response: ApiEmptyResponse =
+        update_question_result(configuration, params).await?;
+
+    println!("Question updated successfully: {:?}", response);
     Ok(())
 }
 [inline-code-end]

@@ -7,6 +7,7 @@
 | broadcastId | string | query | Yes |  |
 | sessionId | string | query | No |  |
 | sso | string | query | No |  |
+| locale | string | query | No |  |
 
 ## Response
 
@@ -40,9 +41,10 @@ with client.ApiClient(configuration) as api_client:
     comment_data = client.CommentData() # CommentData | 
     session_id = 'session_id_example' # str |  (optional)
     sso = 'sso_example' # str |  (optional)
+    locale = 'locale_example' # str |  (optional)
 
     try:
-        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso))
+        api_response = api_instance.create_comment_public(tenant_id, url_id, broadcast_id, comment_data, CreateCommentPublicOptions(session_id=session_id, sso=sso, locale=locale))
         print("The response of PublicApi->create_comment_public:\n")
         pprint(api_response)
     except Exception as e:

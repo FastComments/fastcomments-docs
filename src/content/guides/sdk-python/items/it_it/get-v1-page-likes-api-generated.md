@@ -4,6 +4,8 @@
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Sì |  |
 | urlId | string | query | Sì |  |
+| sso | string | query | No |  |
+| includeUserInfo | string | query | No | Se impostato, restituisce gli utenti che hanno messo "mi piace" alla pagina (avatar e nomi utente). Viene accettato solo "public", che omette i profili privati. |
 
 ## Risposta
 
@@ -11,29 +13,33 @@ Restituisce: [`GetV1PageLikes`](https://github.com/FastComments/fastcomments-pyt
 
 ## Esempio
 
-[inline-code-attrs-start title = 'get_v1_page_likes Esempio'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di get_v1_page_likes'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
+from client.api.public_api import GetV1PageLikesOptions
 from client.models.get_v1_page_likes import GetV1PageLikes
+from client.models.page_react_include_user_info import PageReactIncludeUserInfo
 from client.rest import ApiException
 from pprint import pprint
 
-# La definizione dell'host è opzionale e il valore predefinito è https://fastcomments.com
-# Vedi configuration.py per l'elenco di tutti i parametri di configurazione supportati.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Entra in un contesto con un'istanza del client API
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Crea un'istanza della classe API
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
+    include_user_info = client.PageReactIncludeUserInfo() # PageReactIncludeUserInfo | Se impostato, restituisce gli utenti che hanno messo "mi piace" alla pagina (avatar e nomi utente). Viene accettato solo \"public\", che omette i profili privati. (optional)
 
     try:
-        api_response = api_instance.get_v1_page_likes(tenant_id, url_id)
+        api_response = api_instance.get_v1_page_likes(tenant_id, url_id, GetV1PageLikesOptions(sso=sso, include_user_info=include_user_info))
         print("The response of PublicApi->get_v1_page_likes:\n")
         pprint(api_response)
     except Exception as e:

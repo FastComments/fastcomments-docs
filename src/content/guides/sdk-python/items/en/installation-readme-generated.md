@@ -3,13 +3,13 @@
 Install directly from a release tag (recommended, fully reproducible):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0
 ```
 
 Pin the tag rather than a branch so builds are deterministic. The same form works in `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0
 ```
 
 Each tagged [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) also has a built wheel attached if you prefer to install a binary artifact directly.

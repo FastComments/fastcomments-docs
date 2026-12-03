@@ -1,15 +1,16 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
-Pomocnicze funkcje SSO są zawarte w pakiecie (`package:fastcomments_dart/sso/...`).
+Pomocnicy SSO są dołączeni do pakietu (`package:fastcomments_dart/sso/...`).
 
 Klient udostępnia trzy klasy API:
 
-- `DefaultApi` - Metody uwierzytelniane kluczem API do użytku po stronie serwera.
-- `PublicApi` - publiczne metody, które nie wymagają klucza API, bezpieczne dla przeglądarki i klientów mobilnych.
-- `ModerationApi` - rozbudowany zestaw API do szybkiej i bieżącej moderacji. Każda metoda `ModerationApi` przyjmuje parametr `sso` i może uwierzytelnić się za pomocą SSO lub ciasteczka sesji FastComments.com.
+- `DefaultApi` - metody uwierzytelniane kluczem API, przeznaczone do użycia po stronie serwera.
+- `PublicApi` - publiczne metody, które nie wymagają klucza API, bezpieczne dla przeglądarek i
+  klientów mobilnych.
+- `ModerationApi` - rozbudowany zestaw API do moderacji na żywo i szybkiej moderacji. Każda metoda `ModerationApi` przyjmuje parametr `sso` i może uwierzytelniać za pomocą SSO lub ciasteczka sesji FastComments.com.
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

@@ -4,36 +4,38 @@ urlId
 
 ## Parâmetros
 
-| Name | Type | Required | Description |
+| Nome | Tipo | Obrigatório | Descrição |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| page | i32 | No |  |
-| direction | models::SortDirections | No |  |
-| sso | String | No |  |
-| skip | i32 | No |  |
-| skip_children | i32 | No |  |
-| limit | i32 | No |  |
-| limit_children | i32 | No |  |
-| count_children | bool | No |  |
-| fetch_page_for_comment_id | String | No |  |
-| include_config | bool | No |  |
-| count_all | bool | No |  |
-| includei10n | bool | No |  |
-| locale | String | No |  |
-| modules | String | No |  |
-| is_crawler | bool | No |  |
-| include_notification_count | bool | No |  |
-| as_tree | bool | No |  |
-| max_tree_depth | i32 | No |  |
-| use_full_translation_ids | bool | No |  |
-| parent_id | String | No |  |
-| search_text | String | No |  |
-| hash_tags | Vec<String> | No |  |
-| user_id | String | No |  |
-| custom_config_str | String | No |  |
-| after_comment_id | String | No |  |
-| before_comment_id | String | No |  |
+| tenant_id | String | Sim |  |
+| url_id | String | Sim |  |
+| page | i32 | Não |  |
+| direction | models::SortDirections | Não |  |
+| sso | String | Não |  |
+| skip | i32 | Não |  |
+| skip_children | i32 | Não |  |
+| limit | i32 | Não |  |
+| limit_children | i32 | Não |  |
+| count_children | bool | Não |  |
+| fetch_page_for_comment_id | String | Não |  |
+| include_config | bool | Não |  |
+| count_all | bool | Não |  |
+| includei10n | bool | Não |  |
+| locale | String | Não |  |
+| modules | String | Não |  |
+| is_crawler | bool | Não |  |
+| include_notification_count | bool | Não |  |
+| as_tree | bool | Não |  |
+| max_tree_depth | i32 | Não |  |
+| use_full_translation_ids | bool | Não |  |
+| parent_id | String | Não |  |
+| search_text | String | Não |  |
+| hash_tags | Vec<String> | Não |  |
+| user_id | String | Não |  |
+| custom_config_str | String | Não |  |
+| after_comment_id | String | Não |  |
+| before_comment_id | String | Não |  |
+| question_id | String | Não |  |
+| question_value | i32 | Não |  |
 
 ## Resposta
 
@@ -41,7 +43,7 @@ Retorna: `GetCommentsResponseWithPresencePublicComment`
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'get_comments_public Exemplo'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de get_comments_public'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 async fn fetch_comments() -> Result<(), Error> {
     let params = GetCommentsPublicParams {
@@ -49,15 +51,35 @@ async fn fetch_comments() -> Result<(), Error> {
         url_id: "news/article".to_string(),
         page: Some(1),
         direction: Some(models::SortDirections::Desc),
-        limit: Some(20),
-        includei10n: Some(true),
-        locale: Some("en-US".to_string()),
+        limit: Some(25),
+        limit_children: Some(5),
+        count_children: Some(true),
+        count_all: Some(true),
         as_tree: Some(true),
         max_tree_depth: Some(3),
-        hash_tags: Some(vec!["rust".to_string(), "programming".to_string()]),
-        ..Default::default()
+        include_notification_count: Some(true),
+        locale: Some("en-US".to_string()),
+        sso: None,
+        skip: None,
+        skip_children: None,
+        fetch_page_for_comment_id: None,
+        include_config: None,
+        includei10n: None,
+        is_crawler: None,
+        use_full_translation_ids: None,
+        parent_id: None,
+        search_text: None,
+        hash_tags: None,
+        user_id: None,
+        custom_config_str: None,
+        after_comment_id: None,
+        before_comment_id: None,
+        question_id: None,
+        question_value: None,
     };
-    let _response = get_comments_public(&configuration, params).await?;
+
+    let comments = get_comments_public(&configuration, params).await?;
+    println!("Fetched {} comments", comments.comments.len());
     Ok(())
 }
 [inline-code-end]

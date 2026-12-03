@@ -1,13 +1,20 @@
 ## Parâmetros
 
-| Nome | Tipo | Localização | Obrigatório | Descrição |
-|------|------|-------------|-------------|-----------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| Nome | Tipo | Local | Obrigatório | Descrição |
+|------|------|----------|----------|-------------|
+| tenantId | string | query | Sim | O tenant para o qual ler os logs de auditoria. |
+| limit | integer | query | Não | Quantos logs retornar. Máximo 10000, padrão 1000. |
+| skip | integer | query | Não | Quantos logs pular, para paginação. |
+| order | string | query | Não | Direção de ordenação do horário do evento. Padrão DESC (mais recentes primeiro). |
+| after | integer | query | Não |  |
+| before | integer | query | Não |  |
+| username | string | query | Não | Retornar apenas eventos realizados por este nome de usuário. |
+| ip | string | query | Não | Retornar apenas eventos deste endereço IP. |
+| crudType | string | query | Não | Retornar apenas eventos deste tipo: c, r, u, d ou login. |
+| resourceName | string | query | Não | Retornar apenas eventos deste recurso, ex.: User ou Moderator. |
+| targetId | string | query | Não | Retornar apenas eventos cujo objeto afetado tenha este id. |
+| target | string | query | Não | Correspondência de substring sem diferenciar maiúsculas e minúsculas no rótulo do objeto afetado, ex.: um nome de usuário ou email. |
+| includeManagedTenants | boolean | query | Não | Também retornar eventos de tenants gerenciados por este tenant. |
 
 ## Resposta
 
@@ -15,7 +22,7 @@ Retorna: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomments-p
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'Exemplo get_audit_logs'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de get_audit_logs'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
 from client.api.default_api import GetAuditLogsOptions
@@ -24,28 +31,45 @@ from client.models.sortdir import SORTDIR
 from client.rest import ApiException
 from pprint import pprint
 
-# Definir o host é opcional e padrão para https://fastcomments.com
-# Veja configuration.py para uma lista de todos os parâmetros de configuração suportados.
-# O cliente deve configurar os parâmetros de autenticação e autorização
-# de acordo com a política de segurança do servidor API.
-# Exemplos para cada método de autenticação são fornecidos abaixo, use o exemplo que
-# atenda ao seu caso de uso de autenticação.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
+configuration = client.Configuration(
+    host = "https://fastcomments.com"
+)
 
-# Configurar autorização de chave de API: api_key
-# Descomente abaixo para definir o prefixo (ex.: Bearer) para a chave de API, se necessário
-# Entre em um contexto com uma instância do cliente API
-# Crie uma instância da classe API
-tenant_id = 'tenant_id_example' # str | 
-limit = 3.4 # float |  (optional)
-skip = 3.4 # float |  (optional)
-order = client.SORTDIR() # SORTDIR |  (optional)
-after = 3.4 # float |  (optional)
-before = 3.4 # float |  (optional)
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
 
-try:
-    api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before))
-    print("The response of DefaultApi->get_audit_logs:\n")
-    pprint(api_response)
-except Exception as e:
-    print("Exception when calling DefaultApi->get_audit_logs: %s\n" % e)
+# Configure API key authorization: api_key
+configuration.api_key['api_key'] = os.environ["API_KEY"]
+
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+# configuration.api_key_prefix['api_key'] = 'Bearer'
+
+# Enter a context with an instance of the API client
+with client.ApiClient(configuration) as api_client:
+    # Create an instance of the API class
+    api_instance = client.DefaultApi(api_client)
+    tenant_id = 'tenant_id_example' # str | O tenant para o qual ler os logs de auditoria.
+    limit = 56 # int | Quantos logs retornar. Máximo 10000, padrão 1000. (optional)
+    skip = 56 # int | Quantos logs pular, para paginação. (optional)
+    order = client.SORTDIR() # SORTDIR | Direção de ordenação do horário do evento. Padrão DESC (mais recentes primeiro). (optional)
+    after = 56 # int |  (optional)
+    before = 56 # int |  (optional)
+    username = 'username_example' # str | Retornar apenas eventos realizados por este nome de usuário. (optional)
+    ip = 'ip_example' # str | Retornar apenas eventos deste endereço IP. (optional)
+    crud_type = 'crud_type_example' # str | Retornar apenas eventos deste tipo: c, r, u, d ou login. (optional)
+    resource_name = 'resource_name_example' # str | Retornar apenas eventos deste recurso, ex.: User ou Moderator. (optional)
+    target_id = 'target_id_example' # str | Retornar apenas eventos cujo objeto afetado tenha este id. (optional)
+    target = 'target_example' # str | Correspondência de substring sem diferenciar maiúsculas e minúsculas no rótulo do objeto afetado, ex.: um nome de usuário ou email. (optional)
+    include_managed_tenants = True # bool | Também retornar eventos de tenants gerenciados por este tenant. (optional)
+
+    try:
+        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before, username=username, ip=ip, crud_type=crud_type, resource_name=resource_name, target_id=target_id, target=target, include_managed_tenants=include_managed_tenants))
+        print("The response of DefaultApi->get_audit_logs:\n")
+        pprint(api_response)
+    except Exception as e:
+        print("Exception when calling DefaultApi->get_audit_logs: %s\n" % e)
 [inline-code-end]

@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Verwendung des Moderations-Dashboards (ModerationApi)
 
-Die `ModerationApi` betreibt das Moderator-Dashboard. Methoden werden im Namen eines Moderators aufgerufen, indem ein `sso`-Token übergeben wird:
+Die `ModerationApi` bildet das Moderator-Dashboard ab. Methoden werden im Namen eines Moderators aufgerufen, indem ein `sso`-Token übergeben wird:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -80,7 +80,7 @@ except Exception as e:
 
 ### Verwendung von SSO (Single Sign-On)
 
-Das SDK enthält Hilfsfunktionen zum Generieren sicherer SSO-Token:
+Das SDK enthält Hilfsfunktionen zum Generieren sicherer SSO-Tokens:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Live-Abonnements (PubSub)
 
-Das `pubsub`-Modul ermöglicht es Ihnen, Echtzeit-Kommentarereignisse (neue Kommentare, Votes, Bearbeitungen, Benachrichtigungen usw.) über einen WebSocket zu abonnieren, analog zum `LiveEventSubscriber` des FastComments Java SDK. Es erfordert das `pubsub`-Extra, das einen WebSocket-Client auf dem generierten API-Client hinzufügt:
+Das `pubsub`-Modul ermöglicht es Ihnen, Echtzeit-Kommentarereignisse (neue Kommentare, Stimmen, Bearbeitungen, Benachrichtigungen usw.) über ein WebSocket zu abonnieren, analog zum `LiveEventSubscriber` des FastComments Java SDK. Es erfordert das `pubsub`-Extra, das einen WebSocket-Client auf dem generierten API-Client hinzufügt:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,7 +151,7 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Der Subscriber betreibt die Verbindung in einem Hintergrund-Daemon-Thread, verbindet sich transparent mit Jitter neu und ruft beim Wiederverbinden alle Ereignisse ab, die während der Trennung vom Event-Log-Endpunkt verpasst wurden. Übergeben Sie einen optionalen `can_see_comments`-Callback (`List[str] -> Dict[str, str]`, der die IDs zurückgibt, die der Benutzer NICHT sehen darf), um Ereignisse für Kommentare herauszufiltern, die der Benutzer nicht sehen darf. Setzen Sie `disable_live_commenting=True`, um `subscribe_to_changes` zu einem No-Op zu machen, das `None` zurückgibt.
+Der Subscriber führt die Verbindung in einem Hintergrund-Daemon-Thread aus, verbindet sich transparent mit Jitter neu und ruft beim Wiederverbinden alle Ereignisse ab, die während der Trennung vom Event-Log-Endpunkt verpasst wurden. Übergeben Sie einen optionalen `can_see_comments`-Callback (`List[str] -> Dict[str, str]`, der die IDs zurückgibt, die der Benutzer NICHT sehen darf), um Ereignisse für Kommentare herauszufiltern, die der Benutzer nicht sehen darf. Setzen Sie `disable_live_commenting=True`, um `subscribe_to_changes` zu einem No-Op zu machen, das `None` zurückgibt.
 
 ### Häufige Probleme
 

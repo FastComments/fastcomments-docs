@@ -1,9 +1,9 @@
 ## Parametri
 
-| Ime | Tip | Obavezno | Opis |
+| Naziv | Tip | Obavezno | Opis |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| skip | f64 | No |  |
+| tenant_id | String | Da |  |
+| skip | f64 | Ne |  |
 
 ## Odgovor
 
@@ -13,12 +13,22 @@ Vraća: [`GetEmailTemplatesResponse`](https://github.com/FastComments/fastcommen
 
 [inline-code-attrs-start title = 'get_email_templates Primer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
+async fn fetch_templates() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetEmailTemplatesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0.0),
     };
-    let _response = get_email_templates(&configuration, params).await?;
+
+    let response: GetEmailTemplatesResponse = get_email_templates(&configuration, params).await?;
+
+    if let Some(templates) = &response.templates {
+        for template in templates {
+            println!("Template: {} ({})", template.name, template.id);
+        }
+    }
+
     Ok(())
 }
 [inline-code-end]

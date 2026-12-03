@@ -1,39 +1,32 @@
 ## 參數
 
-| Name | Type | Required | Description |
+| 名稱 | 類型 | 必填 | 說明 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| yearNumber | number | No |  |
-| monthNumber | number | No |  |
-| dayNumber | number | No |  |
-| skip | number | No |  |
+| tenantId | string | 是 |  |
+| yearNumber | number | 否 |  |
+| monthNumber | number | 否 |  |
+| dayNumber | number | 否 |  |
+| skip | number | 否 |  |
 
 ## 回應
 
-返回：[`GetTenantDailyUsagesResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetTenantDailyUsagesResponse.ts)
+回傳:[`GetTenantDailyUsagesResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetTenantDailyUsagesResponse.ts)
 
 ## 範例
 
 [inline-code-attrs-start title = 'getTenantDailyUsages 範例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function demoGetTenantDailyUsages() {
-  const tenantId: string = "tenant_9876";
-  const yearNumber: number = 2024;
-  const monthNumber: number = 2;
-  const dayNumber: number = 28;
-  const skip: number = 10;
+const tenantId: string = 'abc123def456';
 
-  const fullResult: GetTenantDailyUsagesResponse = await getTenantDailyUsages(
-    tenantId,
-    yearNumber,
-    monthNumber,
-    dayNumber,
-    skip
-  );
+const response: GetTenantDailyUsagesResponse = await getTenantDailyUsages(tenantId, 2024, 6, 15);
 
-  const partialResult: GetTenantDailyUsagesResponse = await getTenantDailyUsages(
-    tenantId,
-    yearNumber
-  );
+const status: APIStatus = response.status;
+if (status === 'success') {
+    const usages: APITenantDailyUsage[] = response.usages || [];
+    usages.forEach((usage: APITenantDailyUsage) => {
+        console.log(`Date: ${usage.yearNumber}-${usage.monthNumber}-${usage.dayNumber}, Views: ${usage.count}`);
+    });
 }
+
+const paginated: GetTenantDailyUsagesResponse = await getTenantDailyUsages(tenantId, 2024, 6, undefined, 10);
 [inline-code-end]

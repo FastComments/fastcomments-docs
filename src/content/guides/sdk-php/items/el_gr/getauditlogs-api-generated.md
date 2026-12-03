@@ -1,15 +1,22 @@
-## Parameters
+## Παράμετροι
 
-| Όνομα | Τύπος | Θέση | Απαιτείται | Περιγραφή |
+| Όνομα | Τύπος | Τοποθεσία | Απαιτείται | Περιγραφή |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| tenantId | string | query | Ναι | Ο tenant για τον οποίο θα διαβαστούν τα audit logs. |
+| limit | integer | query | Όχι | Πόσα logs να επιστραφούν. Μέγιστο 10000, προεπιλογή 1000. |
+| skip | integer | query | Όχι | Πόσα logs να παραλειφθούν, για σελιδοποίηση. |
+| order | string | query | Όχι | Κατεύθυνση ταξινόμησης κατά τον χρόνο του γεγονότος. Προεπιλογή DESC (νεότερα πρώτα). |
+| after | integer | query | Όχι |  |
+| before | integer | query | Όχι |  |
+| username | string | query | Όχι | Επιστρέφει μόνο γεγονότα που εκτελέστηκαν από αυτό το username. |
+| ip | string | query | Όχι | Επιστρέφει μόνο γεγονότα από αυτή τη διεύθυνση IP. |
+| crudType | string | query | Όχι | Επιστρέφει μόνο γεγονότα αυτού του τύπου: c, r, u, d ή login. |
+| resourceName | string | query | Όχι | Επιστρέφει μόνο γεγονότα για αυτόν τον πόρο, π.χ. User ή Moderator. |
+| targetId | string | query | Όχι | Επιστρέφει μόνο γεγονότα των οποίων το επηρρεασμένο αντικείμενο έχει αυτό το id. |
+| target | string | query | Όχι | Ανεξάρτητη από πεζά/κεφαλαία αντιστοίχιση υποσυμβολοσειράς στην ετικέτα του επηρρεασμένου αντικειμένου, π.χ. username ή email. |
+| includeManagedTenants | boolean | query | Όχι | Επιστρέφει επίσης γεγονότα από tenants που διαχειρίζεται αυτός ο tenant. |
 
-## Response
+## Απάντηση
 
 Επιστρέφει: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetAuditLogsResponse.php)
 
@@ -34,13 +41,20 @@ $apiInstance = new FastComments\Client\Api\DefaultApi(
     $config
 );
 
-$tenant_id = 'tenant_id_example'; // string
+$tenant_id = 'tenant_id_example'; // string | Ο tenant για τον οποίο θα διαβαστούν τα audit logs.
 $options = [
-    'limit' => 3.4, // float
-    'skip' => 3.4, // float
-    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR
-    'after' => 3.4, // float
-    'before' => 3.4, // float
+    'limit' => 56, // int | Πόσα logs να επιστραφούν. Μέγιστο 10000, προεπιλογή 1000.
+    'skip' => 56, // int | Πόσα logs να παραλειφθούν, για σελιδοποίηση.
+    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR | Κατεύθυνση ταξινόμησης κατά τον χρόνο του γεγονότος. Προεπιλογή DESC (νεότερα πρώτα).
+    'after' => 56, // int
+    'before' => 56, // int
+    'username' => 'username_example', // string | Επιστρέφει μόνο γεγονότα που εκτελέστηκαν από αυτό το username.
+    'ip' => 'ip_example', // string | Επιστρέφει μόνο γεγονότα από αυτή τη διεύθυνση IP.
+    'crud_type' => 'crud_type_example', // string | Επιστρέφει μόνο γεγονότα αυτού του τύπου: c, r, u, d ή login.
+    'resource_name' => 'resource_name_example', // string | Επιστρέφει μόνο γεγονότα για αυτόν τον πόρο, π.χ. User ή Moderator.
+    'target_id' => 'target_id_example', // string | Επιστρέφει μόνο γεγονότα των οποίων το επηρρεασμένο αντικείμενο έχει αυτό το id.
+    'target' => 'target_example', // string | Ανεξάρτητη από πεζά/κεφαλαία αντιστοίχιση υποσυμβολοσειράς στην ετικέτα του επηρρεασμένου αντικειμένου, π.χ. username ή email.
+    'include_managed_tenants' => True, // bool | Επιστρέφει επίσης γεγονότα από tenants που διαχειρίζεται αυτός ο tenant.
 ];
 
 

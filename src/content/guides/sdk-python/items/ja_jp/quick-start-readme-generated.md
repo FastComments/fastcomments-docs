@@ -6,7 +6,7 @@
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# APIクライアントを作成・設定する
+# APIクライアントを作成して設定する
 config = Configuration()
 config.host = "https://fastcomments.com"
 
@@ -80,7 +80,7 @@ except Exception as e:
 
 ### SSO (シングルサインオン) の利用
 
-SDKには、セキュアなSSOトークンを生成するユーティリティが含まれています:
+SDKには、セキュアなSSOトークンを生成するためのユーティリティが含まれています:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
@@ -103,7 +103,7 @@ sso_token = sso.create_token()
 print(f"SSO Token: {sso_token}")
 ```
 
-シンプルなSSOの場合(セキュリティが低く、テスト用):
+シンプルなSSO(セキュリティが低く、テスト用)の場合:
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### ライブサブスクリプション (PubSub)
 
-`pubsub` モジュールを使用すると、WebSocket経由でリアルタイムのコメントイベント(新規コメント、投票、編集、通知など)を購読できます。これはFastComments Java SDKの `LiveEventSubscriber` をミラーリングしたものです。生成されたAPIクライアントの上にWebSocketクライアントを追加する `pubsub` エクストラが必要です:
+`pubsub` モジュールを使用すると、WebSocket経由でリアルタイムのコメントイベント(新規コメント、投票、編集、通知など)を購読できます。これはFastComments Java SDKの `LiveEventSubscriber` に相当します。生成されたAPIクライアントにWebSocketクライアントを追加する `pubsub` エクストラが必要です:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -147,17 +147,17 @@ result = subscriber.subscribe_to_changes(
     region=None,  # EUリージョンの場合は "eu" を設定
 )
 
-# ...後で、更新が不要になったら:
+# ...後で更新が不要になった場合:
 result.close()
 ```
 
-サブスクライバーはバックグラウンドのデーモンスレッド上で接続を実行し、ジッター付きで透過的に再接続し、切断中に発生したイベントを再接続時にイベントログエンドポイントから取得します。ユーザーが閲覧を許可されていないコメントのイベントをフィルタリングするには、オプションの `can_see_comments` コールバック(`List[str] -> Dict[str, str]`、ユーザーが閲覧できないIDを返す)を渡します。`disable_live_commenting=True` を設定すると、`subscribe_to_changes` は `None` を返すno-opになります。
+サブスクライバーはバックグラウンドのデーモンスレッド上で接続を実行し、ジッター付きで透過的に再接続し、切断中に取りこぼしたイベントを再接続時にイベントログエンドポイントから取得します。ユーザーが閲覧を許可されていないコメントのイベントを除外するには、オプションの `can_see_comments` コールバック(`List[str] -> Dict[str, str]`、ユーザーが見てはいけないIDを返す)を渡してください。`disable_live_commenting=True` を設定すると、`subscribe_to_changes` は `None` を返す何もしない操作になります。
 
 ### よくある問題
 
-1. **401 "missing-api-key" エラー**: DefaultApiインスタンスを作成する前に `config.api_key = {"api_key": "YOUR_KEY"}` を設定していることを確認してください。
-2. **APIクラスの誤り**: サーバーサイドの認証付きリクエストには `DefaultApi` を、クライアントサイド/公開リクエストには `PublicApi` を、モデレーターダッシュボードのリクエストには `ModerationApi` を使用してください。
-3. **インポートエラー**: 正しいモジュールからインポートしていることを確認してください:
+1. **401 "missing-api-key" エラー**: DefaultApiインスタンスを作成する前に `config.api_key = {"api_key": "YOUR_KEY"}` を設定しているか確認してください。
+2. **APIクラスの誤り**: サーバーサイドの認証付きリクエストには `DefaultApi`、クライアントサイド/公開リクエストには `PublicApi`、モデレーターダッシュボードのリクエストには `ModerationApi` を使用してください。
+3. **インポートエラー**: 正しいモジュールからインポートしているか確認してください:
    - APIクライアント: `from client import ...`
    - SSOユーティリティ: `from sso import ...`
    - ライブサブスクリプション: `from pubsub import ...` (`pubsub` エクストラが必要)

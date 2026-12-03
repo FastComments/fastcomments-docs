@@ -1,6 +1,6 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenant_id | String | Evet |  |
 | create_question_result_body | models::CreateQuestionResultBody | Evet |  |
@@ -13,20 +13,21 @@ Döndürür: [`CreateQuestionResultResponse`](https://github.com/FastComments/fa
 
 [inline-code-attrs-start title = 'create_question_result Örneği'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let mut metadata = std::collections::HashMap::new();
-metadata.insert("source".to_string(), "web".to_string());
+let configuration = configuration::Configuration::default();
 
-let body = models::CreateQuestionResultBody {
-    question_id: "q-987".to_string(),
-    user_id: "user-42".to_string(),
-    answer: "Positive".to_string(),
-    metadata: Some(metadata),
+let create_question_result_body = models::CreateQuestionResultBody {
+    question_id: Some("qst_102938475".to_string()),
+    answer: Some("The integration guide resolved my issue.".to_string()),
+    sentiment: Some("positive".to_string()),
+    ..Default::default()
 };
 
 let params = CreateQuestionResultParams {
     tenant_id: "acme-corp-tenant".to_string(),
-    create_question_result_body: body,
+    create_question_result_body,
 };
 
-let response = create_question_result(&configuration, params).await?;
+let result = create_question_result(&configuration, params).await?;
+
+println!("Question result created with status: {:?}", result.status);
 [inline-code-end]

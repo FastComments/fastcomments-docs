@@ -1,9 +1,9 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| email | string | Yes |  |
+| tenantId | string | Evet |  |
+| email | string | Evet |  |
 
 ## Yanıt
 
@@ -13,11 +13,15 @@ Döndürür: [`GetSSOUserByEmailAPIResponse`](https://github.com/FastComments/fa
 
 [inline-code-attrs-start title = 'getSSOUserByEmail Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchSSOUser() {
-  const tenantId: string = "tenant_12345";
-  const email: string = "john.doe@example.com";
+const tenantId: string = '58af2a6f0c5e42123becf7c6';
 
-  const result: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);
-  const user: APISSOUser | undefined = result?.user;
-}
+const email: string = 'jane.doe@acmecorp.com';
+
+const response: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);
+
+const user: APISSOUser = response.user;
+
+const userEmail: string = user.email;
+
+const userName: string = user.name;
 [inline-code-end]

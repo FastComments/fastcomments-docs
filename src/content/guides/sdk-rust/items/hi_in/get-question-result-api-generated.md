@@ -7,19 +7,28 @@
 
 ## प्रतिक्रिया
 
-रिटर्न करता है: [`GetQuestionResultResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_result_response.rs)
+लौटाता है: [`GetQuestionResultResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_result_response.rs)
 
 ## उदाहरण
 
 [inline-code-attrs-start title = 'get_question_result उदाहरण'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_question_result(config: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetQuestionResultParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "question-12345".to_string(),
-        locale: Some("en-US".to_string()),
-    };
-    let _response: GetQuestionResultResponse = get_question_result(config, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionResultParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("poll-8932-user-satisfaction"),
+};
+
+match get_question_result(&configuration, params).await {
+    Ok(GetQuestionResultResponse { status: ApiStatus::SUCCESS, question_result }) => {
+        if let Some(result) = question_result {
+            println!("Question results: {:?}", result);
+        } else {
+            println!("No question result returned");
+        }
+    }
+    Ok(response) => println!("Request returned non-success status: {:?}", response.status),
+    Err(error) => eprintln!("Failed to fetch question result: {}", error),
 }
 [inline-code-end]

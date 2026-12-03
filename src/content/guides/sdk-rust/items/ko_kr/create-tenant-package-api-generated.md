@@ -1,29 +1,35 @@
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
-|------|------|------|------|
+| 이름 | 타입 | 필수 | 설명 |
+|------|------|----------|-------------|
 | tenant_id | String | 예 |  |
 | create_tenant_package_body | models::CreateTenantPackageBody | 예 |  |
 
 ## 응답
 
-반환: [`CreateTenantPackageResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_tenant_package_response.rs)
+반환값: [`CreateTenantPackageResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_tenant_package_response.rs)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'create_tenant_package 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_tenant_package 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = CreateTenantPackageParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_tenant_package_body: models::CreateTenantPackageBody {
-            package_name: "Standard".to_string(),
-            package_type: "news/article".to_string(),
-            description: Some("Package for news articles".to_string()),
-            ..Default::default()
-        },
-    };
-    let _response = create_tenant_package(&configuration, params).await?;
-    Ok(())
-}
+let body = models::CreateTenantPackageBody {
+    name: Some("Pro Plan".to_string()),
+    billing_cycle: Some("monthly".to_string()),
+    price: Some(49.99),
+    currency: Some("USD".to_string()),
+    is_active: Some(true),
+    max_sites: Some(10),
+    max_page_views: Some(500_000),
+    ..Default::default()
+};
+
+let params = CreateTenantPackageParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_tenant_package_body: body,
+};
+
+let response = create_tenant_package(&configuration, params).await?;
+
+println!("Created package: {} with status {:?}", response.id, response.status);
 [inline-code-end]

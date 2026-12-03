@@ -5,6 +5,7 @@
 | tenantId | string | path | Yes |  |
 | urlId | string | query | Yes |  |
 | id | string | query | Yes |  |
+| sso | string | query | No |  |
 
 ## Response
 
@@ -28,10 +29,11 @@ $apiInstance = new FastComments\Client\Api\PublicApi(
 $tenant_id = 'tenant_id_example'; // string
 $url_id = 'url_id_example'; // string
 $id = 'id_example'; // string
+$sso = 'sso_example'; // string
 
 
 try {
-    $result = $apiInstance->getV2PageReactUsers($tenant_id, $url_id, $id);
+    $result = $apiInstance->getV2PageReactUsers($tenant_id, $url_id, $id, $sso);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->getV2PageReactUsers: ', $e->getMessage(), PHP_EOL;

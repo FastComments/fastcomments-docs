@@ -1,6 +1,6 @@
 ### Коришћење аутентификованих API-ја (DefaultApi)
 
-**Важно:** Морате поставити свој API кључ на Configuration пре слања аутентификованих захтева. Ако то не урадите, захтеви ће пасти са грешком 401.
+**Важно:** Морате поставити свој API кључ на Configuration пре слања аутентификованих захтева. Ако то не урадите, захтеви ће пасти са 401 грешком.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -38,7 +38,7 @@ except Exception as e:
 
 ### Коришћење јавних API-ја (PublicApi)
 
-Јавни крајње тачке не захтевају аутентификацију:
+Јавни крајњи тачке не захтевају аутентификацију:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -78,7 +78,7 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### Коришћење SSO (јединственог пријављивања)
+### Коришћење SSO-а (Single Sign-On)
 
 SDK укључује помоћне алатке за генерисање безбедних SSO токена:
 
@@ -103,7 +103,7 @@ sso_token = sso.create_token()
 print(f"SSO Token: {sso_token}")
 ```
 
-За једноставно SSO (мање безбедно, за тестирање):
+За једноставан SSO (мање безбедно, за тестирање):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Живе претплате (PubSub)
 
-Модул `pubsub` вам омогућава да се претплатите на догађаје коментара у реалном времену (нови коментари, гласови, измене, обавештења итд.) преко WebSocket-а, пресликавајући `LiveEventSubscriber` из FastComments Java SDK-а. Захтева `pubsub` додатак, који додаје WebSocket клијент преко генерисаног API клијента:
+Модул `pubsub` вам омогућава да се претплатите на догађаје коментара у реалном времену (нови коментари, гласови, измене, обавештења итд.) преко WebSocket-а, огледајући `LiveEventSubscriber` из FastComments Java SDK-а. Захтева `pubsub` додатак, који додаје WebSocket клијента преко генерисаног API клијента:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Претплатник покреће везу на позадинској daemon нити, транспарентно се поново повезује са случајним одлагањем (jitter) и приликом поновног повезивања преузима све догађаје који су пропуштени током прекида везе са крајње тачке евиденције догађаја. Проследите опциони `can_see_comments` повратни позив (`List[str] -> Dict[str, str]`, који враћа идентификаторе које корисник НЕ сме да види) да бисте филтрирали догађаје за коментаре које корисник није овлаштен да види. Поставите `disable_live_commenting=True` да `subscribe_to_changes` постане операција без дејства која враћа `None`.
+Претплатник покреће везу на позадинском daemon нити, транспарентно се поново повезује са случајним одлагањем (jitter) и преузима све догађаје који су пропуштени док је био искључен са event-log крајње тачке при поновном повезивању. Проследите опциони `can_see_comments` повратни позив (`List[str] -> Dict[str, str]`, који враћа идентификаторе које корисник НЕ сме да види) да бисте филтрирали догађаје за коментаре које корисник нема дозволу да види. Поставите `disable_live_commenting=True` да `subscribe_to_changes` постане операција без дејства која враћа `None`.
 
 ### Уобичајени проблеми
 
-1. **Грешка 401 "missing-api-key"**: Проверите да ли сте поставили `config.api_key = {"api_key": "YOUR_KEY"}` пре креирања DefaultApi инстанце.
+1. **401 "missing-api-key" грешка**: Уверите се да сте поставили `config.api_key = {"api_key": "YOUR_KEY"}` пре креирања DefaultApi инстанце.
 2. **Погрешна API класа**: Користите `DefaultApi` за серверске аутентификоване захтеве, `PublicApi` за клијентске/јавне захтеве и `ModerationApi` за захтеве контролне табле модератора.
-3. **Грешке при увозу**: Проверите да ли увозите из исправног модула:
+3. **Грешке при увозу**: Уверите се да увозите из правог модула:
    - API клијент: `from client import ...`
    - SSO алатке: `from sso import ...`
-   - Живе претплате: `from pubsub import ...` (захтева `pubsub` додатак)
+   - Живе претплате: `from pubsub import ...` (потребан је `pubsub` додатак)

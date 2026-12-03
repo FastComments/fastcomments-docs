@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 Subskrypcje na żywo (PubSub)
 
-Moduł `pubsub` pozwala subskrybować zdarzenia komentarzy w czasie rzeczywistym (nowe komentarze, głosy, edycje, powiadomienia itp.) przez WebSocket, odwzorowując `LiveEventSubscriber` z FastComments Java SDK. Wymaga dodatku `pubsub`, który dodaje klienta WebSocket do wygenerowanego klienta API:
+Moduł `pubsub` pozwala subskrybować zdarzenia komentarzy w czasie rzeczywistym (nowe komentarze, głosy, edycje, powiadomienia itd.) przez WebSocket, odwzorowując `LiveEventSubscriber` z FastComments Java SDK. Wymaga dodatku `pubsub`, który dodaje klienta WebSocket do wygenerowanego klienta API:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,7 +151,7 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Subskrybent uruchamia połączenie w tle na wątku demona, automatycznie ponawia połączenie z losowym opóźnieniem (jitter) i po wznowieniu pobiera z punktu końcowego event-log wszystkie zdarzenia, które zostały pominięte podczas braku połączenia. Przekaż opcjonalne wywołanie zwrotne `can_see_comments` (`List[str] -> Dict[str, str]`, zwracające identyfikatory, których użytkownik NIE może zobaczyć), aby odfiltrować zdarzenia dotyczące komentarzy, których użytkownik nie ma prawa oglądać. Ustaw `disable_live_commenting=True`, aby `subscribe_to_changes` stało się operacją pustą (no-op) zwracającą `None`.
+Subskrybent uruchamia połączenie w tle na wątku demona, automatycznie ponawia połączenie z losowym opóźnieniem (jitter) i po ponownym połączeniu pobiera z punktu końcowego event-log wszystkie zdarzenia, które zostały pominięte podczas rozłączenia. Przekaż opcjonalne wywołanie zwrotne `can_see_comments` (`List[str] -> Dict[str, str]`, zwracające identyfikatory, których użytkownik NIE może zobaczyć), aby odfiltrować zdarzenia dotyczące komentarzy, których użytkownik nie ma prawa oglądać. Ustaw `disable_live_commenting=True`, aby `subscribe_to_changes` stało się operacją pustą (no-op) zwracającą `None`.
 
 ### Częste problemy
 

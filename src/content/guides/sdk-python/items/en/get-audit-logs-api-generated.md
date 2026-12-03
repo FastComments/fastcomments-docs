@@ -2,12 +2,19 @@
 
 | Name | Type | Location | Required | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| tenantId | string | query | Yes | The tenant to read audit logs for. |
+| limit | integer | query | No | How many logs to return. Max 10000, defaults to 1000. |
+| skip | integer | query | No | How many logs to skip, for paging. |
+| order | string | query | No | Sort direction on the event time. Defaults to DESC (newest first). |
+| after | integer | query | No |  |
+| before | integer | query | No |  |
+| username | string | query | No | Only return events performed by this username. |
+| ip | string | query | No | Only return events from this IP address. |
+| crudType | string | query | No | Only return events of this type: c, r, u, d, or login. |
+| resourceName | string | query | No | Only return events for this resource, e.g. User or Moderator. |
+| targetId | string | query | No | Only return events whose affected object has this id. |
+| target | string | query | No | Case-insensitive substring match on the affected object's label, e.g. a username or email. |
+| includeManagedTenants | boolean | query | No | Also return events from tenants this tenant manages. |
 
 ## Response
 
@@ -45,15 +52,22 @@ configuration.api_key['api_key'] = os.environ["API_KEY"]
 with client.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = client.DefaultApi(api_client)
-    tenant_id = 'tenant_id_example' # str | 
-    limit = 3.4 # float |  (optional)
-    skip = 3.4 # float |  (optional)
-    order = client.SORTDIR() # SORTDIR |  (optional)
-    after = 3.4 # float |  (optional)
-    before = 3.4 # float |  (optional)
+    tenant_id = 'tenant_id_example' # str | The tenant to read audit logs for.
+    limit = 56 # int | How many logs to return. Max 10000, defaults to 1000. (optional)
+    skip = 56 # int | How many logs to skip, for paging. (optional)
+    order = client.SORTDIR() # SORTDIR | Sort direction on the event time. Defaults to DESC (newest first). (optional)
+    after = 56 # int |  (optional)
+    before = 56 # int |  (optional)
+    username = 'username_example' # str | Only return events performed by this username. (optional)
+    ip = 'ip_example' # str | Only return events from this IP address. (optional)
+    crud_type = 'crud_type_example' # str | Only return events of this type: c, r, u, d, or login. (optional)
+    resource_name = 'resource_name_example' # str | Only return events for this resource, e.g. User or Moderator. (optional)
+    target_id = 'target_id_example' # str | Only return events whose affected object has this id. (optional)
+    target = 'target_example' # str | Case-insensitive substring match on the affected object's label, e.g. a username or email. (optional)
+    include_managed_tenants = True # bool | Also return events from tenants this tenant manages. (optional)
 
     try:
-        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before))
+        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before, username=username, ip=ip, crud_type=crud_type, resource_name=resource_name, target_id=target_id, target=target, include_managed_tenants=include_managed_tenants))
         print("The response of DefaultApi->get_audit_logs:\n")
         pprint(api_response)
     except Exception as e:

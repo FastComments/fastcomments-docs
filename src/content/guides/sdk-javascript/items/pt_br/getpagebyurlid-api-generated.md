@@ -1,7 +1,7 @@
 ## Parâmetros
 
 | Nome | Tipo | Obrigatório | Descrição |
-|------|------|-------------|-----------|
+|------|------|----------|-------------|
 | tenantId | string | Sim |  |
 | urlId | string | Sim |  |
 
@@ -11,13 +11,17 @@ Retorna: [`GetPageByURLIdAPIResponse`](https://github.com/FastComments/fastcomme
 
 ## Exemplo
 
-[inline-code-attrs-start title = 'Exemplo getPageByURLId'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de getPageByURLId'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const urlId: string = "url_9876";
+async function main(): Promise<void> {
+  const tenantId: string = '30dfca6740c1d9b7b3e29c94b7089c94';
+  const urlId: string = 'my-blog-post-42';
 
   const response: GetPageByURLIdAPIResponse = await getPageByURLId(tenantId, urlId);
-  const page: APIPage | undefined = response.page;
-})();
+
+  const page: APIPage = response.page;
+  console.log(`Page lookup: ${page.url} (${page.title})`);
+}
+
+main();
 [inline-code-end]

@@ -2,8 +2,8 @@
 
 | Ime | Tip | Obvezno | Opis |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | Da |  |
+| id | string | Da |  |
 
 ## Odgovor
 
@@ -11,12 +11,15 @@ Vrne: [`GetSSOUserByIdAPIResponse`](https://github.com/FastComments/fastcomments
 
 ## Primer
 
-[inline-code-attrs-start title = 'getSSOUserById Primer'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer getSSOUserById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchUser() {
-  const tenantId: string = "tenant-987654321";
-  const userId: string = "sso-user-abc123";
-  const result: GetSSOUserByIdAPIResponse = await getSSOUserById(tenantId, userId);
-  const ssoUser: APISSOUser = result.user;
+const tenantId: string = 'abc123456';
+const ssoUserId: string = 'user_98765';
+
+const response: GetSSOUserByIdAPIResponse = await getSSOUserById(tenantId, ssoUserId);
+
+const user: APISSOUser | undefined = response.user;
+if (user) {
+  console.log(`SSO user email: ${user.email}`);
 }
 [inline-code-end]

@@ -1,23 +1,27 @@
 ## Παράμετροι
 
-| Name | Type | Required | Description |
+| Όνομα | Τύπος | Απαιτείται | Περιγραφή |
 |------|------|----------|-------------|
 | tenantId | string | Ναι |  |
 | email | string | Ναι |  |
 
-## Απόκριση
+## Απάντηση
 
 Επιστρέφει: [`GetSSOUserByEmailAPIResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetSSOUserByEmailAPIResponse.ts)
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'getSSOUserByEmail Παράδειγμα'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα getSSOUserByEmail'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchSSOUser() {
-  const tenantId: string = "tenant_12345";
-  const email: string = "john.doe@example.com";
+const tenantId: string = '58af2a6f0c5e42123becf7c6';
 
-  const result: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);
-  const user: APISSOUser | undefined = result?.user;
-}
+const email: string = 'jane.doe@acmecorp.com';
+
+const response: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);
+
+const user: APISSOUser = response.user;
+
+const userEmail: string = user.email;
+
+const userName: string = user.name;
 [inline-code-end]

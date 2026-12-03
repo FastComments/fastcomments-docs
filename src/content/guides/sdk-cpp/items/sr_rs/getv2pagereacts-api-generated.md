@@ -1,9 +1,10 @@
 ## Параметри
 
 | Име | Тип | Обавезно | Опис |
-|------|------|----------|------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
+|------|------|----------|-------------|
+| tenantId | string | Да |  |
+| urlId | string | Да |  |
+| options | const GetV2PageReactsOptions& | Да |  |
 
 ## Одговор
 
@@ -11,16 +12,16 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Пример getV2PageReacts'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за getV2PageReacts'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-auto tenantId = utility::string_t("my-tenant-123");
-auto urlId = utility::string_t("https://example.com/article/42");
-boost::optional<utility::string_t> locale = utility::string_t("en-US");
-api->getV2PageReacts(tenantId, urlId)
-    .then([locale](std::shared_ptr<GetV2PageReacts> reacts){
-        if (locale) {}
+GetV2PageReactsOptions options;
+options.sortBy = utility::string_t(U("firstCreatedAtASC"));
+
+api->getV2PageReacts(U("my-tenant-123"), U("https://example.com/blog/post-1"), options)
+    .then([](std::shared_ptr<GetV2PageReacts> result) {
+        if (result->status == U("success")) {
+            ucout << U("Loaded page reacts: ") << result->reacts.size() << std::endl;
+        }
     })
-    .then([](pplx::task<void> t){
-        try { t.get(); } catch (...) {}
-    });
+    .wait();
 [inline-code-end]

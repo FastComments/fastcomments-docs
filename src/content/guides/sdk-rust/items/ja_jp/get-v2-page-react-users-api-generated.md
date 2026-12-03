@@ -2,9 +2,10 @@
 
 | 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | はい |  |
+| url_id | String | はい |  |
+| id | String | はい |  |
+| sso | String | いいえ |  |
 
 ## レスポンス
 
@@ -12,18 +13,21 @@
 
 ## 例
 
-[inline-code-attrs-start title = 'get_v2_page_react_users 例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_v2_page_react_users の例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_page_react_users() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetV2PageReactUsersParams {
         tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        id: "react567".to_string(),
-        page: Some(1),
-        per_page: Some(50),
-        ..Default::default()
+        url_id: "news/article-42".to_string(),
+        id: "48f2b3a7c9e1".to_string(),
+        sso: Some("user-6f3d1a".to_string()),
     };
-    let _response = get_v2_page_react_users(configuration, params).await?;
+
+    let response = get_v2_page_react_users(&configuration, params).await?;
+    println!(" Retrieved {} page react users", response.users.len());
+
     Ok(())
 }
 [inline-code-end]

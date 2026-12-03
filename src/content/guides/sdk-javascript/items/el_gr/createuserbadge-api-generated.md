@@ -1,9 +1,9 @@
 ## Παράμετροι
 
 | Όνομα | Τύπος | Απαιτείται | Περιγραφή |
-|------|------|------------|-----------|
-| tenantId | string | Yes |  |
-| createUserBadgeParams | CreateUserBadgeParams | Yes |  |
+|------|------|----------|-------------|
+| tenantId | string | Ναι |  |
+| createUserBadgeParams | CreateUserBadgeParams | Ναι |  |
 
 ## Απάντηση
 
@@ -11,15 +11,23 @@
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'createUserBadge Παράδειγμα'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα createUserBadge'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function main(): Promise<void> {
-  const tenantId: string = "tenant_9f8b7c";
-  const badgeParams: CreateUserBadgeParams = {
-    name: "Community Helper",
-    iconUrl: "https://cdn.example.com/badges/helper.png"
-  };
-  const response: APICreateUserBadgeResponse = await createUserBadge(tenantId, badgeParams);
+const tenantId: string = 'abc123def456';
+
+const createUserBadgeParams: CreateUserBadgeParams = {
+  userId: 'user_789xyz',
+  badgeId: 'top_commenter_2024',
+  awardedAt: '2024-06-15T14:30:00Z',
+  notificationMessage: 'You earned the Top Commenter badge for 2024!'
+};
+
+const response: APICreateUserBadgeResponse = await createUserBadge(tenantId, createUserBadgeParams);
+
+const badge: APIUserBadge = response.userBadge;
+const requestSucceeded: boolean = response.status === 'success';
+
+if (requestSucceeded) {
+  console.log(`Badge created: ${badge.badgeId} for user ${badge.userId}`);
 }
-main();
 [inline-code-end]

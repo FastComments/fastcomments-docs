@@ -1,5 +1,5 @@
 {
-  "name": "ערכת פיתוח Rust",
+  "name": "Rust SDK",
   "pageHeader": "FastComments Rust SDK",
   "itemsOrdered": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "התקנה",
       "file": "installation-readme-generated.md",
-      "subCat": "התחלה",
+      "subCat": "תחילת עבודה",
       "type": "readme"
     },
     {
@@ -39,1251 +39,1389 @@
       "type": "readme"
     },
     {
-      "name": "צבר",
-      "file": "aggregate-api-generated.md",
-      "subCat": "צבר",
+      "name": "create_agent_tenant",
+      "file": "create-agent-tenant-api-generated.md",
+      "subCat": "טננטים של סוכנים",
       "type": "api"
     },
     {
-      "name": "קבל_הערות_api",
+      "name": "aggregate",
+      "file": "aggregate-api-generated.md",
+      "subCat": "צבירה",
+      "type": "api"
+    },
+    {
+      "name": "get_api_comments",
       "file": "get-api-comments-api-generated.md",
       "subCat": "API",
       "type": "api"
     },
     {
-      "name": "קבל_מצב_ייצוא_api",
+      "name": "get_api_export_status",
       "file": "get-api-export-status-api-generated.md",
       "subCat": "API",
       "type": "api"
     },
     {
-      "name": "קבל_מזהים_api",
+      "name": "get_api_ids",
       "file": "get-api-ids-api-generated.md",
       "subCat": "API",
       "type": "api"
     },
     {
-      "name": "פרסם_ייצוא_api",
+      "name": "post_api_export",
       "file": "post-api-export-api-generated.md",
       "subCat": "API",
       "type": "api"
     },
     {
-      "name": "קבל_יומני_ביקורת",
+      "name": "get_audit_logs",
       "file": "get-audit-logs-api-generated.md",
       "subCat": "יומני ביקורת",
       "type": "api"
     },
     {
-      "name": "חסום_מתוך_הערה_ציבורית",
+      "name": "get_batch_job",
+      "file": "get-batch-job-api-generated.md",
+      "subCat": "עבודות אצווה",
+      "type": "api"
+    },
+    {
+      "name": "get_batch_jobs",
+      "file": "get-batch-jobs-api-generated.md",
+      "subCat": "עבודות אצווה",
+      "type": "api"
+    },
+    {
+      "name": "block_from_comment_public",
       "file": "block-from-comment-public-api-generated.md",
-      "subCat": "חסימה מההערה",
+      "subCat": "חסימה מתגובה",
       "type": "api"
     },
     {
-      "name": "הסר_חסימה_הערה_ציבורית",
+      "name": "un_block_comment_public",
       "file": "un-block-comment-public-api-generated.md",
-      "subCat": "חסימה מההערה",
+      "subCat": "חסימה מתגובה",
       "type": "api"
     },
     {
-      "name": "הערות_נבדקו_לחסומים",
+      "name": "checked_comments_for_blocked",
       "file": "checked-comments-for-blocked-api-generated.md",
-      "subCat": "בדיקת הערות חסומות",
+      "subCat": "בדיקת תגובות חסומות",
       "type": "api"
     },
     {
-      "name": "חסום_משתמש_מההערה",
+      "name": "block_user_from_comment",
       "file": "block-user-from-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "צור_הערה_ציבורית",
+      "name": "create_comment_public",
       "file": "create-comment-public-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "מחק_הערה",
+      "name": "delete_comment",
       "file": "delete-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "מחק_הערה_ציבורית",
+      "name": "delete_comment_public",
       "file": "delete-comment-public-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "מחק_הצבעת_הערה",
+      "name": "delete_comment_vote",
       "file": "delete-comment-vote-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "סמן_הערה",
+      "name": "flag_comment",
       "file": "flag-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבל_הערה",
+      "name": "get_comment",
       "file": "get-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבל_טקסט_הערה",
+      "name": "get_comment_text",
       "file": "get-comment-text-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבל_שמות_משתמשים_הצבעה_הערה",
+      "name": "get_comment_vote_user_names",
       "file": "get-comment-vote-user-names-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבל_הערות",
+      "name": "get_comments",
       "file": "get-comments-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבל_הערות_ציבוריות",
+      "name": "get_comments_public",
       "file": "get-comments-public-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "נעל_הערה",
+      "name": "lock_comment",
       "file": "lock-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הצמד_הערה",
+      "name": "pin_comment",
       "file": "pin-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "שמור_הערה",
+      "name": "save_comment",
       "file": "save-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "שמור_הערות_בכמות",
+      "name": "save_comments_bulk",
       "file": "save-comments-bulk-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הגדר_טקסט_הערה",
+      "name": "set_comment_text",
       "file": "set-comment-text-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הסר_חסימה_משתמש_מההערה",
+      "name": "translate_comments",
+      "file": "translate-comments-api-generated.md",
+      "subCat": "תגובות",
+      "type": "api"
+    },
+    {
+      "name": "un_block_user_from_comment",
       "file": "un-block-user-from-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הסר_סימון_הערה",
+      "name": "un_flag_comment",
       "file": "un-flag-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הסר_נעילה_הערה",
+      "name": "un_lock_comment",
       "file": "un-lock-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הסר_הצמדה_הערה",
+      "name": "un_pin_comment",
       "file": "un-pin-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "עדכן_הערה",
+      "name": "update_comment",
       "file": "update-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הצביע_על_הערה",
+      "name": "vote_comment",
       "file": "vote-comment-api-generated.md",
-      "subCat": "הערות",
+      "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבל_הערות_למשתמש",
+      "name": "get_comments_for_user",
       "file": "get-comments-for-user-api-generated.md",
-      "subCat": "הערות למשתמש",
+      "subCat": "תגובות למשתמש",
       "type": "api"
     },
     {
-      "name": "הוסף_תצורת_דומיין",
+      "name": "add_domain_config",
       "file": "add-domain-config-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "מחק_תצורת_דומיין",
+      "name": "delete_domain_config",
       "file": "delete-domain-config-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "קבל_תצורת_דומיין",
+      "name": "get_domain_config",
       "file": "get-domain-config-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "קבל_תצורות_דומיין",
+      "name": "get_domain_configs",
       "file": "get-domain-configs-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "עדכן_חלקית_תצורת_דומיין",
+      "name": "patch_domain_config",
       "file": "patch-domain-config-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "הצב_תצורת_דומיין",
+      "name": "put_domain_config",
       "file": "put-domain-config-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "צור_תבנית_דוא\"ל",
+      "name": "create_email_template",
       "file": "create-email-template-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "מחק_תבנית_דוא\"ל",
+      "name": "delete_email_template",
       "file": "delete-email-template-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "מחק_שגיאת_עיבוד_תבנית_דוא\"ל",
+      "name": "delete_email_template_render_error",
       "file": "delete-email-template-render-error-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבל_תבנית_דוא\"ל",
+      "name": "get_email_template",
       "file": "get-email-template-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבל_הגדרות_תבנית_דוא\"ל",
+      "name": "get_email_template_definitions",
       "file": "get-email-template-definitions-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבל_שגיאות_עיבוד_תבנית_דוא\"ל",
+      "name": "get_email_template_render_errors",
       "file": "get-email-template-render-errors-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבל_תבניות_דוא\"ל",
+      "name": "get_email_templates",
       "file": "get-email-templates-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "עבד_תבנית_דוא\"ל",
+      "name": "render_email_template",
       "file": "render-email-template-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "עדכן_תבנית_דוא\"ל",
+      "name": "update_email_template",
       "file": "update-email-template-api-generated.md",
-      "subCat": "תבניות דוא\"ל",
+      "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבל_יומן_אירועים",
+      "name": "get_event_log",
       "file": "get-event-log-api-generated.md",
       "subCat": "יומן אירועים",
       "type": "api"
     },
     {
-      "name": "קבל_יומן_אירועים_גלובלי",
+      "name": "get_global_event_log",
       "file": "get-global-event-log-api-generated.md",
       "subCat": "יומן אירועים",
       "type": "api"
     },
     {
-      "name": "צור_פוסט_פיד",
+      "name": "create_feed_post",
       "file": "create-feed-post-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "צור_פוסט_פיד_ציבורי",
+      "name": "create_feed_post_public",
       "file": "create-feed-post-public-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "מחק_פוסט_פיד_ציבורי",
+      "name": "delete_feed_post_public",
       "file": "delete-feed-post-public-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבל_פוסטים_בפיד",
+      "name": "get_feed_posts",
       "file": "get-feed-posts-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבל_פוסטים_בפיד_ציבוריים",
+      "name": "get_feed_posts_public",
       "file": "get-feed-posts-public-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבל_סטטיסטיקות_פוסטים_בפיד",
+      "name": "get_feed_posts_stats",
       "file": "get-feed-posts-stats-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבל_תגובות_ציבוריות_של_משתמש",
+      "name": "get_user_reacts_public",
       "file": "get-user-reacts-public-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "הגיב_פוסט_פיד_ציבורי",
+      "name": "react_feed_post_public",
       "file": "react-feed-post-public-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "עדכן_פוסט_פיד",
+      "name": "update_feed_post",
       "file": "update-feed-post-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "עדכן_פוסט_פיד_ציבורי",
+      "name": "update_feed_post_public",
       "file": "update-feed-post-public-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "סמן_הערה_ציבורית",
+      "name": "flag_comment_public",
       "file": "flag-comment-public-api-generated.md",
-      "subCat": "סימון הערה",
+      "subCat": "סימון תגובה",
       "type": "api"
     },
     {
-      "name": "קבל_גיף_גדול",
+      "name": "get_gif_large",
       "file": "get-gif-large-api-generated.md",
-      "subCat": "גיפים",
+      "subCat": "GIFs",
       "type": "api"
     },
     {
-      "name": "חיפוש_גיפים",
+      "name": "get_gifs_search",
       "file": "get-gifs-search-api-generated.md",
-      "subCat": "גיפים",
+      "subCat": "GIFs",
       "type": "api"
     },
     {
-      "name": "גיפים_פופולריים",
+      "name": "get_gifs_trending",
       "file": "get-gifs-trending-api-generated.md",
-      "subCat": "גיפים",
+      "subCat": "GIFs",
       "type": "api"
     },
     {
-      "name": "הוסף_תג_האש",
+      "name": "add_hash_tag",
       "file": "add-hash-tag-api-generated.md",
-      "subCat": "תגיות האש",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "הוסף_תגיות_האש_בכמות",
+      "name": "add_hash_tags_bulk",
       "file": "add-hash-tags-bulk-api-generated.md",
-      "subCat": "תגיות האש",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "מחק_תג_האש",
+      "name": "delete_hash_tag",
       "file": "delete-hash-tag-api-generated.md",
-      "subCat": "תגיות האש",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "קבל_תגיות_האש",
+      "name": "get_hash_tags",
       "file": "get-hash-tags-api-generated.md",
-      "subCat": "תגיות האש",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "עדכן_חלקית_תג_האש",
+      "name": "patch_hash_tag",
       "file": "patch-hash-tag-api-generated.md",
-      "subCat": "תגיות האש",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "מחק_הצבעת_ביקורת",
+      "name": "get_me",
+      "file": "get-me-api-generated.md",
+      "subCat": "אני",
+      "type": "api"
+    },
+    {
+      "name": "delete_moderation_vote",
       "file": "delete-moderation-vote-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשים_חסומים_מההערה",
+      "name": "get_ban_users_from_comment",
       "file": "get-ban-users-from-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_מצב_חסימה_של_הערה",
+      "name": "get_comment_ban_status",
       "file": "get-comment-ban-status-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_תגובות_לתת_הערה",
+      "name": "get_comment_children",
       "file": "get-comment-children-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_ספירה",
+      "name": "get_count",
       "file": "get-count-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_ספירות",
+      "name": "get_counts",
       "file": "get-counts-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_יומנים",
+      "name": "get_logs",
       "file": "get-logs-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_תגים_ידניים",
+      "name": "get_manual_badges",
       "file": "get-manual-badges-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_תגים_ידניים_למשתמש",
+      "name": "get_manual_badges_for_user",
       "file": "get-manual-badges-for-user-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_הערת_ביקורת",
+      "name": "get_moderation_comment",
       "file": "get-moderation-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_טקסט_הערת_ביקורת",
+      "name": "get_moderation_comment_text",
       "file": "get-moderation-comment-text-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_סיכום_לפני_חסימה",
+      "name": "get_pre_ban_summary",
       "file": "get-pre-ban-summary-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_סיכום_חיפוש_הערות",
+      "name": "get_search_comments_summary",
       "file": "get-search-comments-summary-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_דפי_חיפוש",
+      "name": "get_search_pages",
       "file": "get-search-pages-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_אתרי_חיפוש",
+      "name": "get_search_sites",
       "file": "get-search-sites-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_הצעות_חיפוש",
+      "name": "get_search_suggest",
       "file": "get-search-suggest-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשי_חיפוש",
+      "name": "get_search_users",
       "file": "get-search-users-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_גורם_אמון",
+      "name": "get_trust_factor",
       "file": "get-trust-factor-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_העדפת_חסימת_משתמש",
+      "name": "get_user_ban_preference",
       "file": "get-user-ban-preference-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבל_פרופיל_פנימי_של_משתמש",
+      "name": "get_user_internal_profile",
       "file": "get-user-internal-profile-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_התאמת_הצבעות_הערה",
+      "name": "post_adjust_comment_votes",
       "file": "post-adjust-comment-votes-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_חסימת_משתמש_מההערה",
+      "name": "post_ban_user_from_comment",
       "file": "post-ban-user-from-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_ביטול_חסימת_משתמש",
+      "name": "post_ban_user_undo",
       "file": "post-ban-user-undo-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_סיכום_חסימה_בכמות",
+      "name": "post_bulk_pre_ban_summary",
       "file": "post-bulk-pre-ban-summary-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_הערות_לפי_מזהים",
+      "name": "post_comments_by_ids",
       "file": "post-comments-by-ids-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_סימון_הערה",
+      "name": "post_flag_comment",
       "file": "post-flag-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_הסרת_הערה",
+      "name": "post_remove_comment",
       "file": "post-remove-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_שחזור_הערה_מוחקת",
+      "name": "post_restore_deleted_comment",
       "file": "post-restore-deleted-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_קביעת_מצב_אישור_הערה",
+      "name": "post_set_comment_approval_status",
       "file": "post-set-comment-approval-status-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_קביעת_מצב_סקירת_הערה",
+      "name": "post_set_comment_review_status",
       "file": "post-set-comment-review-status-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_קביעת_מצב_ספאם_הערה",
+      "name": "post_set_comment_spam_status",
       "file": "post-set-comment-spam-status-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_קביעת_טקסט_הערה",
+      "name": "post_set_comment_text",
       "file": "post-set-comment-text-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_הסרת_סימון_הערה",
+      "name": "post_un_flag_comment",
       "file": "post-un-flag-comment-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסם_הצבעה",
+      "name": "post_vote",
       "file": "post-vote-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הצב_תג_פרס",
+      "name": "put_award_badge",
       "file": "put-award-badge-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הצב_סגירת_שרשור",
+      "name": "put_close_thread",
       "file": "put-close-thread-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הצב_הסרת_תג",
+      "name": "put_remove_badge",
       "file": "put-remove-badge-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הצב_פתיחה_מחודשת_של_שרשור",
+      "name": "put_reopen_thread",
       "file": "put-reopen-thread-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבע_גורם_אמון",
+      "name": "set_trust_factor",
       "file": "set-trust-factor-api-generated.md",
-      "subCat": "ביקורת",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "צור_מפקח",
+      "name": "create_moderator",
       "file": "create-moderator-api-generated.md",
       "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "מחק_מפקח",
+      "name": "delete_moderator",
       "file": "delete-moderator-api-generated.md",
       "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "קבל_מפקח",
+      "name": "get_moderator",
       "file": "get-moderator-api-generated.md",
       "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "קבל_מפקחים",
+      "name": "get_moderators",
       "file": "get-moderators-api-generated.md",
       "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "שלח_הזמנה",
+      "name": "send_invite",
       "file": "send-invite-api-generated.md",
       "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "עדכן_מפקח",
+      "name": "update_moderator",
       "file": "update-moderator-api-generated.md",
       "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "מחק_ספירת_התראות",
+      "name": "delete_notification_count",
       "file": "delete-notification-count-api-generated.md",
-      "subCat": "ספירת התראות",
+      "subCat": "מונה התראות",
       "type": "api"
     },
     {
-      "name": "קבל_ספירת_התראות_מזוהה",
+      "name": "get_cached_notification_count",
       "file": "get-cached-notification-count-api-generated.md",
-      "subCat": "ספירת התראות",
+      "subCat": "מונה התראות",
       "type": "api"
     },
     {
-      "name": "קבל_ספירת_התראות",
+      "name": "get_notification_count",
       "file": "get-notification-count-api-generated.md",
       "subCat": "התראות",
       "type": "api"
     },
     {
-      "name": "קבל_התראות",
+      "name": "get_notifications",
       "file": "get-notifications-api-generated.md",
       "subCat": "התראות",
       "type": "api"
     },
     {
-      "name": "עדכן_התראה",
+      "name": "update_notification",
       "file": "update-notification-api-generated.md",
       "subCat": "התראות",
       "type": "api"
     },
     {
-      "name": "צור_תגובה_דף_v1",
+      "name": "create_v1_page_react",
       "file": "create-v1-page-react-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "צור_תגובה_דף_v2",
+      "name": "create_v2_page_react",
       "file": "create-v2-page-react-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "מחק_תגובה_דף_v1",
+      "name": "delete_v1_page_react",
       "file": "delete-v1-page-react-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "מחק_תגובה_דף_v2",
+      "name": "delete_v2_page_react",
       "file": "delete-v2-page-react-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "קבל_לייקים_דף_v1",
+      "name": "get_v1_page_likes",
       "file": "get-v1-page-likes-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשי_תגובה_דף_v2",
+      "name": "get_v2_page_react_users",
       "file": "get-v2-page-react-users-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "קבל_תגובות_דף_v2",
+      "name": "get_v2_page_reacts",
       "file": "get-v2-page-reacts-api-generated.md",
-      "subCat": "תגובות דף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "הוסף_דף",
+      "name": "add_page",
       "file": "add-page-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "מחק_דף",
+      "name": "delete_page",
       "file": "delete-page-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשים_לא_מקוונים",
+      "name": "get_offline_users",
       "file": "get-offline-users-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשים_מקוונים",
+      "name": "get_online_users",
       "file": "get-online-users-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבל_דף_לפי_urlid",
+      "name": "get_page_by_urlid",
       "file": "get-page-by-urlid-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבל_דפים",
+      "name": "get_page_likes",
+      "file": "get-page-likes-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "get_page_reacts",
+      "file": "get-page-reacts-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "get_pages",
       "file": "get-pages-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבל_דפים_ציבוריים",
+      "name": "get_pages_public",
       "file": "get-pages-public-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבל_מידע_משתמש",
+      "name": "get_users_info",
       "file": "get-users-info-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "עדכן_חלקית_דף",
+      "name": "migrate_pages",
+      "file": "migrate-pages-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "patch_page",
       "file": "patch-page-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "מחק_אירוע_וובהוק_ממתין",
+      "name": "undo_page_migrations",
+      "file": "undo-page-migrations-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "delete_pending_webhook_event",
       "file": "delete-pending-webhook-event-api-generated.md",
-      "subCat": "אירועי וובהוק ממתינים",
+      "subCat": "אירועי Webhook ממתינים",
       "type": "api"
     },
     {
-      "name": "קבל_ספירת_אירועי_וובהוק_ממתינים",
+      "name": "get_pending_webhook_event_count",
       "file": "get-pending-webhook-event-count-api-generated.md",
-      "subCat": "אירועי וובהוק ממתינים",
+      "subCat": "אירועי Webhook ממתינים",
       "type": "api"
     },
     {
-      "name": "קבל_אירועי_וובהוק_ממתינים",
+      "name": "get_pending_webhook_events",
       "file": "get-pending-webhook-events-api-generated.md",
-      "subCat": "אירועי וובהוק ממתינים",
+      "subCat": "אירועי Webhook ממתינים",
       "type": "api"
     },
     {
-      "name": "צור_תצורת_שאלה",
+      "name": "create_poll_vote",
+      "file": "create-poll-vote-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll_vote",
+      "file": "delete-poll-vote-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_vote",
+      "file": "get-poll-vote-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_votes",
+      "file": "get-poll-votes-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "delete_poll",
+      "file": "delete-poll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "get_poll",
+      "file": "get-poll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "get_poll_voters",
+      "file": "get-poll-voters-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "patch_poll",
+      "file": "patch-poll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "put_poll",
+      "file": "put-poll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "vote_poll",
+      "file": "vote-poll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "create_question_config",
       "file": "create-question-config-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "מחק_תצורת_שאלה",
+      "name": "delete_question_config",
       "file": "delete-question-config-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "קבל_תצורת_שאלה",
+      "name": "get_question_config",
       "file": "get-question-config-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "קבל_תצורות_שאלה",
+      "name": "get_question_configs",
       "file": "get-question-configs-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "עדכן_תצורת_שאלה",
+      "name": "update_question_config",
       "file": "update-question-config-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "צור_תוצאה_שאלה",
+      "name": "create_question_result",
       "file": "create-question-result-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "מחק_תוצאה_שאלה",
+      "name": "delete_question_result",
       "file": "delete-question-result-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "קבל_תוצאה_שאלה",
+      "name": "get_question_result",
       "file": "get-question-result-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "קבל_תוצאות_שאלה",
+      "name": "get_question_results",
       "file": "get-question-results-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "עדכן_תוצאה_שאלה",
+      "name": "update_question_result",
       "file": "update-question-result-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "צבר_תוצאות_שאלה",
+      "name": "aggregate_question_results",
       "file": "aggregate-question-results-api-generated.md",
-      "subCat": "צבירת תוצאות שאלה",
+      "subCat": "צבירת תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "צבר_תוצאות_שאלה_בכמות",
+      "name": "bulk_aggregate_question_results",
       "file": "bulk-aggregate-question-results-api-generated.md",
-      "subCat": "צבירת תוצאות שאלה",
+      "subCat": "צבירת תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "שלב_הערות_עם_תוצאות_שאלה",
+      "name": "combine_comments_with_question_results",
       "file": "combine-comments-with-question-results-api-generated.md",
-      "subCat": "צבירת תוצאות שאלה",
+      "subCat": "צבירת תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "הוסף_משתמש_SSO",
+      "name": "add_sso_user",
       "file": "add-sso-user-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "מחק_משתמש_SSO",
+      "name": "delete_sso_user",
       "file": "delete-sso-user-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "קבל_משתמש_SSO_לפי_דוא\"ל",
+      "name": "get_sso_user_by_email",
       "file": "get-sso-user-by-email-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "קבל_משתמש_SSO_לפי_מזהה",
+      "name": "get_sso_user_by_id",
       "file": "get-sso-user-by-id-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשי_SSO",
+      "name": "get_sso_users",
       "file": "get-sso-users-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "עדכן_חלקית_משתמש_SSO",
+      "name": "patch_sso_user",
       "file": "patch-sso-user-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "הצב_משתמש_SSO",
+      "name": "put_sso_user",
       "file": "put-sso-user-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "צור_מנוי",
+      "name": "create_subscription",
       "file": "create-subscription-api-generated.md",
       "subCat": "מנויים",
       "type": "api"
     },
     {
-      "name": "מחק_מנוי",
+      "name": "delete_subscription",
       "file": "delete-subscription-api-generated.md",
       "subCat": "מנויים",
       "type": "api"
     },
     {
-      "name": "קבל_מנויים",
+      "name": "get_subscriptions",
       "file": "get-subscriptions-api-generated.md",
       "subCat": "מנויים",
       "type": "api"
     },
     {
-      "name": "עדכן_מנוי",
+      "name": "update_subscription",
       "file": "update-subscription-api-generated.md",
       "subCat": "מנויים",
       "type": "api"
     },
     {
-      "name": "קבל_שימושים_יומיים_של_שוכר",
+      "name": "get_tenant_daily_usages",
       "file": "get-tenant-daily-usages-api-generated.md",
-      "subCat": "שימוש יומי של שוכר",
+      "subCat": "שימוש יומי בטננט",
       "type": "api"
     },
     {
-      "name": "צור_חבילת_שוכר",
+      "name": "create_tenant_package",
       "file": "create-tenant-package-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "מחק_חבילת_שוכר",
+      "name": "delete_tenant_package",
       "file": "delete-tenant-package-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "קבל_חבילת_שוכר",
+      "name": "get_tenant_package",
       "file": "get-tenant-package-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "קבל_חבילות_שוכר",
+      "name": "get_tenant_packages",
       "file": "get-tenant-packages-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "החלף_חבילת_שוכר",
+      "name": "replace_tenant_package",
       "file": "replace-tenant-package-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "עדכן_חבילת_שוכר",
+      "name": "update_tenant_package",
       "file": "update-tenant-package-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "צור_משתמש_שוכר",
+      "name": "create_tenant_user",
       "file": "create-tenant-user-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "מחק_משתמש_שוכר",
+      "name": "delete_tenant_user",
       "file": "delete-tenant-user-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "קבל_משתמש_שוכר",
+      "name": "get_tenant_user",
       "file": "get-tenant-user-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "קבל_משתמשי_שוכר",
+      "name": "get_tenant_users",
       "file": "get-tenant-users-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "החלף_משתמש_שוכר",
+      "name": "replace_tenant_user",
       "file": "replace-tenant-user-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "שלח_קישור_התחברות",
+      "name": "send_login_link",
       "file": "send-login-link-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "עדכן_משתמש_שוכר",
+      "name": "update_tenant_user",
       "file": "update-tenant-user-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "צור_שוכר",
+      "name": "create_tenant",
       "file": "create-tenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "מחק_שוכר",
+      "name": "delete_tenant",
       "file": "delete-tenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "קבל_שוכר",
+      "name": "get_tenant",
       "file": "get-tenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "קבל_שוכרים",
+      "name": "get_tenants",
       "file": "get-tenants-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "עדכן_שוכר",
+      "name": "update_tenant",
       "file": "update-tenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "שנה_מצב_כרטיס",
+      "name": "change_ticket_state",
       "file": "change-ticket-state-api-generated.md",
-      "subCat": "כרטיסים",
+      "subCat": "פניות",
       "type": "api"
     },
     {
-      "name": "צור_כרטיס",
+      "name": "create_ticket",
       "file": "create-ticket-api-generated.md",
-      "subCat": "כרטיסים",
+      "subCat": "פניות",
       "type": "api"
     },
     {
-      "name": "קבל_כרטיס",
+      "name": "get_ticket",
       "file": "get-ticket-api-generated.md",
-      "subCat": "כרטיסים",
+      "subCat": "פניות",
       "type": "api"
     },
     {
-      "name": "קבל_כרטיסים",
+      "name": "get_tickets",
       "file": "get-tickets-api-generated.md",
-      "subCat": "כרטיסים",
+      "subCat": "פניות",
       "type": "api"
     },
     {
-      "name": "קבל_תרגומים",
+      "name": "get_translations",
       "file": "get-translations-api-generated.md",
       "subCat": "תרגומים",
       "type": "api"
     },
     {
-      "name": "העלה_תמונה",
+      "name": "upload_image",
       "file": "upload-image-api-generated.md",
       "subCat": "העלאת תמונה",
       "type": "api"
     },
     {
-      "name": "קבל_התקדמות_תג_משתמש_לפי_מזהה",
+      "name": "get_user_badge_progress_by_id",
       "file": "get-user-badge-progress-by-id-api-generated.md",
       "subCat": "התקדמות תגים של משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_התקדמות_תג_משתמש_לפי_מזהה_משתמש",
+      "name": "get_user_badge_progress_by_user_id",
       "file": "get-user-badge-progress-by-user-id-api-generated.md",
       "subCat": "התקדמות תגים של משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_רשימת_התקדמות_תג_משתמש",
+      "name": "get_user_badge_progress_list",
       "file": "get-user-badge-progress-list-api-generated.md",
       "subCat": "התקדמות תגים של משתמש",
       "type": "api"
     },
     {
-      "name": "צור_תג_משתמש",
+      "name": "create_user_badge",
       "file": "create-user-badge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "מחק_תג_משתמש",
+      "name": "delete_user_badge",
       "file": "delete-user-badge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_תג_משתמש",
+      "name": "get_user_badge",
       "file": "get-user-badge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_תגי_משתמש",
+      "name": "get_user_badges",
       "file": "get-user-badges-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "עדכן_תג_משתמש",
+      "name": "update_user_badge",
       "file": "update-user-badge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_ספירת_התראות_של_משתמש",
+      "name": "get_user_notification_count",
       "file": "get-user-notification-count-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_התראות_משתמש",
+      "name": "get_user_notifications",
       "file": "get-user-notifications-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "אפס_ספירת_התראות_משתמש",
+      "name": "reset_user_notification_count",
       "file": "reset-user-notification-count-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "אפס_התראות_משתמש",
+      "name": "reset_user_notifications",
       "file": "reset-user-notifications-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "עדכן_מצב_מנוי_התראות_הערה_של_משתמש",
+      "name": "update_user_notification_comment_subscription_status",
       "file": "update-user-notification-comment-subscription-status-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "עדכן_מצב_מנוי_התראות_דף_של_משתמש",
+      "name": "update_user_notification_page_subscription_status",
       "file": "update-user-notification-page-subscription-status-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "עדכן_מצב_התראות_משתמש",
+      "name": "update_user_notification_status",
       "file": "update-user-notification-status-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "קבל_מצבי_נוכחות_משתמש",
+      "name": "get_user_presence_statuses",
       "file": "get-user-presence-statuses-api-generated.md",
-      "subCat": "מצב נוכחות משתמש",
+      "subCat": "סטטוס נוכחות משתמש",
       "type": "api"
     },
     {
-      "name": "חפש_משתמשים",
+      "name": "search_users",
       "file": "search-users-api-generated.md",
       "subCat": "חיפוש משתמשים",
       "type": "api"
     },
     {
-      "name": "קבל_משתמש",
+      "name": "get_user",
       "file": "get-user-api-generated.md",
       "subCat": "משתמשים",
       "type": "api"
     },
     {
-      "name": "צור_הצבעה",
+      "name": "create_vote",
       "file": "create-vote-api-generated.md",
       "subCat": "הצבעות",
       "type": "api"
     },
     {
-      "name": "מחק_הצבעה",
+      "name": "delete_vote",
       "file": "delete-vote-api-generated.md",
       "subCat": "הצבעות",
       "type": "api"
     },
     {
-      "name": "קבל_הצבעות",
+      "name": "get_votes",
       "file": "get-votes-api-generated.md",
       "subCat": "הצבעות",
       "type": "api"
     },
     {
-      "name": "קבל_הצבעות_למשתמש",
+      "name": "get_votes_for_user",
       "file": "get-votes-for-user-api-generated.md",
       "subCat": "הצבעות",
+      "type": "api"
+    },
+    {
+      "name": "create_webhook",
+      "file": "create-webhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "delete_webhook",
+      "file": "delete-webhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "get_webhook_sample_payloads",
+      "file": "get-webhook-sample-payloads-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "get_webhooks",
+      "file": "get-webhooks-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

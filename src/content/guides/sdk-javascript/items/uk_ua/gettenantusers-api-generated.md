@@ -1,6 +1,6 @@
 ## Параметри
 
-| Назва | Тип | Обов’язковий | Опис |
+| Назва | Тип | Обов'язковий | Опис |
 |------|------|----------|-------------|
 | tenantId | string | Так |  |
 | skip | number | Ні |  |
@@ -13,9 +13,13 @@
 
 [inline-code-attrs-start title = 'Приклад getTenantUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_12345";
-const skip: number = 20;
+const tenantId: string = 'abc123def456';
 
-const firstPage: GetTenantUsersResponse = await getTenantUsers(tenantId);
-const secondPage: GetTenantUsersResponse = await getTenantUsers(tenantId, skip);
+// Виклик лише з обов'язковим параметром
+const response: GetTenantUsersResponse = await getTenantUsers(tenantId);
+
+// Виклик з необов'язковим параметром skip
+const paginatedResponse: GetTenantUsersResponse = await getTenantUsers(tenantId, 10);
+
+console.log(`Fetched ${paginatedResponse.users?.length ?? 0} tenant users`);
 [inline-code-end]

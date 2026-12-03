@@ -1,9 +1,10 @@
 ## Параметри
 
-| Name | Type | Required | Description |
+| Назва | Тип | Обов'язковий | Опис |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
+| tenantId | string | Так |  |
+| urlId | string | Так |  |
+| options | GetV2PageReactsOptions | Ні |  |
 
 ## Відповідь
 
@@ -13,8 +14,15 @@
 
 [inline-code-attrs-start title = 'Приклад getV2PageReacts'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (reactsOpt, httpResp) = client.getV2PageReacts(tenantId = "my-tenant-123", urlId = "news/article-title")
-if reactsOpt.isSome:
-  let reacts = reactsOpt.get()
-  echo reacts
+let (response, httpResponse) = client.getV2PageReacts(
+  tenantId = "my-tenant-123",
+  urlId = "news/article-title",
+  options = GetV2PageReactsOptions()
+)
+
+if response.isSome:
+  let pageReacts = response.get()
+  echo "Page reacts fetched successfully"
+else:
+  echo "Failed to fetch page reacts: ", httpResponse.status
 [inline-code-end]

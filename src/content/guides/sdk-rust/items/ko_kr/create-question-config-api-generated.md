@@ -1,31 +1,65 @@
 ## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
 | tenant_id | String | 예 |  |
 | create_question_config_body | models::CreateQuestionConfigBody | 예 |  |
 
 ## 응답
 
-반환: [`CreateQuestionConfigResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_question_config_response.rs)
+반환값: [`CreateQuestionConfigResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/create_question_config_response.rs)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'create_question_config 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_question_config 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let params = CreateQuestionConfigParams {
-    tenant_id: "acme-corp-tenant".to_string(),
-    create_question_config_body: models::CreateQuestionConfigBody {
-        description: Some("Survey for news article feedback".to_string()),
-        custom_options: Some(vec![
-            QuestionConfigCustomOptionsInner {
-                option_key: "allow_multiple".to_string(),
-                option_value: "true".to_string(),
-            },
-        ]),
-        ..Default::default()
-    },
-};
+async fn create_poll_for_tenant() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
 
-let response = create_question_config(&configuration, params).await?;
+    let condition = models::QuestionCondition {
+        field: Some("answer".to_string()),
+        operator: Some(models::QuestionConditionOperator::Equals),
+        value: Some(serde_json::json!("yes")),
+    };
+
+    let sub_question = models::SubQuestionCondition {
+        question_id: Some("q-002".to_string()),
+        condition: Some(condition),
+    };
+
+    let custom_option = models::CreateQuestionConfigBodyCustomOptionsInner {
+        label: Some("How satisfied are you?".to_string()),
+        question_type: Some("single_choice".to_string()),
+        options: Some(vec![
+            "Very satisfied".to_string(),
+            "Neutral".to_string(),
+            "Dissatisfied".to_string(),
+        ]),
+        required: Some(true),
+        sub_questions: Some(vec![sub_question]),
+        ..Default::default()
+    };
+
+    let body = models::CreateQuestionConfigBody {
+        name: Some("reader-feedback-poll".to_string()),
+        title: Some("Article Feedback".to_string()),
+        description: Some("Tell us what you think about this article".to_string()),
+        questions: Some(vec![custom_option]),
+        ..Default::default()
+    };
+
+    let params = CreateQuestionConfigParams {
+        tenant_id: "acme-corp-tenant".to_string(),
+        create_question_config_body: body,
+    };
+
+    let response: CreateQuestionConfigResponse =
+        create_question_config(&configuration, params).await?;
+
+    if let Some(config) = response.question_config {
+        println!("Created question config: {}", config.id.unwrap_or_default());
+    }
+
+    Ok(())
+}
 [inline-code-end]

@@ -1,11 +1,11 @@
-req  
-tenantId  
-urlId  
+req
+tenantId
+urlId
 
 ## Parametry
 
-| Nazwa | Typ | Lokalizacja | Wymagane | Opis |
-|------|------|-------------|----------|------|
+| Nazwa | Typ | Lokalizacja | Wymagany | Opis |
+|------|------|----------|----------|-------------|
 | tenantId | string | path | Tak |  |
 | urlId | string | query | Tak |  |
 | page | integer | query | Nie |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | Nie |  |
 | afterCommentId | string | query | Nie |  |
 | beforeCommentId | string | query | Nie |  |
+| questionId | string | query | Nie |  |
+| questionValue | integer | query | Nie |  |
 
 ## Odpowiedź
 
@@ -49,40 +51,42 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Jeśli chcesz użyć własnego klienta HTTP, przekaż swój klient implementujący `GuzzleHttp\ClientInterface`.
-    // To jest opcjonalne, domyślnie użyty zostanie `GuzzleHttp\Client`.
+    // Jeśli chcesz użyć niestandardowego klienta http, przekaż swój klient implementujący `GuzzleHttp\ClientInterface`.
+    // To opcjonalne, domyślnie zostanie użyty `GuzzleHttp\Client`.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // ciąg znaków
-$url_id = 'url_id_example'; // ciąg znaków
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
 $options = [
-    'page' => 56, // liczba całkowita
+    'page' => 56, // int
     'direction' => new \FastComments\Client\Model\\FastComments\Client\Model\SortDirections(), // \FastComments\Client\Model\SortDirections
-    'sso' => 'sso_example', // ciąg znaków
-    'skip' => 56, // liczba całkowita
-    'skip_children' => 56, // liczba całkowita
-    'limit' => 56, // liczba całkowita
-    'limit_children' => 56, // liczba całkowita
+    'sso' => 'sso_example', // string
+    'skip' => 56, // int
+    'skip_children' => 56, // int
+    'limit' => 56, // int
+    'limit_children' => 56, // int
     'count_children' => True, // bool
-    'fetch_page_for_comment_id' => 'fetch_page_for_comment_id_example', // ciąg znaków
+    'fetch_page_for_comment_id' => 'fetch_page_for_comment_id_example', // string
     'include_config' => True, // bool
     'count_all' => True, // bool
     'includei10n' => True, // bool
-    'locale' => 'locale_example', // ciąg znaków
-    'modules' => 'modules_example', // ciąg znaków
+    'locale' => 'locale_example', // string
+    'modules' => 'modules_example', // string
     'is_crawler' => True, // bool
     'include_notification_count' => True, // bool
     'as_tree' => True, // bool
-    'max_tree_depth' => 56, // liczba całkowita
+    'max_tree_depth' => 56, // int
     'use_full_translation_ids' => True, // bool
-    'parent_id' => 'parent_id_example', // ciąg znaków
-    'search_text' => 'search_text_example', // ciąg znaków
+    'parent_id' => 'parent_id_example', // string
+    'search_text' => 'search_text_example', // string
     'hash_tags' => array('hash_tags_example'), // string[]
-    'user_id' => 'user_id_example', // ciąg znaków
-    'custom_config_str' => 'custom_config_str_example', // ciąg znaków
-    'after_comment_id' => 'after_comment_id_example', // ciąg znaków
-    'before_comment_id' => 'before_comment_id_example', // ciąg znaków
+    'user_id' => 'user_id_example', // string
+    'custom_config_str' => 'custom_config_str_example', // string
+    'after_comment_id' => 'after_comment_id_example', // string
+    'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

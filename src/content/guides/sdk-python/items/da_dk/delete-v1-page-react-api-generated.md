@@ -1,9 +1,10 @@
 ## Parametre
 
-| Name | Type | Location | Required | Description |
+| Navn | Type | Placering | Påkrævet | Beskrivelse |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ja |  |
 | urlId | string | query | Ja |  |
+| sso | string | query | Nej |  |
 
 ## Svar
 
@@ -18,22 +19,23 @@ from client.models.create_v1_page_react import CreateV1PageReact
 from client.rest import ApiException
 from pprint import pprint
 
-# Angivelse af host er valgfri og har standardværdien https://fastcomments.com
-# Se configuration.py for en liste over alle understøttede konfigurationsparametre.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 
-# Gå ind i en kontekst med en instans af API-klienten
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Opret en instans af API-klassen
+    # Create an instance of the API class
     api_instance = client.PublicApi(api_client)
     tenant_id = 'tenant_id_example' # str | 
     url_id = 'url_id_example' # str | 
+    sso = 'sso_example' # str |  (optional)
 
     try:
-        api_response = api_instance.delete_v1_page_react(tenant_id, url_id)
+        api_response = api_instance.delete_v1_page_react(tenant_id, url_id, sso=sso)
         print("The response of PublicApi->delete_v1_page_react:\n")
         pprint(api_response)
     except Exception as e:

@@ -1,7 +1,7 @@
 ## Parametry
 
 | Nazwa | Typ | Wymagane | Opis |
-|------|------|----------|------|
+|------|------|----------|-------------|
 | tenant_id | String | Tak |  |
 | id | String | Tak |  |
 
@@ -11,15 +11,23 @@ Zwraca: [`GetTenantResponse`](https://github.com/FastComments/fastcomments-rust/
 
 ## Przykład
 
-[inline-code-attrs-start title = 'get_tenant Przykład'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład get_tenant'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetTenantParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-        include_billing: Some(true),
-    };
-    let _response: GetTenantResponse = get_tenant(&configuration, params).await?;
-    Ok(())
-}
+let tenant_id: String = String::from("acme-corp-tenant");
+let site_id: String = String::from("blog-prod-001");
+
+let params: GetTenantParams = GetTenantParams {
+    tenant_id,
+    id: site_id,
+};
+
+let configuration: configuration::Configuration = configuration::Configuration::default();
+
+let tenant_response: GetTenantResponse = get_tenant(&configuration, params).await?;
+
+let status: Option<String> = tenant_response.status;
+let tenant: ApiTenant = tenant_response.tenant.unwrap();
+
+println!("Tenant name: {}", tenant.name.unwrap_or_default());
+println!("Status: {}", status.unwrap_or_default());
 [inline-code-end]

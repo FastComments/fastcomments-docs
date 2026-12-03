@@ -13,18 +13,18 @@ Returns: [`AddPageAPIResponse`](https://github.com/FastComments/fastcomments-sdk
 
 [inline-code-attrs-start title = 'addPage Example'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_9f8432b1-4c2e-4f9d-8a5d-7bc9e2f6d9a0";
+const tenantId: string = 'abc123productdemo';
 
-const pageData: CreateAPIPageData = {
-    url: "https://example.com/articles/fastcomments-intro",
-    title: "FastComments Introduction",
-    description: "An introductory guide to FastComments API usage.",
-    tags: ["fastcomments", "api", "tutorial"],
-    metadata: {
-        author: "Jane Doe",
-        publishedAt: "2024-03-15T08:00:00Z"
-    }
+const createAPIPageData: CreateAPIPageData = {
+  url: 'https://example-blog.com/posts/understanding-typescript-generics',
+  title: 'Understanding TypeScript Generics',
+  description: 'A deep dive into generics in TypeScript',
+  urlId: 'understanding-typescript-generics',
+  breadcrumb: 'Blog > TypeScript > Generics',
+  htmlSafeTitle: 'understanding-typescript-generics'
 };
 
-const response: AddPageAPIResponse = await addPage(tenantId, pageData);
+const response: AddPageAPIAPIResponse = await addPage(tenantId, createAPIPageData);
+const page: APIPage = response.page;
+console.log(`Created page ${page.urlId} with status ${response.status}`);
 [inline-code-end]

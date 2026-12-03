@@ -2,8 +2,8 @@
 
 | Име | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | Да |  |
+| id | string | Да |  |
 
 ## Одговор
 
@@ -11,13 +11,15 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Primer getUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getUser пример'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function main(): Promise<void> {
-  const tenantId: string = "tenant_12345";
-  const id: string = "user_98765";
-  const response: GetUserResponse = await getUser(tenantId, id);
-  const { user }: { user?: User } = response;
-}
-main();
+const tenantId: string = 'abc123def456';
+const userId: string = 'user_789';
+
+const response: GetUserResponse = await getUser(tenantId, userId);
+
+const status: APIStatus = response.status;
+const user: APIUser = response.user;
+
+console.log(`Fetched user ${user.name} with status ${status}`);
 [inline-code-end]

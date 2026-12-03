@@ -1,6 +1,6 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
 | tenantId | string | Да |  |
 | id | string | Да |  |
@@ -11,13 +11,18 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'getUserBadgeProgressById Пример'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за getUserBadgeProgressById'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "acme-corp-tenant";
-const badgeId: string = "badge-2024-07";
+const tenantId: string = '5a3a5f8a6c1a2b3c4d5e6f7a';
 
-const result: APIGetUserBadgeProgressResponse = await getUserBadgeProgressById(tenantId, badgeId);
+async function run(): Promise<void> {
+  const response: APIGetUserBadgeProgressResponse = await getUserBadgeProgressById(tenantId, 'user-9f8e7d6c');
 
-const progress: UserBadgeProgress | undefined = result?.progress;
-const status: APIStatus | undefined = result?.status;
+  const status: APIStatus = response.status;
+  const progress: APIUserBadgeProgress = response.userBadgeProgress;
+
+  console.log(`Напредак значке преузет са статусом ${status.code}: ${progress.badgeCount} освојених значки`);
+}
+
+void run();
 [inline-code-end]

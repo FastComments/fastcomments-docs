@@ -1,6 +1,6 @@
-## Parameters
+## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
 | tenantId | string | Evet |  |
 | userId | string | Hayır |  |
@@ -18,30 +18,23 @@ Döndürür: [`APIGetUserBadgesResponse`](https://github.com/FastComments/fastco
 
 [inline-code-attrs-start title = 'getUserBadges Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "acme-corp";
+const tenantId: string = '5a  1a9a8a7a6a5a4a3a2a1a0a9a8a7a6a';
 
-  // Tüm parametreler sağlandı
-  const fullResponse: APIGetUserBadgesResponse = await getUserBadges(
-    tenantId,
-    "user-42",
-    "badge-premium",
-    1,
-    true,
-    10,
-    0
-  );
+// Bir kullanıcının tüm rozetlerini getir
+const response: APIGetUserBadgesResponse = await getUserBadges(tenantId, '65f2a8b7c9d1e4a3b2c1d0e9');
 
-  // Sadece gerekli ve bir isteğe bağlı parametre (limit)
-  const limitedResponse: APIGetUserBadgesResponse = await getUserBadges(
-    tenantId,
-    undefined,
-    undefined,
-    undefined,
-    undefined,
-    5
-  );
+const status: APIStatus = response.status;
+const badges: APIUserBadge[] = response.badges ?? [];
+console.log(status.success, badges.length);
 
-  console.log(fullResponse, limitedResponse);
-})();
+// Filtreleme ve sayfalama ile belirli bir rozet getir
+const filtered: APIGetUserBadgesResponse = await getUserBadges(
+  tenantId,
+  '65f2a8b7c9d1e4a3b2c1d0e9',
+  'top-commenter',
+  1,
+  true,
+  10,
+  0
+);
 [inline-code-end]

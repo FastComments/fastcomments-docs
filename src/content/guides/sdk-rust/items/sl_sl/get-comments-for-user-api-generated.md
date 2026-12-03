@@ -1,14 +1,14 @@
 ## Parametri
 
-| Ime | Tip | Obvezno | Opis |
+| Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
-| user_id | String | No |  |
-| direction | models::SortDirections | No |  |
-| replies_to_user_id | String | No |  |
-| page | f64 | No |  |
-| includei10n | bool | No |  |
-| locale | String | No |  |
-| is_crawler | bool | No |  |
+| user_id | String | Ne |  |
+| direction | models::SortDirections | Ne |  |
+| replies_to_user_id | String | Ne |  |
+| page | f64 | Ne |  |
+| includei10n | bool | Ne |  |
+| locale | String | Ne |  |
+| is_crawler | bool | Ne |  |
 
 ## Odgovor
 
@@ -18,17 +18,19 @@ Vrne: [`GetCommentsForUserResponse`](https://github.com/FastComments/fastcomment
 
 [inline-code-attrs-start title = 'Primer get_comments_for_user'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_user_comments() -> Result<(), Error> {
-    let params = GetCommentsForUserParams {
-        user_id: Some("user-42".to_string()),
-        direction: Some(models::SortDirections::Desc),
-        replies_to_user_id: Some("reply-to-42".to_string()),
-        page: Some(1.0),
-        includei10n: Some(true),
-        locale: Some("en-US".to_string()),
-        is_crawler: Some(false),
-    };
-    let _response = get_comments_for_user(&configuration, params).await?;
-    Ok(())
+let params = GetCommentsForUserParams {
+    user_id: Some(String::from("user-48210")),
+    direction: Some(models::SortDirections::Desc),
+    replies_to_user_id: Some(String::from("user-19543")),
+    page: Some(1.0),
+    includei10n: Some(true),
+    locale: Some(String::from("en-US")),
+    is_crawler: Some(false),
+};
+
+let response: GetCommentsForUserResponse = get_comments_for_user(&configuration, params).await?;
+
+for comment in &response.comments {
+    println!("Comment {} by {}: {}", comment.id, comment.user_id, comment.comment_html);
 }
 [inline-code-end]

@@ -1,7 +1,7 @@
 ## Parámetros
 
-| Nombre | Tipo | Obligatorio | Descripción |
-|--------|------|-------------|-------------|
+| Nombre | Tipo | Requerido | Descripción |
+|------|------|----------|-------------|
 | tenantId | string | Sí |  |
 | userId | string | No |  |
 | urlId | string | No |  |
@@ -18,23 +18,16 @@ Devuelve: [`GetNotificationsResponse`](https://github.com/FastComments/fastcomme
 
 [inline-code-attrs-start title = 'Ejemplo de getNotifications'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchNotifications(): Promise<void> {
-  const tenantId: string = "tenant_42";
-  const userId: string = "user_1001";
-  const urlId: string = "url_2023";
-  const viewed: boolean = true;
-  const skip: number = 0;
+const tenantId: string = '5620fd2b9d35b01234c98765';
 
-  const notifications: GetNotificationsResponse = await getNotifications(
-    tenantId,
-    userId,
-    urlId,
-    undefined,
-    viewed,
-    undefined,
-    skip
-  );
+const response: GetNotificationsResponse = await getNotifications(tenantId, 'user_abc123', 'https://example.com/blog/post-1', undefined, false, 'reply', 10);
 
-  console.log(notifications);
+const notifications: APIUserNotification[] = response.notifications;
+const status: APIStatus = response.status;
+
+for (const notification of notifications) {
+  const objectType: NotificationObjectType = notification.objectType;
+  const type: NotificationType = notification.type;
+  console.log(`${type} notification on ${objectType}: ${notification.commentHTML ?? ''}`);
 }
 [inline-code-end]

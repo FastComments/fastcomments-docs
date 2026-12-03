@@ -1,11 +1,11 @@
 ## Parametri
 
 | Nome | Tipo | Obbligatorio | Descrizione |
-|------|------|--------------|-------------|
+|------|------|----------|-------------|
 | tenantId | string | Sì |  |
 | urlId | string | Sì |  |
 | id | string | Sì |  |
-| title | string | No |  |
+| options | const CreateV2PageReactOptions& | Sì |  |
 
 ## Risposta
 
@@ -13,16 +13,19 @@ Restituisce: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio createV2PageReact'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di createV2PageReact'; type = 'cpp'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
+CreateV2PageReactOptions options;
+options.setResultType(utility::conversions::to_string_t("emoji"));
+
 api->createV2PageReact(
-    utility::string_t(U("my-tenant-789")),
-    utility::string_t(U("https://example.com/articles/12345")),
-    utility::string_t(U("user-42")),
-    boost::optional<utility::string_t>(U("Helpful"))
-).then([](pplx::task<std::shared_ptr<CreateV1PageReact>> task){
-    try{
-        auto response = task.get();
-    }catch(const std::exception&){ }
-});
+    utility::conversions::to_string_t("my-tenant-123"),
+    utility::conversions::to_string_t("https://example.com/blog/my-post"),
+    utility::conversions::to_string_t("post-123-comment-456"),
+    options
+).then([](std::shared_ptr<CreateV1PageReact> result) {
+    if (result) {
+        ucout << U("Page react created successfully") << std::endl;
+    }
+}).wait();
 [inline-code-end]

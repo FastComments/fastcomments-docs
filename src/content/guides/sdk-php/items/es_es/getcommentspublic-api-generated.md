@@ -4,10 +4,10 @@ urlId
 
 ## Parámetros
 
-| Name | Type | Location | Required | Descripción |
+| Nombre | Tipo | Ubicación | Requerido | Descripción |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | Sí |  |
+| urlId | string | query | Sí |  |
 | page | integer | query | No |  |
 | direction | string | query | No |  |
 | sso | string | query | No |  |
@@ -34,6 +34,8 @@ urlId
 | customConfigStr | string | query | No |  |
 | afterCommentId | string | query | No |  |
 | beforeCommentId | string | query | No |  |
+| questionId | string | query | No |  |
+| questionValue | integer | query | No |  |
 
 ## Respuesta
 
@@ -41,7 +43,7 @@ Devuelve: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/Fa
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'Ejemplo getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de getCommentsPublic'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,40 +51,42 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Si deseas usar un cliente HTTP personalizado, pasa tu cliente que implemente `GuzzleHttp\ClientInterface`.
-    // Esto es opcional, se usará `GuzzleHttp\Client` por defecto.
+    // Si quieres usar un cliente http personalizado, pasa tu cliente que implemente `GuzzleHttp\ClientInterface`.
+    // Esto es opcional, `GuzzleHttp\Client` se usará por defecto.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // cadena
-$url_id = 'url_id_example'; // cadena
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
 $options = [
-    'page' => 56, // entero
+    'page' => 56, // int
     'direction' => new \FastComments\Client\Model\\FastComments\Client\Model\SortDirections(), // \FastComments\Client\Model\SortDirections
-    'sso' => 'sso_example', // cadena
-    'skip' => 56, // entero
-    'skip_children' => 56, // entero
-    'limit' => 56, // entero
-    'limit_children' => 56, // entero
-    'count_children' => True, // booleano
-    'fetch_page_for_comment_id' => 'fetch_page_for_comment_id_example', // cadena
-    'include_config' => True, // booleano
-    'count_all' => True, // booleano
-    'includei10n' => True, // booleano
-    'locale' => 'locale_example', // cadena
-    'modules' => 'modules_example', // cadena
-    'is_crawler' => True, // booleano
-    'include_notification_count' => True, // booleano
-    'as_tree' => True, // booleano
-    'max_tree_depth' => 56, // entero
-    'use_full_translation_ids' => True, // booleano
-    'parent_id' => 'parent_id_example', // cadena
-    'search_text' => 'search_text_example', // cadena
+    'sso' => 'sso_example', // string
+    'skip' => 56, // int
+    'skip_children' => 56, // int
+    'limit' => 56, // int
+    'limit_children' => 56, // int
+    'count_children' => True, // bool
+    'fetch_page_for_comment_id' => 'fetch_page_for_comment_id_example', // string
+    'include_config' => True, // bool
+    'count_all' => True, // bool
+    'includei10n' => True, // bool
+    'locale' => 'locale_example', // string
+    'modules' => 'modules_example', // string
+    'is_crawler' => True, // bool
+    'include_notification_count' => True, // bool
+    'as_tree' => True, // bool
+    'max_tree_depth' => 56, // int
+    'use_full_translation_ids' => True, // bool
+    'parent_id' => 'parent_id_example', // string
+    'search_text' => 'search_text_example', // string
     'hash_tags' => array('hash_tags_example'), // string[]
-    'user_id' => 'user_id_example', // cadena
-    'custom_config_str' => 'custom_config_str_example', // cadena
-    'after_comment_id' => 'after_comment_id_example', // cadena
-    'before_comment_id' => 'before_comment_id_example', // cadena
+    'user_id' => 'user_id_example', // string
+    'custom_config_str' => 'custom_config_str_example', // string
+    'after_comment_id' => 'after_comment_id_example', // string
+    'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

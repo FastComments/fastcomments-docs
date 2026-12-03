@@ -2,8 +2,8 @@
 
 | 名前 | 型 | 必須 | 説明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| create_hash_tag_body | models::CreateHashTagBody | No |  |
+| tenant_id | String | はい |  |
+| create_hash_tag_body | models::CreateHashTagBody | いいえ |  |
 
 ## レスポンス
 
@@ -13,14 +13,13 @@
 
 [inline-code-attrs-start title = 'add_hash_tag の例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(cfg: &configuration::Configuration) -> Result<(), Error> {
-    let params = AddHashTagParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_hash_tag_body: Some(models::CreateHashTagBody {
-            tag: "news/article".to_string(),
-        }),
-    };
-    let _response: CreateHashTagResponse = add_hash_tag(cfg, params).await?;
-    Ok(())
-}
+let params = AddHashTagParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    create_hash_tag_body: Some(models::CreateHashTagBody {
+        hash_tag: String::from("release-notes"),
+    }),
+};
+
+let response: CreateHashTagResponse = add_hash_tag(&configuration, params).await?;
+println!("Created hash tag: {:?}", response);
 [inline-code-end]

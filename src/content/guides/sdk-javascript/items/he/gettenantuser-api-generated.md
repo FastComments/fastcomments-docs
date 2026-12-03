@@ -1,9 +1,9 @@
 ## פרמטרים
 
-| Name | Type | Required | Description |
+| שם | סוג | נדרש | תיאור |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | כן |  |
+| id | string | כן |  |
 
 ## תגובה
 
@@ -11,12 +11,16 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמת getTenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-getTenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-    const tenantId: string = "acme-tenant-001";
-    const userId: string = "user-12345";
-    const response: GetTenantUserResponse = await getTenantUser(tenantId, userId);
-    console.log(response);
-})();
+const tenantId: string = 'example-tenant';
+const userId: string = 'user-abc-123';
+
+const response: GetTenantUserResponse = await getTenantUser(tenantId, userId);
+
+if (response.status === 'success') {
+  const user: APITenantUser | undefined = response.user;
+  console.log(`Tenant user ${userId} retrieved for tenant ${tenantId}`);
+  console.log(`Email frequency: ${user?.digestEmailFrequency ?? 'not set'}`);
+}
 [inline-code-end]

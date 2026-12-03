@@ -1,7 +1,7 @@
 ## Parametry
 
-| Nazwa | Typ | Wymagane | Opis |
-|------|------|----------|------|
+| Nazwa | Typ | Wymagany | Opis |
+|------|------|----------|-------------|
 | tenant_id | String | Tak |  |
 | id | String | Tak |  |
 
@@ -11,14 +11,20 @@ Zwraca: [`GetTenantPackageResponse`](https://github.com/FastComments/fastcomment
 
 ## Przykład
 
-[inline-code-attrs-start title = 'get_tenant_package Przykład'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład get_tenant_package'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetTenantPackageParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "news/article".to_string(),
-    };
-    let _response: GetTenantPackageResponse = get_tenant_package(configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetTenantPackageParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("pkg-premium-annual"),
+};
+
+let response: GetTenantPackageResponse = get_tenant_package(&configuration, params).await?;
+
+let status: ApiStatus = response.status;
+let package: ApiTenantPackage = response.tenant_package;
+
+println!("Package status: {:?}", status);
+println!("Package ID: {}", package.id);
 [inline-code-end]

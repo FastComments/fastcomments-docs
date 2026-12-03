@@ -1,9 +1,11 @@
 ## Параметри
 
-| Име | Тип | Локација | Обавезно | Опис |
-|------|------|----------|----------|------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| Назив | Тип | Локација | Обавезно | Опис |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | Да |  |
+| urlId | string | query | Да |  |
+| sso | string | query | Не |  |
+| includeUserInfo | string | query | Не | Када је постављено, враћа кориснике за сваки react id (аватаре и корисничка имена). Прихвата се само „public", који изоставља приватне профиле. |
 
 ## Одговор
 
@@ -11,7 +13,7 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'getV2PageReacts Пример'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getV2PageReacts пример'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -19,17 +21,21 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // Ако желите да користите прилагођени HTTP клијент, проследите ваш клијент који имплементира `GuzzleHttp\ClientInterface`.
-    // Ово је опционо, `GuzzleHttp\Client` ће се користити као подразумевани.
+    // Ако желите да користите прилагођени http клијент, проследите свој клијент који имплементира `GuzzleHttp\ClientInterface`.
+    // Ово је опционално, `GuzzleHttp\Client` ће бити коришћен као подразумевани.
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // стринг
-$url_id = 'url_id_example'; // стринг
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
+$options = [
+    'sso' => 'sso_example', // string
+    'include_user_info' => new \FastComments\Client\Model\\FastComments\Client\Model\PageReactIncludeUserInfo(), // \FastComments\Client\Model\PageReactIncludeUserInfo | Када је постављено, враћа кориснике за сваки react id (аватаре и корисничка имена). Прихвата се само \"public\", који изоставља приватне профиле.
+];
 
 
 try {
-    $result = $apiInstance->getV2PageReacts($tenant_id, $url_id);
+    $result = $apiInstance->getV2PageReacts($tenant_id, $url_id, $options);
     print_r($result);
 } catch (Exception $e) {
     echo 'Exception when calling PublicApi->getV2PageReacts: ', $e->getMessage(), PHP_EOL;

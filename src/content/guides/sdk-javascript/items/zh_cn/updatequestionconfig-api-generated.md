@@ -14,33 +14,33 @@
 
 [inline-code-attrs-start title = 'updateQuestionConfig 示例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "5a5c8f6e8f6e8f6e8f6e8f6e";
+const tenantId: string = '5a7c9f1e2b3d4a6789012345';
 
 const updateBody: UpdateQuestionConfigBody = {
-  question: "How satisfied are you with our service?",
-  type: "multiple_choice",
-  required: true,
-  order: 1,
+  question: 'What language do you prefer?',
+  type: 'single-select',
   customOptions: [
-    { label: "Very satisfied", value: "5" },
-    { label: "Neutral", value: "3" },
-    { label: "Very dissatisfied", value: "1" }
+    { text: 'TypeScript', order: 1 },
+    { text: 'JavaScript', order: 2 }
   ],
   subQuestions: [
     {
-      question: "What can we improve?",
-      type: "text",
+      question: 'Why do you prefer it?',
+      type: 'text',
       condition: {
-        operator: "matches",
-        optionValue: "1"
-      }
+        operator: 'equals' as QuestionConditionOperator,
+        questionId: 'q1',
+        answer: 'TypeScript'
+      } as QuestionCondition
     }
   ]
 };
 
-const response: APIEmptyResponse = await updateQuestionConfig(
+const result: APIEmptyResponse = await updateQuestionConfig(
   tenantId,
-  "q-config-98765",
+  '6f8d2c1a9b0e4f5678901234',
   updateBody
 );
+
+console.log(result.status);
 [inline-code-end]

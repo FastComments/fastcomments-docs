@@ -1,13 +1,14 @@
 ## Paramètres
 
-| Nom | Type | Emplacement | Obligatoire | Description |
+| Nom | Type | Emplacement | Requis | Description |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | Oui |  |
+| urlId | string | query | Oui |  |
+| sso | string | query | Non |  |
 
 ## Réponse
 
-Renvoie : `CreateV1PageReact`
+Retourne : `CreateV1PageReact`
 
 ## Exemple
 
@@ -18,9 +19,10 @@ import 'package:fastcomments_dart/api.dart';
 final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.deleteV1PageReact(tenantId, urlId);
+    final result = api_instance.deleteV1PageReact(tenantId, urlId, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->deleteV1PageReact: $e\n');

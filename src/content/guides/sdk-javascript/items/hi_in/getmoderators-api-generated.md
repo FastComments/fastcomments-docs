@@ -7,16 +7,25 @@
 
 ## प्रतिक्रिया
 
-रिटर्न करता है: [`GetModeratorsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetModeratorsResponse.ts)
+लौटाता है: [`GetModeratorsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetModeratorsResponse.ts)
 
 ## उदाहरण
 
 [inline-code-attrs-start title = 'getModerators उदाहरण'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_987654321";
+async function demonstrateGetModerators(): Promise<void> {
+  const tenantId: string = "5a7fa6a2f2d3b41d88fed72c";
 
-const moderators: GetModeratorsResponse = await getModerators(tenantId);
+  // मूल उपयोग
+  const response: GetModeratorsResponse = await getModerators(tenantId);
 
-const skip: number = 20;
-const moreModerators: GetModeratorsResponse = await getModerators(tenantId, skip);
+  console.log(`Status: ${response.status}`);
+  response.moderators.forEach((moderator: APIModerator) => {
+    console.log(`Moderator: ${moderator.name} (${moderator.email})`);
+  });
+
+  // वैकल्पिक skip पैरामीटर के साथ (पेजिनेशन)
+  const paginatedResponse: GetModeratorsResponse = await getModerators(tenantId, 50);
+  console.log(`Fetched ${paginatedResponse.moderators.length} moderators with skip=50`);
+}
 [inline-code-end]

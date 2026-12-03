@@ -6,26 +6,30 @@ afterId
 
 | 名称 | 类型 | 必填 | 描述 |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| afterId | string | No |  |
-| limit | number | No |  |
-| tags | Array<string> | No |  |
+| tenantId | string | 是 |  |
+| afterId | string | 否 |  |
+| limit | number | 否 |  |
+| tags | Array<string> | 否 |  |
 
 ## 响应
 
-返回: [`GetFeedPostsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetFeedPostsResponse.ts)
+返回：[`GetFeedPostsResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/GetFeedPostsResponse.ts)
 
 ## 示例
 
 [inline-code-attrs-start title = 'getFeedPosts 示例'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function loadFeed() {
-  const tenantId: string = '123e4567-e89b-12d3-a456-426614174000';
-  const afterId: string = 'post_987654321';
-  const limit: number = 25;
-  const tags: string[] = ['technology', 'innovation'];
-  const response: GetFeedPostsResponse = await getFeedPosts(tenantId, afterId, limit, tags);
-  console.log(response);
-}
-loadFeed();
+const tenantId: string = 'signin-titan-space';
+
+const response: GetFeedPostsResponse = await getFeedPosts(tenantId, 'post-987654', 20, ['announcement', 'tech']);
+
+const status: APIStatus = response.status;
+
+const posts: APIFeedPost[] = response.posts;
+
+const firstMedia: FeedPostMediaItem | undefined = posts[0]?.media?.[0];
+
+const firstLink: FeedPostLink | undefined = posts[0]?.links?.[0];
+
+console.log(status, posts.length, firstMedia, firstLink);
 [inline-code-end]

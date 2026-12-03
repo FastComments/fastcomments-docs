@@ -1,13 +1,20 @@
 ## Parametre
 
 | Navn | Type | Placering | Påkrævet | Beskrivelse |
-|------|------|-----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | query | Ja | Den tenant, der skal læses auditlogs for. |
+| limit | integer | query | Nej | Hvor mange logs, der skal returneres. Maks. 10000, som standard 1000. |
+| skip | integer | query | Nej | Hvor mange logs, der skal springes over, til paginering. |
+| order | string | query | Nej | Sorteringsretning på hændelsestidspunktet. Som standard DESC (nyeste først). |
+| after | integer | query | Nej |  |
+| before | integer | query | Nej |  |
+| username | string | query | Nej | Returnér kun hændelser udført af dette brugernavn. |
+| ip | string | query | Nej | Returnér kun hændelser fra denne IP-adresse. |
+| crudType | string | query | Nej | Returnér kun hændelser af denne type: c, r, u, d eller login. |
+| resourceName | string | query | Nej | Returnér kun hændelser for denne ressource, f.eks. User eller Moderator. |
+| targetId | string | query | Nej | Returnér kun hændelser, hvis berørte objekt har dette id. |
+| target | string | query | Nej | Versal-uafhængig substring-match på det berørte objekts label, f.eks. et brugernavn eller en e-mail. |
+| includeManagedTenants | boolean | query | Nej | Returnér også hændelser fra tenants, som denne tenant administrerer. |
 
 ## Svar
 
@@ -21,26 +28,33 @@ Returnerer: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomment
 require_once(__DIR__ . '/vendor/autoload.php');
 
 
-// Konfigurer API-nøgle autorisation: api_key
+// Configure API key authorization: api_key
 $config = FastComments\Client\Configuration::getDefaultConfiguration()->setApiKey('x-api-key', 'YOUR_API_KEY');
-// Fjern kommentaren nedenfor for at konfigurere præfiks (f.eks. Bearer) for API-nøglen, hvis nødvendigt
+// Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
 // $config = FastComments\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('x-api-key', 'Bearer');
 
 
 $apiInstance = new FastComments\Client\Api\DefaultApi(
-    // Hvis du vil bruge en brugerdefineret HTTP-klient, skal du videregive din klient, som implementerer `GuzzleHttp\ClientInterface`.
-    // Dette er valgfrit, `GuzzleHttp\Client` vil blive brugt som standard.
+    // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
+    // This is optional, `GuzzleHttp\Client` will be used as default.
     new GuzzleHttp\Client(),
     $config
 );
 
-$tenant_id = 'tenant_id_example'; // string
+$tenant_id = 'tenant_id_example'; // string | Den tenant, der skal læses auditlogs for.
 $options = [
-    'limit' => 3.4, // float
-    'skip' => 3.4, // float
-    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR
-    'after' => 3.4, // float
-    'before' => 3.4, // float
+    'limit' => 56, // int | Hvor mange logs, der skal returneres. Maks. 10000, som standard 1000.
+    'skip' => 56, // int | Hvor mange logs, der skal springes over, til paginering.
+    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR | Sorteringsretning på hændelsestidspunktet. Som standard DESC (nyeste først).
+    'after' => 56, // int
+    'before' => 56, // int
+    'username' => 'username_example', // string | Returnér kun hændelser udført af dette brugernavn.
+    'ip' => 'ip_example', // string | Returnér kun hændelser fra denne IP-adresse.
+    'crud_type' => 'crud_type_example', // string | Returnér kun hændelser af denne type: c, r, u, d eller login.
+    'resource_name' => 'resource_name_example', // string | Returnér kun hændelser for denne ressource, f.eks. User eller Moderator.
+    'target_id' => 'target_id_example', // string | Returnér kun hændelser, hvis berørte objekt har dette id.
+    'target' => 'target_example', // string | Versal-uafhængig substring-match på det berørte objekts label, f.eks. et brugernavn eller en e-mail.
+    'include_managed_tenants' => True, // bool | Returnér også hændelser fra tenants, som denne tenant administrerer.
 ];
 
 

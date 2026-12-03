@@ -14,18 +14,15 @@
 [inline-code-attrs-start title = 'Пример getQuestionConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 const tenantId: string = 'abc123def456';
-const questionId: string = 'poll-question-789';
+const questionId: string = 'q_789xyz';
 
 const response: GetQuestionConfigResponse = await getQuestionConfig(tenantId, questionId);
 
 const status: APIStatus = response.status;
-const config: QuestionConfig = response.config;
+const questionConfig: APIQuestionConfig = response.questionConfig;
+const options: APIQuestionConfigOption[] = questionConfig.options ?? [];
+const subQuestionCondition: SubQuestionCondition | undefined = questionConfig.subQuestionCondition;
+const questionCondition: QuestionCondition | undefined = questionConfig.condition;
 
-const type: string = config.type;
-const customOptions: QuestionConfigCustomOptionsInner[] = config.customOptions || [];
-
-if (customOptions.length > 0) {
-  const firstOptionLabel: string | undefined = customOptions[0].label;
-  console.log(`Config ${config.id} for tenant ${tenantId}, first option: ${firstOptionLabel}`);
-}
+console.log(`Question ${questionId} config:`, status, options.length, subQuestionCondition, questionCondition);
 [inline-code-end]

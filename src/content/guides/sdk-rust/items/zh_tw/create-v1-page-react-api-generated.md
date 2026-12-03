@@ -1,26 +1,28 @@
 ## 參數
 
-| Name | Type | Required | Description |
+| 名稱 | 類型 | 必填 | 說明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| title | String | No |  |
+| tenant_id | String | 是 |  |
+| url_id | String | 是 |  |
+| title | String | 否 |  |
+| sso | String | 否 |  |
 
 ## 回應
 
-返回: `CreateV1PageReact`
+回傳：`CreateV1PageReact`
 
 ## 範例
 
-[inline-code-attrs-start title = 'create_v1_page_react 示例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'create_v1_page_react 範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params: CreateV1PageReactParams = CreateV1PageReactParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        title: Some("Rust Community Update".to_string()),
-    };
-    let _response = create_v1_page_react(&config, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = CreateV1PageReactParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    url_id: String::from("news/industry-reports"),
+    title: Some(String::from("Industry Reports")),
+    sso: Some(String::from("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.user-token")),
+};
+
+let created_page: CreateV1PageReact = create_v1_page_react(&configuration, params).await?;
 [inline-code-end]

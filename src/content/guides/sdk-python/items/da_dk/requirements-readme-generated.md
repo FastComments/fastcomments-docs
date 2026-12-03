@@ -1,10 +1,10 @@
 - Python >= 3.8
 
-Basisinstallationen er ren-stdlib og leverer SSO-værktøjerne. Den genererede
+Basisinstallationen er ren stdlib og giver SSO-værktøjerne. Den genererede
 API-klient (`DefaultApi`/`PublicApi`/`ModerationApi`) kræver `client`-extra'en,
-som trækker `urllib3 >= 1.25.3`, `python-dateutil >= 2.8.2`,
-`pydantic >= 2.0.0` og `typing-extensions >= 4.0.0` ind:
+som trækker i `urllib3 >= 1.25.3`, `python-dateutil >= 2.8.2`,
+`pydantic >= 2.0.0` og `typing-extensions >= 4.0.0`:
 
 ```bash
-pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[client] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```

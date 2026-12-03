@@ -1,29 +1,33 @@
-## Parameters
+## 매개변수
 
-| 이름 | 유형 | 필수 | 설명 |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
 | tenant_id | String | 예 |  |
 | url_id | String | 예 |  |
 | id | String | 예 |  |
+| sso | String | 아니요 |  |
 
-## Response
+## 응답
 
-반환값: `GetV2PageReactUsersResponse`
+반환: `GetV2PageReactUsersResponse`
 
-## Example
+## 예제
 
-[inline-code-attrs-start title = 'get_v2_page_react_users 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_v2_page_react_users 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_page_react_users() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetV2PageReactUsersParams {
         tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        id: "react567".to_string(),
-        page: Some(1),
-        per_page: Some(50),
-        ..Default::default()
+        url_id: "news/article-42".to_string(),
+        id: "48f2b3a7c9e1".to_string(),
+        sso: Some("user-6f3d1a".to_string()),
     };
-    let _response = get_v2_page_react_users(configuration, params).await?;
+
+    let response = get_v2_page_react_users(&configuration, params).await?;
+    println!(" Retrieved {} page react users", response.users.len());
+
     Ok(())
 }
 [inline-code-end]

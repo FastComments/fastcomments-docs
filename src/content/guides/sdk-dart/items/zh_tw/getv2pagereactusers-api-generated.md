@@ -1,14 +1,15 @@
 ## 參數
 
 | 名稱 | 類型 | 位置 | 必填 | 說明 |
-|------|------|----------|----------|-------------|
-| tenantId | 字串 | 路徑 | 是 |  |
-| urlId | 字串 | 查詢 | 是 |  |
-| id | 字串 | 查詢 | 是 |  |
+|------|------|------|------|------|
+| tenantId | string | path | 是 |  |
+| urlId | string | query | 是 |  |
+| id | string | query | 是 |  |
+| sso | string | query | 否 |  |
 
 ## 回應
 
-返回: `GetV2PageReactUsersResponse`
+回傳：`GetV2PageReactUsersResponse`
 
 ## 範例
 
@@ -17,12 +18,13 @@
 import 'package:fastcomments_dart/api.dart';
 
 final api_instance = PublicApi();
-final tenantId = tenantId_example; // 字串 | 
-final urlId = urlId_example; // 字串 | 
-final id = id_example; // 字串 | 
+final tenantId = tenantId_example; // String | 
+final urlId = urlId_example; // String | 
+final id = id_example; // String | 
+final sso = sso_example; // String | 
 
 try {
-    final result = api_instance.getV2PageReactUsers(tenantId, urlId, id);
+    final result = api_instance.getV2PageReactUsers(tenantId, urlId, id, sso);
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getV2PageReactUsers: $e\n');

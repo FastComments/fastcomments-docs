@@ -1,6 +1,6 @@
 ### Використання автентифікованих API (DefaultApi)
 
-**Важливо:** Ви повинні встановити свій API-ключ у Configuration перед виконанням автентифікованих запитів. Якщо цього не зробити, запити завершаться помилкою 401.
+**Важливо:** Ви маєте встановити свій API-ключ у Configuration перед виконанням автентифікованих запитів. Якщо цього не зробити, запити завершаться помилкою 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -10,7 +10,7 @@ from client.models import CreateAPISSOUserData
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# ОБОВ'ЯЗКОВО: Встановіть свій API-ключ (отримайте його у панелі керування FastComments)
+# ОБОВ'ЯЗКОВО: Встановіть свій API-ключ (отримайте його з панелі керування FastComments)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
 # Створення екземпляра API з налаштованим клієнтом
@@ -38,7 +38,7 @@ except Exception as e:
 
 ### Використання публічних API (PublicApi)
 
-Публічні кінцеві точки не потребують автентифікації:
+Публічні ендпоінти не потребують автентифікації:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Підрахунок коментарів, що очікують на модерацію
+    # Підрахунок коментарів, що очікують модерації
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -122,7 +122,7 @@ sso_token = sso.create_token()
 Модуль `pubsub` дозволяє підписуватися на події коментарів у реальному часі (нові коментарі, голоси, редагування, сповіщення тощо) через WebSocket, повторюючи функціональність `LiveEventSubscriber` з Java SDK FastComments. Він потребує додаткової залежності `pubsub`, яка додає WebSocket-клієнт поверх згенерованого API-клієнта:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Підписник запускає з'єднання у фоновому daemon-потоку, прозоро перепідключається з джиттером і під час повторного підключення завантажує всі пропущені події з кінцевої точки event-log. Передайте необов'язковий колбек `can_see_comments` (`List[str] -> Dict[str, str]`, який повертає ідентифікатори, які користувач НЕ може бачити), щоб відфільтрувати події для коментарів, які користувачеві не дозволено переглядати. Встановіть `disable_live_commenting=True`, щоб зробити `subscribe_to_changes` операцією без дій, яка повертає `None`.
+Підписник запускає з'єднання у фоновому daemon-потоку, прозоро перепідключається з джитером і під час повторного з'єднання завантажує пропущені події з ендпоінта журналу подій. Передайте необов'язковий колбек `can_see_comments` (`List[str] -> Dict[str, str]`, який повертає ідентифікатори, які користувач НЕ може бачити), щоб відфільтрувати події для коментарів, які користувачеві не дозволено переглядати. Встановіть `disable_live_commenting=True`, щоб `subscribe_to_changes` став «порожньою» операцією, що повертає `None`.
 
 ### Типові проблеми
 
 1. **Помилка 401 "missing-api-key"**: Переконайтеся, що ви встановили `config.api_key = {"api_key": "YOUR_KEY"}` перед створенням екземпляра DefaultApi.
-2. **Неправильний клас API**: Використовуйте `DefaultApi` для серверних автентифікованих запитів, `PublicApi` для клієнтських/публічних запитів, а `ModerationApi` для запитів панелі модерації.
+2. **Неправильний клас API**: Використовуйте `DefaultApi` для автентифікованих запитів на сервері, `PublicApi` для клієнтських/публічних запитів, а `ModerationApi` для запитів панелі модерації.
 3. **Помилки імпорту**: Переконайтеся, що ви імпортуєте з правильного модуля:
    - API-клієнт: `from client import ...`
    - Утиліти SSO: `from sso import ...`
-   - Живі підписки: `from pubsub import ...` (потрібна залежність `pubsub`)
+   - Живі підписки: `from pubsub import ...` (потрібна додаткова залежність `pubsub`)

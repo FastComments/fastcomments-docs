@@ -13,17 +13,16 @@
 
 [inline-code-attrs-start title = 'createEmailTemplate उदाहरण'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = "tenant_9f8b7c6d";
+const tenantId: string = '5a2f8c9e1b3d4f6a7b8c9d0e';
 
-const templateBody: CreateEmailTemplateBody = {
-  name: "Weekly Summary",
-  subject: "Your weekly activity report",
-  // वैकल्पिक फ़ील्ड
-  replyTo: "no-reply@myapp.com",
-  htmlContent: "<p>Hello \{{userName}}, here is your summary...</p>"
+const createEmailTemplateBody: CreateEmailTemplateBody = {
+  name: 'New Comment Notification',
+  template: 'Hi \{{commenterName}}, a new comment was posted on \{{pageTitle}}: \{{commentContents}}',
+  subject: 'New comment on \{{pageTitle}}',
+  fromName: 'MyBlog Notifications',
+  fromEmail: 'notifications@myblog.com',
+  isDefaultForNewComments: true
 };
 
-const response: CreateEmailTemplateResponse = await createEmailTemplate(tenantId, templateBody);
-
-console.log(response.template.id);
+const response: CreateEmailTemplateResponse = await createEmailTemplate(tenantId, createEmailTemplateBody);
 [inline-code-end]

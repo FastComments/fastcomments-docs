@@ -11,20 +11,18 @@ Renvoie : [`BulkCreateHashTagsResponse`](https://github.com/FastComments/fastcom
 
 ## Exemple
 
-[inline-code-attrs-start title = 'add_hash_tags_bulk Exemple'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple add_hash_tags_bulk'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params = AddHashTagsBulkParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        bulk_create_hash_tags_body: Some(models::BulkCreateHashTagsBody {
-            tags: vec![
-                models::BulkCreateHashTagsBodyTagsInner {
-                    tag: "news/article".to_string(),
-                },
-            ],
-        }),
-    };
-    let _response: BulkCreateHashTagsResponse = add_hash_tags_bulk(&configuration, params).await?;
-    Ok(())
-}
+let params = AddHashTagsBulkParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    bulk_create_hash_tags_body: Some(models::BulkCreateHashTagsBody {
+        tags: Some(vec![models::BulkCreateHashTagsBodyTagsInner {
+            tag: String::from("rust"),
+            tag_url_id: Some(String::from("rust)),
+        }]),
+    }),
+};
+
+let response = add_hash_tags_bulk(&configuration, params).await?;
+println!("Created {} hashtags", response.results.len());
 [inline-code-end]

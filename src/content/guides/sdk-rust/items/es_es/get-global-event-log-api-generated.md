@@ -5,12 +5,12 @@ userIdWS
 
 ## Parámetros
 
-| Name | Type | Required | Description |
-|------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| user_id_ws | String | Yes |  |
-| start_time | i64 | Yes |  |
+| Nombre | Tipo | Requerido | Descripción |
+|--------|------|-----------|-------------|
+| tenant_id | String | Sí |  |
+| url_id | String | Sí |  |
+| user_id_ws | String | Sí |  |
+| start_time | i64 | Sí |  |
 | end_time | i64 | No |  |
 
 ## Respuesta
@@ -19,17 +19,21 @@ Devuelve: [`GetEventLogResponse`](https://github.com/FastComments/fastcomments-r
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'get_global_event_log Ejemplo'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de get_global_event_log'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_global_event_log(
+    configuration: &configuration::Configuration,
+) -> Result<GetEventLogResponse, Error> {
     let params = GetGlobalEventLogParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        user_id_ws: "user-12345".to_string(),
-        start_time: 1_680_000_000,
-        end_time: Some(1_680_864_000),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/quarterly-earnings-report"),
+        user_id_ws: String::from("user-ws-8f3a2b"),
+        start_time: 1717200000000_i64,
+        end_time: Some(1717286400000_i64),
     };
-    let _response = get_global_event_log(configuration, params).await?;
-    Ok(())
+
+    let response = get_global_event_log(configuration, params).await?;
+
+    Ok(response)
 }
 [inline-code-end]

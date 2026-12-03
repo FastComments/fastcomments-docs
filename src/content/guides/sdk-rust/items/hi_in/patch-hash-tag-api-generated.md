@@ -14,13 +14,16 @@
 
 [inline-code-attrs-start title = 'patch_hash_tag उदाहरण'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = PatchHashTagParams {
-        tenant_id: "acme-corp-tenant".into(),
-        tag: "news/article".into(),
-        update_hash_tag_body: Some(models::UpdateHashTagBody::default()),
-    };
-    let _response = patch_hash_tag(&configuration, params).await?;
-    Ok(())
-}
+let params = PatchHashTagParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    tag: "product-updates".to_string(),
+    update_hash_tag_body: Some(models::UpdateHashTagBody {
+        new_tag: Some("release-notes".to_string()),
+        ..Default::default()
+    }),
+};
+
+let response = patch_hash_tag(&configuration, params).await?;
+
+println!("Updated hash tag: {:?}", response);
 [inline-code-end]

@@ -13,17 +13,16 @@ Devuelve: [`ApiCreateUserBadgeResponse`](https://github.com/FastComments/fastcom
 
 [inline-code-attrs-start title = 'Ejemplo de create_user_badge'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = CreateUserBadgeParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_user_badge_params: models::CreateUserBadgeParams {
-            badge_type: "premium".to_string(),
-            user_id: "user-123".to_string(),
-            description: Some("Top contributor".to_string()),
-            expires_at: None,
-        },
-    };
-    let _response = create_user_badge(&configuration, params).await?;
-    Ok(())
-}
+let params = CreateUserBadgeParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_user_badge_params: models::CreateUserBadgeParams {
+        badge_id: "top-contributor".to_string(),
+        user_id: "user-8f3a2b".to_string(),
+        notify_user: Some(true),
+    },
+};
+
+let response = create_user_badge(&configuration, params).await?;
+
+println!("Badge created: {:?}", response);
 [inline-code-end]

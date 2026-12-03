@@ -1,11 +1,11 @@
 ## Parameters
 
-| Name | Type | Required | Description |
+| Naam | Type | Verplicht | Beschrijving |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| skip | f64 | No |  |
+| tenant_id | String | Ja |  |
+| skip | f64 | Nee |  |
 
-## Respons
+## Response
 
 Retourneert: [`GetQuestionConfigsResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_question_configs_response.rs)
 
@@ -13,12 +13,15 @@ Retourneert: [`GetQuestionConfigsResponse`](https://github.com/FastComments/fast
 
 [inline-code-attrs-start title = 'get_question_configs Voorbeeld'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = GetQuestionConfigsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10.0),
-    };
-    let _response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = GetQuestionConfigsParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    skip: Some(0.0),
+};
+
+let response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;
+
+let status: &ApiStatus = &response.status;
+let question_configs: &Vec<ApiQuestionConfig> = &response.question_configs;
 [inline-code-end]

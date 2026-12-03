@@ -5,31 +5,37 @@ userIdWS
 
 ## Paramètres
 
-| Nom | Type | Obligatoire | Description |
+| Nom | Type | Requis | Description |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
-| user_id_ws | String | Yes |  |
-| start_time | i64 | Yes |  |
-| end_time | i64 | No |  |
+| tenant_id | String | Oui |  |
+| url_id | String | Oui |  |
+| user_id_ws | String | Oui |  |
+| start_time | i64 | Oui |  |
+| end_time | i64 | Non |  |
 
 ## Réponse
 
-Retourne : [`GetEventLogResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_event_log_response.rs)
+Renvoie : [`GetEventLogResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_event_log_response.rs)
 
 ## Exemple
 
 [inline-code-attrs-start title = 'Exemple get_event_log'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_event_log(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_latest_events(configuration: &configuration::Configuration) -> Result<(), Error> {
     let params = GetEventLogParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        url_id: "news/article".to_string(),
-        user_id_ws: "user-12345".to_string(),
-        start_time: 1_640_995_200,
-        end_time: Some(1_640_995_300),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/article-2024-launch"),
+        user_id_ws: String::from("ws-user-88231"),
+        start_time: 1735689600,
+        end_time: Some(1735776000),
     };
-    let _response: GetEventLogResponse = get_event_log(configuration, params).await?;
+
+    let response: GetEventLogResponse = get_event_log(configuration, params).await?;
+
+    for entry in response.events.iter() {
+        println!("event: {} at {}", entry.event_type, entry.timestamp);
+    }
+
     Ok(())
 }
 [inline-code-end]

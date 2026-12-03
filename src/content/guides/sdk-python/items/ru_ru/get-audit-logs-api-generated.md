@@ -1,13 +1,20 @@
 ## Параметры
 
-| Имя | Тип | Местоположение | Обязательно | Описание |
-|------|------|----------------|-------------|----------|
-| tenantId | string | query | Да |  |
-| limit | number | query | Нет |  |
-| skip | number | query | Нет |  |
-| order | string | query | Нет |  |
-| after | number | query | Нет |  |
-| before | number | query | Нет |  |
+| Имя | Тип | Расположение | Обязательный | Описание |
+|------|------|----------|----------|-------------|
+| tenantId | string | query | Да | Арендатор, для которого нужно прочитать журналы аудита. |
+| limit | integer | query | Нет | Сколько записей журнала вернуть. Максимум 10000, по умолчанию 1000. |
+| skip | integer | query | Нет | Сколько записей пропустить, для постраничного вывода. |
+| order | string | query | Нет | Направление сортировки по времени события. По умолчанию DESC (сначала новые). |
+| after | integer | query | Нет |  |
+| before | integer | query | Нет |  |
+| username | string | query | Нет | Возвращать только события, выполненные этим именем пользователя. |
+| ip | string | query | Нет | Возвращать только события с этого IP-адреса. |
+| crudType | string | query | Нет | Возвращать только события этого типа: c, r, u, d или login. |
+| resourceName | string | query | Нет | Возвращать только события для этого ресурса, например User или Moderator. |
+| targetId | string | query | Нет | Возвращать только события, у которых затронутый объект имеет этот id. |
+| target | string | query | Нет | Поиск подстроки без учёта регистра в метке затронутого объекта, например имя пользователя или email. |
+| includeManagedTenants | boolean | query | Нет | Также возвращать события от арендаторов, которыми управляет этот арендатор. |
 
 ## Ответ
 
@@ -24,36 +31,43 @@ from client.models.sortdir import SORTDIR
 from client.rest import ApiException
 from pprint import pprint
 
-# Определение хоста является необязательным и по умолчанию равно https://fastcomments.com
-# См. configuration.py для списка всех поддерживаемых параметров конфигурации.
+# Определение хоста необязательно, по умолчанию используется https://fastcomments.com
+# Список всех поддерживаемых параметров конфигурации см. в configuration.py.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
 # Клиент должен настроить параметры аутентификации и авторизации
-# в соответствии с политикой безопасности сервера API.
-# Ниже приведены примеры для каждого метода аутентификации, используйте пример,
-# который соответствует вашему случаю использования.
+# в соответствии с политикой безопасности API-сервера.
+# Ниже приведены примеры для каждого метода аутентификации — используйте тот,
+# который соответствует вашему сценарию.
 
-# Настройка авторизации с помощью API‑ключа: api_key
+# Настройка авторизации по API-ключу: api_key
 configuration.api_key['api_key'] = os.environ["API_KEY"]
 
-# Раскомментируйте ниже, чтобы задать префикс (например, Bearer) для API‑ключа, если необходимо
+# При необходимости раскомментируйте строку ниже, чтобы задать префикс (например Bearer) для API-ключа
 # configuration.api_key_prefix['api_key'] = 'Bearer'
 
-# Введите контекст с экземпляром клиента API
+# Войдите в контекст с экземпляром API-клиента
 with client.ApiClient(configuration) as api_client:
     # Создайте экземпляр класса API
     api_instance = client.DefaultApi(api_client)
-    tenant_id = 'tenant_id_example' # str | 
-    limit = 3.4 # float |  (optional)
-    skip = 3.4 # float |  (optional)
-    order = client.SORTDIR() # SORTDIR |  (optional)
-    after = 3.4 # float |  (optional)
-    before = 3.4 # float |  (optional)
+    tenant_id = 'tenant_id_example' # str | Арендатор, для которого нужно прочитать журналы аудита.
+    limit = 56 # int | Сколько записей журнала вернуть. Максимум 10000, по умолчанию 1000. (optional)
+    skip = 56 # int | Сколько записей пропустить, для постраничного вывода. (optional)
+    order = client.SORTDIR() # SORTDIR | Направление сортировки по времени события. По умолчанию DESC (сначала новые). (optional)
+    after = 56 # int |  (optional)
+    before = 56 # int |  (optional)
+    username = 'username_example' # str | Возвращать только события, выполненные этим именем пользователя. (optional)
+    ip = 'ip_example' # str | Возвращать только события с этого IP-адреса. (optional)
+    crud_type = 'crud_type_example' # str | Возвращать только события этого типа: c, r, u, d или login. (optional)
+    resource_name = 'resource_name_example' # str | Возвращать только события для этого ресурса, например User или Moderator. (optional)
+    target_id = 'target_id_example' # str | Возвращать только события, у которых затронутый объект имеет этот id. (optional)
+    target = 'target_example' # str | Поиск подстроки без учёта регистра в метке затронутого объекта, например имя пользователя или email. (optional)
+    include_managed_tenants = True # bool | Также возвращать события от арендаторов, которыми управляет этот арендатор. (optional)
 
     try:
-        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before))
+        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before, username=username, ip=ip, crud_type=crud_type, resource_name=resource_name, target_id=target_id, target=target, include_managed_tenants=include_managed_tenants))
         print("The response of DefaultApi->get_audit_logs:\n")
         pprint(api_response)
     except Exception as e:

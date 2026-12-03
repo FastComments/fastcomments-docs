@@ -1,10 +1,11 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| urlId | string | Yes |  |
-| id | string | No |  |
+| tenantId | string | Да |  |
+| urlId | string | Да |  |
+| id | string | Не |  |
+| sso | string = "" | Не |  |
 
 ## Одговор
 
@@ -12,15 +13,18 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Пример deleteV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за deleteV2PageReact'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeReact, httpResp) = client.deleteV2PageReact(
+let (response, httpResponse) = client.deleteV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "react-456",
+  id = "react-98765",
+  sso = ""
 )
 
-if maybeReact.isSome:
-  let react = maybeReact.get()
-  echo react
+if response.isSome:
+  let pageReact = response.get()
+  echo "Page reaction removed: ", pageReact
+else:
+  echo "Failed to remove page reaction: ", httpResponse.status
 [inline-code-end]

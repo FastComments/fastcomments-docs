@@ -1,32 +1,30 @@
 ## 매개변수
 
-| Name | Type | Required | Description |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
 | tenantId | string | 예 |  |
 | tag | string | 예 |  |
-| updateHashTagBody | UpdateHashTagBody | 아니오 |  |
+| updateHashTagBody | UpdateHashTagBody | 아니요 |  |
 
 ## 응답
 
-반환: [`UpdateHashTagResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/UpdateHashTagResponse.ts)
+반환값: [`UpdateHashTagResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/UpdateHashTagResponse.ts)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'patchHashTag 예시'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'patchHashTag 예제'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-(async () => {
-  const tenantId: string = "tenant_12345";
-  const tag: string = "news";
+const tenantId: string = 'demo_muMbxsnPP';
 
-  // 선택적 본문 없이 호출
-  const responseWithoutBody: UpdateHashTagResponse = await patchHashTag(tenantId, tag);
+const updateHashTagBody: UpdateHashTagBody = {
+    newTag: 'support',
+    urlId: 'https://example.com/blog/post-123'
+};
 
-  // 업데이트를 위한 본문 준비
-  const updateBody: UpdateHashTagBody = {
-    name: "Latest News",
-    description: "Tag for the most recent news articles"
-  };
+const result: UpdateHashTagResponse = await patchHashTag(tenantId, 'general', updateHashTagBody);
 
-  const responseWithBody: UpdateHashTagResponse = await patchHashTag(tenantId, tag, updateBody);
-})();
+const status: APIStatus = result.status;
+const updatedTag: APIHashTag = result.hashTag;
+
+const minimalUpdate: UpdateHashTagResponse = await patchHashTag(tenantId, 'bug-reports');
 [inline-code-end]

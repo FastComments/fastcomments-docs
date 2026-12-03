@@ -1,21 +1,28 @@
-## Parameters
+## Parametri
 
 | Naziv | Tip | Lokacija | Obavezno | Opis |
-|------|------|----------|----------|------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | query | Da | Tenant za koji se čitaju audit zapisi. |
+| limit | integer | query | Ne | Koliko zapisa vratiti. Maksimum 10000, zadano 1000. |
+| skip | integer | query | Ne | Koliko zapisa preskočiti, za paginaciju. |
+| order | string | query | Ne | Smjer sortiranja po vremenu događaja. Zadano DESC (najnoviji prvi). |
+| after | integer | query | Ne |  |
+| before | integer | query | Ne |  |
+| username | string | query | Ne | Vrati samo događaje izvedene pod ovim korisničkim imenom. |
+| ip | string | query | Ne | Vrati samo događaje s ove IP adrese. |
+| crudType | string | query | Ne | Vrati samo događaje ovog tipa: c, r, u, d ili login. |
+| resourceName | string | query | Ne | Vrati samo događaje za ovaj resurs, npr. User ili Moderator. |
+| targetId | string | query | Ne | Vrati samo događaje čiji pogođeni objekt ima ovaj id. |
+| target | string | query | Ne | Pretraga podniza bez obzira na velika/mala slova na oznaci pogođenog objekta, npr. korisničko ime ili email. |
+| includeManagedTenants | boolean | query | Ne | Vrati i događaje iz tenanta koje ovaj tenant upravlja. |
 
-## Response
+## Odgovor
 
 Vraća: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomments-python/blob/main/client/models/get_audit_logs_response.py)
 
-## Example
+## Primjer
 
-[inline-code-attrs-start title = 'get_audit_logs Primjer'; type = 'python'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primjer za get_audit_logs'; type = 'python'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import client
 from client.api.default_api import GetAuditLogsOptions
@@ -24,36 +31,43 @@ from client.models.sortdir import SORTDIR
 from client.rest import ApiException
 from pprint import pprint
 
-# Definiranje hosta je opcionalno i zadano je https://fastcomments.com
-# Pogledajte configuration.py za popis svih podržanih konfiguracijskih parametara.
+# Defining the host is optional and defaults to https://fastcomments.com
+# See configuration.py for a list of all supported configuration parameters.
 configuration = client.Configuration(
     host = "https://fastcomments.com"
 )
 
-# Klijent mora konfigurirati parametre autentifikacije i autorizacije
-# u skladu s politikom sigurnosti API poslužitelja.
-# Primjeri za svaku metodu autentifikacije su navedeni u nastavku, koristite primjer koji
-# zadovoljava vaš slučaj korištenja autentifikacije.
+# The client must configure the authentication and authorization parameters
+# in accordance with the API server security policy.
+# Examples for each auth method are provided below, use the example that
+# satisfies your auth use case.
 
-# Konfigurirajte autorizaciju API ključa: api_key
+# Configure API key authorization: api_key
 configuration.api_key['api_key'] = os.environ["API_KEY"]
 
-# Otkomentirajte dolje za postavljanje prefiksa (npr. Bearer) za API ključ, ako je potrebno
+# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
 # configuration.api_key_prefix['api_key'] = 'Bearer'
 
-# Uđite u kontekst s instancom API klijenta
+# Enter a context with an instance of the API client
 with client.ApiClient(configuration) as api_client:
-    # Kreirajte instancu API klase
+    # Create an instance of the API class
     api_instance = client.DefaultApi(api_client)
-    tenant_id = 'tenant_id_example' # str | 
-    limit = 3.4 # float |  (optional)
-    skip = 3.4 # float |  (optional)
-    order = client.SORTDIR() # SORTDIR |  (optional)
-    after = 3.4 # float |  (optional)
-    before = 3.4 # float |  (optional)
+    tenant_id = 'tenant_id_example' # str | The tenant to read audit logs for.
+    limit = 56 # int | How many logs to return. Max 10000, defaults to 1000. (optional)
+    skip = 56 # int | How many logs to skip, for paging. (optional)
+    order = client.SORTDIR() # SORTDIR | Sort direction on the event time. Defaults to DESC (newest first). (optional)
+    after = 56 # int |  (optional)
+    before = 56 # int |  (optional)
+    username = 'username_example' # str | Only return events performed by this username. (optional)
+    ip = 'ip_example' # str | Only return events from this IP address. (optional)
+    crud_type = 'crud_type_example' # str | Only return events of this type: c, r, u, d, or login. (optional)
+    resource_name = 'resource_name_example' # str | Only return events for this resource, e.g. User or Moderator. (optional)
+    target_id = 'target_id_example' # str | Only return events whose affected object has this id. (optional)
+    target = 'target_example' # str | Case-insensitive substring match on the affected object's label, e.g. a username or email. (optional)
+    include_managed_tenants = True # bool | Also return events from tenants this tenant manages. (optional)
 
     try:
-        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before))
+        api_response = api_instance.get_audit_logs(tenant_id, GetAuditLogsOptions(limit=limit, skip=skip, order=order, after=after, before=before, username=username, ip=ip, crud_type=crud_type, resource_name=resource_name, target_id=target_id, target=target, include_managed_tenants=include_managed_tenants))
         print("The response of DefaultApi->get_audit_logs:\n")
         pprint(api_response)
     except Exception as e:

@@ -1,11 +1,13 @@
 ## Parameters
 
-| Name | Type | Location | Required | Description |
+| Naam | Type | Locatie | Verplicht | Beschrijving |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | Ja |  |
+| urlId | string | query | Ja |  |
+| sso | string | query | Nee |  |
+| includeUserInfo | string | query | Nee | Indien ingesteld, worden de gebruikers voor elke react id geretourneerd (avatars en gebruikersnamen). Alleen "public" wordt geaccepteerd, wat privéprofielen weglaat. |
 
-## Respons
+## Response
 
 Retourneert: `GetV2PageReacts`
 
@@ -18,9 +20,11 @@ import 'package:fastcomments_dart/api.dart';
 final api_instance = PublicApi();
 final tenantId = tenantId_example; // String | 
 final urlId = urlId_example; // String | 
+final sso = sso_example; // String | 
+final includeUserInfo = ; // PageReactIncludeUserInfo | Indien ingesteld, worden de gebruikers voor elke react id geretourneerd (avatars en gebruikersnamen). Alleen \"public\" wordt geaccepteerd, wat privéprofielen weglaat.
 
 try {
-    final result = api_instance.getV2PageReacts(tenantId, urlId);
+    final result = api_instance.getV2PageReacts(tenantId, urlId, GetV2PageReactsOptions(sso: sso, includeUserInfo: includeUserInfo));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->getV2PageReacts: $e\n');

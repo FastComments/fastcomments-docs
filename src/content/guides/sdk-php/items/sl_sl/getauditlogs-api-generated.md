@@ -1,15 +1,22 @@
-## Parameters
+## Parametri
 
-| Ime | Tip | Lokacija | Obvezno | Opis |
+| Ime | Vrsta | Lokacija | Obvezno | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | query | Yes |  |
-| limit | number | query | No |  |
-| skip | number | query | No |  |
-| order | string | query | No |  |
-| after | number | query | No |  |
-| before | number | query | No |  |
+| tenantId | string | query | Da | Najemnik, za katerega želimo prebrati revizijske dnevnike. |
+| limit | integer | query | Ne | Koliko dnevnikov vrniti. Največ 10000, privzeto 1000. |
+| skip | integer | query | Ne | Koliko dnevnikov preskočiti, za straničenje. |
+| order | string | query | Ne | Smer razvrščanja po času dogodka. Privzeto DESC (najprej najnovejši). |
+| after | integer | query | Ne |  |
+| before | integer | query | Ne |  |
+| username | string | query | Ne | Vrni samo dogodke, ki jih je izvedel ta uporabnik. |
+| ip | string | query | Ne | Vrni samo dogodke s tega IP naslova. |
+| crudType | string | query | Ne | Vrni samo dogodke te vrste: c, r, u, d ali login. |
+| resourceName | string | query | Ne | Vrni samo dogodke za ta vir, npr. User ali Moderator. |
+| targetId | string | query | Ne | Vrni samo dogodke, kjer ima prizadeti objekt ta id. |
+| target | string | query | Ne | Neobčutljivo na velikost črk ujemanje podniza na oznaki prizadetega objekta, npr. uporabniško ime ali e-pošta. |
+| includeManagedTenants | boolean | query | Ne | Vrni tudi dogodke iz najemnikov, ki jih ta najemnik upravlja. |
 
-## Response
+## Odgovor
 
 Vrne: [`GetAuditLogsResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetAuditLogsResponse.php)
 
@@ -34,13 +41,20 @@ $apiInstance = new FastComments\Client\Api\DefaultApi(
     $config
 );
 
-$tenant_id = 'tenant_id_example'; // string
+$tenant_id = 'tenant_id_example'; // string | Najemnik, za katerega želimo prebrati revizijske dnevnike.
 $options = [
-    'limit' => 3.4, // float
-    'skip' => 3.4, // float
-    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR
-    'after' => 3.4, // float
-    'before' => 3.4, // float
+    'limit' => 56, // int | Koliko dnevnikov vrniti. Največ 10000, privzeto 1000.
+    'skip' => 56, // int | Koliko dnevnikov preskočiti, za straničenje.
+    'order' => new \FastComments\Client\Model\\FastComments\Client\Model\SORTDIR(), // \FastComments\Client\Model\SORTDIR | Smer razvrščanja po času dogodka. Privzeto DESC (najprej najnovejši).
+    'after' => 56, // int
+    'before' => 56, // int
+    'username' => 'username_example', // string | Vrni samo dogodke, ki jih je izvedel ta uporabnik.
+    'ip' => 'ip_example', // string | Vrni samo dogodke s tega IP naslova.
+    'crud_type' => 'crud_type_example', // string | Vrni samo dogodke te vrste: c, r, u, d ali login.
+    'resource_name' => 'resource_name_example', // string | Vrni samo dogodke za ta vir, npr. User ali Moderator.
+    'target_id' => 'target_id_example', // string | Vrni samo dogodke, kjer ima prizadeti objekt ta id.
+    'target' => 'target_example', // string | Neobčutljivo na velikost črk ujemanje podniza na oznaki prizadetega objekta, npr. uporabniško ime ali e-pošta.
+    'include_managed_tenants' => True, // bool | Vrni tudi dogodke iz najemnikov, ki jih ta najemnik upravlja.
 ];
 
 

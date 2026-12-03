@@ -1,24 +1,33 @@
 ## Parameter
 
 | Name | Typ | Erforderlich | Beschreibung |
-|------|------|---------------|--------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+|------|------|----------|-------------|
+| tenant_id | String | Ja |  |
+| id | String | Ja |  |
 
 ## Antwort
 
-Rückgabe: [`ApiGetUserBadgeProgressResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/api_get_user_badge_progress_response.rs)
+Gibt zurück: [`ApiGetUserBadgeProgressResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/api_get_user_badge_progress_response.rs)
 
 ## Beispiel
 
 [inline-code-attrs-start title = 'get_user_badge_progress_by_id Beispiel'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn fetch_badge_progress() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetUserBadgeProgressByIdParams {
-        tenant_id: "acme-corp".to_string(),
-        id: "user-12345".to_string(),
+        tenant_id: String::from("acme-corp-tenant"),
+        id: String::from("user_9f2a7c"),
     };
-    let _response = get_user_badge_progress_by_id(&configuration, params).await?;
+
+    let response: ApiGetUserBadgeProgressResponse =
+        get_user_badge_progress_by_id(&configuration, params).await?;
+
+    if let Some(badge_progress) = &response.badge_progress {
+        println!("Badge progress: {:?}", badge_progress);
+    }
+
     Ok(())
 }
 [inline-code-end]

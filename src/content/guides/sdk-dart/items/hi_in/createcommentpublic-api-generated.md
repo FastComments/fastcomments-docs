@@ -7,6 +7,7 @@
 | broadcastId | string | query | हाँ |  |
 | sessionId | string | query | नहीं |  |
 | sso | string | query | नहीं |  |
+| locale | string | query | नहीं |  |
 
 ## प्रतिक्रिया
 
@@ -25,9 +26,10 @@ final broadcastId = broadcastId_example; // String |
 final commentData = CommentData(); // CommentData | 
 final sessionId = sessionId_example; // String | 
 final sso = sso_example; // String | 
+final locale = locale_example; // String | 
 
 try {
-    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso));
+    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso, locale: locale));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createCommentPublic: $e\n');

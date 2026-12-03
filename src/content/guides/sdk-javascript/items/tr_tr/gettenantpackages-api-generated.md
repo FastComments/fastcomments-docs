@@ -13,18 +13,14 @@ Döndürür: [`GetTenantPackagesResponse`](https://github.com/FastComments/fastc
 
 [inline-code-attrs-start title = 'getTenantPackages Örneği'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-const tenantId: string = '5ad8b1e4-8c1b-4f2a-9d3e-7f6a1b2c3d4e';
+const tenantId: string = '5a1b2c3d4e5f678901234567';
+const skip: number = 0;
 
-// Kiracı paketlerinin ilk sayfasını al
-const response: GetTenantPackagesResponse = await getTenantPackages(tenantId);
-const firstPackage: TenantPackage | undefined = response.packages?.[0];
-if (firstPackage?.id) {
-  console.log(`First package: ${firstPackage.id} - active: ${firstPackage.active}`);
-}
+const response: GetTenantPackagesResponse = await getTenantPackages(tenantId, skip);
 
-// skip kullanarak sonraki sayfayı al
-const skip: number = 10;
-const nextPage: GetTenantPackagesResponse = await getTenantPackages(tenantId, skip);
-const status: APIStatus = nextPage.status;
-console.log(`Fetched ${nextPage.packages?.length ?? 0} packages, status: ${status}`);
+const status: APIStatus = response.status;
+const firstPackage: APITenantPackage = response.packages[0];
+
+console.log(`Durum: ${status.code}`);
+console.log(`Paket adı: ${firstPackage.name}, aylık fiyat: ${firstPackage.priceMonthlyCents}`);
 [inline-code-end]

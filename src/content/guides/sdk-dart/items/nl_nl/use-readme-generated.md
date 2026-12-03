@@ -1,16 +1,16 @@
 ```yaml
 dependencies:
-  fastcomments_dart: ^3.0.0
+  fastcomments_dart: ^4.0.0
 ```
 
-SSO-hulpmiddelen zijn inbegrepen in het pakket (`package:fastcomments_dart/sso/...`).
+SSO-helpers zijn inbegrepen in het pakket (`package:fastcomments_dart/sso/...`).
 
-De client exposeert drie API-klassen:
+De client biedt drie API-klassen aan:
 
-- `DefaultApi` - API-sleutel‑geauthenticeerde methoden voor server‑side gebruik.
-- `PublicApi` - openbare methoden die geen API‑sleutel nodig hebben, veilig voor browsers en
+- `DefaultApi` - met API-sleutel geauthenticeerde methoden voor gebruik aan de serverzijde.
+- `PublicApi` - openbare methoden die geen API-sleutel nodig hebben, veilig voor browser- en
   mobiele clients.
-- `ModerationApi` - een uitgebreide suite van live en snelle moderatie‑API's. Elke `ModerationApi`‑methode accepteert een `sso`‑parameter en kan authenticeren via SSO of een FastComments.com sessie‑cookie.
+- `ModerationApi` - een uitgebreide suite van live en snelle moderatie-API's. Elke `ModerationApi`-methode heeft een `sso`-parameter en kan authenticeren via SSO of een FastComments.com-sessiecookie.
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

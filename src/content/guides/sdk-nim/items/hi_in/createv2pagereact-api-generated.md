@@ -5,11 +5,11 @@
 | tenantId | string | हाँ |  |
 | urlId | string | हाँ |  |
 | id | string | नहीं |  |
-| title | string = "" | नहीं |  |
+| options | CreateV2PageReactOptions | नहीं |  |
 
 ## प्रतिक्रिया
 
-लौटाता है: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
+रिटर्न करता है: [`Option[CreateV1PageReact]`](https://github.com/FastComments/fastcomments-nim/blob/master/client/fastcomments/models/model_create_v1_page_react.nim)
 
 ## उदाहरण
 
@@ -18,11 +18,13 @@
 let (pageResult, httpResponse) = client.createV2PageReact(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "page-456",
-  title = "Breaking News",
+  id = "",
+  options = CreateV2PageReactOptions()
 )
 
 if pageResult.isSome:
-  let page = pageResult.get()
-  # `page` का आवश्यकतानुसार उपयोग करें
+  let reactPage = pageResult.get()
+  echo "पेज रिएक्शन सफलतापूर्वक बनाया गया"
+else:
+  echo "पेज रिएक्शन बनाने में विफल: ", httpResponse.status
 [inline-code-end]

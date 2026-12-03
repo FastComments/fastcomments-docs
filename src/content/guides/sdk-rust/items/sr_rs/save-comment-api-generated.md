@@ -1,7 +1,7 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
-|------|------|----------|------|
+| Назив | Тип | Обавезно | Опис |
+|------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | create_comment_params | models::CreateCommentParams | Да |  |
 | is_live | bool | Не |  |
@@ -15,22 +15,29 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'save_comment Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за save_comment'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let params = SaveCommentParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        create_comment_params: models::CreateCommentParams {
-            body: "Great insights on the latest tech trends.".to_string(),
-            user_id: "user-789".to_string(),
-            ..Default::default()
-        },
-        is_live: Some(true),
-        do_spam_check: Some(true),
-        send_emails: Some(false),
-        populate_notifications: Some(true),
-    };
-    let _response = save_comment(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let create_comment_params = models::CreateCommentParams {
+    url: "https://example.com/news/article/2024-trends".to_string(),
+    page_id: Some("news/article/2024-trends".to_string()),
+    comment: "Really enjoyed this article! Any plans for a follow-up piece?".to_string(),
+    user_name: Some("jane_doe".to_string()),
+    user_email: Some("jane.doe@example.com".to_string()),
+    ..Default::default()
+};
+
+let params = SaveCommentParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    create_comment_params,
+    is_live: Some(true),
+    do_spam_check: Some(true),
+    send_emails: Some(true),
+    populate_notifications: Some(false),
+};
+
+let response: ApiSaveCommentResponse = save_comment(&configuration, params).await?;
+let comment = response.comment.unwrap();
+println!("Saved comment: {:?}", comment.id);
 [inline-code-end]

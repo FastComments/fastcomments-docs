@@ -1,25 +1,30 @@
 ## 參數
 
-| Name | Type | Required | Description |
+| 名稱 | 類型 | 必填 | 說明 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+| tenant_id | String | 是 |  |
+| id | String | 是 |  |
 
 ## 回應
 
-Returns: [`GetTenantUserResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_tenant_user_response.rs)
+回傳：[`GetTenantUserResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_tenant_user_response.rs)
 
 ## 範例
 
 [inline-code-attrs-start title = 'get_tenant_user 範例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let config = configuration::Configuration::default();
-    let params = GetTenantUserParams {
-        tenant_id: "acme-corp-tenant".into(),
-        id: "user-42".into(),
-    };
-    let _response = get_tenant_user(&config, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetTenantUserParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    id: String::from("user-8f3a2b1c"),
+};
+
+let tenant_user: GetTenantUserResponse = get_tenant_user(&configuration, params).await?;
+
+if tenant_user.status == "success" {
+    if let Some(user) = tenant_user.user {
+        println!("Tenant user: {}", user.id.unwrap_or_default());
+    }
 }
 [inline-code-end]

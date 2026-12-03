@@ -5,7 +5,7 @@ afterId
 ## Parametri
 
 | Nome | Tipo | Obbligatorio | Descrizione |
-|------|------|--------------|-------------|
+|------|------|----------|-------------|
 | tenantId | string | Sì |  |
 | afterId | string | No |  |
 | limit | number | No |  |
@@ -17,15 +17,19 @@ Restituisce: [`GetFeedPostsResponse`](https://github.com/FastComments/fastcommen
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio getFeedPosts'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di getFeedPosts'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function loadFeed() {
-  const tenantId: string = '123e4567-e89b-12d3-a456-426614174000';
-  const afterId: string = 'post_987654321';
-  const limit: number = 25;
-  const tags: string[] = ['technology', 'innovation'];
-  const response: GetFeedPostsResponse = await getFeedPosts(tenantId, afterId, limit, tags);
-  console.log(response);
-}
-loadFeed();
+const tenantId: string = 'signin-titan-space';
+
+const response: GetFeedPostsResponse = await getFeedPosts(tenantId, 'post-987654', 20, ['announcement', 'tech']);
+
+const status: APIStatus = response.status;
+
+const posts: APIFeedPost[] = response.posts;
+
+const firstMedia: FeedPostMediaItem | undefined = posts[0]?.media?.[0];
+
+const firstLink: FeedPostLink | undefined = posts[0]?.links?.[0];
+
+console.log(status, posts.length, firstMedia, firstLink);
 [inline-code-end]

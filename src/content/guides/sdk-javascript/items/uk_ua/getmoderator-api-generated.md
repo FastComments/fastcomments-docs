@@ -1,9 +1,9 @@
 ## Параметри
 
 | Назва | Тип | Обов'язковий | Опис |
-|------|------|--------------|------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+|------|------|----------|-------------|
+| tenantId | string | Так |  |
+| id | string | Так |  |
 
 ## Відповідь
 
@@ -13,11 +13,13 @@
 
 [inline-code-attrs-start title = 'Приклад getModerator'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchModerator() {
-  const tenantId: string = "c9f1e2b3-4d5a-6f78-90ab-cdef12345678";
-  const moderatorId: string = "mod-987654";
-  const response: GetModeratorResponse = await getModerator(tenantId, moderatorId);
-  const isActive: boolean | undefined = response.moderator?.isActive;
-  const statusCode: number | undefined = response.status?.code;
-}
+const tenantId: string = '5a1e0f1e2b34e300014a6d32';
+const moderatorId: string = 'mod_8f4b9c2d1a7e';
+
+const response: GetModeratorResponse = await getModerator(tenantId, moderatorId);
+
+const status: APIStatus = response.status;
+const moderator: APIModerator = response.moderator;
+
+console.log(`Moderator ${moderator.name} loaded with status: ${status}`);
 [inline-code-end]

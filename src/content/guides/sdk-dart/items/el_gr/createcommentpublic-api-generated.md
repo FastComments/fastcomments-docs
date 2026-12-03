@@ -1,12 +1,13 @@
 ## Παράμετροι
 
-| Όνομα | Τύπος | Θέση | Απαιτείται | Περιγραφή |
+| Όνομα | Τύπος | Τοποθεσία | Απαιτείται | Περιγραφή |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Ναι |  |
 | urlId | string | query | Ναι |  |
 | broadcastId | string | query | Ναι |  |
 | sessionId | string | query | Όχι |  |
 | sso | string | query | Όχι |  |
+| locale | string | query | Όχι |  |
 
 ## Απάντηση
 
@@ -14,7 +15,7 @@
 
 ## Παράδειγμα
 
-[inline-code-attrs-start title = 'createCommentPublic Παράδειγμα'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα createCommentPublic'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
@@ -25,9 +26,10 @@ final broadcastId = broadcastId_example; // String |
 final commentData = CommentData(); // CommentData | 
 final sessionId = sessionId_example; // String | 
 final sso = sso_example; // String | 
+final locale = locale_example; // String | 
 
 try {
-    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso));
+    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso, locale: locale));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createCommentPublic: $e\n');

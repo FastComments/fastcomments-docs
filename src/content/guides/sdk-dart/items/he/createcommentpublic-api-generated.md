@@ -1,12 +1,13 @@
-## Parameters
+## פרמטרים
 
-| שם | סוג | מיקום | נדרש | תיאור |
+| שם | סוג | מיקום | חובה | תיאור |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | כן |  |
 | urlId | string | query | כן |  |
 | broadcastId | string | query | כן |  |
 | sessionId | string | query | לא |  |
 | sso | string | query | לא |  |
+| locale | string | query | לא |  |
 
 ## תגובה
 
@@ -14,7 +15,7 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'createCommentPublic דוגמה'; type = ''; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-createCommentPublic'; type = ''; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 import 'package:fastcomments_dart/api.dart';
 
@@ -25,9 +26,10 @@ final broadcastId = broadcastId_example; // String |
 final commentData = CommentData(); // CommentData | 
 final sessionId = sessionId_example; // String | 
 final sso = sso_example; // String | 
+final locale = locale_example; // String | 
 
 try {
-    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso));
+    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso, locale: locale));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createCommentPublic: $e\n');

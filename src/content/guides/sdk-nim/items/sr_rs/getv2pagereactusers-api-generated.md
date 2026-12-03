@@ -1,10 +1,11 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
 | tenantId | string | Да |  |
 | urlId | string | Да |  |
 | id | string | Не |  |
+| sso | string = "" | Не |  |
 
 ## Одговор
 
@@ -12,15 +13,18 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'Primer getV2PageReactUsers'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за getV2PageReactUsers'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeResponse, httpResponse) = client.getV2PageReactUsers(
+let (response, httpResponse) = client.getV2PageReactUsers(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "user-456"
+  id = "",
+  sso = ""
 )
 
-if maybeResponse.isSome:
-  let resp = maybeResponse.get()
-  echo resp
+if response.isSome:
+  let reactUsers = response.get()
+  echo "Fetched page reactions users successfully"
+else:
+  echo "Failed to fetch page reaction users: ", httpResponse.status
 [inline-code-end]

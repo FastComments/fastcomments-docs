@@ -5,43 +5,45 @@ urlId
 ## 매개변수
 
 | 이름 | 타입 | 위치 | 필수 | 설명 |
-|------|------|----------|------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| page | integer | query | No |  |
-| direction | string | query | No |  |
-| sso | string | query | No |  |
-| skip | integer | query | No |  |
-| skipChildren | integer | query | No |  |
-| limit | integer | query | No |  |
-| limitChildren | integer | query | No |  |
-| countChildren | boolean | query | No |  |
-| fetchPageForCommentId | string | query | No |  |
-| includeConfig | boolean | query | No |  |
-| countAll | boolean | query | No |  |
-| includei10n | boolean | query | No |  |
-| locale | string | query | No |  |
-| modules | string | query | No |  |
-| isCrawler | boolean | query | No |  |
-| includeNotificationCount | boolean | query | No |  |
-| asTree | boolean | query | No |  |
-| maxTreeDepth | integer | query | No |  |
-| useFullTranslationIds | boolean | query | No |  |
-| parentId | string | query | No |  |
-| searchText | string | query | No |  |
-| hashTags | array | query | No |  |
-| userId | string | query | No |  |
-| customConfigStr | string | query | No |  |
-| afterCommentId | string | query | No |  |
-| beforeCommentId | string | query | No |  |
+|------|------|----------|----------|-------------|
+| tenantId | string | path | 예 |  |
+| urlId | string | query | 예 |  |
+| page | integer | query | 아니요 |  |
+| direction | string | query | 아니요 |  |
+| sso | string | query | 아니요 |  |
+| skip | integer | query | 아니요 |  |
+| skipChildren | integer | query | 아니요 |  |
+| limit | integer | query | 아니요 |  |
+| limitChildren | integer | query | 아니요 |  |
+| countChildren | boolean | query | 아니요 |  |
+| fetchPageForCommentId | string | query | 아니요 |  |
+| includeConfig | boolean | query | 아니요 |  |
+| countAll | boolean | query | 아니요 |  |
+| includei10n | boolean | query | 아니요 |  |
+| locale | string | query | 아니요 |  |
+| modules | string | query | 아니요 |  |
+| isCrawler | boolean | query | 아니요 |  |
+| includeNotificationCount | boolean | query | 아니요 |  |
+| asTree | boolean | query | 아니요 |  |
+| maxTreeDepth | integer | query | 아니요 |  |
+| useFullTranslationIds | boolean | query | 아니요 |  |
+| parentId | string | query | 아니요 |  |
+| searchText | string | query | 아니요 |  |
+| hashTags | array | query | 아니요 |  |
+| userId | string | query | 아니요 |  |
+| customConfigStr | string | query | 아니요 |  |
+| afterCommentId | string | query | 아니요 |  |
+| beforeCommentId | string | query | 아니요 |  |
+| questionId | string | query | 아니요 |  |
+| questionValue | integer | query | 아니요 |  |
 
 ## 응답
 
-Returns: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetCommentsResponseWithPresencePublicComment.php)
+반환값: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetCommentsResponseWithPresencePublicComment.php)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'getCommentsPublic 예시'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'getCommentsPublic 예제'; type = 'php'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <?php
 require_once(__DIR__ . '/vendor/autoload.php');
@@ -49,8 +51,8 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
-    // 사용자 정의 HTTP 클라이언트를 사용하려면 `GuzzleHttp\ClientInterface`를 구현하는 클라이언트를 전달하십시오.
-    // 이는 선택 사항이며 기본적으로 `GuzzleHttp\Client`가 사용됩니다.
+    // 사용자 지정 HTTP 클라이언트를 사용하려면, `GuzzleHttp\ClientInterface`를 구현하는 클라이언트를 전달하세요.
+    // 이는 선택 사항이며, 기본값으로 `GuzzleHttp\Client`가 사용됩니다.
     new GuzzleHttp\Client()
 );
 
@@ -83,6 +85,8 @@ $options = [
     'custom_config_str' => 'custom_config_str_example', // string
     'after_comment_id' => 'after_comment_id_example', // string
     'before_comment_id' => 'before_comment_id_example', // string
+    'question_id' => 'question_id_example', // string
+    'question_value' => 56, // int
 ];
 
 

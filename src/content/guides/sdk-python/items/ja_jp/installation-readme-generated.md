@@ -1,26 +1,26 @@
 ### GitHubからのインストール
 
-リリースタグから直接インストールします（推奨、完全に再現可能）:
+リリースタグから直接インストールします(推奨、完全に再現可能):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0
 ```
 
-ブランチではなくタグを指定することで、ビルドが決定論的になります。同じ形式は `requirements.txt` でも使用できます:
+ブランチではなくタグを指定することで、ビルドを決定論的にします。同じ形式は `requirements.txt` でも使用できます:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0
 ```
 
-タグ付けされた各[GitHubリリース](https://github.com/FastComments/fastcomments-python/releases)には、バイナリ成果物を直接インストールしたい場合に備えて、ビルド済みのwheelも添付されています。
+タグ付けされた各[GitHubリリース](https://github.com/FastComments/fastcomments-python/releases)には、バイナリアーティファクトを直接インストールしたい場合に備えて、ビルド済みのwheelも添付されています。
 
 ### ライブラリの内容
 
-このライブラリには2つのモジュールが含まれています: 生成されたAPIクライアントと、SSOサポートを含む、APIの操作を容易にするための手書きユーティリティを含むコアPythonライブラリです。
+このライブラリには2つのモジュールが含まれています: 生成されたAPIクライアントと、SSOサポートを含むAPIの操作を容易にするための手書きユーティリティを含むコアPythonライブラリです。
 
 - [APIクライアントライブラリドキュメント](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
 - [SSOの例を含むコアライブラリドキュメント](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
 ### 公開APIとセキュアAPI
 
-APIクライアントには、`DefaultApi`、`PublicApi`、`ModerationApi` の3つのクラスがあります。`DefaultApi` にはAPIキーが必要なメソッドが含まれ、`PublicApi` には認証なしでブラウザ/モバイルデバイスなどから直接実行できるメソッドが含まれています。`ModerationApi` は、ライブかつ高速なモデレーションAPIの充実したスイートを提供します。すべての `ModerationApi` メソッドは `sso` パラメータを受け入れ、SSOまたはFastComments.comのセッションCookieによる認証が可能です。
+APIクライアントには、`DefaultApi`、`PublicApi`、`ModerationApi` の3つのクラスがあります。`DefaultApi` にはAPIキーを必要とするメソッドが含まれ、`PublicApi` には認証なしでブラウザ/モバイルデバイスなどから直接実行できるメソッドが含まれています。`ModerationApi` は、ライブかつ高速なモデレーションAPIの充実したスイートを提供します。すべての `ModerationApi` メソッドは `sso` パラメータを受け入れ、SSOまたはFastComments.comのセッションクッキー経由で認証できます。

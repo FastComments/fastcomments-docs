@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Abonnements en direct (PubSub)
 
-Le module `pubsub` vous permet de vous abonner aux événements de commentaires en temps réel (nouveaux commentaires, votes, modifications, notifications, etc.) via un WebSocket, à l'image du `LiveEventSubscriber` du SDK Java FastComments. Il nécessite l'extra `pubsub`, qui ajoute un client WebSocket au client API généré :
+Le module `pubsub` vous permet de vous abonner aux événements de commentaires en temps réel (nouveaux commentaires, votes, modifications, notifications, etc.) via un WebSocket, à l'image du `LiveEventSubscriber` du SDK Java FastComments. Il nécessite l'extra `pubsub`, qui ajoute un client WebSocket par-dessus le client API généré :
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,7 +151,7 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Le subscriber exécute la connexion sur un thread daemon en arrière-plan, se reconnecte de manière transparente avec un jitter, et récupère les événements manqués pendant la déconnexion depuis le point de terminaison event-log lors de la reconnexion. Passez un callback optionnel `can_see_comments` (`List[str] -> Dict[str, str]`, retournant les ids que l'utilisateur ne peut PAS voir) pour filtrer les événements des commentaires que l'utilisateur n'est pas autorisé à consulter. Définissez `disable_live_commenting=True` pour transformer `subscribe_to_changes` en no-op qui retourne `None`.
+Le subscriber exécute la connexion sur un thread daemon en arrière-plan, se reconnecte de manière transparente avec un délai aléatoire (jitter), et récupère les événements manqués pendant la déconnexion depuis le point de terminaison event-log lors de la reconnexion. Passez un callback optionnel `can_see_comments` (`List[str] -> Dict[str, str]`, retournant les identifiants que l'utilisateur ne doit PAS voir) pour filtrer les événements des commentaires que l'utilisateur n'est pas autorisé à consulter. Définissez `disable_live_commenting=True` pour que `subscribe_to_changes` devienne une opération sans effet retournant `None`.
 
 ### Problèmes courants
 

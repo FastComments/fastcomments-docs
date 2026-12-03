@@ -1,21 +1,23 @@
 ## Parameters
 
-| Naam | Type | Vereist | Beschrijving |
+| Naam | Type | Verplicht | Beschrijving |
 |------|------|----------|-------------|
-| tenantId | string | Yes |  |
-| id | string | Yes |  |
+| tenantId | string | Ja |  |
+| id | string | Ja |  |
 
-## Respons
+## Response
 
-Retourneert: [`APIGetUserBadgeResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/APIGetUserBadgeResponse.ts)
+Geeft terug: [`APIGetUserBadgeResponse`](https://github.com/FastComments/fastcomments-sdk-js/blob/main/src/generated/src/models/APIGetUserBadgeResponse.ts)
 
 ## Voorbeeld
 
 [inline-code-attrs-start title = 'getUserBadge Voorbeeld'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function demoGetUserBadge() {
-    const tenantId: string = "tenant-9f8b7c6d";
-    const userId: string = "user-123456";
-    const badgeResponse: APIGetUserBadgeResponse = await getUserBadge(tenantId, userId);
-}
+const tenantId: string = '5a2d4e8f9b1c2d3e4f5a6b7c';
+const badgeId: string = 'badge-top-commenter-2024';
+
+const response: APIGetUserBadgeResponse = await getUserBadge(tenantId, badgeId);
+
+const badge: APIUserBadge = response.badge;
+console.log(`Badge: ${badge.name}, awarded on ${badge.awardedDate}`);
 [inline-code-end]

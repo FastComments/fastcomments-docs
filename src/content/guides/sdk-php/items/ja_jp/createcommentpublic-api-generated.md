@@ -1,16 +1,17 @@
 ## パラメータ
 
-| 名前 | 種類 | 場所 | 必須 | 説明 |
-|------|------|----------|------|------|
+| 名前 | 型 | 場所 | 必須 | 説明 |
+|------|------|----------|----------|-------------|
 | tenantId | string | path | はい |  |
 | urlId | string | query | はい |  |
 | broadcastId | string | query | はい |  |
 | sessionId | string | query | いいえ |  |
 | sso | string | query | いいえ |  |
+| locale | string | query | いいえ |  |
 
 ## レスポンス
 
-Returns: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/SaveCommentsResponseWithPresence.php)
+戻り値: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/SaveCommentsResponseWithPresence.php)
 
 ## 例
 
@@ -23,17 +24,18 @@ require_once(__DIR__ . '/vendor/autoload.php');
 
 $apiInstance = new FastComments\Client\Api\PublicApi(
     // カスタム HTTP クライアントを使用したい場合は、`GuzzleHttp\ClientInterface` を実装したクライアントを渡してください。
-    // これはオプションで、デフォルトでは `GuzzleHttp\Client` が使用されます。
+    // これは省略可能で、デフォルトでは `GuzzleHttp\Client` が使用されます。
     new GuzzleHttp\Client()
 );
 
-$tenant_id = 'tenant_id_example'; // 文字列
-$url_id = 'url_id_example'; // 文字列
-$broadcast_id = 'broadcast_id_example'; // 文字列
+$tenant_id = 'tenant_id_example'; // string
+$url_id = 'url_id_example'; // string
+$broadcast_id = 'broadcast_id_example'; // string
 $comment_data = new \FastComments\Client\Model\CommentData(); // \FastComments\Client\Model\CommentData
 $options = [
-    'session_id' => 'session_id_example', // 文字列
-    'sso' => 'sso_example', // 文字列
+    'session_id' => 'session_id_example', // string
+    'sso' => 'sso_example', // string
+    'locale' => 'locale_example', // string
 ];
 
 

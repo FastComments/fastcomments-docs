@@ -13,20 +13,18 @@ Retourne : [`GetQuestionResultResponse`](https://github.com/FastComments/fastcom
 
 [inline-code-attrs-start title = 'Exemple getQuestionResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async function fetchQuestionResult(): Promise<void> {
-  const tenantId: string = '5a3b8f9c2d1e4a0001aabbcc';
-  const questionId: string = 'q-7892-hflu-survey';
+const tenantId: string = 'fastcomments-prod';
+const questionId: string = 'qst_9f8e7d6c5b4a';
 
-  const response: GetQuestionResultResponse = await getQuestionResult(tenantId, questionId);
+const result: GetQuestionResultResponse = await getQuestionResult(tenantId, questionId);
 
-  const status: APIStatus = response.status;
-  const result: QuestionResult | undefined = response.result;
-  const meta: MetaItem[] | undefined = response.meta;
+const status: APIStatus = result.status;
+const questionResult: APIQuestionResult | undefined = result.questionResult;
+const totalResponses: number = questionResult?.total ?? 0;
 
-  if (result) {
-    console.log(`Question ${result.id} status: ${status}`);
+if (questionResult) {
+  for (const item: MetaItem of questionResult.results) {
+    console.log(`Answer: ${item.answer}, Count: ${item.count}`);
   }
 }
-
-fetchQuestionResult();
 [inline-code-end]

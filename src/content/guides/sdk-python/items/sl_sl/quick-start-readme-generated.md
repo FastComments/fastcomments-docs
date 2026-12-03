@@ -1,6 +1,6 @@
-### Uporaba avtenticiranih API-jev (DefaultApi)
+### Uporaba avtentificiranih API-jev (DefaultApi)
 
-**Pomembno:** Pred izvajanjem avtenticiranih zahtev morate na Configuration nastaviti svoj API ključ. Če tega ne storite, bodo zahteve spodletela z napako 401.
+**Pomembno:** Pred izvajanjem avtentificiranih zahtev morate v Configuration nastaviti svoj API ključ. Če tega ne storite, bodo zahteve spodletele z napako 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -10,14 +10,14 @@ from client.models import CreateAPISSOUserData
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# ZAHTEVANO: Nastavite svoj API ključ (pridobite ga iz svoje FastComments nadzorne plošče)
+# OBVEZNO: Nastavite svoj API ključ (pridobite ga v nadzorni plošči FastComments)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
 # Ustvari API instanco s konfiguriranim odjemalcem
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Zdaj lahko izvajate avtenticirane API klice
+# Zdaj lahko izvajate avtentificirane API klice
 try:
     # Primer: Dodaj SSO uporabnika
     user_data = CreateAPISSOUserData(
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Uporaba nadzorne plošče za moderiranje (ModerationApi)
 
-`ModerationApi` poganja moderatorjevo nadzorno ploščo. Metode se kličejo v imenu moderatorja z posredovanjem `sso` žetona:
+`ModerationApi` poganja nadzorno ploščo moderatorja. Metode se kličejo v imenu moderatorja z posredovanjem `sso` žetona:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -99,7 +99,7 @@ sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 # Generiraj SSO žeton za posredovanje widgetu ali API klicu
 sso_token = sso.create_token()
 
-# Ta žeton uporabi v svojem frontendu ali ga posreduj API klicem
+# Uporabi ta žeton v svoji frontend ali ga posreduj API klicem
 print(f"SSO Token: {sso_token}")
 ```
 
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Žive naročnine (PubSub)
 
-Modul `pubsub` omogoča naročanje na dogodke komentarjev v realnem času (novi komentarji, glasovi, urejanja, obvestila itd.) prek WebSocket, kar odraža `LiveEventSubscriber` iz FastComments Java SDK. Zahteva `pubsub` dodatek, ki doda WebSocket odjemalca na vrhu generiranega API odjemalca:
+Modul `pubsub` omogoča naročanje na dogodke komentarjev v realnem času (novi komentarji, glasovi, urejanja, obvestila itd.) prek WebSocket, kar zrcali `LiveEventSubscriber` iz FastComments Java SDK. Zahteva `pubsub` dodatek, ki doda WebSocket odjemalca na vrhu generiranega API odjemalca:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.2"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v4.0.0"
 ```
 
 ```python
@@ -151,13 +151,13 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-Naročnik izvaja povezavo na ozadnji daemon niti, transparentno se ponovno povezuje z jitterjem, in ob ponovni povezavi pridobi vse dogodke, ki so bili zamujeni med prekinitvijo, iz končne točke event-log. Posredujte neobvezen `can_see_comments` povratni klic (`List[str] -> Dict[str, str]`, ki vrne id-je, ki jih uporabnik NE sme videti), da filtrirate dogodke za komentarje, ki jih uporabnik ne sme ogledovati. Nastavite `disable_live_commenting=True`, da `subscribe_to_changes` postane no-op, ki vrne `None`.
+Naročnik poganja povezavo na ozadnji demonski niti, transparentno se ponovno povezuje z naključnim zamikom (jitter) in ob ponovni povezavi pridobi vse dogodke, ki so bili zamujeni med prekinitvijo, s končne točke event-log. Posredujte neobvezen povratni klic `can_see_comments` (`List[str] -> Dict[str, str]`, ki vrne id-je, ki jih uporabnik NE sme videti), da filtrirate dogodke za komentarje, ki jih uporabnik ne sme ogledati. Nastavite `disable_live_commenting=True`, da postane `subscribe_to_changes` neoperativen in vrne `None`.
 
 ### Pogoste težave
 
 1. **Napaka 401 "missing-api-key"**: Poskrbite, da nastavite `config.api_key = {"api_key": "YOUR_KEY"}` pred ustvarjanjem instance DefaultApi.
-2. **Napačen API razred**: Uporabite `DefaultApi` za strežniške avtenticirane zahteve, `PublicApi` za odjemalske/javne zahteve, in `ModerationApi` za zahteve moderatorjeve nadzorne plošče.
+2. **Napačen API razred**: Uporabite `DefaultApi` za strežniške avtentificirane zahteve, `PublicApi` za odjemalske/javne zahteve in `ModerationApi` za zahteve nadzorne plošče moderatorja.
 3. **Napake pri uvozu**: Poskrbite, da uvažate iz pravega modula:
    - API odjemalec: `from client import ...`
    - SSO pripomočki: `from sso import ...`
-   - Žive naročnine: `from pubsub import ...` (potreben je `pubsub` dodatek)
+   - Žive naročnine: `from pubsub import ...` (potreben je dodatek `pubsub`)

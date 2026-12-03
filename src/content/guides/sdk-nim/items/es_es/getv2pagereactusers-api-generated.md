@@ -1,10 +1,11 @@
 ## Parámetros
 
-| Nombre | Tipo | Obligatorio | Descripción |
+| Nombre | Tipo | Requerido | Descripción |
 |------|------|----------|-------------|
 | tenantId | string | Sí |  |
 | urlId | string | Sí |  |
 | id | string | No |  |
+| sso | string = "" | No |  |
 
 ## Respuesta
 
@@ -12,15 +13,18 @@ Devuelve: [`Option[GetV2PageReactUsersResponse]`](https://github.com/FastComment
 
 ## Ejemplo
 
-[inline-code-attrs-start title = 'Ejemplo getV2PageReactUsers'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de getV2PageReactUsers'; type = 'nim'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-let (maybeResponse, httpResponse) = client.getV2PageReactUsers(
+let (response, httpResponse) = client.getV2PageReactUsers(
   tenantId = "my-tenant-123",
   urlId = "news/article-title",
-  id = "user-456"
+  id = "",
+  sso = ""
 )
 
-if maybeResponse.isSome:
-  let resp = maybeResponse.get()
-  echo resp
+if response.isSome:
+  let reactUsers = response.get()
+  echo "Fetched page reactions users successfully"
+else:
+  echo "Failed to fetch page reaction users: ", httpResponse.status
 [inline-code-end]

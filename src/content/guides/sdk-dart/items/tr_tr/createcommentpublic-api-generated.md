@@ -1,16 +1,17 @@
 ## Parametreler
 
-| Ad | Tip | Konum | Gerekiyor | Açıklama |
+| Ad | Tür | Konum | Zorunlu | Açıklama |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
-| broadcastId | string | query | Yes |  |
-| sessionId | string | query | No |  |
-| sso | string | query | No |  |
+| tenantId | string | path | Evet |  |
+| urlId | string | query | Evet |  |
+| broadcastId | string | query | Evet |  |
+| sessionId | string | query | Hayır |  |
+| sso | string | query | Hayır |  |
+| locale | string | query | Hayır |  |
 
 ## Yanıt
 
-Returns: `SaveCommentsResponseWithPresence`
+Döndürür: `SaveCommentsResponseWithPresence`
 
 ## Örnek
 
@@ -25,9 +26,10 @@ final broadcastId = broadcastId_example; // String |
 final commentData = CommentData(); // CommentData | 
 final sessionId = sessionId_example; // String | 
 final sso = sso_example; // String | 
+final locale = locale_example; // String | 
 
 try {
-    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso));
+    final result = api_instance.createCommentPublic(tenantId, urlId, broadcastId, commentData, CreateCommentPublicOptions(sessionId: sessionId, sso: sso, locale: locale));
     print(result);
 } catch (e) {
     print('Exception when calling PublicApi->createCommentPublic: $e\n');

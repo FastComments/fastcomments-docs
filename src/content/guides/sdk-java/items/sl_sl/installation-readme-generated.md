@@ -1,6 +1,6 @@
 ### Maven
 
-V POM datoteko vašega projekta dodajte Repsy repozitorij:
+Dodajte Repsy repozitorij v POM vašega projekta:
 
 ```xml
 <repositories>
@@ -16,32 +16,32 @@ Nato dodajte odvisnosti, ki jih potrebujete:
 
 ```xml
 <dependencies>
-    <!-- API odjemalec -->
+    <!-- API Client -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
-    <!-- Osnovna knjižnica (vključuje SSO) -->
+    <!-- Core Library (includes SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
-    <!-- PubSub knjižnica (za dogodke v živo) -->
+    <!-- PubSub Library (for live events) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
 
 ### Gradle
 
-V datoteko build.gradle dodajte Repsy repozitorij:
+Dodajte Repsy repozitorij v datoteko build.gradle:
 
 ```groovy
 repositories {
@@ -52,29 +52,29 @@ repositories {
 }
 
 dependencies {
-    // API odjemalec
-    implementation "com.fastcomments:client:3.1.2"
+    // API Client
+    implementation "com.fastcomments:client:4.0.0"
     
-    // Osnovna knjižnica (vključuje SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    // Core Library (includes SSO)
+    implementation "com.fastcomments:core:4.0.0"
     
-    // PubSub knjižnica (za dogodke v živo)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    // PubSub Library (for live events)
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
 ### Vsebina knjižnice
 
-Ta knjižnica vsebuje tri module. Generiranega odjemalca API-ja, osnovno Java knjižnico, ki vsebuje ročno napisane pripomočke
+Ta knjižnica vsebuje tri module. Generiranega odjemalca API, osnovno Java knjižnico, ki vsebuje ročno napisane pripomočke
 za lažje delo z API-jem, ter modul `pubsub`, ki je knjižnica za naročanje na vire sprememb.
 
-- [Dokumentacija knjižnice API odjemalca](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
+- [Dokumentacija odjemalca API](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
 - [Dokumentacija osnovne knjižnice, vključno s primeri SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
 - [Dokumentacija knjižnice PubSub](https://github.com/FastComments/fastcomments-java/blob/main/pubsub/README.md)
 
-### Javni v primerjavi z zavarovanimi API-ji
+### Javni ali zavarovani API-ji
 
-Za odjemalca API-ja obstajajo trije razredi: `DefaultApi`, `PublicApi` in `ModerationApi`. `DefaultApi` vsebuje metode, ki zahtevajo vaš API ključ, `PublicApi` pa vsebuje metode,
-ki jih je mogoče klicati neposredno iz brskalnika/mobilne naprave/ipd. brez overjanja.
+Za odjemalca API obstajajo trije razredi: `DefaultApi`, `PublicApi` in `ModerationApi`. `DefaultApi` vsebuje metode, ki zahtevajo vaš API ključ, `PublicApi` pa vsebuje metode,
+ki jih je mogoče klicati neposredno iz brskalnika/mobilne naprave itd. brez overjanja.
 
-`ModerationApi` ponuja obsežen nabor API-jev za moderiranje v živo in hitro moderiranje. Vsaka metoda `ModerationApi` sprejme parameter `sso` in se lahko overi prek SSO ali piškotka seje FastComments.com.
+`ModerationApi` ponuja obsežen nabor živih in hitrih API-jev za moderiranje. Vsaka metoda `ModerationApi` sprejme parameter `sso` in se lahko overi prek SSO ali piškotka seje FastComments.com.

@@ -1,0 +1,51 @@
+Batch послови закупца (увози, извози, миграције страница...), од најновијих.
+
+## Параметри
+
+| Назив | Тип | Локација | Обавезно | Опис |
+|------|------|----------|----------|-------------|
+| tenantId | string | query | Да |  |
+| type | string | query | Не | Само послови овог типа, на пример migrate-pages. |
+| status | string | query | Не | Само послови у овом статусу: requested, running, success или failed. |
+| skip | integer | query | Не | Колико послова треба прескочити, за пагинацију. |
+
+## Одговор
+
+Враћа: [`GetBatchJobsAPIResponse`](https://github.com/FastComments/fastcomments-php/blob/main/lib/Model/GetBatchJobsAPIResponse.php)
+
+## Пример
+
+[inline-code-attrs-start title = 'getBatchJobs пример'; type = 'php'; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+<?php
+require_once(__DIR__ . '/vendor/autoload.php');
+
+
+// Configure API key authorization: api_key
+$config = FastComments\Client\Configuration::getDefaultConfiguration()->setApiKey('x-api-key', 'YOUR_API_KEY');
+// Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
+// $config = FastComments\Client\Configuration::getDefaultConfiguration()->setApiKeyPrefix('x-api-key', 'Bearer');
+
+
+$apiInstance = new FastComments\Client\Api\DefaultApi(
+    // If you want use custom http client, pass your client which implements `GuzzleHttp\ClientInterface`.
+    // This is optional, `GuzzleHttp\Client` will be used as default.
+    new GuzzleHttp\Client(),
+    $config
+);
+
+$tenant_id = 'tenant_id_example'; // string
+$options = [
+    'type' => 'type_example', // string | Само послови овог типа, на пример migrate-pages.
+    'status' => 'status_example', // string | Само послови у овом статусу: requested, running, success или failed.
+    'skip' => 56, // int | Колико послова треба прескочити, за пагинацију.
+];
+
+
+try {
+    $result = $apiInstance->getBatchJobs($tenant_id, $options);
+    print_r($result);
+} catch (Exception $e) {
+    echo 'Exception when calling DefaultApi->getBatchJobs: ', $e->getMessage(), PHP_EOL;
+}
+[inline-code-end]

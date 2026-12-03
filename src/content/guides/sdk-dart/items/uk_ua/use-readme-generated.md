@@ -1,15 +1,15 @@
 ```yaml
-dependencies:
-  fastcomments_dart: ^3.0.0
+залежності:
+  fastcomments_dart: ^4.0.0
 ```
 
-Помічники SSO включені в пакет (`package:fastcomments_dart/sso/...`).
+Помічники SSO включені до пакета (`package:fastcomments_dart/sso/...`).
 
 Клієнт надає три класи API:
 
-- `DefaultApi` - методи, автентифіковані API-ключем, для використання на сервері.
-- `PublicApi` - публічні методи, які не потребують API-ключа, безпечні для браузера та мобільних клієнтів.
-- `ModerationApi` - обширний набір живих та швидких API модерації. Кожен метод `ModerationApi` приймає параметр `sso` і може автентифікуватися через SSO або cookie сесії FastComments.com.
+- `DefaultApi` - методи з автентифікацією за API-ключем для використання на стороні сервера.
+- `PublicApi` - публічні методи, які не потребують API-ключа та є безпечними для браузерних і мобільних клієнтів.
+- `ModerationApi` - розширений набір API для живої та швидкої модерації. Кожен метод `ModerationApi` приймає параметр `sso` і може автентифікуватися через SSO або cookie сесії FastComments.com.
 
 ```dart
 import 'package:fastcomments_dart/api.dart';

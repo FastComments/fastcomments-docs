@@ -20,21 +20,21 @@
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>client</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- Core Library (includes SSO) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>core</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
     
     <!-- PubSub Library (for live events) -->
     <dependency>
         <groupId>com.fastcomments</groupId>
         <artifactId>pubsub</artifactId>
-        <version>3.1.2</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,20 +53,20 @@ repositories {
 
 dependencies {
     // API Client
-    implementation "com.fastcomments:client:3.1.2"
+    implementation "com.fastcomments:client:4.0.0"
     
     // Core Library (includes SSO)
-    implementation "com.fastcomments:core:3.1.2"
+    implementation "com.fastcomments:core:4.0.0"
     
     // PubSub Library (for live events)
-    implementation "com.fastcomments:pubsub:3.1.2"
+    implementation "com.fastcomments:pubsub:4.0.0"
 }
 ```
 
 ### Съдържание на библиотеката
 
 Тази библиотека съдържа три модула: генерирания API клиент, основната Java библиотека, която съдържа ръчно написани помощни инструменти
-за улесняване на работата с API-то, и модула `pubsub`, който е библиотека за абонамент за емисии с промени.
+за по-лесна работа с API, и модула `pubsub`, който е библиотека за абонамене за емисии с промени.
 
 - [Документация на API клиентската библиотека](https://github.com/FastComments/fastcomments-java/blob/main/client/README.md)
 - [Документация на основната библиотека, включително примери за SSO](https://github.com/FastComments/fastcomments-java/blob/main/core/README.md)
@@ -77,4 +77,4 @@ dependencies {
 За API клиента има три класа: `DefaultApi`, `PublicApi` и `ModerationApi`. `DefaultApi` съдържа методи, които изискват вашия API ключ, а `PublicApi` съдържа методи,
 които могат да се извикват директно от браузър/мобилно устройство и т.н. без автентикация.
 
-`ModerationApi` предоставя обширен набор от API за бърза модерация в реално време. Всеки метод на `ModerationApi` приема параметър `sso` и може да се автентикира чрез SSO или чрез сесийна бисквитка на FastComments.com.
+`ModerationApi` предоставя обширен набор от живи и бързи API за модерация. Всеки метод на `ModerationApi` приема параметър `sso` и може да се автентикира чрез SSO или чрез сесийна бисквитка на FastComments.com.
