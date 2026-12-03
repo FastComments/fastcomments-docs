@@ -1,0 +1,7 @@
+{
+  "method": "patch_sso_user",
+  "signatureHash": "d645a7c73cd9dc10eff98154ed45dc402d10770d2bfef616d4c8403ff793b67e",
+  "generatedAt": "2026-12-03T21:00:59.684Z",
+  "codeExample": "let params = PatchSsoUserParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    id: \"user-84293\".to_string(),\n    update_apisso_user_data: models::UpdateApissoUserData {\n        username: Some(\"jane.doe\".to_string()),\n        email: Some(\"jane.doe@acmecorp.com\".to_string()),\n        avatar_url: Some(\"https://cdn.acmecorp.com/avatars/janedoe.png\".to_string()),\n        display_name: Some(\"Jane Doe\".to_string()),\n    },\n    update_comments: Some(true),\n};\n\nlet response: PatchSsoUserApiResponse = patch_sso_user(&configuration, params).await?;\n\nprintln!(\"Updated SSO user: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_page_by_urlid",
+  "signatureHash": "ba386809a60ea6a555bb52d48bfd4e42982005e246be723b593ee0fb23cfa5c3",
+  "generatedAt": "2026-12-03T21:00:59.213Z",
+  "codeExample": "async fn fetch_page_example() -> Result<(), Error> {\n    let params = GetPageByUrlidParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        url_id: String::from(\"news/fastcomments-integration-guide\"),\n    };\n\n    let response: GetPageByUrlidApiResponse =\n        get_page_by_urlid(&configuration, params).await?;\n\n    let page: &ApiPage = &response.page;\n    println!(\n        \"Page {} has {} comments\",\n        page.url,\n        page.comment_count.unwrap_or(0)\n    );\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

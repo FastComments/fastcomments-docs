@@ -1,0 +1,7 @@
+{
+  "method": "add_sso_user",
+  "signatureHash": "47f8d3cd4095d71f251bc7f1bcbf59737425d5bd2a1c93654d3cadcfa370fad6",
+  "generatedAt": "2026-12-03T21:00:59.570Z",
+  "codeExample": "async fn create_sso_user_example() -> Result<AddSsoUserApiResponse, Error> {\n    let configuration = configuration::Configuration::default();\n\n    let sso_user_data = models::CreateApissoUserData {\n        email: Some(\"jane.doe@acme-corp.com\".to_string()),\n        username: Some(\"jdoe\".to_string()),\n        avatar: Some(\"https://cdn.acme-corp.com/avatars/jdoe.png\".to_string()),\n        display_name: Some(\"Jane Doe\".to_string()),\n        verified: Some(true),\n        ..Default::default()\n    };\n\n    let params = AddSsoUserParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        create_apisso_user_data: sso_user_data,\n    };\n\n    add_sso_user(&configuration, params).await\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

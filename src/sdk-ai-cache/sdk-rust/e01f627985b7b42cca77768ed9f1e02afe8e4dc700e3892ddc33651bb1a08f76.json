@@ -1,0 +1,7 @@
+{
+  "method": "add_page",
+  "signatureHash": "e01f627985b7b42cca77768ed9f1e02afe8e4dc700e3892ddc33651bb1a08f76",
+  "generatedAt": "2026-12-03T21:00:59.219Z",
+  "codeExample": "let params = AddPageParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_api_page_data: models::CreateApiPageData {\n        url: \"https://acme-corp.com/blog/rust-async-patterns\".to_string(),\n        page_id: Some(\"blog/rust-async-patterns\".to_string()),\n        title: Some(\"Rust Async Patterns in Production\".to_string()),\n        description: Some(\"A deep dive into async Rust patterns\".to_string()),\n    },\n};\n\nlet response = add_page(&configuration, params).await?;\nprintln!(\"Created page: {:?}\", response.page);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

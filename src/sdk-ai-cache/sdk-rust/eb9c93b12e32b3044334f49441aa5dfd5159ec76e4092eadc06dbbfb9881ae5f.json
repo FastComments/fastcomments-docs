@@ -1,0 +1,7 @@
+{
+  "method": "delete_sso_user",
+  "signatureHash": "eb9c93b12e32b3044334f49441aa5dfd5159ec76e4092eadc06dbbfb9881ae5f",
+  "generatedAt": "2026-12-03T21:00:59.085Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = DeleteSsoUserParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    id: \"user-8f3a21c4\".to_string(),\n    delete_comments: Some(true),\n    comment_delete_mode: Some(\"hard-delete\".to_string()),\n};\n\nlet response: DeleteSsoUserApiResponse = delete_sso_user(&configuration, params).await?;\nprintln!(\"Deleted SSO user: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

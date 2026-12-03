@@ -1,0 +1,7 @@
+{
+  "method": "get_sso_users",
+  "signatureHash": "12782e603377b51d9fabf9b03b57a617f2b1b37410c0dc9e015d9326e36c3cfb",
+  "generatedAt": "2026-12-03T21:00:59.310Z",
+  "codeExample": "async fn fetch_sso_users_example() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetSsoUsersParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        skip: Some(0),\n    };\n\n    let response: GetSsoUsersResponse = get_sso_users(&configuration, params).await?;\n\n    for user in response.users.iter() {\n        let sso_user: &ApissoUser = &user.user;\n        println!(\"SSO user id: {} email: {}\", sso_user.id, sso_user.email);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

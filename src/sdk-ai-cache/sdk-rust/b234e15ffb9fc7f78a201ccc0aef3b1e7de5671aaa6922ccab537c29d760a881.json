@@ -1,0 +1,7 @@
+{
+  "method": "get_pages",
+  "signatureHash": "b234e15ffb9fc7f78a201ccc0aef3b1e7de5671aaa6922ccab537c29d760a881",
+  "generatedAt": "2026-12-03T21:00:59.073Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetPagesParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n};\n\nlet response: GetPagesApiResponse = get_pages(&configuration, params).await?;\n\nfor page in response.pages {\n    println!(\"Page URL: {}\", page.url);\n    println!(\"Total Comments: {}\", page.total_comment_count);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_sso_user_by_email",
+  "signatureHash": "86fc6ffe06cc18dabbfe9455b357bf787c34fd87fe7375eee91a5dfaddb50c01",
+  "generatedAt": "2026-12-03T21:00:59.389Z",
+  "codeExample": "async fn fetch_sso_user_demo() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetSsoUserByEmailParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        email: \"jane.doe@acmecorp.com\".to_string(),\n    };\n\n    let response: GetSsoUserByEmailApiResponse =\n        get_sso_user_by_email(&configuration, params).await?;\n\n    if let Some(sso_user) = response.sso_user {\n        println!(\n            \"SSO user {} has email {}\",\n            sso_user.id.unwrap_or_default(),\n            sso_user.email.unwrap_or_default()\n        );\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

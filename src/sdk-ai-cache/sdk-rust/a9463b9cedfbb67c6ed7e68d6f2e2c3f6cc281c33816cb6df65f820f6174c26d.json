@@ -1,0 +1,7 @@
+{
+  "method": "get_tenant_daily_usages",
+  "signatureHash": "a9463b9cedfbb67c6ed7e68d6f2e2c3f6cc281c33816cb6df65f820f6174c26d",
+  "generatedAt": "2026-12-03T21:00:59.405Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetTenantDailyUsagesParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    year_number: Some(2024.0),\n    month_number: Some(6.0),\n    day_number: Some(15.0),\n    skip: Some(0.0),\n};\n\nlet usage_response = get_tenant_daily_usages(&configuration, params).await?;\n\nfor usage in usage_response.usages.unwrap_or_default() {\n    println!(\n        \"date: {}, views: {}, comments: {}\",\n        usage.date.unwrap_or_default(),\n        usage.page_views.unwrap_or_default(),\n        usage.comment_count.unwrap_or_default()\n    );\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}
