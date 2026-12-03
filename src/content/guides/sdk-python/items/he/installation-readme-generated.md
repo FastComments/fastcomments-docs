@@ -1,26 +1,26 @@
-### התקנה מ‑GitHub
+### התקנה מ-GitHub
 
-התקנה ישירה מתג שחרור (מומלץ, ניתן לשחזור מלא):
+התקינו ישירות מתג גרסה (מומלץ, ניתן לשחזור מלא):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-קבעו את התג במקום סניף כדי שהבניות יהיו דטרמיניסטיות. הצורה הזו עובדת גם ב‑`requirements.txt`:
+הצמידו את התג ולא ענף כדי שהבניות יהיו דטרמיניסטיות. אותה צורה עובדת גם ב-`requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-כל תוית של [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) כולל גם גלגל (wheel) שנבנה מצורף אם אתם מעדיפים להתקין ארטיפקט בינארי ישירות.
+לכל [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) עם תג יש גם קובץ wheel בנוי מצורף, אם אתם מעדיפים להתקין ישירות חבילה בינארית.
 
 ### תוכן הספרייה
 
-ספרייה זו מכילה שני מודולים: לקוח ה‑API שנוצר והספרייה המרכזית של Python שמכילה כלים שנכתבו ידנית כדי להקל על העבודה עם ה‑API, כולל תמיכה ב‑SSO.
+ספרייה זו מכילה שני מודולים: את לקוח ה-API המחולל ואת ספריית הליבה של Python, המכילה כלים שנכתבו באופן ידני כדי להקל על העבודה עם ה-API, כולל תמיכה ב-SSO.
 
-- [API Client Library Docs](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [תיעוד ספריית לקוח ה-API](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
+- [תיעוד ספריית הליבה, כולל דוגמאות SSO](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### API ציבוריים מול מאובטחים
+### ממשקי API ציבוריים מול מאובטחים
 
-ללקוח ה‑API יש שלוש מחלקות: `DefaultApi`, `PublicApi`, ו‑`ModerationApi`. ה‑`DefaultApi` מכילה שיטות הדורשות מפתח API שלכם, וה‑`PublicApi` מכילה שיטות שניתן לקרוא להן ישירות מדפדפן/מכשיר נייד/וכו׳ ללא אימות. ה‑`ModerationApi` מספקת סדרה רחבה של API מודרציה בזמן אמת ומהירה. כל שיטה ב‑`ModerationApi` מקבלת פרמטר `sso` ויכולה לאמת באמצעות SSO או קובץ cookie של session ב‑FastComments.com.
+בלקוח ה-API ישנן שלוש מחלקות: `DefaultApi`, `PublicApi` ו-`ModerationApi`. ה-`DefaultApi` מכיל שיטות הדורשות את מפתח ה-API שלכם, וה-`PublicApi` מכיל שיטות שניתן לקרוא להן ישירות מדפדפן/מכשיר נייד וכדומה ללא אימות. ה-`ModerationApi` מספק חבילה נרחבת של ממשקי API לניהול חי ומהיר. כל שיטה ב-`ModerationApi` מקבלת פרמטר `sso` ויכולה לבצע אימות באמצעות SSO או קוקי סשן של FastComments.com.

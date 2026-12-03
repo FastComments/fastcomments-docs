@@ -1,9 +1,11 @@
 ## Parametry
 
-| Nazwa | Typ | Lokalizacja | Wymagane | Opis |
+| Nazwa | Typ | Lokalizacja | Wymagany | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Tak |  |
 | urlId | string | query | Tak |  |
+| sso | string | query | Nie |  |
+| includeUserInfo | string | query | Nie | Po ustawieniu zwraca użytkowników, którzy polubili stronę (awatary i nazwy użytkowników). Akceptowana jest tylko wartość "public", która pomija profile prywatne. |
 
 ## Odpowiedź
 
@@ -25,15 +27,17 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (optional)
+	includeUserInfo := openapiclient.PageReactIncludeUserInfo("public") // PageReactIncludeUserInfo | Po ustawieniu zwraca użytkowników, którzy polubili stronę (awatary i nazwy użytkowników). Akceptowana jest tylko wartość \"public\", która pomija profile prywatne. (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV1PageLikes(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV1PageLikes(context.Background(), tenantId).UrlId(urlId).Sso(sso).IncludeUserInfo(includeUserInfo).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV1PageLikes``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// odpowiedź z `GetV1PageLikes`: GetV1PageLikes
+	// response from `GetV1PageLikes`: GetV1PageLikes
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetV1PageLikes`: %v\n", resp)
 }
 [inline-code-end]

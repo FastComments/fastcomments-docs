@@ -1,10 +1,11 @@
 ## Parametri
 
-| Name | Type | Location | Required | Description |
+| Nome | Tipo | Posizione | Obbligatorio | Descrizione |
 |------|------|----------|----------|-------------|
-| tenantId | string | percorso | Sì |  |
+| tenantId | string | path | Sì |  |
 | urlId | string | query | Sì |  |
 | id | string | query | Sì |  |
+| sso | string | query | No |  |
 
 ## Risposta
 
@@ -24,18 +25,19 @@ import (
 )
 
 func main() {
-	tenantId := "tenantId_example" // stringa | 
-	urlId := "urlId_example" // stringa | 
-	id := "id_example" // stringa | 
+	tenantId := "tenantId_example" // string | 
+	urlId := "urlId_example" // string | 
+	id := "id_example" // string | 
+	sso := "sso_example" // string |  (opzionale)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV2PageReactUsers(context.Background(), tenantId).UrlId(urlId).Id(id).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV2PageReactUsers(context.Background(), tenantId).UrlId(urlId).Id(id).Sso(sso).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV2PageReactUsers``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// risposta da `GetV2PageReactUsers`: GetV2PageReactUsersResponse
+	// response from `GetV2PageReactUsers`: GetV2PageReactUsersResponse
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetV2PageReactUsers`: %v\n", resp)
 }
 [inline-code-end]

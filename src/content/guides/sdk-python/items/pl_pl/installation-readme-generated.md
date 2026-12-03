@@ -1,26 +1,26 @@
 ### Instalacja z GitHub
 
-Instaluj bezpośrednio z tagu wydania (zalecane, w pełni odtwarzalne):
+Zainstaluj bezpośrednio z tagu wydania (zalecane, w pełni odtwarzalne):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Zablokuj tag zamiast gałęzi, aby kompilacje były deterministyczne. Ten sam format działa w `requirements.txt`:
+Przypinaj tag zamiast gałęzi, aby buildy były deterministyczne. Ta sama forma działa w `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Każde otagowane [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) ma również dołączony zbudowany plik wheel, jeśli wolisz zainstalować binarny artefakt bezpośrednio.
+Każde otagowane [wydanie GitHub](https://github.com/FastComments/fastcomments-python/releases) zawiera również załączony zbudowany wheel, jeśli wolisz zainstalować artefakt binarny bezpośrednio.
 
 ### Zawartość biblioteki
 
-Ta biblioteka zawiera dwa moduły: wygenerowanego klienta API oraz podstawową bibliotekę Pythona, która zawiera ręcznie napisane narzędzia ułatwiające pracę z API, w tym obsługę SSO.
+Ta biblioteka zawiera dwa moduły: wygenerowanego klienta API oraz podstawową bibliotekę Pythona, która zawiera ręcznie pisane narzędzia ułatwiające pracę z API, w tym obsługę SSO.
 
 - [Dokumentacja biblioteki klienta API](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
 - [Dokumentacja biblioteki podstawowej, w tym przykłady SSO](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### Publiczne vs zabezpieczone API
+### API publiczne vs zabezpieczone
 
-Dla klienta API dostępne są trzy klasy, `DefaultApi`, `PublicApi` i `ModerationApi`. `DefaultApi` zawiera metody wymagające klucza API, a `PublicApi` zawiera metody, które mogą być wywoływane bezpośrednio z przeglądarki/urządzenia mobilnego/etc. bez uwierzytelnienia. `ModerationApi` oferuje rozbudowany zestaw szybkich i bieżących API moderacji. Każda metoda `ModerationApi` przyjmuje parametr `sso` i może uwierzytelnić się za pomocą SSO lub ciasteczka sesji FastComments.com.
+W przypadku klienta API istnieją trzy klasy: `DefaultApi`, `PublicApi` i `ModerationApi`. Klasa `DefaultApi` zawiera metody wymagające klucza API, a `PublicApi` zawiera metody, które mogą być wywoływane bezpośrednio z przeglądarki/urządzenia mobilnego itp. bez uwierzytelniania. Klasa `ModerationApi` zapewnia rozbudowany zestaw szybkich API do moderacji na żywo. Każda metoda `ModerationApi` przyjmuje parametr `sso` i może uwierzytelniać za pomocą SSO lub ciasteczka sesji FastComments.com.

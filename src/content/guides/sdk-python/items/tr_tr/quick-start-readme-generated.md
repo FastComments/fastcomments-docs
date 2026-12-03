@@ -1,25 +1,25 @@
 ### Kimlik Doğrulamalı API'leri Kullanma (DefaultApi)
 
-**Önemli:** Kimlik doğrulamalı istekler yapmadan önce API anahtarınızı Configuration üzerinde ayarlamalısınız. Bunu yapmazsanız, istekler 401 hatasıyla başarısız olur.
+**Önemli:** Kimlik doğrulamalı istekler yapmadan önce Configuration üzerinde API anahtarınızı ayarlamanız gerekir. Aksi takdirde istekler 401 hatasıyla başarısız olur.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# API istemcisini oluştur ve yapılandır
+# API istemcisini oluşturun ve yapılandırın
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# GEREKLİ: API anahtarınızı ayarlayın (bunu FastComments kontrol panelinizden alın)
+# GEREKLİ: API anahtarınızı ayarlayın (bunu FastComments panonuzdan alın)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Yapılandırılmış istemciyle API örneğini oluştur
+# Yapılandırılmış istemci ile API örneğini oluşturun
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
 # Artık kimlik doğrulamalı API çağrıları yapabilirsiniz
 try:
-    # Örnek: Bir SSO kullanıcısı ekle
+    # Örnek: Bir SSO kullanıcısı ekleyin
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -33,12 +33,12 @@ except Exception as e:
     print(f"Error: {e}")
     # Yaygın hatalar:
     # - 401: API anahtarı eksik veya geçersiz
-    # - 400: İstek doğrulaması başarısız
+    # - 400: İstek doğrulaması başarısız oldu
 ```
 
-### Genel API'leri Kullanma (PublicApi)
+### Herkese Açık API'leri Kullanma (PublicApi)
 
-Genel uç noktalar kimlik doğrulama gerektirmez:
+Herkese açık uç noktalar kimlik doğrulaması gerektirmez:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Moderasyon Panosunu Kullanma (ModerationApi)
 
-`ModerationApi`, moderatör panosunu çalıştırır. Yöntemler, bir `sso` token'ı geçirerek moderatör adına çağrılır:
+`ModerationApi`, moderatör panosunu çalıştırır. Metotlar, bir `sso` token'ı geçirilerek moderatör adına çağrılır:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Moderasyon bekleyen yorumları say
+    # Moderasyon bekleyen yorumları sayın
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -80,12 +80,12 @@ except Exception as e:
 
 ### SSO (Tek Oturum Açma) Kullanımı
 
-SDK, güvenli SSO token'ları oluşturmak için yardımcı programlar içerir:
+SDK, güvenli SSO token'ları oluşturmak için yardımcı araçlar içerir:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Kullanıcı verilerini oluştur (id, email ve kullanıcı adı gereklidir)
+# Kullanıcı verisini oluşturun (id, email ve username zorunludur)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,13 +93,13 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Bunu API gizli anahtarınızla imzalayın (HMAC-SHA256)
+# API gizli anahtarınızla imzalayın (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Widget'a veya bir API çağrısına geçirmek için SSO token'ı oluştur
+# Widget'a veya bir API çağrısına geçirilecek SSO token'ını oluşturun
 sso_token = sso.create_token()
 
-# Bu token'ı ön uçta kullanın veya API çağrılarına geçirin
+# Bu token'ı frontend'inizde kullanın veya API çağrılarına geçirin
 print(f"SSO Token: {sso_token}")
 ```
 
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### Canlı Abonelikler (PubSub)
 
-`pubsub` modülü, WebSocket üzerinden gerçek zamanlı yorum olaylarına (yeni yorumlar, oylar, düzenlemeler, bildirimler vb.) abone olmanızı sağlar ve FastComments Java SDK'sının `LiveEventSubscriber`ını yansıtır. Bu, oluşturulan API istemcisinin üzerine bir WebSocket istemcisi ekleyen `pubsub` ekstra paketini gerektirir:
+`pubsub` modülü, gerçek zamanlı yorum olaylarına (yeni yorumlar, oylar, düzenlemeler, bildirimler vb.) bir WebSocket üzerinden abone olmanızı sağlar ve FastComments Java SDK'sındaki `LiveEventSubscriber`'ı yansıtır. Oluşturulan API istemcisinin üzerine bir WebSocket istemcisi ekleyen `pubsub` ek özelliğini (extra) gerektirir:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -144,20 +144,20 @@ result = subscriber.subscribe_to_changes(
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # EU bölgesi için "eu" olarak ayarlayın
+    region=None,  # AB bölgesi için "eu" olarak ayarlayın
 )
 
 # ...daha sonra, güncellemeleri artık istemediğinizde:
 result.close()
 ```
 
-Abone, bağlantıyı arka plan daemon iş parçacığında çalıştırır, jitter ile şeffaf bir şekilde yeniden bağlanır ve yeniden bağlanma sırasında event-log uç noktasından kaçırılan olayları alır. Kullanıcının göremeyeceği yorumların kimliklerini döndüren isteğe bağlı bir `can_see_comments` geri çağırma fonksiyonu (`List[str] -> Dict[str, str]`) sağlayarak, kullanıcının görüntüleyemeyeceği yorum olaylarını filtreleyebilirsiniz. `disable_live_commenting=True` ayarını yaparak `subscribe_to_changes` işlevini hiçbir şey yapmayan ve `None` döndüren bir işlev haline getirebilirsiniz.
+Abone, bağlantıyı bir arka plan daemon thread'inde çalıştırır, jitter ile şeffaf bir şekilde yeniden bağlanır ve bağlantı kesildiği sırada kaçırılan olayları yeniden bağlanma sırasında event-log uç noktasından çeker. Kullanıcının görme yetkisi olmayan yorumlar için olayları filtrelemek üzere isteğe bağlı bir `can_see_comments` geri çağrımı (`List[str] -> Dict[str, str]`, kullanıcının göremeyeceği id'leri döndürür) geçirin. `subscribe_to_changes` metodunun `None` döndüren bir no-op olmasını sağlamak için `disable_live_commenting=True` ayarlayın.
 
 ### Yaygın Sorunlar
 
-1. **401 "missing-api-key" hatası**: `DefaultApi` örneğini oluşturmadan önce `config.api_key = {"api_key": "YOUR_KEY"}` ayarladığınızdan emin olun.
-2. **Yanlış API sınıfı**: Sunucu tarafı kimlik doğrulamalı istekler için `DefaultApi`, istemci tarafı/genel istekler için `PublicApi` ve moderatör panosu istekleri için `ModerationApi` kullanın.
+1. **401 "missing-api-key" hatası**: DefaultApi örneğini oluşturmadan önce `config.api_key = {"api_key": "YOUR_KEY"}` ayarladığınızdan emin olun.
+2. **Yanlış API sınıfı**: Sunucu tarafı kimlik doğrulamalı istekler için `DefaultApi`, istemci tarafı/herkese açık istekler için `PublicApi` ve moderatör panosu istekleri için `ModerationApi` kullanın.
 3. **İçe aktarma hataları**: Doğru modülden içe aktardığınızdan emin olun:
    - API istemcisi: `from client import ...`
-   - SSO yardımcı programları: `from sso import ...`
-   - Canlı abonelikler: `from pubsub import ...` (`pubsub` ekstra paketi gerekir)
+   - SSO yardımcı araçları: `from sso import ...`
+   - Canlı abonelikler: `from pubsub import ...` (`pubsub` ek özelliğini gerektirir)

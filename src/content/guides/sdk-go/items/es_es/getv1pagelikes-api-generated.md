@@ -1,9 +1,11 @@
 ## Parámetros
 
-| Name | Type | Location | Required | Description |
+| Nombre | Tipo | Ubicación | Requerido | Descripción |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | Sí |  |
+| urlId | string | query | Sí |  |
+| sso | string | query | No |  |
+| includeUserInfo | string | query | No | Cuando se establece, devuelve los usuarios que dieron "me gusta" a la página (avatares y nombres de usuario). Solo se acepta "public", que omite los perfiles privados. |
 
 ## Respuesta
 
@@ -25,15 +27,17 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (opcional)
+	includeUserInfo := openapiclient.PageReactIncludeUserInfo("public") // PageReactIncludeUserInfo | Cuando se establece, devuelve los usuarios que dieron "me gusta" a la página (avatares y nombres de usuario). Solo se acepta \"public\", que omite los perfiles privados. (opcional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV1PageLikes(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV1PageLikes(context.Background(), tenantId).UrlId(urlId).Sso(sso).IncludeUserInfo(includeUserInfo).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV1PageLikes``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// response from `GetV1PageLikes`: GetV1PageLikes
+	// respuesta de `GetV1PageLikes`: GetV1PageLikes
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetV1PageLikes`: %v\n", resp)
 }
 [inline-code-end]

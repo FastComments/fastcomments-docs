@@ -1,26 +1,26 @@
 ### Namestitev iz GitHub
 
-Namestite neposredno iz oznake izdaj (priporočeno, popolnoma reproducibilno):
+Namestite neposredno iz oznake izdaje (priporočeno, popolnoma reproducibilno):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Označite oznako namesto veje, da so gradnje deterministične. Enaka oblika deluje v `requirements.txt`:
+Uporabite oznako namesto veje, da so gradnje deterministične. Isti format deluje tudi v `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Vsaka označena [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) ima tudi priložen sestavljen paket, če raje neposredno namestite binarni artefakt.
+Vsaka označena [izdaja na GitHub](https://github.com/FastComments/fastcomments-python/releases) ima priloženo tudi zgrajeno datoteko wheel, če raje namestite binarni artefakt neposredno.
 
 ### Vsebina knjižnice
 
-Ta knjižnica vsebuje dva modula: generiranega API odjemalca in jedrno Python knjižnico, ki vsebuje ročno napisane pripomočke za olajšanje dela z API-jem, vključno s podporo SSO.
+Ta knjižnica vsebuje dva modula: generiranega odjemalca API in osnovno Python knjižnico, ki vsebuje ročno napisane pripomočke za lažje delo z API, vključno s podporo za SSO.
 
-- [Dokumentacija knjižnice API odjemalca](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Dokumentacija jedrne knjižnice, vključno s primeri SSO](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [Dokumentacija odjemalca API](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
+- [Dokumentacija osnovne knjižnice, vključno s primeri SSO](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### Javni vs varovani API-ji
+### Javni v primerjavi z zavarovanimi API
 
-Za API odjemalca so na voljo trije razredi, `DefaultApi`, `PublicApi` in `ModerationApi`. `DefaultApi` vsebuje metode, ki zahtevajo vaš API ključ, `PublicApi` vsebuje metode, ki jih je mogoče izvesti neposredno iz brskalnika/mobilne naprave/itd. brez avtentikacije. `ModerationApi` ponuja obsežen nabor živo in hitro delujočih moderacijskih API-jev. Vsaka metoda `ModerationApi` sprejme parameter `sso` in se lahko avtenticira prek SSO ali piškotka seje FastComments.com.
+Za odjemalca API obstajajo trije razredi: `DefaultApi`, `PublicApi` in `ModerationApi`. `DefaultApi` vsebuje metode, ki zahtevajo vaš API ključ, `PublicApi` pa vsebuje metode, ki jih je mogoče klicati neposredno iz brskalnika/mobilne naprave itd. brez overjanja. `ModerationApi` ponuja obsežen nabor živih in hitrih API-jev za moderiranje. Vsaka metoda `ModerationApi` sprejema parameter `sso` in se lahko overi prek SSO ali piškotka seje FastComments.com.

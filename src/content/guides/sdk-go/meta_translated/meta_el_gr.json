@@ -3,57 +3,75 @@
   "pageHeader": "FastComments Go SDK",
   "itemsOrdered": [
     {
-      "name": "Πράκτορες κώδικα AI",
+      "name": "AI coding agents",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Τεκμηρίωση",
       "type": "readme"
     },
     {
-      "name": "Εγκατάσταση",
+      "name": "Installation",
       "file": "installation-readme-generated.md",
       "subCat": "Ξεκινώντας",
       "type": "readme"
     },
     {
-      "name": "Χρήση",
+      "name": "Usage",
       "file": "usage-readme-generated.md",
       "subCat": "Χρήση",
       "type": "readme"
     },
     {
-      "name": "Σύνοψη",
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Tenants Πρακτορείων",
+      "type": "api"
+    },
+    {
+      "name": "Aggregate",
       "file": "aggregate-api-generated.md",
-      "subCat": "Σύνοψη",
+      "subCat": "Συσσωμάτωση",
       "type": "api"
     },
     {
       "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
-      "subCat": "Καταγραφές ελέγχου",
+      "subCat": "Αρχεία Ελέγχου",
       "type": "api"
     },
     {
       "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
-      "subCat": "Αυθεντικοποίηση",
+      "subCat": "Πιστοποίηση",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Ομαδικές Εργασίες",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Ομαδικές Εργασίες",
       "type": "api"
     },
     {
       "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "Αποκλεισμός από σχόλιο",
+      "subCat": "Αποκλεισμός Από Σχόλιο",
       "type": "api"
     },
     {
       "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "Αποκλεισμός από σχόλιο",
+      "subCat": "Αποκλεισμός Από Σχόλιο",
       "type": "api"
     },
     {
       "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "Έλεγχος αποκλεισμένων σχολίων",
+      "subCat": "Έλεγχος Αποκλεισμένων Σχολίων",
       "type": "api"
     },
     {
@@ -153,6 +171,12 @@
       "type": "api"
     },
     {
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Σχόλια",
+      "type": "api"
+    },
+    {
       "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Σχόλια",
@@ -191,223 +215,229 @@
     {
       "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "Σχόλια για χρήστη",
+      "subCat": "Σχόλια Για Χρήστη",
       "type": "api"
     },
     {
       "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις τομέα",
+      "subCat": "Ρυθμίσεις Τομέων",
       "type": "api"
     },
     {
       "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις τομέα",
+      "subCat": "Ρυθμίσεις Τομέων",
       "type": "api"
     },
     {
       "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις τομέα",
+      "subCat": "Ρυθμίσεις Τομέων",
       "type": "api"
     },
     {
       "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
-      "subCat": "Διαμορφώσεις τομέα",
+      "subCat": "Ρυθμίσεις Τομέων",
       "type": "api"
     },
     {
       "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις τομέα",
+      "subCat": "Ρυθμίσεις Τομέων",
       "type": "api"
     },
     {
       "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις τομέα",
+      "subCat": "Ρυθμίσεις Τομέων",
       "type": "api"
     },
     {
       "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
-      "subCat": "Πρότυπα email",
+      "subCat": "Πρότυπα Email",
       "type": "api"
     },
     {
       "name": "GetEventLog",
       "file": "geteventlog-api-generated.md",
-      "subCat": "Αρχείο συμβάντων",
+      "subCat": "Αρχείο Γεγονότων",
       "type": "api"
     },
     {
       "name": "GetGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
-      "subCat": "Αρχείο συμβάντων",
+      "subCat": "Αρχείο Γεγονότων",
       "type": "api"
     },
     {
       "name": "CreateFeedPost",
       "file": "createfeedpost-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "CreateFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "DeleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "GetFeedPosts",
       "file": "getfeedposts-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "GetFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "GetFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "GetUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "ReactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "UpdateFeedPost",
       "file": "updatefeedpost-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "UpdateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
-      "subCat": "Δημοσιεύσεις ροής",
+      "subCat": "Αναρτήσεις Ροής",
       "type": "api"
     },
     {
       "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "Σημείωση σχολίου",
+      "subCat": "Σήμανση Σχολίου",
       "type": "api"
     },
     {
       "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "GIF",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
       "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "GIF",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
       "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "GIF",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
       "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
-      "subCat": "Ετικέτες",
+      "subCat": "Hashtags",
       "type": "api"
     },
     {
       "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
-      "subCat": "Ετικέτες",
+      "subCat": "Hashtags",
       "type": "api"
     },
     {
       "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
-      "subCat": "Ετικέτες",
+      "subCat": "Hashtags",
       "type": "api"
     },
     {
       "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
-      "subCat": "Ετικέτες",
+      "subCat": "Hashtags",
       "type": "api"
     },
     {
       "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
-      "subCat": "Ετικέτες",
+      "subCat": "Hashtags",
+      "type": "api"
+    },
+    {
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Εγώ",
       "type": "api"
     },
     {
@@ -707,19 +737,19 @@
     {
       "name": "DeleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
-      "subCat": "Αριθμός ειδοποιήσεων",
+      "subCat": "Πλήθος Ειδοποιήσεων",
       "type": "api"
     },
     {
       "name": "GetCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
-      "subCat": "Αριθμός ειδοποιήσεων",
+      "subCat": "Πλήθος Ειδοποιήσεων",
       "type": "api"
     },
     {
       "name": "GetNotificationCount",
       "file": "getnotificationcount-api-generated.md",
-      "subCat": "Αριθμός ειδοποιήσεων",
+      "subCat": "Ειδοποιήσεις",
       "type": "api"
     },
     {
@@ -737,43 +767,43 @@
     {
       "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
       "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
       "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
       "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
       "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
       "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
       "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "Αντιδράσεις σε σελίδα",
+      "subCat": "Αντιδράσεις Σελίδων",
       "type": "api"
     },
     {
@@ -807,6 +837,18 @@
       "type": "api"
     },
     {
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Σελίδες",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Σελίδες",
+      "type": "api"
+    },
+    {
       "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "Σελίδες",
@@ -825,105 +867,177 @@
       "type": "api"
     },
     {
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Σελίδες",
+      "type": "api"
+    },
+    {
       "name": "PatchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Σελίδες",
       "type": "api"
     },
     {
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Σελίδες",
+      "type": "api"
+    },
+    {
       "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "Εκκρεμείς συμβάντα webhook",
+      "subCat": "Εκκρεμή Γεγονότα Webhook",
       "type": "api"
     },
     {
       "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "Εκκρεμείς συμβάντα webhook",
+      "subCat": "Εκκρεμή Γεγονότα Webhook",
       "type": "api"
     },
     {
       "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "Εκκρεμείς συμβάντα webhook",
+      "subCat": "Εκκρεμή Γεγονότα Webhook",
+      "type": "api"
+    },
+    {
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Ψήφοι Δημοσκοπήσεων",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Ψήφοι Δημοσκοπήσεων",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Ψήφοι Δημοσκοπήσεων",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Ψήφοι Δημοσκοπήσεων",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Δημοσκοπήσεις",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Δημοσκοπήσεις",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Δημοσκοπήσεις",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Δημοσκοπήσεις",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Δημοσκοπήσεις",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Δημοσκοπήσεις",
       "type": "api"
     },
     {
       "name": "CreateQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις ερωτήσεων",
+      "subCat": "Ρυθμίσεις Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "DeleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις ερωτήσεων",
+      "subCat": "Ρυθμίσεις Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "GetQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις ερωτήσεων",
+      "subCat": "Ρυθμίσεις Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "GetQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
-      "subCat": "Διαμορφώσεις ερωτήσεων",
+      "subCat": "Ρυθμίσεις Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "UpdateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
-      "subCat": "Διαμορφώσεις ερωτήσεων",
+      "subCat": "Ρυθμίσεις Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "CreateQuestionResult",
       "file": "createquestionresult-api-generated.md",
-      "subCat": "Αποτελέσματα ερωτήσεων",
+      "subCat": "Αποτελέσματα Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "DeleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
-      "subCat": "Αποτελέσματα ερωτήσεων",
+      "subCat": "Αποτελέσματα Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "GetQuestionResult",
       "file": "getquestionresult-api-generated.md",
-      "subCat": "Αποτελέσματα ερωτήσεων",
+      "subCat": "Αποτελέσματα Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "GetQuestionResults",
       "file": "getquestionresults-api-generated.md",
-      "subCat": "Αποτελέσματα ερωτήσεων",
+      "subCat": "Αποτελέσματα Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "UpdateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
-      "subCat": "Αποτελέσματα ερωτήσεων",
+      "subCat": "Αποτελέσματα Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
-      "subCat": "Σύνοψη αποτελεσμάτων ερωτήσεων",
+      "subCat": "Συσσωμάτωση Αποτελεσμάτων Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
-      "subCat": "Σύνοψη αποτελεσμάτων ερωτήσεων",
+      "subCat": "Συσσωμάτωση Αποτελεσμάτων Ερωτήσεων",
       "type": "api"
     },
     {
       "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
-      "subCat": "Σύνοψη αποτελεσμάτων ερωτήσεων",
+      "subCat": "Συσσωμάτωση Αποτελεσμάτων Ερωτήσεων",
       "type": "api"
     },
     {
@@ -995,139 +1109,139 @@
     {
       "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "Καθημερινή χρήση ενοικιαστή",
+      "subCat": "Ημερήσια Χρήση Tenant",
       "type": "api"
     },
     {
       "name": "CreateTenantPackage",
       "file": "createtenantpackage-api-generated.md",
-      "subCat": "Πακέτα ενοικιαστή",
+      "subCat": "Πακέτα Tenant",
       "type": "api"
     },
     {
       "name": "DeleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
-      "subCat": "Πακέτα ενοικιαστή",
+      "subCat": "Πακέτα Tenant",
       "type": "api"
     },
     {
       "name": "GetTenantPackage",
       "file": "gettenantpackage-api-generated.md",
-      "subCat": "Πακέτα ενοικιαστή",
+      "subCat": "Πακέτα Tenant",
       "type": "api"
     },
     {
       "name": "GetTenantPackages",
       "file": "gettenantpackages-api-generated.md",
-      "subCat": "Πακέτα ενοικιαστή",
+      "subCat": "Πακέτα Tenant",
       "type": "api"
     },
     {
       "name": "ReplaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
-      "subCat": "Πακέτα ενοικιαστή",
+      "subCat": "Πακέτα Tenant",
       "type": "api"
     },
     {
       "name": "UpdateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
-      "subCat": "Πακέτα ενοικιαστή",
+      "subCat": "Πακέτα Tenant",
       "type": "api"
     },
     {
       "name": "CreateTenantUser",
       "file": "createtenantuser-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "DeleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "GetTenantUser",
       "file": "gettenantuser-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "GetTenantUsers",
       "file": "gettenantusers-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "ReplaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "SendLoginLink",
       "file": "sendloginlink-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "UpdateTenantUser",
       "file": "updatetenantuser-api-generated.md",
-      "subCat": "Χρήστες ενοικιαστή",
+      "subCat": "Χρήστες Tenant",
       "type": "api"
     },
     {
       "name": "CreateTenant",
       "file": "createtenant-api-generated.md",
-      "subCat": "Ενοικιαστές",
+      "subCat": "Tenants",
       "type": "api"
     },
     {
       "name": "DeleteTenant",
       "file": "deletetenant-api-generated.md",
-      "subCat": "Ενοικιαστές",
+      "subCat": "Tenants",
       "type": "api"
     },
     {
       "name": "GetTenant",
       "file": "gettenant-api-generated.md",
-      "subCat": "Ενοικιαστές",
+      "subCat": "Tenants",
       "type": "api"
     },
     {
       "name": "GetTenants",
       "file": "gettenants-api-generated.md",
-      "subCat": "Ενοικιαστές",
+      "subCat": "Tenants",
       "type": "api"
     },
     {
       "name": "UpdateTenant",
       "file": "updatetenant-api-generated.md",
-      "subCat": "Ενοικιαστές",
+      "subCat": "Tenants",
       "type": "api"
     },
     {
       "name": "ChangeTicketState",
       "file": "changeticketstate-api-generated.md",
-      "subCat": "Αιτήματα",
+      "subCat": "Δελτία Υποστήριξης",
       "type": "api"
     },
     {
       "name": "CreateTicket",
       "file": "createticket-api-generated.md",
-      "subCat": "Αιτήματα",
+      "subCat": "Δελτία Υποστήριξης",
       "type": "api"
     },
     {
       "name": "GetTicket",
       "file": "getticket-api-generated.md",
-      "subCat": "Αιτήματα",
+      "subCat": "Δελτία Υποστήριξης",
       "type": "api"
     },
     {
       "name": "GetTickets",
       "file": "gettickets-api-generated.md",
-      "subCat": "Αιτήματα",
+      "subCat": "Δελτία Υποστήριξης",
       "type": "api"
     },
     {
@@ -1139,109 +1253,109 @@
     {
       "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
-      "subCat": "Μεταφόρτωση εικόνας",
+      "subCat": "Ανέβασμα Εικόνας",
       "type": "api"
     },
     {
       "name": "GetUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "Πρόοδος εμβλήματος χρήστη",
+      "subCat": "Πρόοδος Παρασήμων Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "Πρόοδος εμβλήματος χρήστη",
+      "subCat": "Πρόοδος Παρασήμων Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "Πρόοδος εμβλήματος χρήστη",
+      "subCat": "Πρόοδος Παρασήμων Χρήστη",
       "type": "api"
     },
     {
       "name": "CreateUserBadge",
       "file": "createuserbadge-api-generated.md",
-      "subCat": "Εμβλήματα χρήστη",
+      "subCat": "Παράσημα Χρήστη",
       "type": "api"
     },
     {
       "name": "DeleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
-      "subCat": "Εμβλήματα χρήστη",
+      "subCat": "Παράσημα Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserBadge",
       "file": "getuserbadge-api-generated.md",
-      "subCat": "Εμβλήματα χρήστη",
+      "subCat": "Παράσημα Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserBadges",
       "file": "getuserbadges-api-generated.md",
-      "subCat": "Εμβλήματα χρήστη",
+      "subCat": "Παράσημα Χρήστη",
       "type": "api"
     },
     {
       "name": "UpdateUserBadge",
       "file": "updateuserbadge-api-generated.md",
-      "subCat": "Εμβλήματα χρήστη",
+      "subCat": "Παράσημα Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserNotifications",
       "file": "getusernotifications-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "ResetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "ResetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "UpdateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "UpdateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "UpdateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
-      "subCat": "Ειδοποιήσεις χρήστη",
+      "subCat": "Ειδοποιήσεις Χρήστη",
       "type": "api"
     },
     {
       "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Κατάσταση παρουσίας χρήστη",
+      "subCat": "Κατάσταση Παρουσίας Χρήστη",
       "type": "api"
     },
     {
       "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
-      "subCat": "Αναζήτηση χρηστών",
+      "subCat": "Αναζήτηση Χρηστών",
       "type": "api"
     },
     {
@@ -1272,6 +1386,30 @@
       "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Ψήφοι",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

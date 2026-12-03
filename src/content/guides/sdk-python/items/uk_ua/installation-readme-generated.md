@@ -1,26 +1,26 @@
-### Встановити з GitHub
+### Встановлення з GitHub
 
-Встановити безпосередньо з тегу релізу (рекомендовано, повністю відтворювано):
+Встановлюйте безпосередньо з тегу релізу (рекомендовано, повністю відтворювано):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Закріпіть тег замість гілки, щоб збірки були детермінованими. Така ж форма працює у `requirements.txt`:
+Фіксуйте тег, а не гілку, щоб збірки були детермінованими. Та сама форма працює в `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Кожен тегований [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) також має прикріплене зібране wheel, якщо ви віддаєте перевагу встановленню бінарного артефакту безпосередньо.
+Кожен тегований [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) також має прикріплений зібраний wheel-файл, якщо ви віддаєте перевагу встановленню бінарного артефакту безпосередньо.
 
 ### Вміст бібліотеки
 
-Ця бібліотека містить два модулі: згенерований клієнт API та основну бібліотеку Python, яка містить написані вручну утиліти, що спрощують роботу з API, включаючи підтримку SSO.
+Ця бібліотека містить два модулі: згенерований API-клієнт та основну Python-бібліотеку, яка містить написані вручну утиліти для спрощення роботи з API, включно з підтримкою SSO.
 
-- [API Client Library Docs](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [Документація бібліотеки API-клієнта](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
+- [Документація основної бібліотеки, включно з прикладами SSO](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
 ### Публічні та захищені API
 
-Для клієнта API існує три класи, `DefaultApi`, `PublicApi` та `ModerationApi`. `DefaultApi` містить методи, які вимагають ваш API‑ключ, а `PublicApi` містить методи, які можна викликати безпосередньо з браузера/мобільного пристрою тощо без автентифікації. `ModerationApi` надає широкий набір живих та швидких API модерації. Кожен метод `ModerationApi` приймає параметр `sso` і може автентифікуватися через SSO або cookie сесії FastComments.com.
+Для API-клієнта є три класи: `DefaultApi`, `PublicApi` та `ModerationApi`. `DefaultApi` містить методи, що вимагають ваш API-ключ, а `PublicApi` містить методи, які можна викликати безпосередньо з браузера/мобільного пристрою тощо без автентифікації. `ModerationApi` надає розширений набір швидких API для модерації в реальному часі. Кожен метод `ModerationApi` приймає параметр `sso` і може автентифікуватися через SSO або cookie сесії FastComments.com.

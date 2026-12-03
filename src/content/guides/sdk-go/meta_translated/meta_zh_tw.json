@@ -3,7 +3,7 @@
   "pageHeader": "FastComments Go SDK",
   "itemsOrdered": [
     {
-      "name": "AI 程式編寫代理",
+      "name": "AI 編碼代理",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "文件",
       "type": "readme"
@@ -11,7 +11,7 @@
     {
       "name": "安裝",
       "file": "installation-readme-generated.md",
-      "subCat": "入門指南",
+      "subCat": "快速入門",
       "type": "readme"
     },
     {
@@ -21,1257 +21,1395 @@
       "type": "readme"
     },
     {
-      "name": "彙總",
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "代理租戶",
+      "type": "api"
+    },
+    {
+      "name": "Aggregate",
       "file": "aggregate-api-generated.md",
       "subCat": "彙總",
       "type": "api"
     },
     {
-      "name": "取得審計日誌",
+      "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
-      "subCat": "審計日誌",
+      "subCat": "稽核日誌",
       "type": "api"
     },
     {
-      "name": "登出（公開）",
+      "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "驗證",
       "type": "api"
     },
     {
-      "name": "從評論阻止（公開）",
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "批次工作",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "批次工作",
+      "type": "api"
+    },
+    {
+      "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "從評論阻止",
+      "subCat": "從留言封鎖",
       "type": "api"
     },
     {
-      "name": "解除評論阻止（公開）",
+      "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "從評論阻止",
+      "subCat": "從留言封鎖",
       "type": "api"
     },
     {
-      "name": "已檢查的阻止評論",
+      "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "檢查阻止的評論",
+      "subCat": "檢查被封鎖的留言",
       "type": "api"
     },
     {
-      "name": "從評論阻止使用者",
+      "name": "BlockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "建立評論（公開）",
+      "name": "CreateCommentPublic",
       "file": "createcommentpublic-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "刪除評論",
+      "name": "DeleteComment",
       "file": "deletecomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "刪除評論（公開）",
+      "name": "DeleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "刪除評論投票",
+      "name": "DeleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "標記評論",
+      "name": "FlagComment",
       "file": "flagcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取得評論",
+      "name": "GetComment",
       "file": "getcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取得多則評論",
+      "name": "GetComments",
       "file": "getcomments-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取得評論（公開）",
+      "name": "GetCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取得評論文字",
+      "name": "GetCommentText",
       "file": "getcommenttext-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取得評論投票使用者名稱",
+      "name": "GetCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "鎖定評論",
+      "name": "LockComment",
       "file": "lockcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "置頂評論",
+      "name": "PinComment",
       "file": "pincomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "儲存評論",
+      "name": "SaveComment",
       "file": "savecomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "批次儲存評論",
+      "name": "SaveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "設定評論文字",
+      "name": "SetCommentText",
       "file": "setcommenttext-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "解除使用者評論阻止",
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "留言",
+      "type": "api"
+    },
+    {
+      "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取消標記評論",
+      "name": "UnFlagComment",
       "file": "unflagcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "解除鎖定評論",
+      "name": "UnLockComment",
       "file": "unlockcomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取消置頂評論",
+      "name": "UnPinComment",
       "file": "unpincomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "更新評論",
+      "name": "UpdateComment",
       "file": "updatecomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "評論投票",
+      "name": "VoteComment",
       "file": "votecomment-api-generated.md",
-      "subCat": "評論",
+      "subCat": "留言",
       "type": "api"
     },
     {
-      "name": "取得使用者的評論",
+      "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "使用者評論",
+      "subCat": "使用者的留言",
       "type": "api"
     },
     {
-      "name": "新增網域設定",
+      "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
       "subCat": "網域設定",
       "type": "api"
     },
     {
-      "name": "刪除網域設定",
+      "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
       "subCat": "網域設定",
       "type": "api"
     },
     {
-      "name": "取得網域設定",
+      "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
       "subCat": "網域設定",
       "type": "api"
     },
     {
-      "name": "取得多個網域設定",
+      "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
       "subCat": "網域設定",
       "type": "api"
     },
     {
-      "name": "修補網域設定",
+      "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
       "subCat": "網域設定",
       "type": "api"
     },
     {
-      "name": "放置網域設定",
+      "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
       "subCat": "網域設定",
       "type": "api"
     },
     {
-      "name": "建立電子郵件範本",
+      "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "刪除電子郵件範本",
+      "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "刪除電子郵件範本渲染錯誤",
+      "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "取得電子郵件範本",
+      "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "取得電子郵件範本定義",
+      "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "取得電子郵件範本渲染錯誤",
+      "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "取得電子郵件範本列表",
+      "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "渲染電子郵件範本",
+      "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "更新電子郵件範本",
+      "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
       "subCat": "電子郵件範本",
       "type": "api"
     },
     {
-      "name": "取得事件日誌",
+      "name": "GetEventLog",
       "file": "geteventlog-api-generated.md",
       "subCat": "事件日誌",
       "type": "api"
     },
     {
-      "name": "取得全域事件日誌",
+      "name": "GetGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
       "subCat": "事件日誌",
       "type": "api"
     },
     {
-      "name": "建立動態貼文",
+      "name": "CreateFeedPost",
       "file": "createfeedpost-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "建立動態貼文（公開）",
+      "name": "CreateFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "刪除動態貼文（公開）",
+      "name": "DeleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "取得動態貼文",
+      "name": "GetFeedPosts",
       "file": "getfeedposts-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "取得動態貼文（公開）",
+      "name": "GetFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "取得動態貼文統計",
+      "name": "GetFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "取得使用者回應（公開）",
+      "name": "GetUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "回應動態貼文（公開）",
+      "name": "ReactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "更新動態貼文",
+      "name": "UpdateFeedPost",
       "file": "updatefeedpost-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "更新動態貼文（公開）",
+      "name": "UpdateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
       "subCat": "動態貼文",
       "type": "api"
     },
     {
-      "name": "標記評論（公開）",
+      "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "標記評論",
+      "subCat": "檢舉留言",
       "type": "api"
     },
     {
-      "name": "取得大型 GIF",
+      "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "GIF 圖片",
+      "subCat": "GIF",
       "type": "api"
     },
     {
-      "name": "搜尋 GIF",
+      "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "GIF 圖片",
+      "subCat": "GIF",
       "type": "api"
     },
     {
-      "name": "取得熱門 GIF",
+      "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "GIF 圖片",
+      "subCat": "GIF",
       "type": "api"
     },
     {
-      "name": "新增標籤",
+      "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
-      "name": "批次新增標籤",
+      "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
-      "name": "刪除標籤",
+      "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
-      "name": "取得標籤",
+      "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
-      "name": "修補標籤",
+      "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
-      "subCat": "標籤",
+      "subCat": "主題標籤",
       "type": "api"
     },
     {
-      "name": "刪除審核投票",
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "我的資料",
+      "type": "api"
+    },
+    {
+      "name": "DeleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得 API 評論",
+      "name": "GetApiComments",
       "file": "getapicomments-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得 API 匯出狀態",
+      "name": "GetApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得 API ID",
+      "name": "GetApiIds",
       "file": "getapiids-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得因評論被封鎖的使用者",
+      "name": "GetBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得評論封鎖狀態",
+      "name": "GetCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得評論子項目",
+      "name": "GetCommentChildren",
       "file": "getcommentchildren-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得計數",
+      "name": "GetCount",
       "file": "getcount-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得多項計數",
+      "name": "GetCounts",
       "file": "getcounts-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得日誌",
+      "name": "GetLogs",
       "file": "getlogs-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得手動徽章",
+      "name": "GetManualBadges",
       "file": "getmanualbadges-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得使用者的手動徽章",
+      "name": "GetManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得審核評論",
+      "name": "GetModerationComment",
       "file": "getmoderationcomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得審核評論文字",
+      "name": "GetModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得預封鎖摘要",
+      "name": "GetPreBanSummary",
       "file": "getprebansummary-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得搜尋評論摘要",
+      "name": "GetSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得搜尋頁面",
+      "name": "GetSearchPages",
       "file": "getsearchpages-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得搜尋站點",
+      "name": "GetSearchSites",
       "file": "getsearchsites-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得搜尋建議",
+      "name": "GetSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得搜尋使用者",
+      "name": "GetSearchUsers",
       "file": "getsearchusers-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得信任因子",
+      "name": "GetTrustFactor",
       "file": "gettrustfactor-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得使用者封鎖偏好",
+      "name": "GetUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "取得使用者內部資料",
+      "name": "GetUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "調整評論投票",
+      "name": "PostAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈 API 匯出",
+      "name": "PostApiExport",
       "file": "postapiexport-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "封鎖使用者評論",
+      "name": "PostBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "撤銷使用者封鎖",
+      "name": "PostBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "批次預封鎖摘要",
+      "name": "PostBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "依 ID 發佈評論",
+      "name": "PostCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈標記評論",
+      "name": "PostFlagComment",
       "file": "postflagcomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈移除評論",
+      "name": "PostRemoveComment",
       "file": "postremovecomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈還原已刪除評論",
+      "name": "PostRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈設定評論批准狀態",
+      "name": "PostSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈設定評論審核狀態",
+      "name": "PostSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈設定評論垃圾狀態",
+      "name": "PostSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈設定評論文字",
+      "name": "PostSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈取消標記評論",
+      "name": "PostUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "發佈投票",
+      "name": "PostVote",
       "file": "postvote-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "授予徽章",
+      "name": "PutAwardBadge",
       "file": "putawardbadge-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "關閉討論串",
+      "name": "PutCloseThread",
       "file": "putclosethread-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "移除徽章",
+      "name": "PutRemoveBadge",
       "file": "putremovebadge-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "重新開啟討論串",
+      "name": "PutReopenThread",
       "file": "putreopenthread-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "設定信任因子",
+      "name": "SetTrustFactor",
       "file": "settrustfactor-api-generated.md",
       "subCat": "審核",
       "type": "api"
     },
     {
-      "name": "建立審核者",
+      "name": "CreateModerator",
       "file": "createmoderator-api-generated.md",
-      "subCat": "審核者",
+      "subCat": "審核員",
       "type": "api"
     },
     {
-      "name": "刪除審核者",
+      "name": "DeleteModerator",
       "file": "deletemoderator-api-generated.md",
-      "subCat": "審核者",
+      "subCat": "審核員",
       "type": "api"
     },
     {
-      "name": "取得審核者",
+      "name": "GetModerator",
       "file": "getmoderator-api-generated.md",
-      "subCat": "審核者",
+      "subCat": "審核員",
       "type": "api"
     },
     {
-      "name": "取得審核者列表",
+      "name": "GetModerators",
       "file": "getmoderators-api-generated.md",
-      "subCat": "審核者",
+      "subCat": "審核員",
       "type": "api"
     },
     {
-      "name": "發送邀請",
+      "name": "SendInvite",
       "file": "sendinvite-api-generated.md",
-      "subCat": "審核者",
+      "subCat": "審核員",
       "type": "api"
     },
     {
-      "name": "更新審核者",
+      "name": "UpdateModerator",
       "file": "updatemoderator-api-generated.md",
-      "subCat": "審核者",
+      "subCat": "審核員",
       "type": "api"
     },
     {
-      "name": "刪除通知計數",
+      "name": "DeleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
       "subCat": "通知計數",
       "type": "api"
     },
     {
-      "name": "取得快取的通知計數",
+      "name": "GetCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
       "subCat": "通知計數",
       "type": "api"
     },
     {
-      "name": "取得通知計數",
+      "name": "GetNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "通知",
       "type": "api"
     },
     {
-      "name": "取得通知",
+      "name": "GetNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "通知",
       "type": "api"
     },
     {
-      "name": "更新通知",
+      "name": "UpdateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "通知",
       "type": "api"
     },
     {
-      "name": "建立 V1 頁面回應",
+      "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "建立 V2 頁面回應",
+      "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "刪除 V1 頁面回應",
+      "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "刪除 V2 頁面回應",
+      "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "取得 V1 頁面讚",
+      "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "取得 V2 頁面回應",
+      "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "取得 V2 頁面回應使用者",
+      "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "頁面回應",
+      "subCat": "頁面反應",
       "type": "api"
     },
     {
-      "name": "新增頁面",
+      "name": "AddPage",
       "file": "addpage-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "刪除頁面",
+      "name": "DeletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "取得離線使用者",
+      "name": "GetOfflineUsers",
       "file": "getofflineusers-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "取得線上使用者",
+      "name": "GetOnlineUsers",
       "file": "getonlineusers-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "依 URL ID 取得頁面",
+      "name": "GetPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "取得頁面列表",
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
+      "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "取得頁面（公開）",
+      "name": "GetPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "取得使用者資訊",
+      "name": "GetUsersInfo",
       "file": "getusersinfo-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "修補頁面",
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
+      "name": "PatchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "頁面",
       "type": "api"
     },
     {
-      "name": "刪除待處理 webhook 事件",
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "頁面",
+      "type": "api"
+    },
+    {
+      "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "待處理 webhook 事件",
+      "subCat": "待處理 Webhook 事件",
       "type": "api"
     },
     {
-      "name": "取得待處理 webhook 事件計數",
+      "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "待處理 webhook 事件",
+      "subCat": "待處理 Webhook 事件",
       "type": "api"
     },
     {
-      "name": "取得待處理 webhook 事件",
+      "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "待處理 webhook 事件",
+      "subCat": "待處理 Webhook 事件",
       "type": "api"
     },
     {
-      "name": "建立問題設定",
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "投票紀錄",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "投票紀錄",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "投票紀錄",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "投票紀錄",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "CreateQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
       "subCat": "問題設定",
       "type": "api"
     },
     {
-      "name": "刪除問題設定",
+      "name": "DeleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
       "subCat": "問題設定",
       "type": "api"
     },
     {
-      "name": "取得問題設定",
+      "name": "GetQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
       "subCat": "問題設定",
       "type": "api"
     },
     {
-      "name": "取得問題設定列表",
+      "name": "GetQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
       "subCat": "問題設定",
       "type": "api"
     },
     {
-      "name": "更新問題設定",
+      "name": "UpdateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
       "subCat": "問題設定",
       "type": "api"
     },
     {
-      "name": "建立問題結果",
+      "name": "CreateQuestionResult",
       "file": "createquestionresult-api-generated.md",
       "subCat": "問題結果",
       "type": "api"
     },
     {
-      "name": "刪除問題結果",
+      "name": "DeleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
       "subCat": "問題結果",
       "type": "api"
     },
     {
-      "name": "取得問題結果",
+      "name": "GetQuestionResult",
       "file": "getquestionresult-api-generated.md",
       "subCat": "問題結果",
       "type": "api"
     },
     {
-      "name": "取得問題結果列表",
+      "name": "GetQuestionResults",
       "file": "getquestionresults-api-generated.md",
       "subCat": "問題結果",
       "type": "api"
     },
     {
-      "name": "更新問題結果",
+      "name": "UpdateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
       "subCat": "問題結果",
       "type": "api"
     },
     {
-      "name": "彙總問題結果",
+      "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
       "subCat": "問題結果彙總",
       "type": "api"
     },
     {
-      "name": "批次彙總問題結果",
+      "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
       "subCat": "問題結果彙總",
       "type": "api"
     },
     {
-      "name": "結合評論與問題結果",
+      "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
       "subCat": "問題結果彙總",
       "type": "api"
     },
     {
-      "name": "新增 SSO 使用者",
+      "name": "AddSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "刪除 SSO 使用者",
+      "name": "DeleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "依 Email 取得 SSO 使用者",
+      "name": "GetSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "依 ID 取得 SSO 使用者",
+      "name": "GetSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "取得 SSO 使用者列表",
+      "name": "GetSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "修補 SSO 使用者",
+      "name": "PatchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "放置 SSO 使用者",
+      "name": "PutSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "SSO 使用者",
       "type": "api"
     },
     {
-      "name": "建立訂閱",
+      "name": "CreateSubscription",
       "file": "createsubscription-api-generated.md",
       "subCat": "訂閱",
       "type": "api"
     },
     {
-      "name": "刪除訂閱",
+      "name": "DeleteSubscription",
       "file": "deletesubscription-api-generated.md",
       "subCat": "訂閱",
       "type": "api"
     },
     {
-      "name": "取得訂閱列表",
+      "name": "GetSubscriptions",
       "file": "getsubscriptions-api-generated.md",
       "subCat": "訂閱",
       "type": "api"
     },
     {
-      "name": "更新訂閱",
+      "name": "UpdateSubscription",
       "file": "updatesubscription-api-generated.md",
       "subCat": "訂閱",
       "type": "api"
     },
     {
-      "name": "取得租戶每日使用量",
+      "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "租戶每日使用量",
+      "subCat": "租戶每日用量",
       "type": "api"
     },
     {
-      "name": "建立租戶套件",
+      "name": "CreateTenantPackage",
       "file": "createtenantpackage-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
-      "name": "刪除租戶套件",
+      "name": "DeleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
-      "name": "取得租戶套件",
+      "name": "GetTenantPackage",
       "file": "gettenantpackage-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
-      "name": "取得租戶套件列表",
+      "name": "GetTenantPackages",
       "file": "gettenantpackages-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
-      "name": "取代租戶套件",
+      "name": "ReplaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
-      "name": "更新租戶套件",
+      "name": "UpdateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
-      "subCat": "租戶套件",
+      "subCat": "租戶方案",
       "type": "api"
     },
     {
-      "name": "建立租戶使用者",
+      "name": "CreateTenantUser",
       "file": "createtenantuser-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "刪除租戶使用者",
+      "name": "DeleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "取得租戶使用者",
+      "name": "GetTenantUser",
       "file": "gettenantuser-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "取得租戶使用者列表",
+      "name": "GetTenantUsers",
       "file": "gettenantusers-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "取代租戶使用者",
+      "name": "ReplaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "發送登入連結",
+      "name": "SendLoginLink",
       "file": "sendloginlink-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "更新租戶使用者",
+      "name": "UpdateTenantUser",
       "file": "updatetenantuser-api-generated.md",
       "subCat": "租戶使用者",
       "type": "api"
     },
     {
-      "name": "建立租戶",
+      "name": "CreateTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "租戶",
       "type": "api"
     },
     {
-      "name": "刪除租戶",
+      "name": "DeleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "租戶",
       "type": "api"
     },
     {
-      "name": "取得租戶",
+      "name": "GetTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "租戶",
       "type": "api"
     },
     {
-      "name": "取得租戶列表",
+      "name": "GetTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "租戶",
       "type": "api"
     },
     {
-      "name": "更新租戶",
+      "name": "UpdateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "租戶",
       "type": "api"
     },
     {
-      "name": "變更工單狀態",
+      "name": "ChangeTicketState",
       "file": "changeticketstate-api-generated.md",
       "subCat": "工單",
       "type": "api"
     },
     {
-      "name": "建立工單",
+      "name": "CreateTicket",
       "file": "createticket-api-generated.md",
       "subCat": "工單",
       "type": "api"
     },
     {
-      "name": "取得工單",
+      "name": "GetTicket",
       "file": "getticket-api-generated.md",
       "subCat": "工單",
       "type": "api"
     },
     {
-      "name": "取得工單列表",
+      "name": "GetTickets",
       "file": "gettickets-api-generated.md",
       "subCat": "工單",
       "type": "api"
     },
     {
-      "name": "取得翻譯",
+      "name": "GetTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "翻譯",
       "type": "api"
     },
     {
-      "name": "上傳圖片",
+      "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
       "subCat": "上傳圖片",
       "type": "api"
     },
     {
-      "name": "依 ID 取得使用者徽章進度",
+      "name": "GetUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
       "subCat": "使用者徽章進度",
       "type": "api"
     },
     {
-      "name": "依使用者 ID 取得徽章進度",
+      "name": "GetUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
       "subCat": "使用者徽章進度",
       "type": "api"
     },
     {
-      "name": "取得使用者徽章進度列表",
+      "name": "GetUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
       "subCat": "使用者徽章進度",
       "type": "api"
     },
     {
-      "name": "建立使用者徽章",
+      "name": "CreateUserBadge",
       "file": "createuserbadge-api-generated.md",
       "subCat": "使用者徽章",
       "type": "api"
     },
     {
-      "name": "刪除使用者徽章",
+      "name": "DeleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
       "subCat": "使用者徽章",
       "type": "api"
     },
     {
-      "name": "取得使用者徽章",
+      "name": "GetUserBadge",
       "file": "getuserbadge-api-generated.md",
       "subCat": "使用者徽章",
       "type": "api"
     },
     {
-      "name": "取得使用者徽章列表",
+      "name": "GetUserBadges",
       "file": "getuserbadges-api-generated.md",
       "subCat": "使用者徽章",
       "type": "api"
     },
     {
-      "name": "更新使用者徽章",
+      "name": "UpdateUserBadge",
       "file": "updateuserbadge-api-generated.md",
       "subCat": "使用者徽章",
       "type": "api"
     },
     {
-      "name": "取得使用者通知計數",
+      "name": "GetUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "取得使用者通知",
+      "name": "GetUserNotifications",
       "file": "getusernotifications-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "重設使用者通知計數",
+      "name": "ResetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "重設使用者通知",
+      "name": "ResetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "更新使用者通知評論訂閱狀態",
+      "name": "UpdateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "更新使用者通知頁面訂閱狀態",
+      "name": "UpdateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "更新使用者通知狀態",
+      "name": "UpdateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
       "subCat": "使用者通知",
       "type": "api"
     },
     {
-      "name": "取得使用者在線狀態",
+      "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "使用者在線狀態",
+      "subCat": "使用者線上狀態",
       "type": "api"
     },
     {
-      "name": "搜尋使用者",
+      "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "使用者搜尋",
       "type": "api"
     },
     {
-      "name": "取得使用者",
+      "name": "GetUser",
       "file": "getuser-api-generated.md",
       "subCat": "使用者",
       "type": "api"
     },
     {
-      "name": "建立投票",
+      "name": "CreateVote",
       "file": "createvote-api-generated.md",
       "subCat": "投票",
       "type": "api"
     },
     {
-      "name": "刪除投票",
+      "name": "DeleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "投票",
       "type": "api"
     },
     {
-      "name": "取得投票",
+      "name": "GetVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "投票",
       "type": "api"
     },
     {
-      "name": "取得使用者投票",
+      "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhook",
       "type": "api"
     }
   ]

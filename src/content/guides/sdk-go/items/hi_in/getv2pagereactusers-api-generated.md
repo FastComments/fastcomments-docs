@@ -5,10 +5,11 @@
 | tenantId | string | path | हाँ |  |
 | urlId | string | query | हाँ |  |
 | id | string | query | हाँ |  |
+| sso | string | query | नहीं |  |
 
 ## प्रतिक्रिया
 
-लौटाता है: [`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-go/blob/master/client/model_get_v2_page_react_users_response.go)
+रिटर्न करता है: [`GetV2PageReactUsersResponse`](https://github.com/FastComments/fastcomments-go/blob/master/client/model_get_v2_page_react_users_response.go)
 
 ## उदाहरण
 
@@ -27,15 +28,16 @@ func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
 	id := "id_example" // string | 
+	sso := "sso_example" // string |  (वैकल्पिक)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV2PageReactUsers(context.Background(), tenantId).UrlId(urlId).Id(id).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV2PageReactUsers(context.Background(), tenantId).UrlId(urlId).Id(id).Sso(sso).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV2PageReactUsers``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// response from `GetV2PageReactUsers`: GetV2PageReactUsersResponse
+	// `GetV2PageReactUsers` से प्रतिक्रिया: GetV2PageReactUsersResponse
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetV2PageReactUsers`: %v\n", resp)
 }
 [inline-code-end]

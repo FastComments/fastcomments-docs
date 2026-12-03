@@ -1,10 +1,11 @@
 ## Parametreler
 
-| Name | Type | Location | Required | Description |
+| Ad | Tür | Konum | Zorunlu | Açıklama |
 |------|------|----------|----------|-------------|
-| tenantId | string | yol | Evet |  |
-| urlId | string | sorgu | Evet |  |
-| title | string | sorgu | Hayır |  |
+| tenantId | string | path | Evet |  |
+| urlId | string | query | Evet |  |
+| title | string | query | Hayır |  |
+| sso | string | query | Hayır |  |
 
 ## Yanıt
 
@@ -26,16 +27,17 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
-	title := "title_example" // string |  (isteğe bağlı)
+	title := "title_example" // string |  (optional)
+	sso := "sso_example" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.CreateV1PageReact(context.Background(), tenantId).UrlId(urlId).Title(title).Execute()
+	resp, r, err := apiClient.PublicAPI.CreateV1PageReact(context.Background(), tenantId).UrlId(urlId).Title(title).Sso(sso).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.CreateV1PageReact``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// `CreateV1PageReact`'den dönen yanıt: CreateV1PageReact
+	// response from `CreateV1PageReact`: CreateV1PageReact
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.CreateV1PageReact`: %v\n", resp)
 }
 [inline-code-end]

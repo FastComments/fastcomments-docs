@@ -1,25 +1,25 @@
-### שימוש ב‑APIs מאומתים (DefaultApi)
+### שימוש ב-APIs מאומתים (DefaultApi)
 
-**חשוב:** עליך להגדיר את מפתח ה‑API שלך ב‑Configuration לפני ביצוע בקשות מאומתות. אם לא תעשה זאת, הבקשות יכשלו עם שגיאת 401.
+**חשוב:** עליך להגדיר את מפתח ה-API שלך ב-Configuration לפני ביצוע בקשות מאומתות. אם לא תעשה זאת, הבקשות ייכשלו עם שגיאת 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# יצירת והגדרת לקוח ה‑API
+# Create and configure the API client
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# נדרש: הגדר את מפתח ה‑API שלך (קבל זאת מלוח הבקרה של FastComments)
+# REQUIRED: Set your API key (get this from your FastComments dashboard)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# יצירת מופע ה‑API עם הלקוח המוגדר
+# Create the API instance with the configured client
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# כעת ניתן לבצע קריאות API מאומתות
+# Now you can make authenticated API calls
 try:
-    # דוגמה: הוספת משתמש SSO
+    # Example: Add an SSO user
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,14 +31,14 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # שגיאות נפוצות:
+    # Common errors:
     # - 401: API key is missing or invalid
     # - 400: Request validation failed
 ```
 
-### שימוש ב‑APIs ציבוריים (PublicApi)
+### שימוש ב-APIs ציבוריים (PublicApi)
 
-קצות ציבוריים אינם דורשים אימות:
+נקודות קצה ציבוריות אינן דורשות אימות:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### שימוש בלוח מודרציה (ModerationApi)
+### שימוש בלוח הבקרה לפיקוח (ModerationApi)
 
-`ModerationApi` מניע את לוח הבקרה של המודרטור. שיטות נקראות בשם מודרטור על‑ידי העברת אסימון `sso`:
+ה-`ModerationApi` מפעיל את לוח הבקרה למפקחים. מתודות נקראות בשם מפקח על ידי העברת טוקן `sso`:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,21 +71,21 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # ספירת ההערות הממתינות למודרציה
+    # Count the comments awaiting moderation
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
     print(f"Error: {e}")
 ```
 
-### שימוש ב‑SSO (כניסה חד‑פעמית)
+### שימוש ב-SSO (כניסה יחידה)
 
-ה‑SDK כולל כלי עזר ליצירת אסימוני SSO מאובטחים:
+ה-SDK כולל כלי עזר ליצירת טוקני SSO מאובטחים:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# יצירת נתוני משתמש (id, email, ו‑username נדרשים)
+# Create user data (id, email, and username are required)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,17 +93,17 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# חתום עליו עם סוד ה‑API שלך (HMAC‑SHA256)
+# Sign it with your API secret (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# יצירת אסימון SSO להעברה ל‑widget או לקריאת API
+# Generate the SSO token to pass to the widget or an API call
 sso_token = sso.create_token()
 
-# השתמש באסימון זה בממשק הקדמי שלך או העבר אותו לקריאות API
+# Use this token in your frontend or pass to API calls
 print(f"SSO Token: {sso_token}")
 ```
 
-ל‑SSO פשוט (פחות מאובטח, לצרכי בדיקה):
+עבור SSO פשוט (פחות מאובטח, לצורכי בדיקה):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -119,10 +119,10 @@ sso_token = sso.create_token()
 
 ### מנויים חיים (PubSub)
 
-המודול `pubsub` מאפשר לך להירשם לאירועי תגובות בזמן אמת (תגובות חדשות, הצבעות, עריכות, התראות וכו') דרך WebSocket, המשקף את `LiveEventSubscriber` של FastComments Java SDK. הוא דורש את התוספת `pubsub`, שמוסיפה לקוח WebSocket על גבי לקוח ה‑API שנוצר:
+מודול ה-`pubsub` מאפשר לך להירשם לאירועי תגובות בזמן אמת (תגובות חדשות, הצבעות, עריכות, התראות וכו') באמצעות WebSocket, בדומה ל-`LiveEventSubscriber` של ה-SDK של FastComments ל-Java. הוא דורש את התוסף `pubsub`, שמוסיף לקוח WebSocket מעל לקוח ה-API שנוצר:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -139,25 +139,25 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # לדוגמה, UUID עבור סשן זה
+    user_id_ws="a-unique-presence-id",  # e.g. a UUID for this session
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # הגדר ל-"eu" עבור אזור האיחוד האירופי
+    region=None,  # set to "eu" for the EU region
 )
 
-# ...מאוחר יותר, כאשר אינך רוצה עוד עדכונים:
+# ...later, when you no longer want updates:
 result.close()
 ```
 
-המנוי מריץ את החיבור על גבי תהליך רקע (daemon), מתחבר מחדש באופן שקוף עם jitter, ומושך כל אירוע שנפספס בזמן שהחיבור נותק מנק מנקודת הקצה של יומן האירועים בעת החיבור מחדש. העבר קריאת קולבק אופציונלית `can_see_comments` (`List[str] -> Dict[str, str]`), המחזירה את המזהים שהמשתמש אינו יכול לראות, כדי לסנן אירועים עבור תגובות שהמשתמש אינו מורשה לצפות בהן. הגדר `disable_live_commenting=True` כדי להפוך את `subscribe_to_changes` לפעולה ריקה שמחזירה `None`.
+המנוי מריץ את החיבור ברקע ב-thread מסוג daemon, מתחבר מחדש באופן שקוף עם jitter, ומביא אירועים שהוחמצו בזמן הניתוק מנקודת הקצה של יומן האירועים בעת ההתחברות מחדש. ניתן להעביר callback אופציונלי `can_see_comments` (`List[str] -> Dict[str, str]`, שמחזיר את המזהים שהמשתמש אינו רשאי לראות) כדי לסנן אירועים עבור תגובות שהמשתמש אינו מורשה לצפות בהן. הגדרת `disable_live_commenting=True` הופכת את `subscribe_to_changes` לפעולה ריקה שמחזירה `None`.
 
 ### בעיות נפוצות
 
-1. **שגיאת 401 "missing-api-key"**: ודא שהגדרת `config.api_key = {"api_key": "YOUR_KEY"}` לפני יצירת מופע DefaultApi.
-2. **מחלקת API שגויה**: השתמש ב‑`DefaultApi` לבקשות מאומתות בצד השרת, ב‑`PublicApi` לבקשות צד‑לקוח/ציבוריות, וב‑`ModerationApi` לבקשות ללוח המודרטור.
+1. **שגיאת 401 "missing-api-key"**: ודא שהגדרת `config.api_key = {"api_key": "YOUR_KEY"}` לפני יצירת מופע ה-DefaultApi.
+2. **מחלקת API שגויה**: השתמש ב-`DefaultApi` לבקשות מאומתות בצד השרת, ב-`PublicApi` לבקשות ציבוריות בצד הלקוח, וב-`ModerationApi` לבקשות של לוח הבקרה למפקחים.
 3. **שגיאות ייבוא**: ודא שאתה מייבא מהמודול הנכון:
    - לקוח API: `from client import ...`
-   - כלי SSO: `from sso import ...`
-   - מנויים חיים: `from pubsub import ...` (דורש את התוספת `pubsub`)
+   - כלי עזר של SSO: `from sso import ...`
+   - מנויים חיים: `from pubsub import ...` (דורש את התוסף `pubsub`)

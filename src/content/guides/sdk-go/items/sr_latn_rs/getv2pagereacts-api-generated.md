@@ -1,9 +1,11 @@
 ## Parametri
 
-| Ime | Tip | Lokacija | Obavezno | Opis |
+| Naziv | Tip | Lokacija | Obavezno | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Da |  |
 | urlId | string | query | Da |  |
+| sso | string | query | Ne |  |
+| includeUserInfo | string | query | Ne | Kada je postavljeno, vraća korisnike za svaki react id (avatari i korisnička imena). Prihvaća se samo "public", koji izostavlja privatne profile. |
 
 ## Odgovor
 
@@ -11,7 +13,7 @@ Vraća: [`GetV2PageReacts`](https://github.com/FastComments/fastcomments-go/blob
 
 ## Primer
 
-[inline-code-attrs-start title = 'Primer za GetV2PageReacts'; type = 'go'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'GetV2PageReacts primer'; type = 'go'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 package main
 
@@ -25,10 +27,12 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (optional)
+	includeUserInfo := openapiclient.PageReactIncludeUserInfo("public") // PageReactIncludeUserInfo | Kada je postavljeno, vraća korisnike za svaki react id (avatari i korisnička imena). Prihvaća se samo \"public\", koji izostavlja privatne profile. (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV2PageReacts(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV2PageReacts(context.Background(), tenantId).UrlId(urlId).Sso(sso).IncludeUserInfo(includeUserInfo).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV2PageReacts``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)

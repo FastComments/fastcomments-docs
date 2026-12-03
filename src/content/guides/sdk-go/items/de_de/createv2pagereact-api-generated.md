@@ -6,6 +6,7 @@
 | urlId | string | query | Ja |  |
 | id | string | query | Ja |  |
 | title | string | query | Nein |  |
+| sso | string | query | Nein |  |
 
 ## Antwort
 
@@ -29,15 +30,16 @@ func main() {
 	urlId := "urlId_example" // string | 
 	id := "id_example" // string | 
 	title := "title_example" // string |  (optional)
+	sso := "sso_example" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.CreateV2PageReact(context.Background(), tenantId).UrlId(urlId).Id(id).Title(title).Execute()
+	resp, r, err := apiClient.PublicAPI.CreateV2PageReact(context.Background(), tenantId).UrlId(urlId).Id(id).Title(title).Sso(sso).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.CreateV2PageReact``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// Antwort von `CreateV2PageReact`: CreateV1PageReact
+	// response from `CreateV2PageReact`: CreateV1PageReact
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.CreateV2PageReact`: %v\n", resp)
 }
 [inline-code-end]

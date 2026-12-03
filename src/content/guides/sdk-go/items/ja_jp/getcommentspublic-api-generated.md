@@ -4,7 +4,7 @@ urlId
 
 ## パラメータ
 
-| Name | Type | Location | Required | Description |
+| 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | はい |  |
 | urlId | string | query | はい |  |
@@ -34,10 +34,12 @@ urlId
 | customConfigStr | string | query | いいえ |  |
 | afterCommentId | string | query | いいえ |  |
 | beforeCommentId | string | query | いいえ |  |
+| questionId | string | query | いいえ |  |
+| questionValue | integer | query | いいえ |  |
 
 ## レスポンス
 
-返却値: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-go/blob/master/client/model_get_comments_response_with_presence_public_comment_.go)
+戻り値: [`GetCommentsResponseWithPresencePublicComment`](https://github.com/FastComments/fastcomments-go/blob/master/client/model_get_comments_response_with_presence_public_comment_.go)
 
 ## 例
 
@@ -55,41 +57,43 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
-	page := int32(56) // int32 |  (オプション)
-	direction := openapiclient.SortDirections("OF") // SortDirections |  (オプション)
-	sso := "sso_example" // string |  (オプション)
-	skip := int32(56) // int32 |  (オプション)
-	skipChildren := int32(56) // int32 |  (オプション)
-	limit := int32(56) // int32 |  (オプション)
-	limitChildren := int32(56) // int32 |  (オプション)
-	countChildren := true // bool |  (オプション)
-	fetchPageForCommentId := "fetchPageForCommentId_example" // string |  (オプション)
-	includeConfig := true // bool |  (オプション)
-	countAll := true // bool |  (オプション)
-	includei10n := true // bool |  (オプション)
-	locale := "locale_example" // string |  (オプション)
-	modules := "modules_example" // string |  (オプション)
-	isCrawler := true // bool |  (オプション)
-	includeNotificationCount := true // bool |  (オプション)
-	asTree := true // bool |  (オプション)
-	maxTreeDepth := int32(56) // int32 |  (オプション)
-	useFullTranslationIds := true // bool |  (オプション)
-	parentId := "parentId_example" // string |  (オプション)
-	searchText := "searchText_example" // string |  (オプション)
-	hashTags := []string{"Inner_example"} // []string |  (オプション)
-	userId := "userId_example" // string |  (オプション)
-	customConfigStr := "customConfigStr_example" // string |  (オプション)
-	afterCommentId := "afterCommentId_example" // string |  (オプション)
-	beforeCommentId := "beforeCommentId_example" // string |  (オプション)
+	page := int32(56) // int32 |  (optional)
+	direction := openapiclient.SortDirections("OF") // SortDirections |  (optional)
+	sso := "sso_example" // string |  (optional)
+	skip := int32(56) // int32 |  (optional)
+	skipChildren := int32(56) // int32 |  (optional)
+	limit := int32(56) // int32 |  (optional)
+	limitChildren := int32(56) // int32 |  (optional)
+	countChildren := true // bool |  (optional)
+	fetchPageForCommentId := "fetchPageForCommentId_example" // string |  (optional)
+	includeConfig := true // bool |  (optional)
+	countAll := true // bool |  (optional)
+	includei10n := true // bool |  (optional)
+	locale := "locale_example" // string |  (optional)
+	modules := "modules_example" // string |  (optional)
+	isCrawler := true // bool |  (optional)
+	includeNotificationCount := true // bool |  (optional)
+	asTree := true // bool |  (optional)
+	maxTreeDepth := int32(56) // int32 |  (optional)
+	useFullTranslationIds := true // bool |  (optional)
+	parentId := "parentId_example" // string |  (optional)
+	searchText := "searchText_example" // string |  (optional)
+	hashTags := []string{"Inner_example"} // []string |  (optional)
+	userId := "userId_example" // string |  (optional)
+	customConfigStr := "customConfigStr_example" // string |  (optional)
+	afterCommentId := "afterCommentId_example" // string |  (optional)
+	beforeCommentId := "beforeCommentId_example" // string |  (optional)
+	questionId := "questionId_example" // string |  (optional)
+	questionValue := int32(56) // int32 |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetCommentsPublic(context.Background(), tenantId).UrlId(urlId).Page(page).Direction(direction).Sso(sso).Skip(skip).SkipChildren(skipChildren).Limit(limit).LimitChildren(limitChildren).CountChildren(countChildren).FetchPageForCommentId(fetchPageForCommentId).IncludeConfig(includeConfig).CountAll(countAll).Includei10n(includei10n).Locale(locale).Modules(modules).IsCrawler(isCrawler).IncludeNotificationCount(includeNotificationCount).AsTree(asTree).MaxTreeDepth(maxTreeDepth).UseFullTranslationIds(useFullTranslationIds).ParentId(parentId).SearchText(searchText).HashTags(hashTags).UserId(userId).CustomConfigStr(customConfigStr).AfterCommentId(afterCommentId).BeforeCommentId(beforeCommentId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetCommentsPublic(context.Background(), tenantId).UrlId(urlId).Page(page).Direction(direction).Sso(sso).Skip(skip).SkipChildren(skipChildren).Limit(limit).LimitChildren(limitChildren).CountChildren(countChildren).FetchPageForCommentId(fetchPageForCommentId).IncludeConfig(includeConfig).CountAll(countAll).Includei10n(includei10n).Locale(locale).Modules(modules).IsCrawler(isCrawler).IncludeNotificationCount(includeNotificationCount).AsTree(asTree).MaxTreeDepth(maxTreeDepth).UseFullTranslationIds(useFullTranslationIds).ParentId(parentId).SearchText(searchText).HashTags(hashTags).UserId(userId).CustomConfigStr(customConfigStr).AfterCommentId(afterCommentId).BeforeCommentId(beforeCommentId).QuestionId(questionId).QuestionValue(questionValue).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetCommentsPublic``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// `GetCommentsPublic`のレスポンス: GetCommentsResponseWithPresencePublicComment
+	// response from `GetCommentsPublic`: GetCommentsResponseWithPresencePublicComment
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetCommentsPublic`: %v\n", resp)
 }
 [inline-code-end]

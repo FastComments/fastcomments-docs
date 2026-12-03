@@ -5,6 +5,7 @@
 | tenantId | string | path | Sí |  |
 | urlId | string | query | Sí |  |
 | id | string | query | Sí |  |
+| sso | string | query | No |  |
 
 ## Respuesta
 
@@ -27,10 +28,11 @@ func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
 	id := "id_example" // string | 
+	sso := "sso_example" // string |  (opcional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.DeleteV2PageReact(context.Background(), tenantId).UrlId(urlId).Id(id).Execute()
+	resp, r, err := apiClient.PublicAPI.DeleteV2PageReact(context.Background(), tenantId).UrlId(urlId).Id(id).Sso(sso).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.DeleteV2PageReact``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)

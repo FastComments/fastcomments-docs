@@ -1,26 +1,26 @@
 ### GitHub'dan Kurulum
 
-Bir sürüm etiketinden doğrudan kurun (önerilir, tamamen tekrarlanabilir):
+Doğrudan bir release etiketinden kurulum yapın (önerilir, tamamen tekrarlanabilir):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Yapıların deterministik olmasını sağlamak için bir dal yerine etiketi sabitleyin. Aynı biçim `requirements.txt` içinde de çalışır:
+Bir dal yerine etiketi sabitleyin ki derlemeler deterministik olsun. Aynı form `requirements.txt` içinde de çalışır:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Her etiketli [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) ayrıca doğrudan bir ikili artefakt kurmayı tercih ederseniz eklenmiş bir wheel içerir.
+Her etiketlenmiş [GitHub Release](https://github.com/FastComments/fastcomments-python/releases), doğrudan bir ikili artefakt kurmayı tercih ederseniz, ayrıca eklenmiş derlenmiş bir wheel dosyasına da sahiptir.
 
 ### Kütüphane İçeriği
 
-Bu kütüphane iki modül içerir: oluşturulan API istemcisi ve API ile çalışmayı, SSO desteği dahil, kolaylaştıran el yazısı yardımcı programları içeren çekirdek Python kütüphanesi.
+Bu kütüphane iki modül içerir: oluşturulmuş API istemcisi ve API ile çalışmayı kolaylaştıran, SSO desteği de dahil olmak üzere elle yazılmış yardımcı araçlar içeren çekirdek Python kütüphanesi.
 
-- [API Client Library Docs](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [API İstemci Kütüphanesi Dokümantasyonu](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
+- [SSO Örnekleri Dahil Çekirdek Kütüphane Dokümantasyonu](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### Genel vs Güvenli API'ler
+### Herkese Açık ve Güvenli API'ler
 
-API istemcisi için üç sınıf vardır: `DefaultApi`, `PublicApi` ve `ModerationApi`. `DefaultApi`, API anahtarınızı gerektiren yöntemleri içerirken, `PublicApi` kimlik doğrulama gerektirmeden doğrudan bir tarayıcı/mobil cihaz vb. üzerinden yapılabilen yöntemleri içerir. `ModerationApi`, canlı ve hızlı denetleme API'lerinin kapsamlı bir paketini sağlar. Her `ModerationApi` yöntemi bir `sso` parametresi kabul eder ve SSO veya bir FastComments.com oturum çerezi aracılığıyla kimlik doğrulaması yapabilir.
+API istemcisi için üç sınıf vardır: `DefaultApi`, `PublicApi` ve `ModerationApi`. `DefaultApi`, API anahtarınızı gerektiren metotları içerir; `PublicApi` ise kimlik doğrulama olmadan doğrudan bir tarayıcıdan/mobil cihazdan/vb. yapılabilecek metotları içerir. `ModerationApi`, canlı ve hızlı moderasyon için kapsamlı bir API paketi sunar. Her `ModerationApi` metodu bir `sso` parametresi kabul eder ve SSO veya bir FastComments.com oturum çerezi aracılığıyla kimlik doğrulayabilir.

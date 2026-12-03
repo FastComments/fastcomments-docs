@@ -1,26 +1,26 @@
-### GitHub からインストール
+### GitHubからのインストール
 
-リリースタグから直接インストールします（推奨、完全に再現可能）：
+リリースタグから直接インストールします(推奨、完全に再現可能):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-ブランチではなくタグを固定することで、ビルドが決定的になります。同じ形式は `requirements.txt` でも機能します：
+ブランチではなくタグを指定することで、ビルドが決定論的になります。同じ形式は `requirements.txt` でも使用できます:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-タグ付きの [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) には、直接バイナリアーティファクトをインストールしたい場合に使用できるビルド済みの wheel が添付されています。
+タグ付けされた各[GitHubリリース](https://github.com/FastComments/fastcomments-python/releases)には、バイナリアーティファクトを直接インストールしたい場合に備えて、ビルド済みのwheelも添付されています。
 
 ### ライブラリの内容
 
-このライブラリには、生成された API クライアントと、API の利用を容易にする手書きユーティリティ（SSO サポートを含む）を含むコア Python ライブラリの 2 つのモジュールが含まれています。
+このライブラリには2つのモジュールが含まれています: 生成されたAPIクライアントと、SSOサポートを含む、APIの操作を容易にするための手書きユーティリティを含むコアPythonライブラリです。
 
-- [API Client Library Docs](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [APIクライアントライブラリドキュメント](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
+- [SSOの例を含むコアライブラリドキュメント](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### 公開 API と保護された API
+### 公開APIとセキュアAPI
 
-API クライアントには、`DefaultApi`、`PublicApi`、`ModerationApi` の 3 つのクラスがあります。`DefaultApi` には API キーが必要なメソッドが含まれ、`PublicApi` には認証なしでブラウザやモバイルデバイスなどから直接呼び出せるメソッドが含まれます。`ModerationApi` は、ライブかつ高速なモデレーション API の豊富なスイートを提供します。すべての `ModerationApi` メソッドは `sso` パラメータを受け取り、SSO または FastComments.com のセッションクッキーで認証できます。
+APIクライアントには、`DefaultApi`、`PublicApi`、`ModerationApi` の3つのクラスがあります。`DefaultApi` にはAPIキーを必要とするメソッドが含まれ、`PublicApi` には認証なしでブラウザ/モバイルデバイスなどから直接実行できるメソッドが含まれています。`ModerationApi` は、ライブかつ高速なモデレーションAPIの充実したスイートを提供します。すべての `ModerationApi` メソッドは `sso` パラメータを受け入れ、SSOまたはFastComments.comのセッションCookie経由で認証できます。

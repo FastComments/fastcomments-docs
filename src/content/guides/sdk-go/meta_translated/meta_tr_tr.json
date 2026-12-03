@@ -3,22 +3,28 @@
   "pageHeader": "FastComments Go SDK",
   "itemsOrdered": [
     {
-      "name": "Yapay Zeka kodlama ajanları",
+      "name": "AI kodlama ajanları",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Dokümantasyon",
       "type": "readme"
     },
     {
-      "name": "Installation",
+      "name": "Kurulum",
       "file": "installation-readme-generated.md",
-      "subCat": "Başlarken",
+      "subCat": "Başlangıç",
       "type": "readme"
     },
     {
-      "name": "Usage",
+      "name": "Kullanım",
       "file": "usage-readme-generated.md",
       "subCat": "Kullanım",
       "type": "readme"
+    },
+    {
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Ajan Kiracıları",
+      "type": "api"
     },
     {
       "name": "Aggregate",
@@ -29,7 +35,7 @@
     {
       "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
-      "subCat": "Denetim Kayıtları",
+      "subCat": "Denetim Günlükleri",
       "type": "api"
     },
     {
@@ -39,15 +45,27 @@
       "type": "api"
     },
     {
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Toplu İşler",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Toplu İşler",
+      "type": "api"
+    },
+    {
       "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "Yorumdan Engelle",
+      "subCat": "Yorumdan Engelleme",
       "type": "api"
     },
     {
       "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "Yorumdan Engelle",
+      "subCat": "Yorumdan Engelleme",
       "type": "api"
     },
     {
@@ -153,6 +171,12 @@
       "type": "api"
     },
     {
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Yorumlar",
+      "type": "api"
+    },
+    {
       "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Yorumlar",
@@ -191,7 +215,7 @@
     {
       "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "Yorumlar",
+      "subCat": "Kullanıcı İçin Yorumlar",
       "type": "api"
     },
     {
@@ -359,7 +383,7 @@
     {
       "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "Yorumu İşaretle",
+      "subCat": "Yorum İşaretleme",
       "type": "api"
     },
     {
@@ -383,31 +407,37 @@
     {
       "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
-      "subCat": "Etiketler",
+      "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
       "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
-      "subCat": "Etiketler",
+      "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
       "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
-      "subCat": "Etiketler",
+      "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
       "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
-      "subCat": "Etiketler",
+      "subCat": "Hashtag'ler",
       "type": "api"
     },
     {
       "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
-      "subCat": "Etiketler",
+      "subCat": "Hashtag'ler",
+      "type": "api"
+    },
+    {
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Ben",
       "type": "api"
     },
     {
@@ -807,6 +837,18 @@
       "type": "api"
     },
     {
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
       "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "Sayfalar",
@@ -825,8 +867,20 @@
       "type": "api"
     },
     {
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
       "name": "PatchPage",
       "file": "patchpage-api-generated.md",
+      "subCat": "Sayfalar",
+      "type": "api"
+    },
+    {
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
       "subCat": "Sayfalar",
       "type": "api"
     },
@@ -846,6 +900,66 @@
       "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
       "subCat": "Bekleyen Webhook Olayları",
+      "type": "api"
+    },
+    {
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Anket Oyları",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Anketler",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Anketler",
       "type": "api"
     },
     {
@@ -911,19 +1025,19 @@
     {
       "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
-      "subCat": "Soru Sonuçları Toplamı",
+      "subCat": "Soru Sonuçlarının Toplanması",
       "type": "api"
     },
     {
       "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
-      "subCat": "Soru Sonuçları Toplamı",
+      "subCat": "Soru Sonuçlarının Toplanması",
       "type": "api"
     },
     {
       "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
-      "subCat": "Soru Sonuçları Toplamı",
+      "subCat": "Soru Sonuçlarının Toplanması",
       "type": "api"
     },
     {
@@ -1139,7 +1253,7 @@
     {
       "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
-      "subCat": "Resim Yükle",
+      "subCat": "Görsel Yükleme",
       "type": "api"
     },
     {
@@ -1235,13 +1349,13 @@
     {
       "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Kullanıcı Durumu",
+      "subCat": "Kullanıcı Bulunma Durumu",
       "type": "api"
     },
     {
       "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
-      "subCat": "Kullanıcı Ara",
+      "subCat": "Kullanıcı Arama",
       "type": "api"
     },
     {
@@ -1272,6 +1386,30 @@
       "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Oylar",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhook'lar",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhook'lar",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhook'lar",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhook'lar",
       "type": "api"
     }
   ]

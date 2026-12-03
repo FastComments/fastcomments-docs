@@ -1,25 +1,25 @@
 ### Utilisation des API authentifiées (DefaultApi)
 
-**Important :** Vous devez définir votre clé API dans la Configuration avant d'effectuer des requêtes authentifiées. Sinon, les requêtes échoueront avec une erreur 401.
+**Important :** Vous devez définir votre clé API sur la Configuration avant d'effectuer des requêtes authentifiées. Sinon, les requêtes échoueront avec une erreur 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Créez et configurez le client API
+# Create and configure the API client
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# OBLIGATOIRE : définissez votre clé API (obtenez-la depuis votre tableau de bord FastComments)
+# REQUIRED: Set your API key (get this from your FastComments dashboard)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Créez l'instance API avec le client configuré
+# Create the API instance with the configured client
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Vous pouvez maintenant effectuer des appels API authentifiés
+# Now you can make authenticated API calls
 try:
-    # Exemple : ajouter un utilisateur SSO
+    # Example: Add an SSO user
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,9 +31,9 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # Erreurs courantes :
-    # - 401 : la clé API est manquante ou invalide
-    # - 400 : la validation de la requête a échoué
+    # Common errors:
+    # - 401: API key is missing or invalid
+    # - 400: Request validation failed
 ```
 
 ### Utilisation des API publiques (PublicApi)
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Utilisation du tableau de bord de modération (ModerationApi)
 
-Le `ModerationApi` alimente le tableau de bord des modérateurs. Les méthodes sont appelées au nom d'un modérateur en passant un jeton `sso` :
+La `ModerationApi` alimente le tableau de bord du modérateur. Les méthodes sont appelées au nom d'un modérateur en passant un jeton `sso` :
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Compter les commentaires en attente de modération
+    # Count the comments awaiting moderation
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -85,7 +85,7 @@ Le SDK inclut des utilitaires pour générer des jetons SSO sécurisés :
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Créez les données utilisateur (id, email et nom d'utilisateur sont requis)
+# Create user data (id, email, and username are required)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,17 +93,17 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Signez-le avec votre secret API (HMAC-SHA256)
+# Sign it with your API secret (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Générez le jeton SSO à transmettre au widget ou à un appel API
+# Generate the SSO token to pass to the widget or an API call
 sso_token = sso.create_token()
 
-# Utilisez ce jeton dans votre frontend ou transmettez-le aux appels API
+# Use this token in your frontend or pass to API calls
 print(f"SSO Token: {sso_token}")
 ```
 
-Pour le SSO simple (moins sécurisé, à des fins de test) :
+Pour un SSO simple (moins sécurisé, pour les tests) :
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-### Souscriptions en direct (PubSub)
+### Abonnements en direct (PubSub)
 
-Le module `pubsub` vous permet de vous abonner aux événements de commentaires en temps réel (nouveaux commentaires, votes, modifications, notifications, etc.) via un WebSocket, reproduisant le `LiveEventSubscriber` du SDK Java FastComments. Il nécessite l'extra `pubsub`, qui ajoute un client WebSocket au-dessus du client API généré :
+Le module `pubsub` vous permet de vous abonner aux événements de commentaires en temps réel (nouveaux commentaires, votes, modifications, notifications, etc.) via un WebSocket, à l'image du `LiveEventSubscriber` du SDK Java FastComments. Il nécessite l'extra `pubsub`, qui ajoute un client WebSocket au client API généré :
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -139,25 +139,25 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # par ex. un UUID pour cette session
+    user_id_ws="a-unique-presence-id",  # e.g. a UUID for this session
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # définir sur "eu" pour la région UE
+    region=None,  # set to "eu" for the EU region
 )
 
-# ...plus tard, lorsque vous ne souhaitez plus de mises à jour :
+# ...later, when you no longer want updates:
 result.close()
 ```
 
-Le souscripteur exécute la connexion sur un thread daemon en arrière-plan, se reconnecte de manière transparente avec du jitter, et récupère les événements manqués pendant la déconnexion du point de terminaison du journal d'événements lors de la reconnexion. Passez un rappel optionnel `can_see_comments` (`List[str] -> Dict[str, str]`, renvoyant les identifiants que l'utilisateur ne doit PAS voir) pour filtrer les événements des commentaires que l'utilisateur n'est pas autorisé à voir. Définissez `disable_live_commenting=True` pour que `subscribe_to_changes` devienne une opération nulle qui renvoie `None`.
+Le subscriber exécute la connexion sur un thread démon en arrière-plan, se reconnecte de manière transparente avec un jitter, et récupère les événements manqués pendant la déconnexion depuis le point de terminaison du journal d'événements lors de la reconnexion. Passez un callback optionnel `can_see_comments` (`List[str] -> Dict[str, str]`, retournant les ids que l'utilisateur ne doit PAS voir) pour filtrer les événements des commentaires que l'utilisateur n'est pas autorisé à consulter. Définissez `disable_live_commenting=True` pour que `subscribe_to_changes` devienne un no-op retournant `None`.
 
 ### Problèmes courants
 
-1. **Erreur 401 "missing-api-key"** : Assurez-vous d'avoir défini `config.api_key = {"api_key": "YOUR_KEY"}` avant de créer l'instance DefaultApi.
-2. **Classe API incorrecte** : Utilisez `DefaultApi` pour les requêtes authentifiées côté serveur, `PublicApi` pour les requêtes côté client/public, et `ModerationApi` pour les requêtes du tableau de bord des modérateurs.
+1. **Erreur 401 « missing-api-key »** : Assurez-vous d'avoir défini `config.api_key = {"api_key": "YOUR_KEY"}` avant de créer l'instance DefaultApi.
+2. **Mauvaise classe API** : Utilisez `DefaultApi` pour les requêtes authentifiées côté serveur, `PublicApi` pour les requêtes côté client/publiques, et `ModerationApi` pour les requêtes du tableau de bord de modération.
 3. **Erreurs d'importation** : Assurez-vous d'importer depuis le bon module :
    - Client API : `from client import ...`
    - Utilitaires SSO : `from sso import ...`
-   - Souscriptions en direct : `from pubsub import ...` (nécessite l'extra `pubsub`)
+   - Abonnements en direct : `from pubsub import ...` (nécessite l'extra `pubsub`)

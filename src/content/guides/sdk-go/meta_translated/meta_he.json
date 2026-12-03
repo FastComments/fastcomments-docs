@@ -11,7 +11,7 @@
     {
       "name": "התקנה",
       "file": "installation-readme-generated.md",
-      "subCat": "התחלה",
+      "subCat": "תחילת עבודה",
       "type": "readme"
     },
     {
@@ -21,1257 +21,1395 @@
       "type": "readme"
     },
     {
-      "name": "צבר",
-      "file": "aggregate-api-generated.md",
-      "subCat": "צבר",
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "טננטים של סוכנים",
       "type": "api"
     },
     {
-      "name": "קבלת יומני ביקורת",
+      "name": "Aggregate",
+      "file": "aggregate-api-generated.md",
+      "subCat": "צבירה",
+      "type": "api"
+    },
+    {
+      "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
       "subCat": "יומני ביקורת",
       "type": "api"
     },
     {
-      "name": "התנתקות ציבורית",
+      "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "אימות",
       "type": "api"
     },
     {
-      "name": "חסימה מהתגובה (ציבורית)",
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "משימות אצווה",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "משימות אצווה",
+      "type": "api"
+    },
+    {
+      "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "חסימה מהתגובה",
+      "subCat": "חסימה מתגובה",
       "type": "api"
     },
     {
-      "name": "ביטול חסימה מהתגובה (ציבורית)",
+      "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "חסימה מהתגובה",
+      "subCat": "חסימה מתגובה",
       "type": "api"
     },
     {
-      "name": "בדיקת תגובות חסומות",
+      "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
       "subCat": "בדיקת תגובות חסומות",
       "type": "api"
     },
     {
-      "name": "חסימת משתמש מהתגובה",
+      "name": "BlockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "יצירת תגובה (ציבורית)",
+      "name": "CreateCommentPublic",
       "file": "createcommentpublic-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "מחיקת תגובה",
+      "name": "DeleteComment",
       "file": "deletecomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "מחיקת תגובה (ציבורית)",
+      "name": "DeleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "מחיקת הצבעת תגובה",
+      "name": "DeleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "סימון תגובה",
+      "name": "FlagComment",
       "file": "flagcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבלת תגובה",
+      "name": "GetComment",
       "file": "getcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות",
+      "name": "GetComments",
       "file": "getcomments-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות (ציבוריות)",
+      "name": "GetCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבלת טקסט תגובה",
+      "name": "GetCommentText",
       "file": "getcommenttext-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבלת שמות משתמשים שהצביעו על תגובה",
+      "name": "GetCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "נעילת תגובה",
+      "name": "LockComment",
       "file": "lockcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הצמדת תגובה",
+      "name": "PinComment",
       "file": "pincomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "שמירת תגובה",
+      "name": "SaveComment",
       "file": "savecomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "שמירת תגובות במרוכז",
+      "name": "SaveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הגדרת טקסט תגובה",
+      "name": "SetCommentText",
       "file": "setcommenttext-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "ביטול חסימת משתמש מהתגובה",
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "תגובות",
+      "type": "api"
+    },
+    {
+      "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "ביטול סימון תגובה",
+      "name": "UnFlagComment",
       "file": "unflagcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "ביטול נעילת תגובה",
+      "name": "UnLockComment",
       "file": "unlockcomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "ביטול הצמדת תגובה",
+      "name": "UnPinComment",
       "file": "unpincomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "עדכון תגובה",
+      "name": "UpdateComment",
       "file": "updatecomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "הצבעת תגובה",
+      "name": "VoteComment",
       "file": "votecomment-api-generated.md",
       "subCat": "תגובות",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות למשתמש",
+      "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
       "subCat": "תגובות למשתמש",
       "type": "api"
     },
     {
-      "name": "הוספת תצורת דומיין",
+      "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "מחיקת תצורת דומיין",
+      "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "קבלת תצורת דומיין",
+      "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "קבלת תצורות דומיין",
+      "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "עדכון חלקי של תצורת דומיין",
+      "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "הצבת תצורת דומיין",
+      "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
-      "subCat": "תצורות דומיין",
+      "subCat": "הגדרות דומיין",
       "type": "api"
     },
     {
-      "name": "יצירת תבנית אימייל",
+      "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "מחיקת תבנית אימייל",
+      "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "מחיקת שגיאת רינדור של תבנית אימייל",
+      "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבלת תבנית אימייל",
+      "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבלת הגדרות תבנית אימייל",
+      "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבלת שגיאות רינדור של תבנית אימייל",
+      "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבלת תבניות אימייל",
+      "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "רינדור תבנית אימייל",
+      "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "עדכון תבנית אימייל",
+      "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
       "subCat": "תבניות אימייל",
       "type": "api"
     },
     {
-      "name": "קבלת יומן אירועים",
+      "name": "GetEventLog",
       "file": "geteventlog-api-generated.md",
       "subCat": "יומן אירועים",
       "type": "api"
     },
     {
-      "name": "קבלת יומן אירועים גלובלי",
+      "name": "GetGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
       "subCat": "יומן אירועים",
       "type": "api"
     },
     {
-      "name": "יצירת פוסט בפיד",
+      "name": "CreateFeedPost",
       "file": "createfeedpost-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "יצירת פוסט בפיד (ציבורי)",
+      "name": "CreateFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "מחיקת פוסט בפיד (ציבורי)",
+      "name": "DeleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבלת פוסטים בפיד",
+      "name": "GetFeedPosts",
       "file": "getfeedposts-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבלת פוסטים בפיד (ציבוריים)",
+      "name": "GetFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבלת סטטיסטיקות פוסטים בפיד",
+      "name": "GetFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות משתמש (ציבוריות)",
+      "name": "GetUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "תגובה לפוסט בפיד (ציבורית)",
+      "name": "ReactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "עדכון פוסט בפיד",
+      "name": "UpdateFeedPost",
       "file": "updatefeedpost-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "עדכון פוסט בפיד (ציבורי)",
+      "name": "UpdateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
       "subCat": "פוסטים בפיד",
       "type": "api"
     },
     {
-      "name": "סימון תגובה (ציבורית)",
+      "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
       "subCat": "סימון תגובה",
       "type": "api"
     },
     {
-      "name": "קבלת GIF גדול",
+      "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "GIFים",
+      "subCat": "GIFs",
       "type": "api"
     },
     {
-      "name": "חיפוש GIFים",
+      "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "GIFים",
+      "subCat": "GIFs",
       "type": "api"
     },
     {
-      "name": "קבלת GIFים פופולריים",
+      "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "GIFים",
+      "subCat": "GIFs",
       "type": "api"
     },
     {
-      "name": "הוספת תגית",
+      "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
-      "subCat": "תגיות",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "הוספת תגיות במרוכז",
+      "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
-      "subCat": "תגיות",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "מחיקת תגית",
+      "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
-      "subCat": "תגיות",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "קבלת תגיות",
+      "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
-      "subCat": "תגיות",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "עדכון חלקי של תגית",
+      "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
-      "subCat": "תגיות",
+      "subCat": "האשטגים",
       "type": "api"
     },
     {
-      "name": "מחיקת הצבעת מודרציה",
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "אני",
+      "type": "api"
+    },
+    {
+      "name": "DeleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות API",
+      "name": "GetApiComments",
       "file": "getapicomments-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת סטטוס ייצוא API",
+      "name": "GetApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת מזהי API",
+      "name": "GetApiIds",
       "file": "getapiids-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשים חסומים מהתגובה",
+      "name": "GetBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת סטטוס חסימת תגובה",
+      "name": "GetCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות בת",
+      "name": "GetCommentChildren",
       "file": "getcommentchildren-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת ספירה",
+      "name": "GetCount",
       "file": "getcount-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת ספירות",
+      "name": "GetCounts",
       "file": "getcounts-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת יומנים",
+      "name": "GetLogs",
       "file": "getlogs-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת תגיות ידניות",
+      "name": "GetManualBadges",
       "file": "getmanualbadges-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת תגיות ידניות למשתמש",
+      "name": "GetManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת תגובה למודרציה",
+      "name": "GetModerationComment",
       "file": "getmoderationcomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת טקסט תגובה למודרציה",
+      "name": "GetModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת סיכום לפני חסימה",
+      "name": "GetPreBanSummary",
       "file": "getprebansummary-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת סיכום חיפוש תגובות",
+      "name": "GetSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת דפים בחיפוש",
+      "name": "GetSearchPages",
       "file": "getsearchpages-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת אתרים בחיפוש",
+      "name": "GetSearchSites",
       "file": "getsearchsites-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת הצעות חיפוש",
+      "name": "GetSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשים בחיפוש",
+      "name": "GetSearchUsers",
       "file": "getsearchusers-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת גורם אמון",
+      "name": "GetTrustFactor",
       "file": "gettrustfactor-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת העדפת חסימת משתמש",
+      "name": "GetUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "קבלת פרופיל פנימי של משתמש",
+      "name": "GetUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הגדרת הצבעות תגובה",
+      "name": "PostAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "ייצוא API",
+      "name": "PostApiExport",
       "file": "postapiexport-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "חסימת משתמש מהתגובה",
+      "name": "PostBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "ביטול חסימת משתמש",
+      "name": "PostBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "סיכום חסימה מקדימה במרוכז",
+      "name": "PostBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פרסום תגובות לפי מזהים",
+      "name": "PostCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "סימון תגובה",
+      "name": "PostFlagComment",
       "file": "postflagcomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הסרת תגובה",
+      "name": "PostRemoveComment",
       "file": "postremovecomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "שחזור תגובה מחוקה",
+      "name": "PostRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הגדרת סטטוס אישור תגובה",
+      "name": "PostSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הגדרת סטטוס ביקורת תגובה",
+      "name": "PostSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הגדרת סטטוס ספאם לתגובה",
+      "name": "PostSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הגדרת טקסט תגובה",
+      "name": "PostSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "ביטול סימון תגובה",
+      "name": "PostUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הצבעה",
+      "name": "PostVote",
       "file": "postvote-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הענקת תג",
+      "name": "PutAwardBadge",
       "file": "putawardbadge-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "סגירת שרשור",
+      "name": "PutCloseThread",
       "file": "putclosethread-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הסרת תג",
+      "name": "PutRemoveBadge",
       "file": "putremovebadge-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "פתיחת שרשור מחדש",
+      "name": "PutReopenThread",
       "file": "putreopenthread-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "הגדרת גורם אמון",
+      "name": "SetTrustFactor",
       "file": "settrustfactor-api-generated.md",
-      "subCat": "מודרציה",
+      "subCat": "פיקוח",
       "type": "api"
     },
     {
-      "name": "יצירת מודרטור",
+      "name": "CreateModerator",
       "file": "createmoderator-api-generated.md",
-      "subCat": "מודרטורים",
+      "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "מחיקת מודרטור",
+      "name": "DeleteModerator",
       "file": "deletemoderator-api-generated.md",
-      "subCat": "מודרטורים",
+      "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "קבלת מודרטור",
+      "name": "GetModerator",
       "file": "getmoderator-api-generated.md",
-      "subCat": "מודרטורים",
+      "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "קבלת מודרטורים",
+      "name": "GetModerators",
       "file": "getmoderators-api-generated.md",
-      "subCat": "מודרטורים",
+      "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "שליחת הזמנה",
+      "name": "SendInvite",
       "file": "sendinvite-api-generated.md",
-      "subCat": "מודרטורים",
+      "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "עדכון מודרטור",
+      "name": "UpdateModerator",
       "file": "updatemoderator-api-generated.md",
-      "subCat": "מודרטורים",
+      "subCat": "מפקחים",
       "type": "api"
     },
     {
-      "name": "מחיקת ספירת התראות",
+      "name": "DeleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
-      "subCat": "ספירת התראות",
+      "subCat": "מספר התראות",
       "type": "api"
     },
     {
-      "name": "קבלת ספירת התראות במטמון",
+      "name": "GetCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
-      "subCat": "ספירת התראות",
+      "subCat": "מספר התראות",
       "type": "api"
     },
     {
-      "name": "קבלת ספירת התראות",
+      "name": "GetNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "התראות",
       "type": "api"
     },
     {
-      "name": "קבלת התראות",
+      "name": "GetNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "התראות",
       "type": "api"
     },
     {
-      "name": "עדכון התראה",
+      "name": "UpdateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "התראות",
       "type": "api"
     },
     {
-      "name": "יצירת תגובה לדף V1",
+      "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "יצירת תגובה לדף V2",
+      "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "מחיקת תגובה לדף V1",
+      "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "מחיקת תגובה לדף V2",
+      "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "קבלת לייקים לדף V1",
+      "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "קבלת תגובות לדף V2",
+      "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשים שהגיבו על דף V2",
+      "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "תגובות לדף",
+      "subCat": "תגובות עמוד",
       "type": "api"
     },
     {
-      "name": "הוספת דף",
+      "name": "AddPage",
       "file": "addpage-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "מחיקת דף",
+      "name": "DeletePage",
       "file": "deletepage-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשים לא מקוונים",
+      "name": "GetOfflineUsers",
       "file": "getofflineusers-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשים מקוונים",
+      "name": "GetOnlineUsers",
       "file": "getonlineusers-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבלת דף לפי מזהה URL",
+      "name": "GetPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבלת דפים",
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "GetPages",
       "file": "getpages-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבלת דפים (ציבוריים)",
+      "name": "GetPagesPublic",
       "file": "getpagespublic-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "קבלת מידע על משתמשים",
+      "name": "GetUsersInfo",
       "file": "getusersinfo-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "עדכון חלקי של דף",
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "PatchPage",
       "file": "patchpage-api-generated.md",
-      "subCat": "דפים",
+      "subCat": "עמודים",
       "type": "api"
     },
     {
-      "name": "מחיקת אירוע ווב-הוק ממתין",
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "עמודים",
+      "type": "api"
+    },
+    {
+      "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "אירועי ווב-הוק ממתינים",
+      "subCat": "אירועי Webhook ממתינים",
       "type": "api"
     },
     {
-      "name": "קבלת ספירת אירועי ווב-הוק ממתינים",
+      "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "אירועי ווב-הוק ממתינים",
+      "subCat": "אירועי Webhook ממתינים",
       "type": "api"
     },
     {
-      "name": "קבלת אירועי ווב-הוק ממתינים",
+      "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "אירועי ווב-הוק ממתינים",
+      "subCat": "אירועי Webhook ממתינים",
       "type": "api"
     },
     {
-      "name": "יצירת תצורת שאלה",
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "הצבעות בסקרים",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "סקרים",
+      "type": "api"
+    },
+    {
+      "name": "CreateQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "מחיקת תצורת שאלה",
+      "name": "DeleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "קבלת תצורת שאלה",
+      "name": "GetQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "קבלת תצורות שאלה",
+      "name": "GetQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "עדכון תצורת שאלה",
+      "name": "UpdateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
-      "subCat": "תצורות שאלה",
+      "subCat": "הגדרות שאלות",
       "type": "api"
     },
     {
-      "name": "יצירת תוצאת שאלה",
+      "name": "CreateQuestionResult",
       "file": "createquestionresult-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "מחיקת תוצאת שאלה",
+      "name": "DeleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "קבלת תוצאת שאלה",
+      "name": "GetQuestionResult",
       "file": "getquestionresult-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "קבלת תוצאות שאלה",
+      "name": "GetQuestionResults",
       "file": "getquestionresults-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "עדכון תוצאת שאלה",
+      "name": "UpdateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
-      "subCat": "תוצאות שאלה",
+      "subCat": "תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "צבירת תוצאות שאלה",
+      "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
-      "subCat": "צבירת תוצאות שאלה",
+      "subCat": "צבירת תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "צבירה מרוכזת של תוצאות שאלה",
+      "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
-      "subCat": "צבירת תוצאות שאלה",
+      "subCat": "צבירת תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "שילוב תגובות עם תוצאות שאלה",
+      "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
-      "subCat": "צבירת תוצאות שאלה",
+      "subCat": "צבירת תוצאות שאלות",
       "type": "api"
     },
     {
-      "name": "הוספת משתמש SSO",
+      "name": "AddSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "מחיקת משתמש SSO",
+      "name": "DeleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "קבלת משתמש SSO לפי אימייל",
+      "name": "GetSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "קבלת משתמש SSO לפי מזהה",
+      "name": "GetSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשי SSO",
+      "name": "GetSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "עדכון חלקי של משתמש SSO",
+      "name": "PatchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "הצבת משתמש SSO",
+      "name": "PutSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "משתמשי SSO",
       "type": "api"
     },
     {
-      "name": "יצירת מנוי",
+      "name": "CreateSubscription",
       "file": "createsubscription-api-generated.md",
-      "subCat": "מנויים",
+      "subCat": "מינויים",
       "type": "api"
     },
     {
-      "name": "מחיקת מנוי",
+      "name": "DeleteSubscription",
       "file": "deletesubscription-api-generated.md",
-      "subCat": "מנויים",
+      "subCat": "מינויים",
       "type": "api"
     },
     {
-      "name": "קבלת מנויים",
+      "name": "GetSubscriptions",
       "file": "getsubscriptions-api-generated.md",
-      "subCat": "מנויים",
+      "subCat": "מינויים",
       "type": "api"
     },
     {
-      "name": "עדכון מנוי",
+      "name": "UpdateSubscription",
       "file": "updatesubscription-api-generated.md",
-      "subCat": "מנויים",
+      "subCat": "מינויים",
       "type": "api"
     },
     {
-      "name": "קבלת שימוש יומי של שוכר",
+      "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "שימוש יומי של שוכר",
+      "subCat": "שימוש יומי בטננט",
       "type": "api"
     },
     {
-      "name": "יצירת חבילת שוכר",
+      "name": "CreateTenantPackage",
       "file": "createtenantpackage-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "מחיקת חבילת שוכר",
+      "name": "DeleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "קבלת חבילת שוכר",
+      "name": "GetTenantPackage",
       "file": "gettenantpackage-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "קבלת חבילות שוכר",
+      "name": "GetTenantPackages",
       "file": "gettenantpackages-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "החלפת חבילת שוכר",
+      "name": "ReplaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "עדכון חבילת שוכר",
+      "name": "UpdateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
-      "subCat": "חבילות שוכר",
+      "subCat": "חבילות טננט",
       "type": "api"
     },
     {
-      "name": "יצירת משתמש שוכר",
+      "name": "CreateTenantUser",
       "file": "createtenantuser-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "מחיקת משתמש שוכר",
+      "name": "DeleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "קבלת משתמש שוכר",
+      "name": "GetTenantUser",
       "file": "gettenantuser-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "קבלת משתמשי שוכר",
+      "name": "GetTenantUsers",
       "file": "gettenantusers-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "החלפת משתמש שוכר",
+      "name": "ReplaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "שליחת קישור התחברות",
+      "name": "SendLoginLink",
       "file": "sendloginlink-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "עדכון משתמש שוכר",
+      "name": "UpdateTenantUser",
       "file": "updatetenantuser-api-generated.md",
-      "subCat": "משתמשי שוכר",
+      "subCat": "משתמשי טננט",
       "type": "api"
     },
     {
-      "name": "יצירת שוכר",
+      "name": "CreateTenant",
       "file": "createtenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "מחיקת שוכר",
+      "name": "DeleteTenant",
       "file": "deletetenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "קבלת שוכר",
+      "name": "GetTenant",
       "file": "gettenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "קבלת שוכרים",
+      "name": "GetTenants",
       "file": "gettenants-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "עדכון שוכר",
+      "name": "UpdateTenant",
       "file": "updatetenant-api-generated.md",
-      "subCat": "שוכרים",
+      "subCat": "טננטים",
       "type": "api"
     },
     {
-      "name": "שינוי מצב כרטיס",
+      "name": "ChangeTicketState",
       "file": "changeticketstate-api-generated.md",
       "subCat": "כרטיסים",
       "type": "api"
     },
     {
-      "name": "יצירת כרטיס",
+      "name": "CreateTicket",
       "file": "createticket-api-generated.md",
       "subCat": "כרטיסים",
       "type": "api"
     },
     {
-      "name": "קבלת כרטיס",
+      "name": "GetTicket",
       "file": "getticket-api-generated.md",
       "subCat": "כרטיסים",
       "type": "api"
     },
     {
-      "name": "קבלת כרטיסים",
+      "name": "GetTickets",
       "file": "gettickets-api-generated.md",
       "subCat": "כרטיסים",
       "type": "api"
     },
     {
-      "name": "קבלת תרגומים",
+      "name": "GetTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "תרגומים",
       "type": "api"
     },
     {
-      "name": "העלאת תמונה",
+      "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
       "subCat": "העלאת תמונה",
       "type": "api"
     },
     {
-      "name": "קבלת התקדמות תג משתמש לפי מזהה",
+      "name": "GetUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "התקדמות תג משתמש",
+      "subCat": "התקדמות תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת התקדמות תג משתמש לפי מזהה משתמש",
+      "name": "GetUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "התקדמות תג משתמש",
+      "subCat": "התקדמות תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת רשימת התקדמות תגי משתמש",
+      "name": "GetUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "התקדמות תג משתמש",
+      "subCat": "התקדמות תגי משתמש",
       "type": "api"
     },
     {
-      "name": "יצירת תג משתמש",
+      "name": "CreateUserBadge",
       "file": "createuserbadge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "מחיקת תג משתמש",
+      "name": "DeleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת תג משתמש",
+      "name": "GetUserBadge",
       "file": "getuserbadge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת תגי משתמש",
+      "name": "GetUserBadges",
       "file": "getuserbadges-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "עדכון תג משתמש",
+      "name": "UpdateUserBadge",
       "file": "updateuserbadge-api-generated.md",
       "subCat": "תגי משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת ספירת התראות משתמש",
+      "name": "GetUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת התראות משתמש",
+      "name": "GetUserNotifications",
       "file": "getusernotifications-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "איפוס ספירת התראות משתמש",
+      "name": "ResetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "איפוס התראות משתמש",
+      "name": "ResetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "עדכון סטטוס מנוי לתגובות של התראות משתמש",
+      "name": "UpdateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "עדכון סטטוס מנוי לדפים של התראות משתמש",
+      "name": "UpdateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "עדכון סטטוס התראות משתמש",
+      "name": "UpdateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
       "subCat": "התראות משתמש",
       "type": "api"
     },
     {
-      "name": "קבלת סטטוס נוכחות משתמש",
+      "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
       "subCat": "סטטוס נוכחות משתמש",
       "type": "api"
     },
     {
-      "name": "חיפוש משתמשים",
+      "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "חיפוש משתמשים",
       "type": "api"
     },
     {
-      "name": "קבלת משתמש",
+      "name": "GetUser",
       "file": "getuser-api-generated.md",
       "subCat": "משתמשים",
       "type": "api"
     },
     {
-      "name": "יצירת הצבעה",
+      "name": "CreateVote",
       "file": "createvote-api-generated.md",
       "subCat": "הצבעות",
       "type": "api"
     },
     {
-      "name": "מחיקת הצבעה",
+      "name": "DeleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "הצבעות",
       "type": "api"
     },
     {
-      "name": "קבלת הצבעות",
+      "name": "GetVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "הצבעות",
       "type": "api"
     },
     {
-      "name": "קבלת הצבעות למשתמש",
+      "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "הצבעות",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

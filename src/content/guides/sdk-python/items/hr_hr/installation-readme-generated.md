@@ -1,26 +1,26 @@
-### Instaliraj s GitHub-a
+### Instalacija s GitHuba
 
-Instaliraj izravno s oznakom izdanja (preporučeno, potpuno reproducibilno):
+Instalirajte izravno s oznake izdanja (preporučeno, potpuno reproducibilno):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Zakači oznaku umjesto grane kako bi izgradnje bile determinističke. Isti oblik radi u `requirements.txt`:
+Koristite oznaku umjesto grane kako bi buildovi bili deterministički. Isti oblik radi i u `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Svako označeno [GitHub izdanje](https://github.com/FastComments/fastcomments-python/releases) također ima priloženi wheel ako radije izravno instaliraš binarni artefakt.
+Svako označeno [GitHub izdanje](https://github.com/FastComments/fastcomments-python/releases) ima i priloženu izgrađenu wheel datoteku ako radije instalirate binarni artefakt izravno.
 
 ### Sadržaj biblioteke
 
-Ova biblioteka sadrži dva modula: generirani API klijent i osnovnu Python biblioteku koja sadrži ručno napisane alate za olakšavanje rada s API-jem, uključujući SSO podršku.
+Ova biblioteka sadrži dva modula: generirani API klijent i core Python biblioteku koja sadrži ručno pisane pomoćne funkcije za lakši rad s API-jem, uključujući podršku za SSO.
 
 - [Dokumentacija API klijentske biblioteke](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Dokumentacija osnovne biblioteke, uključujući SSO primjere](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [Dokumentacija core biblioteke, uključujući SSO primjere](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### Javni vs Zaštićeni API-ji
+### Javni naspram osiguranih API-ja
 
-Za API klijent postoje tri klase, `DefaultApi`, `PublicApi` i `ModerationApi`. `DefaultApi` sadrži metode koje zahtijevaju tvoj API ključ, a `PublicApi` sadrži metode koje se mogu izravno pozvati iz preglednika/mobilnog uređaja itd. bez autentifikacije. `ModerationApi` pruža opsežan skup live i brzih moderacijskih API-ja. Svaka metoda `ModerationApi` prihvaća parametar `sso` i može se autentificirati putem SSO-a ili sesijskog kolačića FastComments.com.
+Za API klijent postoje tri klase: `DefaultApi`, `PublicApi` i `ModerationApi`. `DefaultApi` sadrži metode koje zahtijevaju vaš API ključ, a `PublicApi` sadrži metode koje se mogu pozivati izravno iz preglednika/mobilnog uređaja itd. bez autentifikacije. `ModerationApi` pruža opsežan skup API-ja za brzu moderaciju u stvarnom vremenu. Svaka metoda `ModerationApi` prihvaća `sso` parametar i može se autentificirati putem SSO-a ili FastComments.com kolačića sesije.

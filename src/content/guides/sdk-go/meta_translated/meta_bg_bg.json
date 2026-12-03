@@ -11,7 +11,7 @@
     {
       "name": "Инсталация",
       "file": "installation-readme-generated.md",
-      "subCat": "Започване",
+      "subCat": "Първи стъпки",
       "type": "readme"
     },
     {
@@ -21,1257 +21,1395 @@
       "type": "readme"
     },
     {
-      "name": "Агрегиране",
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Агентски наематели",
+      "type": "api"
+    },
+    {
+      "name": "Aggregate",
       "file": "aggregate-api-generated.md",
       "subCat": "Агрегиране",
       "type": "api"
     },
     {
-      "name": "Получаване на одитни записи",
+      "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
-      "subCat": "Одитни записи",
+      "subCat": "Одитни дневници",
       "type": "api"
     },
     {
-      "name": "Публично излизане",
+      "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
-      "subCat": "Удостоверяване",
+      "subCat": "Автентикация",
       "type": "api"
     },
     {
-      "name": "Публично блокиране от коментар",
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Пакетни задачи",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Пакетни задачи",
+      "type": "api"
+    },
+    {
+      "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
       "subCat": "Блокиране от коментар",
       "type": "api"
     },
     {
-      "name": "Публично отмяна на блокиране на коментар",
+      "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
       "subCat": "Блокиране от коментар",
       "type": "api"
     },
     {
-      "name": "Проверени коментари за блокирани",
+      "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
       "subCat": "Проверка на блокирани коментари",
       "type": "api"
     },
     {
-      "name": "Блокиране на потребител от коментар",
+      "name": "BlockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Създаване на публичен коментар",
+      "name": "CreateCommentPublic",
       "file": "createcommentpublic-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Изтриване на коментар",
+      "name": "DeleteComment",
       "file": "deletecomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Изтриване на публичен коментар",
+      "name": "DeleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Изтриване на глас за коментар",
+      "name": "DeleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Маркиране на коментар",
+      "name": "FlagComment",
       "file": "flagcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Получаване на коментар",
+      "name": "GetComment",
       "file": "getcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Получаване на коментари",
+      "name": "GetComments",
       "file": "getcomments-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Получаване на публични коментари",
+      "name": "GetCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Получаване на текст на коментар",
+      "name": "GetCommentText",
       "file": "getcommenttext-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Получаване на потребителски имена за гласове по коментари",
+      "name": "GetCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Заключване на коментар",
+      "name": "LockComment",
       "file": "lockcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Закачане на коментар",
+      "name": "PinComment",
       "file": "pincomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Записване на коментар",
+      "name": "SaveComment",
       "file": "savecomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Масово записване на коментари",
+      "name": "SaveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Задаване на текст на коментар",
+      "name": "SetCommentText",
       "file": "setcommenttext-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Отмяна на блокиране на потребител от коментар",
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Коментари",
+      "type": "api"
+    },
+    {
+      "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Отмяна на маркиране на коментар",
+      "name": "UnFlagComment",
       "file": "unflagcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Отключване на коментар",
+      "name": "UnLockComment",
       "file": "unlockcomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Отмяна на закачане на коментар",
+      "name": "UnPinComment",
       "file": "unpincomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Обновяване на коментар",
+      "name": "UpdateComment",
       "file": "updatecomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Гласуване за коментар",
+      "name": "VoteComment",
       "file": "votecomment-api-generated.md",
       "subCat": "Коментари",
       "type": "api"
     },
     {
-      "name": "Получаване на коментари за потребител",
+      "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
       "subCat": "Коментари за потребител",
       "type": "api"
     },
     {
-      "name": "Добавяне на конфигурация на домейн",
+      "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
       "subCat": "Конфигурации на домейни",
       "type": "api"
     },
     {
-      "name": "Изтриване на конфигурация на домейн",
+      "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
       "subCat": "Конфигурации на домейни",
       "type": "api"
     },
     {
-      "name": "Получаване на конфигурация на домейн",
+      "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
       "subCat": "Конфигурации на домейни",
       "type": "api"
     },
     {
-      "name": "Получаване на конфигурации на домейни",
+      "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
       "subCat": "Конфигурации на домейни",
       "type": "api"
     },
     {
-      "name": "Пачване на конфигурация на домейн",
+      "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
       "subCat": "Конфигурации на домейни",
       "type": "api"
     },
     {
-      "name": "Поставяне на конфигурация на домейн",
+      "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
       "subCat": "Конфигурации на домейни",
       "type": "api"
     },
     {
-      "name": "Създаване на имейл шаблон",
+      "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Изтриване на имейл шаблон",
+      "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Изтриване на грешка при рендериране на имейл шаблон",
+      "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Получаване на имейл шаблон",
+      "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Получаване на дефиниции на имейл шаблони",
+      "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Получаване на грешки при рендериране на имейл шаблони",
+      "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Получаване на имейл шаблони",
+      "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Рендериране на имейл шаблон",
+      "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Обновяване на имейл шаблон",
+      "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
       "subCat": "Имейл шаблони",
       "type": "api"
     },
     {
-      "name": "Получаване на журнал на събития",
+      "name": "GetEventLog",
       "file": "geteventlog-api-generated.md",
-      "subCat": "Журнал на събития",
+      "subCat": "Дневник на събитията",
       "type": "api"
     },
     {
-      "name": "Получаване на глобален журнал на събития",
+      "name": "GetGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
-      "subCat": "Журнал на събития",
+      "subCat": "Дневник на събитията",
       "type": "api"
     },
     {
-      "name": "Създаване на публикация във фийд",
+      "name": "CreateFeedPost",
       "file": "createfeedpost-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Създаване на публична публикация във фийд",
+      "name": "CreateFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Изтриване на публична публикация във фийд",
+      "name": "DeleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Получаване на публикации във фийд",
+      "name": "GetFeedPosts",
       "file": "getfeedposts-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Получаване на публични публикации във фийд",
+      "name": "GetFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Получаване на статистика за публикации във фийд",
+      "name": "GetFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Получаване на публични реакции от потребители",
+      "name": "GetUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Реагиране публично към публикация във фийд",
+      "name": "ReactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Обновяване на публикация във фийд",
+      "name": "UpdateFeedPost",
       "file": "updatefeedpost-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Обновяване на публична публикация във фийд",
+      "name": "UpdateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
-      "subCat": "Публикации във фийд",
+      "subCat": "Публикации в емисия",
       "type": "api"
     },
     {
-      "name": "Маркиране на публичен коментар",
+      "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "Маркиране на коментар",
+      "subCat": "Докладване на коментар",
       "type": "api"
     },
     {
-      "name": "Получаване на голям GIF",
+      "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
       "subCat": "GIF файлове",
       "type": "api"
     },
     {
-      "name": "Търсене на GIF файлове",
+      "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
       "subCat": "GIF файлове",
       "type": "api"
     },
     {
-      "name": "Тенденции в GIF файловете",
+      "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
       "subCat": "GIF файлове",
       "type": "api"
     },
     {
-      "name": "Добавяне на хаштаг",
+      "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
       "subCat": "Хаштагове",
       "type": "api"
     },
     {
-      "name": "Масово добавяне на хаштагове",
+      "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
       "subCat": "Хаштагове",
       "type": "api"
     },
     {
-      "name": "Изтриване на хаштаг",
+      "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
       "subCat": "Хаштагове",
       "type": "api"
     },
     {
-      "name": "Получаване на хаштагове",
+      "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
       "subCat": "Хаштагове",
       "type": "api"
     },
     {
-      "name": "Пачване на хаштаг",
+      "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "Хаштагове",
       "type": "api"
     },
     {
-      "name": "Изтриване на глас за модериране",
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Моят профил",
+      "type": "api"
+    },
+    {
+      "name": "DeleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на API коментари",
+      "name": "GetApiComments",
       "file": "getapicomments-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на статус на API експортиране",
+      "name": "GetApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на API ID-та",
+      "name": "GetApiIds",
       "file": "getapiids-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на забранени потребители от коментар",
+      "name": "GetBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на статус на забрана за коментар",
+      "name": "GetCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на дъщерни коментари",
+      "name": "GetCommentChildren",
       "file": "getcommentchildren-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на брой",
+      "name": "GetCount",
       "file": "getcount-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на броя",
+      "name": "GetCounts",
       "file": "getcounts-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на журнали",
+      "name": "GetLogs",
       "file": "getlogs-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на ръчно зададени значки",
+      "name": "GetManualBadges",
       "file": "getmanualbadges-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на ръчно зададени значки за потребител",
+      "name": "GetManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на модериран коментар",
+      "name": "GetModerationComment",
       "file": "getmoderationcomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на текст на модериран коментар",
+      "name": "GetModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на резюме преди забрана",
+      "name": "GetPreBanSummary",
       "file": "getprebansummary-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на резюме за търсене на коментари",
+      "name": "GetSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на страници за търсене",
+      "name": "GetSearchPages",
       "file": "getsearchpages-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на сайтове за търсене",
+      "name": "GetSearchSites",
       "file": "getsearchsites-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на предложения за търсене",
+      "name": "GetSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на потребители за търсене",
+      "name": "GetSearchUsers",
       "file": "getsearchusers-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на фактор на доверие",
+      "name": "GetTrustFactor",
       "file": "gettrustfactor-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на предпочитания за забрана на потребител",
+      "name": "GetUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Получаване на вътрешен профил на потребител",
+      "name": "GetUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на корекция на гласове за коментари",
+      "name": "PostAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на API експортиране",
+      "name": "PostApiExport",
       "file": "postapiexport-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на забрана за потребител от коментар",
+      "name": "PostBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на отмяна на забрана за потребител",
+      "name": "PostBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на масово резюме преди забрана",
+      "name": "PostBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на коментари по ID",
+      "name": "PostCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на маркиране на коментар",
+      "name": "PostFlagComment",
       "file": "postflagcomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на премахване на коментар",
+      "name": "PostRemoveComment",
       "file": "postremovecomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на възстановяване на изтрит коментар",
+      "name": "PostRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на задаване на статус на одобрение на коментар",
+      "name": "PostSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на задаване на статус на преглед на коментар",
+      "name": "PostSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на задаване на статус за спам на коментар",
+      "name": "PostSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на задаване на текст на коментар",
+      "name": "PostSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на отмяна на маркиране на коментар",
+      "name": "PostUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Публикуване на глас",
+      "name": "PostVote",
       "file": "postvote-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Поставяне на наградна значка",
+      "name": "PutAwardBadge",
       "file": "putawardbadge-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Затваряне на нишка",
+      "name": "PutCloseThread",
       "file": "putclosethread-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Премахване на значка",
+      "name": "PutRemoveBadge",
       "file": "putremovebadge-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Отваряне отново на нишка",
+      "name": "PutReopenThread",
       "file": "putreopenthread-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Задаване на фактор на доверие",
+      "name": "SetTrustFactor",
       "file": "settrustfactor-api-generated.md",
-      "subCat": "Модериране",
+      "subCat": "Модерация",
       "type": "api"
     },
     {
-      "name": "Създаване на модератор",
+      "name": "CreateModerator",
       "file": "createmoderator-api-generated.md",
       "subCat": "Модератори",
       "type": "api"
     },
     {
-      "name": "Изтриване на модератор",
+      "name": "DeleteModerator",
       "file": "deletemoderator-api-generated.md",
       "subCat": "Модератори",
       "type": "api"
     },
     {
-      "name": "Получаване на модератор",
+      "name": "GetModerator",
       "file": "getmoderator-api-generated.md",
       "subCat": "Модератори",
       "type": "api"
     },
     {
-      "name": "Получаване на модератори",
+      "name": "GetModerators",
       "file": "getmoderators-api-generated.md",
       "subCat": "Модератори",
       "type": "api"
     },
     {
-      "name": "Изпращане на покана",
+      "name": "SendInvite",
       "file": "sendinvite-api-generated.md",
       "subCat": "Модератори",
       "type": "api"
     },
     {
-      "name": "Обновяване на модератор",
+      "name": "UpdateModerator",
       "file": "updatemoderator-api-generated.md",
       "subCat": "Модератори",
       "type": "api"
     },
     {
-      "name": "Изтриване на брой известия",
+      "name": "DeleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
       "subCat": "Брой известия",
       "type": "api"
     },
     {
-      "name": "Получаване на кеширан брой известия",
+      "name": "GetCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
       "subCat": "Брой известия",
       "type": "api"
     },
     {
-      "name": "Получаване на брой известия",
+      "name": "GetNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "Известия",
       "type": "api"
     },
     {
-      "name": "Получаване на известия",
+      "name": "GetNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "Известия",
       "type": "api"
     },
     {
-      "name": "Обновяване на известие",
+      "name": "UpdateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "Известия",
       "type": "api"
     },
     {
-      "name": "Създаване на реакция V1 за страница",
+      "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Създаване на реакция V2 за страница",
+      "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Изтриване на реакция V1 за страница",
+      "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Изтриване на реакция V2 за страница",
+      "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Получаване на харесвания V1 за страница",
+      "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Получаване на реакции V2 за страница",
+      "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Получаване на потребители с реакции V2 за страница",
+      "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "Реакции за страница",
+      "subCat": "Реакции на страници",
       "type": "api"
     },
     {
-      "name": "Добавяне на страница",
+      "name": "AddPage",
       "file": "addpage-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Изтриване на страница",
+      "name": "DeletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Получаване на офлайн потребители",
+      "name": "GetOfflineUsers",
       "file": "getofflineusers-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Получаване на онлайн потребители",
+      "name": "GetOnlineUsers",
       "file": "getonlineusers-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Получаване на страница по URL ID",
+      "name": "GetPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Получаване на страници",
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
+      "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Получаване на публични страници",
+      "name": "GetPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Получаване на информация за потребители",
+      "name": "GetUsersInfo",
       "file": "getusersinfo-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Пачване на страница",
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
+      "name": "PatchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Страници",
       "type": "api"
     },
     {
-      "name": "Изтриване на чакащо webhook събитие",
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Страници",
+      "type": "api"
+    },
+    {
+      "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "Чакащи webhook събития",
+      "subCat": "Чакащи уебхук събития",
       "type": "api"
     },
     {
-      "name": "Получаване на брой чакащи webhook събития",
+      "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "Чакащи webhook събития",
+      "subCat": "Чакащи уебхук събития",
       "type": "api"
     },
     {
-      "name": "Получаване на чакащи webhook събития",
+      "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "Чакащи webhook събития",
+      "subCat": "Чакащи уебхук събития",
       "type": "api"
     },
     {
-      "name": "Създаване на конфигурация за въпрос",
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Гласове в анкети",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Гласове в анкети",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Гласове в анкети",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Гласове в анкети",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Анкети",
+      "type": "api"
+    },
+    {
+      "name": "CreateQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
-      "subCat": "Конфигурации за въпроси",
+      "subCat": "Конфигурации на въпроси",
       "type": "api"
     },
     {
-      "name": "Изтриване на конфигурация за въпрос",
+      "name": "DeleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
-      "subCat": "Конфигурации за въпроси",
+      "subCat": "Конфигурации на въпроси",
       "type": "api"
     },
     {
-      "name": "Получаване на конфигурация за въпрос",
+      "name": "GetQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
-      "subCat": "Конфигурации за въпроси",
+      "subCat": "Конфигурации на въпроси",
       "type": "api"
     },
     {
-      "name": "Получаване на конфигурации за въпроси",
+      "name": "GetQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
-      "subCat": "Конфигурации за въпроси",
+      "subCat": "Конфигурации на въпроси",
       "type": "api"
     },
     {
-      "name": "Обновяване на конфигурация за въпрос",
+      "name": "UpdateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
-      "subCat": "Конфигурации за въпроси",
+      "subCat": "Конфигурации на въпроси",
       "type": "api"
     },
     {
-      "name": "Създаване на резултат от въпрос",
+      "name": "CreateQuestionResult",
       "file": "createquestionresult-api-generated.md",
       "subCat": "Резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Изтриване на резултат от въпрос",
+      "name": "DeleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
       "subCat": "Резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Получаване на резултат от въпрос",
+      "name": "GetQuestionResult",
       "file": "getquestionresult-api-generated.md",
       "subCat": "Резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Получаване на резултати от въпроси",
+      "name": "GetQuestionResults",
       "file": "getquestionresults-api-generated.md",
       "subCat": "Резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Обновяване на резултат от въпрос",
+      "name": "UpdateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
       "subCat": "Резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Агрегиране на резултати от въпроси",
+      "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
       "subCat": "Агрегиране на резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Масово агрегиране на резултати от въпроси",
+      "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
       "subCat": "Агрегиране на резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Комбиниране на коментари с резултати от въпроси",
+      "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
       "subCat": "Агрегиране на резултати от въпроси",
       "type": "api"
     },
     {
-      "name": "Добавяне на SSO потребител",
+      "name": "AddSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Изтриване на SSO потребител",
+      "name": "DeleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Получаване на SSO потребител по имейл",
+      "name": "GetSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Получаване на SSO потребител по ID",
+      "name": "GetSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Получаване на SSO потребители",
+      "name": "GetSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Пачване на SSO потребител",
+      "name": "PatchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Поставяне на SSO потребител",
+      "name": "PutSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "SSO потребители",
       "type": "api"
     },
     {
-      "name": "Създаване на абонамент",
+      "name": "CreateSubscription",
       "file": "createsubscription-api-generated.md",
       "subCat": "Абонаменти",
       "type": "api"
     },
     {
-      "name": "Изтриване на абонамент",
+      "name": "DeleteSubscription",
       "file": "deletesubscription-api-generated.md",
       "subCat": "Абонаменти",
       "type": "api"
     },
     {
-      "name": "Получаване на абонаменти",
+      "name": "GetSubscriptions",
       "file": "getsubscriptions-api-generated.md",
       "subCat": "Абонаменти",
       "type": "api"
     },
     {
-      "name": "Обновяване на абонамент",
+      "name": "UpdateSubscription",
       "file": "updatesubscription-api-generated.md",
       "subCat": "Абонаменти",
       "type": "api"
     },
     {
-      "name": "Получаване на дневно използване на наемател",
+      "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "Дневно използване на наемател",
+      "subCat": "Дневна употреба на наемател",
       "type": "api"
     },
     {
-      "name": "Създаване на пакет за наемател",
+      "name": "CreateTenantPackage",
       "file": "createtenantpackage-api-generated.md",
-      "subCat": "Пакети за наематели",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
-      "name": "Изтриване на пакет за наемател",
+      "name": "DeleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
-      "subCat": "Пакети за наематели",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
-      "name": "Получаване на пакет за наемател",
+      "name": "GetTenantPackage",
       "file": "gettenantpackage-api-generated.md",
-      "subCat": "Пакети за наематели",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
-      "name": "Получаване на пакети за наематели",
+      "name": "GetTenantPackages",
       "file": "gettenantpackages-api-generated.md",
-      "subCat": "Пакети за наематели",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
-      "name": "Замяна на пакет за наемател",
+      "name": "ReplaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
-      "subCat": "Пакети за наематели",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
-      "name": "Обновяване на пакет за наемател",
+      "name": "UpdateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
-      "subCat": "Пакети за наематели",
+      "subCat": "Пакети на наематели",
       "type": "api"
     },
     {
-      "name": "Създаване на потребител за наемател",
+      "name": "CreateTenantUser",
       "file": "createtenantuser-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Изтриване на потребител за наемател",
+      "name": "DeleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Получаване на потребител за наемател",
+      "name": "GetTenantUser",
       "file": "gettenantuser-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Получаване на потребители за наемател",
+      "name": "GetTenantUsers",
       "file": "gettenantusers-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Замяна на потребител за наемател",
+      "name": "ReplaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Изпращане на линк за вход",
+      "name": "SendLoginLink",
       "file": "sendloginlink-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Обновяване на потребител за наемател",
+      "name": "UpdateTenantUser",
       "file": "updatetenantuser-api-generated.md",
-      "subCat": "Потребители на наемател",
+      "subCat": "Потребители на наематели",
       "type": "api"
     },
     {
-      "name": "Създаване на наемател",
+      "name": "CreateTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "Наематели",
       "type": "api"
     },
     {
-      "name": "Изтриване на наемател",
+      "name": "DeleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "Наематели",
       "type": "api"
     },
     {
-      "name": "Получаване на наемател",
+      "name": "GetTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "Наематели",
       "type": "api"
     },
     {
-      "name": "Получаване на наематели",
+      "name": "GetTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "Наематели",
       "type": "api"
     },
     {
-      "name": "Обновяване на наемател",
+      "name": "UpdateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "Наематели",
       "type": "api"
     },
     {
-      "name": "Промяна на състояние на билет",
+      "name": "ChangeTicketState",
       "file": "changeticketstate-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
-      "name": "Създаване на билет",
+      "name": "CreateTicket",
       "file": "createticket-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
-      "name": "Получаване на билет",
+      "name": "GetTicket",
       "file": "getticket-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
-      "name": "Получаване на билети",
+      "name": "GetTickets",
       "file": "gettickets-api-generated.md",
-      "subCat": "Билети",
+      "subCat": "Тикети",
       "type": "api"
     },
     {
-      "name": "Получаване на преводи",
+      "name": "GetTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "Преводи",
       "type": "api"
     },
     {
-      "name": "Качване на изображение",
+      "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
       "subCat": "Качване на изображение",
       "type": "api"
     },
     {
-      "name": "Получаване на прогрес на значка по ID",
+      "name": "GetUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "Прогрес на потребителски значки",
+      "subCat": "Напредък в потребителски значки",
       "type": "api"
     },
     {
-      "name": "Получаване на прогрес на значка по потребителски ID",
+      "name": "GetUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "Прогрес на потребителски значки",
+      "subCat": "Напредък в потребителски значки",
       "type": "api"
     },
     {
-      "name": "Получаване на списък с прогрес на потребителски значки",
+      "name": "GetUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "Прогрес на потребителски значки",
+      "subCat": "Напредък в потребителски значки",
       "type": "api"
     },
     {
-      "name": "Създаване на потребителска значка",
+      "name": "CreateUserBadge",
       "file": "createuserbadge-api-generated.md",
       "subCat": "Потребителски значки",
       "type": "api"
     },
     {
-      "name": "Изтриване на потребителска значка",
+      "name": "DeleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
       "subCat": "Потребителски значки",
       "type": "api"
     },
     {
-      "name": "Получаване на потребителска значка",
+      "name": "GetUserBadge",
       "file": "getuserbadge-api-generated.md",
       "subCat": "Потребителски значки",
       "type": "api"
     },
     {
-      "name": "Получаване на потребителски значки",
+      "name": "GetUserBadges",
       "file": "getuserbadges-api-generated.md",
       "subCat": "Потребителски значки",
       "type": "api"
     },
     {
-      "name": "Обновяване на потребителска значка",
+      "name": "UpdateUserBadge",
       "file": "updateuserbadge-api-generated.md",
       "subCat": "Потребителски значки",
       "type": "api"
     },
     {
-      "name": "Получаване на брой известия за потребител",
+      "name": "GetUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Получаване на известия за потребител",
+      "name": "GetUserNotifications",
       "file": "getusernotifications-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Нулиране на брой известия за потребител",
+      "name": "ResetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Нулиране на известия за потребител",
+      "name": "ResetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Обновяване на статус на абонамент за коментари в известия",
+      "name": "UpdateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Обновяване на статус на абонамент за страници в известия",
+      "name": "UpdateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Обновяване на статус на известие",
+      "name": "UpdateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
       "subCat": "Потребителски известия",
       "type": "api"
     },
     {
-      "name": "Получаване на статус на присъствие на потребител",
+      "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Статус на присъствие",
+      "subCat": "Статус на присъствие на потребител",
       "type": "api"
     },
     {
-      "name": "Търсене на потребители",
+      "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "Търсене на потребители",
       "type": "api"
     },
     {
-      "name": "Получаване на потребител",
+      "name": "GetUser",
       "file": "getuser-api-generated.md",
       "subCat": "Потребители",
       "type": "api"
     },
     {
-      "name": "Създаване на глас",
+      "name": "CreateVote",
       "file": "createvote-api-generated.md",
       "subCat": "Гласове",
       "type": "api"
     },
     {
-      "name": "Изтриване на глас",
+      "name": "DeleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "Гласове",
       "type": "api"
     },
     {
-      "name": "Получаване на гласове",
+      "name": "GetVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "Гласове",
       "type": "api"
     },
     {
-      "name": "Получаване на гласове за потребител",
+      "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Гласове",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Уебхукове",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Уебхукове",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Уебхукове",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Уебхукове",
       "type": "api"
     }
   ]

@@ -1,25 +1,25 @@
-### 使用已驗證的 API（DefaultApi）
+### 使用已驗證的 API(DefaultApi)
 
-**重要：** 在發送已驗證的請求之前，您必須在 Configuration 上設定您的 API 金鑰。如果未設定，請求將會以 401 錯誤失敗。
+**重要:** 在進行已驗證的請求之前,您必須先在 Configuration 上設定您的 API 金鑰。否則,請求將會失敗並回傳 401 錯誤。
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Create and configure the API client
+# 建立並設定 API 用戶端
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# REQUIRED: Set your API key (get this from your FastComments dashboard)
+# 必填:設定您的 API 金鑰(從您的 FastComments 儀表板取得)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Create the API instance with the configured client
+# 使用已設定的用戶端建立 API 實例
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Now you can make authenticated API calls
+# 現在您可以進行已驗證的 API 呼叫
 try:
-    # Example: Add an SSO user
+    # 範例:新增一個 SSO 使用者
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,14 +31,14 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # Common errors:
-    # - 401: API key is missing or invalid
-    # - 400: Request validation failed
+    # 常見錯誤:
+    # - 401:API 金鑰缺失或無效
+    # - 400:請求驗證失敗
 ```
 
-### 使用公共 API（PublicApi）
+### 使用公開 API(PublicApi)
 
-公共端點不需要驗證：
+公開端點不需要驗證:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -56,9 +56,9 @@ except Exception as e:
     print(f"Error: {e}")
 ```
 
-### 使用審核儀表板（ModerationApi）
+### 使用審核儀表板(ModerationApi)
 
-`ModerationApi` 為審核員儀表板提供功能。方法透過傳遞 `sso` 令牌，以審核員的身份呼叫：
+`ModerationApi` 為審核員儀表板提供支援。透過傳入 `sso` 權杖,方法會代表審核員被呼叫:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,21 +71,21 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Count the comments awaiting moderation
+    # 統計等待審核的留言數量
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
     print(f"Error: {e}")
 ```
 
-### 使用 SSO（單一登入）
+### 使用 SSO(單一登入)
 
-SDK 包含用於產生安全 SSO 令牌的工具：
+SDK 包含用於產生安全 SSO 權杖的工具:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Create user data (id, email, and username are required)
+# 建立使用者資料(id、email 和 username 為必填)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,17 +93,17 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Sign it with your API secret (HMAC-SHA256)
+# 使用您的 API 密鑰簽署(HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Generate the SSO token to pass to the widget or an API call
+# 產生要傳遞給小工具或 API 呼叫的 SSO 權杖
 sso_token = sso.create_token()
 
-# Use this token in your frontend or pass to API calls
+# 在您的前端使用此權杖,或傳遞給 API 呼叫
 print(f"SSO Token: {sso_token}")
 ```
 
-簡易 SSO（較不安全，僅供測試）：
+對於簡單的 SSO(較不安全,適合測試用):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-### 即時訂閱（PubSub）
+即時訂閱(PubSub)
 
-`pubsub` 模組讓您透過 WebSocket 訂閱即時評論事件（新評論、投票、編輯、通知等），類似 FastComments Java SDK 的 `LiveEventSubscriber`。它需要 `pubsub` 額外套件，會在產生的 API 客戶端上加入 WebSocket 客戶端：
+`pubsub` 模組讓您可以透過 WebSocket 訂閱即時留言事件(新留言、投票、編輯、通知等),對應 FastComments Java SDK 的 `LiveEventSubscriber`。它需要 `pubsub` 額外依賴,該依賴會在產生的 API 用戶端之上加入一個 WebSocket 用戶端:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -139,25 +139,25 @@ result = subscriber.subscribe_to_changes(
     tenant_id_ws="YOUR_TENANT_ID",
     url_id="page-url-id",
     url_id_ws="page-url-id",
-    user_id_ws="a-unique-presence-id",  # e.g. a UUID for this session
+    user_id_ws="a-unique-presence-id",  # 例如此工作階段的 UUID
     handle_live_event=handle_live_event,
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # set to "eu" for the EU region
+    region=None,  # 若為 EU 區域則設為 "eu"
 )
 
-# ...later, when you no longer want updates:
+# ...稍後,當您不再需要更新時:
 result.close()
 ```
 
-訂閱者在背景守護執行緒上執行連線，會透明地以抖動方式重新連線，並在重新連線時從事件日誌端點抓取斷線期間遺失的任何事件。傳入可選的 `can_see_comments` 回呼函式（`List[str] -> Dict[str, str]`，回傳使用者不可見的 ID）以過濾使用者無權查看的評論事件。將 `disable_live_commenting=True` 設為 true，可使 `subscribe_to_changes` 成為不執行任何操作且回傳 `None` 的函式。
+訂閱者會在背景守護執行緒上執行連線,以抖動方式透明地重新連線,並在重新連線時從事件日誌端點擷取斷線期間錯過的任何事件。傳入一個選用的 `can_see_comments` 回呼(`List[str] -> Dict[str, str]`,回傳使用者**不可**查看的 id)以過濾掉使用者無權查看的留言事件。設定 `disable_live_commenting=True` 可讓 `subscribe_to_changes` 變成回傳 `None` 的無操作。
 
 ### 常見問題
 
-1. **401 「missing-api-key」錯誤**：確保在建立 DefaultApi 實例之前，已設定 `config.api_key = {"api_key": "YOUR_KEY"}`。
-2. **錯誤的 API 類別**：對於伺服器端已驗證的請求使用 `DefaultApi`，對於客戶端/公共請求使用 `PublicApi`，而審核員儀表板請求則使用 `ModerationApi`。
-3. **匯入錯誤**：確保從正確的模組匯入：
-   - API 客戶端：`from client import ...`
-   - SSO 工具：`from sso import ...`
-   - 即時訂閱：`from pubsub import ...`（需要 `pubsub` 額外套件）
+1. **401 "missing-api-key" 錯誤**:請確保在建立 DefaultApi 實例之前已設定 `config.api_key = {"api_key": "YOUR_KEY"}`。
+2. **錯誤的 API 類別**:伺服器端的已驗證請求請使用 `DefaultApi`,用戶端/公開請求請使用 `PublicApi`,審核員儀表板請求請使用 `ModerationApi`。
+3. **匯入錯誤**:請確保從正確的模組匯入:
+   - API 用戶端:`from client import ...`
+   - SSO 工具:`from sso import ...`
+   - 即時訂閱:`from pubsub import ...`(需要 `pubsub` 額外依賴)

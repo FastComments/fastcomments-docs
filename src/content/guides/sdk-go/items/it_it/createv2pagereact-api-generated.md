@@ -1,11 +1,12 @@
 ## Parametri
 
-| Name | Tipo | Posizione | Obbligatorio | Descrizione |
+| Nome | Tipo | Posizione | Obbligatorio | Descrizione |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Sì |  |
 | urlId | string | query | Sì |  |
 | id | string | query | Sì |  |
 | title | string | query | No |  |
+| sso | string | query | No |  |
 
 ## Risposta
 
@@ -13,7 +14,7 @@ Restituisce: [`CreateV1PageReact`](https://github.com/FastComments/fastcomments-
 
 ## Esempio
 
-[inline-code-attrs-start title = 'Esempio CreateV2PageReact'; type = 'go'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di CreateV2PageReact'; type = 'go'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 package main
 
@@ -29,15 +30,16 @@ func main() {
 	urlId := "urlId_example" // string | 
 	id := "id_example" // string | 
 	title := "title_example" // string |  (opzionale)
+	sso := "sso_example" // string |  (opzionale)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.CreateV2PageReact(context.Background(), tenantId).UrlId(urlId).Id(id).Title(title).Execute()
+	resp, r, err := apiClient.PublicAPI.CreateV2PageReact(context.Background(), tenantId).UrlId(urlId).Id(id).Title(title).Sso(sso).Execute()
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.CreateV2PageReact``: %v\n", err)
-		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+		fmt.Fprintf(os.Stderr, "Errore durante la chiamata a `PublicAPI.CreateV2PageReact``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Risposta HTTP completa: %v\n", r)
 	}
-	// risposta da `CreateV2PageReact`: CreateV1PageReact
-	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.CreateV2PageReact`: %v\n", resp)
+	// response from `CreateV2PageReact`: CreateV1PageReact
+	fmt.Fprintf(os.Stdout, "Risposta da `PublicAPI.CreateV2PageReact`: %v\n", resp)
 }
 [inline-code-end]

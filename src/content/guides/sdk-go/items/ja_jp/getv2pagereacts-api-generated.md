@@ -2,12 +2,14 @@
 
 | 名前 | 型 | 場所 | 必須 | 説明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | パス | はい |  |
-| urlId | string | クエリ | はい |  |
+| tenantId | string | path | はい |  |
+| urlId | string | query | はい |  |
+| sso | string | query | いいえ |  |
+| includeUserInfo | string | query | いいえ | 設定すると、各リアクションIDに対応するユーザー(アバターとユーザー名)を返します。「public」のみ指定可能で、非公開プロフィールは除外されます。 |
 
 ## レスポンス
 
-返却値: [`GetV2PageReacts`](https://github.com/FastComments/fastcomments-go/blob/master/client/model_get_v2_page_reacts.go)
+戻り値: [`GetV2PageReacts`](https://github.com/FastComments/fastcomments-go/blob/master/client/model_get_v2_page_reacts.go)
 
 ## 例
 
@@ -25,15 +27,17 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (optional)
+	includeUserInfo := openapiclient.PageReactIncludeUserInfo("public") // PageReactIncludeUserInfo | 設定すると、各リアクションIDに対応するユーザー(アバターとユーザー名)を返します。「public」のみ指定可能で、非公開プロフィールは除外されます。 (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV2PageReacts(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV2PageReacts(context.Background(), tenantId).UrlId(urlId).Sso(sso).IncludeUserInfo(includeUserInfo).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV2PageReacts``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// `GetV2PageReacts` のレスポンス: GetV2PageReacts
+	// response from `GetV2PageReacts`: GetV2PageReacts
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetV2PageReacts`: %v\n", resp)
 }
 [inline-code-end]

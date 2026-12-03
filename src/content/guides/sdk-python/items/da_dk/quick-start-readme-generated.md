@@ -1,6 +1,6 @@
-### Bruger af godkendte API'er (DefaultApi)
+### Brug af autentificerede API'er (DefaultApi)
 
-**Vigtigt:** Du skal indstille din API-nøgle i Configuration, før du foretager godkendte anmodninger. Hvis du ikke gør det, vil anmodninger fejle med en 401-fejl.
+**Vigtigt:** Du skal angive din API-nøgle i Configuration, før du foretager autentificerede kald. Hvis du ikke gør det, vil kaldene fejle med en 401-fejl.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -10,16 +10,16 @@ from client.models import CreateAPISSOUserData
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# KRÆVET: Indstil din API-nøgle (hent den fra dit FastComments-dashboard)
+# PÅKRÆVET: Angiv din API-nøgle (få den fra dit FastComments-dashboard)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Opret API‑instansen med den konfigurerede klient
+# Opret API-instansen med den konfigurerede klient
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Nu kan du foretage godkendte API‑kald
+# Nu kan du foretage autentificerede API-kald
 try:
-    # Eksempel: Tilføj en SSO‑bruger
+    # Eksempel: Tilføj en SSO-bruger
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -32,13 +32,13 @@ try:
 except Exception as e:
     print(f"Error: {e}")
     # Almindelige fejl:
-    # - 401: API-nøgle mangler eller er ugyldig
-    # - 400: Anmodningsvalidering mislykkedes
+    # - 401: API-nøglen mangler eller er ugyldig
+    # - 400: Validering af anmodningen fejlede
 ```
 
 ### Brug af offentlige API'er (PublicApi)
 
-Offentlige slutpunkter kræver ikke godkendelse:
+Offentlige endpoints kræver ikke autentificering:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Brug af moderationsdashboardet (ModerationApi)
 
-`ModerationApi` driver moderatordashboardet. Metoder kaldes på vegne af en moderator ved at videregive en `sso`-token:
+`ModerationApi` driver moderationsdashboardet. Metoder kaldes på vegne af en moderator ved at sende et `sso`-token:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,7 +71,7 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Tæl kommentarerne, der venter på moderation
+    # Tæl de kommentarer, der venter på moderation
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
@@ -80,12 +80,12 @@ except Exception as e:
 
 ### Brug af SSO (Single Sign-On)
 
-SDK'en indeholder værktøjer til at generere sikre SSO-token:
+SDK'et indeholder værktøjer til at generere sikre SSO-tokens:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Opret brugerdata (id, email og brugernavn er påkrævet)
+# Opret brugerdata (id, email og username er påkrævet)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,17 +93,17 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Signer den med din API‑hemmelighed (HMAC‑SHA256)
+# Signér den med din API-hemmelighed (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Generer SSO‑tokenet til at videregive til widget’en eller et API‑kald
+# Generér SSO-tokenet, som skal sendes til widgeten eller et API-kald
 sso_token = sso.create_token()
 
-# Brug dette token i din frontend eller videregiv til API‑kald
+# Brug dette token i din frontend eller send det med API-kald
 print(f"SSO Token: {sso_token}")
 ```
 
-For simpel SSO (mindre sikker, til test):
+Til simpel SSO (mindre sikker, til test):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-### Live-abonnementer (PubSub)
+Live-abonnementer (PubSub)
 
-`pubsub`-modulet lader dig abonnere på realtidskommentarbegivenheder (nye kommentarer, stemmer, redigeringer, notifikationer osv.) over en WebSocket, som spejler FastComments Java SDK's `LiveEventSubscriber`. Det kræver `pubsub`-ekstraen, som tilføjer en WebSocket-klient oven på den genererede API-klient:
+Modulet `pubsub` lader dig abonnere på realtidsbegivenheder for kommentarer (nye kommentarer, stemmer, redigeringer, notifikationer osv.) over en WebSocket og spejler FastComments Java SDK's `LiveEventSubscriber`. Det kræver `pubsub`-extra'en, som tilføjer en WebSocket-klient oven på den genererede API-klient:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -144,20 +144,20 @@ result = subscriber.subscribe_to_changes(
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # sæt til "eu" for EU‑regionen
+    region=None,  # sæt til "eu" for EU-regionen
 )
 
-# ...senere, når du ikke længere ønsker opdateringer:
+# ...senere, når du ikke længere vil have opdateringer:
 result.close()
 ```
 
-Abonnenten kører forbindelsen på en baggrunds‑daemon‑tråd, genopretter automatisk med jitter, og henter eventuelle begivenheder, der gik glip af, mens den var frakoblet fra event‑log‑slutpunktet ved genforbindelse. Videregiv en valgfri `can_see_comments`‑callback (`List[str] -> Dict[str, str]`, som returnerer de id'er brugeren IKKE må se) for at filtrere begivenheder for kommentarer, som brugeren ikke har tilladelse til at se. Sæt `disable_live_commenting=True` for at gøre `subscribe_to_changes` til en ingen‑operation, der returnerer `None`.
+Subscriber'en kører forbindelsen på en baggrunds-daemon-tråd, genopretter forbindelsen transparent med jitter og henter ved genoprettelse alle begivenheder, der er gået tabt, mens der ikke var forbindelse, fra event-log-endpointet. Send en valgfri `can_see_comments`-callback (`List[str] -> Dict[str, str]`, som returnerer de id'er, brugeren IKKE må se) for at filtrere begivenheder for kommentarer, som brugeren ikke har tilladelse til at se. Sæt `disable_live_commenting=True` for at gøre `subscribe_to_changes` til en no-op, der returnerer `None`.
 
 ### Almindelige problemer
 
-1. **401 "missing-api-key" fejl**: Sørg for at du indstiller `config.api_key = {"api_key": "YOUR_KEY"}` før du opretter DefaultApi‑instansen.
-2. **Forkert API‑klasse**: Brug `DefaultApi` til server‑side godkendte anmodninger, `PublicApi` til klient‑side/offentlige anmodninger, og `ModerationApi` til anmodninger fra moderatordashboardet.
-3. **Import‑fejl**: Sørg for at du importerer fra det korrekte modul:
-   - API client: `from client import ...`
-   - SSO utilities: `from sso import ...`
-   - Live subscriptions: `from pubsub import ...` (needs the `pubsub` extra)
+1. **401 "missing-api-key"-fejl**: Sørg for, at du har sat `config.api_key = {"api_key": "YOUR_KEY"}`, før du opretter DefaultApi-instansen.
+2. **Forkert API-klasse**: Brug `DefaultApi` til server-side autentificerede kald, `PublicApi` til klient-side/offentlige kald og `ModerationApi` til kald fra moderationsdashboardet.
+3. **Importfejl**: Sørg for, at du importerer fra det korrekte modul:
+   - API-klient: `from client import ...`
+   - SSO-værktøjer: `from sso import ...`
+   - Live-abonnementer: `from pubsub import ...` (kræver `pubsub`-extra'en)

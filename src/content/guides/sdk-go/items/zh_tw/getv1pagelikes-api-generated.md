@@ -1,9 +1,11 @@
 ## 參數
 
-| 名稱 | 類型 | 位置 | 必要 | 描述 |
+| 名稱 | 類型 | 位置 | 必填 | 說明 |
 |------|------|----------|----------|-------------|
-| tenantId | string | 路徑 | 是 |  |
-| urlId | string | 查詢 | 是 |  |
+| tenantId | string | path | 是 |  |
+| urlId | string | query | 是 |  |
+| sso | string | query | 否 |  |
+| includeUserInfo | string | query | 否 | 設定後，會回傳按讚此頁面的使用者（頭像與使用者名稱）。僅接受 "public"，這會省略私人個人檔案。 |
 
 ## 回應
 
@@ -25,15 +27,17 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (optional)
+	includeUserInfo := openapiclient.PageReactIncludeUserInfo("public") // PageReactIncludeUserInfo | 設定後，會回傳按讚此頁面的使用者（頭像與使用者名稱）。僅接受 \"public\"，這會省略私人個人檔案。 (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV1PageLikes(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV1PageLikes(context.Background(), tenantId).UrlId(urlId).Sso(sso).IncludeUserInfo(includeUserInfo).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV1PageLikes``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// 從 `GetV1PageLikes` 的回應: GetV1PageLikes
+	// response from `GetV1PageLikes`: GetV1PageLikes
 	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.GetV1PageLikes`: %v\n", resp)
 }
 [inline-code-end]

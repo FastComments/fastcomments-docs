@@ -1,9 +1,10 @@
 ## Parametri
 
-| Ime | Tip | Lokacija | Obvezno | Opis |
+| Ime | Vrsta | Lokacija | Obvezno | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | path | Yes |  |
-| urlId | string | query | Yes |  |
+| tenantId | string | path | Da |  |
+| urlId | string | query | Da |  |
+| sso | string | query | Ne |  |
 
 ## Odgovor
 
@@ -25,15 +26,16 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (neobvezno)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.DeleteV1PageReact(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.DeleteV1PageReact(context.Background(), tenantId).UrlId(urlId).Sso(sso).Execute()
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.DeleteV1PageReact``: %v\n", err)
-		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+		fmt.Fprintf(os.Stderr, "Napaka pri klicu `PublicAPI.DeleteV1PageReact``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Poln HTTP odgovor: %v\n", r)
 	}
-	// odgovor iz `DeleteV1PageReact`: CreateV1PageReact
-	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.DeleteV1PageReact`: %v\n", resp)
+	// odgovor od `DeleteV1PageReact`: CreateV1PageReact
+	fmt.Fprintf(os.Stdout, "Odgovor od `PublicAPI.DeleteV1PageReact`: %v\n", resp)
 }
 [inline-code-end]

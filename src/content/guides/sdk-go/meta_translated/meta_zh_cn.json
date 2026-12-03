@@ -3,22 +3,28 @@
   "pageHeader": "FastComments Go SDK",
   "itemsOrdered": [
     {
-      "name": "AI coding agents",
+      "name": "AI 编程助手",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "文档",
       "type": "readme"
     },
     {
-      "name": "Installation",
+      "name": "安装",
       "file": "installation-readme-generated.md",
       "subCat": "入门指南",
       "type": "readme"
     },
     {
-      "name": "Usage",
+      "name": "使用方法",
       "file": "usage-readme-generated.md",
-      "subCat": "使用",
+      "subCat": "使用方法",
       "type": "readme"
+    },
+    {
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "代理租户",
+      "type": "api"
     },
     {
       "name": "Aggregate",
@@ -35,25 +41,37 @@
     {
       "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
-      "subCat": "认证",
+      "subCat": "身份验证",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "批处理任务",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "批处理任务",
       "type": "api"
     },
     {
       "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "从评论阻止",
+      "subCat": "从评论屏蔽",
       "type": "api"
     },
     {
       "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "从评论阻止",
+      "subCat": "从评论屏蔽",
       "type": "api"
     },
     {
       "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "检查被阻止的评论",
+      "subCat": "检查被屏蔽的评论",
       "type": "api"
     },
     {
@@ -153,6 +171,12 @@
       "type": "api"
     },
     {
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "评论",
+      "type": "api"
+    },
+    {
       "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "评论",
@@ -191,97 +215,97 @@
     {
       "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "评论",
+      "subCat": "用户评论",
       "type": "api"
     },
     {
       "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
-      "subCat": "域配置",
+      "subCat": "域名配置",
       "type": "api"
     },
     {
       "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
-      "subCat": "域配置",
+      "subCat": "域名配置",
       "type": "api"
     },
     {
       "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
-      "subCat": "域配置",
+      "subCat": "域名配置",
       "type": "api"
     },
     {
       "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
-      "subCat": "域配置",
+      "subCat": "域名配置",
       "type": "api"
     },
     {
       "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
-      "subCat": "域配置",
+      "subCat": "域名配置",
       "type": "api"
     },
     {
       "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
-      "subCat": "域配置",
+      "subCat": "域名配置",
       "type": "api"
     },
     {
       "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
       "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
-      "subCat": "电子邮件模板",
+      "subCat": "邮件模板",
       "type": "api"
     },
     {
@@ -359,55 +383,61 @@
     {
       "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "标记评论",
+      "subCat": "举报评论",
       "type": "api"
     },
     {
       "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "动图",
+      "subCat": "GIF 动图",
       "type": "api"
     },
     {
       "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "动图",
+      "subCat": "GIF 动图",
       "type": "api"
     },
     {
       "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "动图",
+      "subCat": "GIF 动图",
       "type": "api"
     },
     {
       "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
-      "subCat": "标签",
+      "subCat": "话题标签",
       "type": "api"
     },
     {
       "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
-      "subCat": "标签",
+      "subCat": "话题标签",
       "type": "api"
     },
     {
       "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
-      "subCat": "标签",
+      "subCat": "话题标签",
       "type": "api"
     },
     {
       "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
-      "subCat": "标签",
+      "subCat": "话题标签",
       "type": "api"
     },
     {
       "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
-      "subCat": "标签",
+      "subCat": "话题标签",
+      "type": "api"
+    },
+    {
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "我的信息",
       "type": "api"
     },
     {
@@ -671,37 +701,37 @@
     {
       "name": "CreateModerator",
       "file": "createmoderator-api-generated.md",
-      "subCat": "版主",
+      "subCat": "审核员",
       "type": "api"
     },
     {
       "name": "DeleteModerator",
       "file": "deletemoderator-api-generated.md",
-      "subCat": "版主",
+      "subCat": "审核员",
       "type": "api"
     },
     {
       "name": "GetModerator",
       "file": "getmoderator-api-generated.md",
-      "subCat": "版主",
+      "subCat": "审核员",
       "type": "api"
     },
     {
       "name": "GetModerators",
       "file": "getmoderators-api-generated.md",
-      "subCat": "版主",
+      "subCat": "审核员",
       "type": "api"
     },
     {
       "name": "SendInvite",
       "file": "sendinvite-api-generated.md",
-      "subCat": "版主",
+      "subCat": "审核员",
       "type": "api"
     },
     {
       "name": "UpdateModerator",
       "file": "updatemoderator-api-generated.md",
-      "subCat": "版主",
+      "subCat": "审核员",
       "type": "api"
     },
     {
@@ -737,43 +767,43 @@
     {
       "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
       "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
       "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
       "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
       "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
       "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
       "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "页面互动",
+      "subCat": "页面反应",
       "type": "api"
     },
     {
@@ -807,6 +837,18 @@
       "type": "api"
     },
     {
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "页面",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "页面",
+      "type": "api"
+    },
+    {
       "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "页面",
@@ -825,27 +867,99 @@
       "type": "api"
     },
     {
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "页面",
+      "type": "api"
+    },
+    {
       "name": "PatchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "页面",
       "type": "api"
     },
     {
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "页面",
+      "type": "api"
+    },
+    {
       "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "待处理的Webhook事件",
+      "subCat": "待处理 Webhook 事件",
       "type": "api"
     },
     {
       "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "待处理的Webhook事件",
+      "subCat": "待处理 Webhook 事件",
       "type": "api"
     },
     {
       "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "待处理的Webhook事件",
+      "subCat": "待处理 Webhook 事件",
+      "type": "api"
+    },
+    {
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "投票记录",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "投票记录",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "投票记录",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "投票记录",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "投票",
       "type": "api"
     },
     {
@@ -929,43 +1043,43 @@
     {
       "name": "AddSSOUser",
       "file": "addssouser-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
       "name": "DeleteSSOUser",
       "file": "deletessouser-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
       "name": "GetSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
       "name": "GetSSOUserById",
       "file": "getssouserbyid-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
       "name": "GetSSOUsers",
       "file": "getssousers-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
       "name": "PatchSSOUser",
       "file": "patchssouser-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
       "name": "PutSSOUser",
       "file": "putssouser-api-generated.md",
-      "subCat": "单点登录用户",
+      "subCat": "SSO 用户",
       "type": "api"
     },
     {
@@ -995,7 +1109,7 @@
     {
       "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "租户每日使用",
+      "subCat": "租户每日用量",
       "type": "api"
     },
     {
@@ -1272,6 +1386,30 @@
       "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "投票",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhook",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhook",
       "type": "api"
     }
   ]

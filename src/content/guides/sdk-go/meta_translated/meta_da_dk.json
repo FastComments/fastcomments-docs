@@ -3,7 +3,7 @@
   "pageHeader": "FastComments Go SDK",
   "itemsOrdered": [
     {
-      "name": "AI‑kodningsagenter",
+      "name": "AI-kodningsagenter",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Dokumentation",
       "type": "readme"
@@ -11,1267 +11,1405 @@
     {
       "name": "Installation",
       "file": "installation-readme-generated.md",
-      "subCat": "Kom i gang",
+      "subCat": "Kom godt i gang",
       "type": "readme"
     },
     {
-      "name": "Brug",
+      "name": "Anvendelse",
       "file": "usage-readme-generated.md",
-      "subCat": "Brug",
+      "subCat": "Anvendelse",
       "type": "readme"
     },
     {
-      "name": "Aggregér",
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Agent-lejere",
+      "type": "api"
+    },
+    {
+      "name": "Aggregate",
       "file": "aggregate-api-generated.md",
-      "subCat": "Aggregér",
+      "subCat": "Aggregering",
       "type": "api"
     },
     {
-      "name": "Hent revisionslog",
+      "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
-      "subCat": "Revisionslog",
+      "subCat": "Revisionslogge",
       "type": "api"
     },
     {
-      "name": "Log ud offentligt",
+      "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "Godkendelse",
       "type": "api"
     },
     {
-      "name": "Blokér fra kommentar offentligt",
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Batchjob",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Batchjob",
+      "type": "api"
+    },
+    {
+      "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "Blokering fra kommentar",
+      "subCat": "Blokér fra kommentar",
       "type": "api"
     },
     {
-      "name": "Fjern blokering af kommentar offentligt",
+      "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "Blokering fra kommentar",
+      "subCat": "Blokér fra kommentar",
       "type": "api"
     },
     {
-      "name": "Kontrollerede kommentarer for blokerede",
+      "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "Kontroller blokerede kommentarer",
+      "subCat": "Tjek blokerede kommentarer",
       "type": "api"
     },
     {
-      "name": "Blokér bruger fra kommentar",
+      "name": "BlockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Opret kommentar offentligt",
+      "name": "CreateCommentPublic",
       "file": "createcommentpublic-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Slet kommentar",
+      "name": "DeleteComment",
       "file": "deletecomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Slet kommentar offentligt",
+      "name": "DeleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Slet kommentarafstemning",
+      "name": "DeleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Markér kommentar",
+      "name": "FlagComment",
       "file": "flagcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Hent kommentar",
+      "name": "GetComment",
       "file": "getcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Hent kommentarer",
+      "name": "GetComments",
       "file": "getcomments-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Hent kommentarer offentligt",
+      "name": "GetCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Hent kommentartekst",
+      "name": "GetCommentText",
       "file": "getcommenttext-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Hent brugernavne for kommentarafstemning",
+      "name": "GetCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Lås kommentar",
+      "name": "LockComment",
       "file": "lockcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Fastgør kommentar",
+      "name": "PinComment",
       "file": "pincomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Gem kommentar",
+      "name": "SaveComment",
       "file": "savecomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Gem kommentarer i bulk",
+      "name": "SaveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Indstil kommentartekst",
+      "name": "SetCommentText",
       "file": "setcommenttext-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Fjern blokering af bruger fra kommentar",
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Kommentarer",
+      "type": "api"
+    },
+    {
+      "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Fjern markering af kommentar",
+      "name": "UnFlagComment",
       "file": "unflagcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Lås op for kommentar",
+      "name": "UnLockComment",
       "file": "unlockcomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Fjern fastgørelse af kommentar",
+      "name": "UnPinComment",
       "file": "unpincomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Opdater kommentar",
+      "name": "UpdateComment",
       "file": "updatecomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Stem på kommentar",
+      "name": "VoteComment",
       "file": "votecomment-api-generated.md",
       "subCat": "Kommentarer",
       "type": "api"
     },
     {
-      "name": "Hent kommentarer for bruger",
+      "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
       "subCat": "Kommentarer for bruger",
       "type": "api"
     },
     {
-      "name": "Tilføj domænekonfiguration",
+      "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
       "subCat": "Domænekonfigurationer",
       "type": "api"
     },
     {
-      "name": "Slet domænekonfiguration",
+      "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
       "subCat": "Domænekonfigurationer",
       "type": "api"
     },
     {
-      "name": "Hent domænekonfiguration",
+      "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
       "subCat": "Domænekonfigurationer",
       "type": "api"
     },
     {
-      "name": "Hent domænekonfigurationer",
+      "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
       "subCat": "Domænekonfigurationer",
       "type": "api"
     },
     {
-      "name": "Opdater domænekonfiguration",
+      "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
       "subCat": "Domænekonfigurationer",
       "type": "api"
     },
     {
-      "name": "Indstil domænekonfiguration",
+      "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
       "subCat": "Domænekonfigurationer",
       "type": "api"
     },
     {
-      "name": "Opret e‑mail‑skabelon",
+      "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Slet e‑mail‑skabelon",
+      "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Slet fejl ved rendering af e‑mail‑skabelon",
+      "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Hent e‑mail‑skabelon",
+      "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Hent definitioner for e‑mail‑skabelon",
+      "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Hent renderingsfejl for e‑mail‑skabelon",
+      "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Hent e‑mail‑skabeloner",
+      "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Render e‑mail‑skabelon",
+      "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Opdater e‑mail‑skabelon",
+      "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
-      "subCat": "E‑mail‑skabeloner",
+      "subCat": "E-mailskabeloner",
       "type": "api"
     },
     {
-      "name": "Hent hændelseslog",
+      "name": "GetEventLog",
       "file": "geteventlog-api-generated.md",
       "subCat": "Hændelseslog",
       "type": "api"
     },
     {
-      "name": "Hent global hændelseslog",
+      "name": "GetGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
       "subCat": "Hændelseslog",
       "type": "api"
     },
     {
-      "name": "Opret feed‑indlæg",
+      "name": "CreateFeedPost",
       "file": "createfeedpost-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Opret feed‑indlæg offentligt",
+      "name": "CreateFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Slet feed‑indlæg offentligt",
+      "name": "DeleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Hent feed‑indlæg",
+      "name": "GetFeedPosts",
       "file": "getfeedposts-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Hent feed‑indlæg offentligt",
+      "name": "GetFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Hent statistik for feed‑indlæg",
+      "name": "GetFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Hent brugerreaktioner offentligt",
+      "name": "GetUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Reager på feed‑indlæg offentligt",
+      "name": "ReactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Opdater feed‑indlæg",
+      "name": "UpdateFeedPost",
       "file": "updatefeedpost-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Opdater feed‑indlæg offentligt",
+      "name": "UpdateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
-      "subCat": "Feed‑indlæg",
+      "subCat": "Feedindlæg",
       "type": "api"
     },
     {
-      "name": "Markér kommentar offentligt",
+      "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
       "subCat": "Markér kommentar",
       "type": "api"
     },
     {
-      "name": "Hent stor GIF",
+      "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
       "subCat": "GIF'er",
       "type": "api"
     },
     {
-      "name": "Søg efter GIF'er",
+      "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
       "subCat": "GIF'er",
       "type": "api"
     },
     {
-      "name": "Hent trending GIF'er",
+      "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
       "subCat": "GIF'er",
       "type": "api"
     },
     {
-      "name": "Tilføj hashtag",
+      "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Tilføj hashtags i bulk",
+      "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Slet hashtag",
+      "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Hent hashtags",
+      "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Opdater hashtag",
+      "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Slet moderationsafstemning",
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Mig",
+      "type": "api"
+    },
+    {
+      "name": "DeleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent API‑kommentarer",
+      "name": "GetApiComments",
       "file": "getapicomments-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent API‑eksportstatus",
+      "name": "GetApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent API‑id'er",
+      "name": "GetApiIds",
       "file": "getapiids-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent forbudte brugere fra kommentar",
+      "name": "GetBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent kommentarforbudsstatus",
+      "name": "GetCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent kommentarbørn",
+      "name": "GetCommentChildren",
       "file": "getcommentchildren-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent antal",
+      "name": "GetCount",
       "file": "getcount-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent antal",
+      "name": "GetCounts",
       "file": "getcounts-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent logfiler",
+      "name": "GetLogs",
       "file": "getlogs-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent manuelle badges",
+      "name": "GetManualBadges",
       "file": "getmanualbadges-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent manuelle badges for bruger",
+      "name": "GetManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent moderationskommentar",
+      "name": "GetModerationComment",
       "file": "getmoderationcomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent moderationskommentartekst",
+      "name": "GetModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent pre‑forbudsoversigt",
+      "name": "GetPreBanSummary",
       "file": "getprebansummary-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent søgekommentaroversigt",
+      "name": "GetSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent søgesider",
+      "name": "GetSearchPages",
       "file": "getsearchpages-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent søgesider",
+      "name": "GetSearchSites",
       "file": "getsearchsites-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Få søgeforslag",
+      "name": "GetSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent søgebrugere",
+      "name": "GetSearchUsers",
       "file": "getsearchusers-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent tillidsfaktor",
+      "name": "GetTrustFactor",
       "file": "gettrustfactor-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent brugerens forbudspræference",
+      "name": "GetUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Hent brugerens interne profil",
+      "name": "GetUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Justér kommentarafstemninger",
+      "name": "PostAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Udfør API‑eksport",
+      "name": "PostApiExport",
       "file": "postapiexport-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Forbyd bruger fra kommentar",
+      "name": "PostBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Ophæv brugerforbud",
+      "name": "PostBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Bulk pre‑forbudsoversigt",
+      "name": "PostBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Indsend kommentarer efter id'er",
+      "name": "PostCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Markér kommentar",
+      "name": "PostFlagComment",
       "file": "postflagcomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Fjern kommentar",
+      "name": "PostRemoveComment",
       "file": "postremovecomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Gendan slettet kommentar",
+      "name": "PostRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Indstil kommentarens godkendelsesstatus",
+      "name": "PostSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Indstil kommentarens gennemgangsstatus",
+      "name": "PostSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Indstil kommentarens spamstatus",
+      "name": "PostSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Indstil kommentartekst",
+      "name": "PostSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Fjern markering af kommentar",
+      "name": "PostUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Stem",
+      "name": "PostVote",
       "file": "postvote-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Tildel badge",
+      "name": "PutAwardBadge",
       "file": "putawardbadge-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Luk tråd",
+      "name": "PutCloseThread",
       "file": "putclosethread-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Fjern badge",
+      "name": "PutRemoveBadge",
       "file": "putremovebadge-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Genåbn tråd",
+      "name": "PutReopenThread",
       "file": "putreopenthread-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Indstil tillidsfaktor",
+      "name": "SetTrustFactor",
       "file": "settrustfactor-api-generated.md",
-      "subCat": "Moderation",
+      "subCat": "Moderering",
       "type": "api"
     },
     {
-      "name": "Opret moderator",
+      "name": "CreateModerator",
       "file": "createmoderator-api-generated.md",
       "subCat": "Moderatorer",
       "type": "api"
     },
     {
-      "name": "Slet moderator",
+      "name": "DeleteModerator",
       "file": "deletemoderator-api-generated.md",
       "subCat": "Moderatorer",
       "type": "api"
     },
     {
-      "name": "Hent moderator",
+      "name": "GetModerator",
       "file": "getmoderator-api-generated.md",
       "subCat": "Moderatorer",
       "type": "api"
     },
     {
-      "name": "Hent moderatorer",
+      "name": "GetModerators",
       "file": "getmoderators-api-generated.md",
       "subCat": "Moderatorer",
       "type": "api"
     },
     {
-      "name": "Send invitation",
+      "name": "SendInvite",
       "file": "sendinvite-api-generated.md",
       "subCat": "Moderatorer",
       "type": "api"
     },
     {
-      "name": "Opdater moderator",
+      "name": "UpdateModerator",
       "file": "updatemoderator-api-generated.md",
       "subCat": "Moderatorer",
       "type": "api"
     },
     {
-      "name": "Slet notifikationsantal",
+      "name": "DeleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
-      "subCat": "Notifikationsantal",
+      "subCat": "Notifikationstæller",
       "type": "api"
     },
     {
-      "name": "Hent cachet notifikationsantal",
+      "name": "GetCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
-      "subCat": "Notifikationsantal",
+      "subCat": "Notifikationstæller",
       "type": "api"
     },
     {
-      "name": "Hent notifikationsantal",
+      "name": "GetNotificationCount",
       "file": "getnotificationcount-api-generated.md",
       "subCat": "Notifikationer",
       "type": "api"
     },
     {
-      "name": "Hent notifikationer",
+      "name": "GetNotifications",
       "file": "getnotifications-api-generated.md",
       "subCat": "Notifikationer",
       "type": "api"
     },
     {
-      "name": "Opdater notifikation",
+      "name": "UpdateNotification",
       "file": "updatenotification-api-generated.md",
       "subCat": "Notifikationer",
       "type": "api"
     },
     {
-      "name": "Opret V1 side‑reaktion",
+      "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Opret V2 side‑reaktion",
+      "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Slet V1 side‑reaktion",
+      "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Slet V2 side‑reaktion",
+      "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Hent V1 side‑likes",
+      "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Hent V2 side‑reaktioner",
+      "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Hent V2 side‑reaktion brugere",
+      "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
-      "subCat": "Side‑reaktioner",
+      "subCat": "Sidereaktioner",
       "type": "api"
     },
     {
-      "name": "Tilføj side",
+      "name": "AddPage",
       "file": "addpage-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Slet side",
+      "name": "DeletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Hent offline brugere",
+      "name": "GetOfflineUsers",
       "file": "getofflineusers-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Hent online brugere",
+      "name": "GetOnlineUsers",
       "file": "getonlineusers-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Hent side efter URL‑id",
+      "name": "GetPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Hent sider",
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Sider",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Sider",
+      "type": "api"
+    },
+    {
+      "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Hent sider offentligt",
+      "name": "GetPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Hent brugerinfo",
+      "name": "GetUsersInfo",
       "file": "getusersinfo-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Opdater side",
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Sider",
+      "type": "api"
+    },
+    {
+      "name": "PatchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Sider",
       "type": "api"
     },
     {
-      "name": "Slet afventende webhook‑hændelse",
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Sider",
+      "type": "api"
+    },
+    {
+      "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "Afventende webhook‑hændelser",
+      "subCat": "Ventende webhook-hændelser",
       "type": "api"
     },
     {
-      "name": "Hent antal afventende webhook‑hændelser",
+      "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "Afventende webhook‑hændelser",
+      "subCat": "Ventende webhook-hændelser",
       "type": "api"
     },
     {
-      "name": "Hent afventende webhook‑hændelser",
+      "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "Afventende webhook‑hændelser",
+      "subCat": "Ventende webhook-hændelser",
       "type": "api"
     },
     {
-      "name": "Opret spørgsmålskonfiguration",
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Afstemninger",
+      "type": "api"
+    },
+    {
+      "name": "CreateQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
       "subCat": "Spørgsmålskonfigurationer",
       "type": "api"
     },
     {
-      "name": "Slet spørgsmålskonfiguration",
+      "name": "DeleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
       "subCat": "Spørgsmålskonfigurationer",
       "type": "api"
     },
     {
-      "name": "Hent spørgsmålskonfiguration",
+      "name": "GetQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
       "subCat": "Spørgsmålskonfigurationer",
       "type": "api"
     },
     {
-      "name": "Hent spørgsmålskonfigurationer",
+      "name": "GetQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
       "subCat": "Spørgsmålskonfigurationer",
       "type": "api"
     },
     {
-      "name": "Opdater spørgsmålskonfiguration",
+      "name": "UpdateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
       "subCat": "Spørgsmålskonfigurationer",
       "type": "api"
     },
     {
-      "name": "Opret spørgsmålresultat",
+      "name": "CreateQuestionResult",
       "file": "createquestionresult-api-generated.md",
-      "subCat": "Spørgsmålresultater",
+      "subCat": "Spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Slet spørgsmålresultat",
+      "name": "DeleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
-      "subCat": "Spørgsmålresultater",
+      "subCat": "Spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Hent spørgsmålresultat",
+      "name": "GetQuestionResult",
       "file": "getquestionresult-api-generated.md",
-      "subCat": "Spørgsmålresultater",
+      "subCat": "Spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Hent spørgsmålresultater",
+      "name": "GetQuestionResults",
       "file": "getquestionresults-api-generated.md",
-      "subCat": "Spørgsmålresultater",
+      "subCat": "Spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Opdater spørgsmålresultat",
+      "name": "UpdateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
-      "subCat": "Spørgsmålresultater",
+      "subCat": "Spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Aggregér spørgsmålresultater",
+      "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
-      "subCat": "Aggregering af spørgsmålresultater",
+      "subCat": "Aggregering af spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Bulk aggregér spørgsmålresultater",
+      "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
-      "subCat": "Aggregering af spørgsmålresultater",
+      "subCat": "Aggregering af spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Kombinér kommentarer med spørgsmålresultater",
+      "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
-      "subCat": "Aggregering af spørgsmålresultater",
+      "subCat": "Aggregering af spørgsmålsresultater",
       "type": "api"
     },
     {
-      "name": "Tilføj SSO‑bruger",
+      "name": "AddSSOUser",
       "file": "addssouser-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Slet SSO‑bruger",
+      "name": "DeleteSSOUser",
       "file": "deletessouser-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Hent SSO‑bruger efter e‑mail",
+      "name": "GetSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Hent SSO‑bruger efter id",
+      "name": "GetSSOUserById",
       "file": "getssouserbyid-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Hent SSO‑brugere",
+      "name": "GetSSOUsers",
       "file": "getssousers-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Opdater SSO‑bruger",
+      "name": "PatchSSOUser",
       "file": "patchssouser-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Indstil SSO‑bruger",
+      "name": "PutSSOUser",
       "file": "putssouser-api-generated.md",
-      "subCat": "SSO‑brugere",
+      "subCat": "SSO-brugere",
       "type": "api"
     },
     {
-      "name": "Opret abonnement",
+      "name": "CreateSubscription",
       "file": "createsubscription-api-generated.md",
       "subCat": "Abonnementer",
       "type": "api"
     },
     {
-      "name": "Slet abonnement",
+      "name": "DeleteSubscription",
       "file": "deletesubscription-api-generated.md",
       "subCat": "Abonnementer",
       "type": "api"
     },
     {
-      "name": "Hent abonnementer",
+      "name": "GetSubscriptions",
       "file": "getsubscriptions-api-generated.md",
       "subCat": "Abonnementer",
       "type": "api"
     },
     {
-      "name": "Opdater abonnement",
+      "name": "UpdateSubscription",
       "file": "updatesubscription-api-generated.md",
       "subCat": "Abonnementer",
       "type": "api"
     },
     {
-      "name": "Hent daglig brug for lejer",
+      "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
-      "subCat": "Daglig lejerbrug",
+      "subCat": "Daglig lejerforbrug",
       "type": "api"
     },
     {
-      "name": "Opret lejerpakke",
+      "name": "CreateTenantPackage",
       "file": "createtenantpackage-api-generated.md",
       "subCat": "Lejerpakker",
       "type": "api"
     },
     {
-      "name": "Slet lejerpakke",
+      "name": "DeleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
       "subCat": "Lejerpakker",
       "type": "api"
     },
     {
-      "name": "Hent lejerpakke",
+      "name": "GetTenantPackage",
       "file": "gettenantpackage-api-generated.md",
       "subCat": "Lejerpakker",
       "type": "api"
     },
     {
-      "name": "Hent lejerpakker",
+      "name": "GetTenantPackages",
       "file": "gettenantpackages-api-generated.md",
       "subCat": "Lejerpakker",
       "type": "api"
     },
     {
-      "name": "Erstat lejerpakke",
+      "name": "ReplaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
       "subCat": "Lejerpakker",
       "type": "api"
     },
     {
-      "name": "Opdater lejerpakke",
+      "name": "UpdateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
       "subCat": "Lejerpakker",
       "type": "api"
     },
     {
-      "name": "Opret lejerbruger",
+      "name": "CreateTenantUser",
       "file": "createtenantuser-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Slet lejerbruger",
+      "name": "DeleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Hent lejerbruger",
+      "name": "GetTenantUser",
       "file": "gettenantuser-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Hent lejerbrugere",
+      "name": "GetTenantUsers",
       "file": "gettenantusers-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Erstat lejerbruger",
+      "name": "ReplaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Send login‑link",
+      "name": "SendLoginLink",
       "file": "sendloginlink-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Opdater lejerbruger",
+      "name": "UpdateTenantUser",
       "file": "updatetenantuser-api-generated.md",
       "subCat": "Lejerbrugere",
       "type": "api"
     },
     {
-      "name": "Opret lejer",
+      "name": "CreateTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "Lejere",
       "type": "api"
     },
     {
-      "name": "Slet lejer",
+      "name": "DeleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "Lejere",
       "type": "api"
     },
     {
-      "name": "Hent lejer",
+      "name": "GetTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "Lejere",
       "type": "api"
     },
     {
-      "name": "Hent lejere",
+      "name": "GetTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "Lejere",
       "type": "api"
     },
     {
-      "name": "Opdater lejer",
+      "name": "UpdateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "Lejere",
       "type": "api"
     },
     {
-      "name": "Skift sagsstatus",
+      "name": "ChangeTicketState",
       "file": "changeticketstate-api-generated.md",
       "subCat": "Sager",
       "type": "api"
     },
     {
-      "name": "Opret sag",
+      "name": "CreateTicket",
       "file": "createticket-api-generated.md",
       "subCat": "Sager",
       "type": "api"
     },
     {
-      "name": "Hent sag",
+      "name": "GetTicket",
       "file": "getticket-api-generated.md",
       "subCat": "Sager",
       "type": "api"
     },
     {
-      "name": "Hent sager",
+      "name": "GetTickets",
       "file": "gettickets-api-generated.md",
       "subCat": "Sager",
       "type": "api"
     },
     {
-      "name": "Hent oversættelser",
+      "name": "GetTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "Oversættelser",
       "type": "api"
     },
     {
-      "name": "Upload billede",
+      "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
       "subCat": "Upload billede",
       "type": "api"
     },
     {
-      "name": "Hent brugerbadge fremskridt efter id",
+      "name": "GetUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "Brugerbadge fremskridt",
+      "subCat": "Brugerens mærkefremskridt",
       "type": "api"
     },
     {
-      "name": "Hent brugerbadge fremskridt efter bruger‑id",
+      "name": "GetUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "Brugerbadge fremskridt",
+      "subCat": "Brugerens mærkefremskridt",
       "type": "api"
     },
     {
-      "name": "Hent liste over brugerbadge fremskridt",
+      "name": "GetUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "Brugerbadge fremskridt",
+      "subCat": "Brugerens mærkefremskridt",
       "type": "api"
     },
     {
-      "name": "Opret brugerbadge",
+      "name": "CreateUserBadge",
       "file": "createuserbadge-api-generated.md",
-      "subCat": "Brugerbadges",
+      "subCat": "Brugermærker",
       "type": "api"
     },
     {
-      "name": "Slet brugerbadge",
+      "name": "DeleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
-      "subCat": "Brugerbadges",
+      "subCat": "Brugermærker",
       "type": "api"
     },
     {
-      "name": "Hent brugerbadge",
+      "name": "GetUserBadge",
       "file": "getuserbadge-api-generated.md",
-      "subCat": "Brugerbadges",
+      "subCat": "Brugermærker",
       "type": "api"
     },
     {
-      "name": "Hent brugerbadges",
+      "name": "GetUserBadges",
       "file": "getuserbadges-api-generated.md",
-      "subCat": "Brugerbadges",
+      "subCat": "Brugermærker",
       "type": "api"
     },
     {
-      "name": "Opdater brugerbadge",
+      "name": "UpdateUserBadge",
       "file": "updateuserbadge-api-generated.md",
-      "subCat": "Brugerbadges",
+      "subCat": "Brugermærker",
       "type": "api"
     },
     {
-      "name": "Hent brugerens notifikationsantal",
+      "name": "GetUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Hent brugerens notifikationer",
+      "name": "GetUserNotifications",
       "file": "getusernotifications-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Nulstil brugerens notifikationsantal",
+      "name": "ResetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Nulstil brugerens notifikationer",
+      "name": "ResetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Opdater brugerens notifikationskommentarabonnementsstatus",
+      "name": "UpdateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Opdater brugerens notifikationssideabonnementsstatus",
+      "name": "UpdateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Opdater brugerens notifikationsstatus",
+      "name": "UpdateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
       "subCat": "Brugernotifikationer",
       "type": "api"
     },
     {
-      "name": "Hent brugerens tilstedeværelsesstatusser",
+      "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Tilstedeværelsesstatus",
+      "subCat": "Brugertilstedeværelsesstatus",
       "type": "api"
     },
     {
-      "name": "Søg brugere",
+      "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "Brugersøgning",
       "type": "api"
     },
     {
-      "name": "Hent bruger",
+      "name": "GetUser",
       "file": "getuser-api-generated.md",
       "subCat": "Brugere",
       "type": "api"
     },
     {
-      "name": "Opret afstemning",
+      "name": "CreateVote",
       "file": "createvote-api-generated.md",
-      "subCat": "Afstemninger",
+      "subCat": "Stemmer",
       "type": "api"
     },
     {
-      "name": "Slet afstemning",
+      "name": "DeleteVote",
       "file": "deletevote-api-generated.md",
-      "subCat": "Afstemninger",
+      "subCat": "Stemmer",
       "type": "api"
     },
     {
-      "name": "Hent afstemninger",
+      "name": "GetVotes",
       "file": "getvotes-api-generated.md",
-      "subCat": "Afstemninger",
+      "subCat": "Stemmer",
       "type": "api"
     },
     {
-      "name": "Hent afstemninger for bruger",
+      "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
-      "subCat": "Afstemninger",
+      "subCat": "Stemmer",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

@@ -3,7 +3,7 @@
   "pageHeader": "FastComments Go SDK",
   "itemsOrdered": [
     {
-      "name": "AI-coderingsagenten",
+      "name": "AI-codeeragents",
       "file": "ai-coding-agents-readme-generated.md",
       "subCat": "Documentatie",
       "type": "readme"
@@ -21,1257 +21,1395 @@
       "type": "readme"
     },
     {
-      "name": "Aggregatie",
-      "file": "aggregate-api-generated.md",
-      "subCat": "Aggregatie",
+      "name": "CreateAgentTenant",
+      "file": "createagenttenant-api-generated.md",
+      "subCat": "Agent-tenants",
       "type": "api"
     },
     {
-      "name": "Auditlogs ophalen",
+      "name": "Aggregate",
+      "file": "aggregate-api-generated.md",
+      "subCat": "Aggregeren",
+      "type": "api"
+    },
+    {
+      "name": "GetAuditLogs",
       "file": "getauditlogs-api-generated.md",
       "subCat": "Auditlogs",
       "type": "api"
     },
     {
-      "name": "Openbare uitlog",
+      "name": "LogoutPublic",
       "file": "logoutpublic-api-generated.md",
       "subCat": "Authenticatie",
       "type": "api"
     },
     {
-      "name": "Openbare blokkering vanuit commentaar",
+      "name": "GetBatchJob",
+      "file": "getbatchjob-api-generated.md",
+      "subCat": "Batchtaken",
+      "type": "api"
+    },
+    {
+      "name": "GetBatchJobs",
+      "file": "getbatchjobs-api-generated.md",
+      "subCat": "Batchtaken",
+      "type": "api"
+    },
+    {
+      "name": "BlockFromCommentPublic",
       "file": "blockfromcommentpublic-api-generated.md",
-      "subCat": "Blokkeren vanuit commentaar",
+      "subCat": "Blokkeren vanaf reactie",
       "type": "api"
     },
     {
-      "name": "Openbare deblokkering van commentaar",
+      "name": "UnBlockCommentPublic",
       "file": "unblockcommentpublic-api-generated.md",
-      "subCat": "Blokkeren vanuit commentaar",
+      "subCat": "Blokkeren vanaf reactie",
       "type": "api"
     },
     {
-      "name": "Gecontroleerde commentaren voor geblokkeerd",
+      "name": "CheckedCommentsForBlocked",
       "file": "checkedcommentsforblocked-api-generated.md",
-      "subCat": "Controleer geblokkeerde commentaren",
+      "subCat": "Geblokkeerde reacties controleren",
       "type": "api"
     },
     {
-      "name": "Gebruiker blokkeren vanuit commentaar",
+      "name": "BlockUserFromComment",
       "file": "blockuserfromcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Openbaar commentaar aanmaken",
+      "name": "CreateCommentPublic",
       "file": "createcommentpublic-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar verwijderen",
+      "name": "DeleteComment",
       "file": "deletecomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Openbaar commentaar verwijderen",
+      "name": "DeleteCommentPublic",
       "file": "deletecommentpublic-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Stem op commentaar verwijderen",
+      "name": "DeleteCommentVote",
       "file": "deletecommentvote-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar markeren",
+      "name": "FlagComment",
       "file": "flagcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar ophalen",
+      "name": "GetComment",
       "file": "getcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaren ophalen",
+      "name": "GetComments",
       "file": "getcomments-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Openbare commentaren ophalen",
+      "name": "GetCommentsPublic",
       "file": "getcommentspublic-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaartekst ophalen",
+      "name": "GetCommentText",
       "file": "getcommenttext-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Gebruikersnamen van commentaarstemmen ophalen",
+      "name": "GetCommentVoteUserNames",
       "file": "getcommentvoteusernames-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar vergrendelen",
+      "name": "LockComment",
       "file": "lockcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar vastzetten",
+      "name": "PinComment",
       "file": "pincomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar opslaan",
+      "name": "SaveComment",
       "file": "savecomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaren in bulk opslaan",
+      "name": "SaveCommentsBulk",
       "file": "savecommentsbulk-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaartekst instellen",
+      "name": "SetCommentText",
       "file": "setcommenttext-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Gebruiker deblokkeren vanuit commentaar",
+      "name": "TranslateComments",
+      "file": "translatecomments-api-generated.md",
+      "subCat": "Reacties",
+      "type": "api"
+    },
+    {
+      "name": "UnBlockUserFromComment",
       "file": "unblockuserfromcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Markering van commentaar verwijderen",
+      "name": "UnFlagComment",
       "file": "unflagcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar ontgrendelen",
+      "name": "UnLockComment",
       "file": "unlockcomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar losmaken",
+      "name": "UnPinComment",
       "file": "unpincomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaar bijwerken",
+      "name": "UpdateComment",
       "file": "updatecomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Stem op commentaar",
+      "name": "VoteComment",
       "file": "votecomment-api-generated.md",
-      "subCat": "Commentaren",
+      "subCat": "Reacties",
       "type": "api"
     },
     {
-      "name": "Commentaren voor gebruiker ophalen",
+      "name": "GetCommentsForUser",
       "file": "getcommentsforuser-api-generated.md",
-      "subCat": "Commentaren voor gebruiker",
+      "subCat": "Reacties voor gebruiker",
       "type": "api"
     },
     {
-      "name": "Domeinconfiguratie toevoegen",
+      "name": "AddDomainConfig",
       "file": "adddomainconfig-api-generated.md",
       "subCat": "Domeinconfiguraties",
       "type": "api"
     },
     {
-      "name": "Domeinconfiguratie verwijderen",
+      "name": "DeleteDomainConfig",
       "file": "deletedomainconfig-api-generated.md",
       "subCat": "Domeinconfiguraties",
       "type": "api"
     },
     {
-      "name": "Domeinconfiguratie ophalen",
+      "name": "GetDomainConfig",
       "file": "getdomainconfig-api-generated.md",
       "subCat": "Domeinconfiguraties",
       "type": "api"
     },
     {
-      "name": "Domeinconfiguraties ophalen",
+      "name": "GetDomainConfigs",
       "file": "getdomainconfigs-api-generated.md",
       "subCat": "Domeinconfiguraties",
       "type": "api"
     },
     {
-      "name": "Domeinconfiguratie patchen",
+      "name": "PatchDomainConfig",
       "file": "patchdomainconfig-api-generated.md",
       "subCat": "Domeinconfiguraties",
       "type": "api"
     },
     {
-      "name": "Domeinconfiguratie plaatsen",
+      "name": "PutDomainConfig",
       "file": "putdomainconfig-api-generated.md",
       "subCat": "Domeinconfiguraties",
       "type": "api"
     },
     {
-      "name": "E-mailtemplate aanmaken",
+      "name": "CreateEmailTemplate",
       "file": "createemailtemplate-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "E-mailtemplate verwijderen",
+      "name": "DeleteEmailTemplate",
       "file": "deleteemailtemplate-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "Renderfout van e-mailtemplate verwijderen",
+      "name": "DeleteEmailTemplateRenderError",
       "file": "deleteemailtemplaterendererror-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "E-mailtemplate ophalen",
+      "name": "GetEmailTemplate",
       "file": "getemailtemplate-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "Definities van e-mailtemplates ophalen",
+      "name": "GetEmailTemplateDefinitions",
       "file": "getemailtemplatedefinitions-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "Renderfouten van e-mailtemplates ophalen",
+      "name": "GetEmailTemplateRenderErrors",
       "file": "getemailtemplaterendererrors-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "E-mailtemplates ophalen",
+      "name": "GetEmailTemplates",
       "file": "getemailtemplates-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "E-mailtemplate renderen",
+      "name": "RenderEmailTemplate",
       "file": "renderemailtemplate-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "E-mailtemplate bijwerken",
+      "name": "UpdateEmailTemplate",
       "file": "updateemailtemplate-api-generated.md",
-      "subCat": "E-mailtemplates",
+      "subCat": "E-mailsjablonen",
       "type": "api"
     },
     {
-      "name": "Eventlog ophalen",
+      "name": "GetEventLog",
       "file": "geteventlog-api-generated.md",
-      "subCat": "Eventlog",
+      "subCat": "Gebeurtenissenlog",
       "type": "api"
     },
     {
-      "name": "Globale eventlog ophalen",
+      "name": "GetGlobalEventLog",
       "file": "getglobaleventlog-api-generated.md",
-      "subCat": "Eventlog",
+      "subCat": "Gebeurtenissenlog",
       "type": "api"
     },
     {
-      "name": "Feedbericht aanmaken",
+      "name": "CreateFeedPost",
       "file": "createfeedpost-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbaar feedbericht aanmaken",
+      "name": "CreateFeedPostPublic",
       "file": "createfeedpostpublic-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbaar feedbericht verwijderen",
+      "name": "DeleteFeedPostPublic",
       "file": "deletefeedpostpublic-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Feedberichten ophalen",
+      "name": "GetFeedPosts",
       "file": "getfeedposts-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbare feedberichten ophalen",
+      "name": "GetFeedPostsPublic",
       "file": "getfeedpostspublic-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Statistieken van feedberichten ophalen",
+      "name": "GetFeedPostsStats",
       "file": "getfeedpostsstats-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbare gebruikersreacties ophalen",
+      "name": "GetUserReactsPublic",
       "file": "getuserreactspublic-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbare reactie op feedbericht",
+      "name": "ReactFeedPostPublic",
       "file": "reactfeedpostpublic-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Feedbericht bijwerken",
+      "name": "UpdateFeedPost",
       "file": "updatefeedpost-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbaar feedbericht bijwerken",
+      "name": "UpdateFeedPostPublic",
       "file": "updatefeedpostpublic-api-generated.md",
       "subCat": "Feedberichten",
       "type": "api"
     },
     {
-      "name": "Openbaar commentaar markeren",
+      "name": "FlagCommentPublic",
       "file": "flagcommentpublic-api-generated.md",
-      "subCat": "Commentaar markeren",
+      "subCat": "Reactie rapporteren",
       "type": "api"
     },
     {
-      "name": "Grote GIF ophalen",
+      "name": "GetGifLarge",
       "file": "getgiflarge-api-generated.md",
-      "subCat": "GIF's",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
-      "name": "GIF-zoekopdracht ophalen",
+      "name": "GetGifsSearch",
       "file": "getgifssearch-api-generated.md",
-      "subCat": "GIF's",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
-      "name": "Trending GIF's ophalen",
+      "name": "GetGifsTrending",
       "file": "getgifstrending-api-generated.md",
-      "subCat": "GIF's",
+      "subCat": "Gifs",
       "type": "api"
     },
     {
-      "name": "Hashtag toevoegen",
+      "name": "AddHashTag",
       "file": "addhashtag-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Hashtags in bulk toevoegen",
+      "name": "AddHashTagsBulk",
       "file": "addhashtagsbulk-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Hashtag verwijderen",
+      "name": "DeleteHashTag",
       "file": "deletehashtag-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Hashtags ophalen",
+      "name": "GetHashTags",
       "file": "gethashtags-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Hashtag patchen",
+      "name": "PatchHashTag",
       "file": "patchhashtag-api-generated.md",
       "subCat": "Hashtags",
       "type": "api"
     },
     {
-      "name": "Moderatie-stem verwijderen",
+      "name": "GetMe",
+      "file": "getme-api-generated.md",
+      "subCat": "Ik",
+      "type": "api"
+    },
+    {
+      "name": "DeleteModerationVote",
       "file": "deletemoderationvote-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "API-commentaren ophalen",
+      "name": "GetApiComments",
       "file": "getapicomments-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "API-exportstatus ophalen",
+      "name": "GetApiExportStatus",
       "file": "getapiexportstatus-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "API-ID's ophalen",
+      "name": "GetApiIds",
       "file": "getapiids-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Gebruikers verbannen vanuit commentaar ophalen",
+      "name": "GetBanUsersFromComment",
       "file": "getbanusersfromcomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Banstatus van commentaar ophalen",
+      "name": "GetCommentBanStatus",
       "file": "getcommentbanstatus-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Kindcommentaren ophalen",
+      "name": "GetCommentChildren",
       "file": "getcommentchildren-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Aantal ophalen",
+      "name": "GetCount",
       "file": "getcount-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Aantallen ophalen",
+      "name": "GetCounts",
       "file": "getcounts-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Logboeken ophalen",
+      "name": "GetLogs",
       "file": "getlogs-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Handmatige badges ophalen",
+      "name": "GetManualBadges",
       "file": "getmanualbadges-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Handmatige badges voor gebruiker ophalen",
+      "name": "GetManualBadgesForUser",
       "file": "getmanualbadgesforuser-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Moderatie-commentaar ophalen",
+      "name": "GetModerationComment",
       "file": "getmoderationcomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Moderatie-commentaartekst ophalen",
+      "name": "GetModerationCommentText",
       "file": "getmoderationcommenttext-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Pre-ban samenvatting ophalen",
+      "name": "GetPreBanSummary",
       "file": "getprebansummary-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Samenvatting van zoekcommentaren ophalen",
+      "name": "GetSearchCommentsSummary",
       "file": "getsearchcommentssummary-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Zoekpagina's ophalen",
+      "name": "GetSearchPages",
       "file": "getsearchpages-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Zoeksites ophalen",
+      "name": "GetSearchSites",
       "file": "getsearchsites-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Zoeksuggesties ophalen",
+      "name": "GetSearchSuggest",
       "file": "getsearchsuggest-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Zoekgebruikers ophalen",
+      "name": "GetSearchUsers",
       "file": "getsearchusers-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Vertrouwensfactor ophalen",
+      "name": "GetTrustFactor",
       "file": "gettrustfactor-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Banvoorkeur van gebruiker ophalen",
+      "name": "GetUserBanPreference",
       "file": "getuserbanpreference-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Intern profiel van gebruiker ophalen",
+      "name": "GetUserInternalProfile",
       "file": "getuserinternalprofile-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Stemmen op commentaar aanpassen",
+      "name": "PostAdjustCommentVotes",
       "file": "postadjustcommentvotes-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "API-export plaatsen",
+      "name": "PostApiExport",
       "file": "postapiexport-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Gebruiker verbannen vanuit commentaar",
+      "name": "PostBanUserFromComment",
       "file": "postbanuserfromcomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Ban van gebruiker ongedaan maken",
+      "name": "PostBanUserUndo",
       "file": "postbanuserundo-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Bulk pre-ban samenvatting plaatsen",
+      "name": "PostBulkPreBanSummary",
       "file": "postbulkprebansummary-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Commentaren op ID's plaatsen",
+      "name": "PostCommentsByIds",
       "file": "postcommentsbyids-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Commentaar markeren",
+      "name": "PostFlagComment",
       "file": "postflagcomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Commentaar verwijderen",
+      "name": "PostRemoveComment",
       "file": "postremovecomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Verwijderd commentaar herstellen",
+      "name": "PostRestoreDeletedComment",
       "file": "postrestoredeletedcomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Goedkeuringsstatus van commentaar instellen",
+      "name": "PostSetCommentApprovalStatus",
       "file": "postsetcommentapprovalstatus-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Reviewstatus van commentaar instellen",
+      "name": "PostSetCommentReviewStatus",
       "file": "postsetcommentreviewstatus-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Spamstatus van commentaar instellen",
+      "name": "PostSetCommentSpamStatus",
       "file": "postsetcommentspamstatus-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Commentaartekst instellen",
+      "name": "PostSetCommentText",
       "file": "postsetcommenttext-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Markering van commentaar verwijderen",
+      "name": "PostUnFlagComment",
       "file": "postunflagcomment-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Stem plaatsen",
+      "name": "PostVote",
       "file": "postvote-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Badge toekennen",
+      "name": "PutAwardBadge",
       "file": "putawardbadge-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Thread sluiten",
+      "name": "PutCloseThread",
       "file": "putclosethread-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Badge verwijderen",
+      "name": "PutRemoveBadge",
       "file": "putremovebadge-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Thread heropenen",
+      "name": "PutReopenThread",
       "file": "putreopenthread-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Vertrouwensfactor instellen",
+      "name": "SetTrustFactor",
       "file": "settrustfactor-api-generated.md",
       "subCat": "Moderatie",
       "type": "api"
     },
     {
-      "name": "Moderator aanmaken",
+      "name": "CreateModerator",
       "file": "createmoderator-api-generated.md",
       "subCat": "Moderators",
       "type": "api"
     },
     {
-      "name": "Moderator verwijderen",
+      "name": "DeleteModerator",
       "file": "deletemoderator-api-generated.md",
       "subCat": "Moderators",
       "type": "api"
     },
     {
-      "name": "Moderator ophalen",
+      "name": "GetModerator",
       "file": "getmoderator-api-generated.md",
       "subCat": "Moderators",
       "type": "api"
     },
     {
-      "name": "Moderators ophalen",
+      "name": "GetModerators",
       "file": "getmoderators-api-generated.md",
       "subCat": "Moderators",
       "type": "api"
     },
     {
-      "name": "Uitnodiging verzenden",
+      "name": "SendInvite",
       "file": "sendinvite-api-generated.md",
       "subCat": "Moderators",
       "type": "api"
     },
     {
-      "name": "Moderator bijwerken",
+      "name": "UpdateModerator",
       "file": "updatemoderator-api-generated.md",
       "subCat": "Moderators",
       "type": "api"
     },
     {
-      "name": "Notificatietelling verwijderen",
+      "name": "DeleteNotificationCount",
       "file": "deletenotificationcount-api-generated.md",
-      "subCat": "Notificatietelling",
+      "subCat": "Meldingteller",
       "type": "api"
     },
     {
-      "name": "Gecachte notificatietelling ophalen",
+      "name": "GetCachedNotificationCount",
       "file": "getcachednotificationcount-api-generated.md",
-      "subCat": "Notificatietelling",
+      "subCat": "Meldingteller",
       "type": "api"
     },
     {
-      "name": "Notificatietelling ophalen",
+      "name": "GetNotificationCount",
       "file": "getnotificationcount-api-generated.md",
-      "subCat": "Notificaties",
+      "subCat": "Meldingen",
       "type": "api"
     },
     {
-      "name": "Notificaties ophalen",
+      "name": "GetNotifications",
       "file": "getnotifications-api-generated.md",
-      "subCat": "Notificaties",
+      "subCat": "Meldingen",
       "type": "api"
     },
     {
-      "name": "Notificatie bijwerken",
+      "name": "UpdateNotification",
       "file": "updatenotification-api-generated.md",
-      "subCat": "Notificaties",
+      "subCat": "Meldingen",
       "type": "api"
     },
     {
-      "name": "V1-paginareactie aanmaken",
+      "name": "CreateV1PageReact",
       "file": "createv1pagereact-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "V2-paginareactie aanmaken",
+      "name": "CreateV2PageReact",
       "file": "createv2pagereact-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "V1-paginareactie verwijderen",
+      "name": "DeleteV1PageReact",
       "file": "deletev1pagereact-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "V2-paginareactie verwijderen",
+      "name": "DeleteV2PageReact",
       "file": "deletev2pagereact-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "V1-pagina likes ophalen",
+      "name": "GetV1PageLikes",
       "file": "getv1pagelikes-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "V2-paginareacties ophalen",
+      "name": "GetV2PageReacts",
       "file": "getv2pagereacts-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "Gebruikers van V2-paginareacties ophalen",
+      "name": "GetV2PageReactUsers",
       "file": "getv2pagereactusers-api-generated.md",
       "subCat": "Paginareacties",
       "type": "api"
     },
     {
-      "name": "Pagina toevoegen",
+      "name": "AddPage",
       "file": "addpage-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Pagina verwijderen",
+      "name": "DeletePage",
       "file": "deletepage-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Offline gebruikers ophalen",
+      "name": "GetOfflineUsers",
       "file": "getofflineusers-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Online gebruikers ophalen",
+      "name": "GetOnlineUsers",
       "file": "getonlineusers-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Pagina op URL-ID ophalen",
+      "name": "GetPageByURLId",
       "file": "getpagebyurlid-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Pagina's ophalen",
+      "name": "GetPageLikes",
+      "file": "getpagelikes-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
+      "name": "GetPageReacts",
+      "file": "getpagereacts-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
+      "name": "GetPages",
       "file": "getpages-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Openbare pagina's ophalen",
+      "name": "GetPagesPublic",
       "file": "getpagespublic-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Gebruikersinformatie ophalen",
+      "name": "GetUsersInfo",
       "file": "getusersinfo-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "Pagina patchen",
+      "name": "MigratePages",
+      "file": "migratepages-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
+      "name": "PatchPage",
       "file": "patchpage-api-generated.md",
       "subCat": "Pagina's",
       "type": "api"
     },
     {
-      "name": "In afwachting zijnde webhookgebeurtenis verwijderen",
+      "name": "UndoPageMigrations",
+      "file": "undopagemigrations-api-generated.md",
+      "subCat": "Pagina's",
+      "type": "api"
+    },
+    {
+      "name": "DeletePendingWebhookEvent",
       "file": "deletependingwebhookevent-api-generated.md",
-      "subCat": "In afwachting zijnde webhookgebeurtenissen",
+      "subCat": "In behandeling zijnde webhookgebeurtenissen",
       "type": "api"
     },
     {
-      "name": "Aantal in afwachting zijnde webhookgebeurtenissen ophalen",
+      "name": "GetPendingWebhookEventCount",
       "file": "getpendingwebhookeventcount-api-generated.md",
-      "subCat": "In afwachting zijnde webhookgebeurtenissen",
+      "subCat": "In behandeling zijnde webhookgebeurtenissen",
       "type": "api"
     },
     {
-      "name": "In afwachting zijnde webhookgebeurtenissen ophalen",
+      "name": "GetPendingWebhookEvents",
       "file": "getpendingwebhookevents-api-generated.md",
-      "subCat": "In afwachting zijnde webhookgebeurtenissen",
+      "subCat": "In behandeling zijnde webhookgebeurtenissen",
       "type": "api"
     },
     {
-      "name": "Vraagconfiguratie aanmaken",
+      "name": "CreatePollVote",
+      "file": "createpollvote-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "DeletePollVote",
+      "file": "deletepollvote-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVote",
+      "file": "getpollvote-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVotes",
+      "file": "getpollvotes-api-generated.md",
+      "subCat": "Peilstemmen",
+      "type": "api"
+    },
+    {
+      "name": "DeletePoll",
+      "file": "deletepoll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "GetPoll",
+      "file": "getpoll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "GetPollVoters",
+      "file": "getpollvoters-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "PatchPoll",
+      "file": "patchpoll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "PutPoll",
+      "file": "putpoll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "VotePoll",
+      "file": "votepoll-api-generated.md",
+      "subCat": "Peilingen",
+      "type": "api"
+    },
+    {
+      "name": "CreateQuestionConfig",
       "file": "createquestionconfig-api-generated.md",
       "subCat": "Vraagconfiguraties",
       "type": "api"
     },
     {
-      "name": "Vraagconfiguratie verwijderen",
+      "name": "DeleteQuestionConfig",
       "file": "deletequestionconfig-api-generated.md",
       "subCat": "Vraagconfiguraties",
       "type": "api"
     },
     {
-      "name": "Vraagconfiguratie ophalen",
+      "name": "GetQuestionConfig",
       "file": "getquestionconfig-api-generated.md",
       "subCat": "Vraagconfiguraties",
       "type": "api"
     },
     {
-      "name": "Vraagconfiguraties ophalen",
+      "name": "GetQuestionConfigs",
       "file": "getquestionconfigs-api-generated.md",
       "subCat": "Vraagconfiguraties",
       "type": "api"
     },
     {
-      "name": "Vraagconfiguratie bijwerken",
+      "name": "UpdateQuestionConfig",
       "file": "updatequestionconfig-api-generated.md",
       "subCat": "Vraagconfiguraties",
       "type": "api"
     },
     {
-      "name": "Vraagresultaat aanmaken",
+      "name": "CreateQuestionResult",
       "file": "createquestionresult-api-generated.md",
       "subCat": "Vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Vraagresultaat verwijderen",
+      "name": "DeleteQuestionResult",
       "file": "deletequestionresult-api-generated.md",
       "subCat": "Vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Vraagresultaat ophalen",
+      "name": "GetQuestionResult",
       "file": "getquestionresult-api-generated.md",
       "subCat": "Vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Vraagresultaten ophalen",
+      "name": "GetQuestionResults",
       "file": "getquestionresults-api-generated.md",
       "subCat": "Vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Vraagresultaat bijwerken",
+      "name": "UpdateQuestionResult",
       "file": "updatequestionresult-api-generated.md",
       "subCat": "Vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Vraagresultaten aggregeren",
+      "name": "AggregateQuestionResults",
       "file": "aggregatequestionresults-api-generated.md",
       "subCat": "Aggregatie van vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Bulk aggregatie van vraagresultaten",
+      "name": "BulkAggregateQuestionResults",
       "file": "bulkaggregatequestionresults-api-generated.md",
       "subCat": "Aggregatie van vraagresultaten",
       "type": "api"
     },
     {
-      "name": "Commentaren combineren met vraagresultaten",
+      "name": "CombineCommentsWithQuestionResults",
       "file": "combinecommentswithquestionresults-api-generated.md",
       "subCat": "Aggregatie van vraagresultaten",
       "type": "api"
     },
     {
-      "name": "SSO-gebruiker toevoegen",
+      "name": "AddSSOUser",
       "file": "addssouser-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "SSO-gebruiker verwijderen",
+      "name": "DeleteSSOUser",
       "file": "deletessouser-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "SSO-gebruiker op e-mail ophalen",
+      "name": "GetSSOUserByEmail",
       "file": "getssouserbyemail-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "SSO-gebruiker op ID ophalen",
+      "name": "GetSSOUserById",
       "file": "getssouserbyid-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "SSO-gebruikers ophalen",
+      "name": "GetSSOUsers",
       "file": "getssousers-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "SSO-gebruiker patchen",
+      "name": "PatchSSOUser",
       "file": "patchssouser-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "SSO-gebruiker plaatsen",
+      "name": "PutSSOUser",
       "file": "putssouser-api-generated.md",
       "subCat": "SSO-gebruikers",
       "type": "api"
     },
     {
-      "name": "Abonnement aanmaken",
+      "name": "CreateSubscription",
       "file": "createsubscription-api-generated.md",
       "subCat": "Abonnementen",
       "type": "api"
     },
     {
-      "name": "Abonnement verwijderen",
+      "name": "DeleteSubscription",
       "file": "deletesubscription-api-generated.md",
       "subCat": "Abonnementen",
       "type": "api"
     },
     {
-      "name": "Abonnementen ophalen",
+      "name": "GetSubscriptions",
       "file": "getsubscriptions-api-generated.md",
       "subCat": "Abonnementen",
       "type": "api"
     },
     {
-      "name": "Abonnement bijwerken",
+      "name": "UpdateSubscription",
       "file": "updatesubscription-api-generated.md",
       "subCat": "Abonnementen",
       "type": "api"
     },
     {
-      "name": "Dagelijkse gebruiksstatistieken van tenant ophalen",
+      "name": "GetTenantDailyUsages",
       "file": "gettenantdailyusages-api-generated.md",
       "subCat": "Dagelijks tenantgebruik",
       "type": "api"
     },
     {
-      "name": "Tenantpakket aanmaken",
+      "name": "CreateTenantPackage",
       "file": "createtenantpackage-api-generated.md",
       "subCat": "Tenantpakketten",
       "type": "api"
     },
     {
-      "name": "Tenantpakket verwijderen",
+      "name": "DeleteTenantPackage",
       "file": "deletetenantpackage-api-generated.md",
       "subCat": "Tenantpakketten",
       "type": "api"
     },
     {
-      "name": "Tenantpakket ophalen",
+      "name": "GetTenantPackage",
       "file": "gettenantpackage-api-generated.md",
       "subCat": "Tenantpakketten",
       "type": "api"
     },
     {
-      "name": "Tenantpakketten ophalen",
+      "name": "GetTenantPackages",
       "file": "gettenantpackages-api-generated.md",
       "subCat": "Tenantpakketten",
       "type": "api"
     },
     {
-      "name": "Tenantpakket vervangen",
+      "name": "ReplaceTenantPackage",
       "file": "replacetenantpackage-api-generated.md",
       "subCat": "Tenantpakketten",
       "type": "api"
     },
     {
-      "name": "Tenantpakket bijwerken",
+      "name": "UpdateTenantPackage",
       "file": "updatetenantpackage-api-generated.md",
       "subCat": "Tenantpakketten",
       "type": "api"
     },
     {
-      "name": "Tenantgebruiker aanmaken",
+      "name": "CreateTenantUser",
       "file": "createtenantuser-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Tenantgebruiker verwijderen",
+      "name": "DeleteTenantUser",
       "file": "deletetenantuser-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Tenantgebruiker ophalen",
+      "name": "GetTenantUser",
       "file": "gettenantuser-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Tenantgebruikers ophalen",
+      "name": "GetTenantUsers",
       "file": "gettenantusers-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Tenantgebruiker vervangen",
+      "name": "ReplaceTenantUser",
       "file": "replacetenantuser-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Inloglink verzenden",
+      "name": "SendLoginLink",
       "file": "sendloginlink-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Tenantgebruiker bijwerken",
+      "name": "UpdateTenantUser",
       "file": "updatetenantuser-api-generated.md",
       "subCat": "Tenantgebruikers",
       "type": "api"
     },
     {
-      "name": "Tenant aanmaken",
+      "name": "CreateTenant",
       "file": "createtenant-api-generated.md",
       "subCat": "Tenants",
       "type": "api"
     },
     {
-      "name": "Tenant verwijderen",
+      "name": "DeleteTenant",
       "file": "deletetenant-api-generated.md",
       "subCat": "Tenants",
       "type": "api"
     },
     {
-      "name": "Tenant ophalen",
+      "name": "GetTenant",
       "file": "gettenant-api-generated.md",
       "subCat": "Tenants",
       "type": "api"
     },
     {
-      "name": "Tenants ophalen",
+      "name": "GetTenants",
       "file": "gettenants-api-generated.md",
       "subCat": "Tenants",
       "type": "api"
     },
     {
-      "name": "Tenant bijwerken",
+      "name": "UpdateTenant",
       "file": "updatetenant-api-generated.md",
       "subCat": "Tenants",
       "type": "api"
     },
     {
-      "name": "Ticketstatus wijzigen",
+      "name": "ChangeTicketState",
       "file": "changeticketstate-api-generated.md",
       "subCat": "Tickets",
       "type": "api"
     },
     {
-      "name": "Ticket aanmaken",
+      "name": "CreateTicket",
       "file": "createticket-api-generated.md",
       "subCat": "Tickets",
       "type": "api"
     },
     {
-      "name": "Ticket ophalen",
+      "name": "GetTicket",
       "file": "getticket-api-generated.md",
       "subCat": "Tickets",
       "type": "api"
     },
     {
-      "name": "Tickets ophalen",
+      "name": "GetTickets",
       "file": "gettickets-api-generated.md",
       "subCat": "Tickets",
       "type": "api"
     },
     {
-      "name": "Vertalingen ophalen",
+      "name": "GetTranslations",
       "file": "gettranslations-api-generated.md",
       "subCat": "Vertalingen",
       "type": "api"
     },
     {
-      "name": "Afbeelding uploaden",
+      "name": "UploadImage",
       "file": "uploadimage-api-generated.md",
       "subCat": "Afbeelding uploaden",
       "type": "api"
     },
     {
-      "name": "Badgevoortgang van gebruiker op ID ophalen",
+      "name": "GetUserBadgeProgressById",
       "file": "getuserbadgeprogressbyid-api-generated.md",
-      "subCat": "Badgevoortgang van gebruiker",
+      "subCat": "Voortgang gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Badgevoortgang van gebruiker op gebruikers-ID ophalen",
+      "name": "GetUserBadgeProgressByUserId",
       "file": "getuserbadgeprogressbyuserid-api-generated.md",
-      "subCat": "Badgevoortgang van gebruiker",
+      "subCat": "Voortgang gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Lijst van badgevoortgang van gebruiker ophalen",
+      "name": "GetUserBadgeProgressList",
       "file": "getuserbadgeprogresslist-api-generated.md",
-      "subCat": "Badgevoortgang van gebruiker",
+      "subCat": "Voortgang gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Gebruikersbadge aanmaken",
+      "name": "CreateUserBadge",
       "file": "createuserbadge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Gebruikersbadge verwijderen",
+      "name": "DeleteUserBadge",
       "file": "deleteuserbadge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Gebruikersbadge ophalen",
+      "name": "GetUserBadge",
       "file": "getuserbadge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Gebruikersbadges ophalen",
+      "name": "GetUserBadges",
       "file": "getuserbadges-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Gebruikersbadge bijwerken",
+      "name": "UpdateUserBadge",
       "file": "updateuserbadge-api-generated.md",
-      "subCat": "Gebruikersbadges",
+      "subCat": "Gebruikersinsignes",
       "type": "api"
     },
     {
-      "name": "Notificatietelling van gebruiker ophalen",
+      "name": "GetUserNotificationCount",
       "file": "getusernotificationcount-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Gebruikersnotificaties ophalen",
+      "name": "GetUserNotifications",
       "file": "getusernotifications-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Notificatietelling van gebruiker resetten",
+      "name": "ResetUserNotificationCount",
       "file": "resetusernotificationcount-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Gebruikersnotificaties resetten",
+      "name": "ResetUserNotifications",
       "file": "resetusernotifications-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Abonnementsstatus voor commentaarnotificaties van gebruiker bijwerken",
+      "name": "UpdateUserNotificationCommentSubscriptionStatus",
       "file": "updateusernotificationcommentsubscriptionstatus-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Abonnementsstatus voor paginanotificaties van gebruiker bijwerken",
+      "name": "UpdateUserNotificationPageSubscriptionStatus",
       "file": "updateusernotificationpagesubscriptionstatus-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Notificatiestatus van gebruiker bijwerken",
+      "name": "UpdateUserNotificationStatus",
       "file": "updateusernotificationstatus-api-generated.md",
-      "subCat": "Gebruikersnotificaties",
+      "subCat": "Gebruikersmeldingen",
       "type": "api"
     },
     {
-      "name": "Aanwezigheidsstatussen van gebruiker ophalen",
+      "name": "GetUserPresenceStatuses",
       "file": "getuserpresencestatuses-api-generated.md",
-      "subCat": "Aanwezigheidsstatus van gebruiker",
+      "subCat": "Aanwezigheidsstatus gebruiker",
       "type": "api"
     },
     {
-      "name": "Gebruikers zoeken",
+      "name": "SearchUsers",
       "file": "searchusers-api-generated.md",
       "subCat": "Gebruikers zoeken",
       "type": "api"
     },
     {
-      "name": "Gebruiker ophalen",
+      "name": "GetUser",
       "file": "getuser-api-generated.md",
       "subCat": "Gebruikers",
       "type": "api"
     },
     {
-      "name": "Stem aanmaken",
+      "name": "CreateVote",
       "file": "createvote-api-generated.md",
       "subCat": "Stemmen",
       "type": "api"
     },
     {
-      "name": "Stem verwijderen",
+      "name": "DeleteVote",
       "file": "deletevote-api-generated.md",
       "subCat": "Stemmen",
       "type": "api"
     },
     {
-      "name": "Stemmen ophalen",
+      "name": "GetVotes",
       "file": "getvotes-api-generated.md",
       "subCat": "Stemmen",
       "type": "api"
     },
     {
-      "name": "Stemmen voor gebruiker ophalen",
+      "name": "GetVotesForUser",
       "file": "getvotesforuser-api-generated.md",
       "subCat": "Stemmen",
+      "type": "api"
+    },
+    {
+      "name": "CreateWebhook",
+      "file": "createwebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "DeleteWebhook",
+      "file": "deletewebhook-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhooks",
+      "file": "getwebhooks-api-generated.md",
+      "subCat": "Webhooks",
+      "type": "api"
+    },
+    {
+      "name": "GetWebhookSamplePayloads",
+      "file": "getwebhooksamplepayloads-api-generated.md",
+      "subCat": "Webhooks",
       "type": "api"
     }
   ]

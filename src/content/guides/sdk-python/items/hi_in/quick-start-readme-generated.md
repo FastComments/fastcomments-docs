@@ -1,6 +1,6 @@
 ### प्रमाणित APIs (DefaultApi) का उपयोग करना
 
-**महत्वपूर्ण:** प्रमाणित अनुरोध करने से पहले आपको Configuration पर अपनी API key सेट करनी होगी। यदि आप ऐसा नहीं करते, तो अनुरोध 401 त्रुटि के साथ विफल हो जाएंगे।
+**महत्वपूर्ण:** प्रमाणित अनुरोध करने से पहले आपको Configuration पर अपनी API key सेट करनी होगी। यदि आप ऐसा नहीं करते, तो अनुरोध 401 त्रुटि के साथ विफल होंगे।
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
@@ -33,7 +33,7 @@ except Exception as e:
     print(f"Error: {e}")
     # सामान्य त्रुटियाँ:
     # - 401: API key गायब या अमान्य है
-    # - 400: अनुरोध सत्यापन विफल रहा
+    # - 400: अनुरोध सत्यापन विफल हुआ
 ```
 
 ### सार्वजनिक APIs (PublicApi) का उपयोग करना
@@ -93,7 +93,7 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# इसे अपनी API secret (HMAC-SHA256) के साथ साइन करें
+# इसे अपनी API secret (HMAC-SHA256) से साइन करें
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
 # विजेट या API कॉल को पास करने के लिए SSO टोकन जेनरेट करें
@@ -122,7 +122,7 @@ sso_token = sso.create_token()
 `pubsub` मॉड्यूल आपको WebSocket के माध्यम से रीयल-टाइम टिप्पणी घटनाओं (नई टिप्पणियाँ, वोट, संपादन, सूचनाएँ आदि) की सदस्यता लेने की सुविधा देता है, जो FastComments Java SDK के `LiveEventSubscriber` को दर्शाता है। इसे `pubsub` एक्स्ट्रा की आवश्यकता होती है, जो जेनरेट किए गए API क्लाइंट के ऊपर एक WebSocket क्लाइंट जोड़ता है:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -151,7 +151,7 @@ result = subscriber.subscribe_to_changes(
 result.close()
 ```
 
-सब्सक्राइबर कनेक्शन को एक बैकग्राउंड डेमन थ्रेड पर चलाता है, जिटर के साथ पारदर्शी रूप से पुनः कनेक्ट होता है, और पुनः कनेक्ट होने पर डिस्कनेक्ट के दौरान छूटी हुई घटनाओं को event-log एंडपॉइंट से प्राप्त करता है। उन टिप्पणियों की घटनाओं को फ़िल्टर करने के लिए एक वैकल्पिक `can_see_comments` कॉलबैक (`List[str] -> Dict[str, str]`, जो वे ids लौटाता है जिन्हें उपयोगकर्ता नहीं देख सकता) पास करें जिन्हें देखने की उपयोगकर्ता को अनुमति नहीं है। `subscribe_to_changes` को एक no-op बनाने के लिए जो `None` लौटाए, `disable_live_commenting=True` सेट करें।
+सब्सक्राइबर कनेक्शन को एक बैकग्राउंड डेमन थ्रेड पर चलाता है, जिटर के साथ पारदर्शी रूप से पुनः कनेक्ट होता है, और पुनः कनेक्ट होने पर डिस्कनेक्ट के दौरान छूटी हुई घटनाओं को event-log एंडपॉइंट से प्राप्त करता है। उन टिप्पणियों की घटनाओं को फ़िल्टर करने के लिए एक वैकल्पिक `can_see_comments` कॉलबैक (`List[str] -> Dict[str, str]`, जो वे ids लौटाता है जिन्हें उपयोगकर्ता देख नहीं सकता) पास करें जिन्हें देखने की उपयोगकर्ता को अनुमति नहीं है। `subscribe_to_changes` को एक no-op बनाने के लिए जो `None` लौटाए, `disable_live_commenting=True` सेट करें।
 
 ### सामान्य समस्याएँ
 

@@ -1,26 +1,26 @@
-### Инсталирање са GitHub-а
+### Инсталација са GitHub-а
 
-Инсталирајте директно са ознаке издања (препоручено, потпуно репродуцибилно):
+Инсталирајте директно из release тага (препоручено, потпуно репродуковиво):
 
 ```bash
-pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+pip install git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Закачите ознаку уместо гране како би изградње биле детерминисане. Исти формат функционише у `requirements.txt`:
+Закачите таг уместо гране како би build-ови били детерминистички. Исти облик ради и у `requirements.txt`:
 
 ```
-fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0
+fastcomments @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1
 ```
 
-Свака ознака [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) такође има прикачен готов wheel ако више волите да директно инсталирате бинарни артефакт.
+Сваки означени [GitHub Release](https://github.com/FastComments/fastcomments-python/releases) такође има приложен изграђени wheel ако више волите да инсталирате бинарни артефакт директно.
 
 ### Садржај библиотеке
 
-Ова библиотека садржи два модула: генерисани API клијент и основну Python библиотеку која садржи ручно написане алате за олакшавање рада са API-јем, укључујући SSO подршку.
+Ова библиотека садржи два модула: генерисани API клијент и основну Python библиотеку која садржи ручно писане услужне функције које олакшавају рад са API-јем, укључујући подршку за SSO.
 
-- [API Client Library Docs](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
-- [Core Library Docs, Including SSO Examples](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
+- [Документација API клијент библиотеке](https://github.com/FastComments/fastcomments-python/blob/main/client/README.md)
+- [Документација основне библиотеке, укључујући SSO примере](https://github.com/FastComments/fastcomments-python/blob/main/sso/README.md)
 
-### Јавни vs Заштићени API-ји
+### Јавни наспрам обезбеђених API-ја
 
-За API клијент постоје три класе, `DefaultApi`, `PublicApi` и `ModerationApi`. `DefaultApi` садржи методе који захтевају ваш API кључ, а `PublicApi` садржи методе које се могу позивати директно из прегледача/мобилног уређаја/итд. без аутентификације. `ModerationApi` пружа обиман сет живих и брзих API-ја за модерацију. Сваки `ModerationApi` метод прихвата параметар `sso` и може се аутентификоваћe путем SSO или FastComments.com сесијског колачића.
+За API клијент постоје три класе: `DefaultApi`, `PublicApi` и `ModerationApi`. `DefaultApi` садржи методе које захтевају ваш API кључ, а `PublicApi` садржи методе које се могу позивати директно из прегледача/мобилног уређаја/итд. без аутентификације. `ModerationApi` пружа опсежан скуп брзих API-ја за модерацију у реалном времену. Сваки метод `ModerationApi` прихвата `sso` параметар и може се аутентификовати путем SSO-а или FastComments.com session колачића.

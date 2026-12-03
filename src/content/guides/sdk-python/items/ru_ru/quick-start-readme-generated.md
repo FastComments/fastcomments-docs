@@ -1,25 +1,25 @@
 ### Использование аутентифицированных API (DefaultApi)
 
-**Важно:** Вы должны установить ваш API‑ключ в Configuration перед выполнением аутентифицированных запросов. Если вы этого не сделаете, запросы завершатся ошибкой 401.
+**Важно:** Перед выполнением аутентифицированных запросов необходимо установить ваш API-ключ в объекте Configuration. Если этого не сделать, запросы завершатся ошибкой 401.
 
 ```python
 from client import ApiClient, Configuration, DefaultApi
 from client.models import CreateAPISSOUserData
 
-# Создать и настроить клиент API
+# Создание и настройка API-клиента
 config = Configuration()
 config.host = "https://fastcomments.com"
 
-# ОБЯЗАТЕЛЬНО: Установите ваш API‑ключ (получите его в панели FastComments)
+# ОБЯЗАТЕЛЬНО: Установите ваш API-ключ (получите его в панели управления FastComments)
 config.api_key = {"api_key": "YOUR_API_KEY_HERE"}
 
-# Создать экземпляр API с настроенным клиентом
+# Создание экземпляра API с настроенным клиентом
 api_client = ApiClient(configuration=config)
 api = DefaultApi(api_client)
 
-# Теперь вы можете выполнять аутентифицированные вызовы API
+# Теперь можно выполнять аутентифицированные вызовы API
 try:
-    # Пример: Добавить SSO‑пользователя
+    # Пример: добавление SSO-пользователя
     user_data = CreateAPISSOUserData(
         id="user-123",
         email="user@example.com",
@@ -31,14 +31,14 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
-    # Общие ошибки:
-    # - 401: API‑ключ отсутствует или недействителен
-    # - 400: Ошибка проверки запроса
+    # Частые ошибки:
+    # - 401: API-ключ отсутствует или недействителен
+    # - 400: Не прошла валидация запроса
 ```
 
 ### Использование публичных API (PublicApi)
 
-Публичные конечные точки не требуют аутентификации:
+Публичные эндпоинты не требуют аутентификации:
 
 ```python
 from client import ApiClient, Configuration, PublicApi
@@ -58,7 +58,7 @@ except Exception as e:
 
 ### Использование панели модерации (ModerationApi)
 
-`ModerationApi` обеспечивает работу панели модератора. Методы вызываются от имени модератора, передавая токен `sso`:
+`ModerationApi` обеспечивает работу панели модератора. Методы вызываются от имени модератора путём передачи `sso`-токена:
 
 ```python
 from client import ApiClient, Configuration, ModerationApi
@@ -71,21 +71,21 @@ api_client = ApiClient(configuration=config)
 moderation_api = ModerationApi(api_client)
 
 try:
-    # Подсчитать комментарии, ожидающие модерации
+    # Подсчёт комментариев, ожидающих модерации
     response = moderation_api.get_count(GetCountOptions(sso="SSO_TOKEN"))
     print(response)
 except Exception as e:
     print(f"Error: {e}")
 ```
 
-### Использование SSO (Single Sign-On)
+### Использование SSO (единого входа)
 
-SDK включает утилиты для генерации безопасных SSO‑токенов:
+SDK включает утилиты для генерации защищённых SSO-токенов:
 
 ```python
 from sso import FastCommentsSSO, SecureSSOUserData
 
-# Создать данные пользователя (id, email и username обязательны)
+# Создание данных пользователя (id, email и username обязательны)
 user_data = SecureSSOUserData(
     id="user-123",
     email="user@example.com",
@@ -93,17 +93,17 @@ user_data = SecureSSOUserData(
     avatar="https://example.com/avatar.jpg"
 )
 
-# Подписать его вашим API‑секретом (HMAC‑SHA256)
+# Подпись с помощью вашего API-секрета (HMAC-SHA256)
 sso = FastCommentsSSO.new_secure("YOUR_API_SECRET", user_data)
 
-# Сгенерировать SSO‑токен для передачи в виджет или API‑вызов
+# Генерация SSO-токена для передачи в виджет или вызов API
 sso_token = sso.create_token()
 
-# Использовать этот токен во фронтенде или передавать в API‑вызовы
+# Используйте этот токен во фронтенде или передавайте в вызовы API
 print(f"SSO Token: {sso_token}")
 ```
 
-Для простого SSO (менее безопасного, для тестирования):
+Для простого SSO (менее безопасный вариант, для тестирования):
 
 ```python
 from sso import FastCommentsSSO, SimpleSSOUserData
@@ -117,12 +117,12 @@ sso = FastCommentsSSO.new_simple(user_data)
 sso_token = sso.create_token()
 ```
 
-### Живые подписки (PubSub)
+### Live-подписки (PubSub)
 
-Модуль `pubsub` позволяет подписываться на события комментариев в реальном времени (новые комментарии, голоса, правки, уведомления и т.д.) через WebSocket, аналогично `LiveEventSubscriber` из Java‑SDK FastComments. Для этого требуется дополнительный пакет `pubsub`, который добавляет WebSocket‑клиент поверх сгенерированного API‑клиента:
+Модуль `pubsub` позволяет подписываться на события комментариев в реальном времени (новые комментарии, голоса, правки, уведомления и т.д.) через WebSocket, повторяя функциональность `LiveEventSubscriber` из Java SDK FastComments. Для этого требуется дополнение `pubsub`, которое добавляет WebSocket-клиент поверх сгенерированного API-клиента:
 
 ```bash
-pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.0"
+pip install "fastcomments[pubsub] @ git+https://github.com/fastcomments/fastcomments-python.git@v3.1.1"
 ```
 
 ```python
@@ -144,20 +144,20 @@ result = subscriber.subscribe_to_changes(
     on_connection_status_change=lambda connected, last_event_time: print(
         f"connected={connected}"
     ),
-    region=None,  # set to "eu" for the EU region
+    region=None,  # установите "eu" для региона ЕС
 )
 
-# ... позже, когда обновления больше не нужны:
+# ...позже, когда обновления больше не нужны:
 result.close()
 ```
 
-Подписчик запускает соединение в фоновом демоническом потоке, автоматически переподключается с джиттером и получает любые события, пропущенные во время отключения, с конечной точки журнала событий при повторном подключении. Передайте необязательный обратный вызов `can_see_comments` (`List[str] -> Dict[str, str]`, возвращающий идентификаторы, которые пользователь НЕ ДОЛЖЕН видеть) для фильтрации событий комментариев, недоступных пользователю. Установите `disable_live_commenting=True`, чтобы `subscribe_to_changes` стал пустой операцией, возвращающей `None`.
+Подписчик запускает соединение в фоновом daemon-потоке, прозрачно переподключается с джиттером и при переподключении загружает пропущенные во время отключения события из эндпоинта журнала событий. Передайте необязательный колбэк `can_see_comments` (`List[str] -> Dict[str, str]`, возвращающий идентификаторы, которые пользователь видеть НЕ может), чтобы отфильтровать события для комментариев, которые пользователю не разрешено просматривать. Установите `disable_live_commenting=True`, чтобы `subscribe_to_changes` стал пустой операцией, возвращающей `None`.
 
-### Распространённые проблемы
+### Частые проблемы
 
 1. **Ошибка 401 "missing-api-key"**: Убедитесь, что вы установили `config.api_key = {"api_key": "YOUR_KEY"}` перед созданием экземпляра DefaultApi.
 2. **Неправильный класс API**: Используйте `DefaultApi` для серверных аутентифицированных запросов, `PublicApi` для клиентских/публичных запросов и `ModerationApi` для запросов панели модератора.
-3. **Ошибки импорта**: Убедитесь, что импортируете из правильного модуля:
-   - API‑клиент: `from client import ...`
+3. **Ошибки импорта**: Убедитесь, что вы импортируете из правильного модуля:
+   - API-клиент: `from client import ...`
    - Утилиты SSO: `from sso import ...`
-   - Живые подписки: `from pubsub import ...` (требуется дополнительный пакет `pubsub`)
+   - Live-подписки: `from pubsub import ...` (требуется дополнение `pubsub`)

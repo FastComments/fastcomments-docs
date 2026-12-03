@@ -1,9 +1,11 @@
 ## Parametry
 
-| Name | Type | Location | Required | Description |
+| Nazwa | Typ | Lokalizacja | Wymagany | Opis |
 |------|------|----------|----------|-------------|
-| tenantId | string | ścieżka | Tak |  |
-| urlId | string | zapytanie | Tak |  |
+| tenantId | string | path | Tak |  |
+| urlId | string | query | Tak |  |
+| sso | string | query | Nie |  |
+| includeUserInfo | string | query | Nie | Po ustawieniu zwraca użytkowników dla każdego identyfikatora reakcji (awatary i nazwy użytkowników). Akceptowana jest tylko wartość "public", która pomija prywatne profile. |
 
 ## Odpowiedź
 
@@ -25,10 +27,12 @@ import (
 func main() {
 	tenantId := "tenantId_example" // string | 
 	urlId := "urlId_example" // string | 
+	sso := "sso_example" // string |  (opcjonalne)
+	includeUserInfo := openapiclient.PageReactIncludeUserInfo("public") // PageReactIncludeUserInfo | Po ustawieniu zwraca użytkowników dla każdego identyfikatora reakcji (awatary i nazwy użytkowników). Akceptowana jest tylko wartość \"public\", która pomija prywatne profile. (opcjonalne)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.GetV2PageReacts(context.Background(), tenantId).UrlId(urlId).Execute()
+	resp, r, err := apiClient.PublicAPI.GetV2PageReacts(context.Background(), tenantId).UrlId(urlId).Sso(sso).IncludeUserInfo(includeUserInfo).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.GetV2PageReacts``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)

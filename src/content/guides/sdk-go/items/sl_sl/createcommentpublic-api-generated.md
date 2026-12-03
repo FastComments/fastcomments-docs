@@ -1,12 +1,13 @@
 ## Parametri
 
-| Ime | Tip | Lokacija | Obvezno | Opis |
+| Ime | Vrsta | Lokacija | Obvezno | Opis |
 |------|------|----------|----------|-------------|
 | tenantId | string | path | Da |  |
 | urlId | string | query | Da |  |
 | broadcastId | string | query | Da |  |
 | sessionId | string | query | Ne |  |
 | sso | string | query | Ne |  |
+| locale | string | query | Ne |  |
 
 ## Odgovor
 
@@ -14,7 +15,7 @@ Vrne: [`SaveCommentsResponseWithPresence`](https://github.com/FastComments/fastc
 
 ## Primer
 
-[inline-code-attrs-start title = 'Primer CreateCommentPublic'; type = 'go'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer za CreateCommentPublic'; type = 'go'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 package main
 
@@ -30,17 +31,18 @@ func main() {
 	urlId := "urlId_example" // string | 
 	broadcastId := "broadcastId_example" // string | 
 	commentData := *openapiclient.NewCommentData("CommenterName_example", "Comment_example", "Url_example", "UrlId_example") // CommentData | 
-	sessionId := "sessionId_example" // string |  (izbirno)
-	sso := "sso_example" // string |  (izbirno)
+	sessionId := "sessionId_example" // string |  (neobvezno)
+	sso := "sso_example" // string |  (neobvezno)
+	locale := "locale_example" // string |  (neobvezno)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PublicAPI.CreateCommentPublic(context.Background(), tenantId).UrlId(urlId).BroadcastId(broadcastId).CommentData(commentData).SessionId(sessionId).Sso(sso).Execute()
+	resp, r, err := apiClient.PublicAPI.CreateCommentPublic(context.Background(), tenantId).UrlId(urlId).BroadcastId(broadcastId).CommentData(commentData).SessionId(sessionId).Sso(sso).Locale(locale).Execute()
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error when calling `PublicAPI.CreateCommentPublic``: %v\n", err)
-		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+		fmt.Fprintf(os.Stderr, "Napaka pri klicu `PublicAPI.CreateCommentPublic``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Poln HTTP odgovor: %v\n", r)
 	}
-	// odgovor iz `CreateCommentPublic`: SaveCommentsResponseWithPresence
-	fmt.Fprintf(os.Stdout, "Response from `PublicAPI.CreateCommentPublic`: %v\n", resp)
+	// odgovor od `CreateCommentPublic`: SaveCommentsResponseWithPresence
+	fmt.Fprintf(os.Stdout, "Odgovor od `PublicAPI.CreateCommentPublic`: %v\n", resp)
 }
 [inline-code-end]
