@@ -1,31 +1,33 @@
 ## Parameter
 
 | Name | Typ | Erforderlich | Beschreibung |
-|------|------|--------------|---------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
-| update_api_page_data | models::UpdateApiPageData | Yes |  |
+|------|------|----------|-------------|
+| tenant_id | String | Ja |  |
+| id | String | Ja |  |
+| update_api_page_data | models::UpdateApiPageData | Ja |  |
 
 ## Antwort
 
-Rückgabe: [`PatchPageApiResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/patch_page_api_response.rs)
+Gibt zurück: [`PatchPageApiResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/patch_page_api_response.rs)
 
 ## Beispiel
 
 [inline-code-attrs-start title = 'patch_page Beispiel'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run_patch_page() -> Result<(), Error> {
-    let update = models::UpdateApiPageData {
-        title: Some("Breaking News".into()),
-        content: Some("Updated article content".into()),
-        ..Default::default()
-    };
-    let params = PatchPageParams {
-        tenant_id: "acme-corp-tenant".into(),
-        id: "news/article".into(),
-        update_api_page_data: update,
-    };
-    let _resp: PatchPageApiResponse = patch_page(&configuration, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let update_data = models::UpdateApiPageData {
+    url: Some("news/article/rust-1-75-release".to_string()),
+    title: Some("Rust 1.75 Release Highlights".to_string()),
+};
+
+let params = PatchPageParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    id: "page_5f8a1c2d3e4b".to_string(),
+    update_api_page_data: update_data,
+};
+
+let response: PatchPageApiResponse = patch_page(&configuration, params).await?;
+
+println!("Page updated: {:?}", response);
 [inline-code-end]

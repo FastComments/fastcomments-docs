@@ -1,7 +1,7 @@
 ## Параметри
 
-| Назва | Тип | Обов’язковий | Опис |
-|------|------|--------------|------|
+| Назва | Тип | Обов'язковий | Опис |
+|------|------|----------|-------------|
 | tenant_id | String | Так |  |
 | skip | i32 | Ні |  |
 
@@ -13,12 +13,21 @@
 
 [inline-code-attrs-start title = 'Приклад get_sso_users'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn fetch_sso_users_example() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetSsoUsersParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        skip: Some(10),
+        tenant_id: String::from("acme-corp-tenant"),
+        skip: Some(0),
     };
-    let _response = get_sso_users(&configuration, params).await?;
+
+    let response: GetSsoUsersResponse = get_sso_users(&configuration, params).await?;
+
+    for user in response.users.iter() {
+        let sso_user: &ApissoUser = &user.user;
+        println!("SSO user id: {} email: {}", sso_user.id, sso_user.email);
+    }
+
     Ok(())
 }
 [inline-code-end]

@@ -1,30 +1,39 @@
 ## 매개변수
 
-| Name | Type | Required | Description |
+| 이름 | 타입 | 필수 | 설명 |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| year_number | f64 | No |  |
-| month_number | f64 | No |  |
-| day_number | f64 | No |  |
-| skip | f64 | No |  |
+| tenant_id | String | 예 |  |
+| year_number | f64 | 아니오 |  |
+| month_number | f64 | 아니오 |  |
+| day_number | f64 | 아니오 |  |
+| skip | f64 | 아니오 |  |
 
 ## 응답
 
-반환: [`GetTenantDailyUsagesResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_tenant_daily_usages_response.rs)
+반환값: [`GetTenantDailyUsagesResponse`](https://github.com/FastComments/fastcomments-rust/blob/main/client/src/models/get_tenant_daily_usages_response.rs)
 
-## 예시
+## 예제
 
-[inline-code-attrs-start title = 'get_tenant_daily_usages 예시'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'get_tenant_daily_usages 예제'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_daily_usage(configuration: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetTenantDailyUsagesParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        year_number: Some(2023.0),
-        month_number: Some(7.0),
-        day_number: Some(15.0),
-        skip: Some(0.0),
-    };
-    let _response: GetTenantDailyUsagesResponse = get_tenant_daily_usages(configuration, params).await?;
-    Ok(())
+let configuration = configuration::Configuration::default();
+
+let params = GetTenantDailyUsagesParams {
+    tenant_id: String::from("acme-corp-tenant"),
+    year_number: Some(2024.0),
+    month_number: Some(6.0),
+    day_number: Some(15.0),
+    skip: Some(0.0),
+};
+
+let usage_response = get_tenant_daily_usages(&configuration, params).await?;
+
+for usage in usage_response.usages.unwrap_or_default() {
+    println!(
+        "date: {}, views: {}, comments: {}",
+        usage.date.unwrap_or_default(),
+        usage.page_views.unwrap_or_default(),
+        usage.comment_count.unwrap_or_default()
+    );
 }
 [inline-code-end]

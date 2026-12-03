@@ -1,6 +1,6 @@
 ## 参数
 
-| 名称 | 类型 | 必需 | 描述 |
+| 名称 | 类型 | 必填 | 描述 |
 |------|------|----------|-------------|
 | tenant_id | String | 是 |  |
 | url_id | String | 是 |  |
@@ -13,12 +13,22 @@
 
 [inline-code-attrs-start title = 'get_page_by_urlid 示例'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn fetch_page_example() -> Result<(), Error> {
     let params = GetPageByUrlidParams {
-        tenant_id: "acme-corp-tenant".into(),
-        url_id: "news/article".into(),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/fastcomments-integration-guide"),
     };
-    let _response = get_page_by_urlid(&config, params).await?;
+
+    let response: GetPageByUrlidApiResponse =
+        get_page_by_urlid(&configuration, params).await?;
+
+    let page: &ApiPage = &response.page;
+    println!(
+        "Page {} has {} comments",
+        page.url,
+        page.comment_count.unwrap_or(0)
+    );
+
     Ok(())
 }
 [inline-code-end]

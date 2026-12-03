@@ -2,12 +2,12 @@
 
 | שם | סוג | נדרש | תיאור |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| limit | f64 | No |  |
-| skip | f64 | No |  |
-| order | models::SortDir | No |  |
-| after | f64 | No |  |
-| before | f64 | No |  |
+| tenant_id | String | כן |  |
+| limit | f64 | לא |  |
+| skip | f64 | לא |  |
+| order | models::SortDir | לא |  |
+| after | f64 | לא |  |
+| before | f64 | לא |  |
 
 ## תגובה
 
@@ -15,18 +15,20 @@
 
 ## דוגמה
 
-[inline-code-attrs-start title = 'דוגמה get_audit_logs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-get_audit_logs'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn fetch_audit_logs(config: &configuration::Configuration) -> Result<(), Error> {
-    let params = GetAuditLogsParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        limit: Some(100.0),
-        skip: Some(0.0),
-        order: Some(models::SortDir::Desc),
-        after: Some(1622505600.0),
-        before: None,
-    };
-    let _response: GetAuditLogsResponse = get_audit_logs(config, params).await?;
-    Ok(())
+let params = GetAuditLogsParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    limit: Some(50.0),
+    skip: Some(0.0),
+    order: Some(models::SortDir::Desc),
+    after: Some(1704067200000.0),
+    before: Some(1735689600000.0),
+};
+
+let response: GetAuditLogsResponse = get_audit_logs(&configuration, params).await?;
+
+for log in response.logs {
+    println!("action: {}, user: {}", log.action, log.user_name);
 }
 [inline-code-end]

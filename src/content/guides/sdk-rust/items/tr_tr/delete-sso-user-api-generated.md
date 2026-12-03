@@ -1,11 +1,11 @@
 ## Parametreler
 
-| Ad | Tür | Gerekli | Açıklama |
+| Ad | Tür | Zorunlu | Açıklama |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
-| delete_comments | bool | No |  |
-| comment_delete_mode | String | No |  |
+| tenant_id | String | Evet |  |
+| id | String | Evet |  |
+| delete_comments | bool | Hayır |  |
+| comment_delete_mode | String | Hayır |  |
 
 ## Yanıt
 
@@ -13,16 +13,17 @@ Döndürür: [`DeleteSsoUserApiResponse`](https://github.com/FastComments/fastco
 
 ## Örnek
 
-[inline-code-attrs-start title = 'delete_sso_user Örnek'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'delete_sso_user Örneği'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
-    let params = DeleteSsoUserParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "user-42".to_string(),
-        delete_comments: Some(true),
-        comment_delete_mode: Some("soft".to_string()),
-    };
-    let _response: DeleteSsoUserApiResponse = delete_sso_user(&config, params).await?;
-    Ok(())
-}
+let configuration = configuration::Configuration::default();
+
+let params = DeleteSsoUserParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    id: "user-8f3a21c4".to_string(),
+    delete_comments: Some(true),
+    comment_delete_mode: Some("hard-delete".to_string()),
+};
+
+let response: DeleteSsoUserApiResponse = delete_sso_user(&configuration, params).await?;
+println!("Deleted SSO user: {:?}", response);
 [inline-code-end]

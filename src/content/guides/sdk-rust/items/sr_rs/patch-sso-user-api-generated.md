@@ -1,6 +1,6 @@
 ## Параметри
 
-| Име | Тип | Обавезно | Опис |
+| Назив | Тип | Обавезно | Опис |
 |------|------|----------|-------------|
 | tenant_id | String | Да |  |
 | id | String | Да |  |
@@ -13,21 +13,21 @@
 
 ## Пример
 
-[inline-code-attrs-start title = 'patch_sso_user Пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'patch_sso_user пример'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn run() -> Result<(), Error> {
-    let config = configuration::Configuration::default();
-    let update_data = models::UpdateApissoUserData {
-        email: Some("john.doe@example.com".to_string()),
-        name: Some("John Doe".to_string()),
-    };
-    let params = PatchSsoUserParams {
-        tenant_id: "acme-corp-tenant".to_string(),
-        id: "user-12345".to_string(),
-        update_apisso_user_data: update_data,
-        update_comments: Some(true),
-    };
-    let _response: PatchSsoUserApiResponse = patch_sso_user(&config, params).await?;
-    Ok(())
-}
+let params = PatchSsoUserParams {
+    tenant_id: "acme-corp-tenant".to_string(),
+    id: "user-84293".to_string(),
+    update_apisso_user_data: models::UpdateApissoUserData {
+        username: Some("jane.doe".to_string()),
+        email: Some("jane.doe@acmecorp.com".to_string()),
+        avatar_url: Some("https://cdn.acmecorp.com/avatars/janedoe.png".to_string()),
+        display_name: Some("Jane Doe".to_string()),
+    },
+    update_comments: Some(true),
+};
+
+let response: PatchSsoUserApiResponse = patch_sso_user(&configuration, params).await?;
+
+println!("Updated SSO user: {:?}", response);
 [inline-code-end]

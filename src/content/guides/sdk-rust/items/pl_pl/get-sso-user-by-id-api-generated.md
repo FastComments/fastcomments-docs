@@ -1,9 +1,9 @@
 ## Parametry
 
 | Nazwa | Typ | Wymagane | Opis |
-|------|------|----------|------|
-| tenant_id | String | Yes |  |
-| id | String | Yes |  |
+|------|------|----------|-------------|
+| tenant_id | String | Tak |  |
+| id | String | Tak |  |
 
 ## Odpowiedź
 
@@ -11,14 +11,23 @@ Zwraca: [`GetSsoUserByIdApiResponse`](https://github.com/FastComments/fastcommen
 
 ## Przykład
 
-[inline-code-attrs-start title = 'get_sso_user_by_id Przykład'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład get_sso_user_by_id'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example(configuration: &configuration::Configuration) -> Result<(), Error> {
+async fn fetch_sso_user() -> Result<(), Error> {
+    let configuration = configuration::Configuration::default();
+
     let params = GetSsoUserByIdParams {
         tenant_id: "acme-corp-tenant".to_string(),
-        id: "user-9876".to_string(),
+        id: "user-550e8400-e29b-41d4-a716-446655440000".to_string(),
     };
-    let _response: GetSsoUserByIdApiResponse = get_sso_user_by_id(configuration, params).await?;
+
+    let response: GetSsoUserByIdApiResponse =
+        get_sso_user_by_id(&configuration, params).await?;
+
+    if let Some(sso_user) = response.sso_user {
+        println!("SSO user ID: {}", sso_user.id.unwrap_or_default());
+    }
+
     Ok(())
 }
 [inline-code-end]

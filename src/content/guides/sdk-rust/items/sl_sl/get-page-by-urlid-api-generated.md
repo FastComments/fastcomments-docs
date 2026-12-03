@@ -2,8 +2,8 @@
 
 | Ime | Vrsta | Obvezno | Opis |
 |------|------|----------|-------------|
-| tenant_id | String | Yes |  |
-| url_id | String | Yes |  |
+| tenant_id | String | Da |  |
+| url_id | String | Da |  |
 
 ## Odgovor
 
@@ -11,14 +11,24 @@ Vrne: [`GetPageByUrlidApiResponse`](https://github.com/FastComments/fastcomments
 
 ## Primer
 
-[inline-code-attrs-start title = 'get_page_by_urlid Primer'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer get_page_by_urlid'; type = 'rust'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
-async fn example() -> Result<(), Error> {
+async fn fetch_page_example() -> Result<(), Error> {
     let params = GetPageByUrlidParams {
-        tenant_id: "acme-corp-tenant".into(),
-        url_id: "news/article".into(),
+        tenant_id: String::from("acme-corp-tenant"),
+        url_id: String::from("news/fastcomments-integration-guide"),
     };
-    let _response = get_page_by_urlid(&config, params).await?;
+
+    let response: GetPageByUrlidApiResponse =
+        get_page_by_urlid(&configuration, params).await?;
+
+    let page: &ApiPage = &response.page;
+    println!(
+        "Page {} has {} comments",
+        page.url,
+        page.comment_count.unwrap_or(0)
+    );
+
     Ok(())
 }
 [inline-code-end]
