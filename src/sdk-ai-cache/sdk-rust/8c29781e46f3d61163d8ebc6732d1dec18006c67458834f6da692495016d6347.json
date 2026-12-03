@@ -1,0 +1,7 @@
+{
+  "method": "add_hash_tags_bulk",
+  "signatureHash": "8c29781e46f3d61163d8ebc6732d1dec18006c67458834f6da692495016d6347",
+  "generatedAt": "2026-12-03T22:19:47.441Z",
+  "codeExample": "let params = AddHashTagsBulkParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    bulk_create_hash_tags_body: Some(models::BulkCreateHashTagsBody {\n        tags: Some(vec![models::BulkCreateHashTagsBodyTagsInner {\n            tag: String::from(\"rust\"),\n            tag_url_id: Some(String::from(\"rust)),\n        }]),\n    }),\n};\n\nlet response = add_hash_tags_bulk(&configuration, params).await?;\nprintln!(\"Created {} hashtags\", response.results.len());",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "createTenantPackage",
+  "signatureHash": "f2fda2120294e627e8f13c1308b434baa5ba8670f93698d92af8a3305868a93f",
+  "generatedAt": "2026-12-03T22:19:46.782Z",
+  "codeExample": "const tenantId: string = '5c1b2a3d4e5f6a7b8c9d0e1f';\n\nconst createTenantPackageBody: CreateTenantPackageBody = {\n  packageId: 'pkg-pro-monthly',\n  seats: 25,\n  billingCycle: 'MONTHLY',\n  priceOverride: 99.99,\n  currency: 'USD',\n  notes: 'Upgraded tier for Q2 marketing campaign'\n};\n\nconst response: CreateTenantPackageResponse = await createTenantPackage(tenantId, createTenantPackageBody);\n\nconst status: APIStatus = response.status;\nconst tenantPackage: APITenantPackage | undefined = response.tenantPackage;\n\nconsole.log(`Package creation status: ${status}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

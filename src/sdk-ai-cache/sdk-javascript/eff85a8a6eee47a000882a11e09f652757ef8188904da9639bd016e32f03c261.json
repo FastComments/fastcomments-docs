@@ -1,0 +1,7 @@
+{
+  "method": "createQuestionConfig",
+  "signatureHash": "eff85a8a6eee47a000882a11e09f652757ef8188904da9639bd016e32f03c261",
+  "generatedAt": "2026-12-03T22:19:46.830Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst createQuestionConfigBody: CreateQuestionConfigBody = {\n  config: [\n    {\n      question: 'How would you rate this article?',\n      required: true,\n      customOptions: [\n        { label: 'Very helpful', value: '5' },\n        { label: 'Somewhat helpful', value: '3' }\n      ],\n      subQuestions: [\n        {\n          question: 'What did you find most useful?',\n          type: 'text',\n          condition: { optionValue: '5', operator: 'contains' as QuestionConditionOperator }\n        }\n      ]\n    }\n  ]\n};\n\nconst response: CreateQuestionConfigResponse = await createQuestionConfig(tenantId, createQuestionConfigBody);\nconst status: APIStatus = response.status;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getModerators",
+  "signatureHash": "9c16e06797d1f65b00d80b9c2c984f3bb0eb43b3a3129fee73e1f6bdcd6692e8",
+  "generatedAt": "2026-12-03T22:19:46.880Z",
+  "codeExample": "async function demonstrateGetModerators(): Promise<void> {\n  const tenantId: string = \"5a7fa6a2f2d3b41d88fed72c\";\n\n  // Basic usage\n  const response: GetModeratorsResponse = await getModerators(tenantId);\n\n  console.log(`Status: ${response.status}`);\n  response.moderators.forEach((moderator: APIModerator) => {\n    console.log(`Moderator: ${moderator.name} (${moderator.email})`);\n  });\n\n  // With optional skip parameter (pagination)\n  const paginatedResponse: GetModeratorsResponse = await getModerators(tenantId, 50);\n  console.log(`Fetched ${paginatedResponse.moderators.length} moderators with skip=50`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

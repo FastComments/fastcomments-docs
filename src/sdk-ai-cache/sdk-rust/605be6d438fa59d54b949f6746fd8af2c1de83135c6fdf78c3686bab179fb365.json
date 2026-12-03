@@ -1,0 +1,7 @@
+{
+  "method": "put_poll",
+  "signatureHash": "605be6d438fa59d54b949f6746fd8af2c1de83135c6fdf78c3686bab179fb365",
+  "generatedAt": "2026-12-03T22:19:48.385Z",
+  "codeExample": "let params = PutPollParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    comment_id: \"comment-8f3a2b1c\".to_string(),\n    comment_poll_put_input: models::CommentPollPutInput {\n        question: Some(\"Which feature should we build next?\".to_string()),\n        options: Some(vec![\n            models::CommentPollOptionInput {\n                label: Some(\"Dark mode\".to_string()),\n                order: Some(1),\n            },\n            models::CommentPollOptionInput {\n                label: Some(\"Mobile app\".to_string()),\n                order: Some(2),\n            },\n        ]),\n        ..Default::default()\n    },\n    replace_votes: Some(true),\n};\n\nlet response: SavePollResponse = put_poll(&configuration, params).await?;\nprintln!(\"Saved poll with status: {:?}\", response.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

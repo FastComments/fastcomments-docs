@@ -1,0 +1,7 @@
+{
+  "method": "get_batch_job",
+  "signatureHash": "0d521028e0cd226571f5270d24dffc114c5e47020618e75a261377a72c95b952",
+  "generatedAt": "2026-12-03T22:19:48.236Z",
+  "codeExample": "async fn fetch_batch_job_demo() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetBatchJobParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        id: String::from(\"batch-2024-11-15-migration-7f3a9c\"),\n    };\n\n    let response: GetBatchJobApiResponse = get_batch_job(&configuration, params).await?;\n\n    if let Some(job) = response.batch_job {\n        println!(\"Job status: {:?}\", job.status);\n        if let Some(results) = job.page_migration_results {\n            for result in results.iter() {\n                if let Some(counts) = &result.undo_counts {\n                    println!(\"Undone comments: {:?}\", counts.comments);\n                }\n            }\n        }\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

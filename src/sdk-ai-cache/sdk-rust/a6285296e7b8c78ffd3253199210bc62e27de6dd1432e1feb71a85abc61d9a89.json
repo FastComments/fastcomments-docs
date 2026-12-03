@@ -1,0 +1,7 @@
+{
+  "method": "get_audit_logs",
+  "signatureHash": "a6285296e7b8c78ffd3253199210bc62e27de6dd1432e1feb71a85abc61d9a89",
+  "generatedAt": "2026-12-03T22:19:48.724Z",
+  "codeExample": "let params = GetAuditLogsParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    limit: Some(50),\n    skip: Some(0),\n    order: Some(models::SortDir::Desc),\n    after: Some(1704067200000),\n    before: Some(1706745600000),\n    username: Some(\"admin@acme-corp.com\".to_string()),\n    ip: None,\n    crud_type: Some(\"update\".to_string()),\n    resource_name: Some(\"user\".to_string()),\n    target_id: Some(\"usr_7f3a9b2c\".to_string()),\n    target: None,\n    include_managed_tenants: Some(false),\n};\n\nlet response: GetAuditLogsResponse = get_audit_logs(&configuration, params).await?;\n\nfor log in response.logs.iter() {\n    println!(\"{}: {} {}\", log.time, log.crud_type, log.resource_name);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "migratePages",
+  "signatureHash": "8d6d45182d7cd95c73bc558af71cc2ff6decbbbee50f0b3ce197c171d5c38890",
+  "generatedAt": "2026-12-03T22:19:42.412Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\n\nauto migrateData = std::make_shared<MigrateAPIPagesData>();\nmigrateData->setPages({ U(\"https://example.com/blog/post-1\"), U(\"https://example.com/blog/post-2\") });\nmigrateData->setUrlId(U(\"url-id-9876\"));\n\napi->migratePages(tenantId, migrateData)\n    .then([](std::shared_ptr<QueuePageMigrationJobAPIResponse> response) {\n        if (response->getStatus() == U(\"success\")) {\n            std::wcout << U(\"Migration job queued\") << std::endl;\n        } else {\n            std::wcerr << U(\"Failed to queue migration job\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

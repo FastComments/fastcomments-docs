@@ -1,0 +1,7 @@
+{
+  "method": "create_user_badge",
+  "signatureHash": "78267184c113bdbacbddb0ac250d5e5a9a3efdbdc22e4bd4778b68e536ab230b",
+  "generatedAt": "2026-12-03T22:19:47.690Z",
+  "codeExample": "let params = CreateUserBadgeParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_user_badge_params: models::CreateUserBadgeParams {\n        badge_id: \"top-contributor\".to_string(),\n        user_id: \"user-8f3a2b\".to_string(),\n        notify_user: Some(true),\n    },\n};\n\nlet response = create_user_badge(&configuration, params).await?;\n\nprintln!(\"Badge created: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getCommentsForUser",
+  "signatureHash": "822f0547aca26e470e4a8d4f7ee2993e7cacf3e709092f019a91b6ac6ee70cad",
+  "generatedAt": "2026-12-03T22:19:46.546Z",
+  "codeExample": "const userId: string = 'user_4821a9f3e2';\nconst direction: SortDirections = 'DESC';\nconst page: number = 1;\nconst locale: string = 'en';\n\nconst response: GetCommentsForUserResponse = await getCommentsForUser({\n    userId,\n    direction,\n    page,\n    locale,\n    includei10n: true\n});\n\nconst comments: PublicCommentWithPage[] = response.comments;\ncomments.forEach((comment: PublicCommentWithPage) => {\n    const commenterName: string = comment.user && comment.user.name ? comment.user.name : 'Anonymous';\n    console.log(`${commenterName}: ${comment.comment}`);\n});",
+  "model": "zai-org/GLM-5.3-Flash"
+}

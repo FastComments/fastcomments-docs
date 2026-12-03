@@ -1,0 +1,7 @@
+{
+  "method": "getPageReacts",
+  "signatureHash": "a084f51cd50efe5c42f7fd6c01e5900cdc160d09e42a3d40200586d8380ce9a4",
+  "generatedAt": "2026-12-03T22:19:42.193Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t urlId = U(\"https://example.com/blog/my-post\");\n\nboost::optional<PageReactIncludeUserInfo> includeUserInfo = PageReactIncludeUserInfo::TRUE_;\n\napi->getPageReacts(tenantId, urlId, includeUserInfo)\n    .then([](std::shared_ptr<GetPageReactsAPIResponse> response) {\n        if (response->status == U(\"success\")) {\n            auto reacts = response->getPageReactsResult;\n            std::wcout << U(\"Loaded page reacts, count: \") << reacts->reacts.size() << std::endl;\n        } else {\n            std::wcout << U(\"Failed to load page reacts\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

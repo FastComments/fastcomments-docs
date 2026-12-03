@@ -1,0 +1,7 @@
+{
+  "method": "getQuestionResults",
+  "signatureHash": "c7bcaa137039c9bc55748c13e4e15525649c59634c10a1e5c85f5b7394b932e7",
+  "generatedAt": "2026-12-03T22:19:46.739Z",
+  "codeExample": "const tenantId: string = '5a5b6a8c9f2d1a3b4c5d6e7f';\nconst urlId: string = 'blog-post-123';\nconst userId: string = 'user_48291';\nconst startDate: string = '2024-01-01';\nconst skip: number = 0;\n\nconst response: GetQuestionResultsResponse = await getQuestionResults(\n  tenantId,\n  urlId,\n  userId,\n  startDate,\n  undefined,\n  undefined,\n  skip\n);\n\nconst status: string = response.status;\nconst results: APIQuestionResult[] = response.results ?? [];\nconst firstResult: APIQuestionResult | undefined = results[0];\n\nif (firstResult) {\n  console.log(`Question ${firstResult.questionId}: ${firstResult.count} responses`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

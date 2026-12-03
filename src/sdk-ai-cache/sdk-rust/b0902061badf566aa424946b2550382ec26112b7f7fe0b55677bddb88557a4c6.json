@@ -1,0 +1,7 @@
+{
+  "method": "save_comments_bulk",
+  "signatureHash": "b0902061badf566aa424946b2550382ec26112b7f7fe0b55677bddb88557a4c6",
+  "generatedAt": "2026-12-03T22:19:48.665Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet create_comment_params = vec![\n    models::CreateCommentParams {\n        url: String::from(\"news/rust-1-80-release\"),\n        title: String::from(\"Rust 1.80 Release Notes\"),\n        comment: String::from(\"Great release, loving the async improvements!\"),\n        user_email: Some(String::from(\"jane.doe@example.com\")),\n        user_name: Some(String::from(\"jane_doe\")),\n        user_mention_info: None,\n        user_hash_tag_info: None,\n        poll_input: None,\n        ..Default::default()\n    },\n];\n\nlet params = SaveCommentsBulkParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    create_comment_params,\n    is_live: Some(true),\n    do_spam_check: Some(true),\n    send_emails: Some(false),\n    populate_notifications: Some(true),\n};\n\nlet saved_comments: Vec<models::SaveCommentsBulkResponse> =\n    save_comments_bulk(&configuration, params).await?;\n\nfor response in saved_comments {\n    println!(\"Saved comment id: {}\", response.comment_id);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "migratePages",
+  "signatureHash": "571dae232ccafa8e1d82d3d8a8b38b59d457214103593b5f68e86a60dc261baf",
+  "generatedAt": "2026-12-03T22:19:42.184Z",
+  "codeExample": "let (migrationResponse, httpResponse) = client.migratePages(\n  tenantId = \"my-tenant-123\",\n  migrateAPIPagesData = MigrateAPIPagesData(\n    pages: @[\"news/article-title\", \"blog/my-post\"],\n    overwritePages: true\n  )\n)\n\nif httpResponse.status == \"200 OK\":\n  if migrationResponse.isSome:\n    let jobResponse = migrationResponse.get()\n    echo \"Migration job queued: \", jobResponse.status\nelse:\n  echo \"Migration request failed: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

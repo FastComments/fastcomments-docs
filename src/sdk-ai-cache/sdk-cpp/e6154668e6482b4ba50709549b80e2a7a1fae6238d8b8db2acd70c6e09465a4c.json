@@ -1,0 +1,7 @@
+{
+  "method": "getPollVoters",
+  "signatureHash": "e6154668e6482b4ba50709549b80e2a7a1fae6238d8b8db2acd70c6e09465a4c",
+  "generatedAt": "2026-12-03T22:19:42.138Z",
+  "codeExample": "GetPollVotersOptions options;\noptions.page = 0;\noptions.limit = 25;\n\napi->getPollVoters(U(\"my-tenant-123\"), U(\"comment-9f8a7b6c\"), options)\n    .then([](std::shared_ptr<GetPollVoterNamesSuccessResponse> response) {\n        if (response) {\n            auto voters = response->voters;\n            for (const auto& voter : voters) {\n                std::wcout << U(\"Voter: \") << voter.name << std::endl;\n            }\n        } else {\n            std::wcerr << U(\"Failed to retrieve poll voters\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

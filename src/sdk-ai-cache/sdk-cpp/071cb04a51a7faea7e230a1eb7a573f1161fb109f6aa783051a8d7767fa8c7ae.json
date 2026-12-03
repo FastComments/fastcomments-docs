@@ -1,0 +1,7 @@
+{
+  "method": "createV1PageReact",
+  "signatureHash": "071cb04a51a7faea7e230a1eb7a573f1161fb109f6aa783051a8d7767fa8c7ae",
+  "generatedAt": "2026-12-03T22:19:42.065Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t urlId = U(\"https://example.com/blog/my-post\");\n\nCreateV1PageReactOptions options;\noptions.reactionId = utility::string_t(U(\"thumbs-up\"));\noptions.userDisplayName = utility::string_t(U(\"Jane Doe\"));\n\napi->createV1PageReact(tenantId, urlId, options)\n    .then([](std::shared_ptr<CreateV1PageReact> result) {\n        if (result->status == U(\"success\")) {\n            std::wcout << U(\"Reaction recorded: \") << result->reactionId->c_str() << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

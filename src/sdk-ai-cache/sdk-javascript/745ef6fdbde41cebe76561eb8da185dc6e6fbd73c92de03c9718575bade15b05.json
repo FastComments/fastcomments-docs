@@ -1,0 +1,7 @@
+{
+  "method": "getUserBadges",
+  "signatureHash": "745ef6fdbde41cebe76561eb8da185dc6e6fbd73c92de03c9718575bade15b05",
+  "generatedAt": "2026-12-03T22:19:47.155Z",
+  "codeExample": "const tenantId: string = '5a  1a9a8a7a6a5a4a3a2a1a0a9a8a7a6a';\n\n// Fetch all badges for a user\nconst response: APIGetUserBadgesResponse = await getUserBadges(tenantId, '65f2a8b7c9d1e4a3b2c1d0e9');\n\nconst status: APIStatus = response.status;\nconst badges: APIUserBadge[] = response.badges ?? [];\nconsole.log(status.success, badges.length);\n\n// Fetch a specific badge with filtering and pagination\nconst filtered: APIGetUserBadgesResponse = await getUserBadges(\n  tenantId,\n  '65f2a8b7c9d1e4a3b2c1d0e9',\n  'top-commenter',\n  1,\n  true,\n  10,\n  0\n);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

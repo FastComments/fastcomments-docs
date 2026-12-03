@@ -1,0 +1,7 @@
+{
+  "method": "update_question_config",
+  "signatureHash": "621e13e684307661bc485785af588a0fa7e343626788febd91eda90a60b5cf73",
+  "generatedAt": "2026-12-03T22:19:48.592Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet custom_option = models::CreateQuestionConfigBodyCustomOptionsInner {\n    label: Some(\"How satisfied are you?\".to_string()),\n    value: Some(\"satisfied\".to_string()),\n    ..Default::default()\n};\n\nlet condition = models::QuestionCondition {\n    operator: Some(models::QuestionConditionOperator::EqualTo),\n    question_id: Some(\"q-123\".to_string()),\n    value: Some(\"yes\".to_string()),\n    ..Default::default()\n};\n\nlet body = models::UpdateQuestionConfigBody {\n    label: Some(\"Would you recommend this product?\".to_string()),\n    input_type: Some(\"radio\".to_string()),\n    custom_options: Some(vec![custom_option]),\n    sub_questions: Some(vec![models::SubQuestionCondition {\n        condition: Some(condition),\n        ..Default::default()\n    }]),\n    ..Default::default()\n};\n\nlet params = UpdateQuestionConfigParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    id: \"question-config-001\".to_string(),\n    update_question_config_body: body,\n};\n\nupdate_question_config(&configuration, params).await?;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

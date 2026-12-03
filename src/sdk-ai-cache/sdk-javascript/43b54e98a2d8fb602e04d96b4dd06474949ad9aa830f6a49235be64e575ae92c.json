@@ -1,0 +1,7 @@
+{
+  "method": "getQuestionConfig",
+  "signatureHash": "43b54e98a2d8fb602e04d96b4dd06474949ad9aa830f6a49235be64e575ae92c",
+  "generatedAt": "2026-12-03T22:19:46.591Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\nconst questionId: string = 'q_789xyz';\n\nconst response: GetQuestionConfigResponse = await getQuestionConfig(tenantId, questionId);\n\nconst status: APIStatus = response.status;\nconst questionConfig: APIQuestionConfig = response.questionConfig;\nconst options: APIQuestionConfigOption[] = questionConfig.options ?? [];\nconst subQuestionCondition: SubQuestionCondition | undefined = questionConfig.subQuestionCondition;\nconst questionCondition: QuestionCondition | undefined = questionConfig.condition;\n\nconsole.log(`Question ${questionId} config:`, status, options.length, subQuestionCondition, questionCondition);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

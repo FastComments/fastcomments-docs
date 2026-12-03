@@ -1,0 +1,7 @@
+{
+  "method": "patch_hash_tag",
+  "signatureHash": "5554e19f528ce94f0f96537d41f6cbcfba279ea56b72ffc5dae1c98562574b06",
+  "generatedAt": "2026-12-03T22:19:47.855Z",
+  "codeExample": "let params = PatchHashTagParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    tag: \"product-updates\".to_string(),\n    update_hash_tag_body: Some(models::UpdateHashTagBody {\n        new_tag: Some(\"release-notes\".to_string()),\n        ..Default::default()\n    }),\n};\n\nlet response = patch_hash_tag(&configuration, params).await?;\n\nprintln!(\"Updated hash tag: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

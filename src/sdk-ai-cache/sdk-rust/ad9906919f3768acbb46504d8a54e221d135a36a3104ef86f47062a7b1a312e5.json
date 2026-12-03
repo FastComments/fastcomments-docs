@@ -1,0 +1,7 @@
+{
+  "method": "get_comments_public",
+  "signatureHash": "ad9906919f3768acbb46504d8a54e221d135a36a3104ef86f47062a7b1a312e5",
+  "generatedAt": "2026-12-03T22:19:48.679Z",
+  "codeExample": "async fn fetch_comments() -> Result<(), Error> {\n    let params = GetCommentsPublicParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        url_id: \"news/article\".to_string(),\n        page: Some(1),\n        direction: Some(models::SortDirections::Desc),\n        limit: Some(25),\n        limit_children: Some(5),\n        count_children: Some(true),\n        count_all: Some(true),\n        as_tree: Some(true),\n        max_tree_depth: Some(3),\n        include_notification_count: Some(true),\n        locale: Some(\"en-US\".to_string()),\n        sso: None,\n        skip: None,\n        skip_children: None,\n        fetch_page_for_comment_id: None,\n        include_config: None,\n        includei10n: None,\n        is_crawler: None,\n        use_full_translation_ids: None,\n        parent_id: None,\n        search_text: None,\n        hash_tags: None,\n        user_id: None,\n        custom_config_str: None,\n        after_comment_id: None,\n        before_comment_id: None,\n        question_id: None,\n        question_value: None,\n    };\n\n    let comments = get_comments_public(&configuration, params).await?;\n    println!(\"Fetched {} comments\", comments.comments.len());\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

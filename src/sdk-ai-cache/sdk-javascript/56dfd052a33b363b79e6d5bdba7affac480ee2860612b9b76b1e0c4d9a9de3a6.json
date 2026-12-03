@@ -1,0 +1,7 @@
+{
+  "method": "getEmailTemplates",
+  "signatureHash": "56dfd052a33b363b79e6d5bdba7affac480ee2860612b9b76b1e0c4d9a9de3a6",
+  "generatedAt": "2026-12-03T22:19:46.739Z",
+  "codeExample": "// Fetch email templates for a tenant\nconst tenantId: string = '5a2b6c3f8f9d1e2a3b4c5d6e';\n\n// Call with optional skip parameter for pagination\nconst response: GetEmailTemplatesResponse = await getEmailTemplates(tenantId, 0);\nconst templates: APICustomEmailTemplate[] = response.templates;\nconsole.log(`Status: ${response.status}, Templates: ${templates.length}`);\n\n// Call without the optional skip parameter\nconst firstPage: GetEmailTemplatesResponse = await getEmailTemplates(tenantId);\nconst firstPageStatus: APIStatus = firstPage.status;\nconsole.log(`First page fetched with status: ${firstPageStatus}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

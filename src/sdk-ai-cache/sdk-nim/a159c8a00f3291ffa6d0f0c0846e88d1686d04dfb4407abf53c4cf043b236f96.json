@@ -1,0 +1,7 @@
+{
+  "method": "getWebhooks",
+  "signatureHash": "a159c8a00f3291ffa6d0f0c0846e88d1686d04dfb4407abf53c4cf043b236f96",
+  "generatedAt": "2026-12-03T22:19:42.053Z",
+  "codeExample": "let (webhooksResponse, httpResponse) = client.getWebhooks(\n  tenantId = \"my-tenant-123\",\n  options = GetWebhooksOptions()\n)\n\nif webhooksResponse.isSome:\n  let webhooks = webhooksResponse.get()\n  echo \"Found webhooks\"\nelse:\n  echo \"Failed to fetch webhooks: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

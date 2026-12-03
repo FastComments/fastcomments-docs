@@ -1,0 +1,7 @@
+{
+  "method": "getUserBadgeProgressList",
+  "signatureHash": "7493804f14fcd1a68da6ec2b8686ecec50581f9e2900de17a79632d24ecd18bf",
+  "generatedAt": "2026-12-03T22:19:46.192Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst response: APIGetUserBadgeProgressListResponse = await getUserBadgeProgressList(\n  tenantId,\n  {\n    limit: 25,\n    skip: 0\n  }\n);\n\nconst status: APIStatus = response.status;\nconst badgeProgress: APIUserBadgeProgress[] = response.badgeProgress ?? [];\n\nconsole.log(`Fetched ${badgeProgress.length} badge progress entries with status: ${status.success}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

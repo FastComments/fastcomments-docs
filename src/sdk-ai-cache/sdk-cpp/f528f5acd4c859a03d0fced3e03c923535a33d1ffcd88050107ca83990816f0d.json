@@ -1,0 +1,7 @@
+{
+  "method": "translateComments",
+  "signatureHash": "f528f5acd4c859a03d0fced3e03c923535a33d1ffcd88050107ca83990816f0d",
+  "generatedAt": "2026-12-03T22:19:42.207Z",
+  "codeExample": "CommentTranslationsRequest translationsRequest;\ntranslationsRequest.setTargetLanguage(U(\"es\"));\n\nTranslateCommentsOptions options;\noptions.setFallbackToOriginal(true);\n\napi->translateComments(\n    U(\"my-tenant-123\"),\n    U(\"article-42\"),\n    translationsRequest,\n    options\n).then([](std::shared_ptr<CommentTranslationsResponse> result) {\n    if (result) {\n        for (const auto& translation : result->getTranslations()) {\n            std::wcout << U(\"Translated: \") << translation.second << std::endl;\n        }\n    }\n}).then([](pplx::task<std::shared_ptr<CommentTranslationsResponse>> t) {\n    try {\n        t.get();\n    } catch (const std::exception& e) {\n        std::cerr << U(\"Translation failed: \") << e.what() << std::endl;\n    }\n}).wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_tenant_package",
+  "signatureHash": "218ae1d0c64aaa0e46f26cd63608fb1d3ad841a198e50462ceeb343eb5d37210",
+  "generatedAt": "2026-12-03T22:19:47.602Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetTenantPackageParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"pkg-premium-annual\"),\n};\n\nlet response: GetTenantPackageResponse = get_tenant_package(&configuration, params).await?;\n\nlet status: ApiStatus = response.status;\nlet package: ApiTenantPackage = response.tenant_package;\n\nprintln!(\"Package status: {:?}\", status);\nprintln!(\"Package ID: {}\", package.id);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

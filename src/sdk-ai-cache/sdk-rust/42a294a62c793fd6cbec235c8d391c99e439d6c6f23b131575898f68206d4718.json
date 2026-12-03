@@ -1,0 +1,7 @@
+{
+  "method": "get_cached_notification_count",
+  "signatureHash": "42a294a62c793fd6cbec235c8d391c99e439d6c6f23b131575898f68206d4718",
+  "generatedAt": "2026-12-03T22:19:47.979Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetCachedNotificationCountParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"user-8f4c2a91\"),\n};\n\nmatch get_cached_notification_count(&configuration, params).await {\n    Ok(response) => {\n        if let Some(count) = response.count {\n            println!(\"Notification count: {}\", count);\n        }\n    }\n    Err(err) => {\n        eprintln!(\"Failed to fetch notification count: {:?}\", err);\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

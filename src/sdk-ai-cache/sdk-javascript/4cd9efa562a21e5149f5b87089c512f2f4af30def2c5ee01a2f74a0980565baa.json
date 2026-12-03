@@ -1,0 +1,7 @@
+{
+  "method": "getEmailTemplate",
+  "signatureHash": "4cd9efa562a21e5149f5b87089c512f2f4af30def2c5ee01a2f74a0980565baa",
+  "generatedAt": "2026-12-03T22:19:46.719Z",
+  "codeExample": "const tenantId: string = '53fb4a4cf9a41f2e1f6a9d8c';\nconst templateId: string = 'custom-welcome-email';\n\nconst response: GetEmailTemplateResponse = await getEmailTemplate(tenantId, templateId);\n\nif (response.status === 'success') {\n  const template: APICustomEmailTemplate = response.emailTemplate;\n  console.log(`Template: ${template.name}`);\n  console.log(`Subject: ${template.subjectLine}`);\n  console.log(`Body:\\n${template.body}`);\n} else {\n  console.log(`Failed to fetch email template: ${response.reason}`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

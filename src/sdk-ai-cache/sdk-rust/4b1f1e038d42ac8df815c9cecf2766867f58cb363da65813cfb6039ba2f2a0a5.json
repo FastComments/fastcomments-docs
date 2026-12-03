@@ -1,0 +1,7 @@
+{
+  "method": "get_me",
+  "signatureHash": "4b1f1e038d42ac8df815c9cecf2766867f58cb363da65813cfb6039ba2f2a0a5",
+  "generatedAt": "2026-12-03T22:19:47.355Z",
+  "codeExample": "async fn demo() -> Result<(), Error> {\n    let params = GetMeParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n    };\n\n    let me_response: GetMeResponse = get_me(&configuration, params).await?;\n\n    println!(\"{:?}\", me_response);\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getHashTags",
+  "signatureHash": "6feb70eeed638114d32396b46b6603dfd8c5f70fbac502f9ea7d88ba05a3d37e",
+  "generatedAt": "2026-12-03T22:19:46.867Z",
+  "codeExample": "const tenantId: string = '5a2a5e5d5b6f7a0001234567';\n\n// Call without optional page parameter\nconst allHashTags: GetHashTagsResponse = await getHashTags(tenantId);\n\n// Call with optional page parameter\nconst pageTwoHashTags: GetHashTagsResponse = await getHashTags(tenantId, 2);\n\n// Access response data with proper types\nconst status: APIStatus = allHashTags.status;\nconst firstHashTag: APIHashTag | undefined = allHashTags.hashTags?.[0];\nconsole.log(status, firstHashTag?.name);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "putPoll",
+  "signatureHash": "8887b7ca2494bb2f7a531b7e25e42e2d4abddac21ff01bcc67c4d96ea12d08a6",
+  "generatedAt": "2026-12-03T22:19:42.026Z",
+  "codeExample": "let (response, httpResponse) = client.putPoll(\n  tenantId = \"my-tenant-123\",\n  commentId = \"comment-abc-456\",\n  commentPollPutInput = CommentPollPutInput(),\n  replaceVotes = false\n)\n\nif response.isSome:\n  let savePollResponse = response.get()\n  echo \"Poll saved successfully\"\nelse:\n  echo \"Failed to save poll: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

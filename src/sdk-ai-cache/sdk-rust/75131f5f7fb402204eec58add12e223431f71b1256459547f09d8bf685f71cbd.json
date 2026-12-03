@@ -1,0 +1,7 @@
+{
+  "method": "translate_comments",
+  "signatureHash": "75131f5f7fb402204eec58add12e223431f71b1256459547f09d8bf685f71cbd",
+  "generatedAt": "2026-12-03T22:19:47.774Z",
+  "codeExample": "let params = TranslateCommentsParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    url_id: \"news/rust-1-85-release\".to_string(),\n    comment_translations_request: models::CommentTranslationsRequest {\n        target_language: \"es\".to_string(),\n        comment_ids: Some(vec![\"comment-7f3a2b\".to_string(), \"comment-9d4e1c\".to_string()]),\n    },\n    sso: Some(\"sso-token-abc123\".to_string()),\n    locale: Some(\"en-US\".to_string()),\n};\n\nlet translations: CommentTranslationsResponse =\n    translate_comments(&configuration, params).await?;\nprintln!(\"Translated comments: {:?}\", translations);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

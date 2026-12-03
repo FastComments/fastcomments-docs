@@ -1,0 +1,7 @@
+{
+  "method": "getPollVotes",
+  "signatureHash": "e9820a245058388fa67fc722279cecf3a312957970c435fc00c226b70adb78c1",
+  "generatedAt": "2026-12-03T22:19:42.149Z",
+  "codeExample": "GetPollVotesOptions options;\noptions.limit = 25;\n\napi->getPollVotes(U(\"my-tenant-123\"), U(\"comment-a1b2c3\"), options)\n    .then([](std::shared_ptr<GetPollVotesResponse> response) {\n        if (response && response->status == U(\"success\")) {\n            for (const auto& vote : response->votes) {\n                ucout << U(\"Answer: \") << vote.answer << U(\", Count: \") << vote.count << std::endl;\n            }\n        }\n    })\n    .then([](pplx::task<void> previousTask) {\n        try {\n            previousTask.get();\n        } catch (const std::exception& e) {\n            ucerr << U(\"Failed to get poll votes: \") << utility::conversions::to_string_t(e.what()) << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

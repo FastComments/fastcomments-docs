@@ -1,0 +1,7 @@
+{
+  "method": "getTenantDailyUsages",
+  "signatureHash": "9b7277b202bc84d5a0a906b9b68da1ee6205efba885b2a793accb2252a27dfa3",
+  "generatedAt": "2026-12-03T22:19:46.635Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst response: GetTenantDailyUsagesResponse = await getTenantDailyUsages(tenantId, 2024, 6, 15);\n\nconst status: APIStatus = response.status;\nif (status === 'success') {\n    const usages: APITenantDailyUsage[] = response.usages || [];\n    usages.forEach((usage: APITenantDailyUsage) => {\n        console.log(`Date: ${usage.yearNumber}-${usage.monthNumber}-${usage.dayNumber}, Views: ${usage.count}`);\n    });\n}\n\nconst paginated: GetTenantDailyUsagesResponse = await getTenantDailyUsages(tenantId, 2024, 6, undefined, 10);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

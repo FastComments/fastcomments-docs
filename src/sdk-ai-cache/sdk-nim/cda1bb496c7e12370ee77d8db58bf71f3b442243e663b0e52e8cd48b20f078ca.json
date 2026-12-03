@@ -1,0 +1,7 @@
+{
+  "method": "getPageReacts",
+  "signatureHash": "cda1bb496c7e12370ee77d8db58bf71f3b442243e663b0e52e8cd48b20f078ca",
+  "generatedAt": "2026-12-03T22:19:42.061Z",
+  "codeExample": "let (response, httpResponse) = client.getPageReacts(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  includeUserInfo = false\n)\n\nif response.isSome:\n  let pageReacts = response.get()\n  echo \"Page reacts retrieved successfully\"\n  echo httpResponse.status\nelse:\n  echo \"Failed to retrieve page reacts: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

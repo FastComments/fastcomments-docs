@@ -1,0 +1,7 @@
+{
+  "method": "undoPageMigrations",
+  "signatureHash": "8a7c35efa36cadf63db944448c01d27702a1bb5ba13700d42d351cc41b03c46d",
+  "generatedAt": "2026-12-03T22:19:42.019Z",
+  "codeExample": "let (response, httpResponse) = client.undoPageMigrations(\n  tenantId = \"my-tenant-123\",\n  undoId = \"migration-undo-abc456\"\n)\n\nif response.isSome:\n  let migrationJob = response.get()\n  echo \"Migration job queued: \", migrationJob\nelse:\n  echo \"Failed to undo page migrations: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

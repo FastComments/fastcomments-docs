@@ -1,0 +1,7 @@
+{
+  "method": "create_question_result",
+  "signatureHash": "4f005df218a63bb2d76dda1f9874ddc345d2dfbc8ea25a93f78dc8d3359f68f5",
+  "generatedAt": "2026-12-03T22:19:47.741Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet create_question_result_body = models::CreateQuestionResultBody {\n    question_id: Some(\"qst_102938475\".to_string()),\n    answer: Some(\"The integration guide resolved my issue.\".to_string()),\n    sentiment: Some(\"positive\".to_string()),\n    ..Default::default()\n};\n\nlet params = CreateQuestionResultParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_question_result_body,\n};\n\nlet result = create_question_result(&configuration, params).await?;\n\nprintln!(\"Question result created with status: {:?}\", result.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_question_results",
+  "signatureHash": "9164157f2c8707ae5863039890b9ece6474d5940f7fad02356c5c096e7cc535e",
+  "generatedAt": "2026-12-03T22:19:47.841Z",
+  "codeExample": "async fn fetch_question_results() -> Result<(), Error> {\n    let params = GetQuestionResultsParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        url_id: Some(\"news/article\".to_string()),\n        user_id: Some(\"user-8421\".to_string()),\n        start_date: Some(\"2024-01-01\".to_string()),\n        question_id: Some(\"q-1023\".to_string()),\n        question_ids: None,\n        skip: Some(0.0),\n    };\n\n    let results = get_question_results(&configuration, params).await?;\n    println!(\"{:?}\", results);\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

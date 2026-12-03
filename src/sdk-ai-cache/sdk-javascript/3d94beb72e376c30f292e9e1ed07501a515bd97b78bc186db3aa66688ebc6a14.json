@@ -1,0 +1,7 @@
+{
+  "method": "getTenantUser",
+  "signatureHash": "3d94beb72e376c30f292e9e1ed07501a515bd97b78bc186db3aa66688ebc6a14",
+  "generatedAt": "2026-12-03T22:19:46.712Z",
+  "codeExample": "const tenantId: string = 'example-tenant';\nconst userId: string = 'user-abc-123';\n\nconst response: GetTenantUserResponse = await getTenantUser(tenantId, userId);\n\nif (response.status === 'success') {\n  const user: APITenantUser | undefined = response.user;\n  console.log(`Tenant user ${userId} retrieved for tenant ${tenantId}`);\n  console.log(`Email frequency: ${user?.digestEmailFrequency ?? 'not set'}`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

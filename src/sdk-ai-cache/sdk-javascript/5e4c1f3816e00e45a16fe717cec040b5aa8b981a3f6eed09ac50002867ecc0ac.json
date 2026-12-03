@@ -1,0 +1,7 @@
+{
+  "method": "getManualBadges",
+  "signatureHash": "5e4c1f3816e00e45a16fe717cec040b5aa8b981a3f6eed09ac50002867ecc0ac",
+  "generatedAt": "2026-12-03T22:19:46.912Z",
+  "codeExample": "const tenantId: string = '5a2f3c8e9b1d440001f2e3a4';\n\n// With optional SSO parameter\nconst sso: string = 'a1b2c3d4-e5f6-7890-abcd-ef1234567890';\nconst badgesWithSso: GetTenantManualBadgesResponse = await getManualBadges(tenantId, sso);\n\n// Without SSO parameter\nconst badges: GetTenantManualBadgesResponse = await getManualBadges(tenantId);\n\nif (badges.status === 'success') {\n  const badge: ModerationTenantBadge | undefined = badges.badges?.[0];\n  const firstBadgeName: string | undefined = badge?.name;\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

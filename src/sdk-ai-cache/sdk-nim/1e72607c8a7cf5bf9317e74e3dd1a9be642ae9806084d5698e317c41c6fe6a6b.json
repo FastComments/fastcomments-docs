@@ -1,0 +1,7 @@
+{
+  "method": "createV2PageReact",
+  "signatureHash": "1e72607c8a7cf5bf9317e74e3dd1a9be642ae9806084d5698e317c41c6fe6a6b",
+  "generatedAt": "2026-12-03T22:19:42.093Z",
+  "codeExample": "let (pageResult, httpResponse) = client.createV2PageReact(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  id = \"\",\n  options = CreateV2PageReactOptions()\n)\n\nif pageResult.isSome:\n  let reactPage = pageResult.get()\n  echo \"Page reaction created successfully\"\nelse:\n  echo \"Failed to create page reaction: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

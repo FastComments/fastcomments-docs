@@ -1,0 +1,7 @@
+{
+  "method": "patchPoll",
+  "signatureHash": "be1d3b182f9f81e2b8adb3f362b230dc890feb0c7f25e3146fcf75471d0c3218",
+  "generatedAt": "2026-12-03T22:19:42.061Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t commentId = U(\"comment-8f3a2b1c\");\n\nCommentPollPatch pollPatch;\npollPatch.setVoteCount(5);\npollPatch.setUserVote(U(\"option-1\"));\n\napi->patchPoll(tenantId, commentId, pollPatch).then([](std::shared_ptr<SavePollResponse> response) {\n    if (response->getStatus() == U(\"success\")) {\n        ucout << U(\"Poll updated successfully\") << std::endl;\n    } else {\n        ucout << U(\"Failed to update poll\") << std::endl;\n    }\n});",
+  "model": "zai-org/GLM-5.3-Flash"
+}

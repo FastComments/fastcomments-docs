@@ -1,0 +1,7 @@
+{
+  "method": "votePoll",
+  "signatureHash": "2f5c426277a07539538c09ae12d1ac702f61be8a5c2e39ec6a884230a9de9f42",
+  "generatedAt": "2026-12-03T22:19:42.060Z",
+  "codeExample": "let (response, httpResponse) = client.votePoll(\n  tenantId = \"my-tenant-123\",\n  commentId = \"comment-abc-456\",\n  votePollBody = VotePollBody(optionId = \"option-1\"),\n  options = VotePollOptions()\n)\n\nif response.isSome:\n  let pollResponse = response.get()\n  echo \"Vote recorded successfully\"\nelse:\n  echo \"Failed to vote: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

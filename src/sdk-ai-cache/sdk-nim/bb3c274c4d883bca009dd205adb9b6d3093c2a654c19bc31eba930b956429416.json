@@ -1,0 +1,7 @@
+{
+  "method": "getPoll",
+  "signatureHash": "bb3c274c4d883bca009dd205adb9b6d3093c2a654c19bc31eba930b956429416",
+  "generatedAt": "2026-12-03T22:19:41.980Z",
+  "codeExample": "let (response, httpResponse) = client.getPoll(\n  tenantId = \"my-tenant-123\",\n  commentId = \"comment-4f8a2b1c9d\"\n)\n\nif response.isSome:\n  let poll = response.get()\n  echo \"Poll retrieved successfully: \", poll.pollId\nelse:\n  echo \"Poll not found. HTTP status: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

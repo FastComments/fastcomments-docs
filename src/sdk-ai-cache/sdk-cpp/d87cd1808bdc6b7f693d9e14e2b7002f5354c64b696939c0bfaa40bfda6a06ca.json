@@ -1,0 +1,7 @@
+{
+  "method": "getBatchJobs",
+  "signatureHash": "d87cd1808bdc6b7f693d9e14e2b7002f5354c64b696939c0bfaa40bfda6a06ca",
+  "generatedAt": "2026-12-03T22:19:41.994Z",
+  "codeExample": "GetBatchJobsOptions options;\noptions.limit = 50;\noptions.status = utility::string_t(UT(\"completed\"));\n\napi->getBatchJobs(utility::string_t(UT(\"my-tenant-123\")), options)\n    .then([](std::shared_ptr<GetBatchJobsAPIResponse> response) {\n        if (response && response->success) {\n            for (const auto& job : response->jobs) {\n                std::wcout << UT(\"Job ID: \") << job->id << std::endl;\n            }\n        } else {\n            std::wcerr << UT(\"Failed to retrieve batch jobs\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

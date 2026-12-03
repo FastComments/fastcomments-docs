@@ -1,0 +1,7 @@
+{
+  "method": "addHashTagsBulk",
+  "signatureHash": "c6ce5324c03fd2fe7d195834388aec3b8772724616ad47a88713f152b24a4ab8",
+  "generatedAt": "2026-12-03T22:19:46.623Z",
+  "codeExample": "const tenantId: string = \"5a2c4104e4b0e4f8a9c1d2e3\";\n\nconst bulkCreateHashTagsBody: BulkCreateHashTagsBody = {\n  tags: [\n    { name: \"javascript\", description: \"JavaScript related comments\" },\n    { name: \"announcements\" }\n  ]\n};\n\nconst response: BulkCreateHashTagsResponse = await addHashTagsBulk(tenantId, bulkCreateHashTagsResponsePlaceholder);\n\nconst responseTyped: BulkCreateHashTagsResponse = response;\n\nconsole.log(response.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

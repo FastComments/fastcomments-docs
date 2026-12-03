@@ -1,0 +1,7 @@
+{
+  "method": "create_tenant_user",
+  "signatureHash": "3fcd92fe4cd6cd975a9f48b17934aeebb117d9dd0428b4a39c3889c6ba7cb589",
+  "generatedAt": "2026-12-03T22:19:48.476Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet body = models::CreateTenantUserBody {\n    username: Some(String::from(\"jane.doe\")),\n    email: Some(String::from(\"jane.doe@acme-corp.com\")),\n    password: Some(String::from(\"S3cureP@ss!\")),\n    display_name: Some(String::from(\"Jane Doe\")),\n    role: Some(String::from(\"admin\")),\n    notes: Some(String::from(\"Site administrator account\")),\n};\n\nlet params = CreateTenantUserParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    create_tenant_user_body: body,\n};\n\nmatch create_tenant_user(&configuration, params).await {\n    Ok(response) => {\n        if let Some(user) = response.user {\n            println!(\"Created user: {}\", user.id);\n        }\n    }\n    Err(error) => {\n        eprintln!(\"Failed to create tenant user: {}\", error);\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

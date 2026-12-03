@@ -1,0 +1,7 @@
+{
+  "method": "update_question_result",
+  "signatureHash": "195f16c368c25224c59c179dbaaec502839657d1285fd048713b975d58343a1d",
+  "generatedAt": "2026-12-03T22:19:47.722Z",
+  "codeExample": "async fn mark_question_resolved(\n    configuration: &configuration::Configuration,\n) -> Result<(), Error> {\n    let params = UpdateQuestionResultParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        id: String::from(\"question-8f3a2b1c\"),\n        update_question_result_body: models::UpdateQuestionResultBody {\n            status: Some(models::ApiStatus::Resolved),\n        },\n    };\n\n    let response: ApiEmptyResponse =\n        update_question_result(configuration, params).await?;\n\n    println!(\"Question updated successfully: {:?}\", response);\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

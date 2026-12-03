@@ -1,0 +1,7 @@
+{
+  "method": "createAgentTenant",
+  "signatureHash": "64acc8117407925f6c2aeb12e3ffcacda4640f3f5770e8dcfafb42de38c88ea2",
+  "generatedAt": "2026-12-03T22:19:42.387Z",
+  "codeExample": "auto body = std::make_shared<CreateAgentTenantBody>();\nbody->setName(u\"Acme Support Team\");\nbody->setDomain(u\"support.acme.com\");\nbody->setEmail(u\"agent@acme.com\");\n\napi->createAgentTenant(body).then([](std::shared_ptr<CreateAgentTenantResponse> result) {\n    if (result->getTenantId()) {\n        std::wcout << u\"Tenant created: \" << result->getTenantId().get() << std::endl;\n    }\n}).wait();\n```\n\n> **Note:** The response mutator/accessor names above (e.g. `getTenantId`) may vary depending on your generated SDK — please verify against your local `CreateAgentTenantResponse` class definition.",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getFeedPosts",
+  "signatureHash": "90ee2d41ddaa4ff95a2042f0cb8786b48b05b4b5d104f899bb2c7590729395c0",
+  "generatedAt": "2026-12-03T22:19:46.527Z",
+  "codeExample": "const tenantId: string = 'signin-titan-space';\n\nconst response: GetFeedPostsResponse = await getFeedPosts(tenantId, 'post-987654', 20, ['announcement', 'tech']);\n\nconst status: APIStatus = response.status;\n\nconst posts: APIFeedPost[] = response.posts;\n\nconst firstMedia: FeedPostMediaItem | undefined = posts[0]?.media?.[0];\n\nconst firstLink: FeedPostLink | undefined = posts[0]?.links?.[0];\n\nconsole.log(status, posts.length, firstMedia, firstLink);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

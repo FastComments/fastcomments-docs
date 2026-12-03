@@ -1,0 +1,7 @@
+{
+  "method": "get_webhooks",
+  "signatureHash": "2f332f72c10efb81191d97d31f0fbe03e78d1f2c66025fdfc26ff196d5e95412",
+  "generatedAt": "2026-12-03T22:19:47.517Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetWebhooksParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    event: Some(models::WebhookEventName::CommentCreated),\n    domain: Some(String::from(\"news.example.com\")),\n    source: Some(models::WebhookSource::Api),\n    skip: Some(0.0),\n};\n\nlet webhooks_response = get_webhooks(&configuration, params).await?;\n\nfor webhook in webhooks_response.webhooks {\n    println!(\"Webhook: {} -> {}\", webhook.id, webhook.url);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

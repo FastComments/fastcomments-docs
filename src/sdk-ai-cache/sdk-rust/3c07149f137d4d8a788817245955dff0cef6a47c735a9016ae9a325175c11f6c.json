@@ -1,0 +1,7 @@
+{
+  "method": "get_user",
+  "signatureHash": "3c07149f137d4d8a788817245955dff0cef6a47c735a9016ae9a325175c11f6c",
+  "generatedAt": "2026-12-03T22:19:47.678Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetUserParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"user-9f8e7d6c\"),\n};\n\nlet user_response: GetUserResponse = get_user(&configuration, params).await?;\n\nif let Some(status) = &user_response.status {\n    println!(\"API status: {:?}\", status);\n}\n\nif let Some(user) = user_response.user {\n    println!(\"Fetched user: {} ({})\", user.name.unwrap_or_default(), user.email.unwrap_or_default());\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "deleteWebhook",
+  "signatureHash": "1d3950b03ee6c847f63870152901233bb07fe585a09c3e438f7be58c520fdb92",
+  "generatedAt": "2026-12-03T22:19:41.948Z",
+  "codeExample": "let (response, httpResponse) = client.deleteWebhook(\n  tenantId = \"my-tenant-123\",\n  id = \"webhook-abc-456\"\n)\n\nif response.isSome:\n  echo \"Webhook deleted successfully: \", response.get().status\nelse:\n  echo \"Request failed: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

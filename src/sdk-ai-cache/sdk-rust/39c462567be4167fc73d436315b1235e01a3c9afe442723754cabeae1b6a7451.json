@@ -1,0 +1,7 @@
+{
+  "method": "get_webhook_sample_payloads",
+  "signatureHash": "39c462567be4167fc73d436315b1235e01a3c9afe442723754cabeae1b6a7451",
+  "generatedAt": "2026-12-03T22:19:47.717Z",
+  "codeExample": "async fn fetch_webhook_sample_payloads(\n    configuration: &configuration::Configuration,\n) -> Result<GetWebhookSamplePayloadsResponse, Error> {\n    let params = GetWebhookSamplePayloadsParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        event: Some(models::WebhookEventName::CommentCreated),\n        limit: Some(10.0),\n    };\n\n    let response = get_webhook_sample_payloads(configuration, params).await?;\n    println!(\"Fetched {} sample payloads\", response.status);\n\n    Ok(response)\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

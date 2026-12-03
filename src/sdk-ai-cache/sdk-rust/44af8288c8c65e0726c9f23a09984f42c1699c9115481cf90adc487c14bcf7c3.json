@@ -1,0 +1,7 @@
+{
+  "method": "get_user_badge_progress_by_id",
+  "signatureHash": "44af8288c8c65e0726c9f23a09984f42c1699c9115481cf90adc487c14bcf7c3",
+  "generatedAt": "2026-12-03T22:19:47.772Z",
+  "codeExample": "async fn fetch_badge_progress() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetUserBadgeProgressByIdParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        id: String::from(\"user_9f2a7c\"),\n    };\n\n    let response: ApiGetUserBadgeProgressResponse =\n        get_user_badge_progress_by_id(&configuration, params).await?;\n\n    if let Some(badge_progress) = &response.badge_progress {\n        println!(\"Badge progress: {:?}\", badge_progress);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "deletePoll",
+  "signatureHash": "f7d9be93e157bf251558894d95416f1910f9b851b0a56b692d0336ff5aa3aeac",
+  "generatedAt": "2026-12-03T22:19:41.688Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t commentId = U(\"comment-9f8e7d6c\");\n\napi->deletePoll(tenantId, commentId)\n    .then([](std::shared_ptr<APIEmptyResponse> response) {\n        if (response) {\n            std::cout << U(\"Poll deleted successfully\") << std::endl;\n        } else {\n            std::cout << U(\"Failed to delete poll\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

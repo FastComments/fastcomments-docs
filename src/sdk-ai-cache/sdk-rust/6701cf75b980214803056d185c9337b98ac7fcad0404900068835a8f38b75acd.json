@@ -1,0 +1,7 @@
+{
+  "method": "get_page_likes",
+  "signatureHash": "6701cf75b980214803056d185c9337b98ac7fcad0404900068835a8f38b75acd",
+  "generatedAt": "2026-12-03T22:19:48.088Z",
+  "codeExample": "let params = GetPageLikesParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    url_id: String::from(\"news/article-rust-1-85-release\"),\n    include_user_info: Some(models::PageReactIncludeUserInfo::Yes),\n};\n\nlet response: GetPageLikesApiResponse = get_page_likes(configuration, params).await?;\n\nlet like_count = response.like_count;\nlet users: &[models::PageReactUser] = response.users.as_slice();\n\nprintln!(\"Total likes: {}\", like_count);\nfor user in users {\n    println!(\"Liked by: {}\", user.name);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

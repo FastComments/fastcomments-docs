@@ -1,0 +1,7 @@
+{
+  "method": "getV2PageReacts",
+  "signatureHash": "a224036438441c42be16cd344673c9c4de054a0fab2d2cf02dc41224f998499b",
+  "generatedAt": "2026-12-03T22:19:42.256Z",
+  "codeExample": "let (response, httpResponse) = client.getV2PageReacts(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  options = GetV2PageReactsOptions()\n)\n\nif response.isSome:\n  let pageReacts = response.get()\n  echo \"Page reacts fetched successfully\"\nelse:\n  echo \"Failed to fetch page reacts: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

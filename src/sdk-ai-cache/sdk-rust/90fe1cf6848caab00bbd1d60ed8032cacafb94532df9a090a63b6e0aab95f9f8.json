@@ -1,0 +1,7 @@
+{
+  "method": "update_tenant",
+  "signatureHash": "90fe1cf6848caab00bbd1d60ed8032cacafb94532df9a090a63b6e0aab95f9f8",
+  "generatedAt": "2026-12-03T22:19:48.774Z",
+  "codeExample": "let update_tenant_body = models::UpdateTenantBody {\n    billing_info: Some(models::BillingInfo {\n        company_name: Some(\"Acme Corporation\".to_string()),\n        email: Some(\"billing@acme-corp.com\".to_string()),\n        ..Default::default()\n    }),\n    domain: Some(models::ApiDomainConfiguration {\n        domain: \"comments.acme-corp.com\".to_string(),\n        ssl_configured: Some(true),\n    }),\n    imported_site_type: Some(models::ImportedSiteType::WordPress),\n    name: Some(\"Acme Corp Blog\".to_string()),\n};\n\nlet params = UpdateTenantParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    id: \"5a3f8c2e9b1e4.29384756\".to_string(),\n    update_tenant_body,\n};\n\nlet response = update_tenant(&configuration, params).await?;\nprintln!(\"Tenant updated: {}\", response.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

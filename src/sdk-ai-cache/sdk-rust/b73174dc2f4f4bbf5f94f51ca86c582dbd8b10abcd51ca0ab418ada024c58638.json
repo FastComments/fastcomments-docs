@@ -1,0 +1,7 @@
+{
+  "method": "save_comment",
+  "signatureHash": "b73174dc2f4f4bbf5f94f51ca86c582dbd8b10abcd51ca0ab418ada024c58638",
+  "generatedAt": "2026-12-03T22:19:48.196Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet create_comment_params = models::CreateCommentParams {\n    url: \"https://example.com/news/article/2024-trends\".to_string(),\n    page_id: Some(\"news/article/2024-trends\".to_string()),\n    comment: \"Really enjoyed this article! Any plans for a follow-up piece?\".to_string(),\n    user_name: Some(\"jane_doe\".to_string()),\n    user_email: Some(\"jane.doe@example.com\".to_string()),\n    ..Default::default()\n};\n\nlet params = SaveCommentParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_comment_params,\n    is_live: Some(true),\n    do_spam_check: Some(true),\n    send_emails: Some(true),\n    populate_notifications: Some(false),\n};\n\nlet response: ApiSaveCommentResponse = save_comment(&configuration, params).await?;\nlet comment = response.comment.unwrap();\nprintln!(\"Saved comment: {:?}\", comment.id);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

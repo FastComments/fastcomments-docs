@@ -1,0 +1,7 @@
+{
+  "method": "patchPage",
+  "signatureHash": "08dae2ec8ccf8c61997d4d4d10e0b9e3a9529f76635930af8f1a61c4b0090069",
+  "generatedAt": "2026-12-03T22:19:47.338Z",
+  "codeExample": "// Update an existing page's metadata for a tenant\nconst tenantId: string = '5a3d5e2f8f3c1a2b3c4d5e6f';\nconst pageId: string = 'page-blog-post-42';\n\nconst updateData: UpdateAPIPageData = {\n  url: 'https://example.com/blog/typescript-generics-guide',\n  title: 'TypeScript Generics Guide',\n  isPrivate: false\n};\n\nconst response: PatchPageAPIResponse = await patchPage(tenantId, pageId, updateData);\n\n// Optionally inspect the updated page returned by the API\nconst updatedPage: APIPage | undefined = response.page;\nif (updatedPage) {\n  console.log(`Updated page \"${updatedPage.title}\" with ID: ${updatedPage.id}`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "createModerator",
+  "signatureHash": "07daef71a320b396d7a5beff6b4ae48d7f9ad8712cd9b0ab9783925ac1b727bc",
+  "generatedAt": "2026-12-03T22:19:46.815Z",
+  "codeExample": "const tenantId: string = 'headless_5f2a9c8e1b3d4a7f9e0c';\n\nconst createModeratorBody: CreateModeratorBody = {\n  email: 'sarah.chen@fastcomments.com',\n  name: 'Sarah Chen',\n  permissions: ['moderate-comments', 'ban-users'],\n  notifyOnNewComments: true\n};\n\nconst response: CreateModeratorResponse = await createModerator(tenantId, createModeratorBody);\n\nconst status: APIStatus = response.status;\nconst moderator: APIModerator | undefined = response.moderator;\nconsole.log(`Created moderator with status: ${status}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

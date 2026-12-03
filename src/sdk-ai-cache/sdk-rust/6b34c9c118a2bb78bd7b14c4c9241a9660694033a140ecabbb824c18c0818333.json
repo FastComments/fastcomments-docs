@@ -1,0 +1,7 @@
+{
+  "method": "get_user_badges",
+  "signatureHash": "6b34c9c118a2bb78bd7b14c4c9241a9660694033a140ecabbb824c18c0818333",
+  "generatedAt": "2026-12-03T22:19:48.095Z",
+  "codeExample": "let configuration: configuration::Configuration = configuration::Configuration::default();\n\nlet params = GetUserBadgesParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    user_id: Some(String::from(\"user_8f3a9b21c4\")),\n    badge_id: Some(String::from(\"badge_top_commenter\")),\n    displayed_on_comments: Some(true),\n    limit: Some(20.0),\n    skip: Some(0.0),\n};\n\nlet badges: ApiGetUserBadgesResponse = get_user_badges(&configuration, params).await?;\n\nfor badge in badges.badges.unwrap_or_default() {\n    println!(\"Badge: {} ({})\", badge.name, badge.badge_id);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

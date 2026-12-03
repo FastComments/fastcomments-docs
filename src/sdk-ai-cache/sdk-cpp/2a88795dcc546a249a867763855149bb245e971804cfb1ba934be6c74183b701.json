@@ -1,0 +1,7 @@
+{
+  "method": "putPoll",
+  "signatureHash": "2a88795dcc546a249a867763855149bb245e971804cfb1ba934be6c74183b701",
+  "generatedAt": "2026-12-03T22:19:42.337Z",
+  "codeExample": "CommentPollPutInput pollInput;\npollInput.setAnswerId(U(\"answer-4821\"));\n\napi->putPoll(\n    utility::string_t(U(\"my-tenant-123\")),\n    utility::string_t(U(\"comment-987654321\")),\n    pollInput,\n    boost::optional<bool>(false)\n).then([](pplx::task<std::shared_ptr<SavePollResponse>> task) {\n    try {\n        auto response = task.get();\n        if (response->status == U(\"success\")) {\n            ucout << U(\"Poll vote saved successfully\") << std::endl;\n        }\n    } catch (const std::exception& e) {\n        ucout << U(\"Error: \") << e.what() << std::endl;\n    }\n});",
+  "model": "zai-org/GLM-5.3-Flash"
+}

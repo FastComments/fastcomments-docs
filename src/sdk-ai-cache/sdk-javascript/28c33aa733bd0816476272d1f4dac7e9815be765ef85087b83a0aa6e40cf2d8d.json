@@ -1,0 +1,7 @@
+{
+  "method": "getCachedNotificationCount",
+  "signatureHash": "28c33aa733bd0816476272d1f4dac7e9815be765ef85087b83a0aa6e40cf2d8d",
+  "generatedAt": "2026-12-03T22:19:46.215Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\nconst notificationId: string = 'viewer_7890';\n\nconst response: GetCachedNotificationCountResponse = await getCachedNotificationCount(tenantId, notificationId);\nconst notificationCount: APIUserNotificationCount = response.count;\nconst status: APIStatus = response.status;\n\nconsole.log(`Unread notifications: ${notificationCount.count} for user ${notificationCount.userId}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

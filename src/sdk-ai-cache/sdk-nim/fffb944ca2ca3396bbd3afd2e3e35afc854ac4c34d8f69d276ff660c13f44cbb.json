@@ -1,0 +1,7 @@
+{
+  "method": "translateComments",
+  "signatureHash": "fffb944ca2ca3396bbd3afd2e3e35afc854ac4c34d8f69d276ff660c13f44cbb",
+  "generatedAt": "2026-12-03T22:19:41.983Z",
+  "codeExample": "let (response, httpResponse) = client.translateComments(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  commentTranslationsRequest = CommentTranslationsRequest(),\n  options = TranslateCommentsOptions()\n)\n\nif response.isSome:\n  let translations = response.get()\n  echo \"Translations retrieved successfully\"\nelse:\n  echo \"Failed to translate comments: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

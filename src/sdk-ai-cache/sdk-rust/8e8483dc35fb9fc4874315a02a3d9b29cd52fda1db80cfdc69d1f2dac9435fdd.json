@@ -1,0 +1,7 @@
+{
+  "method": "get_translations",
+  "signatureHash": "8e8483dc35fb9fc4874315a02a3d9b29cd52fda1db80cfdc69d1f2dac9435fdd",
+  "generatedAt": "2026-12-03T22:19:47.404Z",
+  "codeExample": "async fn example() -> Result<GetTranslationsResponse, Error> {\n    let params = GetTranslationsParams {\n        namespace: \"fastcomments\".to_string(),\n        component: \"comment-widget\".to_string(),\n        locale: Some(\"es-MX\".to_string()),\n        use_full_translation_ids: Some(true),\n    };\n\n    let response = get_translations(&configuration, params).await?;\n    Ok(response)\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

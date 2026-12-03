@@ -1,0 +1,7 @@
+{
+  "method": "getPollVotes",
+  "signatureHash": "4956860f343c563c6dcff4605a27f87828af4c2079ce0aeafb35b8cbeb5e26e1",
+  "generatedAt": "2026-12-03T22:19:42.431Z",
+  "codeExample": "let (response, httpResponse) = client.getPollVotes(\n  tenantId = \"my-tenant-123\",\n  commentId = \"comment-abc-456\",\n  options = GetPollVotesOptions()\n)\n\nif response.isSome:\n  let pollVotes = response.get()\n  echo \"Found \", pollVotes.votes.len, \" votes\"\nelse:\n  echo \"Failed to fetch poll votes: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

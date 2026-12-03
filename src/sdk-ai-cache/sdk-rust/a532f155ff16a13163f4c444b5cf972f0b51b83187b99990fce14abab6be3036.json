@@ -1,0 +1,7 @@
+{
+  "method": "get_v1_page_likes",
+  "signatureHash": "a532f155ff16a13163f4c444b5cf972f0b51b83187b99990fce14abab6be3036",
+  "generatedAt": "2026-12-03T22:19:47.981Z",
+  "codeExample": "async fn fetch_page_likes() -> Result<(), Error> {\n    let params = GetV1PageLikesParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        url_id: \"news/article/rust-1-80-release\".to_string(),\n        sso: Some(\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.user-token\".to_string()),\n        include_user_info: Some(models::PageReactIncludeUserInfo::All),\n    };\n\n    let likes = get_v1_page_likes(&configuration, params).await?;\n    println!(\"Page has {} likes\", likes.count);\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getV1PageLikes",
+  "signatureHash": "557ef1e483733f3fbfa3de8297264772e00d1d94b184eabd77856873e587a8a8",
+  "generatedAt": "2026-12-03T22:19:41.984Z",
+  "codeExample": "let (response, httpResponse) = client.getV1PageLikes(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  options = GetV1PageLikesOptions()\n)\n\nif response.isSome:\n  let pageLikes = response.get()\n  echo \"Page likes retrieved successfully\"\nelse:\n  echo \"Failed to retrieve page likes: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

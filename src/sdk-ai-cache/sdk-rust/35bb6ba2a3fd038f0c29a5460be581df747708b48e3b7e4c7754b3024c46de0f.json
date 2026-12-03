@@ -1,0 +1,7 @@
+{
+  "method": "get_user_badge",
+  "signatureHash": "35bb6ba2a3fd038f0c29a5460be581df747708b48e3b7e4c7754b3024c46de0f",
+  "generatedAt": "2026-12-03T22:19:47.467Z",
+  "codeExample": "let params = GetUserBadgeParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"verified-contributor\"),\n};\n\nlet badge_status = get_user_badge(&configuration, params).await?;\n\nlet badge: ApiUserBadge = badge_status.badge.unwrap_or_default();\nprintln!(\"Badge name: {}\", badge.name);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

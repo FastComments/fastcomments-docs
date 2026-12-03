@@ -1,0 +1,7 @@
+{
+  "method": "delete_v2_page_react",
+  "signatureHash": "523af9ae017fd786c1730c26d2f33f8ea13fc2446f8a52a902045715f1c8154c",
+  "generatedAt": "2026-12-03T22:19:47.939Z",
+  "codeExample": "async fn remove_page_reaction() -> Result<(), Error> {\n    let params = DeleteV2PageReactParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        url_id: String::from(\"news/article-1234\"),\n        id: String::from(\"64f8a1b2c3d4e5f6a7b8c9d0\"),\n        sso: Some(String::from(\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\")),\n    };\n\n    let response = delete_v2_page_react(&configuration, params).await?;\n    println!(\"Reaction deleted: {:?}\", response);\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

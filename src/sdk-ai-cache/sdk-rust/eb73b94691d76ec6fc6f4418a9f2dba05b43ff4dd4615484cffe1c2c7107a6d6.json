@@ -1,0 +1,7 @@
+{
+  "method": "create_v2_page_react",
+  "signatureHash": "eb73b94691d76ec6fc6f4418a9f2dba05b43ff4dd4615484cffe1c2c7107a6d6",
+  "generatedAt": "2026-12-03T22:19:47.916Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = CreateV2PageReactParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    url_id: \"news/article\".to_string(),\n    id: \"page-9821\".to_string(),\n    title: Some(\"Company News: Q4 Update\".to_string()),\n    sso: Some(\"sso-token-9f8b7c6d\".to_string()),\n};\n\nlet created_page = create_v2_page_react(&configuration, params).await?;\nprintln!(\"Created page: {:?}\", created_page.id);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

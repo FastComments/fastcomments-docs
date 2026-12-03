@@ -1,0 +1,7 @@
+{
+  "method": "putSSOUser",
+  "signatureHash": "908c00d368ce71c74c7e346e529ab261eb63e55aae5ecff4445dde7e15794732",
+  "generatedAt": "2026-12-03T22:19:46.519Z",
+  "codeExample": "const tenantId: string = \"demo-demo-tenant\";\n\nconst ssoUserData: UpdateAPISSOUserData = {\n  email: \"jane.doe@acme.com\",\n  username: \"jane.doe\",\n  avatar: \"https://acme.com/avatars/jane-doe.png\",\n  isAdmin: false\n};\n\nconst result: PutSSOUserAPIResponse = await putSSOUser(\n  tenantId,\n  \"user-8842f100\",\n  ssoUserData,\n  true\n);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

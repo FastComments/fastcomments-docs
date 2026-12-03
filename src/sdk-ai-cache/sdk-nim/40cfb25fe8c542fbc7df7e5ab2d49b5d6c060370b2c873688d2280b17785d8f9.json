@@ -1,0 +1,7 @@
+{
+  "method": "deleteV2PageReact",
+  "signatureHash": "40cfb25fe8c542fbc7df7e5ab2d49b5d6c060370b2c873688d2280b17785d8f9",
+  "generatedAt": "2026-12-03T22:19:42.313Z",
+  "codeExample": "let (response, httpResponse) = client.deleteV2PageReact(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  id = \"react-98765\",\n  sso = \"\"\n)\n\nif response.isSome:\n  let pageReact = response.get()\n  echo \"Page reaction removed: \", pageReact\nelse:\n  echo \"Failed to remove page reaction: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

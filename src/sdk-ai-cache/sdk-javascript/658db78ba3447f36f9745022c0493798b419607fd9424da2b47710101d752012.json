@@ -1,0 +1,7 @@
+{
+  "method": "getSSOUserByEmail",
+  "signatureHash": "658db78ba3447f36f9745022c0493798b419607fd9424da2b47710101d752012",
+  "generatedAt": "2026-12-03T22:19:46.433Z",
+  "codeExample": "const tenantId: string = '58af2a6f0c5e42123becf7c6';\n\nconst email: string = 'jane.doe@acmecorp.com';\n\nconst response: GetSSOUserByEmailAPIResponse = await getSSOUserByEmail(tenantId, email);\n\nconst user: APISSOUser = response.user;\n\nconst userEmail: string = user.email;\n\nconst userName: string = user.name;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

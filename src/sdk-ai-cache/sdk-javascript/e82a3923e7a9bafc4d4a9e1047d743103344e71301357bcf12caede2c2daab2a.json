@@ -1,0 +1,7 @@
+{
+  "method": "getPageByURLId",
+  "signatureHash": "e82a3923e7a9bafc4d4a9e1047d743103344e71301357bcf12caede2c2daab2a",
+  "generatedAt": "2026-12-03T22:19:46.555Z",
+  "codeExample": "async function main(): Promise<void> {\n  const tenantId: string = '30dfca6740c1d9b7b3e29c94b7089c94';\n  const urlId: string = 'my-blog-post-42';\n\n  const response: GetPageByURLIdAPIResponse = await getPageByURLId(tenantId, urlId);\n\n  const page: APIPage = response.page;\n  console.log(`Page lookup: ${page.url} (${page.title})`);\n}\n\nmain();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

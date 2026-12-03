@@ -1,0 +1,7 @@
+{
+  "method": "patchHashTag",
+  "signatureHash": "ccecab7fd7d894fc68b301da529413472db8e1a3caac703f9ace6d60e43bcf9a",
+  "generatedAt": "2026-12-03T22:19:46.543Z",
+  "codeExample": "const tenantId: string = 'demo_muMbxsnPP';\n\nconst updateHashTagBody: UpdateHashTagBody = {\n    newTag: 'support',\n    urlId: 'https://example.com/blog/post-123'\n};\n\nconst result: UpdateHashTagResponse = await patchHashTag(tenantId, 'general', updateHashTagBody);\n\nconst status: APIStatus = result.status;\nconst updatedTag: APIHashTag = result.hashTag;\n\nconst minimalUpdate: UpdateHashTagResponse = await patchHashTag(tenantId, 'bug-reports');",
+  "model": "zai-org/GLM-5.3-Flash"
+}

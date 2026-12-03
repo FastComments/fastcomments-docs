@@ -1,0 +1,7 @@
+{
+  "method": "getPages",
+  "signatureHash": "0970883248d71c01e43c94b915d5194a7d712582c92664c9801198e4d6f3f620",
+  "generatedAt": "2026-12-03T22:19:45.970Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst response: GetPagesAPIResponse = await getPages(tenantId);\n\nconst pages: APIPage[] = response.pages;\n\npages.forEach((page: APIPage) => {\n  console.log(`Page URL: ${page.url}, Title: ${page.title}`);\n});",
+  "model": "zai-org/GLM-5.3-Flash"
+}

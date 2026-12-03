@@ -1,0 +1,7 @@
+{
+  "method": "getNotifications",
+  "signatureHash": "96d2afdb0f36d73a57e9e5541a6bde45a85c6d75374a6db61fa16ee96981dfa7",
+  "generatedAt": "2026-12-03T22:19:46.824Z",
+  "codeExample": "const tenantId: string = '5620fd2b9d35b01234c98765';\n\nconst response: GetNotificationsResponse = await getNotifications(tenantId, 'user_abc123', 'https://example.com/blog/post-1', undefined, false, 'reply', 10);\n\nconst notifications: APIUserNotification[] = response.notifications;\nconst status: APIStatus = response.status;\n\nfor (const notification of notifications) {\n  const objectType: NotificationObjectType = notification.objectType;\n  const type: NotificationType = notification.type;\n  console.log(`${type} notification on ${objectType}: ${notification.commentHTML ?? ''}`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

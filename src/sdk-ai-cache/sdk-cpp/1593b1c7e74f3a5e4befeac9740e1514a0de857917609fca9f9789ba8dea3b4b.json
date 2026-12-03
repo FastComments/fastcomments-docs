@@ -1,0 +1,7 @@
+{
+  "method": "getWebhookSamplePayloads",
+  "signatureHash": "1593b1c7e74f3a5e4befeac9740e1514a0de857917609fca9f9789ba8dea3b4b",
+  "generatedAt": "2026-12-03T22:19:41.783Z",
+  "codeExample": "GetWebhookSamplePayloadsOptions options;\noptions.webhookId = U(\"wh-8f2b3c9d\");\n\napi->getWebhookSamplePayloads(U(\"my-tenant-123\"), options)\n    .then([](std::shared_ptr<GetWebhookSamplePayloadsResponse> response) {\n        if (response) {\n            for (const auto& payload : response->payloads) {\n                std::cout << payload.eventName << std::endl;\n            }\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

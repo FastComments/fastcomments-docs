@@ -1,0 +1,7 @@
+{
+  "method": "migrate_pages",
+  "signatureHash": "692ff5a3e7a81163bf89267115011aca70a223744756da7a83a28644d2bec4c1",
+  "generatedAt": "2026-12-03T22:19:48.088Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet page_migration = models::PageMigration {\n    page_id: Some(\"blog/post-123\".to_string()),\n    page_url: Some(\"https://example.com/blog/post-123\".to_string()),\n    page_title: Some(\"10 Tips for Better Workflows\".to_string()),\n};\n\nlet migrate_data = models::MigrateApiPagesData {\n    pages_to_migrate: vec![page_migration],\n    add_page_id_to_url: Some(false),\n};\n\nlet params = MigratePagesParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    migrate_api_pages_data: migrate_data,\n};\n\nlet response = migrate_pages(&configuration, params).await?;\n\nprintln!(\"Migration job queued: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

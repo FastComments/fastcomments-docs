@@ -1,0 +1,7 @@
+{
+  "method": "delete_webhook",
+  "signatureHash": "c1e9bc407b3a8b7c085ca23cb860334fec491fac012069f7b5a975076f0cfa30",
+  "generatedAt": "2026-12-03T22:19:47.273Z",
+  "codeExample": "async fn remove_webhook() -> Result<ApiEmptyResponse, Error> {\n    let params = DeleteWebhookParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        id: String::from(\"wh-8f14e2a9b3c7\"),\n    };\n\n    let response = delete_webhook(&configuration, params).await?;\n\n    Ok(response)\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

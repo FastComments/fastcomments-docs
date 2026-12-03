@@ -1,0 +1,7 @@
+{
+  "method": "createWebhook",
+  "signatureHash": "1545c376335075600bca70e34716613db80d7519084efba5c80c60470f28f767",
+  "generatedAt": "2026-12-03T22:19:42.664Z",
+  "codeExample": "let (webhookResponse, httpResponse) = client.createWebhook(\n  tenantId = \"my-tenant-123\",\n  createWebhookParams = CreateWebhookParams(\n    url = \"https://example.com/hooks/fastcomments\",\n    events = @[\"comment.created\", \"comment.approved\"],\n    isActive = true\n  )\n)\n\nif webhookResponse.isSome:\n  echo \"Webhook created successfully\"\nelse:\n  echo \"Webhook creation failed\"",
+  "model": "zai-org/GLM-5.3-Flash"
+}

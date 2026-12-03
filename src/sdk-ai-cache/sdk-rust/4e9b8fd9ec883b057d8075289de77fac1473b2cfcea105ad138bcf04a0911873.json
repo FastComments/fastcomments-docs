@@ -1,0 +1,7 @@
+{
+  "method": "get_hash_tags",
+  "signatureHash": "4e9b8fd9ec883b057d8075289de77fac1473b2cfcea105ad138bcf04a0911873",
+  "generatedAt": "2026-12-03T22:19:47.516Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetHashTagsParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    page: Some(1.0),\n};\n\nlet response: GetHashTagsResponse = get_hash_tags(&configuration, params).await?;\n\nif let Some(hashtags) = response.hashtags {\n    for tag in hashtags {\n        println!(\"tag: {}, count: {}\", tag.tag, tag.count.unwrap_or(0.0));\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

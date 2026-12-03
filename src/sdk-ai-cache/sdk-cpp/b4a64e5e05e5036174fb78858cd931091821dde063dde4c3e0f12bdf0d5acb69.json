@@ -1,0 +1,7 @@
+{
+  "method": "getV1PageLikes",
+  "signatureHash": "b4a64e5e05e5036174fb78858cd931091821dde063dde4c3e0f12bdf0d5acb69",
+  "generatedAt": "2026-12-03T22:19:42.298Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t urlId = U(\"https://mysite.com/blog/my-article\");\n\nGetV1PageLikesOptions options;\noptions.page = boost::optional<int>(1);\noptions.itemsPerPage = boost::optional<int>(25);\n\napi->getV1PageLikes(tenantId, urlId, options)\n    .then([](pplx::task<std::shared_ptr<GetV1PageLikes>> task) {\n        try {\n            auto result = task.get();\n            utility::cout << U(\"Page likes retrieved successfully\") << std::endl;\n        } catch (const std::exception& e) {\n            utility::cerr << U(\"Error: \") << utility::conversions::to_string_t(e.what()) << std::endl;\n        }\n    });",
+  "model": "zai-org/GLM-5.3-Flash"
+}

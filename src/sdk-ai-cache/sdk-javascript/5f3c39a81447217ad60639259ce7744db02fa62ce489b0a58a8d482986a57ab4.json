@@ -1,0 +1,7 @@
+{
+  "method": "getUser",
+  "signatureHash": "5f3c39a81447217ad60639259ce7744db02fa62ce489b0a58a8d482986a57ab4",
+  "generatedAt": "2026-12-03T22:19:46.127Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\nconst userId: string = 'user_789';\n\nconst response: GetUserResponse = await getUser(tenantId, userId);\n\nconst status: APIStatus = response.status;\nconst user: APIUser = response.user;\n\nconsole.log(`Fetched user ${user.name} with status ${status}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

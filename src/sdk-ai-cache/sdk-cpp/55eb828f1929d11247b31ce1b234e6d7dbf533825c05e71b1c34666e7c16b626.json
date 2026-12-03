@@ -1,0 +1,7 @@
+{
+  "method": "deleteV2PageReact",
+  "signatureHash": "55eb828f1929d11247b31ce1b234e6d7dbf533825c05e71b1c34666e7c16b626",
+  "generatedAt": "2026-12-03T22:19:42.774Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t urlId = U(\"blog/understanding-cpp20-concepts\");\nutility::string_t id = U(\"00010203-0405-0607-0809-0a0b0c0d0e0f\");\nboost::optional<utility::string_t> sso = utility::string_t(U(\"eyJKV1QiOiJIUzI1NiJ9.sso-token-value\"));\n\napi->deleteV2PageReact(tenantId, urlId, id, sso)\n    .then([](std::shared_ptr<CreateV1PageReact> result) {\n        std::wcout << U(\"Page reaction deleted successfully\") << std::endl;\n    })\n    .then([](pplx::task<void> previousTask) {\n        try {\n            previousTask.get();\n        } catch (const std::exception& ex) {\n            std::wcerr << U(\"Failed to delete page reaction: \") << ex.what() << std::endl;\n        }\n    });",
+  "model": "zai-org/GLM-5.3-Flash"
+}

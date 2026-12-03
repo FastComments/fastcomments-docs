@@ -1,0 +1,7 @@
+{
+  "method": "create_comment_public",
+  "signatureHash": "7c6cfd10f65776e5f230898b2554dc0f2edc77e3e324bec38dd8b54ba3ba99f9",
+  "generatedAt": "2026-12-03T22:19:48.878Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet comment_data = models::CommentData {\n    content: \"This is a great article, thanks for sharing!\".to_string(),\n    url_id: \"news/best-rust-practices-2024\".to_string(),\n    page_id: None,\n    mentions: None,\n    hash_tags: None,\n    poll: None,\n    parent_comment_id: None,\n    anonymous: Some(false),\n};\n\nlet params = CreateCommentPublicParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    url_id: \"news/best-rust-practices-2024\".to_string(),\n    broadcast_id: \"live-qa-session-789\".to_string(),\n    comment_data,\n    session_id: Some(\"sess_9f8e7d6c5b4a\".to_string()),\n    sso: Some(\"sso-token-jwt-payload-here\".to_string()),\n    locale: Some(\"en-US\".to_string()),\n};\n\nlet response: models::SaveCommentsResponseWithPresence =\n    create_comment_public(&configuration, params).await?;\n\nprintln!(\"Comment status: {:?}\", response.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

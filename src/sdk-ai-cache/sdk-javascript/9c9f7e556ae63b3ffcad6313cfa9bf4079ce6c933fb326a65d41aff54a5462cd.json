@@ -1,0 +1,7 @@
+{
+  "method": "patchSSOUser",
+  "signatureHash": "9c9f7e556ae63b3ffcad6313cfa9bf4079ce6c933fb326a65d41aff54a5462cd",
+  "generatedAt": "2026-12-03T22:19:46.787Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\nconst ssoUserId: string = 'user-8842';\nconst updateData: UpdateAPISSOUserData = {\n  username: 'jane.doe92',\n  email: 'jane.doe@acmecorp.com',\n  avatar: 'https://cdn.acmecorp.com/avatars/janedoe.png',\n  isAdmin: false\n};\n\nconst response: PatchSSOUserAPIResponse = await patchSSOUser(tenantId, ssoUserId, updateData, true);\n\nconst updatedUser: APISSOUser = response.user;\nconsole.log(`Updated SSO user: ${updatedUser.username}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

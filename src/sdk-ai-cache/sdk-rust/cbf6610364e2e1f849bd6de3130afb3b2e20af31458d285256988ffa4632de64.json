@@ -1,0 +1,7 @@
+{
+  "method": "get_v2_page_reacts",
+  "signatureHash": "cbf6610364e2e1f849bd6de3130afb3b2e20af31458d285256988ffa4632de64",
+  "generatedAt": "2026-12-03T22:19:47.596Z",
+  "codeExample": "async fn fetch_page_reacts() -> Result<(), Error> {\n    let params = GetV2PageReactsParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        url_id: String::from(\"news/article-2024-launch\"),\n        sso: Some(String::from(\"sso-token-from-jwt\")),\n        include_user_info: Some(models::PageReactIncludeUserInfo::All),\n    };\n\n    let reacts = get_v2_page_reacts(&configuration, params).await?;\n    println!(\"{:#?}\", reacts);\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

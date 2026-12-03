@@ -1,0 +1,7 @@
+{
+  "method": "get_tenant_packages",
+  "signatureHash": "3210aab995797e3cd48b42edd3fdd6c11b2265313a55f03059893fa7d8115366",
+  "generatedAt": "2026-12-03T22:19:47.159Z",
+  "codeExample": "let params = GetTenantPackagesParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    skip: Some(0.0),\n};\n\nlet packages: GetTenantPackagesResponse = get_tenant_packages(&configuration, params).await?;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

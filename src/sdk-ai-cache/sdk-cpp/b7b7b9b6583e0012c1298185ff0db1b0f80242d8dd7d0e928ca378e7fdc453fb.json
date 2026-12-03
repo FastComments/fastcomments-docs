@@ -1,0 +1,7 @@
+{
+  "method": "deleteWebhook",
+  "signatureHash": "b7b7b9b6583e0012c1298185ff0db1b0f80242d8dd7d0e928ca378e7fdc453fb",
+  "generatedAt": "2026-12-03T22:19:42.135Z",
+  "codeExample": "void deleteWebhookExample()\n{\n    utility::string_t tenantId = U(\"my-tenant-123\");\n    utility::string_t webhookId = U(\"webhook-abc-789\");\n\n    api->deleteWebhook(tenantId, webhookId)\n        .then([](std::shared_ptr<APIEmptyResponse> response) {\n            if (response) {\n                std::cout << \"Webhook deleted successfully\" << std::endl;\n            }\n        })\n        .then([](pplx::task<std::shared_ptr<APIEmptyResponse>> previousTask) {\n            try {\n                previousTask.get();\n            } catch (const std::exception& e) {\n                std::cerr << \"Failed to delete webhook: \" << e.what() << std::endl;\n            }\n        })\n        .wait();\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "combineCommentsWithQuestionResults",
+  "signatureHash": "507da6ccf6af8ace7d494ff28ad725389e3baca0c50b60a952fb30243ee26262",
+  "generatedAt": "2026-12-03T22:19:47.489Z",
+  "codeExample": "const tenantId: string = '5a3a8b7c9d1e2f3a4b5c6d7e';\n\nconst response: CombineQuestionResultsWithCommentsResponse = await combineCommentsWithQuestionResults({\n    tenantId,\n    questionId: 'poll-2024-q3',\n    questionIds: ['poll-2024-q3', 'poll-2024-q4'],\n    urlId: 'blog-season-recap',\n    startDate: new Date('2024-07-01T00:00:00Z'),\n    forceRecalculate: false,\n    minValue: 1,\n    maxValue: 10,\n    limit: 50\n});\n\nconst results: APIQuestionResultsWithComments = response.results;\nconst firstResult: APIQuestionResultWithComment | undefined = results.results?.[0];\nconsole.log('Recalculated:', `${results.count} results`);\nif (firstResult) {\n    console.log(firstResult.comment.comment.html);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

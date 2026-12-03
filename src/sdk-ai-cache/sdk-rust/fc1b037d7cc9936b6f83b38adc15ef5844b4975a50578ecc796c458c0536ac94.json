@@ -1,0 +1,7 @@
+{
+  "method": "get_moderators",
+  "signatureHash": "fc1b037d7cc9936b6f83b38adc15ef5844b4975a50578ecc796c458c0536ac94",
+  "generatedAt": "2026-12-03T22:19:47.562Z",
+  "codeExample": "async fn list_moderators() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetModeratorsParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        skip: Some(0.0),\n    };\n\n    let response: GetModeratorsResponse = get_moderators(&configuration, params).await?;\n\n    for moderator in response.moderators.iter() {\n        println!(\"Moderator: {}\", moderator.name);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

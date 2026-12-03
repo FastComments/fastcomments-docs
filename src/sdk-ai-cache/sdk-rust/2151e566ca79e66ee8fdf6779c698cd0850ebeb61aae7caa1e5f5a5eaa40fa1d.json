@@ -1,0 +1,7 @@
+{
+  "method": "add_hash_tag",
+  "signatureHash": "2151e566ca79e66ee8fdf6779c698cd0850ebeb61aae7caa1e5f5a5eaa40fa1d",
+  "generatedAt": "2026-12-03T22:19:47.468Z",
+  "codeExample": "let params = AddHashTagParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    create_hash_tag_body: Some(models::CreateHashTagBody {\n        hash_tag: String::from(\"release-notes\"),\n    }),\n};\n\nlet response: CreateHashTagResponse = add_hash_tag(&configuration, params).await?;\nprintln!(\"Created hash tag: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

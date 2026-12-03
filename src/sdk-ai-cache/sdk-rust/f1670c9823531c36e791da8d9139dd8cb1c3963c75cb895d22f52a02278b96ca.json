@@ -1,0 +1,7 @@
+{
+  "method": "get_feed_posts",
+  "signatureHash": "f1670c9823531c36e791da8d9139dd8cb1c3963c75cb895d22f52a02278b96ca",
+  "generatedAt": "2026-12-03T22:19:47.936Z",
+  "codeExample": "async fn fetch_feed_posts() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetFeedPostsParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        after_id: Some(\"post_987654321\".to_string()),\n        limit: Some(25),\n        tags: Some(vec![\"engineering\".to_string(), \"release-notes\".to_string()]),\n    };\n\n    let response: GetFeedPostsResponse = get_feed_posts(&configuration, params).await?;\n\n    let status: ApiStatus = response.status;\n    for post in response.posts {\n        let feed_post: ApiFeedPost = post;\n        println!(\"Feed post: {:?}\", feed_post);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "undo_page_migrations",
+  "signatureHash": "5a1665e5e378fc288bff701a1b33711784b2eebdb086a31789be25ca44e4b8d8",
+  "generatedAt": "2026-12-03T22:19:47.598Z",
+  "codeExample": "async fn undo_page_migration_example(\n    configuration: &configuration::Configuration,\n) -> Result<(), Error> {\n    let params = UndoPageMigrationsParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        undo_id: String::from(\"migration-undo-2024-05-18-001\"),\n    };\n\n    let response = undo_page_migrations(configuration, params).await?;\n    println!(\"queued: {:?}\", response);\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

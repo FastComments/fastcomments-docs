@@ -1,0 +1,7 @@
+{
+  "method": "get_poll_voters",
+  "signatureHash": "5668f4f51025d13bb5983938e5c8aac19f3911a0cbf72146eba8b9b6a24836e2",
+  "generatedAt": "2026-12-03T22:19:47.653Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetPollVotersParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    comment_id: \"comment-4f8a2b\".to_string(),\n    url_id: Some(\"news/article\".to_string()),\n    page: Some(1),\n    search: Some(\"jane\".to_string()),\n    sso: None,\n};\n\nlet voters: GetPollVoterNamesSuccessResponse = get_poll_voters(&configuration, params).await?;\n\nfor voter in voters.voters.iter() {\n    println!(\"Voter: {}\", voter.name);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

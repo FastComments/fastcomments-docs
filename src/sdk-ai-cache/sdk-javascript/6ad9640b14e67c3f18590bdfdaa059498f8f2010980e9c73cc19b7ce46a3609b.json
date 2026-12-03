@@ -1,0 +1,7 @@
+{
+  "method": "getSSOUsers",
+  "signatureHash": "6ad9640b14e67c3f18590bdfdaa059498f8f2010980e9c73cc19b7ce46a3609b",
+  "generatedAt": "2026-12-03T22:19:46.705Z",
+  "codeExample": "const tenantId: string = '55a76a5ab6571c2b567bc4f7';\n\nconst response: GetSSOUsersResponse = await getSSOUsers(tenantId);\n\nconst paginatedResponse: GetSSOUsersResponse = await getSSOUsers(tenantId, 20);\n\nconst firstUser: APISSOUser | undefined = paginatedResponse.users?.[0];\n\nif (firstUser) {\n    console.log(firstUser.email);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

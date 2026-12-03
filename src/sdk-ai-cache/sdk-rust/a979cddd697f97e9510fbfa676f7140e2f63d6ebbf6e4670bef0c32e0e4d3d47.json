@@ -1,0 +1,7 @@
+{
+  "method": "get_email_templates",
+  "signatureHash": "a979cddd697f97e9510fbfa676f7140e2f63d6ebbf6e4670bef0c32e0e4d3d47",
+  "generatedAt": "2026-12-03T22:19:47.556Z",
+  "codeExample": "async fn fetch_templates() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetEmailTemplatesParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        skip: Some(0.0),\n    };\n\n    let response: GetEmailTemplatesResponse = get_email_templates(&configuration, params).await?;\n\n    if let Some(templates) = &response.templates {\n        for template in templates {\n            println!(\"Template: {} ({})\", template.name, template.id);\n        }\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

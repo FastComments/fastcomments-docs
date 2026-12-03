@@ -1,0 +1,7 @@
+{
+  "method": "getMe",
+  "signatureHash": "87cc6adf7b7d80c7436f0e58d7335ea63f813340d373402d146035d63c63d07e",
+  "generatedAt": "2026-12-03T22:19:41.515Z",
+  "codeExample": "api->getMe(utility::string_t(U(\"my-tenant-123\")))\n    .then([](std::shared_ptr<GetMeResponse> response) {\n        if (response) {\n            ucout << U(\"Current user retrieved successfully.\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "patchPoll",
+  "signatureHash": "ed3599a0457195f39edaaccf1cd3656001c0653bfdf43d8c5292882993d01ba0",
+  "generatedAt": "2026-12-03T22:19:42.206Z",
+  "codeExample": "let (response, httpResponse) = client.patchPoll(\n  tenantId = \"my-tenant-123\",\n  commentId = \"comment-abc-456\",\n  commentPollPatch = CommentPollPatch(question = \"What's your favorite language?\", choices = @[\"Nim\", \"Python\", \"Rust\"], allowMultipleChoices = false)\n)\n\nif response.isSome:\n  let savedPoll = response.get()\n  echo \"Poll saved with id: \", savedPoll.id\nelse:\n  echo \"Request failed with status: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

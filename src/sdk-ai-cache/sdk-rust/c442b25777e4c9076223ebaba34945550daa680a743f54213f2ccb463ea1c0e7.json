@@ -1,0 +1,7 @@
+{
+  "method": "get_tenant_user",
+  "signatureHash": "c442b25777e4c9076223ebaba34945550daa680a743f54213f2ccb463ea1c0e7",
+  "generatedAt": "2026-12-03T22:19:47.723Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetTenantUserParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"user-8f3a2b1c\"),\n};\n\nlet tenant_user: GetTenantUserResponse = get_tenant_user(&configuration, params).await?;\n\nif tenant_user.status == \"success\" {\n    if let Some(user) = tenant_user.user {\n        println!(\"Tenant user: {}\", user.id.unwrap_or_default());\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

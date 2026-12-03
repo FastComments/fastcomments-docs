@@ -1,0 +1,7 @@
+{
+  "method": "create_tenant",
+  "signatureHash": "3c4d932cc1ccf16f4f27045080cee84702e162dd38188e4d8ab8e53d7d028bca",
+  "generatedAt": "2026-12-03T22:19:48.443Z",
+  "codeExample": "let body = models::CreateTenantBody {\n    domain: Some(\"support.acme-corp.com\".to_string()),\n    domain_config: Some(models::ApiDomainConfiguration {\n        primary_domain: Some(\"support.acme-corp.com\".to_string()),\n        secure_domain: Some(\"support.acme-corp.com\".to_string()),\n    }),\n    original_domain: Some(\"myshop.store\".to_string()),\n    company_name: Some(\"Acme Corp\".to_string()),\n    email: Some(\"admin@acme-corp.com\".to_string()),\n    sso_default: Some(true),\n    imported_site_type: Some(models::ImportedSiteType::Disqus),\n    billing_info: Some(models::BillingInfo {\n        address: Some(\"1200 Market St\".to_string()),\n        city: Some(\"San Francisco\".to_string()),\n        country: Some(\"US\".to_string()),\n    }),\n};\n\nlet params = CreateTenantParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_tenant_body: body,\n};\n\nlet response: CreateTenantResponse = create_tenant(&configuration, params).await?;\nprintln!(\"Created tenant: {}\", response.tenant_id);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

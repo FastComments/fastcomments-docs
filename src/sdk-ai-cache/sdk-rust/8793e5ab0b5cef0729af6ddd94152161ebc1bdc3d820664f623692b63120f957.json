@@ -1,0 +1,7 @@
+{
+  "method": "create_poll_vote",
+  "signatureHash": "8793e5ab0b5cef0729af6ddd94152161ebc1bdc3d820664f623692b63120f957",
+  "generatedAt": "2026-12-03T22:19:48.218Z",
+  "codeExample": "let params = CreatePollVoteParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_poll_vote_body: models::CreatePollVoteBody {\n        poll_id: \"poll_8f2b7c9d\".to_string(),\n        option_id: \"option_blue_theme\".to_string(),\n        comment_id: Some(\"comment_1a2b3c4d\".to_string()),\n        url: Some(\"news/article\".to_string()),\n        user_id: Some(\"user_9d8e7f\".to_string()),\n    },\n};\n\nlet response = create_poll_vote(&configuration, params).await?;\nprintln!(\"Vote recorded: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

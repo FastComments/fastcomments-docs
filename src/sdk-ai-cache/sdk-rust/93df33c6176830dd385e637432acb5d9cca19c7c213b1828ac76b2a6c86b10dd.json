@@ -1,0 +1,7 @@
+{
+  "method": "delete_poll",
+  "signatureHash": "93df33c6176830dd385e637432acb5d9cca19c7c213b1828ac76b2a6c86b10dd",
+  "generatedAt": "2026-12-03T22:19:47.519Z",
+  "codeExample": "let params = DeletePollParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    comment_id: String::from(\"comment_a83f2b9c-4d1e-4f6a-8b2c-9e7d1f5a3c8b\"),\n};\n\nlet result = delete_poll(&configuration, params).await?;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "createV1PageReact",
+  "signatureHash": "8475231110b0a057de850c3f9b023bd97b9b01b60b6e5d1fb5dba5a3e02d3882",
+  "generatedAt": "2026-12-03T22:19:42.379Z",
+  "codeExample": "let (pageReactResult, httpResponse) = client.createV1PageReact(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  options = CreateV1PageReactOptions()\n)\n\nif pageReactResult.isSome:\n  let pageReact = pageReactResult.get()\n  echo \"Page react created successfully\"\nelse:\n  echo \"Failed to create page react: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_manual_badges",
+  "signatureHash": "2b551da695810d4878cb34b0960ecb68494a7b8fbca159733e9b8261870363d0",
+  "generatedAt": "2026-12-03T22:19:47.586Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetManualBadgesParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    sso: Some(String::from(\"abc123def456\")),\n};\n\nlet badges_response: GetTenantManualBadgesResponse =\n    get_manual_badges(&configuration, params).await?;\n\nfor badge in &badges_response.badges {\n    println!(\"Badge: {} (awarded to {})\", badge.name, badge.user_id);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

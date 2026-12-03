@@ -1,0 +1,7 @@
+{
+  "method": "get_moderator",
+  "signatureHash": "1a7545f91f05c08d939cb6d20e4f8a73502536cf89a3c99df1cd3cbc36adce67",
+  "generatedAt": "2026-12-03T22:19:47.435Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetModeratorParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    id: \"moderator-123456\".to_string(),\n};\n\nlet moderator_response = get_moderator(&configuration, params).await?;\n\nif let Some(status) = moderator_response.status {\n    if status == \"success\" {\n        println!(\n            \"Fetched moderator: {:?}\",\n            moderator_response.moderator\n        );\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

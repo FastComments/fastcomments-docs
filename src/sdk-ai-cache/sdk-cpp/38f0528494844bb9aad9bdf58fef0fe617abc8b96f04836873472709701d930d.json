@@ -1,0 +1,7 @@
+{
+  "method": "undoPageMigrations",
+  "signatureHash": "38f0528494844bb9aad9bdf58fef0fe617abc8b96f04836873472709701d930d",
+  "generatedAt": "2026-12-03T22:19:41.920Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t undoId = U(\"migration-undo-5f4d3c2b1a\");\n\napi->undoPageMigrations(tenantId, undoId)\n    .then([](std::shared_ptr<QueuePageMigrationJobAPIResponse> response) {\n        if (response->getStatus() == U(\"success\")) {\n            std::wcout << U(\"Undo migration job queued\") << std::endl;\n        } else {\n            std::wcout << U(\"Failed to queue undo job\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

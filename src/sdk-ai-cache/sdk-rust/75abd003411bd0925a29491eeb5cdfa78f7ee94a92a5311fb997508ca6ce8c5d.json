@@ -1,0 +1,7 @@
+{
+  "method": "create_v1_page_react",
+  "signatureHash": "75abd003411bd0925a29491eeb5cdfa78f7ee94a92a5311fb997508ca6ce8c5d",
+  "generatedAt": "2026-12-03T22:19:47.538Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = CreateV1PageReactParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    url_id: String::from(\"news/industry-reports\"),\n    title: Some(String::from(\"Industry Reports\")),\n    sso: Some(String::from(\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.user-token\")),\n};\n\nlet created_page: CreateV1PageReact = create_v1_page_react(&configuration, params).await?;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

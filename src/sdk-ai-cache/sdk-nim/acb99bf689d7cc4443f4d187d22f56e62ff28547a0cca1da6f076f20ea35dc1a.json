@@ -1,0 +1,7 @@
+{
+  "method": "createAgentTenant",
+  "signatureHash": "acb99bf689d7cc4443f4d187d22f56e62ff28547a0cca1da6f076f20ea35dc1a",
+  "generatedAt": "2026-12-03T22:19:42.066Z",
+  "codeExample": "let (response, httpResponse) = client.createAgentTenant(\n  createAgentTenantBody = CreateAgentTenantBody(\n    tenantName = \"acme-corp\",\n    adminEmail = \"admin@acmecorp.com\"\n  )\n)\n\nif response.isSome:\n  let tenant = response.get()\n  echo \"Tenant created: \", tenant.repr\nelse:\n  echo \"Failed to create tenant: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

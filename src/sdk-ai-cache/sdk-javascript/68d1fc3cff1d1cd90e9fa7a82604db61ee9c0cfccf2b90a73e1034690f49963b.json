@@ -1,0 +1,7 @@
+{
+  "method": "getQuestionConfigs",
+  "signatureHash": "68d1fc3cff1d1cd90e9fa7a82604db61ee9c0cfccf2b90a73e1034690f49963b",
+  "generatedAt": "2026-12-03T22:19:47.289Z",
+  "codeExample": "const tenantId: string = '52d9dcd1e4b0a1f2c3d4e5f6';\nconst skip: number = 10;\n\nconst response: GetQuestionConfigsResponse = await getQuestionConfigs(tenantId, skip);\n\nconst status: APIStatus = response.status;\nconst configs: APIQuestionConfig[] = response.configs ?? [];\n\nconst firstConfig: APIQuestionConfig | undefined = configs[0];\nif (firstConfig) {\n  const questionText: string = firstConfig.questionText;\n  const isActive: boolean = firstConfig.isActive;\n  const options: APIQuestionConfigOption[] = firstConfig.options;\n  const conditions: QuestionCondition[] = firstConfig.conditions ?? [];\n  const subConditions: SubQuestionCondition[] = firstConfig.subQuestionConditions ?? [];\n  console.log(questionText, isActive, options.length, conditions.length, subConditions.length);\n}\n\nconst defaultResponse: GetQuestionConfigsResponse = await getQuestionConfigs(tenantId);\nconsole.log(defaultResponse.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

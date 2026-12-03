@@ -1,0 +1,7 @@
+{
+  "method": "delete_poll_vote",
+  "signatureHash": "73567d545bcb60adb47de48cc810a761e2b16b4a0b20ae69fe8c5421a8e4bf5e",
+  "generatedAt": "2026-12-03T22:19:47.389Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = DeletePollVoteParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"poll-vote-84a1f9c2\"),\n};\n\nlet response: DeletePollVoteResponse = delete_poll_vote(&configuration, params).await?;\n\nif response.status == ApiStatus::Success {\n    println!(\"Poll vote deleted: {:?}\", response.poll);\n} else {\n    eprintln!(\"Failed to delete poll vote\");\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

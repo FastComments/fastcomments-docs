@@ -1,0 +1,7 @@
+{
+  "method": "getPageLikes",
+  "signatureHash": "78c40a26888a718fa5e75c335f493ddd92364296a1c02019f0a5e7af14702489",
+  "generatedAt": "2026-12-03T22:19:42.273Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t urlId = U(\"https://example.com/blog/my-post\");\n\napi->getPageLikes(tenantId, urlId, boost::optional<PageReactIncludeUserInfo>(PageReactIncludeUserInfo::ALL))\n    .then([](std::shared_ptr<GetPageLikesAPIResponse> response) {\n        if (response->status == U(\"success\")) {\n            std::wcout << U(\"Page likes retrieved:\") << std::endl;\n            for (const auto& like : response->likes) {\n                std::wcout << U(\"User: \") << (like.user ? like.user->name : U(\"Anonymous\")) << std::endl;\n            }\n        } else {\n            std::wcout << U(\"Failed to retrieve page likes\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getPollVote",
+  "signatureHash": "9044fb9141c96578799c57ea6e9020a292fe2521176d2bdcb0773e055a671767",
+  "generatedAt": "2026-12-03T22:19:42.036Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t voteId = U(\"poll-vote-8f2b4c\");\n\napi->getPollVote(tenantId, voteId)\n    .then([](std::shared_ptr<GetPollVoteResponse> response) {\n        if (response != nullptr) {\n            ucout << U(\"Poll vote retrieved successfully.\") << std::endl;\n        }\n    })\n    .then([](pplx::task<void> previousTask) {\n        try {\n            previousTask.get();\n        } catch (const std::exception& e) {\n            ucerr << U(\"Error retrieving poll vote: \") << e.what() << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_batch_jobs",
+  "signatureHash": "669ea68846323ebd663018dc62d5e7991932a2764ac5d410ba75a4386e400abf",
+  "generatedAt": "2026-12-03T22:19:47.617Z",
+  "codeExample": "async fn fetch_batch_jobs() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetBatchJobsParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        status: Some(String::from(\"pending\")),\n        skip: Some(0),\n    };\n\n    let response: GetBatchJobsApiResponse = get_batch_jobs(&configuration, params).await?;\n\n    for job in response.jobs.iter() {\n        println!(\"job: {} ({})\", job.id, job.status);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

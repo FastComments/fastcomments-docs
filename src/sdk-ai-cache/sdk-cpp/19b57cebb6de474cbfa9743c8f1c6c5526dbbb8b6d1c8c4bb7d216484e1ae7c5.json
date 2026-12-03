@@ -1,0 +1,7 @@
+{
+  "method": "votePoll",
+  "signatureHash": "19b57cebb6de474cbfa9743c8f1c6c5526dbbb8b6d1c8c4bb7d216484e1ae7c5",
+  "generatedAt": "2026-12-03T22:19:41.979Z",
+  "codeExample": "VotePollBody votePollBody;\nvotePollBody.setVote(1);\n\nVotePollOptions options;\noptions.setIpHash(L\"a1b2c3d4e5f6\");\n\napi->votePoll(\n    utility::string_t(UT(\"my-tenant-123\")),\n    utility::string_t(UT(\"comment-8f3a2b1c\")),\n    votePollBody,\n    options\n).then([](std::shared_ptr<VotePollResponse> response) {\n    ucout << UT(\"Poll vote recorded, new totals: \") << response->toString() << std::endl;\n});",
+  "model": "zai-org/GLM-5.3-Flash"
+}

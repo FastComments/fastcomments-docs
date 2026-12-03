@@ -1,0 +1,7 @@
+{
+  "method": "create_email_template",
+  "signatureHash": "de5b3b545e25f96fb5979de77484833ebe0975dbe6242291c0a52d7cebdda547",
+  "generatedAt": "2026-12-03T22:19:48.120Z",
+  "codeExample": "let params = CreateEmailTemplateParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_email_template_body: models::CreateEmailTemplateBody {\n        name: \"New Comment Notification\".to_string(),\n        email_template_type: \"new-comment\".to_string(),\n        template: models::ApiCustomEmailTemplate {\n            subject: \"You have a new comment on {{ page_url }}\".to_string(),\n            body: \"<p>Hi {{ user_name }}, a new comment was posted!</p>\".to_string(),\n            from_email: \"notifications@acme-corp.com\".to_string(),\n            from_name: Some(\"Acme Corp Comments\".to_string()),\n        },\n    },\n};\n\nlet response = create_email_template(&configuration, params).await?;\nprintln!(\"Created template with status: {:?}\", response.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

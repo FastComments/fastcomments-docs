@@ -1,0 +1,7 @@
+{
+  "method": "deleteV1PageReact",
+  "signatureHash": "a572efa35c5d6d74983e8359dfffd5baf4f92dd35bf0cff81c7bc4298a36fae3",
+  "generatedAt": "2026-12-03T22:19:42.051Z",
+  "codeExample": "let (response, httpResponse) = client.deleteV1PageReact(\n  tenantId = \"my-tenant-123\",\n  urlId = \"news/article-title\",\n  sso = \"\"\n)\n\nif response.isSome:\n  echo \"Page react deleted: \", response.get()\nelse:\n  echo \"Failed to delete page react: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

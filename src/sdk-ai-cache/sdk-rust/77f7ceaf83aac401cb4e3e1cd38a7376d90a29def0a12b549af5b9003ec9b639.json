@@ -1,0 +1,7 @@
+{
+  "method": "get_question_result",
+  "signatureHash": "77f7ceaf83aac401cb4e3e1cd38a7376d90a29def0a12b549af5b9003ec9b639",
+  "generatedAt": "2026-12-03T22:19:48.520Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetQuestionResultParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"poll-8932-user-satisfaction\"),\n};\n\nmatch get_question_result(&configuration, params).await {\n    Ok(GetQuestionResultResponse { status: ApiStatus::SUCCESS, question_result }) => {\n        if let Some(result) = question_result {\n            println!(\"Question results: {:?}\", result);\n        } else {\n            println!(\"No question result returned\");\n        }\n    }\n    Ok(response) => println!(\"Request returned non-success status: {:?}\", response.status),\n    Err(error) => eprintln!(\"Failed to fetch question result: {}\", error),\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getQuestionResult",
+  "signatureHash": "36e07a757fb1f2f327203a53dfb2412cab7b70b676025e2a87990fd02eef3688",
+  "generatedAt": "2026-12-03T22:19:46.780Z",
+  "codeExample": "const tenantId: string = 'fastcomments-prod';\nconst questionId: string = 'qst_9f8e7d6c5b4a';\n\nconst result: GetQuestionResultResponse = await getQuestionResult(tenantId, questionId);\n\nconst status: APIStatus = result.status;\nconst questionResult: APIQuestionResult | undefined = result.questionResult;\nconst totalResponses: number = questionResult?.total ?? 0;\n\nif (questionResult) {\n  for (const item: MetaItem of questionResult.results) {\n    console.log(`Answer: ${item.answer}, Count: ${item.count}`);\n  }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

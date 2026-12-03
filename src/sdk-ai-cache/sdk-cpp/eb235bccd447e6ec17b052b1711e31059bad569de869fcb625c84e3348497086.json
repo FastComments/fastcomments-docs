@@ -1,0 +1,7 @@
+{
+  "method": "getBatchJob",
+  "signatureHash": "eb235bccd447e6ec17b052b1711e31059bad569de869fcb625c84e3348497086",
+  "generatedAt": "2026-12-03T22:19:42.008Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t batchJobId = U(\"batch-job-abc-789\");\n\napi->getBatchJob(tenantId, batchJobId)\n    .then([](std::shared_ptr<GetBatchJobAPIResponse> response) {\n        if (response && response->status == U(\"success\")) {\n            const auto& job = response->batchJob;\n            std::wcout << U(\"Batch job status: \") << job->status << std::endl;\n            std::wcout << U(\"Items processed: \") << job->itemsProcessed << std::endl;\n        } else {\n            std::wcout << U(\"Failed to retrieve batch job\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

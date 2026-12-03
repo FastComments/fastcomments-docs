@@ -1,0 +1,7 @@
+{
+  "method": "get_event_log",
+  "signatureHash": "4576d422030e514b17afac6176e0b7af06a2f4f69426890a6ebace423d9fabe6",
+  "generatedAt": "2026-12-03T22:19:48.389Z",
+  "codeExample": "async fn fetch_latest_events(configuration: &configuration::Configuration) -> Result<(), Error> {\n    let params = GetEventLogParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        url_id: String::from(\"news/article-2024-launch\"),\n        user_id_ws: String::from(\"ws-user-88231\"),\n        start_time: 1735689600,\n        end_time: Some(1735776000),\n    };\n\n    let response: GetEventLogResponse = get_event_log(configuration, params).await?;\n\n    for entry in response.events.iter() {\n        println!(\"event: {} at {}\", entry.event_type, entry.timestamp);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

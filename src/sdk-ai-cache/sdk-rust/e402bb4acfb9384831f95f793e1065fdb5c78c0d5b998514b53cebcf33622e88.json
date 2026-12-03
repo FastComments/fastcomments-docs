@@ -1,0 +1,7 @@
+{
+  "method": "get_page_reacts",
+  "signatureHash": "e402bb4acfb9384831f95f793e1065fdb5c78c0d5b998514b53cebcf33622e88",
+  "generatedAt": "2026-12-03T22:19:47.676Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetPageReactsParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    url_id: String::from(\"news/announcements\"),\n    include_user_info: Some(models::PageReactIncludeUserInfo::True),\n};\n\nlet response = get_page_reacts(&configuration, params).await?;\n\nprintln!(\n    \"Total reacts: {}\",\n    response\n        .page_reacts\n        .as_ref()\n        .map(|r| r.total_count.unwrap_or(0))\n        .unwrap_or(0)\n);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

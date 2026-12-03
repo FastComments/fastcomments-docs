@@ -1,0 +1,7 @@
+{
+  "method": "getTenantUsers",
+  "signatureHash": "cce85c7a0359f5a896def262959ccd834d7f1036022f675f417ac961b234593a",
+  "generatedAt": "2026-12-03T22:19:46.201Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\n// Call with required parameter only\nconst response: GetTenantUsersResponse = await getTenantUsers(tenantId);\n\n// Call with optional skip parameter\nconst paginatedResponse: GetTenantUsersResponse = await getTenantUsers(tenantId, 10);\n\nconsole.log(`Fetched ${paginatedResponse.users?.length ?? 0} tenant users`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

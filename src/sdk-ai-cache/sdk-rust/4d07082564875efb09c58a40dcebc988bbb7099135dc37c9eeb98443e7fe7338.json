@@ -1,0 +1,7 @@
+{
+  "method": "create_moderator",
+  "signatureHash": "4d07082564875efb09c58a40dcebc988bbb7099135dc37c9eeb98443e7fe7338",
+  "generatedAt": "2026-12-03T22:19:48.094Z",
+  "codeExample": "let create_moderator_body = models::CreateModeratorBody {\n    email: String::from(\"jane.doe@acme-corp.com\"),\n    name: Some(String::from(\"Jane Doe\")),\n    password: Some(String::from(\"S3cureP@ssw0rd!\")),\n    verify_url_root: Some(String::from(\"https://acme-corp.com/comments\")),\n};\n\nlet params = CreateModeratorParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    create_moderator_body,\n};\n\nlet response: CreateModeratorResponse = create_moderator(&configuration, params).await?;\n\nif response.status == models::ApiStatus::Success {\n    let moderator = response.moderator.unwrap();\n    println!(\"Created moderator: {}\", moderator.email);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

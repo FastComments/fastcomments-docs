@@ -1,0 +1,7 @@
+{
+  "method": "createQuestionResult",
+  "signatureHash": "dcbd464b691fef9ba3c5b8e0d4ce8af9037c2293cb4438b3b37c62ea71923b28",
+  "generatedAt": "2026-12-03T22:19:47.047Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst createQuestionResultBody: CreateQuestionResultBody = {\n  questionId: 'q-9921',\n  userId: 'user_5f2e88c1',\n  answer: 'Very satisfied',\n  meta: {\n    source: 'survey-widget' as MetaItem extends never ? string : string,\n    sessionId: 'sess_8d21f0'\n  } as { [key: string]: MetaItem }\n} as CreateQuestionResultBody;\n\nconst response: CreateQuestionResultResponse = await createQuestionResult(\n  tenantId,\n  createQuestionResultBody\n);\n\nconsole.log(response.status === APIStatus.SUCCESS ? 'Result saved' : 'Failed');",
+  "model": "zai-org/GLM-5.3-Flash"
+}

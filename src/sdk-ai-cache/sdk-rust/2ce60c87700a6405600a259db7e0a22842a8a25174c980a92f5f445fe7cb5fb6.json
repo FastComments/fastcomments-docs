@@ -1,0 +1,7 @@
+{
+  "method": "patch_poll",
+  "signatureHash": "2ce60c87700a6405600a259db7e0a22842a8a25174c980a92f5f445fe7cb5fb6",
+  "generatedAt": "2026-12-03T22:19:48.797Z",
+  "codeExample": "async fn update_poll_example() -> Result<(), Error> {\n    let patch = models::CommentPollPatch {\n        question: Some(\"Which feature should we build next?\".to_string()),\n        options: Some(vec![\n            models::CommentPollOption {\n                id: Some(\"opt-dark-mode\".to_string()),\n                text: Some(\"Dark mode theming\".to_string()),\n                vote_count: Some(142),\n            },\n            models::CommentPollOption {\n                id: Some(\"opt-export\".to_string()),\n                text: Some(\"CSV data export\".to_string()),\n                vote_count: Some(87),\n            },\n        ]),\n        allow_multiple_answers: Some(false),\n        ends_at: Some(\"2024-12-31T23:59:59Z\".to_string()),\n    };\n\n    let params = PatchPollParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        comment_id: \"comment_9f2a1b3c\".to_string(),\n        comment_poll_patch: patch,\n    };\n\n    let response: SavePollResponse = patch_poll(&configuration, params).await?;\n    if response.status == \"success\" {\n        println!(\"Poll updated for comment {}\", params.comment_id);\n    }\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

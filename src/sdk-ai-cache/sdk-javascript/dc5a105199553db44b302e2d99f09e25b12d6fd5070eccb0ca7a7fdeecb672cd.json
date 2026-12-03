@@ -1,0 +1,7 @@
+{
+  "method": "createUserBadge",
+  "signatureHash": "dc5a105199553db44b302e2d99f09e25b12d6fd5070eccb0ca7a7fdeecb672cd",
+  "generatedAt": "2026-12-03T22:19:46.717Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst createUserBadgeParams: CreateUserBadgeParams = {\n  userId: 'user_789xyz',\n  badgeId: 'top_commenter_2024',\n  awardedAt: '2024-06-15T14:30:00Z',\n  notificationMessage: 'You earned the Top Commenter badge for 2024!'\n};\n\nconst response: APICreateUserBadgeResponse = await createUserBadge(tenantId, createUserBadgeParams);\n\nconst badge: APIUserBadge = response.userBadge;\nconst requestSucceeded: boolean = response.status === 'success';\n\nif (requestSucceeded) {\n  console.log(`Badge created: ${badge.badgeId} for user ${badge.userId}`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

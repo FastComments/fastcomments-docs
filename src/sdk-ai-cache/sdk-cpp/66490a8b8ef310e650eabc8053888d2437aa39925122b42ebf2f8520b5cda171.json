@@ -1,0 +1,7 @@
+{
+  "method": "getPoll",
+  "signatureHash": "66490a8b8ef310e650eabc8053888d2437aa39925122b42ebf2f8520b5cda171",
+  "generatedAt": "2026-12-03T22:19:42.140Z",
+  "codeExample": "utility::string_t tenantId = utility::conversions::to_string_t(\"my-tenant-123\");\nutility::string_t commentId = utility::conversions::to_string_t(\"comment-8f3a2b\");\n\napi->getPoll(tenantId, commentId)\n    .then([](std::shared_ptr<GetPollResponse> response) {\n        if (response != nullptr) {\n            ucout << U(\"Poll retrieved successfully.\") << std::endl;\n        }\n    })\n    .then([](pplx::task<void> previousTask) {\n        try {\n            previousTask.get();\n        } catch (const std::exception& e) {\n            ucerr << U(\"Error: \") << e.what() << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "getUserBadge",
+  "signatureHash": "43991c996a77851356d567c4bc998e30811fd8c1e2c8173134b07a6ddfc08fc3",
+  "generatedAt": "2026-12-03T22:19:46.476Z",
+  "codeExample": "const tenantId: string = '5a2d4e8f9b1c2d3e4f5a6b7c';\nconst badgeId: string = 'badge-top-commenter-2024';\n\nconst response: APIGetUserBadgeResponse = await getUserBadge(tenantId, badgeId);\n\nconst badge: APIUserBadge = response.badge;\nconsole.log(`Badge: ${badge.name}, awarded on ${badge.awardedDate}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

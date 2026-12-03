@@ -1,0 +1,7 @@
+{
+  "method": "getWebhookSamplePayloads",
+  "signatureHash": "ea099d0c767da83daaf38f402618ac86c1a9c66d58258b6cbdce1ccc772b2766",
+  "generatedAt": "2026-12-03T22:19:42.082Z",
+  "codeExample": "let (response, httpResponse) = client.getWebhookSamplePayloads(\n  tenantId = \"my-tenant-123\",\n  options = GetWebhookSamplePayloadsOptions()\n)\n\nif response.isSome:\n  let samplePayloads = response.get()\n  echo \"Sample payloads retrieved successfully\"\n  echo samplePayloads\nelse:\n  echo \"Failed to retrieve sample payloads\"\n  echo httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

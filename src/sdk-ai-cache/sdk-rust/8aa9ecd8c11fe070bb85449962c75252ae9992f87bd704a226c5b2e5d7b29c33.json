@@ -1,0 +1,7 @@
+{
+  "method": "get_user_badge_progress_list",
+  "signatureHash": "8aa9ecd8c11fe070bb85449962c75252ae9992f87bd704a226c5b2e5d7b29c33",
+  "generatedAt": "2026-12-03T22:19:47.846Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetUserBadgeProgressListParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    user_id: Some(\"user-8f3a2b7c\".to_string()),\n    limit: Some(25.0),\n    skip: Some(0.0),\n};\n\nlet response = get_user_badge_progress_list(&configuration, params).await?;\n\nif let Some(badge_progress) = &response.badges {\n    for badge in badge_progress {\n        println!(\"Badge: {} - Progress: {}/{}\", badge.badge_id, badge.current_count, badge.required_count);\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

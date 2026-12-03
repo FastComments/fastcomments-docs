@@ -1,0 +1,7 @@
+{
+  "method": "addHashTag",
+  "signatureHash": "dab921443ec9cbea5f7282e411ad54b0fde0d320bf02a30792183e4b3bcb09fc",
+  "generatedAt": "2026-12-03T22:19:47.190Z",
+  "codeExample": "// Create a hashtag for a tenant\nconst tenantId: string = '5a9d3d2c7b6f4e001234abcd';\n\nconst createHashTagBody: CreateHashTagBody = {\n  hashTag: {\n    tag: 'product-updates',\n    url: 'https://www.fastcomments.com/blog/product-updates'\n  }\n};\n\nconst response: CreateHashTagResponse = await addHashTag(tenantId, createHashTagBody);\n\n// Check the resulting status\nconst createdTag: APIHashTag | undefined = response.hashTag;\nif (createdTag) {\n  console.log(`Created hashtag: ${createdTag.tag}`);\n}\n\n// Optional: call without the create body to use defaults\nconst defaultResponse: CreateHashTagResponse = await addHashTag(tenantId);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

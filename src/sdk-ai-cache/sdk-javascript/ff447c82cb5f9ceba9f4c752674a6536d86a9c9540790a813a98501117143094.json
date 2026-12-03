@@ -1,0 +1,7 @@
+{
+  "method": "createTenantUser",
+  "signatureHash": "ff447c82cb5f9ceba9f4c752674a6536d86a9c9540790a813a98501117143094",
+  "generatedAt": "2026-12-03T22:19:47.378Z",
+  "codeExample": "const tenantId: string = \"5a2fe910c45f3a4b8c9d0e1f\";\n\nconst createTenantUserBody: CreateTenantUserBody = {\n  email: \"jane.smith@acmecorp.com\",\n  name: \"Jane Smith\",\n  password: \"S3cureP@ssw0rd!\",\n  role: \"admin\",\n  ssoId: \"sso-jane-8837\",\n  avatar: \"https://cdn.acmecorp.com/avatars/jane.png\",\n  notifyOnModeration: true,\n  digestEmailFrequency: DigestEmailFrequency.DAILY,\n  verified: true\n};\n\nconst response: CreateTenantUserResponse = await createTenantUser(tenantId, createTenantUserBody);\n\nif (response.status === APIStatus.SUCCESS) {\n  const createdUser: APITenantUser = response.tenantUser;\n  console.log(`Created user ${createdUser.name} (${createdUser.email})`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

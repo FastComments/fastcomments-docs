@@ -1,0 +1,7 @@
+{
+  "method": "get_comments_for_user",
+  "signatureHash": "7cc8cf3bb984db4723e1ed00751712dc5be997033208960a7d1d8ed15a5a577e",
+  "generatedAt": "2026-12-03T22:19:48.118Z",
+  "codeExample": "let params = GetCommentsForUserParams {\n    user_id: Some(String::from(\"user-48210\")),\n    direction: Some(models::SortDirections::Desc),\n    replies_to_user_id: Some(String::from(\"user-19543\")),\n    page: Some(1.0),\n    includei10n: Some(true),\n    locale: Some(String::from(\"en-US\")),\n    is_crawler: Some(false),\n};\n\nlet response: GetCommentsForUserResponse = get_comments_for_user(&configuration, params).await?;\n\nfor comment in &response.comments {\n    println!(\"Comment {} by {}: {}\", comment.id, comment.user_id, comment.comment_html);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

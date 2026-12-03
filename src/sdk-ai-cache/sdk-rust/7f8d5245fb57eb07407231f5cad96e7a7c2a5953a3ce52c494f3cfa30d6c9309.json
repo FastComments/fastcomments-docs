@@ -1,0 +1,7 @@
+{
+  "method": "get_question_config",
+  "signatureHash": "7f8d5245fb57eb07407231f5cad96e7a7c2a5953a3ce52c494f3cfa30d6c9309",
+  "generatedAt": "2026-12-03T22:19:47.697Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetQuestionConfigParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    id: String::from(\"q-8f3b2c1a\"),\n};\n\nlet question_config = get_question_config(&configuration, params).await?;\n\nprintln!(\"Question: {}\", question_config.question.unwrap_or_default());\nprintln!(\"Status: {:?}\", question_config.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

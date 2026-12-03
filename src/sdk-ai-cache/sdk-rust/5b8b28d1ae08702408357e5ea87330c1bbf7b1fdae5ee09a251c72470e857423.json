@@ -1,0 +1,7 @@
+{
+  "method": "vote_poll",
+  "signatureHash": "5b8b28d1ae08702408357e5ea87330c1bbf7b1fdae5ee09a251c72470e857423",
+  "generatedAt": "2026-12-03T22:19:48.014Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = VotePollParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    comment_id: \"comment_abc123\".to_string(),\n    vote_poll_body: models::VotePollBody {\n        option_id: \"poll_option_2\".to_string(),\n    },\n    url_id: Some(\"/news/article\".to_string()),\n    broadcast_id: Some(\"broadcast_12345\".to_string()),\n    sso: Some(\"sso-token-xyz\".to_string()),\n};\n\nlet response: VotePollResponse = vote_poll(&configuration, params).await?;\n\nif let Some(poll) = response.comment_poll {\n    for option in poll.options {\n        println!(\"Option {}: {} votes\", option.label, option.vote_count);\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

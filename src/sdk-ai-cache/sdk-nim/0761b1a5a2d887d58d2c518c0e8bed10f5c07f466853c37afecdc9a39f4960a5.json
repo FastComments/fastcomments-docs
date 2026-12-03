@@ -1,0 +1,7 @@
+{
+  "method": "getBatchJobs",
+  "signatureHash": "0761b1a5a2d887d58d2c518c0e8bed10f5c07f466853c37afecdc9a39f4960a5",
+  "generatedAt": "2026-12-03T22:19:41.913Z",
+  "codeExample": "let (response, httpResponse) = client.getBatchJobs(\n  tenantId = \"my-tenant-123\"\n)\n\nif response.isSome:\n  for job in response.get().jobs:\n    echo \"Job ID: \", job.id\nelse:\n  echo \"No batch jobs found\"",
+  "model": "zai-org/GLM-5.3-Flash"
+}

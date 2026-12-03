@@ -1,0 +1,7 @@
+{
+  "method": "createEmailTemplate",
+  "signatureHash": "e104158efd2bb473fe5eb6959007f1bf8722cbd7d402af7ef6f3d0d40edededc",
+  "generatedAt": "2026-12-03T22:19:46.696Z",
+  "codeExample": "const tenantId: string = '5a2f8c9e1b3d4f6a7b8c9d0e';\n\nconst createEmailTemplateBody: CreateEmailTemplateBody = {\n  name: 'New Comment Notification',\n  template: 'Hi {{commenterName}}, a new comment was posted on {{pageTitle}}: {{commentContents}}',\n  subject: 'New comment on {{pageTitle}}',\n  fromName: 'MyBlog Notifications',\n  fromEmail: 'notifications@myblog.com',\n  isDefaultForNewComments: true\n};\n\nconst response: CreateEmailTemplateResponse = await createEmailTemplate(tenantId, createEmailTemplateBody);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

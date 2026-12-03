@@ -1,0 +1,7 @@
+{
+  "method": "delete_v1_page_react",
+  "signatureHash": "c0ea8dc574d096df397eacb3fe703411f76aa1a5dc71c52941f7b6333d0a9f14",
+  "generatedAt": "2026-12-03T22:19:47.796Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = DeleteV1PageReactParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    url_id: \"news/article-12345\".to_string(),\n    sso: Some(\"eyJhbGciOiJIUzI1NiJ9.user-session-token\".to_string()),\n};\n\nlet deleted_page_reaction = delete_v1_page_react(&configuration, params).await?;\nprintln!(\"Page reaction deleted: {:?}\", deleted_page_reaction);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

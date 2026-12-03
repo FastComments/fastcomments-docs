@@ -1,0 +1,7 @@
+{
+  "method": "getPendingWebhookEvents",
+  "signatureHash": "5e11ac24188b70574803a5260a906a43452ecabdc97b47791cc48df2e0505a09",
+  "generatedAt": "2026-12-03T22:19:46.812Z",
+  "codeExample": "const tenantId: string = 'abc123def456';\n\nconst response: GetPendingWebhookEventsResponse = await getPendingWebhookEvents(tenantId, {\n    commentId: 'cmt_8842f0a1',\n    eventType: 'comment-created',\n    attemptCountGT: 2,\n    skip: 0\n});\n\nconst status: APIStatus = response.status;\nconst events: APIPendingWebhookEvent[] = response.events;\n\nfor (const event of events) {\n    const comment: APIPendingWebhookEventComment = event.comment;\n    console.log(`Event ${event.id} for comment ${comment.rawValue} (attempts: ${event.attemptCount})`);\n}\n\n// Fetch all pending events without filters\nconst allResponse: GetPendingWebhookEventsResponse = await getPendingWebhookEvents(tenantId);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

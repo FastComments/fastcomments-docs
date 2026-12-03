@@ -1,0 +1,7 @@
+{
+  "method": "get_tenant",
+  "signatureHash": "3a8c8c0d992ca67931299fe75129b67e48b4c6089a50b38d7ea35f6e26e690a6",
+  "generatedAt": "2026-12-03T22:19:47.857Z",
+  "codeExample": "let tenant_id: String = String::from(\"acme-corp-tenant\");\nlet site_id: String = String::from(\"blog-prod-001\");\n\nlet params: GetTenantParams = GetTenantParams {\n    tenant_id,\n    id: site_id,\n};\n\nlet configuration: configuration::Configuration = configuration::Configuration::default();\n\nlet tenant_response: GetTenantResponse = get_tenant(&configuration, params).await?;\n\nlet status: Option<String> = tenant_response.status;\nlet tenant: ApiTenant = tenant_response.tenant.unwrap();\n\nprintln!(\"Tenant name: {}\", tenant.name.unwrap_or_default());\nprintln!(\"Status: {}\", status.unwrap_or_default());",
+  "model": "zai-org/GLM-5.3-Flash"
+}

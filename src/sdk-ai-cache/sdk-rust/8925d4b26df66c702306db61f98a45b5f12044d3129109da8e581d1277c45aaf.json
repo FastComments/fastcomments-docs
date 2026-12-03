@@ -1,0 +1,7 @@
+{
+  "method": "get_v2_page_react_users",
+  "signatureHash": "8925d4b26df66c702306db61f98a45b5f12044d3129109da8e581d1277c45aaf",
+  "generatedAt": "2026-12-03T22:19:47.952Z",
+  "codeExample": "async fn fetch_page_react_users() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetV2PageReactUsersParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        url_id: \"news/article-42\".to_string(),\n        id: \"48f2b3a7c9e1\".to_string(),\n        sso: Some(\"user-6f3d1a\".to_string()),\n    };\n\n    let response = get_v2_page_react_users(&configuration, params).await?;\n    println!(\" Retrieved {} page react users\", response.users.len());\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

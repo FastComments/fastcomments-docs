@@ -1,0 +1,7 @@
+{
+  "method": "addPage",
+  "signatureHash": "9550865ef1139d0089ff6b1aa9e879161c3ea94a5a92088d8f0ec4fc3278a5c6",
+  "generatedAt": "2026-12-03T22:19:46.731Z",
+  "codeExample": "const tenantId: string = 'abc123productdemo';\n\nconst createAPIPageData: CreateAPIPageData = {\n  url: 'https://example-blog.com/posts/understanding-typescript-generics',\n  title: 'Understanding TypeScript Generics',\n  description: 'A deep dive into generics in TypeScript',\n  urlId: 'understanding-typescript-generics',\n  breadcrumb: 'Blog > TypeScript > Generics',\n  htmlSafeTitle: 'understanding-typescript-generics'\n};\n\nconst response: AddPageAPIAPIResponse = await addPage(tenantId, createAPIPageData);\nconst page: APIPage = response.page;\nconsole.log(`Created page ${page.urlId} with status ${response.status}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

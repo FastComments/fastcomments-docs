@@ -1,0 +1,7 @@
+{
+  "method": "get_notifications",
+  "signatureHash": "bb1b8dccaebe735d6028ab8a366268396f1b42ab40fadbcb2dc2e05fbb0c9973",
+  "generatedAt": "2026-12-03T22:19:47.629Z",
+  "codeExample": "let params = GetNotificationsParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    user_id: Some(\"user_88273\".to_string()),\n    url_id: Some(\"news/article\".to_string()),\n    from_comment_id: Some(\"comment_52910\".to_string()),\n    viewed: Some(false),\n    skip: Some(0.0),\n};\n\nlet notifications = get_notifications(&configuration, params).await?;\n\nfor notification in notifications.notifications.iter() {\n    println!(\"Notification {}: {:?}\", notification.id, notification.notification_type);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

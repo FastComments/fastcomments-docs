@@ -1,0 +1,7 @@
+{
+  "method": "createWebhook",
+  "signatureHash": "d2f1b647706181431f21cdf8077bbc1bca7a9d2b5cfece4d2412e618f376aa83",
+  "generatedAt": "2026-12-03T22:19:41.858Z",
+  "codeExample": "CreateWebhookParams params;\nparams.url = utility::string_t(U(\"https://mysite.com/api/fastcomments-webhook\"));\nparams.event = utility::string_t(U(\"new-comment\"));\n\napi->createWebhook(utility::string_t(U(\"my-tenant-123\")), params)\n    .then([](std::shared_ptr<CreateWebhookResponse> response) {\n        if (response) {\n            utility::cout_t << U(\"Webhook created: \")\n                            << response->id << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

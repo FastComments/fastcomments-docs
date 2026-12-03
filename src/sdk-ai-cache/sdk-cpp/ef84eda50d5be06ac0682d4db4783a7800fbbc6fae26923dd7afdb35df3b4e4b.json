@@ -1,0 +1,7 @@
+{
+  "method": "getV2PageReactUsers",
+  "signatureHash": "ef84eda50d5be06ac0682d4db4783a7800fbbc6fae26923dd7afdb35df3b4e4b",
+  "generatedAt": "2026-12-03T22:19:42.631Z",
+  "codeExample": "utility::string_t tenantId = U(\"my-tenant-123\");\nutility::string_t urlId = U(\"https://myblog.com/posts/react-getting-started\");\nutility::string_t id = U(\"comment-987654321\");\nboost::optional<utility::string_t> sso = utility::string_t(U(\"verified:sso:token-abc123\"));\n\napi->getV2PageReactUsers(tenantId, urlId, id, sso)\n    .then([](pplx::task<std::shared_ptr<GetV2PageReactUsersResponse>> task) {\n        try {\n            auto response = task.get();\n            if (response->getStatus() == GetV2PageReactUsersResponse::SUCCESS) {\n                for (const auto& user : response->getUsers()) {\n                    std::wcout << U(\"User ID: \") << user.getId() << std::endl;\n                    std::wcout << U(\"Username: \") << user.getUsername() << std::endl;\n                }\n            }\n        } catch (const std::exception& e) {\n            std::cerr << U(\"Error: \") << e.what() << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

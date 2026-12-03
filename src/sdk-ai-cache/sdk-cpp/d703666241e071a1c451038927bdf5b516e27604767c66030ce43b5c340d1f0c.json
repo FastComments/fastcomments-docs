@@ -1,0 +1,7 @@
+{
+  "method": "createV2PageReact",
+  "signatureHash": "d703666241e071a1c451038927bdf5b516e27604767c66030ce43b5c340d1f0c",
+  "generatedAt": "2026-12-03T22:19:42.051Z",
+  "codeExample": "CreateV2PageReactOptions options;\noptions.setResultType(utility::conversions::to_string_t(\"emoji\"));\n\napi->createV2PageReact(\n    utility::conversions::to_string_t(\"my-tenant-123\"),\n    utility::conversions::to_string_t(\"https://example.com/blog/my-post\"),\n    utility::conversions::to_string_t(\"post-123-comment-456\"),\n    options\n).then([](std::shared_ptr<CreateV1PageReact> result) {\n    if (result) {\n        ucout << U(\"Page react created successfully\") << std::endl;\n    }\n}).wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

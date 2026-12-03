@@ -1,0 +1,7 @@
+{
+  "method": "updateQuestionConfig",
+  "signatureHash": "78bc3be50b0b8764bfb1912c500582c42c087a88ba6d93624e09a58a6427ddd7",
+  "generatedAt": "2026-12-03T22:19:47.321Z",
+  "codeExample": "const tenantId: string = '5a7c9f1e2b3d4a6789012345';\n\nconst updateBody: UpdateQuestionConfigBody = {\n  question: 'What language do you prefer?',\n  type: 'single-select',\n  customOptions: [\n    { text: 'TypeScript', order: 1 },\n    { text: 'JavaScript', order: 2 }\n  ],\n  subQuestions: [\n    {\n      question: 'Why do you prefer it?',\n      type: 'text',\n      condition: {\n        operator: 'equals' as QuestionConditionOperator,\n        questionId: 'q1',\n        answer: 'TypeScript'\n      } as QuestionCondition\n    }\n  ]\n};\n\nconst result: APIEmptyResponse = await updateQuestionConfig(\n  tenantId,\n  '6f8d2c1a9b0e4f5678901234',\n  updateBody\n);\n\nconsole.log(result.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

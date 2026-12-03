@@ -1,0 +1,7 @@
+{
+  "method": "createPollVote",
+  "signatureHash": "9e67fa0f3cffe8349bc85ada4ad52c51d86dda723c04fc6bd41b05dab0b6fcc6",
+  "generatedAt": "2026-12-03T22:19:41.949Z",
+  "codeExample": "CreatePollVoteBody pollVoteBody;\npollVoteBody.setPollId(U(\"poll-abc123\"));\npollVoteBody.setOptionId(U(\"option-456\"));\npollVoteBody.setVisitorId(U(\"visitor-7890\"));\n\napi->createPollVote(U(\"my-tenant-123\"), pollVoteBody)\n    .then([](std::shared_ptr<CreatePollVoteResponse> response)\n    {\n        if (response->getStatus() == U(\"success\"))\n        {\n            std::wcout << U(\"Vote recorded successfully.\") << std::endl;\n        }\n        else\n        {\n            std::wcout << U(\"Vote failed.\") << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

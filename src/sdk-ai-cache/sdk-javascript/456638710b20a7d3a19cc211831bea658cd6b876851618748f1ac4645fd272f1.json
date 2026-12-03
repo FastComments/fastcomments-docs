@@ -1,0 +1,7 @@
+{
+  "method": "getSSOUserById",
+  "signatureHash": "456638710b20a7d3a19cc211831bea658cd6b876851618748f1ac4645fd272f1",
+  "generatedAt": "2026-12-03T22:19:46.238Z",
+  "codeExample": "const tenantId: string = 'abc123456';\nconst ssoUserId: string = 'user_98765';\n\nconst response: GetSSOUserByIdAPIResponse = await getSSOUserById(tenantId, ssoUserId);\n\nconst user: APISSOUser | undefined = response.user;\nif (user) {\n  console.log(`SSO user email: ${user.email}`);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_global_event_log",
+  "signatureHash": "320bc1edc09bddc9a2f67a668f9d8771e194d590540a4dc79743b6cd17398b76",
+  "generatedAt": "2026-12-03T22:19:47.679Z",
+  "codeExample": "async fn fetch_global_event_log(\n    configuration: &configuration::Configuration,\n) -> Result<GetEventLogResponse, Error> {\n    let params = GetGlobalEventLogParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        url_id: String::from(\"news/quarterly-earnings-report\"),\n        user_id_ws: String::from(\"user-ws-8f3a2b\"),\n        start_time: 1717200000000_i64,\n        end_time: Some(1717286400000_i64),\n    };\n\n    let response = get_global_event_log(configuration, params).await?;\n\n    Ok(response)\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_poll_vote",
+  "signatureHash": "42d7c3ba228f315c538fbdd6ab165e6d7d6ea041a89e1cf7c60489ce490097d4",
+  "generatedAt": "2026-12-03T22:19:47.909Z",
+  "codeExample": "async fn fetch_poll_vote_example() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetPollVoteParams {\n        tenant_id: String::from(\"acme-corp-tenant\"),\n        id: String::from(\"vote-9f8a2b3c4d5e\"),\n    };\n\n    let response: GetPollVoteResponse = get_poll_vote(&configuration, params).await?;\n\n    if let Some(vote) = response.vote {\n        println!(\"Poll vote status: {:?}\", response.status);\n        println!(\"Poll ID: {}\", vote.poll_id.unwrap_or_default());\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

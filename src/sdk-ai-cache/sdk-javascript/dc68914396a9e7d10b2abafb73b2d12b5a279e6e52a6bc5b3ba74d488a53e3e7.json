@@ -1,0 +1,7 @@
+{
+  "method": "getModerator",
+  "signatureHash": "dc68914396a9e7d10b2abafb73b2d12b5a279e6e52a6bc5b3ba74d488a53e3e7",
+  "generatedAt": "2026-12-03T22:19:46.601Z",
+  "codeExample": "const tenantId: string = '5a1e0f1e2b34e300014a6d32';\nconst moderatorId: string = 'mod_8f4b9c2d1a7e';\n\nconst response: GetModeratorResponse = await getModerator(tenantId, moderatorId);\n\nconst status: APIStatus = response.status;\nconst moderator: APIModerator = response.moderator;\n\nconsole.log(`Moderator ${moderator.name} loaded with status: ${status}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

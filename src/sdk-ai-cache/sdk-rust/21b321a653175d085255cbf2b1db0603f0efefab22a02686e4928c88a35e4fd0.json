@@ -1,0 +1,7 @@
+{
+  "method": "create_agent_tenant",
+  "signatureHash": "21b321a653175d085255cbf2b1db0603f0efefab22a02686e4928c88a35e4fd0",
+  "generatedAt": "2026-12-03T22:19:47.564Z",
+  "codeExample": "let body = models::CreateAgentTenantBody {\n    name: Some(\"acme-corp-support\".to_string()),\n    domain: Some(\"support.acme-corp.com\".to_string()),\n    plan: Some(\"enterprise\".to_string()),\n    contact_email: Some(\"admin@acme-corp.com\".to_string()),\n    status: Some(models::ApiStatus::Active),\n};\n\nlet params = CreateAgentTenantParams {\n    create_agent_tenant_body: body,\n};\n\nlet response: CreateAgentTenantResponse = create_agent_tenant(&configuration, params).await?;\n\nprintln!(\"Agent tenant created: {:?}\", response);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

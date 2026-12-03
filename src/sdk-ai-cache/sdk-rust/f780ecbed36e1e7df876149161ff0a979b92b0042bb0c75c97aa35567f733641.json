@@ -1,0 +1,7 @@
+{
+  "method": "get_email_template",
+  "signatureHash": "f780ecbed36e1e7df876149161ff0a979b92b0042bb0c75c97aa35567f733641",
+  "generatedAt": "2026-12-03T22:19:47.821Z",
+  "codeExample": "async fn fetch_email_template_example() -> Result<(), Error> {\n    let configuration = configuration::Configuration::default();\n\n    let params = GetEmailTemplateParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        id: \"new-comment-notification\".to_string(),\n    };\n\n    let response: GetEmailTemplateResponse = get_email_template(&configuration, params).await?;\n    let status = response.status;\n    let template = response.custom_email_template;\n\n    println!(\"template status: {}\", status == \"success\");\n    if let Some(subject) = template.subject {\n        println!(\"template subject: {}\", subject);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

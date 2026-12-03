@@ -1,0 +1,7 @@
+{
+  "method": "getTenantPackage",
+  "signatureHash": "458808707721e7ab137eb9ce470aa5ea2d6b66ad9ed7de854fa9c79fba834c98",
+  "generatedAt": "2026-12-03T22:19:46.446Z",
+  "codeExample": "const tenantId: string = \"507f1f77bcf86cd799439011\";\nconst packageId: string = \"pkg_100_monthly_professional\";\n\nconst response: GetTenantPackageResponse = await getTenantPackage(tenantId, packageId);\n\nconst status: APIStatus = response.status;\nconst tenantPackage: APITenantPackage = response.tenantPackage;\n\nconsole.log(`Package ${tenantPackage.name} for tenant status: ${status}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

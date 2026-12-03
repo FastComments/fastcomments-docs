@@ -1,0 +1,7 @@
+{
+  "method": "get_poll",
+  "signatureHash": "6311d0989ca73b2f9eb45072e372084e6fbe3a193609833ad66306ebc0f39615",
+  "generatedAt": "2026-12-03T22:19:47.663Z",
+  "codeExample": "let params = GetPollParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    comment_id: String::from(\"comment_7f3d9a2b\"),\n};\n\nlet poll_response = get_poll(&configuration, params).await?;\n\nprintln!(\"Poll status: {:?}\", poll_response.status);\n\nif let Some(poll) = poll_response.poll {\n    println!(\"Question: {}\", poll.question);\n    for option in poll.options {\n        println!(\"Option: {} ({} votes)\", option.label, option.votes);\n    }\n    println!(\"Total votes: {}\", poll.total_votes);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

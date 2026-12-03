@@ -1,0 +1,7 @@
+{
+  "method": "create_webhook",
+  "signatureHash": "f83c081e99cdd120d60f9fb2fcc4771c28c72467cfa5b9e7fd23ce33c3d5c3ae",
+  "generatedAt": "2026-12-03T22:19:48.014Z",
+  "codeExample": "let webhook_params = models::CreateWebhookParams {\n    name: Some(\"Comment Notifications\".to_string()),\n    event_name: WebhookEventName::CommentCreated,\n    http_method: Some(WebhookHttpMethod::Post),\n    url: \"https://api.acme-corp.com/hooks/fastcomments\".to_string(),\n    source: Some(WebhookSource::UserCreated),\n    ..Default::default()\n};\n\nlet params = CreateWebhookParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_webhook_params: webhook_params,\n};\n\nlet response: CreateWebhookResponse = create_webhook(&configuration, params).await?;\n\nif response.status == ApiStatus::Success {\n    if let Some(webhook) = response.webhook {\n        println!(\"Created webhook {} -> {}\", webhook.id, webhook.url);\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

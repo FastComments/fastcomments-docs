@@ -1,0 +1,7 @@
+{
+  "method": "get_tenants",
+  "signatureHash": "2129d5b9bd4a2849ae5449c692fb7dbe0c494bc9e33a65e16009cc97f535e1bf",
+  "generatedAt": "2026-12-03T22:19:47.560Z",
+  "codeExample": "async fn example_get_tenants(configuration: &configuration::Configuration) -> Result<(), Error> {\n    let params = GetTenantsParams {\n        tenant_id: String::from(\"demo_tenant_id\"),\n        meta: Some(String::from(\"true\")),\n        skip: Some(0.0),\n    };\n\n    let tenants = get_tenants(configuration, params).await?;\n\n    for tenant in tenants.tenants.iter() {\n        println!(\"Tenant: {}\", tenant.name.clone().unwrap_or_default());\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

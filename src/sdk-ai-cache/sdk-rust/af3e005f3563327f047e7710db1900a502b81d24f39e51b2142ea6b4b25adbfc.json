@@ -1,0 +1,7 @@
+{
+  "method": "get_pending_webhook_events",
+  "signatureHash": "af3e005f3563327f047e7710db1900a502b81d24f39e51b2142ea6b4b25adbfc",
+  "generatedAt": "2026-12-03T22:19:47.871Z",
+  "codeExample": "let params = GetPendingWebhookEventsParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    comment_id: Some(\"comment-9f8e7d6c\".to_string()),\n    external_id: Some(\"user-12345\".to_string()),\n    event_type: Some(\"comment.created\".to_string()),\n    domain: Some(\"https://news.example.com\".to_string()),\n    attempt_count_gt: Some(2.0),\n    skip: Some(0.0),\n};\n\nlet response = get_pending_webhook_events(&configuration, params).await?;\n\nfor event in response.events.iter() {\n    println!(\"Pending event: {} (attempts: {})\", event.id, event.attempt_count);\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

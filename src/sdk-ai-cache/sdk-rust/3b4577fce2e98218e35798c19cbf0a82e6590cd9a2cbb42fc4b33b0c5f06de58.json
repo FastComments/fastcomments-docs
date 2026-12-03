@@ -1,0 +1,7 @@
+{
+  "method": "get_manual_badges_for_user",
+  "signatureHash": "3b4577fce2e98218e35798c19cbf0a82e6590cd9a2cbb42fc4b33b0c5f06de58",
+  "generatedAt": "2026-12-03T22:19:48.606Z",
+  "codeExample": "async fn fetch_manual_badges(\n    configuration: &configuration::Configuration,\n) -> Result<(), Error> {\n    let params = GetManualBadgesForUserParams {\n        tenant_id: String::from(\"63e1f2c8a1b9d4e5f6a7b8c9\"),\n        badges_user_id: Some(String::from(\"user-48210\")),\n        comment_id: Some(String::from(\"comment_9f8e7d6c\")),\n        sso: Some(String::from(\"3f8b1a2c9d4e\")),\n    };\n\n    let response: GetUserManualBadgesResponse =\n        get_manual_badges_for_user(configuration, params).await?;\n\n    for badge in &response.badges {\n        println!(\"badge: {}\", badge.id);\n    }\n\n    Ok(())\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

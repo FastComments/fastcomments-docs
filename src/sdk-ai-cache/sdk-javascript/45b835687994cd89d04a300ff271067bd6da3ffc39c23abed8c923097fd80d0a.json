@@ -1,0 +1,7 @@
+{
+  "method": "deleteSSOUser",
+  "signatureHash": "45b835687994cd89d04a300ff271067bd6da3ffc39c23abed8c923097fd80d0a",
+  "generatedAt": "2026-12-03T22:19:46.678Z",
+  "codeExample": "const tenantId: string = '5620fd5bcb298994246e45f9';\nconst ssoUserId: string = 'user-8842';\n\n// Delete an SSO user without deleting their comments\nconst response: DeleteSSOUserAPIResponse = await deleteSSOUser(tenantId, ssoUserId);\n\n// Delete an SSO user along with their comments\nconst deleteComments: boolean = true;\nconst commentDeleteMode: string = 'hard-delete';\nconst fullResponse: DeleteSSOUserAPIResponse = await deleteSSOUser(\n  tenantId,\n  ssoUserId,\n  deleteComments,\n  commentDeleteMode\n);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

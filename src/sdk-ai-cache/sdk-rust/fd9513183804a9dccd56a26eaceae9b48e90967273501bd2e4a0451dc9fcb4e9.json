@@ -1,0 +1,7 @@
+{
+  "method": "combine_comments_with_question_results",
+  "signatureHash": "fd9513183804a9dccd56a26eaceae9b48e90967273501bd2e4a0451dc9fcb4e9",
+  "generatedAt": "2026-12-03T22:19:48.283Z",
+  "codeExample": "async fn fetch_question_results_with_comments(\n    configuration: &configuration::Configuration,\n) -> Result<CombineQuestionResultsWithCommentsResponse, Error> {\n    let params = CombineCommentsWithQuestionResultsParams {\n        tenant_id: \"acme-corp-tenant\".to_string(),\n        question_id: Some(\"qtr-2024-survey-ratings\".to_string()),\n        question_ids: Some(vec![\n            \"qtr-2024-survey-ratings\".to_string(),\n            \"qtr-2024-feature-feedback\".to_string(),\n        ]),\n        url_id: Some(\"news/article/annual-report-2024\".to_string()),\n        start_date: Some(chrono::DateTime::parse_from_rfc3339(\"2024-01-01T00:00:00Z\")?),\n        force_recalculate: Some(false),\n        min_value: Some(1.0),\n        max_value: Some(5.0),\n        limit: Some(25.0),\n    };\n\n    combine_comments_with_question_results(configuration, params).await\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

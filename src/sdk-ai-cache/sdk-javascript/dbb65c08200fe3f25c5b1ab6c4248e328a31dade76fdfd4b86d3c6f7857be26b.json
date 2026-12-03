@@ -1,0 +1,7 @@
+{
+  "method": "addSSOUser",
+  "signatureHash": "dbb65c08200fe3f25c5b1ab6c4248e328a31dade76fdfd4b86d3c6f7857be26b",
+  "generatedAt": "2026-12-03T22:19:46.899Z",
+  "codeExample": "const tenantId: string = '5a3a4b6c8f9d1e2f3a4b5c6d';\n\nconst ssoUserData: CreateAPISSOUserData = {\n  id: 'user-12345',\n  username: 'jane_doe',\n  email: 'jane.doe@acmecorp.com',\n  avatar: 'https://acmecorp.com/avatars/jane-doe.png',\n  isAdmin: false\n};\n\nconst response: AddSSOUserAPIResponse = await addSSOUser(tenantId, ssoUserData);\n\nconst createdUser: APISSOUser | undefined = response.user;\nconsole.log(`SSO user created: ${createdUser?.id ?? 'unknown'}`);",
+  "model": "zai-org/GLM-5.3-Flash"
+}

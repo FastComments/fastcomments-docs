@@ -1,0 +1,7 @@
+{
+  "method": "getMe",
+  "signatureHash": "e902bc83ad3b10f12a2598def1eb3da097dca97732de59c18b6dd517666b82aa",
+  "generatedAt": "2026-12-03T22:19:41.861Z",
+  "codeExample": "let (response, httpResponse) = client.getMe(\n  tenantId = \"my-tenant-123\"\n)\n\nif response.isSome:\n  let me = response.get()\n  echo \"Current user: \", me\nelse:\n  echo \"Failed to fetch user info: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

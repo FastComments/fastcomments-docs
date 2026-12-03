@@ -1,0 +1,7 @@
+{
+  "method": "getWebhooks",
+  "signatureHash": "420c89eecd08c27d27a849820f1f4a41add30165548b7a78681498bd9adc43f5",
+  "generatedAt": "2026-12-03T22:19:42.436Z",
+  "codeExample": "GetWebhooksOptions options;\noptions.page = 1;\noptions.limit = 20;\n\napi->getWebhooks(utility::string_t(U(\"my-tenant-123\")), options)\n    .then([](std::shared_ptr<GetWebhooksResponse> response) {\n        if (response && response->status == utility::string_t(U(\"success\"))) {\n            for (const auto& webhook : response->webhooks) {\n                std::cout << \"Webhook ID: \"\n                          << conversions::to_utf8string(webhook->id)\n                          << \" URL: \"\n                          << conversions::to_utf8string(webhook->url)\n                          << std::endl;\n            }\n        }\n    })\n    .then([](pplx::task<void> previousTask) {\n        try {\n            previousTask.get();\n        } catch (const std::exception& e) {\n            std::cerr << \"Failed to get webhooks: \" << e.what() << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

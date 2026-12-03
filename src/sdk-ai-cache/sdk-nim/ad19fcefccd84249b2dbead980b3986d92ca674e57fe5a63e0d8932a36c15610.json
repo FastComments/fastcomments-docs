@@ -1,0 +1,7 @@
+{
+  "method": "createPollVote",
+  "signatureHash": "ad19fcefccd84249b2dbead980b3986d92ca674e57fe5a63e0d8932a36c15610",
+  "generatedAt": "2026-12-03T22:19:42.255Z",
+  "codeExample": "let (response, httpResponse) = client.createPollVote(\n  tenantId = \"my-tenant-123\",\n  createPollVoteBody = CreatePollVoteBody(pollId: \"poll-abc-456\", answerIds: @[\"answer-1\"])\n)\n\nif response.isSome:\n  echo response.get().status\nelse:\n  echo \"Vote failed: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

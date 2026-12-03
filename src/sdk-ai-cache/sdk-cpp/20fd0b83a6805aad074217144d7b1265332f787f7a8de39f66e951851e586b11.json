@@ -1,0 +1,7 @@
+{
+  "method": "getV2PageReacts",
+  "signatureHash": "20fd0b83a6805aad074217144d7b1265332f787f7a8de39f66e951851e586b11",
+  "generatedAt": "2026-12-03T22:19:42.082Z",
+  "codeExample": "GetV2PageReactsOptions options;\noptions.sortBy = utility::string_t(U(\"firstCreatedAtASC\"));\n\napi->getV2PageReacts(U(\"my-tenant-123\"), U(\"https://example.com/blog/post-1\"), options)\n    .then([](std::shared_ptr<GetV2PageReacts> result) {\n        if (result->status == U(\"success\")) {\n            ucout << U(\"Loaded page reacts: \") << result->reacts.size() << std::endl;\n        }\n    })\n    .wait();",
+  "model": "zai-org/GLM-5.3-Flash"
+}

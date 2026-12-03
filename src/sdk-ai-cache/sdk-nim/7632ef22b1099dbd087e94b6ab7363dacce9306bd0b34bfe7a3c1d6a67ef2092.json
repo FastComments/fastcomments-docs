@@ -1,0 +1,7 @@
+{
+  "method": "getPollVote",
+  "signatureHash": "7632ef22b1099dbd087e94b6ab7363dacce9306bd0b34bfe7a3c1d6a67ef2092",
+  "generatedAt": "2026-12-03T22:19:41.807Z",
+  "codeExample": "let (response, httpResponse) = client.getPollVote(\n  tenantId = \"my-tenant-123\",\n  id = \"vote-abc-456\"\n)\nif response.isSome:\n  let pollVote = response.get()\n  echo \"Poll vote retrieved successfully\"\nelse:\n  echo \"Failed to retrieve poll vote: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

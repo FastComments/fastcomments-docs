@@ -1,0 +1,7 @@
+{
+  "method": "get_poll_votes",
+  "signatureHash": "d574cafc695facfae55380eee3536858440adefd6cd62f7f7cd505ba977bfbd2",
+  "generatedAt": "2026-12-03T22:19:47.844Z",
+  "codeExample": "let params = GetPollVotesParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    comment_id: \"comment_8f3a92b1\".to_string(),\n    voter_id: Some(\"user_4d7e21c9\".to_string()),\n    option_id: None,\n    skip: Some(0),\n};\n\nlet response: GetPollVotesResponse = get_poll_votes(&configuration, params).await?;\n\nif response.status == \"success\" {\n    for vote in response.votes {\n        println!(\"Voter {} chose option {}\", vote.voter_id, vote.option_id);\n    }\n}",
+  "model": "zai-org/GLM-5.3-Flash"
+}

@@ -1,0 +1,7 @@
+{
+  "method": "get_question_configs",
+  "signatureHash": "9b064d17707322679150cc86a8fb00f7693ca5b220f9f0e1e7d791de2fb1df23",
+  "generatedAt": "2026-12-03T22:19:47.466Z",
+  "codeExample": "let configuration = configuration::Configuration::default();\n\nlet params = GetQuestionConfigsParams {\n    tenant_id: String::from(\"acme-corp-tenant\"),\n    skip: Some(0.0),\n};\n\nlet response: GetQuestionConfigsResponse = get_question_configs(&configuration, params).await?;\n\nlet status: &ApiStatus = &response.status;\nlet question_configs: &Vec<ApiQuestionConfig> = &response.question_configs;",
+  "model": "zai-org/GLM-5.3-Flash"
+}

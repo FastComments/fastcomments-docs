@@ -1,0 +1,7 @@
+{
+  "method": "deletePoll",
+  "signatureHash": "ae9308d4e45962dc3bf3614fa0b5d634ecb3be698fe3f327e6a17bc192ffe2aa",
+  "generatedAt": "2026-12-03T22:19:42.039Z",
+  "codeExample": "let (response, httpResponse) = client.deletePoll(\n  tenantId = \"my-tenant-123\",\n  commentId = \"comment-8f3a2b\"\n)\n\nif response.isSome:\n  echo \"Poll deleted successfully: \", response.get()\nelse:\n  echo \"Failed to delete poll, HTTP status: \", httpResponse.status",
+  "model": "zai-org/GLM-5.3-Flash"
+}

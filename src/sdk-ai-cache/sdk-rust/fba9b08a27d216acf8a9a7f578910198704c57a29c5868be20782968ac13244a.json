@@ -1,0 +1,7 @@
+{
+  "method": "create_tenant_package",
+  "signatureHash": "fba9b08a27d216acf8a9a7f578910198704c57a29c5868be20782968ac13244a",
+  "generatedAt": "2026-12-03T22:19:47.954Z",
+  "codeExample": "let body = models::CreateTenantPackageBody {\n    name: Some(\"Pro Plan\".to_string()),\n    billing_cycle: Some(\"monthly\".to_string()),\n    price: Some(49.99),\n    currency: Some(\"USD\".to_string()),\n    is_active: Some(true),\n    max_sites: Some(10),\n    max_page_views: Some(500_000),\n    ..Default::default()\n};\n\nlet params = CreateTenantPackageParams {\n    tenant_id: \"acme-corp-tenant\".to_string(),\n    create_tenant_package_body: body,\n};\n\nlet response = create_tenant_package(&configuration, params).await?;\n\nprintln!(\"Created package: {} with status {:?}\", response.id, response.status);",
+  "model": "zai-org/GLM-5.3-Flash"
+}
