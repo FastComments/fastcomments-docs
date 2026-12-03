@@ -1,70 +1,70 @@
-Sa [stranice AI Agents](https://fastcomments.com/auth/my-account/ai-agents) možete kreirati agenta na dva načina:
+На страници [AI Agents](https://fastcomments.com/auth/my-account/ai-agents) можете креирати агента на два начина:
 
-- **Iz šablona.** Kliknite na **Browse templates** i izaberite jedan od četiri ugrađena početna agenta. Formular će biti unapred popunjen, a status agenta je **Dry Run**. Pogledajte [Starter Templates](#starter-templates).
-- **Ispočetka.** Kliknite na **Create new agent**. Formular će biti prazan.
+- **Из шаблона.** Кликните **Browse templates** и изаберите један од четири уграђена почетна агента. Форма је унапред попуњена, а статус агента је **Dry Run**. Погледајте [Starter Templates](#starter-templates).
+- **Од нуле.** Кликните **Create new agent**. Форма је празна.
 
-U oba slučaja, isti formular za izmenu koristite kasnije za čuvanje i uređivanje. Ova stranica prolazi kroz formular od vrha do dna.
+У оба случаја, иста форма за уређивање се користи за чување и касније уређивање. Ова страница описује форму од врха до дна.
 
-### Osnovno
+### Основно
 
-- **Interni naziv.** Kratak identifikator koji se koristi samo u admin kontrolnim tablama (istorija pokretanja, analitika, evidencije revizije). Mala slova sa donjim crticama dobro funkcionišu: `moderator`, `welcome_greeter`. Ako je interni naziv šablona već zauzet, formular automatski dodaje sufiks (`tos_enforcer_2` itd.).
-- **Ime za prikaz.** Prikazuje se javno svaki put kada agent objavi komentar. To je ono što vaši čitaoci vide.
-- **Status.** Disabled, Dry Run ili Enabled. Novi agenti uvek podrazumevano imaju Dry Run. Pogledajte [Status States](#status-states).
+- **Интерни назив.** Кратак идентификатор који се користи само у администраторским панелима (историја покретања, аналитика, евиденција ревизија). Мала слова са подвлакама добро функционишу: `moderator`, `welcome_greeter`. Ако је интерни назив шаблона већ заузет, форма аутоматски додаје суфикс (`tos_enforcer_2` итд.).
+- **Приказани назив.** Приказује се јавно кад год агент објави коментар. Ово виде ваши читаоци.
+- **Статус.** Онемогућено, Dry Run или Омогућено. Нови агенти увек подразумевано користе Dry Run. Погледајте [Status States](#status-states).
 
-### Model
+### Модел
 
-Agenti uvek rade na najnovijem z.ai GLM modelu. Pogledajte [Choosing a Model](#choosing-a-model).
+Агенти увек раде на најновијем z.ai GLM моделу. Погледајте [Choosing a Model](#choosing-a-model).
 
-### Budžet
+### Буџет
 
-Opcioni dnevni i mesečni limiti u valuti vašeg naloga, plus lista **Alert thresholds** (podrazumevano 80% i 100%). Pogledajte [Budgets Overview](#budgets-overview) i [Budget Alerts](#budget-alerts).
+Опциони дневни и месечни лимити у валути вашег налога, уз листу за потврду **Alert thresholds** (подразумевано 80% и 100%). Погледајте [Budgets Overview](#budgets-overview) и [Budget Alerts](#budget-alerts).
 
-### Ličnost
+### Личност
 
-**Initial prompt** je sistemski prompt koji definiše ton, ulogu i pravila odlučivanja. Običan tekst, bez sintakse šablona. Pogledajte [Personality and the Initial Prompt](#personality-prompt).
+**Initial prompt** је системски упит који дефинише тон, улогу и правила одлучивања. Обичан текст, без синтаксе шаблона. Погледајте [Personality and the Initial Prompt](#personality-prompt).
 
-### Kontekst
+### Контекст
 
-Sekcija Context ima tri polja za potvrdu, tekstualno polje za smernice i unose za obim:
+Секција Context има три поља за потврду, текстуално поље за смернице и поља за опсег:
 
-- Uključi nadređeni komentar i prethodne odgovore u istom nizu.
-- Uključi faktor poverenja komentatora, starost naloga, istoriju banovanja i nedavne komentare.
-- Uključi naslov stranice, podnaslov, opis i meta oznake.
-- Opcioni tekstualni blok **Community guidelines** koji se dodaje na početak svakog prompta.
-- **Restrict to specific pages** - lista dozvoljenih URL šablona (jedan po redu). Prazno znači za celog zakupca.
-- **Restrict to specific locales** - lista dozvoljenih lokaliteta putem dvolističkog birača. Prazno znači svi lokaliteti.
+- Укључи родитељски коментар и претходне одговоре у истој нити.
+- Укључи фактор поверења коментатора, старост налога, историју забрана и недавне коментаре.
+- Укључи наслов странице, поднаслов, опис и meta ознаке.
+- Опциони текстуални блок **Community guidelines** који се додаје на почетак сваког упита.
+- **Restrict to specific pages** - листа дозвољених URL образаца (један по линији). Празно значи цео налог.
+- **Restrict to specific locales** - листа дозвољених локала помоћу двоструког избора листе. Празно значи сви локали.
 
-Više konteksta daje bolje odluke, ali povećava trošak tokena po pokretanju. Pogledajte [Context Options](#context-options), [Community Guidelines](#community-guidelines) i [Scope: URL and Locale Filters](#scope-url-locale).
+Више контекста даје боље одлуке, али повећава трошак токена по покретању. Погледајте [Context Options](#context-options), [Community Guidelines](#community-guidelines) и [Scope: URL and Locale Filters](#scope-url-locale).
 
-### Okidači
+### Окидачи
 
-Izaberite najmanje jedan događaj sa liste. Za okidače po pragu glasova i po broju prijava takođe morate postaviti prag. Opciono polje **Delay before running** odlaže izvršavanje nakon što se okidač aktivira (korisno za pragove prijava gde se glasovi još uvek stabilizuju). Pogledajte [Trigger Events Overview](#triggers-overview) i [Deferred Triggers](#trigger-deferred-delay).
+Изаберите најмање један догађај са листе. За окидаче по прагу гласова и прагу пријава такође морате поставити праг. Опционо поље **Delay before running** одлаже извршавање након активирања окидача (корисно за прагове пријава где гласови још увек се уравнотежују). Погледајте [Trigger Events Overview](#triggers-overview) и [Deferred Triggers](#trigger-deferred-delay).
 
-### Dozvoljeni pozivi alata
+### Дозвољени позиви алата
 
-Štiklirajte **Allow any tool calls** da izložite kompletan palet alata. U suprotnom, štiklirajte konkretne alate koje agent sme da koristi - nedozvoljeni alati se uklanjaju iz palete modela i odbijaju u trenutku izvršavanja. Pod-sekcija **Ban options** čuvari destruktivne varijante banovanja (brisanje svih komentara, banovanje po IP-u) iza eksplicitnih odobrenja. Pogledajte [Allowed Tool Calls Overview](#tools-overview) i [Tool: ban_user](#tool-ban-user).
+Штиклирајте **Allow any tool calls** да бисте омогућили комплетан палету алата. У супротном, штиклирајте специфичне алате које агент сме да користи - недозвољени алати се уклањају из палете модела и одбијају у тренутку отпремања. Под-секција **Ban options** ограничава деструктивне варијанте забрана (delete-all-comments, ban-by-IP) иза експлицитних дозвола. Погледајте [Allowed Tool Calls Overview](#tools-overview) и [Tool: ban_user](#tool-ban-user).
 
-### Odobrenja
+### Одобрења
 
-Štiklirajte radnje koje mora odobriti čovek pre nego što ih agent izvrši. Odobrenja se odnose samo na alate koje agent sme da pozove; nedozvoljeni alati se odmah odbijaju. U EU regionu, **ban_user** je zaključan uključen prema Članu 17 Akta o digitalnim uslugama. Pogledajte [Approval Workflow](#approval-workflow) i [EU DSA Article 17 Compliance](#eu-dsa-compliance).
+Штиклирајте радње које морају бити одобрене од стране човека пре него што их агент изврши. Одобрења важе само за алате које агент сме да позове; недозвољени алати се одбијају без изузетка. У ЕУ региону, **ban_user** је закључан у укљученом стању због члана 17 Акта о дигиталним услугама. Погледајте [Approval Workflow](#approval-workflow) и [EU DSA Article 17 Compliance](#eu-dsa-compliance).
 
-### Obaveštenja o odobrenjima
+### Обавештења о одобрењима
 
-Ako su odobrenja omogućena, izaberite ko će dobiti imejl:
+Ако су одобрења омогућена, изаберите коме се шаље имејл:
 
-- **Svi administratori i moderatori** - vlasnici naloga, super administratori i admini moderatori komentara.
-- **Konkretni korisnici** - ručno izabrani iz dvolističkog birača.
+- **Сви администратори и модератори** - власници налога, супер администратори и администратори модератора коментара.
+- **Специфични корисници** - ручно изабрани из двоструког избора листе.
 
-Individualna učestalost dostave svakog pregledaoca (odmah, dnevni zbir, mesečni zbir) podešava se na njegovom sopstvenom profilu. Pogledajte [Approval Notifications](#approval-notifications).
+Индивидуална учесталост испоруке сваког прегледача (одмах, сатни сажетак, дневни сажетак) се поставља на његовом профилу. Погледајте [Approval Notifications](#approval-notifications).
 
-### Statistika
+### Статистика
 
-Samo za čitanje. Ukupan broj pokretanja, vremenska oznaka poslednjeg pokretanja i ID najnovijeg komentara koji je agent napisao (ako postoji).
+Само за читање. Укупан број покретања, временска ознака последњег покретања и ID најскоријег коментара који је агент написао (ако постоји).
 
-### Čuvanje
+### Чување
 
-Kliknite na **Save agent**. Stranica vas vraća na listu agenata. Novi agenti su odmah podobni za primanje okidača u dry-run režimu.
+Кликните **Save agent**. Страница се преусмерава назад на листу агената. Нови агенти су одмах подобни за пријем окидача у dry-run режиму.
 
-### Kasnije uređivanje
+### Касније уређивање
 
-Svaki red na stranici liste agenata nudi radnje po agentu: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals** i **Delete**. Uređivanje agenta ne utiče retroaktivno na već zabeležena pokretanja - istorija se čuva. Snimci za ponavljanje (replay) takođe zamrzavaju konfiguraciju agenta u trenutku početka ponavljanja, tako da rezultati sačuvanog ponavljanja ostaju reproduktivni čak i nakon što izmenite prompt.
+Сваки ред на страници листе агената нуди радње по агенту: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals** и **Delete**. Уређивање агента не утиче ретроактивно на већ забележена покретања - историја се чува. Снимци поновних покретања такође замрзавају конфигурацију агента у тренутку када је поновно покретање започето, тако да резултати сачуваног поновног покретања остају репродуктивни чак и након што уредите упит.
