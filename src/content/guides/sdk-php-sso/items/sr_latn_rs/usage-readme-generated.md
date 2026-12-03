@@ -1,46 +1,34 @@
 ### Jednostavan SSO
 
-Jednostavan SSO je jednostavan za upotrebu, ali pruža manju bezbednost od Zaštićenog SSO-a:
+Jednostavan SSO je lak za korišćenje, ali pruža manju bezbednost od Sigurnog SSO-a:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Kreiraj podatke o korisniku
+// Kreiranje podataka o korisniku
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// Sa prijavom/odjavom zasnovanom na URL-u
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Kreiranje SSO objekta
+$sso = new FastCommentsSSO(null, $userData);
 
-// Ili sa povratnim pozivima
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Obradi prijavu */ },
-    function($url) { /* Obradi odjavu */ }
-);
-
-// Dobij token koji treba proslediti FastComments-u
+// Dobijanje tokena koji se prosleđuje FastComments-u
 $token = $sso->prepareToSend();
 ```
 
-### Zaštićeni SSO
+### Siguran SSO
 
-Zaštićeni SSO obezbeđuje pojačanu sigurnost pomoću HMAC verifikacije:
+Siguran SSO pruža poboljšanu bezbednost sa HMAC verifikacijom:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Kreiraj podatke o korisniku
+// Kreiranje podataka o korisniku
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Dodaj opcionalne podatke po potrebi
+// Dodavanje opcionih podataka ako je potrebno
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Kreiraj SSO objekat sa vašim API ključem
+// Kreiranje SSO objekta sa vašim API ključem
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Dobij token koji treba proslediti FastComments-u
+// Dobijanje tokena koji se prosleđuje FastComments-u
 $token = $sso->prepareToSend();
 ```

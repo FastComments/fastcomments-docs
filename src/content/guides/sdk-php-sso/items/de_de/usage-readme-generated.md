@@ -1,6 +1,6 @@
-### Einfaches SSO
+### Simple SSO
 
-Einfaches SSO ist einfach zu verwenden, bietet jedoch weniger Sicherheit als Sicheres SSO:
+Simple SSO ist unkompliziert zu verwenden, bietet jedoch weniger Sicherheit als Secure SSO:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -13,28 +13,16 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Mit URL-basiertem Login/Logout
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Das SSO-Objekt erstellen
+$sso = new FastCommentsSSO(null, $userData);
 
-// Oder mit Callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Anmeldung verarbeiten */ },
-    function($url) { /* Abmeldung verarbeiten */ }
-);
-
-// Token erhalten, das an FastComments übergeben wird
+// Das Token abrufen, das an FastComments übergeben werden soll
 $token = $sso->prepareToSend();
 ```
 
-### Sicheres SSO
+### Secure SSO
 
-Sicheres SSO bietet erhöhte Sicherheit durch HMAC-Überprüfung:
+Secure SSO bietet erhöhte Sicherheit durch HMAC-Verifizierung:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Optionale Daten bei Bedarf hinzufügen
+// Optionale Daten hinzufügen, falls benötigt
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// SSO-Objekt mit Ihrem API-Schlüssel erstellen
+// Das SSO-Objekt mit Ihrem API-Schlüssel erstellen
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Token erhalten, das an FastComments übergeben wird
+// Das Token abrufen, das an FastComments übergeben werden soll
 $token = $sso->prepareToSend();
 ```

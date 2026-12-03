@@ -1,6 +1,6 @@
 ### Proste SSO
 
-Proste SSO jest łatwe w użyciu, ale zapewnia mniejsze bezpieczeństwo niż Bezpieczne SSO:
+Proste SSO jest łatwe w użyciu, ale zapewnia mniejsze bezpieczeństwo niż Secure SSO:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -13,28 +13,16 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Z logowaniem/wylogowaniem opartym na adresach URL
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
-
-// Lub z funkcjami zwrotnymi
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Obsłuż logowanie */ },
-    function($url) { /* Obsłuż wylogowanie */ }
-);
+// Utwórz obiekt SSO
+$sso = new FastCommentsSSO(null, $userData);
 
 // Pobierz token do przekazania do FastComments
 $token = $sso->prepareToSend();
 ```
 
-### Bezpieczne SSO
+### Secure SSO
 
-Bezpieczne SSO zapewnia zwiększone bezpieczeństwo dzięki weryfikacji HMAC:
+Secure SSO zapewnia zwiększone bezpieczeństwo dzięki weryfikacji HMAC:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -52,7 +40,7 @@ $userData = SecureSSOUserData::create(
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Utwórz obiekt SSO z użyciem klucza API
+// Utwórz obiekt SSO z kluczem API
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
 // Pobierz token do przekazania do FastComments

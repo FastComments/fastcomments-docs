@@ -1,6 +1,6 @@
 ### 简单 SSO
 
-简单 SSO 使用起来很直接，但比安全 SSO 提供的安全性要低：
+简单 SSO 使用起来非常简单直接，但安全性不如安全 SSO：
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -13,20 +13,8 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// 使用基于 URL 的登录/登出
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
-
-// 或使用回调
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* 处理登录 */ },
-    function($url) { /* 处理登出 */ }
-);
+// 创建 SSO 对象
+$sso = new FastCommentsSSO(null, $userData);
 
 // 获取要传递给 FastComments 的令牌
 $token = $sso->prepareToSend();

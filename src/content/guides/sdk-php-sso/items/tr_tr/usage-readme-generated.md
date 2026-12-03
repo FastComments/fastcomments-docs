@@ -1,46 +1,34 @@
 ### Basit SSO
 
-Basit SSO kullanımı basittir, ancak Güvenli SSO'ya kıyasla daha az güvenlik sağlar:
+Basit SSO kullanımı kolaydır, ancak Güvenli SSO'ya göre daha az güvenlik sağlar:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Kullanıcı verilerini oluştur
+// Kullanıcı verisi oluştur
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// URL tabanlı giriş/çıkış ile
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// SSO nesnesini oluştur
+$sso = new FastCommentsSSO(null, $userData);
 
-// Veya geri çağırmalar ile
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Giriş işlemini ele al */ },
-    function($url) { /* Çıkış işlemini ele al */ }
-);
-
-// FastComments'a iletmek için token'ı al
+// FastComments'e iletilecek token'ı al
 $token = $sso->prepareToSend();
 ```
 
 ### Güvenli SSO
 
-Güvenli SSO, HMAC doğrulaması ile artırılmış güvenlik sağlar:
+Güvenli SSO, HMAC doğrulaması ile gelişmiş güvenlik sağlar:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Kullanıcı verilerini oluştur
+// Kullanıcı verisi oluştur
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Gerekirse isteğe bağlı veriler ekleyin
+// Gerekirse isteğe bağlı veri ekle
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// API anahtarınızla SSO nesnesini oluşturun
+// API anahtarınızla SSO nesnesini oluştur
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// FastComments'a iletmek için token'ı al
+// FastComments'e iletilecek token'ı al
 $token = $sso->prepareToSend();
 ```

@@ -1,6 +1,6 @@
-### シンプルなSSO
+### シンプルSSO
 
-シンプルなSSOは使いやすいですが、セキュアなSSOよりもセキュリティが低くなります：
+シンプルSSOは使い方が簡単ですが、セキュアSSOよりもセキュリティが低くなります:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -13,28 +13,16 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// URLベースのログイン/ログアウトを使用
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
-
-// またはコールバックを使用
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* ログインを処理 */ },
-    function($url) { /* ログアウトを処理 */ }
-);
+// SSOオブジェクトを作成
+$sso = new FastCommentsSSO(null, $userData);
 
 // FastCommentsに渡すトークンを取得
 $token = $sso->prepareToSend();
 ```
 
-### セキュアなSSO
+### セキュアSSO
 
-セキュアなSSOはHMAC検証によって高度なセキュリティを提供します：
+セキュアSSOはHMAC検証による強化されたセキュリティを提供します:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -52,7 +40,7 @@ $userData = SecureSSOUserData::create(
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// APIキーを使用してSSOオブジェクトを作成
+// APIキーを使ってSSOオブジェクトを作成
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
 // FastCommentsに渡すトークンを取得

@@ -1,46 +1,34 @@
 ### Једноставни SSO
 
-Једноставни SSO је једноставан за коришћење, али пружа мање безбедности него Сигуран SSO:
+Једноставни SSO је лак за коришћење, али пружа мању безбедност од Сигурног SSO:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Креирајте корисничке податке
+// Креирање података о кориснику
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// Са пријављивањем/одјављивањем заснованим на URL-у
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Креирање SSO објекта
+$sso = new FastCommentsSSO(null, $userData);
 
-// Или помоћу повратних функција
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Handle login */ },
-    function($url) { /* Handle logout */ }
-);
-
-// Добијте токен који треба проследити FastComments-у
+// Добављање токена за слање FastComments-у
 $token = $sso->prepareToSend();
 ```
 
-### Сигуран SSO
+### Сигурни SSO
 
-Сигуран SSO пружа појачану безбедност уз HMAC верификацију:
+Сигурни SSO пружа побољшану безбедност уз HMAC верификацију:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Креирајте корисничке податке
+// Креирање података о кориснику
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Додајте опционе податке по потреби
+// Додавање опционих података ако је потребно
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Креирајте SSO објекат са вашим API кључем
+// Креирање SSO објекта са вашим API кључем
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Добијте токен који треба проследити FastComments-у
+// Добављање токена за слање FastComments-у
 $token = $sso->prepareToSend();
 ```

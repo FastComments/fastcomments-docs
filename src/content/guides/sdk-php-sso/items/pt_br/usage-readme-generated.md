@@ -1,46 +1,34 @@
 ### SSO Simples
 
-O SSO Simples é fácil de usar, mas oferece menos segurança do que o SSO Seguro:
+O SSO Simples é fácil de usar, mas oferece menos segurança que o SSO Seguro:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Create user data
+// Criar os dados do usuário
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// With URL-based login/logout
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Criar o objeto SSO
+$sso = new FastCommentsSSO(null, $userData);
 
-// Or with callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Lidar com login */ },
-    function($url) { /* Lidar com logout */ }
-);
-
-// Get the token to pass to FastComments
+// Obter o token para passar ao FastComments
 $token = $sso->prepareToSend();
 ```
 
 ### SSO Seguro
 
-O SSO Seguro fornece segurança reforçada com verificação HMAC:
+O SSO Seguro oferece segurança aprimorada com verificação HMAC:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Create user data
+// Criar os dados do usuário
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Add optional data if needed
+// Adicionar dados opcionais, se necessário
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Create the SSO object with your API key
+// Criar o objeto SSO com sua chave de API
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Get the token to pass to FastComments
+// Obter o token para passar ao FastComments
 $token = $sso->prepareToSend();
 ```

@@ -1,46 +1,34 @@
 ### Простий SSO
 
-Простий SSO легкий у використанні, але забезпечує менший рівень безпеки, ніж Безпечний SSO:
+Простий SSO легко використовувати, але він забезпечує менший рівень безпеки, ніж захищений SSO:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Create user data
+// Створення даних користувача
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// With URL-based login/logout
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Створення об'єкта SSO
+$sso = new FastCommentsSSO(null, $userData);
 
-// Or with callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Обробити вхід */ },
-    function($url) { /* Обробити вихід */ }
-);
-
-// Get the token to pass to FastComments
+// Отримання токена для передачі у FastComments
 $token = $sso->prepareToSend();
 ```
 
-### Безпечний SSO
+### Захищений SSO
 
-Безпечний SSO забезпечує підвищений рівень безпеки з перевіркою HMAC:
+Захищений SSO забезпечує підвищену безпеку за допомогою HMAC-верифікації:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Create user data
+// Створення даних користувача
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Add optional data if needed
+// Додавання необов'язкових даних за потреби
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Create the SSO object with your API key
+// Створення об'єкта SSO з вашим API-ключем
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Get the token to pass to FastComments
+// Отримання токена для передачі у FastComments
 $token = $sso->prepareToSend();
 ```

@@ -13,22 +13,10 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Met URL-gebaseerde login/logout
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Het SSO-object aanmaken
+$sso = new FastCommentsSSO(null, $userData);
 
-// Of met callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Login afhandelen */ },
-    function($url) { /* Logout afhandelen */ }
-);
-
-// Haal de token op om door te geven aan FastComments
+// Het token ophalen om door te geven aan FastComments
 $token = $sso->prepareToSend();
 ```
 
@@ -52,9 +40,9 @@ $userData = SecureSSOUserData::create(
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Maak het SSO-object aan met je API-sleutel
+// Het SSO-object aanmaken met je API-sleutel
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Haal de token op om door te geven aan FastComments
+// Het token ophalen om door te geven aan FastComments
 $token = $sso->prepareToSend();
 ```

@@ -1,46 +1,34 @@
 ### Jednostavni SSO
 
-Simple SSO je jednostavan za korištenje, ali pruža manje sigurnosti nego Siguran SSO:
+Jednostavni SSO je lagan za korištenje, ali pruža manju sigurnost od Sigurnog SSO-a:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Kreiraj podatke o korisniku
+// Stvaranje korisničkih podataka
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// S prijavom/odjavom putem URL-a
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Stvaranje SSO objekta
+$sso = new FastCommentsSSO(null, $userData);
 
-// Ili s callback funkcijama
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Obradi prijavu */ },
-    function($url) { /* Obradi odjavu */ }
-);
-
-// Dohvati token za prosljeđivanje FastCommentsu
+// Dohvat tokena za prosljeđivanje FastCommentsu
 $token = $sso->prepareToSend();
 ```
 
-### Siguran SSO
+### Sigurni SSO
 
-Secure SSO pruža poboljšanu sigurnost s HMAC provjerom:
+Sigurni SSO pruža poboljšanu sigurnost s HMAC provjerom:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Kreiraj podatke o korisniku
+// Stvaranje korisničkih podataka
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Dodaj opcionalne podatke po potrebi
+// Dodavanje neobaveznih podataka ako je potrebno
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Kreiraj SSO objekt s vašim API ključem
+// Stvaranje SSO objekta s vašim API ključem
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Dohvati token za prosljeđivanje FastCommentsu
+// Dohvat tokena za prosljeđivanje FastCommentsu
 $token = $sso->prepareToSend();
 ```

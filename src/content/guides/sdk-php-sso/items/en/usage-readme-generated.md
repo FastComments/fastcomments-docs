@@ -13,20 +13,8 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// With URL-based login/logout
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
-
-// Or with callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Handle login */ },
-    function($url) { /* Handle logout */ }
-);
+// Create the SSO object
+$sso = new FastCommentsSSO(null, $userData);
 
 // Get the token to pass to FastComments
 $token = $sso->prepareToSend();

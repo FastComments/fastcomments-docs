@@ -1,46 +1,34 @@
-### SSO simple
+### SSO Simple
 
-Le SSO simple est facile à utiliser, mais offre moins de sécurité que le SSO sécurisé :
+Le SSO Simple est facile à utiliser, mais offre moins de sécurité que le SSO Sécurisé :
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Créer les données utilisateur
+// Create user data
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// Avec connexion/déconnexion via URL
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Create the SSO object
+$sso = new FastCommentsSSO(null, $userData);
 
-// Ou avec des callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Gérer la connexion */ },
-    function($url) { /* Gérer la déconnexion */ }
-);
-
-// Récupérer le jeton à transmettre à FastComments
+// Get the token to pass to FastComments
 $token = $sso->prepareToSend();
 ```
 
-### SSO sécurisé
+### SSO Sécurisé
 
-Le SSO sécurisé offre une sécurité renforcée grâce à la vérification HMAC :
+Le SSO Sécurisé offre une sécurité renforcée avec la vérification HMAC :
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Créer les données utilisateur
+// Create user data
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Ajouter des données optionnelles si nécessaire
+// Add optional data if needed
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Créer l'objet SSO avec votre clé API
+// Create the SSO object with your API key
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Récupérer le jeton à transmettre à FastComments
+// Get the token to pass to FastComments
 $token = $sso->prepareToSend();
 ```

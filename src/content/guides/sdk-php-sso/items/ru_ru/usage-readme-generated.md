@@ -1,34 +1,22 @@
 ### Простой SSO
 
-Простой SSO прост в использовании, но обеспечивает меньшую безопасность по сравнению с Защищённый SSO:
+Простой SSO прост в использовании, но обеспечивает меньшую безопасность, чем защищённый SSO:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SimpleSSOUserData;
 
-// Create user data
+// Создание данных пользователя
 $userData = SimpleSSOUserData::create(
     'username123',
     'user@example.com',
     'https://example.com/avatar.png'
 );
 
-// With URL-based login/logout
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
+// Создание объекта SSO
+$sso = new FastCommentsSSO(null, $userData);
 
-// Or with callbacks
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Обработать вход */ },
-    function($url) { /* Обработать выход */ }
-);
-
-// Get the token to pass to FastComments
+// Получение токена для передачи в FastComments
 $token = $sso->prepareToSend();
 ```
 
@@ -40,7 +28,7 @@ $token = $sso->prepareToSend();
 use FastComments\SSO\FastCommentsSSO;
 use FastComments\SSO\SecureSSOUserData;
 
-// Create user data
+// Создание данных пользователя
 $userData = SecureSSOUserData::create(
     'user-123',
     'user@example.com',
@@ -48,13 +36,13 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Add optional data if needed
+// Добавление необязательных данных при необходимости
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Create the SSO object with your API key
+// Создание объекта SSO с вашим API-ключом
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
-// Get the token to pass to FastComments
+// Получение токена для передачи в FastComments
 $token = $sso->prepareToSend();
 ```

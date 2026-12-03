@@ -1,6 +1,6 @@
 ### Preprost SSO
 
-Preprost SSO je preprost za uporabo, vendar zagotavlja manj varnosti kot Varen SSO:
+Preprost SSO je enostaven za uporabo, vendar zagotavlja manjšo varnost kot Varni SSO:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -13,28 +13,16 @@ $userData = SimpleSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Z URL-podprto prijavo/odjavo
-$sso = FastCommentsSSO::createWithUrls(
-    null,
-    $userData,
-    'https://example.com/login',
-    'https://example.com/logout'
-);
-
-// Ali z povratnimi klici
-$sso = FastCommentsSSO::createWithCallbacks(
-    $userData,
-    function($url) { /* Obdelaj prijavo */ },
-    function($url) { /* Obdelaj odjavo */ }
-);
+// Ustvari objekt SSO
+$sso = new FastCommentsSSO(null, $userData);
 
 // Pridobi žeton za posredovanje FastComments
 $token = $sso->prepareToSend();
 ```
 
-### Varen SSO
+### Varni SSO
 
-Varen SSO zagotavlja izboljšano varnost z HMAC preverjanjem:
+Varni SSO zagotavlja izboljšano varnost s preverjanjem HMAC:
 
 ```php
 use FastComments\SSO\FastCommentsSSO;
@@ -48,11 +36,11 @@ $userData = SecureSSOUserData::create(
     'https://example.com/avatar.png'
 );
 
-// Dodaj neobvezne podatke, če je potrebno
+// Po potrebi dodaj neobvezne podatke
 $userData->isAdmin = true;
 $userData->groupIds = ['group-1', 'group-2'];
 
-// Ustvari SSO objekt z vašim API ključem
+// Ustvari objekt SSO s svojim API ključem
 $sso = FastCommentsSSO::createSecure('your-api-key', $userData);
 
 // Pridobi žeton za posredovanje FastComments
