@@ -1,44 +1,44 @@
-Un objeto `FeedPost` representa una publicación en un feed de FastComments. Un feed es una secuencia de publicaciones con sus propios hilos de comentarios, renderizado por el widget Feed. Cada publicación tiene un autor, contenido enriquecido opcional, medios y enlaces, y puede ser etiquetada para que un feed pueda filtrarse.
+Un objeto `FeedPost` representa una publicación en un feed de FastComments. Un feed es un flujo de publicaciones con sus propios hilos de comentarios, renderizado por el widget Feed. Cada publicación tiene un autor, contenido enriquecido opcional, medios y enlaces, y puede etiquetarse para que un feed pueda filtrarse.
 
 La estructura del objeto `FeedPost` es la siguiente:
 
 [inline-code-attrs-start title = 'Estructura de FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** SOLO LECTURA **/
+    /** READONLY. Listing posts returns this as id. **/
     _id: string
-    /** SOLO LECTURA **/
+    /** READONLY **/
     tenantId: string
     title?: string
-    /** El id del usuario de FastComments o SSO que creó la publicación. **/
+    /** The id of the FastComments or SSO user that authored the post. **/
     fromUserId?: string
-    /** Rellenado a partir del usuario cuando no está establecido. **/
+    /** Filled from the user when not set. **/
     fromUserDisplayName?: string | null
-    /** SOLO LECTURA. Rellenado a partir del usuario. **/
+    /** READONLY. Filled from the user. **/
     fromUserAvatar?: string | null
-    /** Usado para filtrar un feed. **/
+    /** Used to filter a feed. **/
     tags?: string[]
-    /** Peso de ordenación dentro de un feed. Los valores más altos se ordenan primero. **/
+    /** Stored for your own use. Feeds are always ordered newest first. **/
     weight?: number
-    /** Pares clave/valor de forma libre para su propio uso. **/
+    /** Free-form key/value pairs for your own use. **/
     meta?: Record<string, string>
-    /** HTML sanitizado. **/
+    /** Sanitized HTML. **/
     contentHTML?: string
     media?: FeedPostMediaItem[]
     links?: FeedPostLink[]
-    /** SOLO LECTURA **/
+    /** READONLY **/
     createdAt: string
-    /** SOLO LECTURA. Tipo de reacción a contar. **/
+    /** READONLY. Reaction type to count. **/
     reacts?: Record<string, number>
-    /** SOLO LECTURA **/
+    /** READONLY **/
     commentCount?: number | null
 }
 
 interface FeedPostMediaItem {
     title?: string
-    /** A dónde enlaza el elemento multimedia al hacer clic. **/
+    /** Where the media item links to when clicked. **/
     linkUrl?: string
-    /** Una entrada por cada versión. El widget elige la mejor opción. **/
+    /** One entry per rendition. The widget picks the best fit. **/
     sizes: FeedPostMediaItemAsset[]
 }
 
@@ -49,11 +49,11 @@ interface FeedPostMediaItemAsset {
 }
 
 interface FeedPostLink {
-    /** El texto del enlace, como "Regístrate ahora". **/
+    /** The link text, like "Sign up now". **/
     text?: string
-    /** Un encabezado mostrado con el enlace. **/
+    /** A heading shown with the link. **/
     title?: string
-    /** Una descripción mostrada con el enlace. **/
+    /** A description shown with the link. **/
     description?: string
     url?: string
 }
@@ -61,5 +61,5 @@ interface FeedPostLink {
 
 Notas:
 
-- Algunos de estos campos están marcados como `READONLY` - se devuelven por la API pero no pueden ser establecidos.
-- Los comentarios en una publicación son comentarios regulares cuyo `urlId` es `post:` seguido del `_id` de la publicación. Use ese valor con la API de Comentarios para leer o crear comentarios en una publicación.
+- Algunos de estos campos están marcados como `READONLY` - son devueltos por la API pero no pueden establecerse.
+- Los comentarios de una publicación son comentarios normales cuyo `urlId` es `post:` seguido del id de la publicación. Use ese valor con la API de Comment para leer o crear comentarios en una publicación.

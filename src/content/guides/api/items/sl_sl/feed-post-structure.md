@@ -1,34 +1,34 @@
-A `FeedPost` objekt predstavlja objavo v FastComments viru. Vir je tok objav s svojimi komentarji, prikazan z gradnikom Feed. Vsaka objava ima avtorja, izbirno bogato vsebino, medije in povezave ter jo je mogoče označiti, da se lahko vir filtrira.
+Objekt `FeedPost` predstavlja objavo v viru (feed) FastComments. Vir je tok objav z lastnimi niti komentarjev, ki jih prikaže Feed widget. Vsaka objava ima avtorja, neobvezno bogato vsebino, medije in povezave, lahko pa je označena z oznakami, da je vir mogoče filtrirati.
 
 Struktura objekta `FeedPost` je naslednja:
 
 [inline-code-attrs-start title = 'Struktura FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. Listing posts returns this as id. **/
     _id: string
     /** READONLY **/
     tenantId: string
     title?: string
-    /** ID FastComments ali SSO uporabnika, ki je napisal objavo. **/
+    /** The id of the FastComments or SSO user that authored the post. **/
     fromUserId?: string
-    /** Izpolnjeno iz uporabnika, ko ni nastavljeno. **/
+    /** Filled from the user when not set. **/
     fromUserDisplayName?: string | null
-    /** READONLY. Izpolnjeno iz uporabnika. **/
+    /** READONLY. Filled from the user. **/
     fromUserAvatar?: string | null
-    /** Uporabljeno za filtriranje vira. **/
+    /** Used to filter a feed. **/
     tags?: string[]
-    /** Utež za razvrščanje v viru. Višje vrednosti se razvrstijo najprej. **/
+    /** Stored for your own use. Feeds are always ordered newest first. **/
     weight?: number
-    /** Pari ključ/vrednost v prosti obliki za lastno uporabo. **/
+    /** Free-form key/value pairs for your own use. **/
     meta?: Record<string, string>
-    /** Sanitiziran HTML. **/
+    /** Sanitized HTML. **/
     contentHTML?: string
     media?: FeedPostMediaItem[]
     links?: FeedPostLink[]
     /** READONLY **/
     createdAt: string
-    /** READONLY. Vrsta reakcije za štetje. **/
+    /** READONLY. Reaction type to count. **/
     reacts?: Record<string, number>
     /** READONLY **/
     commentCount?: number | null
@@ -36,9 +36,9 @@ interface FeedPost {
 
 interface FeedPostMediaItem {
     title?: string
-    /** Kam se medijski element poveže ob kliku. **/
+    /** Where the media item links to when clicked. **/
     linkUrl?: string
-    /** En vnos na vsako izvedbo. Gradnik izbere najboljšo možnost. **/
+    /** One entry per rendition. The widget picks the best fit. **/
     sizes: FeedPostMediaItemAsset[]
 }
 
@@ -49,15 +49,17 @@ interface FeedPostMediaItemAsset {
 }
 
 interface FeedPostLink {
-    /** Besedilo povezave, npr. "Prijavite se zdaj". **/
+    /** The link text, like "Sign up now". **/
     text?: string
-    /** Naslov, prikazan s povezavo. **/
+    /** A heading shown with the link. **/
     title?: string
-    /** Opis, prikazan s povezavo. **/
+    /** A description shown with the link. **/
     description?: string
     url?: string
 }
 [inline-code-end]
 
-- Nekatera od teh polj so označena z `READONLY` – ta so vrnjena s strani API, vendar jih ni mogoče nastaviti.
-- Komentarji na objavi so običajni komentarji, katerih `urlId` je `post:` sledi ID objave `_id`. To vrednost uporabite z API-jem za komentarje, da preberete ali ustvarite komentarje na objavi.
+Opombe:
+
+- Nekatera od teh polj so označena kot `READONLY` - API jih vrne, vendar jih ni mogoče nastaviti.
+- Komentarji na objavi so običajni komentarji, katerih `urlId` je `post:` sledi ID objave. To vrednost uporabite s Comment API za branje ali ustvarjanje komentarjev na objavi.

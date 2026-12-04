@@ -1,11 +1,11 @@
-Об'єкт `FeedPost` представляє допис у стрічці FastComments. Стрічка — це потік дописів з власними гілками коментарів, який відображається віджетом Feed. Кожен допис має автора, необов'язковий розширений вміст, медіа та посилання, і може бути позначений тегами, щоб стрічку можна було фільтрувати.
+Об'єкт `FeedPost` представляє допис у стрічці FastComments. Стрічка — це потік дописів, кожен з яких має власні гілки коментарів, і відображається віджетом Feed. Кожен допис має автора, необов'язковий розширений вміст, медіа та посилання, а також може бути позначений тегами, щоб стрічку можна було фільтрувати.
 
 Структура об'єкта `FeedPost` виглядає так:
 
 [inline-code-attrs-start title = 'Структура FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. Listing posts returns this as id. **/
     _id: string
     /** READONLY **/
     tenantId: string
@@ -18,7 +18,7 @@ interface FeedPost {
     fromUserAvatar?: string | null
     /** Used to filter a feed. **/
     tags?: string[]
-    /** Sort weight within a feed. Higher values sort first. **/
+    /** Stored for your own use. Feeds are always ordered newest first. **/
     weight?: number
     /** Free-form key/value pairs for your own use. **/
     meta?: Record<string, string>
@@ -62,4 +62,4 @@ interface FeedPostLink {
 Примітки:
 
 - Деякі з цих полів позначені як `READONLY` — вони повертаються API, але їх не можна встановлювати.
-- Коментарі до допису — це звичайні коментарі, чиї `urlId` мають вигляд `post:` з наступним `_id` допису. Використовуйте це значення з Comment API, щоб читати або створювати коментарі до допису.
+- Коментарі до допису — це звичайні коментарі, чиї `urlId` мають вигляд `post:` з наступним ідентифікатором допису. Використовуйте це значення з Comment API, щоб читати або створювати коментарі до допису.

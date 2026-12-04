@@ -1,10 +1,11 @@
 [api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
 
-מקבל פוסטים בתזרים, חדשים תחילה. הדפדוף מבוסס על סמן: העבר את ה-`_id` של הפוסט האחרון שקיבלת כ-`afterId` כדי לקבל את העמוד הבא.
+מביא פוסטים מהפיד, מהחדש לישן. העימוד מבוסס על סמן (cursor): העבירו את ה-`id` של הפוסט האחרון שקיבלתם בתור
+`afterId` כדי לקבל את העמוד הבא.
 
-עולה קרדיט אחד לכל עשרה פוסטים שמוחזרים, עם מינימום של קרדיט אחד.
+העלות היא קרדיט אחד לכל עשרה פוסטים שמוחזרו, במינימום של קרדיט אחד.
 
-[inline-code-attrs-start title = 'דוגמת cURL של FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמת cURL ל-FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/feed-posts?tenantId=demo&limit=10&API_KEY=DEMO_API_SECRET'
@@ -15,23 +16,24 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** החזר פוסטים אחרי מזהה הפוסט הזה. השמט עבור העמוד הראשון. **/
+    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
     afterId?: string
-    /** ברירת מחדל היא 10. מקסימום 1000. **/
+    /** Defaults to 10. Maximum 1000. **/
     limit?: number
-    /** החזר רק פוסטים עם התגים האלה. חזור על הפרמטר עבור יותר מתג אחד. **/
+    /** Only return posts with these tags. Repeat the parameter for more than one tag. **/
     tags?: string[]
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** נכלל במקרה של כשל. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'internal'
-    /** נכלל במקרה של כשל. **/
+    /** Included on failure. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
+    /** Included on failure. **/
     reason?: string
+    /** Each post has an id instead of _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

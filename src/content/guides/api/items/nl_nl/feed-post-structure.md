@@ -1,34 +1,34 @@
-Een `FeedPost`-object vertegenwoordigt een bericht in een FastComments-feed. Een feed is een stroom van berichten met hun eigen commentaarthreads, gerenderd door de Feed-widget. Elk bericht heeft een auteur, optionele rich content, media en links, en kan worden getagd zodat een feed kan worden gefilterd.
+Een `FeedPost`-object vertegenwoordigt een bericht in een FastComments-feed. Een feed is een stroom van berichten met hun eigen commentaardraden, gerenderd door de Feed-widget. Elk bericht heeft een auteur, optionele rich content, media en links, en kan worden getagd zodat een feed kan worden gefilterd.
 
 De structuur van het `FeedPost`-object is als volgt:
 
 [inline-code-attrs-start title = 'FeedPost Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. Het weergeven van berichten retourneert dit als id. **/
     _id: string
     /** READONLY **/
     tenantId: string
     title?: string
-    /** The id of the FastComments or SSO user that authored the post. **/
+    /** De id van de FastComments- of SSO-gebruiker die het bericht heeft geplaatst. **/
     fromUserId?: string
-    /** Filled from the user when not set. **/
+    /** Wordt gevuld vanuit de gebruiker indien niet ingesteld. **/
     fromUserDisplayName?: string | null
-    /** READONLY. Filled from the user. **/
+    /** READONLY. Wordt gevuld vanuit de gebruiker. **/
     fromUserAvatar?: string | null
-    /** Used to filter a feed. **/
+    /** Wordt gebruikt om een feed te filteren. **/
     tags?: string[]
-    /** Sort weight within a feed. Higher values sort first. **/
+    /** Opgeslagen voor eigen gebruik. Feeds worden altijd gesorteerd van nieuw naar oud. **/
     weight?: number
-    /** Free-form key/value pairs for your own use. **/
+    /** Vrije sleutel/waarde-paren voor eigen gebruik. **/
     meta?: Record<string, string>
-    /** Sanitized HTML. **/
+    /** Gesaniteerde HTML. **/
     contentHTML?: string
     media?: FeedPostMediaItem[]
     links?: FeedPostLink[]
     /** READONLY **/
     createdAt: string
-    /** READONLY. Reaction type to count. **/
+    /** READONLY. Reactietype naar aantal. **/
     reacts?: Record<string, number>
     /** READONLY **/
     commentCount?: number | null
@@ -36,9 +36,9 @@ interface FeedPost {
 
 interface FeedPostMediaItem {
     title?: string
-    /** Where the media item links to when clicked. **/
+    /** Waar het media-item naartoe linkt wanneer erop geklikt wordt. **/
     linkUrl?: string
-    /** One entry per rendition. The widget picks the best fit. **/
+    /** Eén item per weergave. De widget kiest de beste pasvorm. **/
     sizes: FeedPostMediaItemAsset[]
 }
 
@@ -49,11 +49,11 @@ interface FeedPostMediaItemAsset {
 }
 
 interface FeedPostLink {
-    /** The link text, like "Sign up now". **/
+    /** De linktekst, zoals "Meld je nu aan". **/
     text?: string
-    /** A heading shown with the link. **/
+    /** Een kop die bij de link wordt getoond. **/
     title?: string
-    /** A description shown with the link. **/
+    /** Een beschrijving die bij de link wordt getoond. **/
     description?: string
     url?: string
 }
@@ -62,4 +62,4 @@ interface FeedPostLink {
 Opmerkingen:
 
 - Sommige van deze velden zijn gemarkeerd als `READONLY` - deze worden door de API geretourneerd maar kunnen niet worden ingesteld.
-- De comments op een bericht zijn gewone comments waarvan de `urlId` `post:` is gevolgd door de `_id` van het bericht. Gebruik die waarde met de Comment API om comments op een bericht te lezen of aan te maken.
+- De reacties op een bericht zijn gewone reacties waarvan de `urlId` `post:` is gevolgd door de bericht-id. Gebruik die waarde met de Comment API om reacties op een bericht te lezen of aan te maken.

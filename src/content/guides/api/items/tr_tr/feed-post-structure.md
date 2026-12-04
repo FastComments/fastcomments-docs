@@ -1,34 +1,34 @@
-A `FeedPost` nesnesi, FastComments akışındaki bir gönderiyi temsil eder. Bir akış, kendi yorum dizileriyle birlikte gönderilerin bir akışı olup, Feed widget'ı tarafından render edilir. Her gönderinin bir yazarı, isteğe bağlı zengin içeriği, medyası ve bağlantıları vardır ve bir akışın filtrelenebilmesi için etiketlenebilir.
+Bir `FeedPost` nesnesi, bir FastComments akışındaki (feed) bir gönderiyi temsil eder. Bir akış, kendi yorum dizilerine sahip gönderilerden oluşan ve Feed widget'ı tarafından render edilen bir akıştır. Her gönderinin bir yazarı, isteğe bağlı zengin içeriği, medyası ve bağlantıları vardır ve bir akışın filtrelenebilmesi için etiketlenebilir.
 
 `FeedPost` nesnesinin yapısı aşağıdaki gibidir:
 
 [inline-code-attrs-start title = 'FeedPost Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. Gönderileri listelerken bu id olarak döner. **/
     _id: string
     /** READONLY **/
     tenantId: string
     title?: string
-    /** Gönderiyi oluşturan FastComments veya SSO kullanıcısının kimliği. **/
+    /** Gönderiyi oluşturan FastComments veya SSO kullanıcısının id'si. **/
     fromUserId?: string
-    /** Ayarlanmamışsa kullanıcıdan doldurulur. **/
+    /** Ayarlanmadığında kullanıcıdan doldurulur. **/
     fromUserDisplayName?: string | null
     /** READONLY. Kullanıcıdan doldurulur. **/
     fromUserAvatar?: string | null
     /** Bir akışı filtrelemek için kullanılır. **/
     tags?: string[]
-    /** Bir akış içinde sıralama ağırlığı. Daha yüksek değerler önce sıralanır. **/
+    /** Kendi kullanımınız için saklanır. Akışlar her zaman en yeniden eskiye doğru sıralanır. **/
     weight?: number
     /** Kendi kullanımınız için serbest biçimli anahtar/değer çiftleri. **/
     meta?: Record<string, string>
-    /** Temizlenmiş HTML. **/
+    /** Temizlenmiş (sanitized) HTML. **/
     contentHTML?: string
     media?: FeedPostMediaItem[]
     links?: FeedPostLink[]
     /** READONLY **/
     createdAt: string
-    /** READONLY. Sayılacak reaksiyon türü. **/
+    /** READONLY. Tepki türünden sayıya. **/
     reacts?: Record<string, number>
     /** READONLY **/
     commentCount?: number | null
@@ -36,9 +36,9 @@ interface FeedPost {
 
 interface FeedPostMediaItem {
     title?: string
-    /** Medya öğesine tıklandığında yönlendirilen adres. **/
+    /** Tıklandığında medya öğesinin bağlandığı yer. **/
     linkUrl?: string
-    /** Her bir versiyon için bir giriş. Widget en uygun olanı seçer. **/
+    /** Her rendition için bir kayıt. Widget en uygun olanı seçer. **/
     sizes: FeedPostMediaItemAsset[]
 }
 
@@ -49,7 +49,7 @@ interface FeedPostMediaItemAsset {
 }
 
 interface FeedPostLink {
-    /** Bağlantı metni, örneğin "Şimdi kaydol". **/
+    /** Bağlantı metni, örneğin "Hemen kaydol". **/
     text?: string
     /** Bağlantıyla birlikte gösterilen bir başlık. **/
     title?: string
@@ -61,5 +61,5 @@ interface FeedPostLink {
 
 Notlar:
 
-- Bu alanların bazıları `READONLY` olarak işaretlenmiştir - bunlar API tarafından döndürülür ancak ayarlanamaz.
-- Bir gönderideki yorumlar, `urlId`'si `post:` ve ardından gönderinin `_id`'si gelen normal yorumlardır. Bu değeri Yorum API'si ile kullanarak bir gönderide yorum okuyabilir veya oluşturabilirsiniz.
+- Bu alanlardan bazıları `READONLY` olarak işaretlenmiştir - bunlar API tarafından döndürülür ancak ayarlanamaz.
+- Bir gönderideki yorumlar, `urlId` değeri `post:` ve ardından gönderi id'si gelen normal yorumlardır. Bir gönderideki yorumları okumak veya oluşturmak için bu değeri Comment API ile birlikte kullanın.

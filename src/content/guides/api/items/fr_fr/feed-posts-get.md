@@ -1,9 +1,9 @@
 [api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
 
-Récupère les publications d'un fil, les plus récentes d'abord. La pagination est basée sur un curseur : passez le `_id` de la dernière publication que vous avez reçue comme
+Récupère les publications d'un flux, de la plus récente à la plus ancienne. La pagination est basée sur un curseur : passez l'`id` de la dernière publication reçue comme
 `afterId` pour obtenir la page suivante.
 
-Coûte un crédit par dix publications retournées, avec un minimum d'un crédit.
+Coûte un crédit pour dix publications renvoyées, avec un minimum d'un crédit.
 
 [inline-code-attrs-start title = 'Exemple cURL FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -16,7 +16,7 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Return posts after this post id. Omit for the first page. **/
+    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
     afterId?: string
     /** Defaults to 10. Maximum 1000. **/
     limit?: number
@@ -30,9 +30,10 @@ interface FeedPostsRequestQueryParams {
 interface FeedPostsResponse {
     status: 'success' | 'failed'
     /** Included on failure. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'internal'
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
     /** Included on failure. **/
     reason?: string
+    /** Each post has an id instead of _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

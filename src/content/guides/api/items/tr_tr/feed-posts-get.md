@@ -1,8 +1,8 @@
 [api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
 
-Bir akıştaki gönderileri, en yenilerden başlayarak alır. Sayfalama imleç tabanlıdır: bir sonraki sayfayı almak için aldığınız son gönderinin `_id` değerini `afterId` olarak gönderin.
+Bir akıştaki gönderileri, en yeniden eskiye doğru getirir. Sayfalama imleç (cursor) tabanlıdır: sonraki sayfayı almak için aldığınız son gönderinin `id` değerini `afterId` olarak iletin.
 
-Dönen her on gönderi için bir kredi, minimum bir kredi olmak üzere maliyetlidir.
+Dönen her on gönderi için bir kredi ücretlendirilir; minimum bir kredidir.
 
 [inline-code-attrs-start title = 'FeedPost cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,9 +15,9 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Bu gönderi kimliğinden sonraki gönderileri döndür. İlk sayfa için atlayın. **/
+    /** Bu gönderi id'sinden sonraki gönderileri döndür. İlk sayfa için atlayın. Böyle bir gönderi yoksa pagination-id-not-found hatası verir. **/
     afterId?: string
-    /** Varsayılan 10'dur. Maksimum 1000. **/
+    /** Varsayılan 10. Maksimum 1000. **/
     limit?: number
     /** Yalnızca bu etiketlere sahip gönderileri döndür. Birden fazla etiket için parametreyi tekrarlayın. **/
     tags?: string[]
@@ -28,10 +28,11 @@ interface FeedPostsRequestQueryParams {
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** Başarısızlıkta dahil edilir. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'internal'
-    /** Başarısızlıkta dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
+    /** Her gönderinin _id yerine bir id'si vardır. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

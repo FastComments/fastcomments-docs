@@ -1,34 +1,34 @@
-A `FeedPost` オブジェクトは FastComments フィード内の投稿を表します。フィードは、各投稿が独自のコメントスレッドを持つ投稿のストリームで、Feed ウィジェットによってレンダリングされます。各投稿には作者、オプションのリッチコンテンツ、メディア、リンクがあり、タグ付けできるためフィードをフィルタリングできます。
+`FeedPost` オブジェクトは、FastComments フィード内の投稿を表します。フィードとは、それぞれ独自のコメントスレッドを持つ投稿のストリームであり、Feed ウィジェットによってレンダリングされます。すべての投稿には作成者がおり、オプションでリッチコンテンツ、メディア、リンクを含めることができ、タグを付けてフィードをフィルタリングできるようにすることもできます。
 
 `FeedPost` オブジェクトの構造は以下の通りです:
 
 [inline-code-attrs-start title = 'FeedPost の構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. 投稿一覧を取得すると、これが id として返されます。 **/
     _id: string
     /** READONLY **/
     tenantId: string
     title?: string
-    /** 投稿を作成した FastComments または SSO ユーザーの ID。 **/
+    /** 投稿を作成した FastComments または SSO ユーザーの id。 **/
     fromUserId?: string
-    /** 設定されていない場合、ユーザーから取得されます。 **/
+    /** 設定されていない場合、ユーザー情報から補完されます。 **/
     fromUserDisplayName?: string | null
-    /** READONLY。ユーザーから取得されます。 **/
+    /** READONLY. ユーザー情報から補完されます。 **/
     fromUserAvatar?: string | null
-    /** フィードをフィルタリングするために使用されます。 **/
+    /** フィードのフィルタリングに使用されます。 **/
     tags?: string[]
-    /** フィード内でのソート重み。値が大きいほど先に表示されます。 **/
+    /** 独自の用途のために保存されます。フィードは常に新しい順に並べられます。 **/
     weight?: number
-    /** 独自に使用できる自由形式のキー/バリューのペア。 **/
+    /** 独自の用途に使える自由形式のキー/値ペア。 **/
     meta?: Record<string, string>
-    /** サニタイズされた HTML。 **/
+    /** サニタイズ済みの HTML。 **/
     contentHTML?: string
     media?: FeedPostMediaItem[]
     links?: FeedPostLink[]
     /** READONLY **/
     createdAt: string
-    /** READONLY。カウント対象のリアクションタイプ。 **/
+    /** READONLY. リアクションタイプからカウントへのマップ。 **/
     reacts?: Record<string, number>
     /** READONLY **/
     commentCount?: number | null
@@ -36,9 +36,9 @@ interface FeedPost {
 
 interface FeedPostMediaItem {
     title?: string
-    /** クリック時にメディア項目がリンクする先。 **/
+    /** メディアアイテムがクリックされたときのリンク先。 **/
     linkUrl?: string
-    /** 各レンダリングごとに1つのエントリ。ウィジェットが最適なものを選択します。 **/
+    /** 各レンディションに 1 エントリ。ウィジェットが最適なものを選択します。 **/
     sizes: FeedPostMediaItemAsset[]
 }
 
@@ -49,7 +49,7 @@ interface FeedPostMediaItemAsset {
 }
 
 interface FeedPostLink {
-    /** リンクテキスト（例: "今すぐサインアップ"）。 **/
+    /** リンクのテキスト。例: "今すぐ登録"。 **/
     text?: string
     /** リンクと共に表示される見出し。 **/
     title?: string
@@ -59,7 +59,7 @@ interface FeedPostLink {
 }
 [inline-code-end]
 
-注記:
+注意点:
 
-- これらのフィールドの一部は `READONLY` とマークされています。これは API から返されますが、設定できません。
-- 投稿のコメントは、`urlId` が `post:` に続いて投稿の `_id` となる通常のコメントです。その値を Comment API に使用して、投稿上のコメントを取得または作成できます。
+- 一部のフィールドには `READONLY` のマークが付いています - これらは API から返されますが、設定することはできません。
+- 投稿へのコメントは、`urlId` が `post:` の後に投稿 id が続く形式の通常のコメントです。この値を Comment API と共に使用して、投稿へのコメントの読み取りや作成を行います。

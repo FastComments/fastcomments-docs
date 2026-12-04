@@ -1,34 +1,34 @@
-Un objet `FeedPost` représente un article dans un flux FastComments. Un flux est un flux d'articles avec leurs propres fils de commentaires, rendu par le widget Feed. Chaque article possède un auteur, un contenu riche optionnel, des médias et des liens, et peut être étiqueté afin qu'un flux puisse être filtré.
+Un objet `FeedPost` représente une publication dans un fil FastComments. Un fil est un flux de publications avec leurs propres fils de commentaires, rendu par le widget Feed. Chaque publication a un auteur, un contenu riche optionnel, des médias et des liens, et peut être étiquetée afin qu'un fil puisse être filtré.
 
 La structure de l'objet `FeedPost` est la suivante :
 
-[inline-code-attrs-start title = 'Structure FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. Listing posts returns this as id. **/
     _id: string
     /** READONLY **/
     tenantId: string
     title?: string
-    /** L'identifiant de l'utilisateur FastComments ou SSO qui a créé l'article. **/
+    /** The id of the FastComments or SSO user that authored the post. **/
     fromUserId?: string
-    /** Rempli à partir de l'utilisateur lorsqu'il n'est pas défini. **/
+    /** Filled from the user when not set. **/
     fromUserDisplayName?: string | null
-    /** READONLY. Rempli à partir de l'utilisateur. **/
+    /** READONLY. Filled from the user. **/
     fromUserAvatar?: string | null
-    /** Utilisé pour filtrer un flux. **/
+    /** Used to filter a feed. **/
     tags?: string[]
-    /** Poids de tri dans un flux. Des valeurs plus élevées sont triées en premier. **/
+    /** Stored for your own use. Feeds are always ordered newest first. **/
     weight?: number
-    /** Paires clé/valeur libres pour votre propre usage. **/
+    /** Free-form key/value pairs for your own use. **/
     meta?: Record<string, string>
-    /** HTML désinfecté. **/
+    /** Sanitized HTML. **/
     contentHTML?: string
     media?: FeedPostMediaItem[]
     links?: FeedPostLink[]
     /** READONLY **/
     createdAt: string
-    /** READONLY. Type de réaction à compter. **/
+    /** READONLY. Reaction type to count. **/
     reacts?: Record<string, number>
     /** READONLY **/
     commentCount?: number | null
@@ -36,9 +36,9 @@ interface FeedPost {
 
 interface FeedPostMediaItem {
     title?: string
-    /** L'URL vers lequel l'élément média pointe lorsqu'on clique dessus. **/
+    /** Where the media item links to when clicked. **/
     linkUrl?: string
-    /** Une entrée par rendu. Le widget choisit le meilleur ajustement. **/
+    /** One entry per rendition. The widget picks the best fit. **/
     sizes: FeedPostMediaItemAsset[]
 }
 
@@ -49,11 +49,11 @@ interface FeedPostMediaItemAsset {
 }
 
 interface FeedPostLink {
-    /** Le texte du lien, comme « Inscrivez‑vous maintenant ». **/
+    /** The link text, like "Sign up now". **/
     text?: string
-    /** Un titre affiché avec le lien. **/
+    /** A heading shown with the link. **/
     title?: string
-    /** Une description affichée avec le lien. **/
+    /** A description shown with the link. **/
     description?: string
     url?: string
 }
@@ -61,5 +61,5 @@ interface FeedPostLink {
 
 Remarques :
 
-- Certains de ces champs sont marqués `READONLY` – ils sont renvoyés par l'API mais ne peuvent pas être définis.
-- Les commentaires sur un article sont des commentaires ordinaires dont le `urlId` est `post:` suivi de l'`_id` de l'article. Utilisez cette valeur avec l'API Comment pour lire ou créer des commentaires sur un article.
+- Certains de ces champs sont marqués `READONLY` - ils sont renvoyés par l'API mais ne peuvent pas être définis.
+- Les commentaires d'une publication sont des commentaires ordinaires dont le `urlId` est `post:` suivi de l'identifiant de la publication. Utilisez cette valeur avec l'API Comment pour lire ou créer des commentaires sur une publication.
