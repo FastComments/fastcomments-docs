@@ -7,7 +7,7 @@ The structure for the `FeedPost` object is as follows:
 [inline-code-attrs-start title = 'FeedPost Structure'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPost {
-    /** READONLY **/
+    /** READONLY. Listing posts returns this as id. **/
     _id: string
     /** READONLY **/
     tenantId: string
@@ -20,7 +20,7 @@ interface FeedPost {
     fromUserAvatar?: string | null
     /** Used to filter a feed. **/
     tags?: string[]
-    /** Sort weight within a feed. Higher values sort first. **/
+    /** Stored for your own use. Feeds are always ordered newest first. **/
     weight?: number
     /** Free-form key/value pairs for your own use. **/
     meta?: Record<string, string>
@@ -64,4 +64,4 @@ interface FeedPostLink {
 Notes:
 
 - Some of these fields are marked `READONLY` - these are returned by the API but cannot be set.
-- The comments on a post are regular comments whose `urlId` is `post:` followed by the post `_id`. Use that value with the Comment API to read or create comments on a post.
+- The comments on a post are regular comments whose `urlId` is `post:` followed by the post id. Use that value with the Comment API to read or create comments on a post.

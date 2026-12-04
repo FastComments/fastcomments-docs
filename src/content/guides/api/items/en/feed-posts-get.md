@@ -1,6 +1,6 @@
 [api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
 
-Fetches posts in a feed, newest first. Pagination is cursor based: pass the `_id` of the last post you received as
+Fetches posts in a feed, newest first. Pagination is cursor based: pass the `id` of the last post you received as
 `afterId` to get the next page.
 
 Costs one credit per ten posts returned, with a minimum of one credit.
@@ -16,7 +16,7 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Return posts after this post id. Omit for the first page. **/
+    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
     afterId?: string
     /** Defaults to 10. Maximum 1000. **/
     limit?: number
@@ -30,9 +30,10 @@ interface FeedPostsRequestQueryParams {
 interface FeedPostsResponse {
     status: 'success' | 'failed'
     /** Included on failure. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'internal'
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
     /** Included on failure. **/
     reason?: string
+    /** Each post has an id instead of _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]
