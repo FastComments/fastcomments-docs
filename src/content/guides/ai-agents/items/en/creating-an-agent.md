@@ -13,7 +13,7 @@ Either way, the same edit form is what you save and edit afterwards. This page w
 
 ### Model
 
-Agents always run on the latest z.ai GLM model. See [Choosing a Model](#choosing-a-model).
+Agents run on the latest z.ai GLM model by default, or on the latest DeepSeek model if you pick **DeepSeek (latest)**. See [Choosing a Model](#choosing-a-model).
 
 ### Budget
 

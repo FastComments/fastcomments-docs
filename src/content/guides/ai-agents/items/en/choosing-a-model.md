@@ -1,10 +1,15 @@
-All agents run on the latest z.ai GLM model, shown as **z.ai GLM (latest)** in the **Model** section of the edit form. There is nothing to choose or keep up to date.
+Pick the model in the **Model** section of the edit form:
+
+- **z.ai GLM (latest)**, the default, runs on the latest z.ai GLM model.
+- **DeepSeek (latest)** runs on the latest DeepSeek Flash model. It is usually faster, and it did as well as GLM in our tests of moderation decisions.
+
+Both are hosted by DeepInfra, which does not train on your data. There is nothing to keep up to date.
 
 ### How new models are picked up
 
-FastComments checks for a new GLM release every day. A new version is tested first, including on spam decisions and tool calls, and agents only move to it once it passes. Your prompts, tools and budgets stay the same.
+FastComments checks for new GLM and DeepSeek releases every day. A new version is tested first, including on spam decisions and tool calls, and agents only move to it once it passes. Your prompts, tools and budgets stay the same.
 
-If the latest model is overloaded, a run can fall back to the previous GLM version instead of failing.
+If the model is overloaded, a run can fall back to another one instead of failing: the previous GLM version for GLM agents, and the latest GLM for DeepSeek agents.
 
 ### Cost
 
