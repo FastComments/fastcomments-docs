@@ -1,10 +1,15 @@
-Alle agents draaien op het nieuwste z.ai GLM-model, weergegeven als **z.ai GLM (latest)** in de sectie **Model** van het bewerkingsformulier. Er is niets te kiezen of bij te houden.
+Kies het model in de sectie **Model** van het bewerkingsformulier:
 
-### Hoe nieuwe modellen worden opgepikt
+- **z.ai GLM (latest)**, de standaard, draait op het nieuwste z.ai GLM-model.
+- **DeepSeek (latest)** draait op het nieuwste DeepSeek Flash-model. Het is meestal sneller, en presteerde in onze tests van moderatiebeslissingen net zo goed als GLM.
 
-FastComments controleert elke dag op een nieuwe GLM-release. Een nieuwe versie wordt eerst getest, inclusief op spam-beslissingen en tool-aanroepen, en agents schakelen pas over als deze slaagt. Je prompts, tools en budgets blijven hetzelfde.
+Beide worden gehost door DeepInfra, dat niet traint op jouw data. Er is niets dat je actueel hoeft te houden.
 
-Als het nieuwste model overbelast is, kan een run terugvallen op de vorige GLM-versie in plaats van te mislukken.
+### Hoe nieuwe modellen worden opgepakt
+
+FastComments controleert elke dag op nieuwe GLM- en DeepSeek-releases. Een nieuwe versie wordt eerst getest, ook op spam-beslissingen en tool-aanroepen, en agents gaan er pas naartoe als deze slaagt. Je prompts, tools en budgetten blijven hetzelfde.
+
+Als het model overbelast is, kan een run terugvallen op een ander model in plaats van te mislukken: de vorige GLM-versie voor GLM-agents, en het nieuwste GLM voor DeepSeek-agents.
 
 ### Kosten
 
@@ -12,12 +17,12 @@ Het tarief per token hangt af van je plan, niet van de modelversie. De [budgetli
 
 ### Tokens per run
 
-Het tokenverbruik van de modelrespons wordt bij elke trigger geregistreerd als **tokensUsed**. Het is opgenomen in de `trigger.succeeded`- en `trigger.failed`-webhook-payloads (zie [Webhook Payloads](#webhook-payloads)) en wordt weergegeven in [Run Detail View](#run-detail-view). De hoeveelheid hangt af van:
+Het tokenverbruik van de modelrespons wordt bij elke trigger gelogd als **tokensUsed**. Het is opgenomen in de `trigger.succeeded`- en `trigger.failed`-webhook-payloads (zie [Webhook Payloads](#webhook-payloads)) en wordt getoond in [Run Detail View](#run-detail-view). De hoeveelheid hangt af van:
 
-- Hoeveel [Context](#context-options) je opneemt - threadcontext, gebruikersgeschiedenis en paginametadaten voegen allemaal tokens toe.
+- Hoeveel [Context](#context-options) je opneemt - threadcontext, gebruikersgeschiedenis en paginametadata voegen allemaal tokens toe.
 - Hoe lang je [Initial prompt](#personality-prompt) en [Community guidelines](#community-guidelines) zijn.
-- Hoeveel tools de agent aanroept in een enkele run (elke tool-aanroep en het resultaat gaan via het model heen en weer).
+- Hoeveel tools de agent aanroept in een enkele run (elke tool-aanroep en het resultaat gaan heen en weer door het model).
 
 **Max Tokens Per Trigger** (standaard 20.000) is de bovengrens per run, ingesteld per agent.
 
-Run history en analytics bewaren de token- en kostenaantallen zoals geregistreerd tijdens de run, zodat deze niet veranderen wanneer een nieuw model wordt opgepikt.
+Run-geschiedenis en analytics bewaren de token- en kostennummers zoals geregistreerd op het moment van de run, dus deze veranderen niet wanneer een nieuw model wordt opgepakt.

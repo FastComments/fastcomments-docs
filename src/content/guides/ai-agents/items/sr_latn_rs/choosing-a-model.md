@@ -1,10 +1,15 @@
-Svi agenti rade na najnovijem z.ai GLM modelu, prikazanom kao **z.ai GLM (latest)** u sekciji **Model** obrasca za uređivanje. Nema ničega što treba izabrati ili ažurirati.
+Izaberite model u sekciji **Model** forme za izmenu:
 
-### Kako se biraju novi modeli
+- **z.ai GLM (latest)**, podrazumevani, radi na najnovijem z.ai GLM modelu.
+- **DeepSeek (latest)** radi na najnovijem DeepSeek Flash modelu. Obično je brži, i u našim testovima odluka o moderaciji pokazao je podjednako dobre rezultate kao GLM.
 
-FastComments svakodnevno proverava da li je izašla nova GLM verzija. Nova verzija se prvo testira, uključujući odluke o spamu i pozive alata, i agenti na nju prelaze tek kada prođe testiranje. Vaši promptovi, alati i budžeti ostaju isti.
+Oba hostuje DeepInfra, koji ne trenira na vašim podacima. Nema ničega što treba održavati ažurnim.
 
-Ako je najnoviji model preopterećen, izvršavanje može da se vrati na prethodnu GLM verziju umesto da ne uspe.
+### Kako se uvode novi modeli
+
+FastComments svakodnevno proverava nova GLM i DeepSeek izdanja. Nova verzija se prvo testira, uključujući odluke o spamu i pozive alata, i agenti na nju prelaze tek kada je prođe. Vaši promptovi, alati i budžeti ostaju isti.
+
+Ako je model preopterećen, izvršavanje može preći na drugi model umesto da padne: prethodna GLM verzija za GLM agente, i najnoviji GLM za DeepSeek agente.
 
 ### Cena
 
@@ -12,12 +17,12 @@ Cena po tokenu zavisi od vašeg plana, a ne od verzije modela. [Limiti budžeta]
 
 ### Tokeni po izvršavanju
 
-Potrošnja tokena u odgovoru modela beleži se pri svakom okidanju kao **tokensUsed**. Uključena je u webhook sadržaje `trigger.succeeded` i `trigger.failed` (vidi [Webhook Payloads](#webhook-payloads)) i prikazuje se u [Run Detail View](#run-detail-view). Količina zavisi od:
+Potrošnja tokena odgovora modela se beleži pri svakom okidanju kao **tokensUsed**. Uključena je u `trigger.succeeded` i `trigger.failed` webhook sadržaje (vidi [Webhook Payloads](#webhook-payloads)) i prikazana je u [Run Detail View](#run-detail-view). Količina zavisi od:
 
-- Koliko [Konteksta](#context-options) uključujete - kontekst niti, istorija korisnika i metapodaci stranice svi dodaju tokene.
-- Koliko dugi su vaš [Početni prompt](#personality-prompt) i [Smernice zajednice](#community-guidelines).
-- Koliko alata agent pozove u jednom izvršavanju (svaki poziv alata i njegov rezultat prolaze kroz model u oba smera).
+- Koliko [Konteksta](#context-options) uključujete - kontekst niti, istorija korisnika i metapodaci stranice sve dodaju tokene.
+- Koliko su dugi vaš [Inicijalni prompt](#personality-prompt) i [Smernice zajednice](#community-guidelines).
+- Koliko alata agent poziva u jednom izvršavanju (svaki poziv alata i njegov rezultat prolaze kroz model u oba smera).
 
-**Max Tokens Per Trigger** (podrazumevano 20.000) je gornja granica po izvršavanju, podešava se po agentu.
+**Max Tokens Per Trigger** (podrazumevano 20.000) je gornja granica po izvršavanju, postavlja se po agentu.
 
-Istorija izvršavanja i analitika čuvaju brojeve tokena i cene zabeležene u trenutku izvršavanja, tako da se ne menjaju kada se preuzme novi model.
+Istorija izvršavanja i analitika čuvaju brojeve tokena i cene zabeležene u trenutku izvršavanja, tako da se ne menjaju kada se uvede novi model.

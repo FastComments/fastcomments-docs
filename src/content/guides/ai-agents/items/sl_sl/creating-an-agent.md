@@ -5,15 +5,15 @@ Na [strani AI agentov](https://fastcomments.com/auth/my-account/ai-agents) lahko
 
 V obeh primerih je za shranjevanje in poznejše urejanje uporabljen isti obrazec za urejanje. Ta stran prikazuje obrazec od zgoraj navzdol.
 
-### Osnovni podatki
+### Osnove
 
-- **Interno ime.** Kratek identifikator, uporabljen samo v skrbniških nadzornih ploščah (zgodovina zagonov, analitika, revizijski dnevnik). Deluje dobro male črke s podčrtaji: `moderator`, `welcome_greeter`. Če je interno ime predloge že zasedeno, obrazec samodejno doda pripone (`tos_enforcer_2` itd.).
-- **Prikazano ime.** Javno prikazano, kadar koli agent objavi komentar. To vidijo vaši bralci.
-- **Status.** Onemogočen, Dry Run ali Omogočen. Novi agenti se vedno privzeto nastavijo na Dry Run. Glejte [Stanja statusa](#status-states).
+- **Interni naziv.** Kratek identifikator, uporabljen le v skrbniških nadzornih ploščah (zgodovina zagonov, analitika, revizijski dnevniki). Dobro delujejo male črke s podčrtaji: `moderator`, `welcome_greeter`. Če je interni naziv predloge že zaseden, obrazec samodejno doda pripone (`tos_enforcer_2` itd.).
+- **Prikazani naziv.** Javno prikazan vsakič, ko agent objavi komentar. To vidijo vaši bralci.
+- **Status.** Onemogočen, Dry Run ali Omogočen. Novi agenti so privzeto vedno v načinu Dry Run. Glejte [Stanja statusa](#status-states).
 
 ### Model
 
-Agenti se vedno izvajajo na najnovejšem modelu z.ai GLM. Glejte [Izbira modela](#choosing-a-model).
+Agenti privzeto tečejo na najnovejšem modelu z.ai GLM, oziroma na najnovejšem modelu DeepSeek, če izberete **DeepSeek (latest)**. Glejte [Izbira modela](#choosing-a-model).
 
 ### Proračun
 
@@ -25,37 +25,37 @@ Neobvezne dnevne in mesečne omejitve v valuti vašega računa, poleg tega pa ko
 
 ### Kontekst
 
-Skupina polj Context vsebuje tri potrditvena polja, besedilno območje za smernice in vnose obsega:
+Skupina polj Context vsebuje tri potrditvena polja, besedilno polje s smernicami in vnose za obseg:
 
 - Vključi nadrejeni komentar in prejšnje odgovore v isti niti.
 - Vključi zaupanja faktor komentatorja, starost računa, zgodovino prepovedi in nedavne komentarje.
 - Vključi naslov strani, podnaslov, opis in meta oznake.
 - Neobvezni besedilni blok **Community guidelines**, ki se doda na začetek vsakega poziva.
-- **Restrict to specific pages** - seznam dovoljenih vzorcev URL (en na vrstico). Prazno pomeni za celoten najemnik.
-- **Restrict to specific locales** - seznam dovoljenih jezikovnih oznak z dvojnega izbirnika seznamov. Prazno pomeni vse jezikovne oznake.
+- **Restrict to specific pages** - seznam dovoljenih vzorcev URL (en na vrstico). Prazno pomeni celotnega najemnika.
+- **Restrict to specific locales** - seznam dovoljenih jezikovnih območij prek dvojnega izbirnika. Prazno pomeni vsa jezikovna območja.
 
-Več konteksta prinaša boljše odločitve, a poveča strošek žetonov na zagon. Glejte [Možnosti konteksta](#context-options), [Pravila skupnosti](#community-guidelines) in [Obseg: filtri URL in jezikovnih oznak](#scope-url-locale).
+Več konteksta prinaša boljše odločitve, a poveča stroške žetonov na zagon. Glejte [Možnosti konteksta](#context-options), [Pravila skupnosti](#community-guidelines) in [Obseg: filtri URL in jezikovnih območij](#scope-url-locale).
 
 ### Sprožilci
 
-Izberite vsaj en dogodek s seznama. Za sprožilce na podlagi praga glasov in praga prijav morate nastaviti tudi prag. Neobvezno polje **Delay before running** odloži izvedbo po sprožitvi dogodka (uporabno pri pragovih prijav, kjer se glasovi še izravnavajo). Glejte [Pregled dogodkov sprožilcev](#triggers-overview) in [Odloženi sprožilci](#trigger-deferred-delay).
+Izberite vsaj en dogodek s seznama. Za sprožilce glej prag glasov in prag prijav morate nastaviti tudi prag. Neobvezno polje **Delay before running** odloži izvedbo po sprožitvi (uporabno pri pragovih prijav, kjer se glasovi še izenačujejo). Glejte [Pregled dogodkov sprožilcev](#triggers-overview) in [Odloženi sprožilci](#trigger-deferred-delay).
 
 ### Dovoljeni klici orodij
 
-Potrdite **Allow any tool calls**, da omogočite celoten nabor orodij. Sicer potrdite posamezna orodja, ki jih agent sme uporabljati - nedovoljena orodja so odstranjena iz nabora modela in ob odpošiljanju zavrnjena. Podrazdelek **Ban options** zaščiti destruktivne različice prepovedi (brisanje vseh komentarjev, prepoved po IP) za eksplicitno privolitev. Glejte [Pregled dovoljenih klicev orodij](#tools-overview) in [Orodje: ban_user](#tool-ban-user).
+Potrdite **Allow any tool calls**, da omogočite celoten nabor orodij. Sicer potrdite posamezna orodja, ki jih agent sme uporabljati - nedovoljena orodja so odstranjena iz nabora modela in ob klicu zavrnjena. Podskupina **Ban options** zaščiti destruktivne različice prepovedi (delete-all-comments, ban-by-IP) za izrecno privolitev. Glejte [Pregled dovoljenih klicev orodij](#tools-overview) in [Orodje: ban_user](#tool-ban-user).
 
 ### Potrditve
 
-Potrdite dejanja, ki jih mora pred izvedbo agenta odobriti človek. Potrditve veljajo samo za orodja, ki jih agent sme priklicati; nedovoljena orodja so zavrnjena v celoti. V regiji EU je **ban_user** zaklenjen v vklopljenem stanju zaradi člena 17 Akta o digitalnih storitvah. Glejte [Potek dela odobritev](#approval-workflow) in [Skladnost z EU DSA člen 17](#eu-dsa-compliance).
+Potrdite dejanja, ki jih mora pred izvedbo agenta odobriti človek. Potrditve veljajo le za orodja, ki jih agent sme priklicati; nedovoljena orodja so zavrnjena brez izjeme. V regiji EU je **ban_user** zaklenjen v vklopljenem stanju zaradi 17. člena Akta o digitalnih storitvah. Glejte [Potek dela odobritev](#approval-workflow) in [Skladnost z 17. členom EU DSA](#eu-dsa-compliance).
 
 ### Obvestila o odobritvah
 
 Če so odobritve omogočene, izberite, komu bodo poslana e-poštna obvestila:
 
 - **Vsi skrbniki in moderatorji** - lastniki računov, super skrbniki in skrbniški moderatorji komentarjev.
-- **Določeni uporabniki** - ročno izbrani iz dvojnega izbirnika seznamov.
+- **Določeni uporabniki** - ročno izbrani prek dvojnega izbirnika.
 
-Posamezna pogostost dostave vsakega ocenjevalca (takojšnja, dnevni povzetek po urah, dnevni povzetek) je nastavljena v njegovem lastnem profilu. Glejte [Obvestila o odobritvah](#approval-notifications).
+Posamezna pogostost dostave vsakega recenzenta (takojšnja, dnevni povzetek, tedenski povzetek) je nastavljena v njegovem lastnem profilu. Glejte [Obvestila o odobritvah](#approval-notifications).
 
 ### Statistika
 
@@ -67,4 +67,4 @@ Kliknite **Save agent**. Stran se preusmeri nazaj na seznam agentov. Novi agenti
 
 ### Poznejše urejanje
 
-Vsaka vrstica na strani seznama agentov ponuja dejanja za posameznega agenta: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals** in **Delete**. Urejanje agenta ne vpliva retroaktivno na že zabeležene zagoni - zgodovina je ohranjena. Posnetki ponovitve prav tako zamrznejo konfiguracijo agenta v trenutku začetka ponovitve, tako da ostanejo rezultati shranjene ponovitve reproducirljivi tudi po urejanju poziva.
+Vsaka vrstica na strani seznama agentov ponuja dejanja za posameznega agenta: **Edit**, **Clone**, **Runs**, **Replays**, **Test run**, **Analytics**, **Approvals** in **Delete**. Urejanje agenta ne vpliva retroaktivno na že zabeležene zagonе - zgodovina je ohranjena. Posnetki ponovitve prav tako zamrznejo konfiguracijo agenta v trenutku začetka ponovitve, tako da ostanejo rezultati shranjene ponovitve reproducirljivi tudi po urejanju poziva.

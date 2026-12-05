@@ -1,44 +1,44 @@
-Depuis la [page AI Agents](https://fastcomments.com/auth/my-account/ai-agents), vous pouvez créer un agent de deux façons :
+Depuis la [page AI Agents](https://fastcomments.com/auth/my-account/ai-agents), vous pouvez créer un agent de deux manières :
 
 - **À partir d'un modèle.** Cliquez sur **Browse templates** et choisissez l'un des quatre agents de démarrage intégrés. Le formulaire arrive pré-rempli et le statut de l'agent est **Dry Run**. Voir [Modèles de démarrage](#starter-templates).
 - **À partir de zéro.** Cliquez sur **Create new agent**. Le formulaire arrive vide.
 
 Dans les deux cas, c'est le même formulaire d'édition que vous enregistrez et modifiez ensuite. Cette page parcourt le formulaire de haut en bas.
 
-### Bases
+### Informations de base
 
-- **Nom interne.** Un identifiant court utilisé uniquement dans les tableaux de bord d'administration (historique des exécutions, analytique, journaux d'audit). En minuscules avec des underscores, cela fonctionne bien : `moderator`, `welcome_greeter`. Si le nom interne d'un modèle est déjà pris, le formulaire ajoute automatiquement un suffixe (`tos_enforcer_2`, etc.).
+- **Nom interne.** Un identifiant court utilisé uniquement dans les tableaux de bord d'administration (historique des exécutions, analyses, journaux d'audit). Les minuscules avec des underscores fonctionnent bien : `moderator`, `welcome_greeter`. Si le nom interne d'un modèle est déjà pris, le formulaire ajoute automatiquement un suffixe (`tos_enforcer_2`, etc.).
 - **Nom d'affichage.** Affiché publiquement chaque fois que l'agent publie un commentaire. C'est ce que vos lecteurs voient.
-- **Statut.** Disabled, Dry Run ou Enabled. Les nouveaux agents ont toujours Dry Run par défaut. Voir [États de statut](#status-states).
+- **Statut.** Disabled, Dry Run ou Enabled. Les nouveaux agents sont toujours en Dry Run par défaut. Voir [États de statut](#status-states).
 
 ### Modèle
 
-Les agents s'exécutent toujours sur le dernier modèle GLM de z.ai. Voir [Choisir un modèle](#choosing-a-model).
+Les agents s'exécutent par défaut sur le dernier modèle GLM de z.ai, ou sur le dernier modèle DeepSeek si vous choisissez **DeepSeek (latest)**. Voir [Choisir un modèle](#choosing-a-model).
 
 ### Budget
 
-Plafonds journaliers et mensuels optionnels dans la devise de votre compte, plus une liste **Alert thresholds** (80 % et 100 % par défaut). Voir [Vue d'ensemble des budgets](#budgets-overview) et [Alertes de budget](#budget-alerts).
+Plafonds journaliers et mensuels facultatifs dans la devise de votre compte, plus une liste de vérification **Alert thresholds** (80 % et 100 % par défaut). Voir [Vue d'ensemble des budgets](#budgets-overview) et [Alertes de budget](#budget-alerts).
 
 ### Personnalité
 
-L'**Initial prompt** est le prompt système qui définit le ton, le rôle et les règles de décision. Texte brut, sans syntaxe de template. Voir [Personnalité et prompt initial](#personality-prompt).
+Le champ **Initial prompt** est le prompt système qui définit le ton, le rôle et les règles de décision. Texte brut, sans syntaxe de modèle. Voir [Personnalité et prompt initial](#personality-prompt).
 
 ### Contexte
 
-Le groupe de champs Contexte comprend trois cases à cocher, une zone de texte de directives et les entrées de périmètre :
+Le groupe de champs Contexte comprend trois cases à cocher, une zone de texte de directives et les champs de périmètre :
 
-- Inclure le commentaire parent et les réponses précédentes du même fil.
+- Inclure le commentaire parent et les réponses précédentes du même fil de discussion.
 - Inclure le facteur de confiance du commentateur, l'âge du compte, l'historique de bannissement et les commentaires récents.
 - Inclure le titre de la page, le sous-titre, la description et les balises meta.
-- Un bloc de texte optionnel **Community guidelines** qui est préfixé à chaque prompt.
-- **Restrict to specific pages** - liste blanche de motifs d'URL (un par ligne). Vide signifie tout le tenant.
+- Un bloc de texte facultatif **Community guidelines** qui est ajouté au début de chaque prompt.
+- **Restrict to specific pages** - liste blanche de motifs d'URL (un par ligne). Vide signifie à l'échelle du tenant.
 - **Restrict to specific locales** - liste blanche de locales via un sélecteur à double liste. Vide signifie toutes les locales.
 
 Plus de contexte produit de meilleures décisions mais augmente le coût en tokens par exécution. Voir [Options de contexte](#context-options), [Directives communautaires](#community-guidelines) et [Périmètre : filtres d'URL et de locale](#scope-url-locale).
 
 ### Déclencheurs
 
-Choisissez au moins un événement dans la liste. Pour les déclencheurs à seuil de votes et à seuil de signalements, vous devez également définir le seuil. Le champ optionnel **Delay before running** diffère l'exécution après le déclenchement (utile pour les seuils de signalements où les votes sont encore en cours de stabilisation). Voir [Vue d'ensemble des événements déclencheurs](#triggers-overview) et [Déclencheurs différés](#trigger-deferred-delay).
+Choisissez au moins un événement dans la liste. Pour les déclencheurs à seuil de votes et à seuil de signalements, vous devez également définir le seuil. Le champ facultatif **Delay before running** diffère l'exécution après le déclenchement (utile pour les seuils de signalements où les votes sont encore en cours de stabilisation). Voir [Vue d'ensemble des événements déclencheurs](#triggers-overview) et [Déclencheurs différés](#trigger-deferred-delay).
 
 ### Appels d'outils autorisés
 
@@ -46,7 +46,7 @@ Cochez **Allow any tool calls** pour exposer la palette complète d'outils. Sino
 
 ### Approbations
 
-Cochez les actions qui doivent être approuvées par un humain avant que l'agent ne les exécute. Les approbations ne s'appliquent qu'aux outils que l'agent est autorisé à invoquer ; les outils non autorisés sont refusés d'emblée. Dans la région UE, **ban_user** est verrouillé en raison de l'article 17 du Digital Services Act. Voir [Flux d'approbation](#approval-workflow) et [Conformité DSA UE article 17](#eu-dsa-compliance).
+Cochez les actions qui doivent être approuvées par un humain avant que l'agent ne les exécute. Les approbations ne s'appliquent qu'aux outils que l'agent est autorisé à invoquer ; les outils non autorisés sont refusés d'emblée. Dans la région UE, **ban_user** est verrouillé en position activée par l'article 17 du Digital Services Act. Voir [Flux d'approbation](#approval-workflow) et [Conformité DSA UE article 17](#eu-dsa-compliance).
 
 ### Notifications d'approbation
 
@@ -59,11 +59,11 @@ La fréquence de livraison individuelle de chaque réviseur (immédiate, résum�
 
 ### Statistiques
 
-Lecture seule. Nombre total d'exécutions, horodatage de la dernière exécution et l'ID du commentaire le plus récent écrit par l'agent (le cas échéant).
+Lecture seule. Nombre total d'exécutions, horodatage de la dernière exécution et ID du commentaire le plus récent écrit par l'agent (le cas échéant).
 
 ### Enregistrement
 
-Cliquez sur **Save agent**. La page redirige vers la liste des agents. Les nouveaux agents sont immédiatement éligibles pour recevoir des déclencheurs en dry-run.
+Cliquez sur **Save agent**. La page redirige vers la liste des agents. Les nouveaux agents sont immédiatement éligibles pour recevoir des déclencheurs en mode dry-run.
 
 ### Modification ultérieure
 

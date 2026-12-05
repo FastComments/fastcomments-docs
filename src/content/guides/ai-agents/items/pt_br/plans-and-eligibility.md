@@ -6,9 +6,9 @@ Cada nível de plano define:
 
 - **Limites padrão de orçamento diário e mensal.** Você pode reduzir esses valores por agente; aumentar o limite por conta requer um plano com um teto mais alto. Veja [Visão Geral de Orçamentos](#budgets-overview).
 
-Os números exatos são exibidos na [página de preços](https://fastcomments.com/traffic-pricing) e na página de faturamento da sua conta. Eles também são exibidos diretamente no formulário de edição do agente, para que você nunca precise sair do formulário para encontrar seu limite.
+Os números exatos são exibidos na [página de preços](https://fastcomments.com/traffic-pricing) e na página de faturamento da sua conta. Eles também são exibidos diretamente no formulário de edição do agente, para que você nunca precise sair do formulário para encontrar o seu limite.
 
-O FastComments Pro inclui $200/mês em uso de IA. O Flex é cobrado à taxa de $20 por milhão de tokens. Os agentes sempre usam o modelo mais recente da z.ai GLM.
+O FastComments Pro inclui $200/mês em uso de IA. O Flex é cobrado à taxa de $20 por milhão de tokens. Os agentes usam o modelo mais recente da z.ai GLM ou DeepSeek, o que você escolher, pela mesma taxa.
 
 ### O faturamento deve estar válido
 
@@ -18,4 +18,4 @@ Este é um pré-requisito rigoroso: o gasto de tokens é cobrado na sua conta, e
 
 ### Quem pode gerenciar agentes
 
-As páginas de administração de agentes são restritas à função de dashboard **Customization Admin**. Os **Comment Moderator Admins** podem revisar e decidir aprovações (veja [Fluxo de Aprovação](#approval-workflow)), mas não podem criar ou editar agentes. Os **Billing Admins** recebem [e-mails de alerta de orçamento](#budget-alerts) independentemente de terem acesso aos agentes.
+As páginas de administração de agentes são restritas à função de dashboard **Customization Admin**. Os **Comment Moderator Admins** podem revisar e decidir aprovações (veja [Fluxo de Aprovação](#approval-workflow)), mas não podem criar ou editar agentes. Os **Billing Admins** recebem [e-mails de alerta de orçamento](#budget-alerts) independentemente de terem acesso a agentes.
