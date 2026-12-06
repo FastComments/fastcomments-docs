@@ -1,4 +1,4 @@
-AI Agents so na voljo v paketih **Flex** in **Pro**. Paket Creator jih ne vključuje.
+AI agenti so na voljo v paketih **Flex**, **Plus** in **Pro**. Paketa Mini in Creators ju ne vključujeta.
 
 ### Omejitve na ravni paketa
 
@@ -8,13 +8,13 @@ Vsaka raven paketa določa:
 
 Točne številke so prikazane na [strani s cenami](https://fastcomments.com/traffic-pricing) in na strani za obračunavanje vašega računa. Prikazane so tudi neposredno na obrazcu za urejanje agenta, tako da vam ni treba zapustiti obrazca, da bi našli svojo omejitev.
 
-FastComments Pro vključuje uporabo AI v vrednosti 200 $/mesec. Flex se obračunava po ceni 20 $ na milijon žetonov. Agenti uporabljajo najnovejši model z.ai GLM ali DeepSeek, kar koli izberete, po isti ceni.
+FastComments Plus vključuje uporabo AI v vrednosti 50 $/mesec, FastComments Pro pa 200 $/mesec. Flex se obračunava po ceni 20 $ na milijon žetonov. Agenti uporabljajo najnovejši model z.ai GLM ali DeepSeek, kar koli izberete, po enaki ceni.
 
 ### Obračunavanje mora biti veljavno
 
-AI Agents delujejo le, če ima najemnik **veljavne podatke za obračunavanje**. Če plačilna metoda postane neveljavna, so vsi agenti začasno ustavljeni, stran AI Agents pa prikaže pasico, ki osebo z vlogo **Billing Admin** usmerja, da posodobi podatke za obračunavanje. Agenti se samodejno nadaljujejo, ko je obračunavanje obnovljeno - brez ponovnega predvajanja ali dopolnjevanja sprožilcev, ki so se aktivirali med prekinitvijo.
+AI agenti delujejo le, če ima najemnik **veljavne podatke za obračunavanje**. Če plačilna metoda postane neveljavna, so vsi agenti začasno ustavljeni, strana AI Agents pa prikaže pasico, ki osebo z vlogo **Billing Admin** usmerja k posodobitvi podatkov za obračunavanje. Agenti se samodejno nadaljujejo, ko je obračunavanje obnovljeno - brez ponovitve ali dopolnitve sprožilcev, ki so se aktivirali med prekinitvijo.
 
-To je stroga predpogoj: poraba žetonov se obračunava na vaš račun, zato platforma ne bo izvedla nobenega klica LLM brez delujoče plačilne metode.
+To je stroga predpogoj: poraba žetonov se obračunava na vaš račun, zato platforma ne bo izvedela nobenega klica LLM brez delujoče plačilne metode.
 
 ### Kdo lahko upravlja agente
 

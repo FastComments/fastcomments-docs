@@ -1,112 +1,116 @@
-SSO, odnosno prijava jednom (single-sign-on), je skup konvencija koje omogućuju vama ili vašim korisnicima korištenje FastComments bez potrebe za stvaranjem dodatnog računa.
+SSO, ili jedinstvena prijava (single-sign-on), skup je konvencija koje vama ili vašim korisnicima omogućuju korištenje FastComments bez stvaranja novog računa.
 
-Pod pretpostavkom da ne dopuštate anonimno komentiranje, račun je potreban za komentiranje putem FastComments. Pojednostavljujemo proces prijave — korisnik jednostavno ostavi svoj email kad komentira.
-Međutim, razumijemo da i to može predstavljati dodatnu prepreku koju neki sajtovi žele izbjeći.
+Pod pretpostavkom da ne dopuštate anonimno komentiranje, za komentiranje putem FastComments potreban je račun. Proces registracije činimo vrlo jednostavnim - korisnik samo ostavlja svoju e-poštu prilikom komentiranja.
+Međutim, svjesni smo da i to predstavlja dodatno trenje koje neke stranice žele izbjeći.
 
-Tu trenutačno možemo smanjiti tu zapreku tako da postoji samo jedan tok prijave za cijeli vaš sajt.
+To trenje možemo smanjiti tako da postoji samo jedan tijek prijave za cijelu vašu stranicu.
 
-### Kako dobijem pristup?
-Sve vrste računa trenutno dobivaju pristup SSO-u. Međutim, maksimalan broj SSO korisnika razlikovat će se ovisno o vašem paketu. Kao i kod drugih značajki, Pro planovi i viši nude izravnu razvojnu podršku.
+### Kako ga nabaviti?
+Sve vrste računa trenutno imaju pristup SSO-u. Međutim, maksimalan broj SSO korisnika varira ovisno o vašem paketu. Kao i kod drugih značajki, Plus i Pro planovi i viši pružaju izravnu razvojnu podršku.
 
-Usporedimo opcije, a zatim ćemo ući u detalje svake od njih.
+Usporedimo opcije, a zatim uđimo u detalje svake od njih.
 
-### Migracije korisnika i komentara
+### Migracija korisnika i komentara
 
-Prilikom migracije s platforme koja koristi SSO, kao što je Disqus, već ćete imati korisnike i njihove komentare.
+Prilikom migracije s platforme koja koristi SSO, poput Disqus, već imate korisnike i njihove komentare.
 
-Komentari se uvoze kao dio vaše migracije, bilo putem API-ja, našeg Import UI-a ili korisničke podrške. Import UI je poželjan ako podržava platformu s koje migrirate, jer uključuje obradu pogrešaka, izdvajanje i učitavanje avatara i medija te sustav za praćenje batch poslova.
+Komentari se uvoze kao dio vaše migracije, bilo putem API-ja, našeg Import UI-ja ili korisničke podrške. Import UI je poželjan ako podržava platformu s koje
+migrateirate, jer uključuje rukovanje greškama, izdvajanje i prijenos avatara i medija te sustav za praćenje grupnih poslova.
 
-Korisnici se dodaju automatski pri prvom otvaranju niti komentara. Alternativno, mogu se prethodno dodati putem API-ja, ali taj postupak nema mnogo prednosti.
+Sam korisnici automatski se dodaju prilikom prvog pregledavanja niti komentara. Alternativno, mogu se unaprijed dodati putem API-ja, ali taj posao nema
+mnogo prednosti.
 
-Ako su komentari uvezeni, a SSO korisnici nisu ručno dodani putem API-ja, komentari će se automatski premjestiti na račun korisnika prvi put kada se on kreira pri pregledavanju bilo koje niti komentara. Tada će moći uređivati i brisati komentare koje su izvorno napisali.
+Ako se komentari uvezu, a SSO korisnici nisu ručno dodani putem API-ja, komentari će se automatski migrirati na korisnikov račun prilikom
+njegovog prvog stvaranja kada pregledava bilo koju nit komentara. Tada će moći upravljati, uređivati i brisati komentare koje su izvorno napisali.
 
-Automatska migracija vrši se putem emaila ili username-a. Neke platforme ne daju emailove pri eksportu, poput Disqus-a, pa u tom slučaju koristimo username.
-- Sve dok pošaljete odgovarajući username i email u SSO payloadu, mi ćemo dodati email na pojedinačne objekte komentara kako bi obavijesti i spominjanja radili.
+Automatska migracija vrši se putem e-pošte ili korisničkog imena. Neke platforme ne pružaju e-poštu pri izvozu, poput Disqus, pa u tom slučaju koristimo korisničko ime.
+- Sve dok proslijedite odgovarajuće korisničko ime i e-poštu u SSO payloadu, dodat ćemo e-poštu pojedinačnim objektima komentara kako bi obavijesti i spominjanja funkcionirali.
 
-Ako želite uvesti komentare i korisnike odjednom, surađujte s podrškom kako bi komentari bili migrirani na odgovarajuće korisničke račune nakon što su korisnici uvezeni putem API-ja.
+Ako želite uvesti komentare i korisnike odjednom, surađujte s podrškom kako biste komentare premjestili na odgovarajuće korisničke račune nakon što se korisnici uvezu
+putem API-ja.
 
-Dakle, za sažetak, najlakši put za migraciju je:
+Dakle, najlakši put za migraciju sažeto je:
 
 1. Uvezite komentare.
-   1. Avatari i drugi mediji se migriraju automatski ako koristite Import UI u `Manage Data -> Imports`.
+   1. Avatari i drugi mediji migriraju se automatski ako koristite Import UI u `Manage Data -> Imports`.
 2. Postavite Secure ili Simple SSO.
-3. Dopustite da migracija nastupi po korisniku automatski kad se prvi put prijave.
-   1. To obično dodaje manje od sekunde na vrijeme učitavanja stranice ako korisnik ima manje od 50k komentara.
+3. Pustite da se migracija dogodi automatski po korisniku kada se prvi put prijave.
+   1. To obično dodaje manje od sekunde vremenu učitavanja stranice ako korisnik ima manje od 50k komentara.
 
-### Korisnici WordPress-a
-Ako koristite naš <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">WordPress dodatak</a>, nema potrebe pisati kod! Jednostavno idite na administratorsku stranicu dodatka, kliknite SSO Settings, a zatim Enable.
+### WordPress korisnici
+Ako koristite naš <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">WordPress dodatak</a>, nema koda za pisanje! Jednostavno idite na Admin stranicu dodatka, kliknite SSO Settings, a zatim Enable.
 
-To će vas odvesti na čarobnjak s jednom tipkom koji će kreirati vaš API ključ, poslati ga na vašu WordPress instalaciju i uključiti SSO. Ovo smo objedili u jedan klik za vas.
+To će vas odvesti u čarobnjak s jednim klikom koji će stvoriti vaš API ključ, poslati ga na vašu WordPress instalaciju i uključiti SSO. Ovo smo konsolidirali u jedan klik za vas.
 
-Imajte na umu da ako instalirate dodatak prvi put, morat ćete dovršiti proces postavljanja prije nego što vidite administratorsku stranicu s gumbom SSO Settings.
+Imajte na umu da ako instalirate dodatak prvi put, morat ćete završiti postupak postavljanja prije nego što vidite admin stranicu s gumbom SSO Settings.
 
 #### WordPress SSO - Moderatori
 
-Imajte na umu da se trenutno za prikaz značke "Moderator" pored vaših moderatora kada komentiraju putem FastComments WordPress dodatka,
-moraju također dodati kao Moderator u FastComments nadzornoj ploči i imati verificiran email.
+Imajte na umu da trenutno, kako bi se "Moderator" značka prikazala uz vaše moderatore kada komentiraju putem FastComments WordPress dodatka,
+oni također moraju biti dodani kao moderatori u FastComments nadzornoj ploči i imati potvrđenu e-poštu.
 
 ### Prilagođene integracije
 
 Za prilagođene integracije postoje dvije opcije.
 
-### Opcija jedna - Secure SSO
+### Opcija jedan - Secure SSO
 
-Sa Secure SSO-om, FastComments zna da je korisnik koji komentira, glasa i čita komentare stvarni korisnik na vašem sajtu.
+Sa Secure SSO-om, FastComments zna da je korisnik koji komentira, glasa i čita komentare stvarni korisnik na vašoj stranici.
 
-Sve dok kreirate valjan payload, korisnik će uvijek imati besprijekorno iskustvo komentiranja.
+Sve dok stvorite valjan payload, korisnik će uvijek imati besprijekorno iskustvo komentiranja.
 
-Sa Secure SSO-om, SSO payload se kreira **server-side** koristeći HMAC authentication i zatim se prosljeđuje widgetu na **client** strani.
+Sa Secure SSO-om, SSO payload se stvara **na poslužitelju** koristeći HMAC autentifikaciju, a zatim prosljeđuje widgetu **na klijentu**.
 
-Sa Secure SSO-om, korisnički račun je **potpuno odvojen** od ostatka FastComments baze korisnika. To znači da ako imamo dva partnera
-Company A i Company B, svaki može imati SSO korisnika s username-om "Bob".
+Sa Secure SSO-om, korisnički račun je **potpuno odvojen** od ostatka FastComments korisničke baze. To znači da ako imamo dva partnera,
+Tvrtka A i Tvrtka B, svaka može imati SSO korisnika s korisničkim imenom "Bob".
 
 #### Zahtjevi
-- Osnovno znanje o backend razvoju.
+- Osnovno znanje o razvoju pozadinskog sustava.
 - Osnovno znanje o radu s tajnim API ključevima.
-- Osnovno znanje o razvoju API-ja ili server-side renderiranju.
+- Osnovno znanje o razvoju API-ja ili renderiranju na poslužitelju.
 
 #### Prednosti
 - Sigurno.
 - Besprijekorno iskustvo komentiranja.
 
 #### Nedostaci
-- Zahtijeva razvoj na backend-u.
+- Zahtijeva razvoj pozadinskog sustava.
 
-#### Ažuriranje podataka korisnika
+#### Ažuriranje korisničkih podataka
 
-Sa Secure SSO-om, svaki put kada pošaljete sso user payload, mi ćemo ažurirati njihov korisnički račun s najnovijim informacijama. Na primjer, ako
-korisnik ima username `X`, i vi pošaljete `Y` u SSO payloadu, njihov username će postati `Y`.
+Sa Secure SSO-om, svaki put kada proslijedite sso korisnički payload, ažurirat ćemo njihovog korisnika s najnovijim informacijama. Na primjer, ako
+korisnik ima korisničko ime `X`, a vi proslijedite `Y` u SSO payloadu, njihovo korisničko ime će postati `Y`.
 
-Ako želite ukloniti vrijednosti koristeći ovaj pristup, postavite ih na `null` (ne `undefined`).
+Ako želite ukloniti vrijednosti ovim pristupom, postavite ih na `null` (ne `undefined`).
 
 #### Secure SSO API
 
-Također pružamo API za interakciju sa SSO korisnicima. Pogledajte [the docs](/guide-api.html#sso-user-structure).
+Također pružamo API za interakciju sa SSO korisnicima. Pogledajte [dokumentaciju](/guide-api.html#sso-user-structure).
 
-Imajte na umu da se pri korištenju Secure SSO-a korisnici automatski kreiraju u pozadini pri učitavanju stranice. Ne morate masovno uvoziti svoje korisnike.
+Imajte na umu da prilikom korištenja Secure SSO-a korisnici automatski stvaraju se u pozadini pri učitavanju stranice. Ne morate masovno uvoziti svoje korisnike.
 
 ### Opcija dva - Simple SSO
 
-Alternativa Secure SSO-u je jednostavno proslijediti korisničke informacije widgetu za komentiranje.
+Alternativa Secure SSO-u je jednostavno prosljeđivanje korisničkih podataka widgetu za komentiranje.
 
-Nije obavezno proslijediti email s Simple SSO-om, međutim bez njega njihovi komentari će se prikazivati kao "Unverified".
+Pružanje e-pošte uz Simple SSO nije obavezno, međutim bez nje će se njihovi komentari prikazivati kao "Nepotvrđeni".
 
-<sup>Note!</sup> Od početka 2022. username-i kod Simple SSO-a ne moraju biti jedinstveni preko cijelog FastComments.com.
+<sup>Napomena!</sup> Od početka 2022. korisnička imena sa Simple SSO-om ne moraju biti jedinstvena na cijelom FastComments.com.
 
-Idealno, Simple SSO bi se trebao odabrati samo pri razvoju na platformi koja ne omogućuje pristup backend-u.
+Idealno, Simple SSO treba odabrati samo prilikom razvoja na platformi koja ne pruža pristup pozadinskom sustavu.
 
 #### Zahtjevi
-- Osnovno znanje o razvoju na strani klijenta.
-- Morate poznavati barem email korisnika.
+- Osnovno znanje o razvoju na klijentskoj strani.
+- Morate znati barem korisnikovu e-poštu.
 
 #### Prednosti
 - Jednostavno.
-- Sva aktivnost se i dalje verificira.
-- Korisnik nikad ne unosi svoj username ili email.
+- Sva aktivnost i dalje se potvrđuje.
+- Korisnik nikada ne unosi svoje korisničko ime ili e-poštu.
 
 #### Nedostaci
-- Manje sigurno od Secure SSO-a jer payload na strani klijenta može biti konstruiran da postane bilo koji korisnik.
+- Manje sigurno od Secure SSO-a jer payload na klijentskoj strani može se oblikovati da postane bilo koji korisnik.
 
 #### Simple SSO API
 
-Korisnici automatski kreirani putem Simple SSO toka pohranjuju se kao `SSOUser` objekti. Do njih se može pristupiti i upravljati putem `SSOUser` API-ja. Pogledajte [the docs](/guide-api.html#sso-user-structure).
+Korisnici automatski stvoreni putem Simple SSO tijeka pohranjuju se kao `SSOUser` objekti. Mogu se pristupiti i upravljati njima putem `SSOUser` API-ja. Pogledajte [dokumentaciju](/guide-api.html#sso-user-structure).

@@ -1,9 +1,9 @@
 O FastComments tem dois tipos de planos:
 
-- **Planos fixos** (`FastComments for Creators` e `FastComments Pro`). Um preço mensal ou anual fixo com limites de uso. O pagamento anual é 15% mais barato do que o mensal.
-- **Flex**. Baseado em uso. Você paga pelo que utilizou durante o mês, com um mínimo mensal pequeno. O Flex é sempre faturado mensalmente e inclui debranding.
+- **Planos fixos** (`FastComments Mini` e `FastComments Plus`). Um preço mensal ou anual fixo com limites de uso. O pagamento anual é 15% mais barato do que o mensal. Contas já inscritas nos planos antigos `FastComments for Creators` e `FastComments Pro` os mantêm, pelo mesmo preço e limites.
+- **Flex**. Baseado em uso. Você paga pelo que usou durante o mês, com um mínimo mensal pequeno. O Flex é sempre cobrado mensalmente e inclui debranding.
 
-Os preços e limites atuais estão na [página de preços](https://fastcomments.com/traffic-pricing), e a [calculadora de preços](https://fastcomments.com/pricing-calculator) estima uma fatura Flex com base no seu tráfego esperado.
+Os preços e limites atuais estão na [página de preços](https://fastcomments.com/traffic-pricing), e a [calculadora de preços](https://fastcomments.com/pricing-calculator) estima uma fatura Flex com base no tráfego esperado.
 
 ### Onde as Coisas Ficam
 
@@ -13,6 +13,6 @@ Os preços e limites atuais estão na [página de preços](https://fastcomments.
 - [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing): uso em relação aos seus limites neste mês e, no Flex, o custo detalhado linha por linha da próxima fatura. Veja o [guia de Analytics](/guide-analytics.html#analytics-billing).
 - `Manage Credits`: crédito pré-pago, coberto na seção [Créditos](#credits) abaixo.
 
-Todos esses itens são acessados a partir de `Settings` no painel, ou pelo menu do avatar no canto superior direito.
+Todos esses itens são acessados a partir de `Settings` no painel, ou pelo menu de avatar no canto superior direito.
 
 Os pagamentos são processados pelo Stripe. O FastComments nunca armazena os dados do seu cartão.

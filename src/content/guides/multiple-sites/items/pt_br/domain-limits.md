@@ -4,12 +4,14 @@ Para descobrir o limite de domínios na sua conta, visite a [Página de Cobranç
 
 Os preços variam de acordo com o pacote:
 
-1. FastComments for Creators
+1. FastComments Mini
    - Incluído no preço do pacote. Limite de três sites.
 2. FastComments Flex
    - O primeiro site está incluído. Cada site adicional custa $10/mês.
-3. FastComments Pro
-   - Um grande número de sites (pode variar conforme o acordo) está incluído no preço do pacote.
+3. FastComments Plus
+   - Incluído no preço do pacote. Limite de cinco sites.
+
+Contas no plano antigo FastComments for Creators mantêm seu limite de três sites, e contas no plano antigo FastComments Pro mantêm o número de sites incluído em seu pacote.
 
 ### Limites de Tráfego & Domínios
 

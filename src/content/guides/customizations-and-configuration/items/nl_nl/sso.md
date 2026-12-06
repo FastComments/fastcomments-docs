@@ -1,35 +1,35 @@
-SSO, of single-sign-on, is een reeks conventies waarmee jij of je gebruikers FastComments kunnen gebruiken zonder nog een account aan te maken.
+SSO, of single-sign-on, is een set conventies waarmee jij of je gebruikers FastComments kunnen gebruiken zonder nog een account aan te maken.
 
 Ervan uitgaande dat je anoniem reageren niet toestaat, is een account vereist om te reageren met FastComments. We maken dit registratieproces heel eenvoudig - de gebruiker laat alleen zijn e-mailadres achter bij het reageren.
 We begrijpen echter dat zelfs dat extra wrijving is die sommige sites willen vermijden.
 
-We kunnen die wrijving verminderen door slechts één inlogflow voor je hele site te hebben.
+We kunnen die wrijving verminderen door slechts één login-flow voor je hele site te hebben.
 
 ### Hoe krijg ik het?
-Alle accounttypes hebben momenteel toegang tot SSO. Het maximale aantal SSO-gebruikers varieert echter afhankelijk van je pakket. Zoals bij andere functies, bieden de Pro-plannen en hoger directe ontwikkelondersteuning.
+Alle accounttypen hebben momenteel toegang tot SSO. Het maximale aantal SSO-gebruikers varieert echter afhankelijk van je pakket. Zoals bij andere functies, bieden de Plus- en Pro-plannen en hoger directe ontwikkelondersteuning.
 
-Laten we de opties vergelijken en vervolgens op de details van elke optie ingaan.
+Laten we de opties vergelijken en vervolgens in de details van elk duiken.
 
 ### Gebruikers- en Commentaarmigraties
 
 Bij het migreren van een platform met SSO zoals Disqus heb je al gebruikers en hun reacties.
 
-Reacties worden geïmporteerd als onderdeel van je migratie, via de API, onze Import UI of klantenservice. De Import UI heeft de voorkeur als deze het platform ondersteunt waarvan je
-migreert, omdat deze foutafhandeling, avatar- en media-extractie en uploads, en een batchtaak-monitoringsysteem bevat.
+Reacties worden geïmporteerd als onderdeel van je migratie, via de API, onze Import UI of klantenservice. De Import UI heeft de voorkeur als deze het platform van waaruit je migreert ondersteunt,
+aangezien deze foutafhandeling, avatar- en media-extractie en uploads, en een batch job monitoring systeem bevat.
 
-De gebruikers zelf worden automatisch toegevoegd wanneer ze voor het eerst een commentaarthread bekijken. Als alternatief kunnen ze vooraf worden toegevoegd via de API, maar dit werk heeft niet
+De gebruikers zelf worden automatisch toegevoegd wanneer ze voor het eerst commentaarthreads bekijken. Als alternatief kunnen ze vooraf worden toegevoegd via de API, maar dit werk heeft niet
 veel voordelen.
 
 Als reacties worden geïmporteerd en SSO-gebruikers niet handmatig via de API worden toegevoegd, dan worden reacties automatisch gemigreerd naar het account van de gebruiker de eerste
-keer dat het wordt aangemaakt wanneer ze een commentaarthread bekijken. Ze kunnen vervolgens de reacties die ze oorspronkelijk hebben geschreven beheren, bewerken en verwijderen.
+keer dat het wordt aangemaakt wanneer ze een commentaarthread bekijken. Vervolgens kunnen ze de reacties die ze oorspronkelijk hebben geschreven beheren, bewerken en verwijderen.
 
 De automatische migratie gebeurt via e-mail of gebruikersnaam. Sommige platforms verstrekken geen e-mailadressen bij export, zoals Disqus, dus vallen we in dat geval terug op de gebruikersnaam.
 - Zolang je een overeenkomende gebruikersnaam en een e-mailadres in de SSO-payload doorgeeft, voegen we het e-mailadres toe aan de individuele commentaarobjecten zodat meldingen en vermeldingen werken.
 
-Als het gewenst is om je reacties en gebruikers tegelijk te importeren, werk dan samen met support om de reacties over te zetten naar de respectieve accounts van de gebruikers nadat de gebruikers zijn geïmporteerd
-via de API.
+Als het gewenst is om je reacties en gebruikers tegelijk te importeren, werk dan samen met support om de reacties over te zetten naar de respectieve accounts van de gebruikers nadat de gebruikers via de API
+zijn geïmporteerd.
 
-Samenvattend is het makkelijkste pad voor de migratie dus:
+Samenvattend is het makkelijkste pad voor de migratie:
 
 1. Importeer reacties.
    1. Avatars en andere media worden automatisch gemigreerd als je de Import UI gebruikt in `Manage Data -> Imports`.
@@ -40,20 +40,20 @@ Samenvattend is het makkelijkste pad voor de migratie dus:
 ### WordPress-gebruikers
 Als je onze <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">WordPress-plugin</a> gebruikt, hoef je geen code te schrijven! Ga gewoon naar de Admin-pagina van de plugin, klik op SSO Settings en vervolgens op Enable.
 
-Dit brengt je naar een wizard met één knop die je API-sleutel aanmaakt, deze naar je WordPress-installatie stuurt en SSO inschakelt. We hebben dit voor je geconsolideerd tot één klik op een knop.
+Dit brengt je naar een wizard met één knop die je API-sleutel aanmaakt, deze naar je WordPress-installatie stuurt en SSO inschakelt. We hebben dit voor je geconsolideerd tot één knopklik.
 
-Houd er rekening mee dat als je de plugin voor het eerst installeert, je eerst het installatieproces moet voltooien voordat je de admin-pagina met de SSO Settings-knop ziet.
+Merk op dat als je de plugin voor het eerst installeert, je eerst het installatieproces moet voltooien voordat je de admin-pagina met de SSO Settings-knop ziet.
 
 #### WordPress SSO - Moderators
 
-Houd er rekening mee dat momenteel, om het "Moderator"-badge naast je moderators te tonen wanneer ze reageren met de FastComments WordPress-plugin,
+Merk op dat momenteel, om het "Moderator"-insigne naast je moderators te tonen wanneer ze reageren met de FastComments WordPress-plugin,
 ze ook als Moderator moeten worden toegevoegd in het FastComments-dashboard en hun e-mailadres geverifieerd moet zijn.
 
-### Aangepaste integraties
+### Aangepaste Integraties
 
 Voor aangepaste integraties zijn er twee opties.
 
-### Optie één - Secure SSO
+### Optie Eén - Secure SSO
 
 Met Secure SSO weet FastComments dat de gebruiker die reageert, stemt en reacties leest een echte gebruiker op je site is.
 
@@ -78,8 +78,8 @@ Bedrijf A en Bedrijf B, elk een SSO-gebruiker kan hebben met de gebruikersnaam "
 
 #### Gebruikersgegevens bijwerken
 
-Met Secure SSO werken we bij elke keer dat je de sso-gebruikerspayload doorgeeft de gebruiker bij met de nieuwste informatie. Bijvoorbeeld, als
-de gebruiker een gebruikersnaam `X` heeft en je `Y` doorgeeft in de SSO-payload, wordt de gebruikersnaam `Y`.
+Met Secure SSO werken we bij elke keer dat je de SSO-gebruikerspayload doorgeeft de gebruiker bij met de nieuwste informatie. Als de
+gebruiker bijvoorbeeld een gebruikersnaam `X` heeft en je `Y` doorgeeft in de SSO-payload, wordt zijn gebruikersnaam `Y`.
 
 Als je waarden wilt verwijderen met deze aanpak, stel ze dan in op `null` (niet `undefined`).
 
@@ -87,11 +87,11 @@ Als je waarden wilt verwijderen met deze aanpak, stel ze dan in op `null` (niet 
 
 We bieden ook een API voor interactie met de SSO-gebruikers. Zie [de documentatie](/guide-api.html#sso-user-structure).
 
-Houd er rekening mee dat bij het gebruik van Secure SSO gebruikers automatisch op de achtergrond worden aangemaakt bij het laden van de pagina. Je hoeft je gebruikers niet bulksgewijs te importeren.
+Merk op dat bij het gebruik van Secure SSO gebruikers automatisch op de achtergrond worden aangemaakt bij het laden van de pagina. Je hoeft je gebruikers niet bulk te importeren.
 
-### Optie twee - Simple SSO
+### Optie Twee - Simple SSO
 
-Het alternatief voor Secure SSO is om simpelweg de gebruikersinformatie door te geven aan de commentaarwidget.
+Het alternatief voor Secure SSO is om de gebruikersinformatie simpelweg door te geven aan de commentaarwidget.
 
 Het verstrekken van een e-mailadres bij Simple SSO is niet vereist, maar zonder dit worden hun reacties getoond als "Unverified".
 
@@ -109,8 +109,8 @@ Idealiter zou Simple SSO alleen gekozen moeten worden bij het ontwikkelen op een
 - De gebruiker voert nooit zijn gebruikersnaam of e-mailadres in.
 
 #### Nadelen
-- Minder veilig dan Secure SSO, omdat de client-side payload vervalst zou kunnen worden om elke gebruiker te worden.
+- Minder veilig dan Secure SSO, omdat de client-side payload vervalst kan worden om elke gebruiker te worden.
 
 #### Simple SSO API
 
-Gebruikers die automatisch worden aangemaakt via de Simple SSO-flow worden opgeslagen als `SSOUser`-objecten. Ze kunnen worden geraadpleegd en beheerd via de `SSOUser` API. Zie [de documentatie](/guide-api.html#sso-user-structure).
+Gebruikers die automatisch worden aangemaakt via de Simple SSO-flow worden opgeslagen als `SSOUser`-objecten. Ze kunnen worden benaderd en beheerd via de `SSOUser` API. Zie [de documentatie](/guide-api.html#sso-user-structure).

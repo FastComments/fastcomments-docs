@@ -1,3 +1,3 @@
-Integracja FastComments LTI 1.3 jest dostępna w planach Flex i Pro bez dodatkowych opłat.
+Integracja FastComments LTI 1.3 jest dostępna w planach Flex, Plus i Pro bez dodatkowych opłat.
 
 Dokumentacja itslearning dotycząca zarządzania aplikacjami (Manage apps) stanowi, że uruchomienie rozszerzenia może wysyłać dane osobowe do strony trzeciej, co wymaga porozumienia prawnego, takiego jak umowa powierzenia przetwarzania danych. Umowa powierzenia przetwarzania danych FastComments jest dostępna pod adresem <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

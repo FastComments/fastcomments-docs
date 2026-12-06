@@ -1,6 +1,6 @@
-Cualquier métrica por la que puedas tener límites de uso o facturación se reporta en la [Página de Análisis de Facturación](https://fastcomments.com/auth/my-account/analytics/billing).
+Cualquier métrica por la que puedas tener límites de uso o facturación se reporta en la [Página de Analíticas de Facturación](https://fastcomments.com/auth/my-account/analytics/billing).
 
-Algunos ejemplos de métricas que se rastrean:
+Algunas métricas de ejemplo que se rastrean:
 
 - Cargas de página (para el mes actual)
 - Créditos de API (para el mes actual)
@@ -12,9 +12,9 @@ Algunos ejemplos de métricas que se rastrean:
 - Moderadores
 - Dominios
 
-Para los planes `Creators` y `Pro`, estas métricas simplemente sirven como guía para saber si estás cerca de o has alcanzado los límites de tu cuenta.
+Para los planes fijos (`Mini`, `Plus`, y los antiguos `Creators` y `Pro`), estas métricas simplemente sirven como guía para saber si estás cerca de alcanzar o has alcanzado los límites de tu cuenta.
 
-Para el plan `Flex`, esta página mostrará un desglose de costos del uso actual para la factura **siguiente**. Esto facilita entender cómo se te facturará antes de que suceda. Puedes ver facturas anteriores en [Historial de Facturación](https://fastcomments.com/auth/my-account/billing-history). Cómo se cuenta cada línea y cuándo se cobra la factura se explica en la [Guía de facturación](/guide-billing.html#how-flex-usage-is-measured).
+Para el plan `Flex`, esta página mostrará un desglose de costos del uso actual para la factura **siguiente**. Esto facilita entender cómo se te facturará antes de que suceda. Puedes ver facturas anteriores en [Historial de Facturación](https://fastcomments.com/auth/my-account/billing-history). Cómo se cuenta cada línea, y cuándo se cobra la factura, se explica en la [Guía de facturación](/guide-billing.html#how-flex-usage-is-measured).
 
 Las métricas `Page Loads`, `API Credits` y `New Comments Stored` pueden estar desactualizadas hasta un minuto. Las otras métricas son en tiempo real.
 

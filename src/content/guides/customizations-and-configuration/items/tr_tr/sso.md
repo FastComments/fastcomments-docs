@@ -1,110 +1,109 @@
-SSO, veya tek oturum açma, sizin veya kullanıcılarınızın FastComments kullanmak için başka bir hesap oluşturmadan oturum açmasına olanak tanıyan bir dizi konvansiyondur.
+SSO veya tek oturum açma (single-sign-on), sizin veya kullanıcılarınızın başka bir hesap oluşturmak zorunda kalmadan FastComments'i kullanabilmesini sağlayan bir dizi kuraldır.
 
-Anonim yorum yapmaya izin vermediğinizi varsayarsak, FastComments ile yorum yapmak için bir hesap gereklidir. Bu kayıt sürecini çok kolay hale getiriyoruz - kullanıcı sadece yorum yaparken e-posta adresini bırakır.
-Bununla birlikte, bunun bile bazı sitelerin kaçınmak istediği ekstra bir sürtünme olduğunu anlıyoruz.
+Anonim yorumlamaya izin vermediğinizi varsayarsak, FastComments ile yorum yapmak için bir hesap gerekir. Bu kayıt sürecini çok kolaylaştırıyoruz - kullanıcı yorum yaparken sadece e-postasını bırakır.
+Ancak, bazı sitelerin bundan bile kaçınmak istediği ek sürtünmeyi anlıyoruz.
 
-Bu sürtünmeyi, tüm siteniz için yalnızca bir oturum açma akışı bulundurarak azaltabiliriz.
+Bu sürtünmeyi, tüm siteniz için yalnızca tek bir giriş akışına sahip olarak azaltabiliriz.
 
-### Nasıl edinirim?
-Tüm hesap türleri şu anda SSO erişimi alır. Ancak, SSO kullanıcılarının maksimum sayısı paketine bağlı olarak değişecektir. Diğer özelliklerde olduğu gibi, Pro planlar ve üstü doğrudan geliştirme desteği sağlar.
+### Nasıl alırım?
+Şu anda tüm hesap türleri SSO erişimine sahiptir. Ancak, maksimum SSO kullanıcı sayısı paketinize göre değişir. Diğer özelliklerde olduğu gibi, Plus ve Pro planları ve üzeri doğrudan geliştirme desteği sağlar.
 
-Seçenekleri karşılaştıralım, ardından her birinin ayrıntılarına girelim.
+Seçenekleri karşılaştıralım ve sonra her birinin detaylarına girelim.
 
-### Kullanıcı ve Yorum Taşımaları
+### Kullanıcı ve Yorum Geçişleri (Migration)
 
-Disqus gibi SSO olan bir platformdan taşınırken, zaten kullanıcılarınız ve onların yorumları olacaktır.
+Disqus gibi SSO'lu bir platformdan geçiş yaparken, zaten kullanıcılarınız ve yorumlarınız olacaktır.
 
-Yorumlar, API, Import UI'miz veya müşteri desteği aracılığıyla taşıma sırasında içe aktarılır. Import UI, hata işleme, avatar ve medya çıkarımı ve yüklemelerini ve toplu iş izleme sistemini içerdiği için, desteklediği platformdan taşıyorsanız tercih edilir.
+Yorumlar, geçişinizin bir parçası olarak, API, Import UI veya müşteri desteği aracılığıyla içe aktarılır. Geçiş yaptığınız platformu destekliyorsa Import UI tercih edilir, çünkü hata yönetimi, avatar ve medya çıkarma/yükleme ve toplu iş izleme sistemi içerir.
 
-Kullanıcılar, ilk kez yorum dizinlerini görüntülediklerinde otomatik olarak eklenir. Alternatif olarak, API aracılığıyla önceden eklenebilirler, ancak bu işlem çok fazla avantaja sahip değildir.
+Kullanıcıların kendileri, yorum dizilerini ilk kez görüntülerken otomatik olarak eklenir. Alternatif olarak, API aracılığıyla önceden eklenebilirler, ancak bunun pek çok avantajı yoktur.
 
-Yorumlar içe aktarılmışsa ve SSO kullanıcıları API aracılığıyla manuel olarak eklenmemişse, yorumlar kullanıcının herhangi bir yorum dizinini ilk kez görüntülediğinde o kullanıcı hesabı oluşturulduğunda otomatik olarak kullanıcının hesabına aktarılır. Daha sonra orijinal olarak yazdıkları yorumları yönetebilir, düzenleyebilir ve silebilirler.
+Yorumlar içe aktarıldıysa ve SSO kullanıcıları API aracılığıyla manuel olarak eklenmediyse, yorumlar herhangi bir yorum dizisini görüntülediklerinde hesapları ilk oluşturulduğunda otomatik olarak kullanıcının hesabına taşınır. Daha sonra başlangıçta yazdıkları yorumları yönetebilir, düzenleyebilir ve silebilirler.
 
-Otomatik taşıma e-posta veya kullanıcı adı (username) aracılığıyla yapılır. Bazı platformlar Disqus gibi dışa aktarımda e-posta sağlamaz, bu yüzden bu durumda kullanıcı adına geri döneriz.
-- Eşleşen bir kullanıcı adını ve SSO yükünde bir e-posta gönderdiğiniz sürece, bildirimler ve mentionların çalışması için e-postayı bireysel yorum nesnelerine ekleyeceğiz.
+Otomatik geçiş, e-posta veya kullanıcı adı üzerinden yapılır. Bazı platformlar, Disqus gibi, dışa aktarımda e-posta sağlamaz, bu durumda kullanıcı adına geçeriz.
+- Eşleşen bir kullanıcı adı ve SSO payload'ında bir e-posta ilettiğiniz sürece, bildirimlerin ve bahsetmelerin (mentions) çalışması için e-postayı bireysel yorum nesnelerine ekleriz.
 
-Yorumlarınızı ve kullanıcılarınızı aynı anda içe aktarmak isteniyorsa, kullanıcılar API aracılığıyla içe aktarıldıktan sonra yorumları ilgili kullanıcı hesaplarına taşımak için destek ile çalışın.
+Yorumlarınızı ve kullanıcılarınızı aynı anda içe aktarmak isteniyorsa, kullanıcılar API aracılığıyla içe aktarıldıktan sonra yorumların kullanıcıların ilgili hesaplarına taşınması için destek ekibiyle çalışın.
 
-Özetle, taşıma için en kolay yol şu şekildedir:
+Yani geçiş için atılacak en kolay yolu özetlemek gerekirse:
 
 1. Yorumları içe aktarın.
-   1. `Manage Data -> Imports` içinde Import UI kullanılıyorsa avatarlar ve diğer medya otomatik olarak taşınır.
+   1. `Manage Data -> Imports` içindeki Import UI kullanılıyorsa avatarlar ve diğer medyalar otomatik olarak taşınır.
 2. Secure veya Simple SSO'yu kurun.
-3. İlk kez giriş yaptıklarında kullanıcı başına otomatik olarak taşınmasına izin verin.
-   1. Kullanıcının 50k'dan az yorumu varsa bu genellikle sayfa yükleme süresine bir saniyeden daha az ekler.
+3. Geçişin kullanıcı ilk kez giriş yaptığında kullanıcı başına otomatik olarak gerçekleşmesine izin verin.
+   1. Kullanıcının 50 binden az yorumu varsa bu genellikle sayfa yükleme süresine bir saniyeden az ekler.
 
 ### WordPress Kullanıcıları
-Eğer <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">WordPress eklentimizi</a> kullanıyorsanız kod yazmanıza gerek yok! Sadece eklentinin Yönetici sayfasına gidin, SSO Ayarları'na tıklayın ve ardından Etkinleştir'e tıklayın.
+<a href="https://wordpress.org/plugins/fastcomments/" target="_blank">WordPress eklentimizi</a> kullanıyorsanız yazılacak kod yok! Sadece eklentinin Admin sayfasına gidin, SSO Settings'e tıklayın ve ardından Enable'a tıklayın.
 
-Bu sizi API anahtarınızı oluşturacak, WordPress kurulumunuza gönderecek ve SSO'yu açacak tek düğmeli bir sihirbaza götürecektir. Bunu sizin için tek bir düğme tıklamasına yoğunlaştırdık.
+Bu sizi, API anahtarınızı oluşturacak, WordPress kurulumunuza gönderecek ve SSO'yu açacak tek tıklamalı bir sihirbaza götürür. Bunu sizin için tek bir düğme tıklamasında birleştirdik.
 
-Eklentiyi ilk kez yüklüyorsanız, SSO Ayarları düğmesini içeren yönetici sayfasını görmeden önce kurulum sürecini tamamlamanız gerektiğini unutmayın.
+Eklentiyi ilk kez kuruyorsanız, SSO Settings düğmesini içeren admin sayfasını görebilmek için önce kurulum sürecini tamamlamanız gerekeceğini unutmayın.
 
 #### WordPress SSO - Moderatörler
 
-FastComments WordPress eklentisiyle yorum yaparken moderatörlerinizin yanında "Moderator" rozeti görünmesi için,
-şu anda onların ayrıca FastComments kontrol panelinde Moderatör olarak eklenmiş olmaları ve e-postalarının doğrulanmış olması gerektiğini unutmayın.
+FastComments WordPress eklentisi ile yorum yaptıklarında moderatörlerinizin yanında "Moderator" rozetinin görünmesi için şu anda, aynı zamanda FastComments panelinde Moderatör olarak eklenmiş olmaları ve e-postalarının doğrulanmış olması gerektiğini unutmayın.
 
 ### Özel Entegrasyonlar
 
 Özel entegrasyonlar için iki seçenek vardır.
 
-### Birinci Seçenek - Secure SSO
+### Seçenek Bir - Secure SSO
 
-Secure SSO ile FastComments, yorum yapanın, oy verenin ve yorumları okuyan kişinin sitenizde gerçek bir kullanıcı olduğunu bilir.
+Secure SSO ile FastComments, yorum yapan, oy veren ve yorumları okuyan kullanıcının sitenizde gerçek bir kullanıcı olduğunu bilir.
 
-Geçerli bir yük oluşturduğunuz sürece, kullanıcı her zaman sorunsuz bir yorum deneyimine sahip olacaktır.
+Geçerli bir payload oluşturduğunuz sürece, kullanıcı her zaman kusursuz bir yorum deneyimine sahip olacaktır.
 
-Secure SSO ile SSO yükü **sunucu tarafında** HMAC kimlik doğrulaması kullanılarak oluşturulur ve ardından **istemci** üzerindeki widget'a iletilir.
+Secure SSO ile, SSO payload'ı **sunucu tarafında** HMAC kimlik doğrulaması kullanılarak oluşturulur ve ardından widget'a **istemciye** iletilir.
 
-Secure SSO ile kullanıcının hesabı FastComments kullanıcı tabanının geri kalanından **tamamen ayrı**dır. Bu, iki ortağımız Company A ve Company B varsa, her birinin "Bob" kullanıcı adına sahip bir SSO kullanıcısı olabileceği anlamına gelir.
+Secure SSO ile, kullanıcının hesabı FastComments kullanıcı tabanının geri kalanından **tamamen ayrıdır**. Bu, A Şirketi ve B Şirketi olmak üzere iki ortağımız varsa, her birinin "Bob" kullanıcı adına sahip bir SSO kullanıcısı olabileceği anlamına gelir.
 
 #### Gereksinimler
-- Temel düzeyde backend geliştirme bilgisi.
-- Gizli API anahtarlarıyla ilgili temel bilgi.
-- API geliştirme veya sunucu tarafı render alma hakkında temel bilgi.
+- Backend geliştirme konusunda temel bilgi.
+- Gizli API anahtarlarıyla çalışma konusunda temel bilgi.
+- API geliştirme veya sunucu tarafı render konusunda temel bilgi.
 
 #### Artıları
 - Güvenli.
-- Sorunsuz yorum deneyimi.
+- Kusursuz yorum deneyimi.
 
 #### Eksileri
 - Backend geliştirme gerektirir.
 
 #### Kullanıcı Verilerini Güncelleme
 
-Secure SSO ile her seferinde sso kullanıcı yükünü geçirdiğinizde, kullanıcıyı en son bilgilerle güncelleyeceğiz. Örneğin, kullanıcının kullanıcı adı `X` ise ve SSO yükünde `Y` gönderirseniz, kullanıcı adı `Y` olacaktır.
+Secure SSO ile, her sso kullanıcı payload'ını ilettiğinizde, kullanıcılarını en son bilgilerle güncelleriz. Örneğin, kullanıcının kullanıcı adı `X` ise ve SSO payload'ında `Y` iletiyorsanız, kullanıcı adları `Y` olur.
 
-Bu yaklaşımla değerleri kaldırmak istiyorsanız onları `null` (tanımsız değil `undefined`) olarak ayarlayın.
+Bu yaklaşımla değerleri kaldırmak istiyorsanız, bunları `undefined` (değil `null`) olarak ayarlayın.
 
 #### Secure SSO API
 
-Ayrıca SSO kullanıcıları ile etkileşim için bir API sağlıyoruz. bkz [the docs](/guide-api.html#sso-user-structure).
+SSO kullanıcılarıyla etkileşim için bir API de sağlıyoruz. [dokümanlara](/guide-api.html#sso-user-structure) bakın.
 
-Secure SSO kullanıldığında, kullanıcılar sayfa yüklemesi sırasında arka planda otomatik olarak oluşturulur. Kullanıcılarınızı toplu olarak içe aktarmanıza gerek yoktur.
+Secure SSO kullanırken kullanıcıların sayfa yüklemesinde arka planda otomatik olarak oluşturulduğunu unutmayın. Kullanıcılarınızı toplu olarak içe aktarmanız gerekmez.
 
-### İkinci Seçenek - Simple SSO
+### Seçenek İki - Simple SSO
 
-Secure SSO'nun alternatifi, kullanıcı bilgilerini basitçe yorum widget'ına geçirmektir.
+Secure SSO'nun alternatifi, kullanıcı bilgilerini doğrudan yorumlama widget'ına iletmektir.
 
-Simple SSO ile bir e-posta sağlamak zorunlu değildir, ancak bunun olmaması durumunda yorumları "Doğrulanmamış" olarak gösterilecektir.
+Simple SSO ile e-posta sağlamak gerekli değildir, ancak bu olmadan yorumları "Unverified" olarak görünür.
 
-<sup>Not!</sup> 2022 başlarından itibaren Simple SSO ile kullanıcı adlarının FastComments.com genelinde benzersiz olması gerekmez.
+<sup>Not!</sup> 2022'nin başlarından itibaren Simple SSO ile kullanıcı adlarının tüm FastComments.com genelinde benzersiz olması gerekmez.
 
-İdeal olarak, Simple SSO yalnızca backend erişimi sağlamayan bir platform üzerinde geliştirme yaparken seçilmelidir.
+İdeal olarak, Simple SSO yalnızca backend erişimi sağlamayan bir platformda geliştirme yaparken seçilmelidir.
 
 #### Gereksinimler
-- Temel düzeyde istemci tarafı geliştirme bilgisi.
-- En azından kullanıcının e-postasını bilmek.
+- İstemci tarafı geliştirme konusunda temel bilgi.
+- En azından kullanıcının e-postasını bilmek gerekir.
 
 #### Artıları
 - Basit.
 - Tüm etkinlikler yine de doğrulanır.
-- Kullanıcı hiç kullanıcı adını veya e-postasını girmez.
+- Kullanıcı asla kullanıcı adını veya e-postasını girmez.
 
 #### Eksileri
-- İstemci tarafı yükünün herhangi bir kullanıcı olabilecek şekilde hazırlanabileceği için Secure SSO'dan daha az güvenlidir.
+- Secure SSO'dan daha az güvenli, çünkü istemci tarafı payload'ı herhangi bir kullanıcı olacak şekilde oluşturulabilir.
 
 #### Simple SSO API
 
-Simple SSO akışıyla otomatik olarak oluşturulan kullanıcılar `SSOUser` nesneleri olarak saklanır. `SSOUser` API aracılığıyla erişilebilir ve yönetilebilirler. bkz [the docs](/guide-api.html#sso-user-structure).
+Simple SSO akışı aracılığıyla otomatik oluşturulan kullanıcılar `SSOUser` nesneleri olarak saklanır. `SSOUser` API'si aracılığıyla erişilebilir ve yönetilebilirler. [dokümanlara](/guide-api.html#sso-user-structure) bakın.

@@ -1,5 +1,5 @@
-Za korisnike sa Pro ili Enterprise nalozima, white-labeling je dozvoljen. Jednostavno <a href="https://fastcomments.com/auth/my-account/help" target="_blank">kontaktirajte nas</a> i biće nam drago da pomognemo.
+Za korisnike sa Pro ili Enterprise nalozima, dozvoljeno je white label rešenje. Jednostavno <a href="https://fastcomments.com/auth/my-account/help" target="_blank">kontaktirajte nas</a> i rado ćemo vam pomoći.
 
-Ako želite samo da uklonite naš logo iz widgeta za komentare, ovo se automatski omogućava na Flex i Pro planovima.
+Ako želite samo da uklonite naš logo iz vidžeta za komentare, ovo je automatski omogućeno na Mini, Flex i Plus planovima, kao i na starijim Creators i Pro planovima.
 
-Ovi planovi takođe obezbeđuju istu funkcionalnost za e-poruke poslate sa naše platforme.
+Ovi planovi takođe pružaju istu funkcionalnost za e-poštu koja se šalje sa naše platforme.

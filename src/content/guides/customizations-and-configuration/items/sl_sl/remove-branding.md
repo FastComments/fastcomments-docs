@@ -1,5 +1,5 @@
-Strankam, ki imajo Pro ali Enterprise račun, je omogočena odstranitev ali zamenjava naše blagovne znamke. Preprosto <a href="https://fastcomments.com/auth/my-account/help" target="_blank">se obrnite na nas</a> in z veseljem vam pomagamo.
+Za stranke z računi Pro ali Enterprise je dovoljeno bele označevanje (white labeling). Preprosto <a href="https://fastcomments.com/auth/my-account/help" target="_blank">stopite v stik z nami</a> in z veseljem vam bomo pomagali.
 
-Če želite zgolj odstraniti naš logotip iz pripomočka za komentarje, je to samodejno omogočeno pri načrtih Flex in Pro.
+Če želite le odstraniti naš logotip iz pripomočka za komentarje, je to samodejno omogočeno pri paketih Mini, Flex in Plus ter pri starejših paketih Creators in Pro.
 
-Ti načrti prav tako nudijo enako funkcionalnost za e-pošto, poslano iz naše platforme.
+Ti paketi zagotavljajo isto funkcionalnost tudi za e-poštna sporočila, poslana z naše platforme.

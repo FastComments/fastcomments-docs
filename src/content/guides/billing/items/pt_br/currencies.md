@@ -1,17 +1,17 @@
-As contas são faturadas em dólares americanos por padrão. Você pode alterar a `Invoice Currency` em [Invoice Settings](https://fastcomments.com/auth/my-account/invoice-settings) para qualquer uma das moedas da lista, que inclui o euro, a libra esterlina, o iene, dólares australianos e canadenses, francos suíços e mais uma dúzia. A forma como a escolha é aplicada depende do seu plano.
+As contas são faturadas em dólares americanos por padrão. Você pode alterar a `Invoice Currency` em [Invoice Settings](https://fastcomments.com/auth/my-account/invoice-settings) para qualquer uma das moedas da lista, que inclui o euro, a libra esterlina, o iene, dólares australianos e canadenses, francos suíços e mais uma dúzia. Como a escolha é aplicada depende do seu plano.
 
 ### Faturas Flex
 
 Faturas flex podem ser emitidas em qualquer moeda da lista. O uso é precificado em dólares e cada linha é convertida pela taxa de câmbio do dia em que a fatura é criada, então o valor na sua moeda varia um pouco com a taxa de câmbio de mês para mês. A alteração da moeda vale a partir da próxima fatura.
 
-### Assinaturas de Plano Fixo
+### Assinaturas de Planos Fixos
 
-`Creators` e `Pro` têm seus próprios preços em euros e libras, então uma nova assinatura iniciada com `EUR` ou `GBP` selecionado é faturada pelo preço localizado nessa moeda. Para qualquer outra moeda, os planos fixos são faturados em dólares americanos; o seletor de planos indica isso.
+Os planos fixos (`Mini` e `Plus`, e os antigos `Creators` e `Pro`) têm seus próprios preços em euros e libras, então uma nova assinatura iniciada com `EUR` ou `GBP` selecionado é faturada pelo preço localizado nessa moeda. Para qualquer outra moeda, os planos fixos são faturados em dólares americanos; o seletor de planos indica isso.
 
 A moeda de uma assinatura é fixada assim que ela é iniciada. Se você alterar a moeda da fatura para `USD`, `EUR` ou `GBP` enquanto estiver em um plano fixo:
 
 - Sua assinatura atual continua sendo faturada na moeda original até o fim do período atual. A página de faturamento mostra `Your current subscription keeps billing in its original currency, even if your invoice currency setting is different.`
-- Ao fim do período, a assinatura é substituída por uma na nova moeda, pelo preço daquele plano naquela moeda naquele dia, e passa a ser renovada na nova moeda a partir de então. Você não precisa reinserir seu cartão.
+- Ao fim do período, a assinatura é substituída por uma na nova moeda, pelo preço daquele plano naquela moeda naquele dia, e passa a ser renovada a partir de então na nova moeda. Você não precisa reinformar seu cartão.
 
 Escolher qualquer outra moeda mantém a assinatura de plano fixo em dólares americanos.
 

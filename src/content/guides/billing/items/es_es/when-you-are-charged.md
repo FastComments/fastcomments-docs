@@ -2,9 +2,9 @@ Lo que se cobra a tu tarjeta, y cuándo, depende del tipo de plan que tengas.
 
 ### Planes Fijos
 
-Cuando inicias una suscripción `Creators` o `Pro`, el primer mes o año se cobra de inmediato, en el navegador, al hacer clic en `Pay Now & Start Subscription`. Si tu banco te pide confirmar el pago, completa la verificación en la ventana que se abre. La suscripción solo comienza una vez que el pago se haya procesado.
+Cuando inicias una suscripción `Mini` o `Plus`, el primer mes o año se cobra de inmediato, en el navegador, al hacer clic en `Pay Now & Start Subscription`. Si tu banco te pide confirmar el pago, completa la verificación en la ventana que se abre. La suscripción solo comienza una vez que el pago se ha procesado.
 
-Después de eso, la suscripción se renueva el mismo día de cada mes, o de cada año si elegiste `Pay Annually`, contado desde el día en que te suscribiste. La renovación se cobra automáticamente a la tarjeta registrada y la factura se envía por correo electrónico a tu correo de facturación. No hay ninguna acción que realizar.
+Después de eso, la suscripción se renueva el mismo día de cada mes, o de cada año si elegiste `Pay Annually`, contado desde el día en que te suscribiste. La renovación se cobra automáticamente a la tarjeta registrada y la factura se envía por correo electrónico a tu dirección de facturación. No hay ninguna acción que realizar.
 
 La facturación anual es un 15% más barata que la mensual. Flex no puede facturarse anualmente.
 
@@ -16,12 +16,12 @@ La factura cubre solo ese mes calendario. El uso del mes calendario en el que te
 
 Si tu uso es inferior al mínimo de Flex, una línea que dice `FastComments Flex. (minimum ... /mo)` completa la factura hasta el monto mínimo. El mínimo actual se muestra en tu página de [Billing Info](https://fastcomments.com/auth/my-account/billing-info) y en la [página de precios](https://fastcomments.com/traffic-pricing).
 
-Puedes ver cuál será la próxima factura en cualquier momento. El `Next Invoice Amount` está en la página de [Billing Info](https://fastcomments.com/auth/my-account/billing-info), y el desglose completo línea por línea está en la página de [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing). Lo que se contabiliza se explica en [Cómo se mide el uso de Flex](#how-flex-usage-is-measured).
+Puedes ver cuál será la próxima factura en cualquier momento. El `Next Invoice Amount` está en la página de [Billing Info](https://fastcomments.com/auth/my-account/billing-info), y el desglose completo línea por línea está en la página de [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing). Lo que se cuenta se explica en [Cómo se mide el uso de Flex](#how-flex-usage-is-measured).
 
-### Guardar una Tarjeta No Genera Cargos
+### Guardar una tarjeta no la cobra
 
-Una vez configurada tu facturación, guardar o actualizar una tarjeta sin cambiar de plan nunca genera un cargo, a menos que tengas una factura pendiente de pago. El formulario dice `You won't be charged now unless you change plans.` y la tarjeta simplemente se almacena con Stripe para la próxima factura. Solo cuando aún no tienes una facturación válida el formulario dice `Your card will be charged now.`, e incluso entonces una cuenta Flex no se cobra hasta el final del mes. Cualquier [crédito](#credits) prepagado en tu cuenta se aplica a cada factura antes de cobrar la tarjeta.
+Una vez configurada tu facturación, guardar o actualizar una tarjeta sin cambiar de plan nunca la cobra, a menos que tengas una factura pendiente de pago. El formulario dice `You won't be charged now unless you change plans.` y la tarjeta simplemente se almacena con Stripe para la próxima factura. Solo cuando aún no tienes una facturación válida el formulario dice `Your card will be charged now.`, e incluso entonces una cuenta Flex no se cobra hasta el final del mes. Cualquier [crédito](#credits) prepagado en tu cuenta se aplica a cada factura antes de cobrar la tarjeta.
 
-### Subcuentas Gestionadas
+### Subcuentas administradas
 
-Si tu cuenta gestiona subcuentas (por ejemplo, una por sitio o entorno, o inquilinos con marca blanca), solo se factura la cuenta principal. El uso de cada subcuenta aparece como sus propias líneas en la factura Flex de la cuenta principal, precedidas por el nombre de la subcuenta, y las subcuentas comparten el método de pago y el estado de facturación de la cuenta principal.
+Si tu cuenta administra subcuentas (por ejemplo, una por sitio o entorno, o inquilinos con marca blanca), solo se factura la cuenta principal. El uso de cada subcuenta aparece como sus propias líneas en la factura Flex de la cuenta principal, precedidas por el nombre de la subcuenta, y las subcuentas comparten el método de pago y el estado de facturación de la cuenta principal.

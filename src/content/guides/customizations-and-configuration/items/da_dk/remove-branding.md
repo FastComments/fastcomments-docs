@@ -1,5 +1,5 @@
-For kunder med Pro- eller Enterprise-konti er white-labeling tilladt. Kontakt os blot <a href="https://fastcomments.com/auth/my-account/help" target="_blank">kontakt os</a>, og vi hjælper dig gerne.
+For kunder med Pro- eller Enterprise-konti er white labeling tilladt. Kontakt os blot via <a href="https://fastcomments.com/auth/my-account/help" target="_blank">denne link</a>, og vi hjælper gerne.
 
-Hvis du blot ønsker at fjerne vores logo fra kommentar-widgeten, er dette automatisk aktiveret på Flex- og Pro-planerne.
+Hvis du blot ønsker at fjerne vores logo fra kommentar-widgetten, er dette automatisk aktiveret på Mini-, Flex- og Plus-planerne samt på de ældre Creators- og Pro-planer.
 
-Disse planer giver også den samme funktionalitet for e-mails sendt fra vores platform.
+Disse planer giver også samme funktionalitet for e-mails, der sendes fra vores platform.

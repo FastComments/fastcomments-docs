@@ -1,4 +1,4 @@
-Sve metrike za koje možete biti ograničeni ograničenjem (rate limited) ili naplaćeni prikazane su na [Billing Analytics stranici](https://fastcomments.com/auth/my-account/analytics/billing).
+Sve metrike za koje možete biti ograničeni ili naplaćeni prikazane su na [Billing Analytics stranici](https://fastcomments.com/auth/my-account/analytics/billing).
 
 Neki primeri metrika koje se prate:
 
@@ -12,10 +12,10 @@ Neki primeri metrika koje se prate:
 - Moderatori
 - Domeni
 
-Za `Creators` i `Pro` planove, ove metrike služe samo kao vodič da biste znali da li ste blizu ili ste dostigli limite svog naloga.
+Za fiksne planove (`Mini`, `Plus`, kao i starije `Creators` i `Pro`), ove metrike služe samo kao vodič da biste znali da li ste blizu ili ste dostigli limite svog naloga.
 
-Za `Flex` plan, ova stranica prikazuje raščlanjivanje troškova trenutne upotrebe za **sledeću** fakturu. To olakšava razumevanje kako ćete biti naplaćeni pre nego što se to dogodi. Prethodne fakture možete videti u [Billing History](https://fastcomments.com/auth/my-account/billing-history). Kako se svaki red računa, i kada se faktura naplaćuje, objašnjeno je u [Vodiču za naplatu](/guide-billing.html#how-flex-usage-is-measured).
+Za `Flex` plan, ova stranica prikazuje raščlanjivanje troškova trenutne potrošnje za **sledeću** fakturu. To olakšava razumevanje načina naplate pre nego što se dogodi. Prethodne fakture možete videti u [Istoriji naplate](https://fastcomments.com/auth/my-account/billing-history). Način obračuna svake stavke i kada se faktura naplaćuje objašnjeni su u [Vodiču za naplatu](/guide-billing.html#how-flex-usage-is-measured).
 
 Metrike `Page Loads`, `API Credits` i `New Comments Stored` mogu biti zastarele do jedan minut. Ostale metrike su u realnom vremenu.
 
-Ove informacije se čuvaju na mesečnom nivou tokom jedne godine, ili dok ne obrišete svoj tenant, u istorijske svrhe, ali UI prikazuje samo tekući period.
+Ove informacije se čuvaju na mesečnom nivou tokom jedne godine, ili dok ne obrišete svoj tenant, u istorijske svrhe, ali korisnički interfejs prikazuje samo tekući period.

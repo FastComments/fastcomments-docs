@@ -1,6 +1,6 @@
 Toutes les métriques pour lesquelles vous pouvez être limité en débit ou facturé sont présentées sur la [Page d'analyse de facturation](https://fastcomments.com/auth/my-account/analytics/billing).
 
-Voici quelques exemples de métriques suivies :
+Quelques exemples de métriques suivies :
 
 - Chargements de pages (pour le mois en cours)
 - Crédits API (pour le mois en cours)
@@ -12,9 +12,9 @@ Voici quelques exemples de métriques suivies :
 - Modérateurs
 - Domaines
 
-Pour les plans `Creators` et `Pro`, ces métriques servent simplement de repère pour savoir si vous êtes proche des limites de votre compte ou si vous les avez atteintes.
+Pour les forfaits fixes (`Mini`, `Plus`, ainsi que les anciens forfaits `Creators` et `Pro`), ces métriques servent simplement de repère pour savoir si vous êtes proche des limites de votre compte ou si vous les avez atteintes.
 
-Pour le plan `Flex`, cette page affiche une ventilation des coûts de l'utilisation actuelle pour la **prochaine** facture. Cela permet de comprendre facilement comment vous serez facturé avant que cela ne se produise. Vous pouvez consulter les factures passées dans [Historique de facturation](https://fastcomments.com/auth/my-account/billing-history). La façon dont chaque ligne est comptabilisée, ainsi que le moment où la facture est débitée, sont expliqués dans le [Guide de facturation](/guide-billing.html#how-flex-usage-is-measured).
+Pour le forfait `Flex`, cette page affichera une répartition des coûts de l'utilisation en cours pour la **prochaine** facture. Cela permet de comprendre facilement comment vous serez facturé avant que cela n'arrive. Vous pouvez consulter les factures passées dans [Historique de facturation](https://fastcomments.com/auth/my-account/billing-history). La façon dont chaque ligne est comptabilisée, et le moment où la facture est débitée, sont expliqués dans le [Guide de facturation](/guide-billing.html#how-flex-usage-is-measured).
 
 Les métriques `Page Loads`, `API Credits` et `New Comments Stored` peuvent avoir jusqu'à une minute de retard. Les autres métriques sont en temps réel.
 
