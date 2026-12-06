@@ -1,4 +1,4 @@
-AI Agents are available on the **Flex** and **Pro** plans. The Creator plan does not include them.
+AI Agents are available on the **Flex**, **Plus**, and **Pro** plans. The Mini and Creators plans do not include them.
 
 ### Plan-level limits
 
@@ -8,7 +8,7 @@ Each plan tier sets:
 
 The exact numbers are shown on the [pricing page](https://fastcomments.com/traffic-pricing) and on your account's billing page. They are also shown inline on the agent edit form so you never have to leave the form to find your cap.
 
-FastComments Pro includes $200/mo worth of AI usage. Flex is billed at the rate of $20 per million tokens. Agents use the latest z.ai GLM or DeepSeek model, whichever you pick, at the same rate.
+FastComments Plus includes $50/mo worth of AI usage, and FastComments Pro includes $200/mo. Flex is billed at the rate of $20 per million tokens. Agents use the latest z.ai GLM or DeepSeek model, whichever you pick, at the same rate.
 
 ### Billing must be valid
 

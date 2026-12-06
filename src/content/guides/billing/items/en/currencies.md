@@ -6,7 +6,7 @@ Flex invoices can be issued in any currency on the list. Usage is priced in doll
 
 ### Fixed Plan Subscriptions
 
-`Creators` and `Pro` have their own prices in euros and pounds, so a new subscription started with `EUR` or `GBP` selected bills at the localized price in that currency. For any other currency, fixed plans bill in US dollars; the plan picker notes this.
+The fixed plans (`Mini` and `Plus`, and the older `Creators` and `Pro`) have their own prices in euros and pounds, so a new subscription started with `EUR` or `GBP` selected bills at the localized price in that currency. For any other currency, fixed plans bill in US dollars; the plan picker notes this.
 
 A subscription's currency is fixed once it has started. If you change the invoice currency to `USD`, `EUR`, or `GBP` while on a fixed plan:
 
