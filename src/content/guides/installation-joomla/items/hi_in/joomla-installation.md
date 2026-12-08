@@ -1,6 +1,6 @@
-FastComments Joomla एक्सटेंशन Joomla आर्टिकल्स में रीयल-टाइम कमेंट्स, लाइव चैट, कोलैब चैट और इमेज चैट जोड़ता है। यह Joomla 5 और Joomla 6 के साथ काम करता है।
+FastComments Joomla एक्सटेंशन Joomla आर्टिकल्स में रियल-टाइम कमेंट्स, लाइव चैट, कोलैब चैट और इमेज चैट जोड़ता है। यह Joomla 4.4, 5 और 6 के साथ काम करता है। Joomla 3 साइटों के लिए, K2 आइटम्स पर कमेंट्स शामिल करने के लिए, [Joomla 3 और K2](#joomla-3-and-k2) देखें।
 
-एक्सटेंशन एक सिंगल पैकेज है जो इंस्टॉल करता है:
+यह एक्सटेंशन एक सिंगल पैकेज है जो इंस्टॉल करता है:
 
 - **Content - FastComments**, एक प्लगइन जो आर्टिकल्स में कमेंट विजेट और आर्टिकल लिस्ट में कमेंट काउंट जोड़ता है
 - **FastComments - Widget**, एक मॉड्यूल जो किसी भी पेज पर कमेंट्स, लाइव चैट, कोलैब चैट या इमेज चैट रखता है
@@ -14,7 +14,7 @@ FastComments Joomla एक्सटेंशन Joomla आर्टिकल्�
 
 ## पैकेज इंस्टॉल करें
 
-1. [नवीनतम रिलीज़](https://github.com/FastComments/fastcomments-joomla/releases/latest) से `pkg_fastcomments-<version>.zip` डाउनलोड करें। पैकेज ZIP का उपयोग करें, "Source code" आर्काइव्स नहीं, जो इंस्टॉल करने योग्य नहीं हैं।
+1. [नवीनतम रिलीज़](https://github.com/FastComments/fastcomments-joomla/releases/latest) से `pkg_fastcomments-<version>.zip` डाउनलोड करें। पैकेज ZIP का उपयोग करें, "Source code" आर्काइव्स का नहीं, जो इंस्टॉल करने योग्य नहीं हैं।
 2. Joomla एडमिनिस्ट्रेटर में, `System > Install > Extensions` पर जाएं।
 3. `Upload Package File` टैब पर, ZIP डालें।
 

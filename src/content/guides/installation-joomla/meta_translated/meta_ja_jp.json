@@ -1,6 +1,6 @@
 {
   "name": "Joomla インストール",
-  "pageHeader": "Joomla サイトへのライブコメント機能の追加",
+  "pageHeader": "Joomla サイトにライブコメント機能を追加する",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -44,7 +44,7 @@
       "subCat": "Joomla インストール"
     },
     {
-      "name": "ページ同期と投稿者メール",
+      "name": "ページ同期と作成者メール",
       "file": "joomla-sync-and-notifications.md",
       "subCat": "Joomla インストール"
     },
@@ -61,6 +61,11 @@
     {
       "name": "要件",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "Joomla 3 と K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla インストール"
     }
   ]

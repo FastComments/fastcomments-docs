@@ -19,7 +19,7 @@
       "subCat": "Joomla 설치"
     },
     {
-      "name": "게시글별 설정",
+      "name": "게시물별 설정",
       "file": "joomla-article-settings.md",
       "subCat": "Joomla 설치"
     },
@@ -49,7 +49,7 @@
       "subCat": "Joomla 설치"
     },
     {
-      "name": "EU 데이터 레지던시",
+      "name": "EU 데이터 상주",
       "file": "joomla-eu-data-residency.md",
       "subCat": "Joomla 설치"
     },
@@ -61,6 +61,11 @@
     {
       "name": "요구 사항",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla 설치"
+    },
+    {
+      "name": "Joomla 3 및 K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla 설치"
     }
   ]

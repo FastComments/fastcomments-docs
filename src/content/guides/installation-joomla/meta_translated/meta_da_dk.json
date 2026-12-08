@@ -1,10 +1,10 @@
 {
   "name": "Joomla Installation",
-  "pageHeader": "Tilføj Live Kommentering til Joomla-sider",
+  "pageHeader": "Tilføj Live-kommentering til Joomla-sider",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
-      "name": "Hurtig Start",
+      "name": "Hurtig start",
       "file": "joomla-quick-start.md",
       "subCat": "TLDR"
     },
@@ -19,7 +19,7 @@
       "subCat": "Joomla Installation"
     },
     {
-      "name": "Indstillinger pr. Artikel",
+      "name": "Indstillinger pr. artikel",
       "file": "joomla-article-settings.md",
       "subCat": "Joomla Installation"
     },
@@ -44,12 +44,12 @@
       "subCat": "Joomla Installation"
     },
     {
-      "name": "Side-synkronisering og Forfatter-e-mails",
+      "name": "Sidesynkronisering og forfatter-e-mails",
       "file": "joomla-sync-and-notifications.md",
       "subCat": "Joomla Installation"
     },
     {
-      "name": "EU-datalokation",
+      "name": "EU-dataresidens",
       "file": "joomla-eu-data-residency.md",
       "subCat": "Joomla Installation"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Krav",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Joomla 3 og K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla Installation"
     }
   ]

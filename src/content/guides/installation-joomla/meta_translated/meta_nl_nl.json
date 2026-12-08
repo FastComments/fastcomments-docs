@@ -4,7 +4,7 @@
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
-      "name": "Snelle start",
+      "name": "Snelstart",
       "file": "joomla-quick-start.md",
       "subCat": "TLDR"
     },
@@ -49,7 +49,7 @@
       "subCat": "Joomla-installatie"
     },
     {
-      "name": "EU-gegevensopslag",
+      "name": "EU-dataresidentie",
       "file": "joomla-eu-data-residency.md",
       "subCat": "Joomla-installatie"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Vereisten",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Joomla 3 en K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla-installatie"
     }
   ]

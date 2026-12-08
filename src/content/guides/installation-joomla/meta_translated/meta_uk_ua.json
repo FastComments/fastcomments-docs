@@ -1,6 +1,6 @@
 {
   "name": "Встановлення Joomla",
-  "pageHeader": "Додайте живе коментування на сайти Joomla",
+  "pageHeader": "Додайте коментування в реальному часі на сайти Joomla",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -49,7 +49,7 @@
       "subCat": "Встановлення Joomla"
     },
     {
-      "name": "Розміщення даних у ЄС",
+      "name": "Зберігання даних у ЄС",
       "file": "joomla-eu-data-residency.md",
       "subCat": "Встановлення Joomla"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Вимоги",
       "file": "joomla-requirements.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Joomla 3 та K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Встановлення Joomla"
     }
   ]

@@ -1,4 +1,4 @@
-FastComments Joomla-udvidelsen tilføjer realtidskommentarer, live chat, collab chat og billedchat til Joomla-artikler. Den fungerer med Joomla 5 og Joomla 6.
+FastComments Joomla-udvidelsen tilføjer realtidskommentarer, live chat, collab chat og billedchat til Joomla-artikler. Den fungerer med Joomla 4.4, 5 og 6. For Joomla 3-sider, inklusive kommentarer på K2-elementer, se [Joomla 3 og K2](#joomla-3-and-k2).
 
 Udvidelsen er en enkelt pakke, der installerer:
 
@@ -18,7 +18,7 @@ Udvidelsen er en enkelt pakke, der installerer:
 2. I Joomla-administrationen skal du gå til `System > Install > Extensions`.
 3. Under fanen `Upload Package File` skal du trække ZIP-filen ind.
 
-Installationsprogrammet kontrollerer Joomla- og PHP-versionerne, installerer alle dele af pakken og aktiverer pluginet. Bekræftelsesbeskeden linker til pluginets indstillinger.
+Installationsprogrammet tjekker Joomla- og PHP-versionerne, installerer alle dele af pakken og aktiverer pluginet. Bekræftelsesbeskeden linker til pluginets indstillinger.
 
 ## Opdateringer
 

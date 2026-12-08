@@ -1,4 +1,4 @@
-A extensão FastComments para Joomla adiciona comentários em tempo real, chat ao vivo, chat colaborativo e chat com imagens aos artigos do Joomla. Funciona com Joomla 5 e Joomla 6.
+A extensão FastComments para Joomla adiciona comentários em tempo real, chat ao vivo, chat colaborativo e chat com imagens aos artigos do Joomla. Funciona com Joomla 4.4, 5 e 6. Para sites Joomla 3, incluindo comentários em itens do K2, consulte [Joomla 3 e K2](#joomla-3-and-k2).
 
 A extensão é um pacote único que instala:
 
@@ -16,12 +16,12 @@ A extensão é um pacote único que instala:
 
 1. Baixe `pkg_fastcomments-<version>.zip` na [última versão](https://github.com/FastComments/fastcomments-joomla/releases/latest). Use o ZIP do pacote, não os arquivos "Source code", que não são instaláveis.
 2. No administrador do Joomla, vá para `System > Install > Extensions`.
-3. Na aba `Upload Package File`, arraste o ZIP.
+3. Na aba `Upload Package File`, solte o ZIP.
 
 O instalador verifica as versões do Joomla e do PHP, instala todas as partes do pacote e habilita o plugin. A mensagem de confirmação contém um link para as configurações do plugin.
 
 ## Atualizações
 
-O pacote registra o servidor de atualizações do FastComments. Novas versões aparecem em `System > Update > Extensions` e são instaladas como qualquer outra atualização do Joomla. As configurações são mantidas entre as atualizações.
+O pacote registra o servidor de atualização do FastComments. Novas versões aparecem em `System > Update > Extensions` e são instaladas como qualquer outra atualização do Joomla. As configurações são mantidas entre atualizações.
 
-<sup>Atenção!</sup> A extensão depende apenas do núcleo do Joomla. Não há outras extensões ou bibliotecas para instalar.
+<sup>Nota!</sup> A extensão depende apenas do núcleo do Joomla. Não há outras extensões ou bibliotecas para instalar.

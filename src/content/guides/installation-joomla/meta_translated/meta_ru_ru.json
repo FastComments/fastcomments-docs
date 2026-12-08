@@ -44,7 +44,7 @@
       "subCat": "Установка Joomla"
     },
     {
-      "name": "Синхронизация страниц и email авторов",
+      "name": "Синхронизация страниц и письма авторам",
       "file": "joomla-sync-and-notifications.md",
       "subCat": "Установка Joomla"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Требования",
       "file": "joomla-requirements.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Joomla 3 и K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Установка Joomla"
     }
   ]

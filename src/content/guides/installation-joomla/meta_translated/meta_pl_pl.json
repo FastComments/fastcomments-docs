@@ -6,7 +6,7 @@
     {
       "name": "Szybki start",
       "file": "joomla-quick-start.md",
-      "subCat": "TL;DR"
+      "subCat": "TLDR"
     },
     {
       "name": "Instalacja",
@@ -39,7 +39,7 @@
       "subCat": "Instalacja Joomla"
     },
     {
-      "name": "Logowanie jednokrotne (SSO)",
+      "name": "Pojedyncze logowanie (SSO)",
       "file": "joomla-sso.md",
       "subCat": "Instalacja Joomla"
     },
@@ -54,13 +54,18 @@
       "subCat": "Instalacja Joomla"
     },
     {
-      "name": "Dostosowywanie",
+      "name": "Dostosowanie",
       "file": "joomla-customize.md",
       "subCat": "Instalacja Joomla"
     },
     {
       "name": "Wymagania",
       "file": "joomla-requirements.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Joomla 3 i K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Instalacja Joomla"
     }
   ]

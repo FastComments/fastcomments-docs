@@ -1,6 +1,6 @@
 {
   "name": "Joomla इंस्टॉलेशन",
-  "pageHeader": "Joomla साइटों में लाइव टिप्पणी (कमेंटिंग) जोड़ें",
+  "pageHeader": "Joomla साइटों में लाइव कमेंटिंग जोड़ें",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -19,17 +19,17 @@
       "subCat": "Joomla इंस्टॉलेशन"
     },
     {
-      "name": "प्रति-लेख सेटिंग्स",
+      "name": "प्रति-आलेख सेटिंग्स",
       "file": "joomla-article-settings.md",
       "subCat": "Joomla इंस्टॉलेशन"
     },
     {
-      "name": "टिप्पणी शैलियाँ",
+      "name": "कमेंटिंग स्टाइल",
       "file": "joomla-commenting-styles.md",
       "subCat": "Joomla इंस्टॉलेशन"
     },
     {
-      "name": "टिप्पणी गणना",
+      "name": "कमेंट संख्या",
       "file": "joomla-comment-counts.md",
       "subCat": "Joomla इंस्टॉलेशन"
     },
@@ -61,6 +61,11 @@
     {
       "name": "आवश्यकताएँ",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "Joomla 3 और K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla इंस्टॉलेशन"
     }
   ]

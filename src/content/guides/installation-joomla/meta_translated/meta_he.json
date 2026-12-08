@@ -44,7 +44,7 @@
       "subCat": "התקנת Joomla"
     },
     {
-      "name": "סנכרון עמודים ואימיילים של כותבים",
+      "name": "סנכרון עמודים ואימיילים לכותבים",
       "file": "joomla-sync-and-notifications.md",
       "subCat": "התקנת Joomla"
     },
@@ -61,6 +61,11 @@
     {
       "name": "דרישות",
       "file": "joomla-requirements.md",
+      "subCat": "התקנת Joomla"
+    },
+    {
+      "name": "Joomla 3 ו-K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "התקנת Joomla"
     }
   ]

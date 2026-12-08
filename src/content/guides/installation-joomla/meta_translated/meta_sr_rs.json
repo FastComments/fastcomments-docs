@@ -1,67 +1,72 @@
 {
-  "name": "Инсталација Јумла-е",
-  "pageHeader": "Додајте коментаре уживо на Јумла сајтове",
+  "name": "Инсталација Јумле",
+  "pageHeader": "Додајте коментарисање уживо на Јумла сајтове",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
       "name": "Брзи почетак",
       "file": "joomla-quick-start.md",
-      "subCat": "Укратко"
+      "subCat": "ТЛДР"
     },
     {
       "name": "Инсталација",
       "file": "joomla-installation.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Конфигурација",
       "file": "joomla-configuration.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Подешавања по чланку",
       "file": "joomla-article-settings.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
-      "name": "Стилови коментара",
+      "name": "Стилови коментарисања",
       "file": "joomla-commenting-styles.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Бројачи коментара",
       "file": "joomla-comment-counts.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Модули",
       "file": "joomla-modules.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Јединствена пријава (SSO)",
       "file": "joomla-sso.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Синхронизација страница и имејлови аутора",
       "file": "joomla-sync-and-notifications.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Смештај података у ЕУ",
       "file": "joomla-eu-data-residency.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Прилагођавање",
       "file": "joomla-customize.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
     },
     {
       "name": "Захтеви",
       "file": "joomla-requirements.md",
-      "subCat": "Инсталација Јумла-е"
+      "subCat": "Инсталација Јумле"
+    },
+    {
+      "name": "Јумла 3 и K2",
+      "file": "joomla-3-and-k2.md",
+      "subCat": "Инсталација Јумле"
     }
   ]
 }

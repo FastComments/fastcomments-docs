@@ -1,6 +1,6 @@
 {
   "name": "Инсталиране на Joomla",
-  "pageHeader": "Добавяне на коментари на живо към сайтове на Joomla",
+  "pageHeader": "Добавяне на коментари на живо към сайтове с Joomla",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -29,7 +29,7 @@
       "subCat": "Инсталиране на Joomla"
     },
     {
-      "name": "Брои на коментарите",
+      "name": "Брой коментари",
       "file": "joomla-comment-counts.md",
       "subCat": "Инсталиране на Joomla"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Изисквания",
       "file": "joomla-requirements.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Joomla 3 и K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Инсталиране на Joomla"
     }
   ]

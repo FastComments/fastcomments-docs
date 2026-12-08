@@ -39,7 +39,7 @@
       "subCat": "Joomla 安裝"
     },
     {
-      "name": "單一登入（SSO）",
+      "name": "單一登入 (SSO)",
       "file": "joomla-sso.md",
       "subCat": "Joomla 安裝"
     },
@@ -61,6 +61,11 @@
     {
       "name": "系統需求",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla 安裝"
+    },
+    {
+      "name": "Joomla 3 與 K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla 安裝"
     }
   ]

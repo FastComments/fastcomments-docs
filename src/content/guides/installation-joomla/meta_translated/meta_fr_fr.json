@@ -62,6 +62,11 @@
       "name": "Prérequis",
       "file": "joomla-requirements.md",
       "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Joomla 3 et K2",
+      "file": "joomla-3-and-k2.md",
+      "subCat": "Installation de Joomla"
     }
   ]
 }

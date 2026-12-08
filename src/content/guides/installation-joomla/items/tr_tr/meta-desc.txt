@@ -1,1 +1,1 @@
-Joomla 5 ve 6 için FastComments paketini yükleyin: makalelerde canlı yorumlar, sohbet modülleri, SSO, yorum sayıları, sayfa senkronizasyonu ve AB veri ikametgahı.
+FastComments'i Joomla 4.4, 5 ve 6 üzerinde veya K2 ile Joomla 3 üzerinde kurun: canlı yorumlar, sohbet modülleri, SSO, yorum sayıları, sayfa senkronizasyonu ve AB veri ikametgahı.

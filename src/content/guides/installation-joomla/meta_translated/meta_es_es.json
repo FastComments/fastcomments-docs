@@ -1,6 +1,6 @@
 {
   "name": "Instalación de Joomla",
-  "pageHeader": "Añade comentarios en vivo a sitios Joomla",
+  "pageHeader": "Añadir comentarios en vivo a sitios Joomla",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -61,6 +61,11 @@
     {
       "name": "Requisitos",
       "file": "joomla-requirements.md",
+      "subCat": "Instalación de Joomla"
+    },
+    {
+      "name": "Joomla 3 y K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Instalación de Joomla"
     }
   ]

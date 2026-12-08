@@ -1,6 +1,6 @@
 {
   "name": "Εγκατάσταση Joomla",
-  "pageHeader": "Προσθήκη Ζωντανού Σχολιασμού σε Ιστότοπους Joomla",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Ιστότοπους Joomla",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -19,12 +19,12 @@
       "subCat": "Εγκατάσταση Joomla"
     },
     {
-      "name": "Ρυθμίσεις Ανά Άρθρο",
+      "name": "Ρυθμίσεις ανά Άρθρο",
       "file": "joomla-article-settings.md",
       "subCat": "Εγκατάσταση Joomla"
     },
     {
-      "name": "Στυλ Σχολιασμού",
+      "name": "Στυλ Σχολίων",
       "file": "joomla-commenting-styles.md",
       "subCat": "Εγκατάσταση Joomla"
     },
@@ -49,7 +49,7 @@
       "subCat": "Εγκατάσταση Joomla"
     },
     {
-      "name": "Διαμονή Δεδομένων ΕΕ",
+      "name": "Διαμονή Δεδομένων στην ΕΕ",
       "file": "joomla-eu-data-residency.md",
       "subCat": "Εγκατάσταση Joomla"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Απαιτήσεις",
       "file": "joomla-requirements.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Joomla 3 και K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Εγκατάσταση Joomla"
     }
   ]

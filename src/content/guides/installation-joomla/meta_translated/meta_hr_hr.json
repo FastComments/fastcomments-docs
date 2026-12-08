@@ -1,6 +1,6 @@
 {
   "name": "Joomla instalacija",
-  "pageHeader": "Dodajte komentare uživo na Joomla stranice",
+  "pageHeader": "Dodajte komentare u stvarnom vremenu na Joomla stranice",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -61,6 +61,11 @@
     {
       "name": "Zahtjevi",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla instalacija"
+    },
+    {
+      "name": "Joomla 3 i K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla instalacija"
     }
   ]

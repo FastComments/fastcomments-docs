@@ -1,1 +1,1 @@
-Instalirajte FastComments paket za Joomla 5 i 6: komentari uživo na člancima, moduli za ćaskanje, SSO, brojači komentara, sinhronizacija stranica i EU smeštaj podataka.
+Instalirajte FastComments na Joomla 4.4, 5 i 6, ili Joomla 3 sa K2: komentari uživo, chat moduli, SSO, brojači komentara, sinhronizacija stranica i EU data residency.

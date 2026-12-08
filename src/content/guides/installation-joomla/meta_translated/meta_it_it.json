@@ -19,12 +19,12 @@
       "subCat": "Installazione di Joomla"
     },
     {
-      "name": "Impostazioni per singolo articolo",
+      "name": "Impostazioni per articolo",
       "file": "joomla-article-settings.md",
       "subCat": "Installazione di Joomla"
     },
     {
-      "name": "Stili di commento",
+      "name": "Stili dei commenti",
       "file": "joomla-commenting-styles.md",
       "subCat": "Installazione di Joomla"
     },
@@ -44,7 +44,7 @@
       "subCat": "Installazione di Joomla"
     },
     {
-      "name": "Sincronizzazione pagine ed e-mail degli autori",
+      "name": "Sincronizzazione pagine ed email degli autori",
       "file": "joomla-sync-and-notifications.md",
       "subCat": "Installazione di Joomla"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Requisiti",
       "file": "joomla-requirements.md",
+      "subCat": "Installazione di Joomla"
+    },
+    {
+      "name": "Joomla 3 e K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Installazione di Joomla"
     }
   ]

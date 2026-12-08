@@ -1,4 +1,4 @@
-FastComments Joomla ekstenzija dodaje komentare u realnom vremenu, live chat, collab chat i image chat Joomla člancima. Radi sa Joomla 5 i Joomla 6.
+FastComments Joomla ekstenzija dodaje komentare u realnom vremenu, live chat, collab chat i image chat Joomla člancima. Radi sa Joomla 4.4, 5 i 6. Za Joomla 3 sajtove, uključujući komentare na K2 stavkama, pogledajte [Joomla 3 i K2](#joomla-3-and-k2).
 
 Ekstenzija je jedan paket koji instalira:
 
@@ -15,7 +15,7 @@ Ekstenzija je jedan paket koji instalira:
 ## Instalacija paketa
 
 1. Preuzmite `pkg_fastcomments-<version>.zip` sa [najnovijeg izdanja](https://github.com/FastComments/fastcomments-joomla/releases/latest). Koristite ZIP paket, a ne "Source code" arhive, koje nisu instalabilne.
-2. U Joomla administraciji, idite na `System > Install > Extensions`.
+2. U Joomla administratoru, idite na `System > Install > Extensions`.
 3. Na tabu `Upload Package File`, prevucite ZIP fajl.
 
 Instalater proverava Joomla i PHP verzije, instalira sve delove paketa i omogućava plugin. Poruka o potvrdi sadrži link ka podešavanjima plugina.
@@ -24,4 +24,4 @@ Instalater proverava Joomla i PHP verzije, instalira sve delove paketa i omoguć
 
 Paket registruje FastComments update server. Nove verzije se pojavljuju pod `System > Update > Extensions` i instaliraju se kao bilo koje drugo Joomla ažuriranje. Podešavanja se čuvaju između ažuriranja.
 
-<sup>Napomena!</sup> Ekstenzija zavisi samo od Joomla jezgra. Nema drugih ekstenzija ili biblioteka za instalaciju.
+<sup>Napomena!</sup> Ekstenzija zavisi samo od Joomla core-a. Nema drugih ekstenzija ili biblioteka za instalaciju.

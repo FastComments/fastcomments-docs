@@ -1,1 +1,1 @@
-Installez le package FastComments pour Joomla 5 et 6 : commentaires en direct sur les articles, modules de chat, SSO, nombre de commentaires, synchronisation des pages et hébergement des données dans l'UE.
+Installez FastComments sur Joomla 4.4, 5 et 6, ou Joomla 3 avec K2 : commentaires en direct, modules de chat, SSO, compteurs de commentaires, synchronisation des pages et hébergement des données dans l'UE.

@@ -1,7 +1,9 @@
-- Joomla 5.0 ali novejša, vključno z Joomla 6
-- PHP 8.1 ali novejši
-- [FastComments](https://fastcomments.com) račun. Varni SSO, sinhronizacija strani in e-poštni naslovi avtorjev prav tako zahtevajo vaš API Secret.
+- Joomla 4.4 ali novejši, vključno s Joomla 5 in 6
+- PHP 7.4 ali novejši na Joomla 4.4 ter PHP 8.1 ali novejši na Joomla 5 in 6, kot to zahteva Joomla sama
+- Račun [FastComments](https://fastcomments.com). Za varni SSO, sinhronizacijo strani in e-pošto avtorjev potrebujete tudi svoj API Secret.
 
-Razširitev je odvisna le od jedra Joomla. Skripti se nalagajo prek Joomla Web Asset Manager brez vgrajenih skriptov, zato deluje pripomoček tudi pod strogim Content Security Policy.
+Za Joomla 3.9 in 3.10 uporabite namesto tega [paket za Joomla 3](#joomla-3-and-k2).
 
-Rezerva `<noscript>` prikaže strežniško upodobljene komentarje obiskovalcem in pajkom brez JavaScripta.
+Razširitev je odvisna samo od jedra Joomle. Skripti se nalagajo prek Joomla Web Asset Manager brez vgrajenih skriptov, zato deluje pripomoček tudi pod strogim Content Security Policy.
+
+Rezerva `<noscript>` prikaže strežniško izrisane komentarje obiskovalcem in pajkom brez JavaScripta.

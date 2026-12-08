@@ -1,6 +1,6 @@
 {
   "name": "Joomla-Installation",
-  "pageHeader": "Live-Kommentierung zu Joomla-Websites hinzufügen",
+  "pageHeader": "Live-Kommentarfunktion zu Joomla-Websites hinzufügen",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -61,6 +61,11 @@
     {
       "name": "Voraussetzungen",
       "file": "joomla-requirements.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Joomla 3 und K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Joomla-Installation"
     }
   ]

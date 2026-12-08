@@ -29,7 +29,7 @@
       "subCat": "Instalacija Joomle"
     },
     {
-      "name": "Brojevi komentara",
+      "name": "Broj komentara",
       "file": "joomla-comment-counts.md",
       "subCat": "Instalacija Joomle"
     },
@@ -61,6 +61,11 @@
     {
       "name": "Zahtevi",
       "file": "joomla-requirements.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Joomla 3 i K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Instalacija Joomle"
     }
   ]

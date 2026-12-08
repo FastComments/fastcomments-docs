@@ -1,1 +1,1 @@
-安裝適用於 Joomla 5 與 6 的 FastComments 套件：文章即時留言、聊天模組、SSO、留言數量、頁面同步以及歐盟資料駐留。
+在 Joomla 4.4、5 和 6,或搭配 K2 的 Joomla 3 上安裝 FastComments:即時留言、聊天模組、SSO、留言計數、頁面同步以及歐盟資料駐留。

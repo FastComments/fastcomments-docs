@@ -1,6 +1,6 @@
 {
   "name": "Namestitev Joomle",
-  "pageHeader": "Dodajanje komentarjev v živo spletnim stranem Joomla",
+  "pageHeader": "Dodajanje komentarjev v živo na spletna mesta Joomla",
   "icon": "3rd-party-products/joomla.svg",
   "itemsOrdered": [
     {
@@ -61,6 +61,11 @@
     {
       "name": "Zahteve",
       "file": "joomla-requirements.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Joomla 3 in K2",
+      "file": "joomla-3-and-k2.md",
       "subCat": "Namestitev Joomle"
     }
   ]

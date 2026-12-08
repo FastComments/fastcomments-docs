@@ -62,6 +62,11 @@
       "name": "系统要求",
       "file": "joomla-requirements.md",
       "subCat": "Joomla 安装"
+    },
+    {
+      "name": "Joomla 3 与 K2",
+      "file": "joomla-3-and-k2.md",
+      "subCat": "Joomla 安装"
     }
   ]
 }
