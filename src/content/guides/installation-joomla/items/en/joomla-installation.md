@@ -1,4 +1,4 @@
-The FastComments Joomla extension adds real-time comments, live chat, collab chat and image chat to Joomla articles. It works with Joomla 5 and Joomla 6.
+The FastComments Joomla extension adds real-time comments, live chat, collab chat and image chat to Joomla articles. It works with Joomla 4.4, 5 and 6. For Joomla 3 sites, including comments on K2 items, see [Joomla 3 and K2](#joomla-3-and-k2).
 
 The extension is a single package that installs:
 
