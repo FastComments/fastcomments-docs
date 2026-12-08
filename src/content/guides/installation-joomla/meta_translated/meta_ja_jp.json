@@ -1,0 +1,67 @@
+{
+  "name": "Joomla インストール",
+  "pageHeader": "Joomla サイトへのライブコメント機能の追加",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "クイックスタート",
+      "file": "joomla-quick-start.md",
+      "subCat": "要約"
+    },
+    {
+      "name": "インストール",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "設定",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "記事ごとの設定",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "コメントスタイル",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "コメント数",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "モジュール",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "シングルサインオン（SSO）",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "ページ同期と投稿者メール",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "EUデータレジデンシー",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla インストール"
+    },
+    {
+      "name": "要件",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla インストール"
+    }
+  ]
+}

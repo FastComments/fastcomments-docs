@@ -1,0 +1,5 @@
+Si votre compte FastComments est hébergé dans l'UE, définissez **Data Region** sur **European Union** dans l'onglet Plugin du plugin. Le widget, les compteurs de commentaires, les modules, la synchronisation des pages et la solution de repli sans JavaScript utilisent alors les points de terminaison de l'UE. Les modules utilisent la région du plugin, il n'y a donc rien à modifier de leur côté.
+
+Utilisez le Tenant ID et l'API Secret du tableau de bord de l'UE sur [eu.fastcomments.com/auth/my-account/api](https://eu.fastcomments.com/auth/my-account/api).
+
+<sup>Note !</sup> Créez votre compte sur [eu.fastcomments.com](https://eu.fastcomments.com) afin que vos données soient stockées dans la région de l'UE. Un tenant créé sur le site américain ne peut pas être servi depuis les points de terminaison de l'UE.

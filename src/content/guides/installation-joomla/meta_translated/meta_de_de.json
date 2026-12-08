@@ -1,0 +1,67 @@
+{
+  "name": "Joomla-Installation",
+  "pageHeader": "Live-Kommentierung zu Joomla-Websites hinzufügen",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schnellstart",
+      "file": "joomla-quick-start.md",
+      "subCat": "Kurzfassung"
+    },
+    {
+      "name": "Installation",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Konfiguration",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Einstellungen pro Artikel",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Kommentarstile",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Kommentaranzahlen",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Module",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Single Sign-On (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Seiten-Synchronisierung und Autoren-E-Mails",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "EU-Datenresidenz",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla-Installation"
+    },
+    {
+      "name": "Voraussetzungen",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla-Installation"
+    }
+  ]
+}

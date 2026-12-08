@@ -1,0 +1,67 @@
+{
+  "name": "Встановлення Joomla",
+  "pageHeader": "Додайте живе коментування на сайти Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Швидкий старт",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Встановлення",
+      "file": "joomla-installation.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Налаштування",
+      "file": "joomla-configuration.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Налаштування для окремих статей",
+      "file": "joomla-article-settings.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Стилі коментування",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Кількість коментарів",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Модулі",
+      "file": "joomla-modules.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Єдиний вхід (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Синхронізація сторінок та електронні листи авторів",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Розміщення даних у ЄС",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Кастомізація",
+      "file": "joomla-customize.md",
+      "subCat": "Встановлення Joomla"
+    },
+    {
+      "name": "Вимоги",
+      "file": "joomla-requirements.md",
+      "subCat": "Встановлення Joomla"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Installeer het FastComments-pakket voor Joomla 5 en 6: live reacties op artikelen, chatmodules, SSO, reactietellers, paginasynchronisatie en EU-dataopslag.

@@ -1,0 +1,5 @@
+Αν ο λογαριασμός σας στο FastComments φιλοξενείται στην ΕΕ, ορίστε το **Data Region** σε **European Union** στην καρτέλα Plugin του πρόσθετου. Το widget, οι μετρήσεις σχολίων, τα modules, ο συγχρονισμός σελίδων και το fallback χωρίς JavaScript θα χρησιμοποιούν τότε τα endpoints της ΕΕ. Τα modules χρησιμοποιούν την περιοχή του πρόσθετου, οπότε δεν χρειάζεται να αλλάξετε κάτι σε αυτά.
+
+Χρησιμοποιήστε το Tenant ID και το API Secret από το dashboard της ΕΕ στο [eu.fastcomments.com/auth/my-account/api](https://eu.fastcomments.com/auth/my-account/api).
+
+<sup>Σημείωση!</sup> Δημιουργήστε τον λογαριασμό σας στο [eu.fastcomments.com](https://eu.fastcomments.com) ώστε τα δεδομένα σας να αποθηκεύονται στην περιοχή της ΕΕ. Ένας tenant που δημιουργήθηκε στον αμερικανικό ιστότοπο δεν μπορεί να εξυπηρετηθεί από τα endpoints της ΕΕ.

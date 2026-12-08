@@ -1,0 +1,67 @@
+{
+  "name": "Instalacija Joomle",
+  "pageHeader": "Dodavanje komentara uživo na Joomla sajtove",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Brzi početak",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instalacija",
+      "file": "joomla-installation.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Konfiguracija",
+      "file": "joomla-configuration.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Podešavanja po članku",
+      "file": "joomla-article-settings.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Stilovi komentara",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Brojevi komentara",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Moduli",
+      "file": "joomla-modules.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Jedinstveno prijavljivanje (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Sinhronizacija stranica i imejlovi autora",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Čuvanje podataka u EU",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "joomla-customize.md",
+      "subCat": "Instalacija Joomle"
+    },
+    {
+      "name": "Zahtevi",
+      "file": "joomla-requirements.md",
+      "subCat": "Instalacija Joomle"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Инсталиране на Joomla",
+  "pageHeader": "Добавяне на коментари на живо към сайтове на Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Инсталиране",
+      "file": "joomla-installation.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Конфигурация",
+      "file": "joomla-configuration.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Настройки за отделни статии",
+      "file": "joomla-article-settings.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Стилове на коментарите",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Брои на коментарите",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Модули",
+      "file": "joomla-modules.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Еднократен вход (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Синхронизация на страници и имейли на автори",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Съхранение на данни в ЕС",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Персонализация",
+      "file": "joomla-customize.md",
+      "subCat": "Инсталиране на Joomla"
+    },
+    {
+      "name": "Изисквания",
+      "file": "joomla-requirements.md",
+      "subCat": "Инсталиране на Joomla"
+    }
+  ]
+}

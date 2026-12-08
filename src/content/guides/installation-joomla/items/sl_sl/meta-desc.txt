@@ -1,0 +1,1 @@
+Namestite paket FastComments za Joomla 5 in 6: komentarji v živo na člankih, klepetalni moduli, SSO, števci komentarjev, sinhronizacija strani in gostovanje podatkov v EU.

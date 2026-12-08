@@ -1,0 +1,1 @@
+Joomla 5 ve 6 için FastComments paketini yükleyin: makalelerde canlı yorumlar, sohbet modülleri, SSO, yorum sayıları, sayfa senkronizasyonu ve AB veri ikametgahı.

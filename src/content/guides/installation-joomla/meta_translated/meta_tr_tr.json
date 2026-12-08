@@ -1,0 +1,67 @@
+{
+  "name": "Joomla Kurulumu",
+  "pageHeader": "Joomla Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hızlı Başlangıç",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Kurulum",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Yapılandırma",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Makale Başına Ayarlar",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Yorumlama Stilleri",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Yorum Sayıları",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Modüller",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Tek Oturum Açma (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Sayfa Senkronizasyonu ve Yazar E-postaları",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "AB Veri Yerleşimi",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla Kurulumu"
+    },
+    {
+      "name": "Gereksinimler",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla Kurulumu"
+    }
+  ]
+}

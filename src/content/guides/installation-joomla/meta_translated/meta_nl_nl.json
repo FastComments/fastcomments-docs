@@ -1,0 +1,67 @@
+{
+  "name": "Joomla-installatie",
+  "pageHeader": "Live reacties toevoegen aan Joomla-sites",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Snelle start",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installatie",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Configuratie",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Instellingen per artikel",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Reactiestijlen",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Aantal reacties",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Modules",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Single Sign-On (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Paginasynchronisatie en auteurse-mails",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "EU-gegevensopslag",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla-installatie"
+    },
+    {
+      "name": "Vereisten",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla-installatie"
+    }
+  ]
+}

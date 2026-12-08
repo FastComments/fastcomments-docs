@@ -1,0 +1,1 @@
+Instalirajte FastComments paket za Joomla 5 i 6: komentari uživo na člancima, moduli za chat, SSO, brojači komentara, sinkronizacija stranica i EU data residency.

@@ -1,0 +1,67 @@
+{
+  "name": "Namestitev Joomle",
+  "pageHeader": "Dodajanje komentarjev v živo spletnim stranem Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hitri začetek",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Namestitev",
+      "file": "joomla-installation.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Konfiguracija",
+      "file": "joomla-configuration.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Nastavitve za posamezne članke",
+      "file": "joomla-article-settings.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Slogi komentarjev",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Števci komentarjev",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Moduli",
+      "file": "joomla-modules.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Enotna prijava (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Sinhronizacija strani in e-pošta avtorjev",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Shranjevanje podatkov v EU",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "joomla-customize.md",
+      "subCat": "Namestitev Joomle"
+    },
+    {
+      "name": "Zahteve",
+      "file": "joomla-requirements.md",
+      "subCat": "Namestitev Joomle"
+    }
+  ]
+}

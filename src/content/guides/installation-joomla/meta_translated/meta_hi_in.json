@@ -1,0 +1,67 @@
+{
+  "name": "Joomla इंस्टॉलेशन",
+  "pageHeader": "Joomla साइटों में लाइव टिप्पणी (कमेंटिंग) जोड़ें",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "इंस्टॉलेशन",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "कॉन्फ़िगरेशन",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "प्रति-लेख सेटिंग्स",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "टिप्पणी शैलियाँ",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "टिप्पणी गणना",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "मॉड्यूल",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "सिंगल साइन-ऑन (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "पेज सिंक और लेखक ईमेल",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "EU डेटा रेसिडेंसी",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    },
+    {
+      "name": "आवश्यकताएँ",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla इंस्टॉलेशन"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Установка Joomla",
+  "pageHeader": "Добавление живых комментариев на сайты Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Быстрый старт",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Установка",
+      "file": "joomla-installation.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Настройка",
+      "file": "joomla-configuration.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Настройки для отдельных статей",
+      "file": "joomla-article-settings.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Стили комментариев",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Количество комментариев",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Модули",
+      "file": "joomla-modules.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Единый вход (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Синхронизация страниц и email авторов",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Размещение данных в ЕС",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Кастомизация",
+      "file": "joomla-customize.md",
+      "subCat": "Установка Joomla"
+    },
+    {
+      "name": "Требования",
+      "file": "joomla-requirements.md",
+      "subCat": "Установка Joomla"
+    }
+  ]
+}

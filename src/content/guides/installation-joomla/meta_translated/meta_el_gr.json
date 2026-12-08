@@ -1,0 +1,67 @@
+{
+  "name": "Εγκατάσταση Joomla",
+  "pageHeader": "Προσθήκη Ζωντανού Σχολιασμού σε Ιστότοπους Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Γρήγορη Εκκίνηση",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Εγκατάσταση",
+      "file": "joomla-installation.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Διαμόρφωση",
+      "file": "joomla-configuration.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Ρυθμίσεις Ανά Άρθρο",
+      "file": "joomla-article-settings.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Στυλ Σχολιασμού",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Μετρητές Σχολίων",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Ενότητες",
+      "file": "joomla-modules.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Ενιαία Σύνδεση (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Συγχρονισμός Σελίδων και Email Συγγραφέων",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Διαμονή Δεδομένων ΕΕ",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "joomla-customize.md",
+      "subCat": "Εγκατάσταση Joomla"
+    },
+    {
+      "name": "Απαιτήσεις",
+      "file": "joomla-requirements.md",
+      "subCat": "Εγκατάσταση Joomla"
+    }
+  ]
+}

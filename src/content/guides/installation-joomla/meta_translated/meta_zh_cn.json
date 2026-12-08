@@ -1,0 +1,67 @@
+{
+  "name": "Joomla 安装",
+  "pageHeader": "为 Joomla 网站添加实时评论功能",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "快速入门",
+      "file": "joomla-quick-start.md",
+      "subCat": "简明摘要"
+    },
+    {
+      "name": "安装",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "配置",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "单篇文章设置",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "评论样式",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "评论计数",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "模块",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "单点登录（SSO）",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "页面同步与作者邮件通知",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "欧盟数据驻留",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "自定义",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla 安装"
+    },
+    {
+      "name": "系统要求",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla 安装"
+    }
+  ]
+}

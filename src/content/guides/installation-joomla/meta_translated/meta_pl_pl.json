@@ -1,0 +1,67 @@
+{
+  "name": "Instalacja Joomla",
+  "pageHeader": "Dodaj komentarze na żywo do witryn Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "joomla-quick-start.md",
+      "subCat": "TL;DR"
+    },
+    {
+      "name": "Instalacja",
+      "file": "joomla-installation.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Konfiguracja",
+      "file": "joomla-configuration.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Ustawienia dla poszczególnych artykułów",
+      "file": "joomla-article-settings.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Style komentarzy",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Liczby komentarzy",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Moduły",
+      "file": "joomla-modules.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Logowanie jednokrotne (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Synchronizacja stron i e-maile autorów",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Przechowywanie danych w UE",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "joomla-customize.md",
+      "subCat": "Instalacja Joomla"
+    },
+    {
+      "name": "Wymagania",
+      "file": "joomla-requirements.md",
+      "subCat": "Instalacja Joomla"
+    }
+  ]
+}

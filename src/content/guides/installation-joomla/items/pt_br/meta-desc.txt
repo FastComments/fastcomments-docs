@@ -1,0 +1,1 @@
+Instale o pacote FastComments para Joomla 5 e 6: comentários ao vivo em artigos, módulos de chat, SSO, contagem de comentários, sincronização de páginas e residência de dados na UE.

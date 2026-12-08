@@ -1,0 +1,67 @@
+{
+  "name": "Joomla Installation",
+  "pageHeader": "Tilføj Live Kommentering til Joomla-sider",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig Start",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installation",
+      "file": "joomla-installation.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Konfiguration",
+      "file": "joomla-configuration.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Indstillinger pr. Artikel",
+      "file": "joomla-article-settings.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Kommenteringsstile",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Kommentartællinger",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Moduler",
+      "file": "joomla-modules.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Single Sign-On (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Side-synkronisering og Forfatter-e-mails",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "EU-datalokation",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "joomla-customize.md",
+      "subCat": "Joomla Installation"
+    },
+    {
+      "name": "Krav",
+      "file": "joomla-requirements.md",
+      "subCat": "Joomla Installation"
+    }
+  ]
+}

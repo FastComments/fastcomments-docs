@@ -1,0 +1,67 @@
+{
+  "name": "Installation de Joomla",
+  "pageHeader": "Ajouter des commentaires en direct aux sites Joomla",
+  "icon": "3rd-party-products/joomla.svg",
+  "itemsOrdered": [
+    {
+      "name": "Démarrage rapide",
+      "file": "joomla-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installation",
+      "file": "joomla-installation.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Configuration",
+      "file": "joomla-configuration.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Paramètres par article",
+      "file": "joomla-article-settings.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Styles de commentaires",
+      "file": "joomla-commenting-styles.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Nombre de commentaires",
+      "file": "joomla-comment-counts.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Modules",
+      "file": "joomla-modules.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Authentification unique (SSO)",
+      "file": "joomla-sso.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Synchronisation des pages et e-mails des auteurs",
+      "file": "joomla-sync-and-notifications.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Résidence des données dans l'UE",
+      "file": "joomla-eu-data-residency.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "joomla-customize.md",
+      "subCat": "Installation de Joomla"
+    },
+    {
+      "name": "Prérequis",
+      "file": "joomla-requirements.md",
+      "subCat": "Installation de Joomla"
+    }
+  ]
+}
