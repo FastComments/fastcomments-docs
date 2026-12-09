@@ -1,1 +1,1 @@
-在 Pagely 上安裝 FastComments WordPress 外掛，清除 PressCACHE 快取讓快取頁面顯示小工具，並使用 Pagely 的伺服器 cron 保持留言同步。
+在 Pagely WordPress 網站上執行 FastComments：外掛設定、垃圾留言過濾、審核工作量、留言分析、PressCACHE 以及留言同步。

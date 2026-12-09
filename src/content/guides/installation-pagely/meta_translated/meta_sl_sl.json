@@ -1,6 +1,6 @@
 {
   "name": "Namestitev na Pagely",
-  "pageHeader": "Dodajte komentiranje v živo spletnim mestom WordPress na Pagely",
+  "pageHeader": "Dodajanje komentarjev v živo spletnim stranem WordPress na Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -14,16 +14,6 @@
       "subCat": "Namestitev na Pagely"
     },
     {
-      "name": "Predpomnilnik strani",
-      "file": "pagely-page-cache.md",
-      "subCat": "Namestitev na Pagely"
-    },
-    {
-      "name": "WP-Cron in sinhronizacija komentarjev",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Namestitev na Pagely"
-    },
-    {
       "name": "Staging in predogledne domene",
       "file": "pagely-staging-domains.md",
       "subCat": "Namestitev na Pagely"
@@ -34,9 +24,34 @@
       "subCat": "Namestitev na Pagely"
     },
     {
-      "name": "Prilagoditev",
+      "name": "Zaščita pred vsiljeno pošto",
+      "file": "pagely-spam.md",
+      "subCat": "Upravljanje komentarjev"
+    },
+    {
+      "name": "Delo moderatorjev",
+      "file": "pagely-moderation.md",
+      "subCat": "Upravljanje komentarjev"
+    },
+    {
+      "name": "Dejavnost komentarjev in angažiranost",
+      "file": "pagely-engagement.md",
+      "subCat": "Upravljanje komentarjev"
+    },
+    {
+      "name": "Prilagoditve",
       "file": "pagely-customize.md",
-      "subCat": "Namestitev na Pagely"
+      "subCat": "Upravljanje komentarjev"
+    },
+    {
+      "name": "Predpomnilnik strani",
+      "file": "pagely-page-cache.md",
+      "subCat": "Platforma Pagely"
+    },
+    {
+      "name": "WP-Cron in sinhronizacija komentarjev",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Platforma Pagely"
     }
   ]
 }

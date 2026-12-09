@@ -1,1 +1,1 @@
-Installeer de FastComments WordPress-plugin op Pagely, purge PressCACHE zodat gecachte pagina's de widget tonen, en houd de commentsynchronisatie op de server-cron van Pagely.
+FastComments uitvoeren op een Pagely WordPress-site: plugin-installatie, spamfiltering, moderatiewerklast, commentaaranalyses, PressCACHE en commentsynchronisatie.

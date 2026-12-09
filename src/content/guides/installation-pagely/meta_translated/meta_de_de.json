@@ -6,21 +6,11 @@
     {
       "name": "Schnellstart",
       "file": "pagely-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "Kurzfassung"
     },
     {
       "name": "Plugin installieren",
       "file": "pagely-install-plugin.md",
-      "subCat": "Pagely-Installation"
-    },
-    {
-      "name": "Seiten-Cache",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely-Installation"
-    },
-    {
-      "name": "WP-Cron und Kommentar-Synchronisierung",
-      "file": "pagely-wp-cron-sync.md",
       "subCat": "Pagely-Installation"
     },
     {
@@ -34,9 +24,34 @@
       "subCat": "Pagely-Installation"
     },
     {
+      "name": "Spam-Schutz",
+      "file": "pagely-spam.md",
+      "subCat": "Kommentare verwalten"
+    },
+    {
+      "name": "Moderationsaufwand",
+      "file": "pagely-moderation.md",
+      "subCat": "Kommentare verwalten"
+    },
+    {
+      "name": "Kommentaraktivität und Engagement",
+      "file": "pagely-engagement.md",
+      "subCat": "Kommentare verwalten"
+    },
+    {
       "name": "Anpassung",
       "file": "pagely-customize.md",
-      "subCat": "Pagely-Installation"
+      "subCat": "Kommentare verwalten"
+    },
+    {
+      "name": "Seitencache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely-Plattform"
+    },
+    {
+      "name": "WP-Cron und Kommentar-Synchronisierung",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely-Plattform"
     }
   ]
 }

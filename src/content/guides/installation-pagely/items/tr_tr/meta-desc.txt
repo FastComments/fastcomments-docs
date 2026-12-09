@@ -1,1 +1,1 @@
-Pagely üzerinde FastComments WordPress eklentisini kurun, önbelleğe alınmış sayfaların widget'ı gösterebilmesi için PressCACHE'i temizleyin ve yorum senkronizasyonunu Pagely'nin sunucu cron'unda tutun.
+Pagely WordPress sitesinde FastComments çalıştırma: eklenti kurulumu, spam filtreleme, moderasyon iş yükü, yorum analitiği, PressCACHE ve yorum senkronizasyonu.

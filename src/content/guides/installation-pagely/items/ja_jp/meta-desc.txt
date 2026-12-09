@@ -1,1 +1,1 @@
-PagelyにFastCommentsのWordPressプラグインをインストールし、PressCACHEのキャッシュをパージしてキャッシュされたページにウィジェットが表示されるようにし、コメントの同期はPagelyのサーバークーロンで維持します。
+Pagely WordPressサイトでFastCommentsを実行する: プラグインのセットアップ、スパムフィルタリング、モデレーションの負荷、コメント分析、PressCACHE、コメント同期。

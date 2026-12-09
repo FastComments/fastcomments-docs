@@ -1,6 +1,6 @@
 {
   "name": "Pagely instalacija",
-  "pageHeader": "Dodavanje komentara uživo na WordPress sajtove na Pagely",
+  "pageHeader": "Dodajte komentare uživo na WordPress sajtove na Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -14,16 +14,6 @@
       "subCat": "Pagely instalacija"
     },
     {
-      "name": "Keš stranica",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely instalacija"
-    },
-    {
-      "name": "WP-Cron i sinhronizacija komentara",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely instalacija"
-    },
-    {
       "name": "Staging i preview domeni",
       "file": "pagely-staging-domains.md",
       "subCat": "Pagely instalacija"
@@ -34,9 +24,34 @@
       "subCat": "Pagely instalacija"
     },
     {
+      "name": "Zaštita od spama",
+      "file": "pagely-spam.md",
+      "subCat": "Vođenje komentara"
+    },
+    {
+      "name": "Opterećenje moderacijom",
+      "file": "pagely-moderation.md",
+      "subCat": "Vođenje komentara"
+    },
+    {
+      "name": "Aktivnost i angažovanje u komentarima",
+      "file": "pagely-engagement.md",
+      "subCat": "Vođenje komentara"
+    },
+    {
       "name": "Prilagođavanje",
       "file": "pagely-customize.md",
-      "subCat": "Pagely instalacija"
+      "subCat": "Vođenje komentara"
+    },
+    {
+      "name": "Keš stranica",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely platforma"
+    },
+    {
+      "name": "WP-Cron i sinhronizacija komentara",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely platforma"
     }
   ]
 }

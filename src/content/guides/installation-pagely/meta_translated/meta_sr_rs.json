@@ -1,12 +1,12 @@
 {
   "name": "Pagely инсталација",
-  "pageHeader": "Додајте коментаре уживо на WordPress сајтове на Pagely",
+  "pageHeader": "Додајте коментарисање уживо на WordPress сајтове на Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
       "name": "Брзи почетак",
       "file": "pagely-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "ТЛДР"
     },
     {
       "name": "Инсталирајте додатак",
@@ -14,17 +14,7 @@
       "subCat": "Pagely инсталација"
     },
     {
-      "name": "Кеш странице",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely инсталација"
-    },
-    {
-      "name": "WP-Cron и синхронизација коментара",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely инсталација"
-    },
-    {
-      "name": "Staging и домени за преглед",
+      "name": "Staging и прегледни домени",
       "file": "pagely-staging-domains.md",
       "subCat": "Pagely инсталација"
     },
@@ -34,9 +24,34 @@
       "subCat": "Pagely инсталација"
     },
     {
+      "name": "Заштита од спама",
+      "file": "pagely-spam.md",
+      "subCat": "Вођење коментара"
+    },
+    {
+      "name": "Оптерећење модерацијом",
+      "file": "pagely-moderation.md",
+      "subCat": "Вођење коментара"
+    },
+    {
+      "name": "Активност коментара и ангажованост",
+      "file": "pagely-engagement.md",
+      "subCat": "Вођење коментара"
+    },
+    {
       "name": "Прилагођавање",
       "file": "pagely-customize.md",
-      "subCat": "Pagely инсталација"
+      "subCat": "Вођење коментара"
+    },
+    {
+      "name": "Кеш странице",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely платформа"
+    },
+    {
+      "name": "WP-Cron и синхронизација коментара",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely платформа"
     }
   ]
 }

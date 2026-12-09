@@ -6,21 +6,11 @@
     {
       "name": "Hızlı Başlangıç",
       "file": "pagely-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "Özet"
     },
     {
-      "name": "Eklentiyi Yükleyin",
+      "name": "Eklentiyi Yükleme",
       "file": "pagely-install-plugin.md",
-      "subCat": "Pagely Kurulumu"
-    },
-    {
-      "name": "Sayfa Önbelleği",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely Kurulumu"
-    },
-    {
-      "name": "WP-Cron ve Yorum Senkronizasyonu",
-      "file": "pagely-wp-cron-sync.md",
       "subCat": "Pagely Kurulumu"
     },
     {
@@ -34,9 +24,34 @@
       "subCat": "Pagely Kurulumu"
     },
     {
+      "name": "Spam Koruması",
+      "file": "pagely-spam.md",
+      "subCat": "Yorumları Yönetme"
+    },
+    {
+      "name": "Moderasyon İş Yükü",
+      "file": "pagely-moderation.md",
+      "subCat": "Yorumları Yönetme"
+    },
+    {
+      "name": "Yorum Etkinliği ve Etkileşim",
+      "file": "pagely-engagement.md",
+      "subCat": "Yorumları Yönetme"
+    },
+    {
       "name": "Özelleştirme",
       "file": "pagely-customize.md",
-      "subCat": "Pagely Kurulumu"
+      "subCat": "Yorumları Yönetme"
+    },
+    {
+      "name": "Sayfa Önbelleği",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely Platformu"
+    },
+    {
+      "name": "WP-Cron ve Yorum Senkronizasyonu",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely Platformu"
     }
   ]
 }

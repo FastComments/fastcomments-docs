@@ -14,16 +14,6 @@
       "subCat": "Instalacja na Pagely"
     },
     {
-      "name": "Pamięć podręczna stron",
-      "file": "pagely-page-cache.md",
-      "subCat": "Instalacja na Pagely"
-    },
-    {
-      "name": "WP-Cron i synchronizacja komentarzy",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Instalacja na Pagely"
-    },
-    {
       "name": "Domeny staging i podglądu",
       "file": "pagely-staging-domains.md",
       "subCat": "Instalacja na Pagely"
@@ -34,9 +24,34 @@
       "subCat": "Instalacja na Pagely"
     },
     {
-      "name": "Dostosowywanie",
+      "name": "Ochrona przed spamem",
+      "file": "pagely-spam.md",
+      "subCat": "Obsługa komentarzy"
+    },
+    {
+      "name": "Obciążenie moderacją",
+      "file": "pagely-moderation.md",
+      "subCat": "Obsługa komentarzy"
+    },
+    {
+      "name": "Aktywność komentarzy i zaangażowanie",
+      "file": "pagely-engagement.md",
+      "subCat": "Obsługa komentarzy"
+    },
+    {
+      "name": "Dostosowanie",
       "file": "pagely-customize.md",
-      "subCat": "Instalacja na Pagely"
+      "subCat": "Obsługa komentarzy"
+    },
+    {
+      "name": "Pamięć podręczna strony",
+      "file": "pagely-page-cache.md",
+      "subCat": "Platforma Pagely"
+    },
+    {
+      "name": "WP-Cron i synchronizacja komentarzy",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Platforma Pagely"
     }
   ]
 }

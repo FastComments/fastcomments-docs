@@ -14,16 +14,6 @@
       "subCat": "Pagely-installatie"
     },
     {
-      "name": "Paginacache",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely-installatie"
-    },
-    {
-      "name": "WP-Cron en commentsynchronisatie",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely-installatie"
-    },
-    {
       "name": "Staging- en previewdomeinen",
       "file": "pagely-staging-domains.md",
       "subCat": "Pagely-installatie"
@@ -34,9 +24,34 @@
       "subCat": "Pagely-installatie"
     },
     {
+      "name": "Spambescherming",
+      "file": "pagely-spam.md",
+      "subCat": "Reacties beheren"
+    },
+    {
+      "name": "Moderatiewerklast",
+      "file": "pagely-moderation.md",
+      "subCat": "Reacties beheren"
+    },
+    {
+      "name": "Reactieactiviteit en betrokkenheid",
+      "file": "pagely-engagement.md",
+      "subCat": "Reacties beheren"
+    },
+    {
       "name": "Aanpassing",
       "file": "pagely-customize.md",
-      "subCat": "Pagely-installatie"
+      "subCat": "Reacties beheren"
+    },
+    {
+      "name": "Paginacache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely-platform"
+    },
+    {
+      "name": "WP-Cron en reactiesynchronisatie",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely-platform"
     }
   ]
 }

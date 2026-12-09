@@ -1,6 +1,6 @@
 {
   "name": "Встановлення на Pagely",
-  "pageHeader": "Додайте живе коментування до сайтів WordPress на Pagely",
+  "pageHeader": "Додайте коментування в реальному часі на сайти WordPress на Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -14,16 +14,6 @@
       "subCat": "Встановлення на Pagely"
     },
     {
-      "name": "Кеш сторінок",
-      "file": "pagely-page-cache.md",
-      "subCat": "Встановлення на Pagely"
-    },
-    {
-      "name": "WP-Cron і синхронізація коментарів",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Встановлення на Pagely"
-    },
-    {
       "name": "Домени для стейджингу та попереднього перегляду",
       "file": "pagely-staging-domains.md",
       "subCat": "Встановлення на Pagely"
@@ -34,9 +24,34 @@
       "subCat": "Встановлення на Pagely"
     },
     {
+      "name": "Захист від спаму",
+      "file": "pagely-spam.md",
+      "subCat": "Робота з коментарями"
+    },
+    {
+      "name": "Навантаження на модерацію",
+      "file": "pagely-moderation.md",
+      "subCat": "Робота з коментарями"
+    },
+    {
+      "name": "Активність і залученість у коментарях",
+      "file": "pagely-engagement.md",
+      "subCat": "Робота з коментарями"
+    },
+    {
       "name": "Кастомізація",
       "file": "pagely-customize.md",
-      "subCat": "Встановлення на Pagely"
+      "subCat": "Робота з коментарями"
+    },
+    {
+      "name": "Кеш сторінок",
+      "file": "pagely-page-cache.md",
+      "subCat": "Платформа Pagely"
+    },
+    {
+      "name": "WP-Cron і синхронізація коментарів",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Платформа Pagely"
     }
   ]
 }

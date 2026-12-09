@@ -1,26 +1,16 @@
 {
   "name": "Pagely 설치",
-  "pageHeader": "Pagely의 WordPress 사이트에 실시간 댓글 추가",
+  "pageHeader": "Pagely에서 호스팅되는 WordPress 사이트에 실시간 댓글 추가하기",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
       "name": "빠른 시작",
       "file": "pagely-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "요약"
     },
     {
       "name": "플러그인 설치",
       "file": "pagely-install-plugin.md",
-      "subCat": "Pagely 설치"
-    },
-    {
-      "name": "페이지 캐시",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely 설치"
-    },
-    {
-      "name": "WP-Cron 및 댓글 동기화",
-      "file": "pagely-wp-cron-sync.md",
       "subCat": "Pagely 설치"
     },
     {
@@ -34,9 +24,34 @@
       "subCat": "Pagely 설치"
     },
     {
+      "name": "스팸 방지",
+      "file": "pagely-spam.md",
+      "subCat": "댓글 운영"
+    },
+    {
+      "name": "검토 작업량",
+      "file": "pagely-moderation.md",
+      "subCat": "댓글 운영"
+    },
+    {
+      "name": "댓글 활동 및 참여",
+      "file": "pagely-engagement.md",
+      "subCat": "댓글 운영"
+    },
+    {
       "name": "사용자 지정",
       "file": "pagely-customize.md",
-      "subCat": "Pagely 설치"
+      "subCat": "댓글 운영"
+    },
+    {
+      "name": "페이지 캐시",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely 플랫폼"
+    },
+    {
+      "name": "WP-Cron 및 댓글 동기화",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely 플랫폼"
     }
   ]
 }

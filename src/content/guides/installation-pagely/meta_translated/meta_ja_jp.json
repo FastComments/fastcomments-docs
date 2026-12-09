@@ -1,6 +1,6 @@
 {
-  "name": "Pagely インストール",
-  "pageHeader": "Pagely 上の WordPress サイトにライブコメント機能を追加する",
+  "name": "Pagelyインストール",
+  "pageHeader": "Pagely上のWordPressサイトにライブコメント機能を追加する",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -11,32 +11,47 @@
     {
       "name": "プラグインのインストール",
       "file": "pagely-install-plugin.md",
-      "subCat": "Pagely インストール"
+      "subCat": "Pagelyインストール"
     },
     {
-      "name": "ページキャッシュ",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely インストール"
-    },
-    {
-      "name": "WP-Cron とコメント同期",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely インストール"
-    },
-    {
-      "name": "ステージングとプレビュードメイン",
+      "name": "ステージングおよびプレビュードメイン",
       "file": "pagely-staging-domains.md",
-      "subCat": "Pagely インストール"
+      "subCat": "Pagelyインストール"
     },
     {
       "name": "ドメインエラー",
       "file": "pagely-domain-errors.md",
-      "subCat": "Pagely インストール"
+      "subCat": "Pagelyインストール"
+    },
+    {
+      "name": "スパム対策",
+      "file": "pagely-spam.md",
+      "subCat": "コメントの運用"
+    },
+    {
+      "name": "モデレーションの負荷",
+      "file": "pagely-moderation.md",
+      "subCat": "コメントの運用"
+    },
+    {
+      "name": "コメントアクティビティとエンゲージメント",
+      "file": "pagely-engagement.md",
+      "subCat": "コメントの運用"
     },
     {
       "name": "カスタマイズ",
       "file": "pagely-customize.md",
-      "subCat": "Pagely インストール"
+      "subCat": "コメントの運用"
+    },
+    {
+      "name": "ページキャッシュ",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagelyプラットフォーム"
+    },
+    {
+      "name": "WP-Cronとコメント同期",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagelyプラットフォーム"
     }
   ]
 }

@@ -1,1 +1,1 @@
-Zainstaluj wtyczkę FastComments WordPress na Pagely, wyczyść PressCACHE, aby buforowane strony wyświetlały widżet, i utrzymuj synchronizację komentarzy na cronie serwera Pagely.
+Uruchom FastComments na stronie WordPress Pagely: konfiguracja wtyczki, filtrowanie spamu, obciążenie moderacją, analityka komentarzy, PressCACHE i synchronizacja komentarzy.

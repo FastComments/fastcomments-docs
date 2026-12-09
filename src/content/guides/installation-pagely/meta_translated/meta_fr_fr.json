@@ -1,5 +1,5 @@
 {
-  "name": "Installation Pagely",
+  "name": "Installation sur Pagely",
   "pageHeader": "Ajouter les commentaires en direct aux sites WordPress sur Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
@@ -11,32 +11,47 @@
     {
       "name": "Installer l'extension",
       "file": "pagely-install-plugin.md",
-      "subCat": "Installation Pagely"
-    },
-    {
-      "name": "Cache de page",
-      "file": "pagely-page-cache.md",
-      "subCat": "Installation Pagely"
-    },
-    {
-      "name": "WP-Cron et synchronisation des commentaires",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Installation Pagely"
+      "subCat": "Installation sur Pagely"
     },
     {
       "name": "Domaines de staging et d'aperçu",
       "file": "pagely-staging-domains.md",
-      "subCat": "Installation Pagely"
+      "subCat": "Installation sur Pagely"
     },
     {
       "name": "Erreurs de domaine",
       "file": "pagely-domain-errors.md",
-      "subCat": "Installation Pagely"
+      "subCat": "Installation sur Pagely"
+    },
+    {
+      "name": "Protection anti-spam",
+      "file": "pagely-spam.md",
+      "subCat": "Gestion des commentaires"
+    },
+    {
+      "name": "Charge de travail de modération",
+      "file": "pagely-moderation.md",
+      "subCat": "Gestion des commentaires"
+    },
+    {
+      "name": "Activité et engagement des commentaires",
+      "file": "pagely-engagement.md",
+      "subCat": "Gestion des commentaires"
     },
     {
       "name": "Personnalisation",
       "file": "pagely-customize.md",
-      "subCat": "Installation Pagely"
+      "subCat": "Gestion des commentaires"
+    },
+    {
+      "name": "Cache de pages",
+      "file": "pagely-page-cache.md",
+      "subCat": "Plateforme Pagely"
+    },
+    {
+      "name": "WP-Cron et synchronisation des commentaires",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Plateforme Pagely"
     }
   ]
 }

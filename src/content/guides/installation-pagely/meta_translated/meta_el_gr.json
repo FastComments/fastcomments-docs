@@ -1,42 +1,57 @@
 {
   "name": "Εγκατάσταση σε Pagely",
-  "pageHeader": "Προσθέστε Ζωντανό Σχολιασμό σε Ιστότοπους WordPress στο Pagely",
+  "pageHeader": "Προσθέστε ζωντανά σχόλια σε ιστοσελίδες WordPress στο Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
-      "name": "Γρήγορη Εκκίνηση",
+      "name": "Γρήγορη εκκίνηση",
       "file": "pagely-quick-start.md",
       "subCat": "Συνοπτικά"
     },
     {
-      "name": "Εγκατάσταση του Πρόσθετου",
+      "name": "Εγκατάσταση του πρόσθετου",
       "file": "pagely-install-plugin.md",
       "subCat": "Εγκατάσταση σε Pagely"
     },
     {
-      "name": "Προσωρινή Μνήμη Σελίδων",
-      "file": "pagely-page-cache.md",
-      "subCat": "Εγκατάσταση σε Pagely"
-    },
-    {
-      "name": "WP-Cron και Συγχρονισμός Σχολίων",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Εγκατάσταση σε Pagely"
-    },
-    {
-      "name": "Τομείς Staging και Προεπισκόπησης",
+      "name": "Τομείς staging και προεπισκόπησης",
       "file": "pagely-staging-domains.md",
       "subCat": "Εγκατάσταση σε Pagely"
     },
     {
-      "name": "Σφάλματα Τομέα",
+      "name": "Σφάλματα τομέα",
       "file": "pagely-domain-errors.md",
       "subCat": "Εγκατάσταση σε Pagely"
     },
     {
+      "name": "Προστασία από spam",
+      "file": "pagely-spam.md",
+      "subCat": "Διαχείριση σχολίων"
+    },
+    {
+      "name": "Φορτίο συντονισμού",
+      "file": "pagely-moderation.md",
+      "subCat": "Διαχείριση σχολίων"
+    },
+    {
+      "name": "Δραστηριότητα σχολίων και αλληλεπίδραση",
+      "file": "pagely-engagement.md",
+      "subCat": "Διαχείριση σχολίων"
+    },
+    {
       "name": "Προσαρμογή",
       "file": "pagely-customize.md",
-      "subCat": "Εγκατάσταση σε Pagely"
+      "subCat": "Διαχείριση σχολίων"
+    },
+    {
+      "name": "Cache σελίδων",
+      "file": "pagely-page-cache.md",
+      "subCat": "Πλατφόρμα Pagely"
+    },
+    {
+      "name": "WP-Cron και συγχρονισμός σχολίων",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Πλατφόρμα Pagely"
     }
   ]
 }

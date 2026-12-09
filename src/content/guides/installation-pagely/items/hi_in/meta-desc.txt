@@ -1,1 +1,1 @@
-Pagely पर FastComments WordPress प्लगइन इंस्टॉल करें, PressCACHE को पर्ज (purge) करें ताकि कैश किए गए पेजों पर विजेट दिखे, और Pagely के सर्वर cron पर कमेंट सिंक चालू रखें।
+Pagely WordPress साइट पर FastComments चलाएँ: प्लगइन सेटअप, स्पैम फ़िल्टरिंग, मॉडरेशन वर्कलोड, कमेंट एनालिटिक्स, PressCACHE, और कमेंट सिंक।

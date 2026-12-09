@@ -9,22 +9,12 @@
       "subCat": "TLDR"
     },
     {
-      "name": "安裝外掛程式",
+      "name": "安裝外掛",
       "file": "pagely-install-plugin.md",
       "subCat": "Pagely 安裝"
     },
     {
-      "name": "頁面快取",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely 安裝"
-    },
-    {
-      "name": "WP-Cron 與留言同步",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely 安裝"
-    },
-    {
-      "name": "測試環境與預覽網域",
+      "name": "測試與預覽網域",
       "file": "pagely-staging-domains.md",
       "subCat": "Pagely 安裝"
     },
@@ -34,9 +24,34 @@
       "subCat": "Pagely 安裝"
     },
     {
+      "name": "垃圾留言防護",
+      "file": "pagely-spam.md",
+      "subCat": "留言營運"
+    },
+    {
+      "name": "審核工作量",
+      "file": "pagely-moderation.md",
+      "subCat": "留言營運"
+    },
+    {
+      "name": "留言活動與互動",
+      "file": "pagely-engagement.md",
+      "subCat": "留言營運"
+    },
+    {
       "name": "自訂設定",
       "file": "pagely-customize.md",
-      "subCat": "Pagely 安裝"
+      "subCat": "留言營運"
+    },
+    {
+      "name": "頁面快取",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely 平台"
+    },
+    {
+      "name": "WP-Cron 與留言同步",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely 平台"
     }
   ]
 }

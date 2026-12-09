@@ -1,6 +1,6 @@
 {
-  "name": "התקנה ב-Pagely",
-  "pageHeader": "הוספת תגובות בזמן אמת לאתרי WordPress ב-Pagely",
+  "name": "התקנת Pagely",
+  "pageHeader": "הוספת תגובות חיות לאתרי WordPress ב-Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -11,32 +11,47 @@
     {
       "name": "התקנת התוסף",
       "file": "pagely-install-plugin.md",
-      "subCat": "התקנה ב-Pagely"
-    },
-    {
-      "name": "מטמון עמודים",
-      "file": "pagely-page-cache.md",
-      "subCat": "התקנה ב-Pagely"
-    },
-    {
-      "name": "WP-Cron וסנכרון תגובות",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "התקנה ב-Pagely"
+      "subCat": "התקנת Pagely"
     },
     {
       "name": "דומייני Staging ותצוגה מקדימה",
       "file": "pagely-staging-domains.md",
-      "subCat": "התקנה ב-Pagely"
+      "subCat": "התקנת Pagely"
     },
     {
       "name": "שגיאות דומיין",
       "file": "pagely-domain-errors.md",
-      "subCat": "התקנה ב-Pagely"
+      "subCat": "התקנת Pagely"
+    },
+    {
+      "name": "הגנה מפני ספאם",
+      "file": "pagely-spam.md",
+      "subCat": "ניהול תגובות"
+    },
+    {
+      "name": "עומס עבודה של פיקוח",
+      "file": "pagely-moderation.md",
+      "subCat": "ניהול תגובות"
+    },
+    {
+      "name": "פעילות תגובות ומעורבות",
+      "file": "pagely-engagement.md",
+      "subCat": "ניהול תגובות"
     },
     {
       "name": "התאמה אישית",
       "file": "pagely-customize.md",
-      "subCat": "התקנה ב-Pagely"
+      "subCat": "ניהול תגובות"
+    },
+    {
+      "name": "מטמון עמודים",
+      "file": "pagely-page-cache.md",
+      "subCat": "פלטפורמת Pagely"
+    },
+    {
+      "name": "WP-Cron וסנכרון תגובות",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "פלטפורמת Pagely"
     }
   ]
 }

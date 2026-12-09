@@ -14,16 +14,6 @@
       "subCat": "Instalação na Pagely"
     },
     {
-      "name": "Cache de Página",
-      "file": "pagely-page-cache.md",
-      "subCat": "Instalação na Pagely"
-    },
-    {
-      "name": "WP-Cron e Sincronização de Comentários",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Instalação na Pagely"
-    },
-    {
       "name": "Domínios de Staging e Pré-visualização",
       "file": "pagely-staging-domains.md",
       "subCat": "Instalação na Pagely"
@@ -34,9 +24,34 @@
       "subCat": "Instalação na Pagely"
     },
     {
+      "name": "Proteção contra Spam",
+      "file": "pagely-spam.md",
+      "subCat": "Gerenciando Comentários"
+    },
+    {
+      "name": "Carga de Moderação",
+      "file": "pagely-moderation.md",
+      "subCat": "Gerenciando Comentários"
+    },
+    {
+      "name": "Atividade e Engajamento nos Comentários",
+      "file": "pagely-engagement.md",
+      "subCat": "Gerenciando Comentários"
+    },
+    {
       "name": "Personalização",
       "file": "pagely-customize.md",
-      "subCat": "Instalação na Pagely"
+      "subCat": "Gerenciando Comentários"
+    },
+    {
+      "name": "Cache de Página",
+      "file": "pagely-page-cache.md",
+      "subCat": "Plataforma Pagely"
+    },
+    {
+      "name": "WP-Cron e Sincronização de Comentários",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Plataforma Pagely"
     }
   ]
 }

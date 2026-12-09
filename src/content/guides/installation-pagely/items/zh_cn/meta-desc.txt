@@ -1,1 +1,1 @@
-在 Pagely 上安装 FastComments WordPress 插件，清除 PressCACHE 缓存以便缓存页面显示评论组件，并使用 Pagely 的服务器 cron 保持评论同步。
+在 Pagely WordPress 网站上运行 FastComments：插件设置、垃圾评论过滤、审核工作量、评论分析、PressCACHE 以及评论同步。

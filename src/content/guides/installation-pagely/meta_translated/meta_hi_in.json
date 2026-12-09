@@ -14,16 +14,6 @@
       "subCat": "Pagely इंस्टॉलेशन"
     },
     {
-      "name": "पेज कैश",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely इंस्टॉलेशन"
-    },
-    {
-      "name": "WP-Cron और कमेंट सिंक",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely इंस्टॉलेशन"
-    },
-    {
       "name": "स्टेजिंग और प्रीव्यू डोमेन",
       "file": "pagely-staging-domains.md",
       "subCat": "Pagely इंस्टॉलेशन"
@@ -34,9 +24,34 @@
       "subCat": "Pagely इंस्टॉलेशन"
     },
     {
+      "name": "स्पैम सुरक्षा",
+      "file": "pagely-spam.md",
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
+      "name": "मॉडरेशन वर्कलोड",
+      "file": "pagely-moderation.md",
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
+      "name": "कमेंट गतिविधि और एंगेजमेंट",
+      "file": "pagely-engagement.md",
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
       "name": "कस्टमाइज़ेशन",
       "file": "pagely-customize.md",
-      "subCat": "Pagely इंस्टॉलेशन"
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely प्लेटफ़ॉर्म"
+    },
+    {
+      "name": "WP-Cron और कमेंट सिंक",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely प्लेटफ़ॉर्म"
     }
   ]
 }

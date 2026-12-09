@@ -1,6 +1,6 @@
 {
   "name": "Pagely Installation",
-  "pageHeader": "Tilføj live-kommentering til WordPress-sider på Pagely",
+  "pageHeader": "Tilføj live-kommentarer til WordPress-sider på Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -14,16 +14,6 @@
       "subCat": "Pagely Installation"
     },
     {
-      "name": "Sidecache",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely Installation"
-    },
-    {
-      "name": "WP-Cron og kommentarsynkronisering",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely Installation"
-    },
-    {
       "name": "Staging- og preview-domæner",
       "file": "pagely-staging-domains.md",
       "subCat": "Pagely Installation"
@@ -34,9 +24,34 @@
       "subCat": "Pagely Installation"
     },
     {
+      "name": "Spambeskyttelse",
+      "file": "pagely-spam.md",
+      "subCat": "Drift af kommentarer"
+    },
+    {
+      "name": "Moderationsarbejdsbyrde",
+      "file": "pagely-moderation.md",
+      "subCat": "Drift af kommentarer"
+    },
+    {
+      "name": "Kommentaraktivitet og engagement",
+      "file": "pagely-engagement.md",
+      "subCat": "Drift af kommentarer"
+    },
+    {
       "name": "Tilpasning",
       "file": "pagely-customize.md",
-      "subCat": "Pagely Installation"
+      "subCat": "Drift af kommentarer"
+    },
+    {
+      "name": "Sidecache",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely Platform"
+    },
+    {
+      "name": "WP-Cron og kommentarsynkronisering",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely Platform"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Pagely 安装指南",
-  "pageHeader": "为 Pagely 上的 WordPress 网站添加实时评论功能",
+  "pageHeader": "在 Pagely 上的 WordPress 网站添加实时评论功能",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
@@ -11,32 +11,47 @@
     {
       "name": "安装插件",
       "file": "pagely-install-plugin.md",
-      "subCat": "Pagely 安装指南"
-    },
-    {
-      "name": "页面缓存",
-      "file": "pagely-page-cache.md",
-      "subCat": "Pagely 安装指南"
-    },
-    {
-      "name": "WP-Cron 与评论同步",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Pagely 安装指南"
+      "subCat": "Pagely 安装"
     },
     {
       "name": "暂存与预览域名",
       "file": "pagely-staging-domains.md",
-      "subCat": "Pagely 安装指南"
+      "subCat": "Pagely 安装"
     },
     {
       "name": "域名错误",
       "file": "pagely-domain-errors.md",
-      "subCat": "Pagely 安装指南"
+      "subCat": "Pagely 安装"
+    },
+    {
+      "name": "垃圾评论防护",
+      "file": "pagely-spam.md",
+      "subCat": "评论运营"
+    },
+    {
+      "name": "审核工作量",
+      "file": "pagely-moderation.md",
+      "subCat": "评论运营"
+    },
+    {
+      "name": "评论活动与互动",
+      "file": "pagely-engagement.md",
+      "subCat": "评论运营"
     },
     {
       "name": "自定义设置",
       "file": "pagely-customize.md",
-      "subCat": "Pagely 安装指南"
+      "subCat": "评论运营"
+    },
+    {
+      "name": "页面缓存",
+      "file": "pagely-page-cache.md",
+      "subCat": "Pagely 平台"
+    },
+    {
+      "name": "WP-Cron 与评论同步",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Pagely 平台"
     }
   ]
 }

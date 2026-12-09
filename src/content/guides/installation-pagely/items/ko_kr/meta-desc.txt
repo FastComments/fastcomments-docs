@@ -1,1 +1,1 @@
-Pagely에 FastComments WordPress 플러그인을 설치하고, PressCACHE를 퍼지하여 캐시된 페이지에 위젯이 표시되도록 하며, 댓글 동기화는 Pagely의 서버 크론을 통해 유지합니다.
+Pagely WordPress 사이트에서 FastComments 실행하기: 플러그인 설정, 스팸 필터링, 검토 작업량, 댓글 분석, PressCACHE, 그리고 댓글 동기화.

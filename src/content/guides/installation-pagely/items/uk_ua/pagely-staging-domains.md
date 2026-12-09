@@ -2,16 +2,24 @@
 
 #### Preview URL
 
-Додаток без основного домену обслуговується на субдомені `*.pressdns.com` у режимі preview, і все кешування вимкнено на preview URL ([Understanding Preview Mode](https://support.pagely.com/hc/en-us/articles/360034968292-Understanding-Preview-Mode)). Щоб протестувати FastComments на preview URL, додайте цей хостнейм на сторінці налаштування доменів.
+Застосунок без основного домену в режимі preview обслуговується на субдомені `*.pressdns.com`, і все кешування на preview URL вимкнено ([Understanding Preview Mode](https://support.pagely.com/hc/en-us/articles/360034968292-Understanding-Preview-Mode)). Щоб протестувати FastComments на preview URL, додайте цей хостнейм на сторінці налаштування доменів.
 
 #### Staging-сайти
 
-Staging-сайт Pagely — це окремий додаток зі своїм основним доменом, зазвичай субдоменом на кшталт `staging.example.com` ([Creating a Staging Environment](https://support.pagely.com/hc/en-us/articles/115001622571-Creating-a-Staging-Environment)). Додайте staging-домен на сторінці налаштування доменів.
+Staging-сайт Pagely — це окремий застосунок зі своїм основним доменом, зазвичай субдоменом на кшталт `staging.example.com` ([Creating a Staging Environment](https://support.pagely.com/hc/en-us/articles/115001622571-Creating-a-Staging-Environment)). Додайте staging-домен на сторінці налаштування доменів.
 
-[Pagely Sync](https://support.pagely.com/hc/en-us/articles/203115924-Cloning-WordPress-Sites-with-Pagely-Sync) копіює як файли, так і базу даних, тому staging-сайт, клонований з production, зберігає налаштування плагіна FastComments. Staging-сайт тоді використовує той самий обліковий запис FastComments і завантажує ті самі гілки коментарів, що й production, оскільки плагін ідентифікує кожну гілку за WordPress post ID. Коментарі, опубліковані на staging, з'являються на production-сайті. Після тестування видаліть тестові коментарі на сторінці модерації FastComments.
+[Pagely Sync](https://support.pagely.com/hc/en-us/articles/203115924-Cloning-WordPress-Sites-with-Pagely-Sync) копіює як файли, так і базу даних, тому staging-сайт, клонований з production, зберігає налаштування плагіна FastComments і токен, що з'єднує плагін з вашим обліковим записом FastComments. Staging-сайт завантажує ті самі гілки коментарів, що й production, оскільки плагін ідентифікує кожну гілку за ID запису WordPress.
 
-Скопійована база даних також містить токен, що з'єднує плагін із FastComments, тому staging-сайт виконує власну синхронізацію коментарів з тим самим обліковим записом. Деактивуйте плагін на staging, коли тестування не проводиться. Деактивація видаляє токен зі staging-бази даних і зупиняє синхронізацію там. Це не впливає на production-сайт.
+Починаючи з версії 3.20.0, плагін визначає, що сайт працює за іншою адресою, ніж та, за якою він був підключений. Він припиняє синхронізацію коментарів і користувачів на цьому сайті та показує повідомлення в адмінці WordPress з трьома варіантами:
+
+- `This is a copy`: синхронізація залишається вимкненою, а коментарі на цьому сайті доступні лише для читання. Використовуйте це для staging-сайту.
+- `The site moved`: підключення переміщується на цю адресу, і синхронізація відновлюється тут. Сайт за старою адресою припиняє синхронізацію.
+- `This is a new site`: сайт від'єднується від FastComments, і налаштування починається заново. Коментарі в WordPress зберігаються.
+
+Доки адміністратор не зробить вибір, відвідувачі staging-сайту все ще можуть залишати коментарі, і ці коментарі з'являються на production-сайті. Виняток — сайт, де WordPress повідомляє тип середовища, відмінний від `production`. Там коментарі доступні лише для читання, доки не зроблено вибір. Обирайте `This is a copy` після кожного клонування на нову staging-адресу.
+
+Щоб тримати сайт у паузі незалежно від його адреси, додайте `define('FASTCOMMENTS_SAFE_MODE', true);` у його `wp-config.php`. Синхронізація залишатиметься вимкненою, а коментарі — лише для читання, доки цей рядок не буде видалено.
 
 #### Псевдоніми доменів
 
-Якщо сайт відповідає на додаткові домени, додані в Atomic на вкладці `Domains` додатка ([Adding Domain Aliases in Atomic](https://support.pagely.com/hc/en-us/articles/200237610-Adding-Domain-Aliases-in-Atomic)), наприклад `www.example.com`, додайте кожен псевдонім також на сторінці налаштування доменів.
+Якщо сайт відповідає на додаткових доменах, доданих в Atomic на вкладці `Domains` застосунку ([Adding Domain Aliases in Atomic](https://support.pagely.com/hc/en-us/articles/200237610-Adding-Domain-Aliases-in-Atomic)), наприклад `www.example.com`, додайте кожен псевдонім також на сторінці налаштування доменів.

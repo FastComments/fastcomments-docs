@@ -1,42 +1,57 @@
 {
-  "name": "Инсталиране в Pagely",
-  "pageHeader": "Добавяне на коментиране на живо в WordPress сайтове в Pagely",
+  "name": "Инсталация на Pagely",
+  "pageHeader": "Добавяне на коментари на живо към WordPress сайтове на Pagely",
   "icon": "3rd-party-products/coding.png",
   "itemsOrdered": [
     {
       "name": "Бърз старт",
       "file": "pagely-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "Накратко"
     },
     {
       "name": "Инсталиране на плъгина",
       "file": "pagely-install-plugin.md",
-      "subCat": "Инсталиране в Pagely"
+      "subCat": "Инсталация на Pagely"
     },
     {
-      "name": "Кеширане на страници",
-      "file": "pagely-page-cache.md",
-      "subCat": "Инсталиране в Pagely"
-    },
-    {
-      "name": "WP-Cron и синхронизация на коментари",
-      "file": "pagely-wp-cron-sync.md",
-      "subCat": "Инсталиране в Pagely"
-    },
-    {
-      "name": "Staging и преглед на домейни",
+      "name": "Домейни за тестова среда и преглед",
       "file": "pagely-staging-domains.md",
-      "subCat": "Инсталиране в Pagely"
+      "subCat": "Инсталация на Pagely"
     },
     {
-      "name": "Грешки с домейни",
+      "name": "Грешки с домейна",
       "file": "pagely-domain-errors.md",
-      "subCat": "Инсталиране в Pagely"
+      "subCat": "Инсталация на Pagely"
+    },
+    {
+      "name": "Защита от спам",
+      "file": "pagely-spam.md",
+      "subCat": "Управление на коментари"
+    },
+    {
+      "name": "Работно натоварване при модериране",
+      "file": "pagely-moderation.md",
+      "subCat": "Управление на коментари"
+    },
+    {
+      "name": "Активност и ангажираност в коментарите",
+      "file": "pagely-engagement.md",
+      "subCat": "Управление на коментари"
     },
     {
       "name": "Персонализация",
       "file": "pagely-customize.md",
-      "subCat": "Инсталиране в Pagely"
+      "subCat": "Управление на коментари"
+    },
+    {
+      "name": "Кеширане на страници",
+      "file": "pagely-page-cache.md",
+      "subCat": "Платформа Pagely"
+    },
+    {
+      "name": "WP-Cron и синхронизация на коментари",
+      "file": "pagely-wp-cron-sync.md",
+      "subCat": "Платформа Pagely"
     }
   ]
 }
