@@ -1,1 +1,1 @@
-Install the FastComments WordPress plugin on Pagely, purge PressCACHE so cached pages show the widget, and keep comment sync on Pagely's server cron.
+Run FastComments on a Pagely WordPress site: plugin setup, spam filtering, moderation workload, comment analytics, PressCACHE, and comment sync.
