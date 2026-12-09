@@ -14,16 +14,6 @@
       "subCat": "WP Engine Installation"
     },
     {
-      "name": "Sidecache",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine Installation"
-    },
-    {
-      "name": "WP-Cron og Kommentarsynkronisering",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine Installation"
-    },
-    {
       "name": "Miljøer og Domæner",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine Installation"
@@ -34,9 +24,34 @@
       "subCat": "WP Engine Installation"
     },
     {
+      "name": "Spam-beskyttelse",
+      "file": "wp-engine-spam.md",
+      "subCat": "Kørsel af Kommentarer"
+    },
+    {
+      "name": "Modereringsarbejde",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Kørsel af Kommentarer"
+    },
+    {
+      "name": "Kommentaraktivitet og Engagement",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Kørsel af Kommentarer"
+    },
+    {
       "name": "Tilpasning",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine Installation"
+      "subCat": "Kørsel af Kommentarer"
+    },
+    {
+      "name": "Sidecache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Platform"
+    },
+    {
+      "name": "WP-Cron og Kommentar-synkronisering",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Platform"
     }
   ]
 }

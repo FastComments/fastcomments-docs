@@ -14,16 +14,6 @@
       "subCat": "WP Engine इंस्टॉलेशन"
     },
     {
-      "name": "पेज कैश",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine इंस्टॉलेशन"
-    },
-    {
-      "name": "WP-Cron और कमेंट सिंक",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine इंस्टॉलेशन"
-    },
-    {
       "name": "एनवायरनमेंट और डोमेन",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine इंस्टॉलेशन"
@@ -34,9 +24,34 @@
       "subCat": "WP Engine इंस्टॉलेशन"
     },
     {
+      "name": "स्पैम सुरक्षा",
+      "file": "wp-engine-spam.md",
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
+      "name": "मॉडरेशन वर्कलोड",
+      "file": "wp-engine-moderation.md",
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
+      "name": "कमेंट गतिविधि और जुड़ाव",
+      "file": "wp-engine-engagement.md",
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
       "name": "कस्टमाइज़ेशन",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine इंस्टॉलेशन"
+      "subCat": "कमेंट्स चलाना"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine प्लेटफ़ॉर्म"
+    },
+    {
+      "name": "WP-Cron और कमेंट सिंक",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine प्लेटफ़ॉर्म"
     }
   ]
 }

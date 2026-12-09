@@ -1,6 +1,6 @@
 {
   "name": "WP Engine instalacija",
-  "pageHeader": "Dodajte komentare uživo na WordPress sajtove na WP Engine",
+  "pageHeader": "Dodajte komentare uživo WordPress sajtovima na WP Engine",
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
@@ -14,29 +14,44 @@
       "subCat": "WP Engine instalacija"
     },
     {
-      "name": "Keš stranica",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine instalacija"
-    },
-    {
-      "name": "WP-Cron i sinhronizacija komentara",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine instalacija"
-    },
-    {
       "name": "Okruženja i domeni",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine instalacija"
     },
     {
-      "name": "Greške domena",
+      "name": "Greške sa domenima",
       "file": "wp-engine-domain-errors.md",
       "subCat": "WP Engine instalacija"
     },
     {
+      "name": "Zaštita od spama",
+      "file": "wp-engine-spam.md",
+      "subCat": "Upravljanje komentarima"
+    },
+    {
+      "name": "Opterećenje moderacije",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Upravljanje komentarima"
+    },
+    {
+      "name": "Aktivnost i angažovanje u komentarima",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Upravljanje komentarima"
+    },
+    {
       "name": "Prilagođavanje",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine instalacija"
+      "subCat": "Upravljanje komentarima"
+    },
+    {
+      "name": "Keš stranica",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine platforma"
+    },
+    {
+      "name": "WP-Cron i sinhronizacija komentara",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine platforma"
     }
   ]
 }

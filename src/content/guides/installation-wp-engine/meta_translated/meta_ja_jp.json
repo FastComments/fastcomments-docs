@@ -14,16 +14,6 @@
       "subCat": "WP Engine インストール"
     },
     {
-      "name": "ページキャッシュ",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine インストール"
-    },
-    {
-      "name": "WP-Cron とコメント同期",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine インストール"
-    },
-    {
       "name": "環境とドメイン",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine インストール"
@@ -34,9 +24,34 @@
       "subCat": "WP Engine インストール"
     },
     {
+      "name": "スパム対策",
+      "file": "wp-engine-spam.md",
+      "subCat": "コメントの運用"
+    },
+    {
+      "name": "モデレーションの負荷",
+      "file": "wp-engine-moderation.md",
+      "subCat": "コメントの運用"
+    },
+    {
+      "name": "コメントのアクティビティとエンゲージメント",
+      "file": "wp-engine-engagement.md",
+      "subCat": "コメントの運用"
+    },
+    {
       "name": "カスタマイズ",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine インストール"
+      "subCat": "コメントの運用"
+    },
+    {
+      "name": "ページキャッシュ",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine プラットフォーム"
+    },
+    {
+      "name": "WP-Cron とコメント同期",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine プラットフォーム"
     }
   ]
 }

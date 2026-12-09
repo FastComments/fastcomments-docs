@@ -1,6 +1,6 @@
 {
-  "name": "Инсталация в WP Engine",
-  "pageHeader": "Добавяне на коментиране на живо към WordPress сайтове в WP Engine",
+  "name": "Инсталация на WP Engine",
+  "pageHeader": "Добавете коментиране на живо към WordPress сайтове на WP Engine",
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
@@ -11,32 +11,47 @@
     {
       "name": "Инсталиране на плъгина",
       "file": "wp-engine-install-plugin.md",
-      "subCat": "Инсталация в WP Engine"
-    },
-    {
-      "name": "Кеширане на страници",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "Инсталация в WP Engine"
-    },
-    {
-      "name": "WP-Cron и синхронизация на коментари",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "Инсталация в WP Engine"
+      "subCat": "Инсталация на WP Engine"
     },
     {
       "name": "Среда и домейни",
       "file": "wp-engine-environments-domains.md",
-      "subCat": "Инсталация в WP Engine"
+      "subCat": "Инсталация на WP Engine"
     },
     {
       "name": "Грешки с домейни",
       "file": "wp-engine-domain-errors.md",
-      "subCat": "Инсталация в WP Engine"
+      "subCat": "Инсталация на WP Engine"
+    },
+    {
+      "name": "Защита от спам",
+      "file": "wp-engine-spam.md",
+      "subCat": "Управление на коментари"
+    },
+    {
+      "name": "Модериране на коментари",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Управление на коментари"
+    },
+    {
+      "name": "Активност и ангажираност на коментарите",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Управление на коментари"
     },
     {
       "name": "Персонализация",
       "file": "wp-engine-customize.md",
-      "subCat": "Инсталация в WP Engine"
+      "subCat": "Управление на коментари"
+    },
+    {
+      "name": "Кеширане на страници",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Платформа WP Engine"
+    },
+    {
+      "name": "WP-Cron и синхронизация на коментари",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Платформа WP Engine"
     }
   ]
 }

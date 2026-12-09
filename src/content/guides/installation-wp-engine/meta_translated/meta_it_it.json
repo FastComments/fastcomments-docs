@@ -1,42 +1,57 @@
 {
   "name": "Installazione WP Engine",
-  "pageHeader": "Aggiungi Commenti in Tempo Reale ai Siti WordPress su WP Engine",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti WordPress su WP Engine",
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
-      "name": "Avvio Rapido",
+      "name": "Guida rapida",
       "file": "wp-engine-quick-start.md",
       "subCat": "TLDR"
     },
     {
-      "name": "Installa il Plugin",
+      "name": "Installa il plugin",
       "file": "wp-engine-install-plugin.md",
       "subCat": "Installazione WP Engine"
     },
     {
-      "name": "Cache delle Pagine",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "Installazione WP Engine"
-    },
-    {
-      "name": "WP-Cron e Sincronizzazione Commenti",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "Installazione WP Engine"
-    },
-    {
-      "name": "Ambienti e Domini",
+      "name": "Ambienti e domini",
       "file": "wp-engine-environments-domains.md",
       "subCat": "Installazione WP Engine"
     },
     {
-      "name": "Errori di Dominio",
+      "name": "Errori di dominio",
       "file": "wp-engine-domain-errors.md",
       "subCat": "Installazione WP Engine"
     },
     {
+      "name": "Protezione dallo spam",
+      "file": "wp-engine-spam.md",
+      "subCat": "Gestione dei commenti"
+    },
+    {
+      "name": "Carico di moderazione",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Gestione dei commenti"
+    },
+    {
+      "name": "Attività e coinvolgimento nei commenti",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Gestione dei commenti"
+    },
+    {
       "name": "Personalizzazione",
       "file": "wp-engine-customize.md",
-      "subCat": "Installazione WP Engine"
+      "subCat": "Gestione dei commenti"
+    },
+    {
+      "name": "Cache delle pagine",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Piattaforma WP Engine"
+    },
+    {
+      "name": "WP-Cron e sincronizzazione dei commenti",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Piattaforma WP Engine"
     }
   ]
 }

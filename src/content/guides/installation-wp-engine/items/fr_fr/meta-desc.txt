@@ -1,1 +1,1 @@
-Installez le plugin FastComments WordPress sur WP Engine, videz le cache de page, activez Alternate Cron pour la synchronisation des commentaires, et autorisez le domaine de chaque environnement.
+Exécutez FastComments sur un site WordPress WP Engine : configuration du plugin, filtrage du spam, charge de modération, analytique des commentaires, cache de page et synchronisation des commentaires.

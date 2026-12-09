@@ -14,16 +14,6 @@
       "subCat": "Instalacja WP Engine"
     },
     {
-      "name": "Pamięć podręczna stron",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "Instalacja WP Engine"
-    },
-    {
-      "name": "WP-Cron i synchronizacja komentarzy",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "Instalacja WP Engine"
-    },
-    {
       "name": "Środowiska i domeny",
       "file": "wp-engine-environments-domains.md",
       "subCat": "Instalacja WP Engine"
@@ -34,9 +24,34 @@
       "subCat": "Instalacja WP Engine"
     },
     {
+      "name": "Ochrona przed spamem",
+      "file": "wp-engine-spam.md",
+      "subCat": "Zarządzanie komentarzami"
+    },
+    {
+      "name": "Obciążenie moderacją",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Zarządzanie komentarzami"
+    },
+    {
+      "name": "Aktywność i zaangażowanie w komentarzach",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Zarządzanie komentarzami"
+    },
+    {
       "name": "Dostosowanie",
       "file": "wp-engine-customize.md",
-      "subCat": "Instalacja WP Engine"
+      "subCat": "Zarządzanie komentarzami"
+    },
+    {
+      "name": "Pamięć podręczna strony",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Platforma WP Engine"
+    },
+    {
+      "name": "WP-Cron i synchronizacja komentarzy",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Platforma WP Engine"
     }
   ]
 }

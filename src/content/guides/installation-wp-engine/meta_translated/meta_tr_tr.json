@@ -9,18 +9,8 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Eklentiyi Kurun",
+      "name": "Eklentiyi Yükleme",
       "file": "wp-engine-install-plugin.md",
-      "subCat": "WP Engine Kurulumu"
-    },
-    {
-      "name": "Sayfa Önbelleği",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine Kurulumu"
-    },
-    {
-      "name": "WP-Cron ve Yorum Senkronizasyonu",
-      "file": "wp-engine-wp-cron-sync.md",
       "subCat": "WP Engine Kurulumu"
     },
     {
@@ -34,9 +24,34 @@
       "subCat": "WP Engine Kurulumu"
     },
     {
+      "name": "Spam Koruması",
+      "file": "wp-engine-spam.md",
+      "subCat": "Yorumları Yönetme"
+    },
+    {
+      "name": "Moderasyon İş Yükü",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Yorumları Yönetme"
+    },
+    {
+      "name": "Yorum Etkinliği ve Etkileşim",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Yorumları Yönetme"
+    },
+    {
       "name": "Özelleştirme",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine Kurulumu"
+      "subCat": "Yorumları Yönetme"
+    },
+    {
+      "name": "Sayfa Önbelleği",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Platformu"
+    },
+    {
+      "name": "WP-Cron ve Yorum Senkronizasyonu",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Platformu"
     }
   ]
 }

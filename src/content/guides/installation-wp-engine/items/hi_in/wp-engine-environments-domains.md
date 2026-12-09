@@ -1,17 +1,27 @@
-FastComments विजेट केवल उन डोमेन पर लोड होता है जो आपके खाते के [domain configuration page](https://fastcomments.com/auth/my-account/configure-domains) पर सूचीबद्ध हैं। वह हर डोमेन जोड़ें जिस पर साइट खोली जाती है।
+FastComments विजेट केवल उन डोमेन पर लोड होता है जो आपके खाते के [डोमेन कॉन्फ़िगरेशन पेज](https://fastcomments.com/auth/my-account/configure-domains) पर सूचीबद्ध हैं। वह हर डोमेन जोड़ें जिस पर साइट खोली जाती है।
 
-#### Environment Domains
+#### एनवायरनमेंट डोमेन
 
-एक WP Engine साइट में Production, Staging, और Development एनवायरमेंट हो सकते हैं। प्रत्येक एनवायरमेंट का एक डिफ़ॉल्ट डोमेन `environmentname.wpenginepowered.com` प्रारूप में होता है ([Manage Sites and Environments](https://wpengine.com/support/environments/))। डोमेन कॉन्फ़िगरेशन पेज पर निम्नलिखित जोड़ें:
+एक WP Engine साइट में Production, Staging, और Development एनवायरनमेंट हो सकते हैं। प्रत्येक एनवायरनमेंट का एक डिफ़ॉल्ट डोमेन `environmentname.wpenginepowered.com` फ़ॉर्मैट में होता है ([Manage Sites and Environments](https://wpengine.com/support/environments/))। डोमेन कॉन्फ़िगरेशन पेज पर निम्नलिखित जोड़ें:
 
-- Production एनवायरमेंट के कस्टम डोमेन, जैसे `example.com` और `www.example.com`।
-- प्रत्येक उस staging या development एनवायरमेंट का `environmentname.wpenginepowered.com` डोमेन जहाँ प्लगइन सक्रिय है।
+- Production एनवायरनमेंट के कस्टम डोमेन, जैसे `example.com` और `www.example.com`।
+- प्रत्येक staging या development एनवायरनमेंट का `environmentname.wpenginepowered.com` डोमेन जहाँ प्लगइन सक्रिय है।
 - Production का `environmentname.wpenginepowered.com` डोमेन, यदि कस्टम डोमेन जोड़े जाने से पहले साइट उस डोमेन पर खोली जाती है।
 
-#### Copying Environments
+#### एनवायरनमेंट कॉपी करना
 
-User Portal में `Push to` या `Pull from` से बनाई गई कॉपी में डेटाबेस शामिल होता है जब आप `Full` चुनते हैं, या डेटाबेस टेबल्स चयनित करके `Custom` चुनते हैं ([Copy an Environment](https://wpengine.com/support/copy-site/))। डेटाबेस में FastComments प्लगइन की सेटिंग्स होती हैं, इसलिए production से कॉपी किया गया कोई staging एनवायरमेंट वही FastComments खाता उपयोग करता है और production के समान कमेंट थ्रेड्स लोड करता है, क्योंकि प्लगइन प्रत्येक थ्रेड की पहचान WordPress पोस्ट ID से करता है। Staging पर पोस्ट किए गए कमेंट production साइट पर दिखाई देते हैं। टेस्टिंग के बाद FastComments मॉडरेशन पेज से टेस्ट कमेंट हटा दें।
+User Portal में `Push to` या `Pull from` से बनाई गई कॉपी में डेटाबेस शामिल होता है जब आप `Full` चुनते हैं, या डेटाबेस टेबल चयनित करके `Custom` चुनते हैं ([Copy an Environment](https://wpengine.com/support/copy-site/))। डेटाबेस में FastComments प्लगइन सेटिंग्स और वह टोकन होता है जो प्लगइन को आपके FastComments खाते से जोड़ता है। Production से कॉपी किया गया एक staging एनवायरनमेंट वही कमेंट थ्रेड लोड करता है जो production में होते हैं, क्योंकि प्लगइन प्रत्येक थ्रेड को WordPress पोस्ट ID से पहचानता है।
 
-कॉपी किए गए डेटाबेस में वह टोकन भी होता है जो प्लगइन को FastComments से जोड़ता है, इसलिए कॉपी उसी खाते के साथ अपना कमेंट सिंक चलाती है। जब टेस्ट नहीं किया जा रहा हो, तो staging और development एनवायरमेंट पर प्लगइन को निष्क्रिय (deactivate) कर दें। इसे निष्क्रिय करने से टोकन उस एनवायरमेंट के डेटाबेस से हट जाता है और वहाँ सिंक रुक जाता है। इससे production साइट पर कोई प्रभाव नहीं पड़ता।
+संस्करण 3.20.0 से, प्लगइन पहचानता है कि साइट उस पते से भिन्न पते पर चल रही है जहाँ वह जुड़ी थी। वह उस एनवायरनमेंट में कमेंट और यूज़र को सिंक करना बंद कर देता है और WordPress एडमिन में तीन विकल्पों के साथ एक नोटिस दिखाता है:
 
-WP Engine की कॉन्फ़िगरेशन, जैसे cache exclusions, एनवायरमेंट के बीच कॉपी नहीं होती। प्रत्येक एनवायरमेंट पर `Alternate cron` टॉगल अलग-अलग जाँचें।
+- `This is a copy`: इस एनवायरनमेंट में सिंक बंद रहता है और कमेंट केवल-पढ़ने योग्य (read-only) होते हैं। इसका उपयोग staging और development एनवायरनमेंट के लिए करें।
+- `The site moved`: कनेक्शन इस पते पर चला जाता है और सिंक यहाँ फिर से शुरू होता है। पुराने पते पर साइट सिंक करना बंद कर देती है।
+- `This is a new site`: साइट FastComments से डिस्कनेक्ट हो जाती है और सेटअप फिर से शुरू होता है। WordPress में कमेंट सुरक्षित रहते हैं।
+
+जब तक कोई एडमिनिस्ट्रेटर चयन नहीं करता, कॉपी पर आने वाले विज़िटर अभी भी कमेंट पोस्ट कर सकते हैं, और वे कमेंट production साइट पर दिखाई देते हैं। अपवाद वह एनवायरनमेंट है जहाँ WordPress `production` के अलावा कोई अन्य एनवायरनमेंट टाइप रिपोर्ट करता है। वहाँ चयन होने से पहले कमेंट केवल-पढ़ने योग्य (read-only) होते हैं। Production को किसी एनवायरनमेंट में पहली बार कॉपी करने के बाद `This is a copy` चुनें।
+
+प्लगइन जुड़ने के बाद production एनवायरनमेंट का WordPress पता उसके `environmentname.wpenginepowered.com` डोमेन से कस्टम डोमेन में बदलना भी एक पता परिवर्तन है। इस बीच production एनवायरनमेंट पर कमेंट काम करना जारी रखते हैं। सिंक फिर से शुरू करने के लिए `The site moved` चुनें।
+
+किसी एनवायरनमेंट को उसके पते की परवाह किए बिना रोके रखने के लिए, उसके `wp-config.php` में `define('FASTCOMMENTS_SAFE_MODE', true);` जोड़ें। जब तक यह लाइन नहीं हटाई जाती, सिंक बंद रहता है और कमेंट केवल-पढ़ने योग्य (read-only) रहते हैं।
+
+WP Engine कॉन्फ़िगरेशन जैसे cache exclusions एनवायरनमेंट के बीच कॉपी नहीं होते। प्रत्येक एनवायरनमेंट पर `Alternate cron` टॉगल अलग-अलग जाँचें।

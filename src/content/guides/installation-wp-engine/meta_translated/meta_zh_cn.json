@@ -11,32 +11,47 @@
     {
       "name": "安装插件",
       "file": "wp-engine-install-plugin.md",
-      "subCat": "WP Engine 安装指南"
+      "subCat": "WP Engine 安装"
     },
     {
-      "name": "页面缓存",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine 安装指南"
-    },
-    {
-      "name": "WP-Cron 与评论同步",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine 安装指南"
-    },
-    {
-      "name": "环境与域名",
+      "name": "环境和域名",
       "file": "wp-engine-environments-domains.md",
-      "subCat": "WP Engine 安装指南"
+      "subCat": "WP Engine 安装"
     },
     {
       "name": "域名错误",
       "file": "wp-engine-domain-errors.md",
-      "subCat": "WP Engine 安装指南"
+      "subCat": "WP Engine 安装"
+    },
+    {
+      "name": "垃圾评论防护",
+      "file": "wp-engine-spam.md",
+      "subCat": "评论运营"
+    },
+    {
+      "name": "审核工作量",
+      "file": "wp-engine-moderation.md",
+      "subCat": "评论运营"
+    },
+    {
+      "name": "评论活动与互动",
+      "file": "wp-engine-engagement.md",
+      "subCat": "评论运营"
     },
     {
       "name": "自定义设置",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine 安装指南"
+      "subCat": "评论运营"
+    },
+    {
+      "name": "页面缓存",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine 平台"
+    },
+    {
+      "name": "WP-Cron 与评论同步",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine 平台"
     }
   ]
 }

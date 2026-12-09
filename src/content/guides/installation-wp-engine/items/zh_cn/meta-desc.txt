@@ -1,1 +1,1 @@
-在 WP Engine 上安装 FastComments WordPress 插件，清除页面缓存，启用 Alternate Cron 以同步评论，并允许每个环境的域名。
+在 WP Engine WordPress 网站上运行 FastComments：插件设置、垃圾评论过滤、审核工作量、评论分析、页面缓存以及评论同步。

@@ -1,26 +1,16 @@
 {
   "name": "התקנת WP Engine",
-  "pageHeader": "הוספת תגובות בזמן אמת לאתרי WordPress ב-WP Engine",
+  "pageHeader": "הוספת תגובות חיות לאתרי WordPress על WP Engine",
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
       "name": "התחלה מהירה",
       "file": "wp-engine-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "בקצרה"
     },
     {
       "name": "התקנת התוסף",
       "file": "wp-engine-install-plugin.md",
-      "subCat": "התקנת WP Engine"
-    },
-    {
-      "name": "מטמון עמודים",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "התקנת WP Engine"
-    },
-    {
-      "name": "WP-Cron וסנכרון תגובות",
-      "file": "wp-engine-wp-cron-sync.md",
       "subCat": "התקנת WP Engine"
     },
     {
@@ -34,9 +24,34 @@
       "subCat": "התקנת WP Engine"
     },
     {
+      "name": "הגנה מפני ספאם",
+      "file": "wp-engine-spam.md",
+      "subCat": "ניהול תגובות"
+    },
+    {
+      "name": "עומס עבודה של פיקוח",
+      "file": "wp-engine-moderation.md",
+      "subCat": "ניהול תגובות"
+    },
+    {
+      "name": "פעילות תגובות ומעורבות",
+      "file": "wp-engine-engagement.md",
+      "subCat": "ניהול תגובות"
+    },
+    {
       "name": "התאמה אישית",
       "file": "wp-engine-customize.md",
-      "subCat": "התקנת WP Engine"
+      "subCat": "ניהול תגובות"
+    },
+    {
+      "name": "מטמון עמודים",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "פלטפורמת WP Engine"
+    },
+    {
+      "name": "WP-Cron וסנכרון תגובות",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "פלטפורמת WP Engine"
     }
   ]
 }

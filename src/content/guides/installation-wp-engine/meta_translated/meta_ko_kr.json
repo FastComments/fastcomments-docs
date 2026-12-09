@@ -14,16 +14,6 @@
       "subCat": "WP Engine 설치"
     },
     {
-      "name": "페이지 캐시",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine 설치"
-    },
-    {
-      "name": "WP-Cron 및 댓글 동기화",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine 설치"
-    },
-    {
       "name": "환경 및 도메인",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine 설치"
@@ -34,9 +24,34 @@
       "subCat": "WP Engine 설치"
     },
     {
+      "name": "스팸 방지",
+      "file": "wp-engine-spam.md",
+      "subCat": "댓글 운영"
+    },
+    {
+      "name": "검토 작업량",
+      "file": "wp-engine-moderation.md",
+      "subCat": "댓글 운영"
+    },
+    {
+      "name": "댓글 활동 및 참여",
+      "file": "wp-engine-engagement.md",
+      "subCat": "댓글 운영"
+    },
+    {
       "name": "사용자 지정",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine 설치"
+      "subCat": "댓글 운영"
+    },
+    {
+      "name": "페이지 캐시",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine 플랫폼"
+    },
+    {
+      "name": "WP-Cron 및 댓글 동기화",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine 플랫폼"
     }
   ]
 }

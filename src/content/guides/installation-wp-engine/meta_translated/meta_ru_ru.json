@@ -14,16 +14,6 @@
       "subCat": "Установка на WP Engine"
     },
     {
-      "name": "Кэширование страниц",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "Установка на WP Engine"
-    },
-    {
-      "name": "WP-Cron и синхронизация комментариев",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "Установка на WP Engine"
-    },
-    {
       "name": "Окружения и домены",
       "file": "wp-engine-environments-domains.md",
       "subCat": "Установка на WP Engine"
@@ -34,9 +24,34 @@
       "subCat": "Установка на WP Engine"
     },
     {
+      "name": "Защита от спама",
+      "file": "wp-engine-spam.md",
+      "subCat": "Работа с комментариями"
+    },
+    {
+      "name": "Нагрузка на модерацию",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Работа с комментариями"
+    },
+    {
+      "name": "Активность и вовлечённость в комментариях",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Работа с комментариями"
+    },
+    {
       "name": "Настройка",
       "file": "wp-engine-customize.md",
-      "subCat": "Установка на WP Engine"
+      "subCat": "Работа с комментариями"
+    },
+    {
+      "name": "Кэш страниц",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "Платформа WP Engine"
+    },
+    {
+      "name": "WP-Cron и синхронизация комментариев",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "Платформа WP Engine"
     }
   ]
 }

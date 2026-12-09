@@ -1,1 +1,1 @@
-Instalirajte FastComments WordPress dodatak na WP Engine, očistite predmemoriju stranice, omogućite Alternate Cron za sinkronizaciju komentara i dopustite svaku domenu okruženja.
+Pokrenite FastComments na WP Engine WordPress stranici: postavljanje dodatka, filtriranje spama, opterećenje moderacije, analitika komentara, predmemorija stranice i sinkronizacija komentara.

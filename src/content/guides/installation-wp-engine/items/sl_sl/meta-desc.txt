@@ -1,1 +1,1 @@
-Namestite vtičnik FastComments na WP Engine, počistite predpomnilnik strani, omogočite Alternate Cron za sinhronizacijo komentarjev in dovolite domeno vsakega okolja.
+Zaženite FastComments na spletni strani WordPress na WP Engine: nastavitev vtičnika, filtriranje neželene pošte, delo moderatorja, analitika komentarjev, predpomnjenje strani in sinhronizacija komentarjev.

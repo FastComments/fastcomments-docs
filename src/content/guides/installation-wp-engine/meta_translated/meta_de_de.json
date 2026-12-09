@@ -14,16 +14,6 @@
       "subCat": "WP Engine Installation"
     },
     {
-      "name": "Seitencache",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine Installation"
-    },
-    {
-      "name": "WP-Cron und Kommentar-Synchronisierung",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine Installation"
-    },
-    {
       "name": "Umgebungen und Domains",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine Installation"
@@ -34,9 +24,34 @@
       "subCat": "WP Engine Installation"
     },
     {
+      "name": "Spam-Schutz",
+      "file": "wp-engine-spam.md",
+      "subCat": "Kommentare verwalten"
+    },
+    {
+      "name": "Moderationsaufwand",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Kommentare verwalten"
+    },
+    {
+      "name": "Kommentaraktivität und Engagement",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Kommentare verwalten"
+    },
+    {
       "name": "Anpassung",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine Installation"
+      "subCat": "Kommentare verwalten"
+    },
+    {
+      "name": "Seitencache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Plattform"
+    },
+    {
+      "name": "WP-Cron und Kommentar-Synchronisierung",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Plattform"
     }
   ]
 }

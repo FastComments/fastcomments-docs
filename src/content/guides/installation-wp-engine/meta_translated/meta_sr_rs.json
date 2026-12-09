@@ -1,6 +1,6 @@
 {
   "name": "WP Engine инсталација",
-  "pageHeader": "Додајте коментарисање уживо на WordPress сајтове на WP Engine",
+  "pageHeader": "Додајте коментаре уживо на WordPress сајтове на WP Engine",
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
@@ -14,29 +14,44 @@
       "subCat": "WP Engine инсталација"
     },
     {
-      "name": "Кеш странице",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine инсталација"
-    },
-    {
-      "name": "WP-Cron и синхронизација коментара",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine инсталација"
-    },
-    {
       "name": "Окружења и домени",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine инсталација"
     },
     {
-      "name": "Грешке домена",
+      "name": "Грешке са доменима",
       "file": "wp-engine-domain-errors.md",
       "subCat": "WP Engine инсталација"
     },
     {
+      "name": "Заштита од спама",
+      "file": "wp-engine-spam.md",
+      "subCat": "Вођење коментара"
+    },
+    {
+      "name": "Оптерћење модерације",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Вођење коментара"
+    },
+    {
+      "name": "Активност коментара и ангажованост",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Вођење коментара"
+    },
+    {
       "name": "Прилагођавање",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine инсталација"
+      "subCat": "Вођење коментара"
+    },
+    {
+      "name": "Кеш странице",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine платформа"
+    },
+    {
+      "name": "WP-Cron и синхронизација коментара",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine платформа"
     }
   ]
 }

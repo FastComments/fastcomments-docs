@@ -1,1 +1,1 @@
-Installer FastComments WordPress-pluginnet på WP Engine, ryd sidens cache, aktivér Alternate Cron til kommentarsynkronisering, og tillad hvert miljøs domæne.
+Kør FastComments på et WP Engine WordPress-site: plugin-opsætning, spamfiltrering, moderationsarbejdsbyrde, kommentaranalyse, sidecache og kommentarsynkronisering.

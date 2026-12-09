@@ -1,6 +1,6 @@
 {
   "name": "WP Engine 安裝指南",
-  "pageHeader": "在 WP Engine 的 WordPress 網站上新增即時留言功能",
+  "pageHeader": "在 WP Engine 上的 WordPress 網站新增即時留言功能",
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
@@ -14,16 +14,6 @@
       "subCat": "WP Engine 安裝"
     },
     {
-      "name": "頁面快取",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine 安裝"
-    },
-    {
-      "name": "WP-Cron 與留言同步",
-      "file": "wp-engine-wp-cron-sync.md",
-      "subCat": "WP Engine 安裝"
-    },
-    {
       "name": "環境與網域",
       "file": "wp-engine-environments-domains.md",
       "subCat": "WP Engine 安裝"
@@ -34,9 +24,34 @@
       "subCat": "WP Engine 安裝"
     },
     {
+      "name": "垃圾留言防護",
+      "file": "wp-engine-spam.md",
+      "subCat": "留言營運"
+    },
+    {
+      "name": "審核工作量",
+      "file": "wp-engine-moderation.md",
+      "subCat": "留言營運"
+    },
+    {
+      "name": "留言活動與互動",
+      "file": "wp-engine-engagement.md",
+      "subCat": "留言營運"
+    },
+    {
       "name": "自訂設定",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine 安裝"
+      "subCat": "留言營運"
+    },
+    {
+      "name": "頁面快取",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine 平台"
+    },
+    {
+      "name": "WP-Cron 與留言同步",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine 平台"
     }
   ]
 }

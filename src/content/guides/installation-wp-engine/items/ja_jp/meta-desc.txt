@@ -1,1 +1,1 @@
-WP EngineにFastComments WordPressプラグインをインストールし、ページキャッシュをクリアし、コメント同期のためにAlternate Cronを有効にし、各環境のドメインを許可します。
+WP EngineのWordPressサイトでFastCommentsを実行する: プラグインのセットアップ、スパムフィルタリング、モデレーションの作業負荷、コメント分析、ページキャッシュ、コメント同期。

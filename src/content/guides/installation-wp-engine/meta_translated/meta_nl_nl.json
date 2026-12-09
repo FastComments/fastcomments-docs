@@ -4,23 +4,13 @@
   "icon": "3rd-party-products/wp-engine.svg",
   "itemsOrdered": [
     {
-      "name": "Snelstart",
+      "name": "Snelle start",
       "file": "wp-engine-quick-start.md",
       "subCat": "TLDR"
     },
     {
       "name": "De plugin installeren",
       "file": "wp-engine-install-plugin.md",
-      "subCat": "WP Engine Installatie"
-    },
-    {
-      "name": "Paginacache",
-      "file": "wp-engine-page-cache.md",
-      "subCat": "WP Engine Installatie"
-    },
-    {
-      "name": "WP-Cron en reactiesynchronisatie",
-      "file": "wp-engine-wp-cron-sync.md",
       "subCat": "WP Engine Installatie"
     },
     {
@@ -34,9 +24,34 @@
       "subCat": "WP Engine Installatie"
     },
     {
+      "name": "Spambescherming",
+      "file": "wp-engine-spam.md",
+      "subCat": "Reacties beheren"
+    },
+    {
+      "name": "Moderatiewerklast",
+      "file": "wp-engine-moderation.md",
+      "subCat": "Reacties beheren"
+    },
+    {
+      "name": "Reactieactiviteit en betrokkenheid",
+      "file": "wp-engine-engagement.md",
+      "subCat": "Reacties beheren"
+    },
+    {
       "name": "Aanpassing",
       "file": "wp-engine-customize.md",
-      "subCat": "WP Engine Installatie"
+      "subCat": "Reacties beheren"
+    },
+    {
+      "name": "Paginacache",
+      "file": "wp-engine-page-cache.md",
+      "subCat": "WP Engine Platform"
+    },
+    {
+      "name": "WP-Cron en reactiesynchronisatie",
+      "file": "wp-engine-wp-cron-sync.md",
+      "subCat": "WP Engine Platform"
     }
   ]
 }
