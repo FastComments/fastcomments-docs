@@ -1,1 +1,1 @@
-FastComments LTI 1.3 集成已包含在 Flex、Plus 和 Pro 套餐中，无需额外费用。
+FastComments LTI 1.3 集成已包含在 Flex、Plus、Business 和 Pro 套餐中，无需额外费用。

@@ -1,1 +1,1 @@
-FastComments LTI 1.3 इंटीग्रेशन Flex, Plus, और Pro प्लान्स में बिना किसी अतिरिक्त लागत के शामिल है।
+FastComments LTI 1.3 इंटीग्रेशन Flex, Plus, Business, और Pro प्लान्स में बिना किसी अतिरिक्त लागत के शामिल है।

@@ -1,1 +1,1 @@
-FastComments 的 LTI 1.3 整合已包含在 Flex、Plus 和 Pro 方案中，無需額外費用。它適用於任何支援 IMS LTI 1.3 Advantage 規範（包括 Dynamic Registration）的 LMS。
+FastComments 的 LTI 1.3 整合已包含在 Flex、Plus、Business 和 Pro 方案中，無需額外費用。它適用於任何支援 IMS LTI 1.3 Advantage 規範（包括 Dynamic Registration）的 LMS。

@@ -1,1 +1,1 @@
-FastComments LTI 1.3 integracija uključena je u Flex, Plus i Pro planove bez dodatnih troškova.
+FastComments LTI 1.3 integracija uključena je u Flex, Plus, Business i Pro planove bez dodatnih troškova.

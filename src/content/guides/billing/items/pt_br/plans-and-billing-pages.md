@@ -1,9 +1,9 @@
 O FastComments tem dois tipos de planos:
 
-- **Planos fixos** (`FastComments Mini` e `FastComments Plus`). Um preço mensal ou anual fixo com limites de uso. O pagamento anual é 15% mais barato do que o mensal. Contas já inscritas nos planos antigos `FastComments for Creators` e `FastComments Pro` os mantêm, pelo mesmo preço e limites.
-- **Flex**. Baseado em uso. Você paga pelo que usou durante o mês, com um mínimo mensal pequeno. O Flex é sempre cobrado mensalmente e inclui debranding.
+- **Planos fixos** (`FastComments Mini`, `FastComments Plus` e `FastComments Business`). Um preço mensal ou anual fixo com limites de uso. O pagamento anual é 15% mais barato do que o mensal. Contas já inscritas nos planos antigos `FastComments for Creators` e `FastComments Pro` os mantêm, pelo mesmo preço e limites.
+- **Flex**. Baseado em uso. Você paga pelo que utilizou durante o mês, com um mínimo mensal pequeno. O Flex é sempre cobrado mensalmente e inclui debranding.
 
-Os preços e limites atuais estão na [página de preços](https://fastcomments.com/traffic-pricing), e a [calculadora de preços](https://fastcomments.com/pricing-calculator) estima uma fatura Flex com base no tráfego esperado.
+Os preços e limites atuais estão na [página de preços](https://fastcomments.com/traffic-pricing), e a [calculadora de preços](https://fastcomments.com/pricing-calculator) estima uma fatura Flex a partir do tráfego esperado.
 
 ### Onde as Coisas Ficam
 

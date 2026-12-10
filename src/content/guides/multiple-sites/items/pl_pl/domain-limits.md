@@ -5,20 +5,22 @@ Aby dowiedzieć się, jaki jest limit liczby domen w Twoim koncie, odwiedź [Str
 Cennik różni się w zależności od pakietu:
 
 1. FastComments Mini
-   - Zawarty w cenie pakietu. Limit trzech witryn.
+   - Zawarty w cenie pakietu. Limit jednej witryny.
 2. FastComments Flex
    - Pierwsza witryna jest zawarta. Każda dodatkowa witryna to 10 USD/mies.
 3. FastComments Plus
-   - Zawarty w cenie pakietu. Limit pięciu witryn.
+   - Zawarty w cenie pakietu. Limit trzech witryn.
+4. FastComments Business
+   - Zawarty w cenie pakietu. Limit dziesięciu witryn.
 
-Konta na starszym planie FastComments for Creators zachowują limit trzech witryn, a konta na starszym planie FastComments Pro zachowują liczbę witryn zawartych w ich pakiecie.
+Konta, które zostały zarejestrowane przed wprowadzeniem tych limitów, zachowują liczbę witryn już zawartą w ich pakiecie. Dotyczy to starszych planów FastComments for Creators i FastComments Pro oraz subskrypcji Mini lub Plus rozpoczętych z wyższym limitem witryn.
 
 ### Limity ruchu i domeny
 
-W przykładzie, w którym znajdujesz się w pakiecie z pięcioma milionami miesięcznych odsłon stron i pięcioma domenami dodanymi do Twojego konta, a każda domena kończy z milionem odsłon stron, osiągniesz swój miesięczny limit.
+W przykładzie, w którym znajdujesz się na planie z pięcioma milionami miesięcznych odsłon stron i masz pięć domen dodanych do swojego konta, a każda domena generuje po jednym milionie odsłon, osiągniesz swój miesięczny limit.
 
 Podsumowując, limity ruchu dotyczą całego konta, a nie poszczególnych domen.
 
-Zauważ, że oferujemy niestandardowe pakiety dla witryn o różnych rozmiarach — po prostu skontaktuj się z pomocą techniczną.
+Zauważ, że oferujemy pakiety niestandardowe dla witryn o różnych rozmiarach — po prostu skontaktuj się z pomocą techniczną.
 
 Aby dowiedzieć się, jak liczone są witryny i pozostałe elementy faktury Flex, zobacz [Jak mierzone jest użycie Flex](/guide-billing.html#how-flex-usage-is-measured) w przewodniku rozliczeń.

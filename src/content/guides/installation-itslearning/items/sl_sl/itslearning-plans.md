@@ -1,3 +1,3 @@
-Integracija FastComments LTI 1.3 je vključena v paketih Flex, Plus in Pro brez dodatnih stroškov.
+Integracija FastComments LTI 1.3 je vključena v paketih Flex, Plus, Business in Pro brez dodatnih stroškov.
 
 Dokumentacija itslearning za upravljanje aplikacij navaja, da lahko zagon razširitve pošlje osebne podatke tretji osebi, kar zahteva pravno ureditev, kot je sporazum o obdelavi podatkov. Sporazum o obdelavi podatkov FastComments je na voljo na <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

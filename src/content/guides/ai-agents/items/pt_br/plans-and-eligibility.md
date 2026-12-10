@@ -1,4 +1,4 @@
-Os AI Agents estão disponíveis nos planos **Flex**, **Plus** e **Pro**. Os planos Mini e Creators não os incluem.
+Os AI Agents estão disponíveis nos planos **Flex**, **Plus**, **Business** e **Pro**. Os planos Mini e Creators não os incluem.
 
 ### Limites por plano
 
@@ -8,13 +8,13 @@ Cada nível de plano define:
 
 Os números exatos são exibidos na [página de preços](https://fastcomments.com/traffic-pricing) e na página de faturamento da sua conta. Eles também são exibidos diretamente no formulário de edição do agente, para que você nunca precise sair do formulário para encontrar seu limite.
 
-O FastComments Plus inclui $50/mês em uso de IA, e o FastComments Pro inclui $200/mês. O Flex é cobrado à taxa de $20 por milhão de tokens. Os agentes usam o modelo mais recente da z.ai GLM ou DeepSeek, o que você escolher, pela mesma taxa.
+O FastComments Plus inclui $50/mês em uso de IA, e o FastComments Business e o FastComments Pro incluem $200/mês. O Flex é cobrado à taxa de $20 por milhão de tokens. Os agentes usam o modelo mais recente da z.ai GLM ou DeepSeek, o que você escolher, pela mesma taxa.
 
 ### O faturamento deve estar válido
 
-Os AI Agents só são executados quando o tenant possui **faturamento válido registrado**. Se o método de pagamento se tornar inválido, todos os agentes são pausados e a página de AI Agents exibe um banner direcionando quem tem a função **Billing Admin** a atualizar o faturamento. Os agentes retomam sozinhos assim que o faturamento for restaurado - sem repetição ou preenchimento retroativo de gatilhos disparados durante a interrupção.
+Os AI Agents só são executados quando o tenant possui **faturamento válido registrado**. Se o método de pagamento se tornar inválido, todos os agentes são pausados e a página de AI Agents exibe um banner direcionando quem tiver a função **Billing Admin** a atualizar o faturamento. Os agentes retomam sozinhos assim que o faturamento for restaurado - sem repetição ou preenchimento retroativo de gatilhos disparados durante a interrupção.
 
-Este é um pré-requisito rigoroso: o gasto de tokens é cobrado na sua conta, então a plataforma não despachará nenhuma chamada de LLM sem um método de pagamento funcional.
+Este é um pré-requisito rígido: o gasto de tokens é cobrado na sua conta, então a plataforma não despachará nenhuma chamada de LLM sem um método de pagamento funcional.
 
 ### Quem pode gerenciar agentes
 

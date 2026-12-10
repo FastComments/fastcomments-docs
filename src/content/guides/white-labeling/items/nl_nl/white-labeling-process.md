@@ -1,7 +1,7 @@
 Het proces voor het instellen van White Labeling is als volgt:
 
 1. Kies hoe de facturatie wordt afgehandeld.
-   1. Met FastComments Plus of Pro betaalt u een vast bedrag voor tot een bepaald aantal white labeled tenants.
+   1. Met FastComments Plus, Business of Pro betaalt u een vast bedrag voor een bepaald aantal white labeled tenants.
    2. Met FastComments Flex betaalt u per tenant en voor het gebruik van die tenant.
    3. In beide gevallen stelt u de limieten van elke tenant in.
       1. Limieten kunnen per tenant worden aangepast. Bovendien kunt u, als u de pakketten bijwerkt die u verkoopt, dit doen zonder de prijzen te verstoren die u al aan bestaande klanten heeft verstrekt.

@@ -1,3 +1,3 @@
-L'integrazione LTI 1.3 di FastComments è inclusa nei piani Flex, Plus e Pro senza costi aggiuntivi.
+L'integrazione LTI 1.3 di FastComments è inclusa nei piani Flex, Plus, Business e Pro senza costi aggiuntivi.
 
-La documentazione di itslearning relativa a Manage apps indica che l'avvio di un'estensione può inviare dati personali a terzi, e che ciò richiede un accordo legale come un contratto di elaborazione dei dati. Il contratto di elaborazione dei dati di FastComments è disponibile all'indirizzo <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.
+La documentazione di itslearning relativa alla gestione delle app (Manage apps) indica che l'avvio di un'estensione può inviare dati personali a terze parti e che ciò richiede un accordo legale, come un contratto di elaborazione dei dati. Il contratto di elaborazione dei dati di FastComments è disponibile all'indirizzo <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

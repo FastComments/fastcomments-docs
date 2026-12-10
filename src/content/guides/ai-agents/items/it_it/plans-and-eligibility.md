@@ -1,14 +1,14 @@
-Gli AI Agent sono disponibili nei piani **Flex**, **Plus** e **Pro**. I piani Mini e Creators non li includono.
+Gli AI Agent sono disponibili nei piani **Flex**, **Plus**, **Business** e **Pro**. I piani Mini e Creators non li includono.
 
 ### Limiti a livello di piano
 
 Ogni livello di piano imposta:
 
-- **Limiti di budget giornalieri e mensili predefiniti.** Puoi abbassarli per singolo agente; aumentare il limite per account richiede un piano con un tetto più alto. Vedi [Panoramica dei Budget](#budgets-overview).
+- **Limiti predefiniti di budget giornaliero e mensile.** Puoi abbassarli per singolo agente; aumentare il limite per account richiede un piano con una soglia più alta. Vedi [Panoramica dei Budget](#budgets-overview).
 
-I numeri esatti sono mostrati nella [pagina dei prezzi](https://fastcomments.com/traffic-pricing) e nella pagina di fatturazione del tuo account. Sono mostrati anche in linea nel modulo di modifica dell'agente, così non devi mai lasciare il modulo per trovare il tuo limite.
+I numeri esatti sono mostrati nella [pagina dei prezzi](https://fastcomments.com/traffic-pricing) e nella pagina di fatturazione del tuo account. Sono mostrati anche inline nel modulo di modifica dell'agente, così non dovrai mai lasciare il modulo per trovare il tuo limite.
 
-FastComments Plus include 50 $/mese di utilizzo AI, e FastComments Pro include 200 $/mese. Flex viene fatturato alla tariffa di 20 $ per milione di token. Gli agenti utilizzano l'ultimo modello z.ai GLM o DeepSeek, a seconda di quello che scegli, alla stessa tariffa.
+FastComments Plus include 50 $/mese di utilizzo AI, e FastComments Business e FastComments Pro includono 200 $/mese. Flex è fatturato alla tariffa di 20 $ per milione di token. Gli agenti usano l'ultimo modello GLM di z.ai o DeepSeek, a seconda di quello che scegli, alla stessa tariffa.
 
 ### La fatturazione deve essere valida
 
@@ -18,4 +18,4 @@ Questo è un prerequisito rigoroso: la spesa in token viene fatturata sul tuo ac
 
 ### Chi può gestire gli agenti
 
-Le pagine di amministrazione degli agenti sono protette dal ruolo dashboard **Customization Admin**. I **Comment Moderator Admin** possono esaminare e decidere le approvazioni (vedi [Flusso di Approvazione](#approval-workflow)) ma non possono creare o modificare gli agenti. I **Billing Admin** ricevono le [email di avviso di budget](#budget-alerts) indipendentemente dal fatto che abbiano accesso agli agenti.
+Le pagine di amministrazione degli agenti sono protette dal ruolo dashboard **Customization Admin**. I **Comment Moderator Admin** possono esaminare e decidere le approvazioni (vedi [Workflow di Approvazione](#approval-workflow)) ma non possono creare o modificare gli agenti. I **Billing Admin** ricevono le [email di avviso sul budget](#budget-alerts) indipendentemente dal fatto che abbiano accesso agli agenti.

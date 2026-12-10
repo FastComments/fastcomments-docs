@@ -1,3 +1,3 @@
-FastComments LTI 1.3 इंटीग्रेशन Flex, Plus, और Pro प्लान्स में बिना किसी अतिरिक्त लागत के शामिल है।
+FastComments LTI 1.3 इंटीग्रेशन Flex, Plus, Business, और Pro प्लान्स में बिना किसी अतिरिक्त लागत के शामिल है।
 
-itslearning के Manage apps दस्तावेज़ में बताया गया है कि किसी एक्सटेंशन को लॉन्च करने से व्यक्तिगत डेटा थर्ड पार्टी को भेजा जा सकता है, और इसके लिए डेटा प्रोसेसिंग एग्रीमेंट जैसी किसी कानूनी व्यवस्था की आवश्यकता होती है। FastComments का डेटा प्रोसेसिंग एग्रीमेंट <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a> पर उपलब्ध है।
+itslearning के Manage apps दस्तावेज़ में कहा गया है कि किसी एक्सटेंशन को लॉन्च करना व्यक्तिगत डेटा तीसरे पक्ष को भेज सकता है, और इसके लिए डेटा प्रोसेसिंग अग्रीमेंट जैसी एक कानूनी व्यवस्था की आवश्यकता होती है। FastComments का डेटा प्रोसेसिंग अग्रीमेंट <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a> पर उपलब्ध है।

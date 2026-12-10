@@ -5,17 +5,19 @@ Da biste saznali ograničenje broja domena na svom računu, posjetite [Stranicu 
 Cijene variraju ovisno o paketu:
 
 1. FastComments Mini
-   - Uključeno u cijenu paketa. Ograničenje od tri stranice.
+   - Uključeno u cijenu paketa. Ograničenje od jedne stranice.
 2. FastComments Flex
    - Prva stranica je uključena. Svaka dodatna stranica košta $10/mjesečno.
 3. FastComments Plus
-   - Uključeno u cijenu paketa. Ograničenje od pet stranica.
+   - Uključeno u cijenu paketa. Ograničenje od tri stranice.
+4. FastComments Business
+   - Uključeno u cijenu paketa. Ograničenje od deset stranica.
 
-Računi na starijem planu FastComments for Creators zadržavaju ograničenje od tri stranice, a računi na starijem planu FastComments Pro zadržavaju broj stranica uključenih u njihov paket.
+Računi registrirani prije uvođenja ovih ograničenja zadržavaju broj stranica koji je njihov paket već uključivao. To se odnosi na starije planove FastComments for Creators i FastComments Pro, te na Mini ili Plus pretplate započete s višim ograničenjem stranica.
 
 ### Ograničenja prometa i domene
 
-U primjeru gdje ste na rangu s pet milijuna mjesečnih učitavanja stranica s pet domena dodanih na svoj račun, i
+U primjeru gdje ste na rangu s pet milijuna mjesečnih učitavanja stranica s pet domena dodanih na vaš račun, i
 svaka domena završi s milijun učitavanja stranica, iskoristili ste svoj mjesečni kvotum.
 
 Ukratko, ograničenja prometa odnose se na račun, a ne na domenu.

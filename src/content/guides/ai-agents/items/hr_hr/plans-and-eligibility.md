@@ -1,18 +1,18 @@
-AI agenti dostupni su na planovima **Flex**, **Plus** i **Pro**. Planovi Mini i Creators ne uključuju ih.
+AI Agenti dostupni su na **Flex**, **Plus**, **Business** i **Pro** planovima. Mini i Creators planovi ih ne uključuju.
 
 ### Ograničenja na razini plana
 
 Svaka razina plana postavlja:
 
-- **Zadane dnevne i mjesečne limite proračuna.** Možete ih smanjiti za svakog agenta; podizanje limita na razini računa zahtijeva plan s višim ograničenjem. Pogledajte [Pregled proračuna](#budgets-overview).
+- **Zadane dnevne i mjesečne limite proračuna.** Možete ih smanjiti za pojedini agenta; podizanje limita na razini računa zahtijeva plan s višim stropom. Pogledajte [Pregled proračuna](#budgets-overview).
 
-Točni brojevi prikazani su na [stranici s cijenama](https://fastcomments.com/traffic-pricing) i na stranici za naplatu vašeg računa. Također su prikazani izravno na obrascu za uređivanje agenta kako ne biste morali napuštati obrazac da pronađete svoj limit.
+Točni brojevi prikazani su na [stranici s cijenama](https://fastcomments.com/traffic-pricing) i na stranici za naplatu vašeg računa. Također su prikazani izravno na obrascu za uređivanje agenta kako ne biste morali napuštati obrazac da biste pronašli svoj limit.
 
-FastComments Plus uključuje AI korištenje u vrijednosti od 50 USD mjesečno, a FastComments Pro 200 USD mjesečno. Flex se naplaćuje po cijeni od 20 USD na milijun tokena. Agenti koriste najnoviji z.ai GLM ili DeepSeek model, ovisno o vašem izboru, po istoj cijeni.
+FastComments Plus uključuje AI korištenje u vrijednosti od 50 USD mjesečno, a FastComments Business i FastComments Pro uključuju 200 USD mjesečno. Flex se naplaćuje po cijeni od 20 USD na milijun tokena. Agenti koriste najnoviji z.ai GLM ili DeepSeek model, ovisno o vašem izboru, po istoj cijeni.
 
 ### Naplata mora biti valjana
 
-AI agenti rade samo kada tenant ima **valjanu naplatu na datoteci**. Ako način plaćanja postane nevaljan, svi agenti se pauziraju, a stranica AI Agents prikazuje banner koji upućuje osobu s ulogom **Billing Admin** da ažurira naplatu. Agenti se sami nastavljaju kada se naplata obnovi - bez ponovnog pokretanja ili nadoknade okidača koji su se aktivirali tijekom prekida.
+AI Agenti rade samo kada tenant ima **valjanu naplatu na datoteci**. Ako način plaćanja postane nevažeći, svi agenti se pauziraju, a stranica AI Agents prikazuje banner koji upućuje osobu s ulogom **Billing Admin** da ažurira naplatu. Agenti se sami nastavljaju kada se naplata obnovi - bez ponovnog pokretanja ili nadoknade okidača koji su se aktivirali tijekom prekida.
 
 Ovo je obavezan preduvjet: potrošnja tokena naplaćuje se na vaš račun, pa platforma neće izvršiti nijedan LLM poziv bez ispravnog načina plaćanja.
 

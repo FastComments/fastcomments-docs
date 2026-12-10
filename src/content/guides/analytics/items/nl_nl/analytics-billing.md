@@ -1,20 +1,20 @@
-Alle statistieken waarvoor je mogelijk wordt beperkt (rate limited) of gefactureerd, worden gerapporteerd op de [Facturatie-analysepagina](https://fastcomments.com/auth/my-account/analytics/billing).
+Alle statistieken waarvoor je mogelijk wordt beperkt (rate limited) of gefactureerd, worden gerapporteerd op de [Billing Analytics Page](https://fastcomments.com/auth/my-account/analytics/billing).
 
 Enkele voorbeelden van bijgehouden statistieken:
 
-- Paginaladingen (voor de huidige maand)
-- API-credits (voor de huidige maand)
-- Opgeslagen nieuwe reacties (voor de huidige maand)
-- Tenant-gebruikers
-- SSO-gebruikers (gewone SSO-gebruikers zonder admin/moderator-rechten)
-- SSO-admins (SSO-gebruikers met de vlaggen `isAccountOwner` of `isAdminAdmin` - apart gefactureerd van gewone SSO-gebruikers)
-- SSO-moderators (SSO-gebruikers met de vlag `isCommentModeratorAdmin` - apart gefactureerd van gewone SSO-gebruikers)
+- Page Loads (voor de huidige maand)
+- API Credits (voor de huidige maand)
+- New Comments Stored (voor de huidige maand)
+- Tenant Users
+- SSO Users (gewone SSO-gebruikers zonder admin/moderator-rechten)
+- SSO Admins (SSO-gebruikers met de vlaggen `isAccountOwner` of `isAdminAdmin` - apart gefactureerd van gewone SSO-gebruikers)
+- SSO Moderators (SSO-gebruikers met de vlag `isCommentModeratorAdmin` - apart gefactureerd van gewone SSO-gebruikers)
 - Moderators
-- Domeinen
+- Domains
 
-Voor de vaste abonnementen (`Mini`, `Plus`, en de oudere `Creators` en `Pro`) dienen deze statistieken slechts als richtlijn om te weten of je dicht bij de limieten van je account bent of deze hebt bereikt.
+Voor de vaste abonnementen (`Mini`, `Plus`, `Business`, en de oudere `Creators` en `Pro`) dienen deze statistieken slechts als richtlijn om te weten of je dicht bij de limieten van je account bent of deze hebt bereikt.
 
-Voor het `Flex`-abonnement toont deze pagina een kostenoverzicht van het huidige gebruik voor de **volgende** factuur. Zo is het eenvoudig om te begrijpen hoe je gefactureerd wordt voordat het gebeurt. Eerdere facturen kun je bekijken in [Facturatiegeschiedenis](https://fastcomments.com/auth/my-account/billing-history). Hoe elke regel wordt geteld en wanneer de factuur wordt afgeschreven, wordt uitgelegd in de [Facturatiegids](/guide-billing.html#how-flex-usage-is-measured).
+Voor het `Flex`-abonnement toont deze pagina een kostenoverzicht van het huidige gebruik voor de **volgende** factuur. Zo is het makkelijk te begrijpen hoe je gefactureerd wordt voordat het gebeurt. Eerdere facturen kun je bekijken in [Billing History](https://fastcomments.com/auth/my-account/billing-history). Hoe elke regel wordt geteld en wanneer de factuur wordt afgeschreven, wordt uitgelegd in de [Billing guide](/guide-billing.html#how-flex-usage-is-measured).
 
 De statistieken `Page Loads`, `API Credits` en `New Comments Stored` kunnen tot één minuut verouderd zijn. De overige statistieken zijn realtime.
 

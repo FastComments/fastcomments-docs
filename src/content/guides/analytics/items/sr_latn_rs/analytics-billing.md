@@ -6,15 +6,15 @@ Neki primeri metrika koje se prate:
 - API krediti (za tekući mesec)
 - Novi sačuvani komentari (za tekući mesec)
 - Korisnici tenanta
-- SSO korisnici (obični SSO korisnici bez admin/moderator dozvola)
-- SSO admini (SSO korisnici sa `isAccountOwner` ili `isAdminAdmin` oznakom - naplaćuju se odvojeno od običnih SSO korisnika)
-- SSO moderatori (SSO korisnici sa `isCommentModeratorAdmin` oznakom - naplaćuju se odvojeno od običnih SSO korisnika)
+- SSO korisnici (redovni SSO korisnici bez admin/moderator dozvola)
+- SSO admini (SSO korisnici sa `isAccountOwner` ili `isAdminAdmin` oznakom - naplaćuju se odvojeno od redovnih SSO korisnika)
+- SSO moderatori (SSO korisnici sa `isCommentModeratorAdmin` oznakom - naplaćuju se odvojeno od redovnih SSO korisnika)
 - Moderatori
 - Domeni
 
-Za fiksne planove (`Mini`, `Plus`, kao i starije `Creators` i `Pro`), ove metrike služe samo kao vodič da biste znali da li ste blizu ili ste dostigli limite svog naloga.
+Za fiksne planove (`Mini`, `Plus`, `Business`, kao i starije `Creators` i `Pro`), ove metrike služe samo kao vodič da biste znali da li ste blizu ili ste dostigli limite svog naloga.
 
-Za `Flex` plan, ova stranica prikazuje raščlanjivanje troškova trenutne potrošnje za **sledeću** fakturu. To olakšava razumevanje načina naplate pre nego što se dogodi. Prethodne fakture možete videti u [Istoriji naplate](https://fastcomments.com/auth/my-account/billing-history). Način obračuna svake stavke i kada se faktura naplaćuje objašnjeni su u [Vodiču za naplatu](/guide-billing.html#how-flex-usage-is-measured).
+Za `Flex` plan, ova stranica prikazuje raščlanjivanje troškova trenutne potrošnje za **sledeću** fakturu. To olakšava razumevanje načina naplate pre nego što se dogodi. Prošle fakture možete videti u [Istoriji naplate](https://fastcomments.com/auth/my-account/billing-history). Kako se svaka stavka računa, i kada se faktura naplaćuje, objašnjeno je u [Vodiču za naplatu](/guide-billing.html#how-flex-usage-is-measured).
 
 Metrike `Page Loads`, `API Credits` i `New Comments Stored` mogu biti zastarele do jedan minut. Ostale metrike su u realnom vremenu.
 

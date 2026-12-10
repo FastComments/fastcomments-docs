@@ -1,1 +1,1 @@
-Інтеграція FastComments LTI 1.3 включена до тарифних планів Flex, Plus і Pro без додаткових витрат. Вона працює з будь-якою LMS, що підтримує специфікацію IMS LTI 1.3 Advantage, включно з Dynamic Registration.
+Інтеграція FastComments LTI 1.3 включена до тарифних планів Flex, Plus, Business та Pro без додаткових витрат. Вона працює з будь-якою LMS, що підтримує специфікацію IMS LTI 1.3 Advantage, включно з Dynamic Registration.

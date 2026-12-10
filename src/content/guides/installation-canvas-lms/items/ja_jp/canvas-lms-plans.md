@@ -1,1 +1,1 @@
-FastCommentsのLTI 1.3統合は、Flex、Plus、Proプランに追加料金なしで含まれています。
+FastCommentsのLTI 1.3統合は、Flex、Plus、Business、Proプランに追加料金なしで含まれています。

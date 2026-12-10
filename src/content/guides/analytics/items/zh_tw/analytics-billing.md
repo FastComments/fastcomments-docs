@@ -1,4 +1,4 @@
-任何您可能會被限流或計費的指標，都會在 [計費分析頁面](https://fastcomments.com/auth/my-account/analytics/billing) 中報告。
+任何您可能被限制速率或計費的指標都會在 [計費分析頁面](https://fastcomments.com/auth/my-account/analytics/billing) 中報告。
 
 以下是一些被追蹤的指標範例：
 
@@ -12,10 +12,10 @@
 - 審核員
 - 網域
 
-對於固定方案（`Mini`、`Plus`，以及較舊的 `Creators` 和 `Pro`），這些指標僅作為參考，讓您了解是否接近或已達到帳戶的限制。
+對於固定方案（`Mini`、`Plus`、`Business`，以及較舊的 `Creators` 和 `Pro`），這些指標僅作為參考，讓您了解是否接近或已達到帳戶的限制。
 
-對於 `Flex` 方案，此頁面將顯示**下一張**發票的目前用量成本細目。這讓您可以在計費發生之前輕鬆了解將如何被收費。您可以在 [計費歷史記錄](https://fastcomments.com/auth/my-account/billing-history) 中查看過去的發票。每一行的計算方式以及發票的扣款時間，都在 [計費指南](/guide-billing.html#how-flex-usage-is-measured) 中說明。
+對於 `Flex` 方案，此頁面將顯示**下一張**發票的目前使用量成本明細。這讓您可以在計費發生之前輕鬆了解計費方式。您可以在 [計費歷史記錄](https://fastcomments.com/auth/my-account/billing-history) 中查看過去的發票。每一行的計算方式以及發票的扣款時間，都在 [計費指南](/guide-billing.html#how-flex-usage-is-measured) 中有說明。
 
-`Page Loads`、`API Credits` 和 `New Comments Stored` 這些指標可能會有一分鐘的延遲。其他指標則為即時。
+`Page Loads`、`API Credits` 和 `New Comments Stored` 指標可能有一分鐘的延遲。其他指標則為即時。
 
-這些資訊會按月儲存一年，或在您刪除租戶之前保存，以供歷史記錄之用，但 UI 只會顯示目前的期間。
+這些資訊會按月儲存一年，或在您刪除租戶之前保留以供歷史記錄之用，但 UI 僅會顯示目前的期間。

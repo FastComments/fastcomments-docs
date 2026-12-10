@@ -2,16 +2,16 @@ Les comptes sont facturés en dollars américains par défaut. Vous pouvez modif
 
 ### Factures Flex
 
-Les factures flex peuvent être émises dans n'importe quelle devise de la liste. L'utilisation est tarifée en dollars et chaque ligne est convertie au taux de change du jour de la création de la facture, de sorte que le montant dans votre devise varie légèrement avec le taux de change d'un mois à l'autre. Le changement de devise s'applique à partir de la prochaine facture.
+Les factures Flex peuvent être émises dans n'importe quelle devise de la liste. L'utilisation est tarifée en dollars et chaque ligne est convertie au taux de change du jour de la création de la facture, de sorte que le montant dans votre devise varie légèrement avec le taux de change d'un mois à l'autre. Le changement de devise s'applique à partir de la prochaine facture.
 
 ### Abonnements à plan fixe
 
-Les plans fixes (`Mini` et `Plus`, ainsi que les anciens `Creators` et `Pro`) ont leurs propres prix en euros et en livres, de sorte qu'un nouvel abonnement démarré avec `EUR` ou `GBP` sélectionné est facturé au prix localisé dans cette devise. Pour toute autre devise, les plans fixes sont facturés en dollars américains ; le sélecteur de plan le précise.
+Les plans fixes (`Mini`, `Plus` et `Business`, ainsi que les anciens `Creators` et `Pro`) ont leurs propres prix en euros et en livres, de sorte qu'un nouvel abonnement démarré avec `EUR` ou `GBP` sélectionné est facturé au prix localisé dans cette devise. Pour toute autre devise, les plans fixes sont facturés en dollars américains ; le sélecteur de plan le précise.
 
-La devise d'un abonnement est figée une fois qu'il a démarré. Si vous modifiez la devise de facturation en `USD`, `EUR` ou `GBP` alors que vous êtes sur un plan fixe :
+La devise d'un abonnement est figée une fois celui-ci démarré. Si vous modifiez la devise de facturation en `USD`, `EUR` ou `GBP` alors que vous êtes sur un plan fixe :
 
 - Votre abonnement actuel continue d'être facturé dans sa devise d'origine jusqu'à la fin de la période en cours. La page de facturation affiche `Your current subscription keeps billing in its original currency, even if your invoice currency setting is different.`
-- À la fin de la période, l'abonnement est remplacé par un abonnement dans la nouvelle devise, au prix de ce plan dans cette devise ce jour-là, et se renouvelle ensuite dans la nouvelle devise. Vous n'avez pas besoin de ressaisir votre carte.
+- À la fin de la période, l'abonnement est remplacé par un abonnement dans la nouvelle devise, au prix de ce plan dans cette devise à ce jour, et se renouvelle ensuite dans la nouvelle devise. Vous n'avez pas besoin de ressaisir votre carte.
 
 Le choix de toute autre devise laisse un abonnement à plan fixe en dollars américains.
 
@@ -19,6 +19,6 @@ Les changements de plan effectués pendant qu'un abonnement est actif sont tarif
 
 ### Crédit
 
-Le crédit prépayé est détenu dans une seule devise, la page Credits ne vous permettra donc pas de recharger tant que votre devise de facturation diffère de la devise de votre solde existant. Voir [Accounts That Cannot Add Credit](#accounts-that-cannot-add-credit).
+Le crédit prépayé est détenu dans une seule devise, de sorte que la page Credits ne vous permet pas de recharger tant que votre devise de facturation diffère de la devise de votre solde existant. Voir [Accounts That Cannot Add Credit](#accounts-that-cannot-add-credit).
 
 Si vous souhaitez qu'un compte existant soit basculé vers une autre devise et que les options ci-dessus ne conviennent pas, [contactez le support](https://fastcomments.com/auth/my-account/help).

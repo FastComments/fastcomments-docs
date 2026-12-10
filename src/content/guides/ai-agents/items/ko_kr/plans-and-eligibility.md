@@ -1,4 +1,4 @@
-AI Agents는 **Flex**, **Plus**, **Pro** 플랜에서 사용할 수 있습니다. Mini 및 Creators 플랜에는 포함되어 있지 않습니다.
+AI Agents는 **Flex**, **Plus**, **Business**, **Pro** 플랜에서 사용할 수 있습니다. Mini 및 Creators 플랜에는 포함되어 있지 않습니다.
 
 ### 플랜별 제한
 
@@ -8,14 +8,14 @@ AI Agents는 **Flex**, **Plus**, **Pro** 플랜에서 사용할 수 있습니다
 
 정확한 수치는 [가격 페이지](https://fastcomments.com/traffic-pricing)와 계정의 결제 페이지에 표시됩니다. 또한 에이전트 편집 폼에 인라인으로 표시되므로 상한을 확인하기 위해 폼을 벗어날 필요가 없습니다.
 
-FastComments Plus는 월 $50 상당의 AI 사용량을 포함하며, FastComments Pro는 월 $200을 포함합니다. Flex는 백만 토큰당 $20의 요율로 청구됩니다. 에이전트는 선택하신 최신 z.ai GLM 또는 DeepSeek 모델을 동일한 요율로 사용합니다.
+FastComments Plus는 월 $50 상당의 AI 사용량을 포함하며, FastComments Business와 FastComments Pro는 월 $200을 포함합니다. Flex는 백만 토큰당 $20의 요율로 청구됩니다. 에이전트는 선택하신 최신 z.ai GLM 또는 DeepSeek 모델을 동일한 요율로 사용합니다.
 
 ### 결제 정보가 유효해야 함
 
-AI Agents는 테넌트에 **유효한 결제 정보가 등록되어 있을 때**만 실행됩니다. 결제 수단이 무효화되면 모든 에이전트가 일시 중지되고, AI Agents 페이지에 배너가 표시되어 **Billing Admin** 역할을 가진 사용자에게 결제 정보를 업데이트하도록 안내합니다. 결제 정보가 복구되면 에이전트는 자동으로 재개됩니다 - 중단 기간 동안 발생한 트리거의 재실행이나 백필은 없습니다.
+AI Agents는 테넌트에 **유효한 결제 정보가 등록되어 있을 때만** 실행됩니다. 결제 수단이 무효화되면 모든 에이전트가 일시 중지되고, AI Agents 페이지에 배너가 표시되어 **Billing Admin** 역할을 가진 사용자에게 결제 정보를 업데이트하도록 안내합니다. 결제 정보가 복구되면 에이전트는 자동으로 재개됩니다 - 중단 기간에 발생한 트리거의 재실행이나 백필은 없습니다.
 
-이것은 필수 조건입니다: 토큰 사용량은 계정에 청구되므로, 플랫폼은 유효한 결제 수단 없이는 어떤 LLM 호출도 디스패치하지 않습니다.
+이것은 필수 전제 조건입니다: 토큰 사용량은 계정에 청구되므로, 플랫폼은 유효한 결제 수단 없이는 어떤 LLM 호출도 디스패치하지 않습니다.
 
 ### 에이전트를 관리할 수 있는 사람
 
-에이전트 관리 페이지는 **Customization Admin** 대시보드 역할로 제한됩니다. **Comment Moderator Admins**는 승인을 검토하고 결정할 수 있지만([승인 워크플로](#approval-workflow) 참조) 에이전트를 생성하거나 편집할 수는 없습니다. **Billing Admins**는 에이전트 접근 권한 여부와 관계없이 [예산 알림 이메일](#budget-alerts)을 수신합니다.
+에이전트 관리 페이지는 **Customization Admin** 대시보드 역할로 제한됩니다. **Comment Moderator Admins**는 승인을 검토하고 결정할 수 있지만( [승인 워크플로](#approval-workflow) 참조) 에이전트를 생성하거나 편집할 수는 없습니다. **Billing Admins**는 에이전트 접근 권한 여부와 관계없이 [예산 알림 이메일](#budget-alerts)을 받습니다.
