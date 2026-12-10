@@ -2,7 +2,7 @@ What your card is charged, and when, depends on the kind of plan you are on.
 
 ### Fixed Plans
 
-When you start a `Mini` or `Plus` subscription, the first month or year is charged immediately, in the browser, when you click `Pay Now & Start Subscription`. If your bank asks you to confirm the payment, complete the check in the window that opens. The subscription only starts once the payment has gone through.
+When you start a `Mini`, `Plus` or `Business` subscription, the first month or year is charged immediately, in the browser, when you click `Pay Now & Start Subscription`. If your bank asks you to confirm the payment, complete the check in the window that opens. The subscription only starts once the payment has gone through.
 
 After that, the subscription renews on the same day of each month, or of each year if you chose `Pay Annually`, counted from the day you subscribed. The renewal is charged to the card on file automatically and the invoice is emailed to your billing email. There is no action to take.
 

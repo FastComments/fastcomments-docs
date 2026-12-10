@@ -1,6 +1,6 @@
 FastComments has two kinds of plans:
 
-- **Fixed plans** (`FastComments Mini` and `FastComments Plus`). A set monthly or yearly price with usage limits. Paying yearly is 15% cheaper than paying monthly. Accounts already subscribed to the older `FastComments for Creators` and `FastComments Pro` plans keep them, at the same price and limits.
+- **Fixed plans** (`FastComments Mini`, `FastComments Plus` and `FastComments Business`). A set monthly or yearly price with usage limits. Paying yearly is 15% cheaper than paying monthly. Accounts already subscribed to the older `FastComments for Creators` and `FastComments Pro` plans keep them, at the same price and limits.
 - **Flex**. Usage-based. You pay for what you used during the month, with a small monthly minimum. Flex is always billed monthly, and includes debranding.
 
 Current prices and limits are on the [pricing page](https://fastcomments.com/traffic-pricing), and the [pricing calculator](https://fastcomments.com/pricing-calculator) estimates a Flex bill from your expected traffic.

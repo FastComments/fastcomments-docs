@@ -5,13 +5,15 @@ To found out the limit for the number of domains in your account, visit the [Bil
 The pricing varies based on package:
 
 1. FastComments Mini
-   - Included in package pricing. Limit of three sites.
+   - Included in package pricing. Limit of one site.
 2. FastComments Flex
    - First site is included. Each additional site is $10/mo.
 3. FastComments Plus
-   - Included in package pricing. Limit of five sites.
+   - Included in package pricing. Limit of three sites.
+4. FastComments Business
+   - Included in package pricing. Limit of ten sites.
 
-Accounts on the older FastComments for Creators plan keep their limit of three sites, and accounts on the older FastComments Pro plan keep the number of sites included in their package.
+Accounts that signed up before these limits keep the number of sites their package already included. That covers the older FastComments for Creators and FastComments Pro plans, and Mini or Plus subscriptions started with a higher site limit.
 
 ### Traffic Limits & Domains
 
