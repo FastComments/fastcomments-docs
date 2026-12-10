@@ -14,6 +14,11 @@
       "subCat": "TLDR"
     },
     {
+      "name": "Canvas Apps (Dynamic Registration)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Canvas LTI 1.3 Setup"
+    },
+    {
       "name": "FastComments Dashboard Setup",
       "file": "canvas-lms-dashboard-setup.md",
       "subCat": "Canvas LTI 1.3 Setup"
