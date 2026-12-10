@@ -1,62 +1,67 @@
 {
-  "name": "Instalacija Canvas LMS-a",
-  "pageHeader": "Dodavanje komentara u Canvas LMS putem LTI 1.3",
+  "name": "Инсталација Canvas LMS",
+  "pageHeader": "Додајте коментаре у Canvas LMS преко LTI 1.3",
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
     {
-      "name": "Cenovnik",
+      "name": "Цене",
       "file": "canvas-lms-plans.md",
-      "subCat": "TLDR"
+      "subCat": "Укратко"
     },
     {
-      "name": "Brzi početak",
+      "name": "Брзи почетак",
       "file": "canvas-lms-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "Укратко"
     },
     {
-      "name": "Postavljanje FastComments kontrolne table",
+      "name": "Canvas апликације (динамичка регистрација)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Canvas LTI 1.3 подешавање"
+    },
+    {
+      "name": "FastComments контролна табла",
       "file": "canvas-lms-dashboard-setup.md",
-      "subCat": "Podešavanje Canvas LTI 1.3"
+      "subCat": "Canvas LTI 1.3 подешавање"
     },
     {
-      "name": "Canvas developerski ključ",
+      "name": "Canvas кључ за програмере",
       "file": "canvas-lms-developer-key.md",
-      "subCat": "Podešavanje Canvas LTI 1.3"
+      "subCat": "Canvas LTI 1.3 подешавање"
     },
     {
-      "name": "Završite povezivanje",
+      "name": "Завршите повезивање",
       "file": "canvas-lms-complete-connection.md",
-      "subCat": "Podešavanje Canvas LTI 1.3"
+      "subCat": "Canvas LTI 1.3 подешавање"
     },
     {
-      "name": "Dodaj u kurs",
+      "name": "Додавање у курс",
       "file": "canvas-lms-add-to-course.md",
-      "subCat": "Podešavanje Canvas LTI 1.3"
+      "subCat": "Canvas LTI 1.3 подешавање"
     },
     {
-      "name": "Stilovi komentarisanja",
+      "name": "Стилови коментарисања",
       "file": "canvas-lms-commenting-styles.md",
-      "subCat": "Konfiguracija"
+      "subCat": "Конфигурација"
     },
     {
-      "name": "Mapiranje uloga",
+      "name": "Мапирање улога",
       "file": "canvas-lms-role-mapping.md",
-      "subCat": "Konfiguracija"
+      "subCat": "Конфигурација"
     },
     {
-      "name": "Prilagođavanje",
+      "name": "Прилагођавање",
       "file": "canvas-lms-customize.md",
-      "subCat": "Konfiguracija"
+      "subCat": "Конфигурација"
     },
     {
-      "name": "Greške domena",
+      "name": "Грешке домена",
       "file": "canvas-lms-domain-errors.md",
-      "subCat": "Otklanjanje grešaka"
+      "subCat": "Решавање проблема"
     },
     {
-      "name": "Dodajte ankete u vaš Canvas kurs",
+      "name": "Додајте анкете у свој Canvas курс",
       "file": "canvas-lms-polls.md",
-      "subCat": "Ankete"
+      "subCat": "Анкете"
     }
   ]
 }

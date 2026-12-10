@@ -6,12 +6,17 @@
     {
       "name": "가격",
       "file": "canvas-lms-plans.md",
-      "subCat": "요약"
+      "subCat": "TLDR"
     },
     {
       "name": "빠른 시작",
       "file": "canvas-lms-quick-start.md",
-      "subCat": "요약"
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Canvas 앱 (동적 등록)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Canvas LTI 1.3 설정"
     },
     {
       "name": "FastComments 대시보드 설정",
@@ -29,7 +34,7 @@
       "subCat": "Canvas LTI 1.3 설정"
     },
     {
-      "name": "코스에 추가",
+      "name": "강의에 추가",
       "file": "canvas-lms-add-to-course.md",
       "subCat": "Canvas LTI 1.3 설정"
     },
@@ -44,7 +49,7 @@
       "subCat": "구성"
     },
     {
-      "name": "맞춤 설정",
+      "name": "사용자 지정",
       "file": "canvas-lms-customize.md",
       "subCat": "구성"
     },
@@ -54,7 +59,7 @@
       "subCat": "문제 해결"
     },
     {
-      "name": "Canvas 코스에 설문 추가",
+      "name": "Canvas 강의에 설문 추가",
       "file": "canvas-lms-polls.md",
       "subCat": "설문"
     }

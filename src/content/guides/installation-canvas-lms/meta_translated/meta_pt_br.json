@@ -6,35 +6,40 @@
     {
       "name": "Preços",
       "file": "canvas-lms-plans.md",
-      "subCat": "Resumo"
+      "subCat": "TLDR"
     },
     {
       "name": "Início Rápido",
       "file": "canvas-lms-quick-start.md",
-      "subCat": "Resumo"
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Aplicativos do Canvas (Registro Dinâmico)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Configuração do Canvas LTI 1.3"
     },
     {
       "name": "Configuração do Painel FastComments",
       "file": "canvas-lms-dashboard-setup.md",
-      "subCat": "Configuração LTI 1.3 do Canvas"
+      "subCat": "Configuração do Canvas LTI 1.3"
     },
     {
       "name": "Chave de Desenvolvedor do Canvas",
       "file": "canvas-lms-developer-key.md",
-      "subCat": "Configuração LTI 1.3 do Canvas"
+      "subCat": "Configuração do Canvas LTI 1.3"
     },
     {
       "name": "Concluir a Conexão",
       "file": "canvas-lms-complete-connection.md",
-      "subCat": "Configuração LTI 1.3 do Canvas"
+      "subCat": "Configuração do Canvas LTI 1.3"
     },
     {
       "name": "Adicionar a um Curso",
       "file": "canvas-lms-add-to-course.md",
-      "subCat": "Configuração LTI 1.3 do Canvas"
+      "subCat": "Configuração do Canvas LTI 1.3"
     },
     {
-      "name": "Estilos de Comentário",
+      "name": "Estilos de Comentários",
       "file": "canvas-lms-commenting-styles.md",
       "subCat": "Configuração"
     },
@@ -54,7 +59,7 @@
       "subCat": "Solução de Problemas"
     },
     {
-      "name": "Adicionar Enquetes ao Seu Curso Canvas",
+      "name": "Adicionar Enquetes ao Seu Curso do Canvas",
       "file": "canvas-lms-polls.md",
       "subCat": "Enquetes"
     }

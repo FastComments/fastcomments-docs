@@ -1,5 +1,5 @@
 {
-  "name": "Installazione Canvas LMS",
+  "name": "Installazione di Canvas LMS",
   "pageHeader": "Aggiungi commenti a Canvas LMS tramite LTI 1.3",
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
@@ -12,6 +12,11 @@
       "name": "Avvio rapido",
       "file": "canvas-lms-quick-start.md",
       "subCat": "TLDR"
+    },
+    {
+      "name": "App Canvas (registrazione dinamica)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Configurazione Canvas LTI 1.3"
     },
     {
       "name": "Configurazione della dashboard FastComments",
@@ -34,7 +39,7 @@
       "subCat": "Configurazione Canvas LTI 1.3"
     },
     {
-      "name": "Stili di commento",
+      "name": "Stili dei commenti",
       "file": "canvas-lms-commenting-styles.md",
       "subCat": "Configurazione"
     },

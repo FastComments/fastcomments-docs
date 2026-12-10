@@ -4,7 +4,7 @@
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
     {
-      "name": "Ценообразование",
+      "name": "Тарифы",
       "file": "canvas-lms-plans.md",
       "subCat": "Кратко"
     },
@@ -12,6 +12,11 @@
       "name": "Быстрый старт",
       "file": "canvas-lms-quick-start.md",
       "subCat": "Кратко"
+    },
+    {
+      "name": "Приложения Canvas (динамическая регистрация)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Настройка Canvas LTI 1.3"
     },
     {
       "name": "Настройка панели FastComments",
@@ -24,29 +29,29 @@
       "subCat": "Настройка Canvas LTI 1.3"
     },
     {
-      "name": "Завершить подключение",
+      "name": "Завершение подключения",
       "file": "canvas-lms-complete-connection.md",
       "subCat": "Настройка Canvas LTI 1.3"
     },
     {
-      "name": "Добавить в курс",
+      "name": "Добавление в курс",
       "file": "canvas-lms-add-to-course.md",
       "subCat": "Настройка Canvas LTI 1.3"
     },
     {
       "name": "Стили комментирования",
       "file": "canvas-lms-commenting-styles.md",
-      "subCat": "Настройка"
+      "subCat": "Конфигурация"
     },
     {
       "name": "Сопоставление ролей",
       "file": "canvas-lms-role-mapping.md",
-      "subCat": "Настройка"
+      "subCat": "Конфигурация"
     },
     {
       "name": "Кастомизация",
       "file": "canvas-lms-customize.md",
-      "subCat": "Настройка"
+      "subCat": "Конфигурация"
     },
     {
       "name": "Ошибки домена",
@@ -54,7 +59,7 @@
       "subCat": "Устранение неполадок"
     },
     {
-      "name": "Добавить опросы в ваш курс Canvas",
+      "name": "Добавление опросов в ваш курс Canvas",
       "file": "canvas-lms-polls.md",
       "subCat": "Опросы"
     }

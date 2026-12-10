@@ -1,20 +1,25 @@
 {
   "name": "Instalación de Canvas LMS",
-  "pageHeader": "Agregar comentarios a Canvas LMS mediante LTI 1.3",
+  "pageHeader": "Añadir comentarios a Canvas LMS mediante LTI 1.3",
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
     {
       "name": "Precios",
       "file": "canvas-lms-plans.md",
-      "subCat": "Resumen"
+      "subCat": "TLDR"
     },
     {
       "name": "Inicio rápido",
       "file": "canvas-lms-quick-start.md",
-      "subCat": "Resumen"
+      "subCat": "TLDR"
     },
     {
-      "name": "Configuración del panel FastComments",
+      "name": "Aplicaciones de Canvas (registro dinámico)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Configuración de Canvas LTI 1.3"
+    },
+    {
+      "name": "Configuración del panel de FastComments",
       "file": "canvas-lms-dashboard-setup.md",
       "subCat": "Configuración de Canvas LTI 1.3"
     },
@@ -29,7 +34,7 @@
       "subCat": "Configuración de Canvas LTI 1.3"
     },
     {
-      "name": "Agregar a un curso",
+      "name": "Añadir a un curso",
       "file": "canvas-lms-add-to-course.md",
       "subCat": "Configuración de Canvas LTI 1.3"
     },
@@ -54,7 +59,7 @@
       "subCat": "Solución de problemas"
     },
     {
-      "name": "Agregar encuestas a tu curso de Canvas",
+      "name": "Añadir encuestas a tu curso de Canvas",
       "file": "canvas-lms-polls.md",
       "subCat": "Encuestas"
     }

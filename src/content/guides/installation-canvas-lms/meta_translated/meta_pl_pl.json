@@ -1,6 +1,6 @@
 {
   "name": "Instalacja Canvas LMS",
-  "pageHeader": "Dodaj komentarze do Canvas LMS za pomocą LTI 1.3",
+  "pageHeader": "Dodawanie komentarzy do Canvas LMS przez LTI 1.3",
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
     {
@@ -14,27 +14,32 @@
       "subCat": "TLDR"
     },
     {
+      "name": "Aplikacje Canvas (rejestracja dynamiczna)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Konfiguracja Canvas LTI 1.3"
+    },
+    {
       "name": "Konfiguracja panelu FastComments",
       "file": "canvas-lms-dashboard-setup.md",
       "subCat": "Konfiguracja Canvas LTI 1.3"
     },
     {
-      "name": "Klucz dewelopera Canvas",
+      "name": "Klucz deweloperski Canvas",
       "file": "canvas-lms-developer-key.md",
       "subCat": "Konfiguracja Canvas LTI 1.3"
     },
     {
-      "name": "Ukończ połączenie",
+      "name": "Zakończenie połączenia",
       "file": "canvas-lms-complete-connection.md",
       "subCat": "Konfiguracja Canvas LTI 1.3"
     },
     {
-      "name": "Dodaj do kursu",
+      "name": "Dodawanie do kursu",
       "file": "canvas-lms-add-to-course.md",
       "subCat": "Konfiguracja Canvas LTI 1.3"
     },
     {
-      "name": "Style komentowania",
+      "name": "Style komentarzy",
       "file": "canvas-lms-commenting-styles.md",
       "subCat": "Konfiguracja"
     },
@@ -44,17 +49,17 @@
       "subCat": "Konfiguracja"
     },
     {
-      "name": "Dostosowanie",
+      "name": "Dostosowywanie",
       "file": "canvas-lms-customize.md",
       "subCat": "Konfiguracja"
     },
     {
-      "name": "Błędy domeny",
+      "name": "Błędy domen",
       "file": "canvas-lms-domain-errors.md",
       "subCat": "Rozwiązywanie problemów"
     },
     {
-      "name": "Dodaj ankiety do swojego kursu Canvas",
+      "name": "Dodawanie ankiet do kursu Canvas",
       "file": "canvas-lms-polls.md",
       "subCat": "Ankiety"
     }

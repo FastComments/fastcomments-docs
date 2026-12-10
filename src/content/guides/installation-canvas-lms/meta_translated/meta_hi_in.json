@@ -9,9 +9,14 @@
       "subCat": "TLDR"
     },
     {
-      "name": "त्वरित प्रारंभ",
+      "name": "क्विक स्टार्ट",
       "file": "canvas-lms-quick-start.md",
       "subCat": "TLDR"
+    },
+    {
+      "name": "Canvas ऐप्स (डायनामिक रजिस्ट्रेशन)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Canvas LTI 1.3 सेटअप"
     },
     {
       "name": "FastComments डैशबोर्ड सेटअप",

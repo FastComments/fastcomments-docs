@@ -14,22 +14,27 @@
       "subCat": "TLDR"
     },
     {
+      "name": "Aplikacije Canvas (dinamična registracija)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Nastavitev Canvas LTI 1.3"
+    },
+    {
       "name": "Nastavitev nadzorne plošče FastComments",
       "file": "canvas-lms-dashboard-setup.md",
       "subCat": "Nastavitev Canvas LTI 1.3"
     },
     {
-      "name": "Ključ razvijalca Canvas",
+      "name": "Razvijalski ključ Canvas",
       "file": "canvas-lms-developer-key.md",
       "subCat": "Nastavitev Canvas LTI 1.3"
     },
     {
-      "name": "Dokončaj povezavo",
+      "name": "Zaključek povezave",
       "file": "canvas-lms-complete-connection.md",
       "subCat": "Nastavitev Canvas LTI 1.3"
     },
     {
-      "name": "Dodaj v tečaj",
+      "name": "Dodajanje v predmet",
       "file": "canvas-lms-add-to-course.md",
       "subCat": "Nastavitev Canvas LTI 1.3"
     },
@@ -44,17 +49,17 @@
       "subCat": "Konfiguracija"
     },
     {
-      "name": "Prilagajanje",
+      "name": "Prilagoditve",
       "file": "canvas-lms-customize.md",
       "subCat": "Konfiguracija"
     },
     {
-      "name": "Napake domene",
+      "name": "Napake domen",
       "file": "canvas-lms-domain-errors.md",
-      "subCat": "Odpravljanje napak"
+      "subCat": "Odpravljanje težav"
     },
     {
-      "name": "Dodaj ankete v svoj Canvas tečaj",
+      "name": "Dodajanje anket v Canvas predmet",
       "file": "canvas-lms-polls.md",
       "subCat": "Ankete"
     }

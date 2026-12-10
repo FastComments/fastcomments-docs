@@ -1,17 +1,22 @@
 {
-  "name": "Canvas LMS 安裝",
-  "pageHeader": "透過 LTI 1.3 為 Canvas LMS 添加評論",
+  "name": "Canvas LMS 安裝指南",
+  "pageHeader": "透過 LTI 1.3 為 Canvas LMS 新增留言",
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
     {
-      "name": "價格",
+      "name": "定價",
       "file": "canvas-lms-plans.md",
-      "subCat": "概述"
+      "subCat": "TLDR"
     },
     {
-      "name": "快速開始",
+      "name": "快速入門",
       "file": "canvas-lms-quick-start.md",
-      "subCat": "概述"
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Canvas 應用程式（動態註冊）",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Canvas LTI 1.3 設定"
     },
     {
       "name": "FastComments 儀表板設定",
@@ -34,12 +39,12 @@
       "subCat": "Canvas LTI 1.3 設定"
     },
     {
-      "name": "評論樣式",
+      "name": "留言樣式",
       "file": "canvas-lms-commenting-styles.md",
       "subCat": "設定"
     },
     {
-      "name": "角色映射",
+      "name": "角色對應",
       "file": "canvas-lms-role-mapping.md",
       "subCat": "設定"
     },
@@ -51,10 +56,10 @@
     {
       "name": "網域錯誤",
       "file": "canvas-lms-domain-errors.md",
-      "subCat": "故障排除"
+      "subCat": "疑難排解"
     },
     {
-      "name": "在 Canvas 課程中添加投票",
+      "name": "在您的 Canvas 課程中新增投票",
       "file": "canvas-lms-polls.md",
       "subCat": "投票"
     }

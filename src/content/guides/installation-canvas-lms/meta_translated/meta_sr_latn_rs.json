@@ -1,6 +1,6 @@
 {
   "name": "Instalacija Canvas LMS",
-  "pageHeader": "Dodajte komentare u Canvas LMS putem LTI 1.3",
+  "pageHeader": "Dodavanje komentara u Canvas LMS putem LTI 1.3",
   "icon": "3rd-party-products/canvas-lms.svg",
   "itemsOrdered": [
     {
@@ -14,27 +14,32 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Postavljanje FastComments kontrolne table",
+      "name": "Canvas aplikacije (dinamička registracija)",
+      "file": "canvas-lms-dynamic-registration.md",
+      "subCat": "Podešavanje Canvas LTI 1.3"
+    },
+    {
+      "name": "Podešavanje FastComments kontrolne table",
       "file": "canvas-lms-dashboard-setup.md",
-      "subCat": "Postavljanje Canvas LTI 1.3"
+      "subCat": "Podešavanje Canvas LTI 1.3"
     },
     {
-      "name": "Canvas ključ za programere",
+      "name": "Canvas razvojni ključ",
       "file": "canvas-lms-developer-key.md",
-      "subCat": "Postavljanje Canvas LTI 1.3"
+      "subCat": "Podešavanje Canvas LTI 1.3"
     },
     {
-      "name": "Završite povezivanje",
+      "name": "Dovršavanje konekcije",
       "file": "canvas-lms-complete-connection.md",
-      "subCat": "Postavljanje Canvas LTI 1.3"
+      "subCat": "Podešavanje Canvas LTI 1.3"
     },
     {
-      "name": "Dodaj u kurs",
+      "name": "Dodavanje u kurs",
       "file": "canvas-lms-add-to-course.md",
-      "subCat": "Postavljanje Canvas LTI 1.3"
+      "subCat": "Podešavanje Canvas LTI 1.3"
     },
     {
-      "name": "Stilovi komentarisanja",
+      "name": "Stilovi komentara",
       "file": "canvas-lms-commenting-styles.md",
       "subCat": "Konfiguracija"
     },
@@ -51,10 +56,10 @@
     {
       "name": "Greške domena",
       "file": "canvas-lms-domain-errors.md",
-      "subCat": "Otklanjanje grešaka"
+      "subCat": "Rešavanje problema"
     },
     {
-      "name": "Dodajte ankete u vaš Canvas kurs",
+      "name": "Dodavanje anketa u Canvas kurs",
       "file": "canvas-lms-polls.md",
       "subCat": "Ankete"
     }
