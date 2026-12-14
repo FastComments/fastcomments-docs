@@ -1,14 +1,16 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-Μεμονωμένες σελίδες μπορούν να ανακτηθούν με βάση το αντίστοιχο `urlId`. Αυτό μπορεί να είναι χρήσιμο για αναζήτηση τίτλων σελίδων ή αριθμών σχολίων.
+Μεμονωμένες σελίδες μπορούν να ανακτηθούν μέσω του αντίστοιχου `urlId` τους. Αυτό μπορεί να είναι χρήσιμο για την αναζήτηση τίτλων σελίδων ή αριθμών σχολίων.
 
-[inline-code-attrs-start title = 'Σελίδα ανά URL ID cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Για να λάβετε αριθμούς σχολίων για πολλές σελίδες ταυτόχρονα, χρησιμοποιήστε το [bulk comment count endpoint](/guide-comment-count-widgets.html#comment-count-apis), το οποίο δέχεται έως 2.000 τιμές `urlId` σε μία κλήση.
+
+[inline-code-attrs-start title = 'Παράδειγμα cURL για σελίδα ανά URL ID'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages/by-url-id?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=example-id-or-url'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Σελίδας Ανά URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή αιτήματος σελίδας ανά URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -17,7 +19,7 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Σελίδας ανά URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απόκρισης σελίδας ανά URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
@@ -29,6 +31,6 @@ interface PagesResponse {
 }
 [inline-code-end]
 
-#### Χρήσιμη Συμβουλή
+#### Χρήσιμη συμβουλή
 
-Θυμηθείτε να κωδικοποιήσετε URI τιμές όπως το `urlId`.
+Θυμηθείτε να κωδικοποιείτε τιμές σε URI, όπως το `urlId`.

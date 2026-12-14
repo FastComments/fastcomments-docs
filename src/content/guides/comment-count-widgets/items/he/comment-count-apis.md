@@ -1,31 +1,33 @@
-ישנן מספר נקודות קצה לקבלת הספירות, בהתאם למה שאתה רוצה ואם אתה רוצה לקבל אותן מדפדפן, שרת או באמצעות ה-API SDK.
+ישנם מספר endpoints לקבלת הספירות, בהתאם למה שאתם צריכים ואם ברצונכם לקבל אותן מדפדפן, משרת, או באמצעות
+ה-SDK של ה-API.
 
 ## ספירות תגובות ציבוריות
 
-אתה יכול לקבל את ספירות התגובות הציבוריות באמצעות הווידג'טים למעלה או באמצעות ה-APIs שהם משתמשים בהם. APIs אלה נשארו ללא שינוי מאז 2019 ולעולם לא ישתנו.
+ניתן לקבל את ספירות התגובות הציבוריות באמצעות ה-widgets לעיל או באמצעות ה-APIs שהם משתמשים בהם. ה-APIs הללו לא השתנו מאז 2019 ו
+לעולם לא ישתנו.
 
-[inline-code-attrs-start title = 'Single Count Endpoint'; type = 'text'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Endpoint לספירה בודדת'; type = 'text'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 https://fastcomments.com/widgets/comment-count/:tenantId?urlId=page_id_or_url
 [inline-code-end]
 
-זה יחזיר מבנה כמו:
+פעולה זו תחזיר מבנה כזה:
 
-[inline-code-attrs-start title = 'Single Count Endpoint Response'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובת Endpoint לספירה בודדת'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {"count":0,"postfix":"comments"}
 [inline-code-end]
 
-המאפיין `postfix` תמיד כלול.
+המאפיין `postfix` תמיד נכלל.
 
-[inline-code-attrs-start title = 'Bulk Count Endpoint'; type = 'text'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Endpoint לספירה מרובה'; type = 'text'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 https://fastcomments.com/widgets/comment-count-bulk/:tenantId?urlIds=x,y,z
 [inline-code-end]
 
-זה יחזיר מבנה כמו:
+פעולה זו תחזיר מבנה כזה:
 
-[inline-code-attrs-start title = 'Bulk Count Endpoint Response'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובת Endpoint לספירה מרובה'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -40,14 +42,27 @@ https://fastcomments.com/widgets/comment-count-bulk/:tenantId?urlIds=x,y,z
 }
 [inline-code-end]
 
-האובייקט `counts` מאוכלס רק עבור דפים שיש להם ספירות. המפה `translations` תמיד נוכחת מכיוון שהיא משמשת לווידג'ט.
+האובייקט `counts` מאוכלס רק עבור דפים שיש להם ספירות, ולכן יש להתייחס ל-`urlId` שחסר ב-`counts` כאפס תגובות. כל מפתח ב-`counts` הוא ה-`urlId` בדיוק כפי ששלחתם אותו. המפה `translations` תמיד קיימת מכיוון שהיא משמשת את ה-widget.
 
-### התנהגות נקודות קצה ציבוריות / מטמון
+ניתן לבקש עד 2,000 `urlIds` בכל קריאה. בקשות עם יותר מחזירות `422` עם הקוד `too-many-ids`. כדי לקבל ספירות עבור דפים נוספים, חלקו אותן על פני מספר קריאות.
 
-לנקודות הקצה הציבוריות יש מנגנון מטמון של 60 שניות לטיפול בעומסי תנועה. באופן פנימי זהו מטמון LRU לכל תהליכון בזיכרון בשרת, כך שאתה עשוי לראות שהספירות משתנות מעט (עולות ואז יורדות זמנית) כאשר אנשים משאירים הרבה תגובות.
+ה-endpoint המרובה הוא הדרך הטובה ביותר להציג ספירות עבור רשימת דפים, כגון אינדקס מאמרים או דף קטגוריה. קריאה אחת מכסה את כל הרשימה, מהדפדפן או מהשרת שלכם. אין צורך במפתח API.
 
-נקודות הקצה הציבוריות תמיד מחזירות את ספירת התגובות *הכוללת*, לא את ספירת תגובות השורש.
+### קרדיטים
 
-### APIs בצד השרת / SDK
+כל קריאה ל-endpoints הציבוריים לספירה משתמשת בקרדיט Widget קטן אחד, ולא בקרדיטים של API. קריאה מרובה משתמשת בקרדיט אחד ללא קשר למספר ה-`urlIds` שהיא כוללת, ולכן אחזור הספירות עבור רשימה של 50 מאמרים בקריאה מרובה אחת עולה 1 קרדיט במקום 50.
 
-הדרך לקבל תגובות מהשרת שלך היא לקרוא ל-[Pages API](/guide-api.html#page-structure) ולקבל את אובייקט הדף, שמכיל את ספירת התגובות הכוללת וספירת תגובות השורש. אנו מספקים SDKs שמאפשרים לך לקרוא ל-API זה מבלי לבנות את בקשת ה-API ידנית ומספקים ערכי החזרה מוקלדים.
+### התנהגות Endpoint ציבורי / מטמון
+
+ל-endpoints הציבוריים יש מנגנון מטמון של 60 שניות לטיפול בעומסי תנועה גבוהים. באופן פנימי זהו מטמון LRU בזיכרון לכל thread בשרת,
+ולכן ייתכן שתראו ספירות משתנות מעט (עולות ואז חוזרות למטה באופן זמני) כאשר אנשים משאירים הרבה תגובות.
+
+ה-endpoints הציבוריים תמיד מחזירים את ספירת התגובות *הכוללת*, ולא את ספירת התגובות הראשיות.
+
+### APIs / SDK בצד השרת
+
+הדרך לקבל תגובות מהשרת שלכם היא לקרוא ל-[Pages API](/guide-api.html#page-structure) ולקבל את אובייקט הדף, המכיל את ספירת התגובות הכוללת
+ואת ספירת התגובות הראשיות. אנו מספקים SDKs המאפשרים לקרוא ל-API זה ללא בניית הבקשה ידנית, ומספקים ערכי החזרה מוגדרי טיפוסים.
+
+`GET /api/v1/pages/by-url-id` מחזיר דף בודד. `GET /api/v1/pages` מחזיר את כל הדפים בחשבונכם בתשובה אחת, ללא עימוד, ולכן באתר עם
+דפים רבים הוא מיועד לסנכרון מלא תקופתי, ולא להצגת ספירות. כדי להציג ספירות עבור דפים רבים בבת אחת, השתמשו ב-endpoint המרובה לעיל.

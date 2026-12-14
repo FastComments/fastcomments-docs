@@ -1,8 +1,11 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
 
-Тренутно можете да преузмете само све странице (или једну страницу путем `/by-url-id`) повезане са вашим налогом. Ако желите прецизније претраживање, [контактирајте нас](https://fastcomments.com/auth/my-account/help). 
+Тренутно можете преузети само све странице (или једну страницу преко `/by-url-id`) повезане са вашим налогом. Ако желите детаљнију претрагу, [пишите нам](https://fastcomments.com/auth/my-account/help).
 
-[inline-code-attrs-start title = 'Пример cURL за странице'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Овај крајњи тачка враћа све странице у једном одговору, без пагинације. Ако вам требају бројеви коментара за многе странице, на пример да их прикажете на листи чланака, користите
+[крајњи тачку за масовни број коментара](/guide-comment-count-widgets.html#comment-count-apis) уместо тога: он враћа бројеве за до 2.000 `urlId` вредности у једном позиву и не користи API кредите.
+
+[inline-code-attrs-start title = 'Пример cURL захтева за странице'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -20,14 +23,14 @@ interface PagesRequestQueryParams {
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     reason?: string
     pages: Page[]
 }
 [inline-code-end]
 
-#### Корисан савет
+#### Користан савет
 
-API `Comment` захтева `urlId`. Можете прво позвати `Pages` API да бисте видели како изгледају вредности `urlId` које су вам доступне.
+`Comment` API захтева `urlId`. Можете прво позвати `Pages` API да видите како изгледају `urlId` вредности доступне вам.

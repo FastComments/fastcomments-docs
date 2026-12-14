@@ -1,14 +1,17 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
 
-Вы можете в настоящее время получать только все страницы (или одну страницу через `/by-url-id`), связанные с вашей учетной записью. Если вам нужна более точная фильтрация при поиске, [свяжитесь с нами](https://fastcomments.com/auth/my-account/help). 
+В настоящее время вы можете получить только все страницы (или одну страницу через `/by-url-id`), связанные с вашим аккаунтом. Если вам нужен более гибкий поиск, [свяжитесь с нами](https://fastcomments.com/auth/my-account/help).
 
-[inline-code-attrs-start title = 'Пример cURL-запроса для Pages'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Этот эндпоинт возвращает все страницы в одном ответе, без пагинации. Если вам нужны количества комментариев для многих страниц, например, для отображения их в списке статей, используйте вместо этого
+[эндпоинт массового подсчёта комментариев](/guide-comment-count-widgets.html#comment-count-apis): он возвращает количества для до 2 000 значений `urlId` за один вызов и не расходует API-кредиты.
+
+[inline-code-attrs-start title = 'Пример запроса страниц через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура запроса для Pages'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура запроса страниц'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -16,13 +19,13 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа для Pages'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура ответа страниц'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     reason?: string
     pages: Page[]
 }
@@ -30,5 +33,4 @@ interface PagesResponse {
 
 #### Полезный совет
 
-API `Comment` требует `urlId`. Вы можете сначала вызвать API `Pages`, чтобы посмотреть, какие значения `urlId` доступны вам
-выглядят.
+API `Comment` требует `urlId`. Вы можете сначала вызвать API `Pages`, чтобы посмотреть, как выглядят доступные вам значения `urlId`.

@@ -1,14 +1,16 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-Отдельные страницы можно получить по соответствующему `urlId`. Это может быть полезно для поиска заголовков страниц или количества комментариев. 
+Отдельные страницы можно получить по соответствующему `urlId`. Это может быть полезно для получения заголовков страниц или количества комментариев.
 
-[inline-code-attrs-start title = 'Пример cURL-запроса для страницы по URL ID'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Чтобы получить количество комментариев сразу для многих страниц, используйте [bulk-эндпоинт подсчёта комментариев](/guide-comment-count-widgets.html#comment-count-apis), который принимает до 2 000 значений `urlId` за один вызов.
+
+[inline-code-attrs-start title = 'Пример cURL-запроса страницы по URL ID'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages/by-url-id?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=example-id-or-url'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура запроса для страницы по URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура запроса страницы по URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -17,13 +19,13 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа для страницы по URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура ответа страницы по URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Включается в случае неудачи. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Включается в случае неудачи. **/
+    /** Included on failure. **/
     reason?: string
     page?: Page[] | null
 }
@@ -31,4 +33,4 @@ interface PagesResponse {
 
 #### Полезный совет
 
-Помните, что значения, такие как `urlId`, нужно кодировать в URI.
+Не забывайте выполнять URI-кодирование таких значений, как `urlId`.

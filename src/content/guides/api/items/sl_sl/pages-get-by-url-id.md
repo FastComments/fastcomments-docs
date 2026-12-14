@@ -1,14 +1,16 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-Posamezne strani lahko pridobite po njihovem ustreznem `urlId`. To je lahko uporabno pri iskanju naslovov strani ali števila komentarjev. 
+Posamezne strani je mogoče pridobiti prek njihovega ustreznega `urlId`. To je lahko uporabno za iskanje naslovov strani ali števila komentarjev.
 
-[inline-code-attrs-start title = 'Primer cURL zahteve za stran po URL ID'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Za pridobitev števila komentarjev za več strani hkrati uporabite [končno točko za množično štetje komentarjev](/guide-comment-count-widgets.html#comment-count-apis), ki sprejme do 2.000 vrednosti `urlId` v enem klicu.
+
+[inline-code-attrs-start title = 'Primer cURL zahtevka za stran po URL ID'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages/by-url-id?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=example-id-or-url'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahteve za stran po URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahtevka za stran po URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -21,14 +23,14 @@ interface PagesRequestQueryParams {
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Vključeno ob neuspehu. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Vključeno ob neuspehu. **/
+    /** Included on failure. **/
     reason?: string
     page?: Page[] | null
 }
 [inline-code-end]
 
-#### Koristen nasvet
+#### Uporaben nasvet
 
-Ne pozabite kodirati vrednosti za URI, kot je `urlId`.
+Ne pozabite URI kodirati vrednosti, kot je `urlId`.

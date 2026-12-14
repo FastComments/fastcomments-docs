@@ -1,14 +1,17 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
 
-כרגע אתה יכול לאחזר את כל העמודים (או עמוד בודד דרך `/by-url-id`) המשויכים לחשבון שלך. אם תרצה חיפוש מדויק יותר, [פנה אלינו](https://fastcomments.com/auth/my-account/help).
+כרגע ניתן למשוך את כל הדפים (או דף בודד באמצעות `/by-url-id`) המשויכים לחשבון שלך בלבד. אם תרצה חיפוש מפורט יותר, [פנה אלינו](https://fastcomments.com/auth/my-account/help).
 
-[inline-code-attrs-start title = 'דוגמת cURL לעמודים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+נקודת קצה זו מחזירה את כל הדפים בתשובה אחת, ללא עימוד. אם אתה זקוק למספרי תגובות עבור דפים רבים, למשל כדי להציג אותם ברשימת מאמרים, השתמש במקום זאת ב
+[נקודת הקצה לספירת תגובות באצווה](/guide-comment-count-widgets.html#comment-count-apis): היא מחזירה את הספירות עבור עד 2,000 ערכי `urlId` בקריאה אחת ואינה צורכת קרדיטים של API.
+
+[inline-code-attrs-start title = 'דוגמת cURL לדפים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה בקשת עמודים'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה בקשת הדפים'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -16,7 +19,7 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת עמודים'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת הדפים'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
@@ -28,6 +31,6 @@ interface PagesResponse {
 }
 [inline-code-end]
 
-#### טיפ מועיל
+#### טיפ שימושי
 
-ה-API של `Comment` דורש `urlId`. אתה יכול לקרוא קודם ל-API של `Pages`, כדי לראות איך נראים ערכי `urlId` הזמינים לך.
+ה-API של `Comment` דורש `urlId`. תוכל לקרוא קודם ל-API של `Pages`, כדי לראות כיצד נראים הערכים של `urlId` הזמינים לך.

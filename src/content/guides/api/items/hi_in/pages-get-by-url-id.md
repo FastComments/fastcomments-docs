@@ -1,6 +1,8 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-अलग-अलग पेजों को उनके संबंधित `urlId` के आधार पर प्राप्त किया जा सकता है। यह पेज शीर्षक या कमेंट की संख्या देखने के लिए उपयोगी हो सकता है।
+अलग-अलग पेजों को उनके संबंधित `urlId` के द्वारा प्राप्त किया जा सकता है। यह पेज टाइटल या कमेंट काउंट देखने के लिए उपयोगी हो सकता है।
+
+एक साथ कई पेजों के लिए कमेंट काउंट प्राप्त करने के लिए, [bulk comment count endpoint](/guide-comment-count-widgets.html#comment-count-apis) का उपयोग करें, जो एक ही कॉल में 2,000 तक `urlId` मान ले सकता है।
 
 [inline-code-attrs-start title = 'URL ID द्वारा पेज cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

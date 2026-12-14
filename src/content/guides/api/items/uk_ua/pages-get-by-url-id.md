@@ -1,6 +1,8 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-Окремі сторінки можна отримати за їх відповідним `urlId`. Це може бути корисно для отримання заголовків сторінок або кількості коментарів. 
+Окремі сторінки можна отримати за відповідним `urlId`. Це може бути корисно для пошуку заголовків сторінок або кількості коментарів.
+
+Щоб отримати кількість коментарів для багатьох сторінок одночасно, використовуйте [bulk comment count endpoint](/guide-comment-count-widgets.html#comment-count-apis), який приймає до 2 000 значень `urlId` в одному запиті.
 
 [inline-code-attrs-start title = 'Приклад cURL-запиту сторінки за URL ID'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -31,4 +33,4 @@ interface PagesResponse {
 
 #### Корисна порада
 
-Пам'ятайте кодувати значення, такі як `urlId`, у форматі URI.
+Не забувайте виконувати URI-кодування значень, таких як `urlId`.

@@ -1,6 +1,9 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
 
-वर्तमान में आप केवल अपने खाते से जुड़े सभी पेज (या `/by-url-id` के माध्यम से एकल पेज) प्राप्त कर सकते हैं। यदि आप अधिक सूक्ष्म खोज चाहते हैं, तो [हमसे संपर्क करें](https://fastcomments.com/auth/my-account/help)।
+वर्तमान में आप केवल अपने खाते से जुड़े सभी पेज (या `/by-url-id` के माध्यम से एकल पेज) ही फ़ेच कर सकते हैं। यदि आप अधिक बारीक खोज चाहते हैं, तो [हमसे संपर्क करें](https://fastcomments.com/auth/my-account/help)।
+
+यह एंडपॉइंट हर पेज को एक ही प्रतिक्रिया में लौटाता है, बिना पेजिनेशन के। यदि आपको कई पेजों के लिए कमेंट काउंट चाहिए, उदाहरण के लिए उन्हें आर्टिकल सूची पर दिखाने के लिए, तो
+[बल्क कमेंट काउंट एंडपॉइंट](/guide-comment-count-widgets.html#comment-count-apis) का उपयोग करें: यह एक ही कॉल में 2,000 `urlId` मानों के लिए काउंट लौटाता है और कोई API क्रेडिट उपयोग नहीं करता।
 
 [inline-code-attrs-start title = 'Pages cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -8,7 +11,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Pages अनुरोध संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Pages रिक्वेस्ट संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -16,7 +19,7 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Pages प्रतिक्रिया संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Pages रिस्पॉन्स संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'

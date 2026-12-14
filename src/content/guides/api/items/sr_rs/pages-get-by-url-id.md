@@ -1,14 +1,16 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-Појединачне странице могу бити преузете по њиховом одговарајућем `urlId`-у. Ово може бити корисно за преглед наслова страница или броја коментара. 
+Појединачне странице могу се преузети према њиховом одговарајућем `urlId`. Ово може бити корисно за тражење наслова страница или броја коментара.
 
-[inline-code-attrs-start title = 'cURL пример за страницу по URL ИД'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Да бисте добили бројеве коментара за више страница одједном, користите [endpoint за масовни бројач коментара](/guide-comment-count-widgets.html#comment-count-apis), који прихвата до 2.000 `urlId` вредности у једном позиву.
+
+[inline-code-attrs-start title = 'Пример cURL захтева за страницу по URL ID-у'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages/by-url-id?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=example-id-or-url'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура захтева за страницу по URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура захтева за страницу по URL ID-у'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -17,18 +19,18 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора за страницу по URL ID'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора за страницу по URL ID-у'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     reason?: string
     page?: Page[] | null
 }
 [inline-code-end]
 
-#### Корисан савет
+#### Корисни савет
 
-Запамтите да вредности као што је `urlId` кодирајте у URI формату.
+Не заборавите да URI-енкодира вредности као што је `urlId`.

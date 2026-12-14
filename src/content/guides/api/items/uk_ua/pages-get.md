@@ -1,8 +1,11 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
 
-Зараз ви можете отримати лише всі сторінки (або одну сторінку через `/by-url-id`), пов'язані з вашим обліковим записом. Якщо ви хочете здійснювати більш детальний пошук, [зв'яжіться з нами](https://fastcomments.com/auth/my-account/help). 
+Наразі ви можете отримати лише всі сторінки (або одну сторінку через `/by-url-id`), пов'язані з вашим обліковим записом. Якщо вам потрібніш тонше налаштування пошуку, [зв'яжіться з нами](https://fastcomments.com/auth/my-account/help).
 
-[inline-code-attrs-start title = 'Приклад cURL-запиту для Pages'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Цей ендпоінт повертає всі сторінки в одній відповіді, без пагінації. Якщо вам потрібна кількість коментарів для багатьох сторінок, наприклад для відображення їх у списку статей, використовуйте натомість
+[ендпоінт масового підрахунку коментарів](/guide-comment-count-widgets.html#comment-count-apis): він повертає кількість для до 2 000 значень `urlId` в одному виклику і не витрачає API-кредити.
+
+[inline-code-attrs-start title = 'Приклад cURL для Pages'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -20,9 +23,9 @@ interface PagesRequestQueryParams {
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Включається у разі помилки. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включається у разі помилки. **/
+    /** Included on failure. **/
     reason?: string
     pages: Page[]
 }
@@ -30,4 +33,4 @@ interface PagesResponse {
 
 #### Корисна порада
 
-API `Comment` вимагає `urlId`. Ви можете спочатку викликати API `Pages`, щоб побачити, як виглядають доступні вам значення `urlId`.
+API `Comment` вимагає `urlId`. Спочатку можна викликати API `Pages`, щоб побачити, як виглядають доступні вам значення `urlId`.

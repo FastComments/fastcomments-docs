@@ -1,31 +1,31 @@
-Sayilari almak icin birkac endpoint vardir, ne istediginize ve bunlari bir tarayicidan, sunucudan veya API SDK kullanarak almak isteyip istemediginize bagli olarak.
+İstediğinize ve bunları bir tarayıcıdan, sunucudan veya API SDK kullanarak almak isteyip istemediğinize bağlı olarak, sayıları almak için birkaç uç nokta vardır.
 
-## Genel Yorum Sayilari
+## Herkese Açık Yorum Sayıları
 
-Yukaridaki widget'lari kullanarak veya onlarin kullandigi API'leri kullanarak genel yorum sayilarini alabilirsiniz. Bu API'ler 2019'dan beri degismeden kalmistir ve asla degismeyecektir.
+Herkese açık yorum sayılarını yukarıdaki widget'ları veya kullandıkları API'leri kullanarak alabilirsiniz. Bu API'ler 2019'dan beri değişmeden kalmıştır ve asla değişmeyecektir.
 
-[inline-code-attrs-start title = 'Single Count Endpoint'; type = 'text'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tekil Sayı Uç Noktası'; type = 'text'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 https://fastcomments.com/widgets/comment-count/:tenantId?urlId=page_id_or_url
 [inline-code-end]
 
-Bu, su sekilde bir yapi dondurecektir:
+Bu, şuna benzer bir yapı döndürecektir:
 
-[inline-code-attrs-start title = 'Single Count Endpoint Response'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tekil Sayı Uç Noktası Yanıtı'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {"count":0,"postfix":"comments"}
 [inline-code-end]
 
-`postfix` ozelligi her zaman dahildir.
+`postfix` özelliği her zaman dahil edilir.
 
-[inline-code-attrs-start title = 'Bulk Count Endpoint'; type = 'text'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Toplu Sayı Uç Noktası'; type = 'text'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 https://fastcomments.com/widgets/comment-count-bulk/:tenantId?urlIds=x,y,z
 [inline-code-end]
 
-Bu, su sekilde bir yapi dondurecektir:
+Bu, şuna benzer bir yapı döndürecektir:
 
-[inline-code-attrs-start title = 'Bulk Count Endpoint Response'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Toplu Sayı Uç Noktası Yanıtı'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -40,14 +40,24 @@ Bu, su sekilde bir yapi dondurecektir:
 }
 [inline-code-end]
 
-`counts` nesnesi yalnizca sayilari olan sayfalar icin doldurulur. `translations` haritasi widget icin kullanildigi icin her zaman mevcuttur.
+`counts` nesnesi yalnızca sayısı olan sayfalar için doldurulur, bu nedenle `counts` içinde eksik olan bir `urlId`'yi sıfır yorum olarak ele alın. `counts` içindeki her anahtar, gönderdiğiniz haliyle tam olarak `urlId`'dir. `translations` haritası, widget tarafından kullanıldığı için her zaman mevcuttur.
 
-### Genel Endpoint Davranisi / Onbellekleme
+Çağrı başına en fazla 2.000 `urlIds` talep edebilirsiniz. Daha fazlasını içeren istekler `too-many-ids` koduyla bir `422` döndürür. Daha fazla sayfa için sayıları almak üzere bunları birkaç çağrıya bölün.
 
-Genel endpoint'ler trafik artislarini yonetmek icin 60 saniyelik bir onbellekleme mekanizmasina sahiptir. Dahili olarak bu, sunucudaki bellekte is parcacigi basina bir LRU onbellegidir, bu nedenle insanlar cok sayida yorum biraktiginda sayilarin hafifce degistigini (yukselip sonra gecici olarak dustugunu) gorebilirsiniz.
+Toplu uç nokta, bir makale dizini veya kategori sayfası gibi bir sayfa listesi için sayıları göstermenin en iyi yoludur. Tek bir çağrı, tarayıcıdan veya sunucunuzdan, listenin tamamını kapsar. API anahtarı gerekmez.
 
-Genel endpoint'ler her zaman kok yorum sayisini degil, *toplam* yorum sayisini dondurur.
+### Krediler
 
-### Sunucu Tarafi API'leri / SDK
+Herkese açık sayı uç noktalarına yapılan her çağrı bir Small Widget Kredisi kullanır ve API kredisi kullanmaz. Toplu bir çağrı, kaç `urlIds` içerdiğine bakılmaksızın bir kredi kullanır, böylece 50 makalelik bir liste için sayıları tek bir toplu çağrıda almak 50 yerine 1 krediye mal olur.
 
-Sunucunuzdan yorum almanin yolu, [Pages API](/guide-api.html#page-structure)'yi cagirmak ve toplam yorum sayisini ve kok yorum sayisini iceren sayfa nesnesini almaktir. API istegini manuel olarak olusturmadan bu API'yi cagirmaniza olanak taniyan ve tipli donus degerleri saglayan SDK'lar sunuyoruz.
+### Herkese Açık Uç Nokta Davranışı / Önbellekleme
+
+Herkese açık uç noktalar, trafik artışlarını yönetmek için 60 saniyelik bir önbellekleme mekanizmasına sahiptir. Dahili olarak bu, sunucuda bellek içi iş parçacığı başına bir LRU önbelleğidir, bu nedenle insanlar çok fazla yorum bıraktığında sayıların hafifçe değiştiğini (geçici olarak yükselip sonra geri düşmesini) görebilirsiniz.
+
+Herkese açık uç noktalar her zaman kök yorum sayısını değil, *toplam* yorum sayısını döndürür.
+
+### Sunucu Tarafı API'leri / SDK
+
+Yorumları sunucunuzdan almanın yolu, [Pages API](/guide-api.html#page-structure)'i çağırmak ve toplam yorum sayısını ve kök yorum sayısını içeren sayfa nesnesini almaktır. API isteğini manuel olarak oluşturmadan bu API'yi çağırmanıza olanak tanıyan ve tipli dönüş değerleri sağlayan SDK'lar sunuyoruz.
+
+`GET /api/v1/pages/by-url-id` tek bir sayfa döndürür. `GET /api/v1/pages` hesabınızdaki her sayfayı tek bir yanıtta, sayfalama olmadan döndürür, bu nedenle çok sayıda sayfası olan bir sitede ara sıra tam senkronizasyon için tasarlanmıştır, sayıları görüntülemek için değil. Aynı anda birçok sayfa için sayıları göstermek için yukarıdaki toplu sayı uç noktasını kullanın.

@@ -2,6 +2,9 @@
 
 目前您只能取得與您的帳戶關聯的所有頁面(或透過 `/by-url-id` 取得單一頁面)。如果您需要更精細的搜尋功能,請[與我們聯繫](https://fastcomments.com/auth/my-account/help)。
 
+此端點會在單一回應中傳回所有頁面,且不分頁。如果您需要多個頁面的留言數量(例如在文章列表上顯示),請改用
+[批次留言數量端點](/guide-comment-count-widgets.html#comment-count-apis):它可以在一次呼叫中傳回最多 2,000 個 `urlId` 值的數量,且不消耗 API 點數。
+
 [inline-code-attrs-start title = 'Pages cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \

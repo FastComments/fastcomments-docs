@@ -1,6 +1,8 @@
 [api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages/by-url-id'; creditsCost = 1; api-resource-header-end]
 
-Bireysel sayfalar ilgili `urlId` ile getirilebilir. Bu, sayfa başlıklarını veya yorum sayılarını aramak için faydalı olabilir. 
+Tek tek sayfalar, karşılık gelen `urlId` değerleriyle getirilebilir. Bu, sayfa başlıklarını veya yorum sayılarını aramak için faydalı olabilir.
+
+Birçok sayfa için yorum sayılarını tek seferde almak için, tek bir çağrıda 2.000 adede kadar `urlId` değeri kabul eden [toplu yorum sayısı uç noktasını](/guide-comment-count-widgets.html#comment-count-apis) kullanın.
 
 [inline-code-attrs-start title = 'URL ID ile Sayfa cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -21,14 +23,14 @@ interface PagesRequestQueryParams {
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık durumunda dahil edilir. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Başarısızlık durumunda dahil edilir. **/
+    /** Included on failure. **/
     reason?: string
     page?: Page[] | null
 }
 [inline-code-end]
 
-#### Yararlı İpucu
+#### Faydalı İpucu
 
-`urlId` gibi değerleri URI Encode (URI Kodlama) yapmayı unutmayın.
+`urlId` gibi değerleri URI Encode yapmayı unutmayın.
