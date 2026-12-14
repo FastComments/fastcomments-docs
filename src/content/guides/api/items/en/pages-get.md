@@ -2,6 +2,9 @@
 
 You can currently only fetch all pages (or a single page via `/by-url-id`) associated with your account. If you'd like more fine-grained searching, [reach out to us](https://fastcomments.com/auth/my-account/help). 
 
+This endpoint returns every page in one response, with no pagination. If you need comment counts for many pages, for example to show them on an article list, use the
+[bulk comment count endpoint](/guide-comment-count-widgets.html#comment-count-apis) instead: it returns the counts for up to 2,000 `urlId` values in one call and uses no API credits.
+
 [inline-code-attrs-start title = 'Pages cURL Example'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \

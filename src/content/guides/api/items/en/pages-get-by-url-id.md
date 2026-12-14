@@ -2,6 +2,8 @@
 
 Individual pages can be fetched by their corresponding `urlId`. This can be useful for looking up page titles or comment counts. 
 
+To get comment counts for many pages at once, use the [bulk comment count endpoint](/guide-comment-count-widgets.html#comment-count-apis), which takes up to 2,000 `urlId` values in one call.
+
 [inline-code-attrs-start title = 'Page by URL ID cURL Example'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
