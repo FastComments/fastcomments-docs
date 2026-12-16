@@ -1,0 +1,1 @@
+Add a comment section or a guestbook to a Neocities site by pasting the FastComments HTML snippet into a page in the Neocities editor. Works on free accounts.

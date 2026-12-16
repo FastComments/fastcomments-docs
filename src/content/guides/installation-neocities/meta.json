@@ -1,0 +1,52 @@
+{
+  "name": "Neocities Installation",
+  "pageHeader": "Add Comments to Neocities Sites",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Open the Page in the Neocities Editor",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Step 2: Add the FastComments Code",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Step 3: Save and View the Page",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Comments on Several Pages",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Add a Guestbook Page",
+      "file": "neocities-guestbook.md",
+      "subCat": "Guestbook"
+    },
+    {
+      "name": "Signing the Guestbook Without an Account",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Guestbook"
+    },
+    {
+      "name": "Free Accounts and the Content Security Policy",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Troubleshooting"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Troubleshooting"
+    },
+    {
+      "name": "Customization",
+      "file": "neocities-customize.md",
+      "subCat": "Configuration"
+    }
+  ]
+}
