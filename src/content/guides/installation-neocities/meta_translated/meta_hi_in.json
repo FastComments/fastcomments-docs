@@ -1,0 +1,52 @@
+{
+  "name": "Neocities इंस्टॉलेशन",
+  "pageHeader": "Neocities साइटों पर टिप्पणियाँ जोड़ें",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: Neocities एडिटर में पेज खोलें",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: FastComments कोड जोड़ें",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: पेज सेव करें और देखें",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities इंस्टॉलेशन"
+    },
+    {
+      "name": "कई पेजों पर टिप्पणियाँ",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities इंस्टॉलेशन"
+    },
+    {
+      "name": "गेस्टबुक पेज जोड़ें",
+      "file": "neocities-guestbook.md",
+      "subCat": "गेस्टबुक"
+    },
+    {
+      "name": "बिना खाते के गेस्टबुक पर हस्ताक्षर करना",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "गेस्टबुक"
+    },
+    {
+      "name": "मुफ़्त खाते और कंटेंट सिक्योरिटी पॉलिसी",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "समस्या निवारण"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "neocities-domain-errors.md",
+      "subCat": "समस्या निवारण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "neocities-customize.md",
+      "subCat": "कॉन्फ़िगरेशन"
+    }
+  ]
+}

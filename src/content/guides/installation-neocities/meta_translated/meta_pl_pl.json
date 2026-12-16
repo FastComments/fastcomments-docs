@@ -1,0 +1,52 @@
+{
+  "name": "Instalacja na Neocities",
+  "pageHeader": "Dodawanie komentarzy do stron Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Otwórz stronę w edytorze Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Instalacja na Neocities"
+    },
+    {
+      "name": "Krok 2: Dodaj kod FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Instalacja na Neocities"
+    },
+    {
+      "name": "Krok 3: Zapisz i wyświetl stronę",
+      "file": "neocities-step-3.md",
+      "subCat": "Instalacja na Neocities"
+    },
+    {
+      "name": "Komentarze na kilku stronach",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Instalacja na Neocities"
+    },
+    {
+      "name": "Dodaj stronę księgi gości",
+      "file": "neocities-guestbook.md",
+      "subCat": "Księga gości"
+    },
+    {
+      "name": "Wpisywanie się do księgi gości bez konta",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Księga gości"
+    },
+    {
+      "name": "Darmowe konta a polityka bezpieczeństwa treści (CSP)",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Rozwiązywanie problemów"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Rozwiązywanie problemów"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "neocities-customize.md",
+      "subCat": "Konfiguracja"
+    }
+  ]
+}

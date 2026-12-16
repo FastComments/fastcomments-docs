@@ -1,0 +1,1 @@
+Dodajte sekciju za komentare ili knjigu gostiju na Neocities sajt tako što ćete nalepiti FastComments HTML isječak u stranicu u Neocities editoru. Radi na besplatnim nalozima.

@@ -1,0 +1,1 @@
+Voeg een commentaarsectie of gastenboek toe aan een Neocities-site door het FastComments HTML-fragment in een pagina in de Neocities-editor te plakken. Werkt op gratis accounts.

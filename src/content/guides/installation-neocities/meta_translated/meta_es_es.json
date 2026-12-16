@@ -1,0 +1,52 @@
+{
+  "name": "Instalación de Neocities",
+  "pageHeader": "Añadir Comentarios a Sitios de Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Paso 1: Abrir la Página en el Editor de Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Instalación de Neocities"
+    },
+    {
+      "name": "Paso 2: Añadir el Código de FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Instalación de Neocities"
+    },
+    {
+      "name": "Paso 3: Guardar y Ver la Página",
+      "file": "neocities-step-3.md",
+      "subCat": "Instalación de Neocities"
+    },
+    {
+      "name": "Comentarios en Varias Páginas",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Instalación de Neocities"
+    },
+    {
+      "name": "Añadir una Página de Libro de Visitas",
+      "file": "neocities-guestbook.md",
+      "subCat": "Libro de Visitas"
+    },
+    {
+      "name": "Firmar el Libro de Visitas Sin una Cuenta",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Libro de Visitas"
+    },
+    {
+      "name": "Cuentas Gratuitas y la Política de Seguridad de Contenido",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Solución de Problemas"
+    },
+    {
+      "name": "Errores de Dominio",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Solución de Problemas"
+    },
+    {
+      "name": "Personalización",
+      "file": "neocities-customize.md",
+      "subCat": "Configuración"
+    }
+  ]
+}

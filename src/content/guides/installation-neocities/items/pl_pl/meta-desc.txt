@@ -1,0 +1,1 @@
+Dodaj sekcję komentarzy lub księgę gości do witryny Neocities, wklejając fragment HTML FastComments na stronę w edytorze Neocities. Działa na darmowych kontach.

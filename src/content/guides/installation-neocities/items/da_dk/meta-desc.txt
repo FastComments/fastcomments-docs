@@ -1,0 +1,1 @@
+Tilføj en kommentarsektion eller en gæstebog til et Neocities-site ved at indsætte FastComments HTML-snippet i en side i Neocities-editoren. Virker på gratis konti.

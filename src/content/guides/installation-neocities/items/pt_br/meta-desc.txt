@@ -1,0 +1,1 @@
+Adicione uma seção de comentários ou um livro de visitas a um site do Neocities colando o snippet HTML do FastComments em uma página no editor do Neocities. Funciona em contas gratuitas.

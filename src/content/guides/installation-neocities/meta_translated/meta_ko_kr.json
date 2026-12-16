@@ -1,0 +1,52 @@
+{
+  "name": "Neocities 설치",
+  "pageHeader": "Neocities 사이트에 댓글 추가",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: Neocities 편집기에서 페이지 열기",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities 설치"
+    },
+    {
+      "name": "2단계: FastComments 코드 추가",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities 설치"
+    },
+    {
+      "name": "3단계: 저장 후 페이지 확인",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities 설치"
+    },
+    {
+      "name": "여러 페이지에 댓글 달기",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities 설치"
+    },
+    {
+      "name": "방명록 페이지 추가",
+      "file": "neocities-guestbook.md",
+      "subCat": "방명록"
+    },
+    {
+      "name": "계정 없이 방명록 서명하기",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "방명록"
+    },
+    {
+      "name": "무료 계정과 콘텐츠 보안 정책",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "문제 해결"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "neocities-domain-errors.md",
+      "subCat": "문제 해결"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "neocities-customize.md",
+      "subCat": "구성"
+    }
+  ]
+}

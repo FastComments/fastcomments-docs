@@ -1,0 +1,52 @@
+{
+  "name": "Installation sur Neocities",
+  "pageHeader": "Ajouter des commentaires aux sites Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Étape 1 : Ouvrir la page dans l'éditeur Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Installation sur Neocities"
+    },
+    {
+      "name": "Étape 2 : Ajouter le code FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Installation sur Neocities"
+    },
+    {
+      "name": "Étape 3 : Enregistrer et afficher la page",
+      "file": "neocities-step-3.md",
+      "subCat": "Installation sur Neocities"
+    },
+    {
+      "name": "Commentaires sur plusieurs pages",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Installation sur Neocities"
+    },
+    {
+      "name": "Ajouter une page Livre d'or",
+      "file": "neocities-guestbook.md",
+      "subCat": "Livre d'or"
+    },
+    {
+      "name": "Signer le livre d'or sans compte",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Livre d'or"
+    },
+    {
+      "name": "Comptes gratuits et politique de sécurité du contenu",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Dépannage"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Dépannage"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "neocities-customize.md",
+      "subCat": "Configuration"
+    }
+  ]
+}

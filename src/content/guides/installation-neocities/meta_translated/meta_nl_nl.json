@@ -1,0 +1,52 @@
+{
+  "name": "Neocities Installatie",
+  "pageHeader": "Reacties toevoegen aan Neocities-sites",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Open de pagina in de Neocities-editor",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities Installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de FastComments-code toe",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities Installatie"
+    },
+    {
+      "name": "Stap 3: Sla de pagina op en bekijk deze",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities Installatie"
+    },
+    {
+      "name": "Reacties op meerdere pagina's",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities Installatie"
+    },
+    {
+      "name": "Voeg een gastenboekpagina toe",
+      "file": "neocities-guestbook.md",
+      "subCat": "Gastenboek"
+    },
+    {
+      "name": "Het gastenboek ondertekenen zonder account",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Gastenboek"
+    },
+    {
+      "name": "Gratis accounts en het Content Security Policy",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Probleemoplossing"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Probleemoplossing"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "neocities-customize.md",
+      "subCat": "Configuratie"
+    }
+  ]
+}

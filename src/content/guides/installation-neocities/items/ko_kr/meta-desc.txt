@@ -1,0 +1,1 @@
+Neocities 편집기의 페이지에 FastComments HTML 스니펫을 붙여넣어 Neocities 사이트에 댓글 섹션이나 방명록을 추가하세요. 무료 계정에서도 작동합니다.

@@ -1,0 +1,52 @@
+{
+  "name": "Neocities Kurulumu",
+  "pageHeader": "Neocities Sitelerine Yorum Ekleme",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Sayfayı Neocities Düzenleyicisinde Açın",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Kodunu Ekleyin",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities Kurulumu"
+    },
+    {
+      "name": "Adım 3: Sayfayı Kaydedin ve Görüntüleyin",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities Kurulumu"
+    },
+    {
+      "name": "Birden Fazla Sayfada Yorumlar",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities Kurulumu"
+    },
+    {
+      "name": "Ziyaretçi Defteri Sayfası Ekleyin",
+      "file": "neocities-guestbook.md",
+      "subCat": "Ziyaretçi Defteri"
+    },
+    {
+      "name": "Hesap Olmadan Ziyaretçi Defterini İmzalama",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Ziyaretçi Defteri"
+    },
+    {
+      "name": "Ücretsiz Hesaplar ve İçerik Güvenliği Politikası",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Sorun Giderme"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Sorun Giderme"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "neocities-customize.md",
+      "subCat": "Yapılandırma"
+    }
+  ]
+}

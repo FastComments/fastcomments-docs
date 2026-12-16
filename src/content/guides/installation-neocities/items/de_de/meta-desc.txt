@@ -1,0 +1,1 @@
+Fügen Sie einer Neocities-Website einen Kommentarbereich oder ein Gästebuch hinzu, indem Sie den FastComments-HTML-Schnipsel in eine Seite im Neocities-Editor einfügen. Funktioniert auch mit kostenlosen Konten.

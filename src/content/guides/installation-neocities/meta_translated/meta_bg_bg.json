@@ -1,0 +1,52 @@
+{
+  "name": "Инсталация в Neocities",
+  "pageHeader": "Добавяне на коментари към сайтове в Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Отворете страницата в редактора на Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Инсталация в Neocities"
+    },
+    {
+      "name": "Стъпка 2: Добавете кода на FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Инсталация в Neocities"
+    },
+    {
+      "name": "Стъпка 3: Запазете и прегледайте страницата",
+      "file": "neocities-step-3.md",
+      "subCat": "Инсталация в Neocities"
+    },
+    {
+      "name": "Коментари на няколко страници",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Инсталация в Neocities"
+    },
+    {
+      "name": "Добавяне на страница за гости",
+      "file": "neocities-guestbook.md",
+      "subCat": "Книга за гости"
+    },
+    {
+      "name": "Подписване в книгата за гости без акаунт",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Книга за гости"
+    },
+    {
+      "name": "Безплатни акаунти и политиката за сигурност на съдържанието",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Отстраняване на проблеми"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Отстраняване на проблеми"
+    },
+    {
+      "name": "Персонализация",
+      "file": "neocities-customize.md",
+      "subCat": "Конфигурация"
+    }
+  ]
+}

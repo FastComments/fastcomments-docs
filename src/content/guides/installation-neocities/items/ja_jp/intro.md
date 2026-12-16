@@ -1,0 +1,7 @@
+このガイドでは、NeocitiesエディターでページにHTMLスニペットを貼り付けることで、NeocitiesサイトにFastCommentsのライブコメントウィジェットを追加する方法を説明します。
+
+Neocitiesは静的なHTMLファイルをホストしており、コメントやゲストブックの機能は提供されていません。FastCommentsウィジェットがコメントの保存と配信を行うため、サイトにサーバーサイドのコードは必要ありません。このウィジェットは、無料アカウントとSupporterアカウントの両方のNeocitiesで動作します。
+
+このガイドでは、ページへのコメントセクションの追加、複数ページでの同じコードの使用、ゲストブックページの作成方法を説明します。
+
+このガイドにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

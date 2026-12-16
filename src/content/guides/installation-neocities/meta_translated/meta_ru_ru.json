@@ -1,0 +1,52 @@
+{
+  "name": "Установка на Neocities",
+  "pageHeader": "Добавление комментариев на сайты Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Откройте страницу в редакторе Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Установка на Neocities"
+    },
+    {
+      "name": "Шаг 2: Добавьте код FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Установка на Neocities"
+    },
+    {
+      "name": "Шаг 3: Сохраните и просмотрите страницу",
+      "file": "neocities-step-3.md",
+      "subCat": "Установка на Neocities"
+    },
+    {
+      "name": "Комментарии на нескольких страницах",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Установка на Neocities"
+    },
+    {
+      "name": "Добавьте страницу гостевой книги",
+      "file": "neocities-guestbook.md",
+      "subCat": "Гостевая книга"
+    },
+    {
+      "name": "Запись в гостевой книге без аккаунта",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Гостевая книга"
+    },
+    {
+      "name": "Бесплатные аккаунты и политика безопасности контента",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Устранение неполадок"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Устранение неполадок"
+    },
+    {
+      "name": "Настройка",
+      "file": "neocities-customize.md",
+      "subCat": "Конфигурация"
+    }
+  ]
+}

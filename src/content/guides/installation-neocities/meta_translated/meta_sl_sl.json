@@ -1,0 +1,52 @@
+{
+  "name": "Namestitev na Neocities",
+  "pageHeader": "Dodajanje komentarjev na spletna mesta Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Odpri stran v urejevalniku Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Namestitev na Neocities"
+    },
+    {
+      "name": "Korak 2: Dodaj kodo FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Namestitev na Neocities"
+    },
+    {
+      "name": "Korak 3: Shrani in si oglej stran",
+      "file": "neocities-step-3.md",
+      "subCat": "Namestitev na Neocities"
+    },
+    {
+      "name": "Komentarji na več straneh",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Namestitev na Neocities"
+    },
+    {
+      "name": "Dodaj stran z knjigo gostov",
+      "file": "neocities-guestbook.md",
+      "subCat": "Knjiga gostov"
+    },
+    {
+      "name": "Podpisovanje knjige gostov brez računa",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Knjiga gostov"
+    },
+    {
+      "name": "Brezplačni računi in varnostni pravilnik vsebine",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Odpravljanje težav"
+    },
+    {
+      "name": "Napake domene",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Odpravljanje težav"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "neocities-customize.md",
+      "subCat": "Nastavitev"
+    }
+  ]
+}

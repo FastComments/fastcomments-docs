@@ -1,0 +1,52 @@
+{
+  "name": "Neocities Installation",
+  "pageHeader": "Tilføj kommentarer til Neocities-sider",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Åbn siden i Neocities-editoren",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Trin 2: Tilføj FastComments-koden",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Trin 3: Gem og se siden",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Kommentarer på flere sider",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Tilføj en gæstebogsside",
+      "file": "neocities-guestbook.md",
+      "subCat": "Gæstebog"
+    },
+    {
+      "name": "Skriv i gæstebogen uden en konto",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Gæstebog"
+    },
+    {
+      "name": "Gratis konti og Content Security Policy",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Problemløsning"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Problemløsning"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "neocities-customize.md",
+      "subCat": "Konfiguration"
+    }
+  ]
+}

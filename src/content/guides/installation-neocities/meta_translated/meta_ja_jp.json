@@ -1,0 +1,52 @@
+{
+  "name": "Neocitiesのインストール",
+  "pageHeader": "Neocitiesサイトにコメントを追加する",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: Neocitiesエディターでページを開く",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocitiesのインストール"
+    },
+    {
+      "name": "ステップ2: FastCommentsコードを追加する",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocitiesのインストール"
+    },
+    {
+      "name": "ステップ3: ページを保存して表示する",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocitiesのインストール"
+    },
+    {
+      "name": "複数ページへのコメント",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocitiesのインストール"
+    },
+    {
+      "name": "ゲストブックページを追加する",
+      "file": "neocities-guestbook.md",
+      "subCat": "ゲストブック"
+    },
+    {
+      "name": "アカウントなしでゲストブックに署名する",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "ゲストブック"
+    },
+    {
+      "name": "無料アカウントとコンテンツセキュリティポリシー",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "トラブルシューティング"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "neocities-domain-errors.md",
+      "subCat": "トラブルシューティング"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "neocities-customize.md",
+      "subCat": "設定"
+    }
+  ]
+}

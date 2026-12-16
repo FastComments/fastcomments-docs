@@ -1,0 +1,52 @@
+{
+  "name": "Встановлення на Neocities",
+  "pageHeader": "Додайте коментарі до сайтів Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Відкрийте сторінку в редакторі Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Встановлення на Neocities"
+    },
+    {
+      "name": "Крок 2: Додайте код FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Встановлення на Neocities"
+    },
+    {
+      "name": "Крок 3: Збережіть і перегляньте сторінку",
+      "file": "neocities-step-3.md",
+      "subCat": "Встановлення на Neocities"
+    },
+    {
+      "name": "Коментарі на кількох сторінках",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Встановлення на Neocities"
+    },
+    {
+      "name": "Додайте сторінку книги відгуків",
+      "file": "neocities-guestbook.md",
+      "subCat": "Книга відгуків"
+    },
+    {
+      "name": "Підпис у книзі відгуків без облікового запису",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Книга відгуків"
+    },
+    {
+      "name": "Безкоштовні облікові записи і політика безпеки контенту",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Усунення несправностей"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Усунення несправностей"
+    },
+    {
+      "name": "Налаштування",
+      "file": "neocities-customize.md",
+      "subCat": "Конфігурація"
+    }
+  ]
+}

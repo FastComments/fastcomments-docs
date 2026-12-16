@@ -1,0 +1,1 @@
+Neocities sitesine bir yorum bölümü veya ziyaretçi defteri eklemek için FastComments HTML snippet'ini Neocities düzenleyicisinde bir sayfaya yapıştırın. Ücretsiz hesaplarda da çalışır.

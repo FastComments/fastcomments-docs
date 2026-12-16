@@ -1,0 +1,52 @@
+{
+  "name": "Neocities 安装指南",
+  "pageHeader": "为 Neocities 网站添加评论",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "第 1 步：在 Neocities 编辑器中打开页面",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities 安装指南"
+    },
+    {
+      "name": "第 2 步：添加 FastComments 代码",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities 安装指南"
+    },
+    {
+      "name": "第 3 步：保存并查看页面",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities 安装指南"
+    },
+    {
+      "name": "多个页面上的评论",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities 安装指南"
+    },
+    {
+      "name": "添加留言板页面",
+      "file": "neocities-guestbook.md",
+      "subCat": "留言板"
+    },
+    {
+      "name": "无需账户即可在留言板签名",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "留言板"
+    },
+    {
+      "name": "免费账户与内容安全策略",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "故障排除"
+    },
+    {
+      "name": "域名错误",
+      "file": "neocities-domain-errors.md",
+      "subCat": "故障排除"
+    },
+    {
+      "name": "自定义设置",
+      "file": "neocities-customize.md",
+      "subCat": "配置"
+    }
+  ]
+}

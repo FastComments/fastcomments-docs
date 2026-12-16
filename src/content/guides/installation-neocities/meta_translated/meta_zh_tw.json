@@ -1,0 +1,52 @@
+{
+  "name": "Neocities 安裝指南",
+  "pageHeader": "為 Neocities 網站新增留言",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:在 Neocities 編輯器中開啟頁面",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities 安裝指南"
+    },
+    {
+      "name": "步驟 2:新增 FastComments 程式碼",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities 安裝指南"
+    },
+    {
+      "name": "步驟 3:儲存並檢視頁面",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities 安裝指南"
+    },
+    {
+      "name": "在多個頁面上顯示留言",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities 安裝指南"
+    },
+    {
+      "name": "新增留言板頁面",
+      "file": "neocities-guestbook.md",
+      "subCat": "留言板"
+    },
+    {
+      "name": "無需帳號即可在留言板簽名",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "留言板"
+    },
+    {
+      "name": "免費帳號與內容安全政策(CSP)",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "疑難排解"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "neocities-domain-errors.md",
+      "subCat": "疑難排解"
+    },
+    {
+      "name": "自訂設定",
+      "file": "neocities-customize.md",
+      "subCat": "設定"
+    }
+  ]
+}

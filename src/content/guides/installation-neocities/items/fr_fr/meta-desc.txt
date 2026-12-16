@@ -1,0 +1,1 @@
+Ajoutez une section de commentaires ou un livre d'or à un site Neocities en collant le snippet HTML FastComments dans une page de l'éditeur Neocities. Fonctionne avec les comptes gratuits.

@@ -1,0 +1,52 @@
+{
+  "name": "התקנת Neocities",
+  "pageHeader": "הוספת תגובות לאתרי Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: פתיחת הדף בעורך Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "התקנת Neocities"
+    },
+    {
+      "name": "שלב 2: הוספת קוד FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "התקנת Neocities"
+    },
+    {
+      "name": "שלב 3: שמירה וצפייה בדף",
+      "file": "neocities-step-3.md",
+      "subCat": "התקנת Neocities"
+    },
+    {
+      "name": "תגובות במספר דפים",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "התקנת Neocities"
+    },
+    {
+      "name": "הוספת דף ספר אורחים",
+      "file": "neocities-guestbook.md",
+      "subCat": "ספר אורחים"
+    },
+    {
+      "name": "חתימה בספר האורחים ללא חשבון",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "ספר אורחים"
+    },
+    {
+      "name": "חשבונות חינמיים ומדיניות אבטחת תוכן (CSP)",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "פתרון בעיות"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "neocities-domain-errors.md",
+      "subCat": "פתרון בעיות"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "neocities-customize.md",
+      "subCat": "הגדרה"
+    }
+  ]
+}

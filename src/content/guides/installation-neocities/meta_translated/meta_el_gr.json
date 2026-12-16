@@ -1,0 +1,52 @@
+{
+  "name": "Εγκατάσταση στο Neocities",
+  "pageHeader": "Προσθήκη Σχολίων σε Ιστότοπους Neocities",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Άνοιγμα της Σελίδας στον Επεξεργαστή Neocities",
+      "file": "neocities-step-1.md",
+      "subCat": "Εγκατάσταση στο Neocities"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του Κώδικα FastComments",
+      "file": "neocities-step-2.md",
+      "subCat": "Εγκατάσταση στο Neocities"
+    },
+    {
+      "name": "Βήμα 3: Αποθήκευση και Προβολή της Σελίδας",
+      "file": "neocities-step-3.md",
+      "subCat": "Εγκατάσταση στο Neocities"
+    },
+    {
+      "name": "Σχόλια σε Πολλές Σελίδες",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Εγκατάσταση στο Neocities"
+    },
+    {
+      "name": "Προσθήκη Σελίδας Βιβλίου Επισκεπτών",
+      "file": "neocities-guestbook.md",
+      "subCat": "Βιβλίο Επισκεπτών"
+    },
+    {
+      "name": "Υπογραφή στο Βιβλίο Επισκεπτών Χωρίς Λογαριασμό",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Βιβλίο Επισκεπτών"
+    },
+    {
+      "name": "Δωρεάν Λογαριασμοί και η Πολιτική Ασφαλείας Περιεχομένου",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Αντιμετώπιση Προβλημάτων"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Αντιμετώπιση Προβλημάτων"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "neocities-customize.md",
+      "subCat": "Διαμόρφωση"
+    }
+  ]
+}

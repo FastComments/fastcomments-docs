@@ -1,0 +1,52 @@
+{
+  "name": "Neocities Installation",
+  "pageHeader": "Kommentare zu Neocities-Websites hinzufügen",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Seite im Neocities-Editor öffnen",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Schritt 2: FastComments-Code hinzufügen",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Schritt 3: Seite speichern und ansehen",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Kommentare auf mehreren Seiten",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities Installation"
+    },
+    {
+      "name": "Gästebuch-Seite hinzufügen",
+      "file": "neocities-guestbook.md",
+      "subCat": "Gästebuch"
+    },
+    {
+      "name": "Gästebuch ohne Konto unterschreiben",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Gästebuch"
+    },
+    {
+      "name": "Kostenlose Konten und die Content Security Policy",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Fehlerbehebung"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Fehlerbehebung"
+    },
+    {
+      "name": "Anpassung",
+      "file": "neocities-customize.md",
+      "subCat": "Konfiguration"
+    }
+  ]
+}

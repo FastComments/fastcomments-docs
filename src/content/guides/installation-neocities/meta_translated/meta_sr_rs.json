@@ -1,0 +1,52 @@
+{
+  "name": "Neocities инсталација",
+  "pageHeader": "Додајте коментаре на Neocities сајтове",
+  "icon": "3rd-party-products/neocities.png",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Отворите страницу у Neocities уређивачу",
+      "file": "neocities-step-1.md",
+      "subCat": "Neocities инсталација"
+    },
+    {
+      "name": "Корак 2: Додајте FastComments код",
+      "file": "neocities-step-2.md",
+      "subCat": "Neocities инсталација"
+    },
+    {
+      "name": "Корак 3: Сачувајте и погледајте страницу",
+      "file": "neocities-step-3.md",
+      "subCat": "Neocities инсталација"
+    },
+    {
+      "name": "Коментари на више страница",
+      "file": "neocities-multiple-pages.md",
+      "subCat": "Neocities инсталација"
+    },
+    {
+      "name": "Додајте страницу за књигу гостију",
+      "file": "neocities-guestbook.md",
+      "subCat": "Књига гостију"
+    },
+    {
+      "name": "Потписивање књиге гостију без налога",
+      "file": "neocities-guestbook-anonymous.md",
+      "subCat": "Књига гостију"
+    },
+    {
+      "name": "Бесплатни налози и Content Security Policy",
+      "file": "neocities-content-security-policy.md",
+      "subCat": "Решавање проблема"
+    },
+    {
+      "name": "Грешке са доменом",
+      "file": "neocities-domain-errors.md",
+      "subCat": "Решавање проблема"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "neocities-customize.md",
+      "subCat": "Конфигурација"
+    }
+  ]
+}

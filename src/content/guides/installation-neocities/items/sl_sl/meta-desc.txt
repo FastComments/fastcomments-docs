@@ -1,0 +1,1 @@
+Dodajte odsek za komentarje ali knjigo gostov na Neocities spletno stran tako, da prilepite FastComments HTML izrezek na stran v Neocities urejevalniku. Deluje tudi na brezplačnih računih.
