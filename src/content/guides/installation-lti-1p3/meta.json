@@ -64,6 +64,11 @@
       "subCat": "Add to a Course"
     },
     {
+      "name": "Commenting Styles",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Use the Tool"
+    },
+    {
       "name": "Troubleshooting",
       "file": "lti-troubleshooting.md",
       "subCat": "Use the Tool"

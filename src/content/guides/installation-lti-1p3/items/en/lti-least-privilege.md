@@ -36,7 +36,7 @@ No additional access tokens are requested from the LMS.
 |------------------|------------|--------|
 | Names and Role Provisioning Services (NRPS) | No | The integration does not need a course roster; user identity arrives with each launch |
 | Assignment and Grade Services (AGS) - lineitem, score, result scopes | No | The integration is not gradebook-aware |
-| Deep Linking beyond the standard placement return | No additional data | Deep linking is used only for instructor placement of the tool; no course content is enumerated |
+| Deep Linking beyond the standard placement return | No additional data | Deep linking is used only for instructor placement of the tool; no course content is enumerated. For the Collab Chat styles, FastComments stores the title and text the instructor pastes into its own picker, not anything read from the LMS |
 
 ## Data Not Collected
 

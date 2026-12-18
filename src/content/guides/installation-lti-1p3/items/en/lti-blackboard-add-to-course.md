@@ -38,14 +38,14 @@ Ultra Course View:
 1. Create or edit a **Document**.
 2. Click **Add content** inside the document body where you want the thread to appear.
 3. In the editor toolbar, open the **Insert content** menu and click **Content Market** (the LTI Advantage / Deep Linking entry point).
-4. Pick **FastComments**. FastComments returns a deep-link payload and Blackboard inserts an embedded block in the document body at the cursor position.
+4. Pick **FastComments**. FastComments asks for a commenting style: keep **Comments**, or choose **Collab Chat** (or **Collab Chat + Comments**) and paste a reading. Click **Add**, and Blackboard inserts an embedded block in the document body at the cursor position. See [Commenting Styles](#lti-commenting-styles).
 5. Save the document. Students see the thread rendered inline as they scroll past it.
 
 Original Course View:
 
 1. Edit any item with a rich-text body.
 2. In the Content Editor toolbar, click the **Add Content** plus icon and choose **Content Market** (labeled **Add Content from External Tool** in older Q4 2024 CUs).
-3. Pick **FastComments**. The editor inserts a placeholder block referencing the deep-linked resource.
+3. Pick **FastComments**, choose a commenting style, and click **Add**. The editor inserts a placeholder block referencing the deep-linked resource.
 4. Submit the item.
 
 Each deep-link embed produces its own FastComments thread, so an Item with two embedded FastComments blocks has two independent comment streams.

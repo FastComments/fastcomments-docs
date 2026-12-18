@@ -16,7 +16,7 @@ FastComments also supports LTI 1.3 Dynamic Registration in Canvas. Instead of cr
    ```
 
 3. Canvas opens a FastComments screen asking for a registration code. Paste the URL from the previous step (or only the code at the end of it) and click **Connect**.
-4. Review the app in Canvas and finish the install. FastComments requests the **Assignment View** and **Rich Content Editor** placements and the **Public** privacy level, so names, emails and avatars are used to sign students and instructors in.
+4. Review the app in Canvas and finish the install. FastComments requests the **Assignment View**, **Rich Content Editor** and **Link Selection** (module item) placements and the **Public** privacy level, so names, emails and avatars are used to sign students and instructors in.
 
 The new configuration appears on <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">your FastComments Canvas LTI page</a>, and launches work the same way as a configuration made with a Developer Key. Continue with [Add to a Course](#canvas-lms-add-to-course).
 

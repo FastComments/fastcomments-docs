@@ -20,6 +20,8 @@ Below the Platform URL, you can choose where FastComments appears in your Canvas
 
 You can enable one or both. At least one placement must be enabled.
 
+FastComments is also always available as a module item (**Modules > + > External Tool**), which is how instructors usually add a Collab Chat reading. See [Commenting Styles](#canvas-lms-commenting-styles).
+
 Click **Create Configuration**.
 
 #### Copy the Configuration URL

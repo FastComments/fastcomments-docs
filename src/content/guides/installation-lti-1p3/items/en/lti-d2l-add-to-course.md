@@ -45,7 +45,7 @@ Use this flow when you want comments to appear below a reading, video, or other 
 3. Place the cursor where the comment thread should appear.
 4. Click the **Insert Stuff** button (puzzle-piece icon in the editor toolbar).
 5. In the Insert Stuff dialog, scroll to **LTI Advantage** and click **FastComments**.
-6. FastComments opens a deep linking picker. Confirm the placement (the default options work for content discussions); click **Insert** or **Continue**.
+6. FastComments asks for a commenting style. Keep **Comments** for a comment thread, or choose **Collab Chat** (or **Collab Chat + Comments**) and paste a reading for students to highlight and discuss inline. Click **Add**. See [Commenting Styles](#lti-commenting-styles).
 7. Brightspace returns to the HTML editor with a placeholder block representing the LTI launch. Click **Save and Close** on the topic.
 
 When the topic loads, Brightspace replaces the placeholder with an iframe that auto-launches FastComments via LTI. Students see the discussion thread inline.

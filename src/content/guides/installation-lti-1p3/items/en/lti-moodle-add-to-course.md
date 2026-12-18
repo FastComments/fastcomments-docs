@@ -35,7 +35,7 @@ For a thread inside a Page, Book chapter, Lesson, or any other resource that use
 2. Place the cursor where the thread should appear.
 3. In the editor toolbar, click the **LTI** / **External tool** button. In Atto it's labeled "Insert LTI Advantage content". In TinyMCE (default in Moodle 4.3+) it's under the **More** menu as **External tools**.
 4. Pick **FastComments** from the tool list.
-5. FastComments opens a deep-linking picker. Confirm the thread title and click **Embed**.
+5. FastComments asks for a commenting style. Keep **Comments** for a comment thread, or choose **Collab Chat** (or **Collab Chat + Comments**) and paste a reading for students to highlight and discuss inline. Click **Add**. See [Commenting Styles](#lti-commenting-styles).
 6. The editor inserts an LTI placeholder block. Save the resource.
 
 Each embedded instance is a distinct thread keyed on the deep-link content item ID, so a Page with three FastComments embeds gets three independent threads.

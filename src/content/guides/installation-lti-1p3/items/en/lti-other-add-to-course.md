@@ -32,7 +32,7 @@ To place FastComments directly inside a Lessons page rather than as a standalone
 1. Open the **Lessons** tool in the site.
 2. Click **Add Content** > **Add External Tool**.
 3. Select **FastComments** from the list.
-4. If FastComments advertised Deep Linking during registration, Sakai opens the tool's content selector so you can pick or label the thread. If Deep Linking wasn't advertised, Sakai inserts a default launch link.
+4. If FastComments advertised Deep Linking during registration, Sakai opens the FastComments commenting style picker: keep **Comments**, or choose **Collab Chat** (or **Collab Chat + Comments**) and paste a reading, then click **Add**. If Deep Linking wasn't advertised, Sakai inserts a default launch link with comments.
 5. Save the Lessons item.
 
 Each embedded instance gets its own thread, scoped to that resource link.
@@ -94,7 +94,7 @@ If the System Administrator enabled Deep Linking placement for FastComments duri
 1. Open the Rich Text editor on the target page.
 2. Click the **External Tool** (puzzle piece) icon in the toolbar.
 3. Choose **FastComments**.
-4. Configure the embed in the deep-linking dialog and click **Insert**.
+4. In the FastComments commenting style picker, keep **Comments** or choose a Collab Chat style and paste a reading, then click **Add**. See [Commenting Styles](#lti-commenting-styles).
 5. Save the page.
 
 If the External Tool button doesn't appear in the Rich Text editor, Deep Linking is disabled for this tool on this tenant. See the gotchas below.
