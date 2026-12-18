@@ -1,40 +1,50 @@
 {
   "name": "Инсталиране на Framer",
-  "pageHeader": "Добавете живо коментиране към сайтове Framer",
+  "pageHeader": "Добавете коментари на живо към сайтове във Framer",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
+      "name": "Инсталиране на компонента FastComments",
+      "file": "framer-component.md",
+      "subCat": "Компонент FastComments"
+    },
+    {
+      "name": "Свойства на компонента",
+      "file": "framer-component-properties.md",
+      "subCat": "Компонент FastComments"
+    },
+    {
       "name": "Стъпка 1: Отворете редактора",
       "file": "framer-step-1.md",
-      "subCat": "Инсталиране на Framer"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Стъпка 2: Добавете вграден блок",
+      "name": "Стъпка 2: Добавете Embed блок",
       "file": "framer-step-2.md",
-      "subCat": "Инсталиране на Framer"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Стъпка 3: Копирайте и поставете кода FastComments, специфичен за Framer",
+      "name": "Стъпка 3: Копирайте и поставете кода на FastComments за Framer",
       "file": "framer-step-3.md",
-      "subCat": "Инсталиране на Framer"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Стъпка 4: Регулирайте височината на уиджета и страницата",
+      "name": "Стъпка 4: Настройте височината на уиджета и страницата",
       "file": "framer-step-4.md",
-      "subCat": "Инсталиране на Framer"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Грешки в домейна",
+      "name": "Грешки с домейни",
       "file": "framer-domain-errors.md",
       "subCat": "Инсталиране на Framer"
     },
     {
-      "name": "Персонализиране",
+      "name": "Персонализация",
       "file": "framer-customize.md",
       "subCat": "Инсталиране на Framer"
     },
     {
-      "name": "Добавете анкети към вашия Framer сайт",
+      "name": "Добавете анкети към вашия сайт във Framer",
       "file": "framer-polls.md",
       "subCat": "Анкети"
     }

@@ -1,1 +1,1 @@
-Dodaj komentarze na żywo do witryny Framer za pomocą bloku embed i specyficznego fragmentu Framer, plus ustawienia wysokości, które zapobiegają przycinaniu widgetu.
+Dodaj komentarze na żywo do witryny Framer za pomocą komponentu FastComments z Framer Marketplace lub za pomocą bloku Embed i fragmentu kodu specyficznego dla Framer.

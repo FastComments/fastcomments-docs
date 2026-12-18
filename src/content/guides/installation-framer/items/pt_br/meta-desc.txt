@@ -1,1 +1,1 @@
-Adicione comentários ao vivo a um site Framer com um bloco de incorporação e o snippet específico do Framer, além das configurações de altura que evitam que o widget seja cortado.
+Adicione comentários ao vivo a um site Framer com o componente FastComments do Framer Marketplace, ou com um bloco Embed e o snippet específico do Framer.

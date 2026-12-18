@@ -1,4 +1,5 @@
-Z FastComments lahko zlahka dodamo živo komentiranje na katero koli spletno mesto, izdelano s Framerjem.
+Z FastComments lahko enostavno dodamo komentarje v živo na katero koli spletno stran, zgrajeno s Framer.
 
-V tem vodiču bomo pokrili samo namestitev gradnika Live Commenting. Če potrebujete pomoč pri nameščanju drugih gradnikov ali pri nastavitvi SSO, se lahko brez zadržkov
-obrnete na podporo in ustvarite zahtevek.
+Obstajata dva načina namestitve. Komponenta FastComments iz Framer Marketplace je najlažja: postavite jo na stran in nastavite svoj Tenant ID, brez kode. Metoda z vdelanim blokom (Embed block) spodaj prav tako deluje, če raje prilepite delček kode.
+
+Če potrebujete pomoč pri namestitvi drugih pripomočkov ali nastavitvi SSO, lahko ustvarite zahtevek za podporo.

@@ -1,4 +1,5 @@
-FastComments ile Framer ile oluşturulmuş herhangi bir siteye canlı yorum özelliğini kolayca ekleyebiliriz.
+FastComments ile Framer ile oluşturulmuş herhangi bir siteye canlı yorumlama özelliğini kolayca ekleyebiliriz.
 
-Bu öğreticide yalnızca Canlı Yorum widget'ının kurulmasını ele alacağız. Eğer başka widget'ların kurulumu veya SSO kurulumu konusunda yardım gerekiyorsa, çekinmeyin
-destek bileti oluşturabilirsiniz.
+Kurulumun iki yolu vardır. Framer Marketplace'teki FastComments bileşeni en kolayıdır: bir sayfaya bırakır ve Tenant ID'nizi ayarlarsınız, kod gerekmez. Aşağıda anlatılan Embed bloğu yöntemi de çalışır; kod parçacığı yapıştırmayı tercih ederseniz onu kullanabilirsiniz.
+
+Diğer widget'ları kurma veya SSO kurulumu konusunda yardıma ihtiyacınız olursa, bir destek talebi oluşturmaktan çekinmeyin.

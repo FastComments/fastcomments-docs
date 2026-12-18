@@ -1,42 +1,52 @@
 {
-  "name": "Instalacija Framera",
-  "pageHeader": "Dodajte komentarisanje u realnom vremenu na Framer sajtove",
+  "name": "Framer инсталација",
+  "pageHeader": "Додајте коментарисање уживо на Framer сајтове",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
-      "name": "Korak 1: Otvorite editor",
+      "name": "Инсталирајте FastComments компоненту",
+      "file": "framer-component.md",
+      "subCat": "FastComments компонента"
+    },
+    {
+      "name": "Својства компоненте",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments компонента"
+    },
+    {
+      "name": "Корак 1: Отворите уредник",
       "file": "framer-step-1.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Korak 2: Dodajte embed blok",
+      "name": "Корак 2: Додајте Embed блок",
       "file": "framer-step-2.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Korak 3: Kopirajte i nalepite FastComments kod specifičan za Framer",
+      "name": "Корак 3: Копирајте и налепите Framer-специфичан FastComments код",
       "file": "framer-step-3.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Korak 4: Podesite visinu widget-a i stranice",
+      "name": "Корак 4: Подесите висину виџета и странице",
       "file": "framer-step-4.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Алтернатива: Embed блок"
     },
     {
-      "name": "Greške domena",
+      "name": "Грешке домена",
       "file": "framer-domain-errors.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Framer инсталација"
     },
     {
-      "name": "Prilagođavanje",
+      "name": "Прилагођавање",
       "file": "framer-customize.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Framer инсталација"
     },
     {
-      "name": "Dodajte ankete na vaš Framer sajt",
+      "name": "Додајте анкете на свој Framer сајт",
       "file": "framer-polls.md",
-      "subCat": "Ankete"
+      "subCat": "Анкете"
     }
   ]
 }

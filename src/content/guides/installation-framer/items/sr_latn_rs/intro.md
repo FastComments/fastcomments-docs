@@ -1,4 +1,5 @@
-Sa FastComments možemo lako dodati komentare uživo na bilo koji sajt izgrađen sa Framer.
+Sa FastComments možemo lako da dodamo komentare uživo na bilo koji sajt napravljen u Framer-u.
 
-U ovom tutorijalu ćemo pokriti samo instalaciju Live Commenting vidžeta. Ako vam je potrebna pomoć pri instalaciji drugih vidžeta, ili podešavanju SSO, slobodno
-napravite tiket za podršku.
+Postoje dva načina instalacije. FastComments komponenta sa Framer Marketplace-a je najlakša: prevučete je na stranicu i podesite svoj Tenant ID, bez koda. Metoda sa Embed blokom, opisana dalje dole, takođe funkcioniše ako radije nalepite isečak koda.
+
+Ako vam je potrebna pomoć oko instalacije drugih vidžeta ili podešavanja SSO, slobodno otvorite support tiket.

@@ -1,40 +1,50 @@
 {
-  "name": "Namestitev Framerja",
-  "pageHeader": "Dodajte živo komentiranje na Framer spletna mesta",
+  "name": "Namestitev Framer",
+  "pageHeader": "Dodajte komentarje v živo na spletna mesta Framer",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
+      "name": "Namestite komponento FastComments",
+      "file": "framer-component.md",
+      "subCat": "Komponenta FastComments"
+    },
+    {
+      "name": "Lastnosti komponente",
+      "file": "framer-component-properties.md",
+      "subCat": "Komponenta FastComments"
+    },
+    {
       "name": "Korak 1: Odprite urejevalnik",
       "file": "framer-step-1.md",
-      "subCat": "Namestitev Framerja"
+      "subCat": "Alternativa: Vdelani blok"
     },
     {
       "name": "Korak 2: Dodajte vdelani blok",
       "file": "framer-step-2.md",
-      "subCat": "Namestitev Framerja"
+      "subCat": "Alternativa: Vdelani blok"
     },
     {
-      "name": "Korak 3: Kopirajte in prilepite kodo FastComments, specifično za Framer",
+      "name": "Korak 3: Kopirajte in prilepite kodo FastComments za Framer",
       "file": "framer-step-3.md",
-      "subCat": "Namestitev Framerja"
+      "subCat": "Alternativa: Vdelani blok"
     },
     {
-      "name": "Korak 4: Prilagodite višino gradnika in strani",
+      "name": "Korak 4: Prilagodite višino pripomočka in strani",
       "file": "framer-step-4.md",
-      "subCat": "Namestitev Framerja"
+      "subCat": "Alternativa: Vdelani blok"
     },
     {
       "name": "Napake domene",
       "file": "framer-domain-errors.md",
-      "subCat": "Namestitev Framerja"
+      "subCat": "Namestitev Framer"
     },
     {
-      "name": "Prilagajanje",
+      "name": "Prilagoditev",
       "file": "framer-customize.md",
-      "subCat": "Namestitev Framerja"
+      "subCat": "Namestitev Framer"
     },
     {
-      "name": "Dodajte ankete na svoje Framer spletno mesto",
+      "name": "Dodajte ankete na svoje spletno mesto Framer",
       "file": "framer-polls.md",
       "subCat": "Ankete"
     }

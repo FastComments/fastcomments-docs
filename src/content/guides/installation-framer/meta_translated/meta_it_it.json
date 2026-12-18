@@ -1,30 +1,40 @@
 {
   "name": "Installazione di Framer",
-  "pageHeader": "Aggiungi commenti in tempo reale ai siti Framer",
+  "pageHeader": "Aggiungi Commenti in Tempo Reale ai Siti Framer",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
+      "name": "Installa il Componente FastComments",
+      "file": "framer-component.md",
+      "subCat": "Componente FastComments"
+    },
+    {
+      "name": "Proprietà del Componente",
+      "file": "framer-component-properties.md",
+      "subCat": "Componente FastComments"
+    },
+    {
       "name": "Passo 1: Apri l'Editor",
       "file": "framer-step-1.md",
-      "subCat": "Installazione di Framer"
+      "subCat": "Alternativa: Blocco Embed"
     },
     {
-      "name": "Passo 2: Aggiungi blocco di incorporamento",
+      "name": "Passo 2: Aggiungi un Blocco Embed",
       "file": "framer-step-2.md",
-      "subCat": "Installazione di Framer"
+      "subCat": "Alternativa: Blocco Embed"
     },
     {
-      "name": "Passo 3: Copia e incolla il codice FastComments specifico per Framer",
+      "name": "Passo 3: Copia e Incolla il Codice FastComments Specifico per Framer",
       "file": "framer-step-3.md",
-      "subCat": "Installazione di Framer"
+      "subCat": "Alternativa: Blocco Embed"
     },
     {
-      "name": "Passo 4: Regola l'altezza del widget e della pagina",
+      "name": "Passo 4: Regola l'Altezza del Widget e della Pagina",
       "file": "framer-step-4.md",
-      "subCat": "Installazione di Framer"
+      "subCat": "Alternativa: Blocco Embed"
     },
     {
-      "name": "Errori di dominio",
+      "name": "Errori di Dominio",
       "file": "framer-domain-errors.md",
       "subCat": "Installazione di Framer"
     },
@@ -34,7 +44,7 @@
       "subCat": "Installazione di Framer"
     },
     {
-      "name": "Aggiungi sondaggi al tuo sito Framer",
+      "name": "Aggiungi Sondaggi al Tuo Sito Framer",
       "file": "framer-polls.md",
       "subCat": "Sondaggi"
     }

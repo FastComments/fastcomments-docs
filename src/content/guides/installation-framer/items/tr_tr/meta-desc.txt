@@ -1,1 +1,1 @@
-Canlı yorumları bir Framer sitesine gömme bloğu ve Framer'a özgü snippet ile ekleyin, ayrıca widget'ın kesilmesini önleyen yükseklik ayarları.
+Framer sitesine canlı yorumlar eklemek için Framer Marketplace'ten FastComments bileşenini veya bir Embed bloğu ile Framer'e özel snippet'i kullanın.

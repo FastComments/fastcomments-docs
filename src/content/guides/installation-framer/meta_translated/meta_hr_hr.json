@@ -1,37 +1,47 @@
 {
-  "name": "Instalacija Framera",
-  "pageHeader": "Dodajte komentiranje uživo na Framer stranice",
+  "name": "Framer instalacija",
+  "pageHeader": "Dodajte komentare uživo na Framer stranice",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
+      "name": "Instalirajte FastComments komponentu",
+      "file": "framer-component.md",
+      "subCat": "FastComments komponenta"
+    },
+    {
+      "name": "Svojstva komponente",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments komponenta"
+    },
+    {
       "name": "Korak 1: Otvorite uređivač",
       "file": "framer-step-1.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
-      "name": "Korak 2: Dodajte blok za ugrađivanje",
+      "name": "Korak 2: Dodajte Embed blok",
       "file": "framer-step-2.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
-      "name": "Korak 3: Kopirajte i zalijepite FastComments kod specifičan za Framer",
+      "name": "Korak 3: Kopirajte i zalijepite Framer specifičan FastComments kod",
       "file": "framer-step-3.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
       "name": "Korak 4: Prilagodite visinu widgeta i stranice",
       "file": "framer-step-4.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
-      "name": "Greške domene",
+      "name": "Pogreške domene",
       "file": "framer-domain-errors.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Framer instalacija"
     },
     {
       "name": "Prilagodba",
       "file": "framer-customize.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Framer instalacija"
     },
     {
       "name": "Dodajte ankete na svoju Framer stranicu",

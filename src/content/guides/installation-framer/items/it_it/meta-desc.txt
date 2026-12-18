@@ -1,1 +1,1 @@
-Aggiungi commenti in tempo reale a un sito Framer con un blocco embed e lo snippet specifico per Framer, più le impostazioni di altezza che impediscono al widget di essere tagliato.
+Aggiungi commenti live a un sito Framer con il componente FastComments dal Framer Marketplace, oppure con un blocco Embed e lo snippet specifico per Framer.

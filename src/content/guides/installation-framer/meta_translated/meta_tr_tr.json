@@ -1,27 +1,37 @@
 {
   "name": "Framer Kurulumu",
-  "pageHeader": "Framer Sitelerine Canlı Yorum Ekle",
+  "pageHeader": "Framer Sitelerine Canlı Yorumlama Ekleyin",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
-      "name": "Adım 1: Düzenleyiciyi Aç",
+      "name": "FastComments Bileşenini Yükleyin",
+      "file": "framer-component.md",
+      "subCat": "FastComments Bileşeni"
+    },
+    {
+      "name": "Bileşen Özellikleri",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments Bileşeni"
+    },
+    {
+      "name": "Adım 1: Editörü Açın",
       "file": "framer-step-1.md",
-      "subCat": "Framer Kurulumu"
+      "subCat": "Alternatif: Gömme Bloğu"
     },
     {
-      "name": "Adım 2: Gömülü Blok Ekle",
+      "name": "Adım 2: Gömme Bloğu Ekleyin",
       "file": "framer-step-2.md",
-      "subCat": "Framer Kurulumu"
+      "subCat": "Alternatif: Gömme Bloğu"
     },
     {
-      "name": "Adım 3: Framer'e Özel FastComments Kodunu Kopyala ve Yapıştır",
+      "name": "Adım 3: Framer'e Özel FastComments Kodunu Kopyalayıp Yapıştırın",
       "file": "framer-step-3.md",
-      "subCat": "Framer Kurulumu"
+      "subCat": "Alternatif: Gömme Bloğu"
     },
     {
-      "name": "Adım 4: Widget ve Sayfa Yüksekliğini Ayarla",
+      "name": "Adım 4: Widget ve Sayfa Yüksekliğini Ayarlayın",
       "file": "framer-step-4.md",
-      "subCat": "Framer Kurulumu"
+      "subCat": "Alternatif: Gömme Bloğu"
     },
     {
       "name": "Alan Adı Hataları",

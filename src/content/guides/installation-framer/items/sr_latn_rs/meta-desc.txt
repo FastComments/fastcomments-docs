@@ -1,1 +1,1 @@
-Dodajte komentare u realnom vremenu na Framer sajt pomoću embed bloka i Framer‑specifičnog snippet‑a, plus postavke visine koje sprečavaju da se widget iseče.
+Dodajte komentare uživo na Framer sajt pomoću FastComments komponente sa Framer Marketplace-a, ili pomoću Embed bloka i Framer-specifičnog isečka.

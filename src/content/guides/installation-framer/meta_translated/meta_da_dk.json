@@ -1,40 +1,50 @@
 {
-  "name": "Framer-installation",
-  "pageHeader": "Tilføj live-kommentarer til Framer-sider",
+  "name": "Framer Installation",
+  "pageHeader": "Tilføj Live Kommentarer til Framer Sites",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
+      "name": "Installer FastComments-komponenten",
+      "file": "framer-component.md",
+      "subCat": "FastComments-komponent"
+    },
+    {
+      "name": "Komponentegenskaber",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments-komponent"
+    },
+    {
       "name": "Trin 1: Åbn editoren",
       "file": "framer-step-1.md",
-      "subCat": "Framer-installation"
+      "subCat": "Alternativ: Embed-blok"
     },
     {
-      "name": "Trin 2: Tilføj indlejringsblok",
+      "name": "Trin 2: Tilføj Embed-blok",
       "file": "framer-step-2.md",
-      "subCat": "Framer-installation"
+      "subCat": "Alternativ: Embed-blok"
     },
     {
-      "name": "Trin 3: Kopier og indsæt Framer-specifik FastComments-kode",
+      "name": "Trin 3: Kopiér og indsæt Framer-specifik FastComments-kode",
       "file": "framer-step-3.md",
-      "subCat": "Framer-installation"
+      "subCat": "Alternativ: Embed-blok"
     },
     {
-      "name": "Trin 4: Justér widget- og sidehøjde",
+      "name": "Trin 4: Juster widget- og sidehøjde",
       "file": "framer-step-4.md",
-      "subCat": "Framer-installation"
+      "subCat": "Alternativ: Embed-blok"
     },
     {
       "name": "Domænefejl",
       "file": "framer-domain-errors.md",
-      "subCat": "Framer-installation"
+      "subCat": "Framer Installation"
     },
     {
       "name": "Tilpasning",
       "file": "framer-customize.md",
-      "subCat": "Framer-installation"
+      "subCat": "Framer Installation"
     },
     {
-      "name": "Tilføj afstemninger til din Framer-side",
+      "name": "Tilføj afstemninger til dit Framer-site",
       "file": "framer-polls.md",
       "subCat": "Afstemninger"
     }

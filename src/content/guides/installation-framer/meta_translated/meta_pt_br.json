@@ -1,40 +1,50 @@
 {
-  "name": "Instalação do Framer",
-  "pageHeader": "Adicionar Comentários ao Vivo em Sites Framer",
+  "name": "Instalação no Framer",
+  "pageHeader": "Adicione Comentários ao Vivo aos Sites Framer",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
-      "name": "Passo 1: Abrir o Editor",
+      "name": "Instale o Componente FastComments",
+      "file": "framer-component.md",
+      "subCat": "Componente FastComments"
+    },
+    {
+      "name": "Propriedades do Componente",
+      "file": "framer-component-properties.md",
+      "subCat": "Componente FastComments"
+    },
+    {
+      "name": "Passo 1: Abra o Editor",
       "file": "framer-step-1.md",
-      "subCat": "Instalação do Framer"
+      "subCat": "Alternativa: Bloco de Incorporação"
     },
     {
-      "name": "Passo 2: Adicionar Bloco de Incorporação",
+      "name": "Passo 2: Adicione o Bloco de Incorporação",
       "file": "framer-step-2.md",
-      "subCat": "Instalação do Framer"
+      "subCat": "Alternativa: Bloco de Incorporação"
     },
     {
-      "name": "Passo 3: Copiar e Colar o Código FastComments Específico para Framer",
+      "name": "Passo 3: Copie e Cole o Código FastComments Específico para Framer",
       "file": "framer-step-3.md",
-      "subCat": "Instalação do Framer"
+      "subCat": "Alternativa: Bloco de Incorporação"
     },
     {
-      "name": "Passo 4: Ajustar a Altura do Widget e da Página",
+      "name": "Passo 4: Ajuste a Altura do Widget e da Página",
       "file": "framer-step-4.md",
-      "subCat": "Instalação do Framer"
+      "subCat": "Alternativa: Bloco de Incorporação"
     },
     {
       "name": "Erros de Domínio",
       "file": "framer-domain-errors.md",
-      "subCat": "Instalação do Framer"
+      "subCat": "Instalação no Framer"
     },
     {
       "name": "Personalização",
       "file": "framer-customize.md",
-      "subCat": "Instalação do Framer"
+      "subCat": "Instalação no Framer"
     },
     {
-      "name": "Adicionar Enquetes ao Seu Site Framer",
+      "name": "Adicione Enquetes ao Seu Site Framer",
       "file": "framer-polls.md",
       "subCat": "Enquetes"
     }

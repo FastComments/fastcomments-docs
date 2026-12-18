@@ -1,27 +1,37 @@
 {
   "name": "Framer Installatie",
-  "pageHeader": "Live reacties toevoegen aan Framer-sites",
+  "pageHeader": "Voeg Live Reacties Toe aan Framer Sites",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
-      "name": "Stap 1: Open editor",
+      "name": "Installeer de FastComments Component",
+      "file": "framer-component.md",
+      "subCat": "FastComments Component"
+    },
+    {
+      "name": "Componenteigenschappen",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments Component"
+    },
+    {
+      "name": "Stap 1: Open de Editor",
       "file": "framer-step-1.md",
-      "subCat": "Framer Installatie"
+      "subCat": "Alternatief: Embed-blok"
     },
     {
-      "name": "Stap 2: Voeg embed-blok toe",
+      "name": "Stap 2: Voeg een Embed-blok Toe",
       "file": "framer-step-2.md",
-      "subCat": "Framer Installatie"
+      "subCat": "Alternatief: Embed-blok"
     },
     {
-      "name": "Stap 3: Kopieer en plak Framer-specifieke FastComments-code",
+      "name": "Stap 3: Kopieer en Plak de Framer-specifieke FastComments Code",
       "file": "framer-step-3.md",
-      "subCat": "Framer Installatie"
+      "subCat": "Alternatief: Embed-blok"
     },
     {
-      "name": "Stap 4: Pas widget- en paginahoogte aan",
+      "name": "Stap 4: Pas de Widget- en Paginahoogte Aan",
       "file": "framer-step-4.md",
-      "subCat": "Framer Installatie"
+      "subCat": "Alternatief: Embed-blok"
     },
     {
       "name": "Domeinfouten",
@@ -34,7 +44,7 @@
       "subCat": "Framer Installatie"
     },
     {
-      "name": "Voeg polls toe aan je Framer-site",
+      "name": "Voeg Polls Toe aan Je Framer Site",
       "file": "framer-polls.md",
       "subCat": "Polls"
     }

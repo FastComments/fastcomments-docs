@@ -4,24 +4,34 @@
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
+      "name": "FastComments कंपोनेंट इंस्टॉल करें",
+      "file": "framer-component.md",
+      "subCat": "FastComments कंपोनेंट"
+    },
+    {
+      "name": "कंपोनेंट प्रॉपर्टीज़",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments कंपोनेंट"
+    },
+    {
       "name": "चरण 1: एडिटर खोलें",
       "file": "framer-step-1.md",
-      "subCat": "Framer इंस्टॉलेशन"
+      "subCat": "विकल्प: एम्बेड ब्लॉक"
     },
     {
       "name": "चरण 2: एम्बेड ब्लॉक जोड़ें",
       "file": "framer-step-2.md",
-      "subCat": "Framer इंस्टॉलेशन"
+      "subCat": "विकल्प: एम्बेड ब्लॉक"
     },
     {
       "name": "चरण 3: Framer-विशिष्ट FastComments कोड कॉपी और पेस्ट करें",
       "file": "framer-step-3.md",
-      "subCat": "Framer इंस्टॉलेशन"
+      "subCat": "विकल्प: एम्बेड ब्लॉक"
     },
     {
-      "name": "चरण 4: विजेट और पेज की ऊंचाई समायोजित करें",
+      "name": "चरण 4: विजेट और पेज की ऊँचाई समायोजित करें",
       "file": "framer-step-4.md",
-      "subCat": "Framer इंस्टॉलेशन"
+      "subCat": "विकल्प: एम्बेड ब्लॉक"
     },
     {
       "name": "डोमेन त्रुटियाँ",
@@ -29,7 +39,7 @@
       "subCat": "Framer इंस्टॉलेशन"
     },
     {
-      "name": "अनुकूलन",
+      "name": "कस्टमाइज़ेशन",
       "file": "framer-customize.md",
       "subCat": "Framer इंस्टॉलेशन"
     },

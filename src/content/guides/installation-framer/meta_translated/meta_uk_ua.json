@@ -1,27 +1,37 @@
 {
   "name": "Встановлення Framer",
-  "pageHeader": "Додати живі коментарі до сайтів Framer",
+  "pageHeader": "Додайте коментування в реальному часі на сайти Framer",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
-      "name": "Крок 1: Відкрити редактор",
+      "name": "Встановіть компонент FastComments",
+      "file": "framer-component.md",
+      "subCat": "Компонент FastComments"
+    },
+    {
+      "name": "Властивості компонента",
+      "file": "framer-component-properties.md",
+      "subCat": "Компонент FastComments"
+    },
+    {
+      "name": "Крок 1: Відкрийте редактор",
       "file": "framer-step-1.md",
-      "subCat": "Встановлення Framer"
+      "subCat": "Альтернатива: блок вбудовування"
     },
     {
-      "name": "Крок 2: Додати блок вбудовування",
+      "name": "Крок 2: Додайте блок вбудовування",
       "file": "framer-step-2.md",
-      "subCat": "Встановлення Framer"
+      "subCat": "Альтернатива: блок вбудовування"
     },
     {
-      "name": "Крок 3: Скопіювати та вставити код FastComments, специфічний для Framer",
+      "name": "Крок 3: Скопіюйте та вставте код FastComments для Framer",
       "file": "framer-step-3.md",
-      "subCat": "Встановлення Framer"
+      "subCat": "Альтернатива: блок вбудовування"
     },
     {
-      "name": "Крок 4: Налаштувати висоту віджета та сторінки",
+      "name": "Крок 4: Налаштуйте висоту віджета та сторінки",
       "file": "framer-step-4.md",
-      "subCat": "Встановлення Framer"
+      "subCat": "Альтернатива: блок вбудовування"
     },
     {
       "name": "Помилки домену",
@@ -34,7 +44,7 @@
       "subCat": "Встановлення Framer"
     },
     {
-      "name": "Додати опитування до вашого сайту Framer",
+      "name": "Додайте опитування на свій сайт Framer",
       "file": "framer-polls.md",
       "subCat": "Опитування"
     }

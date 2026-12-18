@@ -1,1 +1,1 @@
-Dodajte žive komentarje na Framer spletno mesto z vdelanim blokom in Framer‑specifičnim izrezkom, ter nastavitvami višine, ki preprečijo, da bi se pripomoček odrezal.
+Dodajte komentarje v živo na Framer spletno stran s komponento FastComments iz Framer Marketplace ali z Embed blokom in Framer-specifičnim odrezkom.

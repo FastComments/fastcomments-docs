@@ -1,40 +1,50 @@
 {
-  "name": "Instalacija Framera",
-  "pageHeader": "Dodajte live komentarisanje na Framer sajtove",
+  "name": "Instalacija za Framer",
+  "pageHeader": "Dodajte komentare uživo na Framer sajtove",
   "icon": "3rd-party-products/framer.png",
   "itemsOrdered": [
     {
-      "name": "Korak 1: Otvorite uređivač",
-      "file": "framer-step-1.md",
-      "subCat": "Instalacija Framera"
+      "name": "Instalirajte FastComments komponentu",
+      "file": "framer-component.md",
+      "subCat": "FastComments komponenta"
     },
     {
-      "name": "Korak 2: Dodajte ugrađeni blok",
+      "name": "Svojstva komponente",
+      "file": "framer-component-properties.md",
+      "subCat": "FastComments komponenta"
+    },
+    {
+      "name": "Korak 1: Otvorite Editor",
+      "file": "framer-step-1.md",
+      "subCat": "Alternativa: Embed blok"
+    },
+    {
+      "name": "Korak 2: Dodajte Embed blok",
       "file": "framer-step-2.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
       "name": "Korak 3: Kopirajte i nalepite FastComments kod specifičan za Framer",
       "file": "framer-step-3.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
-      "name": "Korak 4: Podesite visinu widgeta i stranice",
+      "name": "Korak 4: Podesite visinu vidžeta i stranice",
       "file": "framer-step-4.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Alternativa: Embed blok"
     },
     {
-      "name": "Greške domena",
+      "name": "Greške vezane za domen",
       "file": "framer-domain-errors.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Instalacija za Framer"
     },
     {
       "name": "Prilagođavanje",
       "file": "framer-customize.md",
-      "subCat": "Instalacija Framera"
+      "subCat": "Instalacija za Framer"
     },
     {
-      "name": "Dodajte ankete na vaš Framer sajt",
+      "name": "Dodajte ankete na svoj Framer sajt",
       "file": "framer-polls.md",
       "subCat": "Ankete"
     }
