@@ -1,31 +1,33 @@
-#### LTI 設定に移動
+#### LTI設定への移動
 
-次のページにアクセスしてください: <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">あなたの FastComments LTI 設定</a>。
+<a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">FastComments LTI設定ページ</a>にアクセスしてください。
 
-セットアップページは、各ステップを案内するウィザードを使用します。**Step 1: Create** から開始します。
+セットアップページでは、各ステップを案内するウィザード形式になっています。最初は**ステップ1: 作成**から始まります。
 
-#### 新しい LTI 設定を作成
+#### 新しいLTI設定の作成
 
-次の項目を入力してください:
+以下のフィールドに入力してください:
 
-- **Configuration Name** - この設定を識別するための任意のラベル（複数の Canvas インスタンスを接続する場合に便利です）。
-- **Platform URL** - あなたの Canvas インスタンスの URL（例: `https://yourschool.instructure.com`）。この項目は必須です。
+- **設定名** - この設定を識別するための任意のラベル(複数のCanvasインスタンスを接続する場合に便利です)。
+- **プラットフォームURL** - お使いのCanvasインスタンスのURL(例: `https://yourschool.instructure.com`)。このフィールドは必須です。
 
-#### 配置を選択
+#### 配置(Placements)の選択
 
-Platform URL の下で、FastComments を Canvas コースのどこに表示するかを選択できます。両方の配置はデフォルトで有効になっています:
+プラットフォームURLの下で、FastCommentsをCanvasコース内のどこに表示するかを選択できます。両方の配置がデフォルトで有効になっています:
 
-- **Assignment View** - コメントが課題の下に自動的に表示されます。
-- **Rich Content Editor Button** - 教員はリッチコンテンツエディタのツールバーのボタンを使って、Pages、Quizzes、Announcements に FastComments を埋め込むことができます。
+- **課題ビュー** - 課題の下に自動的にコメントが表示されます。
+- **リッチコンテンツエディターボタン** - 教員はリッチコンテンツエディターのツールバーボタンを使用して、ページ、クイズ、お知らせにFastCommentsを埋め込むことができます。
 
-いずれか一方、または両方を有効にできます。少なくとも一つの配置を有効にする必要があります。
+一方または両方を有効にできます。少なくとも1つの配置を有効にする必要があります。
 
-**Create Configuration** をクリックします。
+FastCommentsは、モジュールアイテムとしても常に利用可能です(**モジュール > + > 外部ツール**)。これが、教員がCollab Chatリーディングを追加する一般的な方法です。[コメントスタイル](#canvas-lms-commenting-styles)を参照してください。
 
-#### 構成 URL をコピー
+**設定を作成**をクリックします。
 
-構成を作成すると、ウィザードは **Step 2: Connect** に進みます。ページ上部に目立つ **Configuration URL** が表示され、**Copy** ボタンがあります。
+#### 設定URLのコピー
 
-この URL をコピーしてください。次の手順で Canvas に Developer Key を作成する際に必要になります。
+設定を作成すると、ウィザードは**ステップ2: 接続**に進みます。ページの上部に目立つ**設定URL**が表示され、**コピー**ボタンが付いています。
 
-ページには、Canvas での操作手順（番号つき）と、取得後に入力する **Client ID** および任意の **Deployment ID** のフィールドも表示されます。
+このURLをコピーしてください。次のステップでCanvasにデベロッパーキーを作成する際に必要になります。
+
+このページには、Canvas上で行うべき操作の番号付き手順も表示されており、**クライアントID**と任意の**デプロイメントID**を入力するフィールドもあります。

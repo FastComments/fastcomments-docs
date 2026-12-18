@@ -1,6 +1,6 @@
-1. גש אל <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">תצורת LTI של FastComments שלך</a>.
-2. הזן **שם תצורה** ואת **URL של הפלטפורמה** שלך (למשל `https://yourschool.instructure.com`). בחר אילו **מיקומים** לאפשר (תצוגת מטלה ו/או כפתור העורך — שניהם מופעלים כברירת מחדל). לחץ על **צור תצורה**. האשף מתקדם לשלב 2 ומציג את **URL התצורה** שלך.
-3. ב-Canvas, עבור אל **Admin > Developer Keys > + Developer Key > LTI Key**. הגדר את **Method** ל-"Enter URL" והדבק את כתובת ה-URL של התצורה. שמור את המפתח, לאחר מכן הגדר את **State** ל-**ON** ולחץ על **Allow** כאשר תתבקש.
-4. העתק את מספר **Client ID** מטבלת Developer Keys ב-Canvas. חזור ל-FastComments, הדבק אותו בשדה **Client ID** ולחץ על **Save & Continue**.
-5. סקור את סיכום התצורה ולחץ על **Enable Integration** כדי להפעיל את האינטגרציה.
-6. התקן את ה-External App ב-Canvas (**Admin > Settings > Apps > + App > By Client ID**). התגובות יופיעו אוטומטית מתחת למטלות, ומרצים יוכלו להטמיע את FastComments בדפים, בחידונים ובהודעות דרך כפתור בסרגל הכלים של Rich Content Editor.
+1. עברו אל <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">הגדרות ה-LTI של FastComments שלכם</a>.
+2. הזינו **שם תצורה (Configuration Name)** ואת **כתובת ה-URL של הפלטפורמה (Platform URL)** שלכם (לדוגמה `https://yourschool.instructure.com`). בחרו אילו **Placements** להפעיל (Assignment View ו/או Editor Button, שניהם מופעלים כברירת מחדל; הוספת FastComments כפריט מודול זמינה תמיד). לחצו על **Create Configuration**. האשף יתקדם לשלב 2 ויציג את **כתובת ה-URL של התצורה (Configuration URL)** שלכם.
+3. ב-Canvas, עברו אל **Admin > Developer Keys > + Developer Key > LTI Key**. הגדירו את **Method** ל-"Enter URL" והדביקו את כתובת ה-URL של התצורה. שמרו את המפתח, ואז הגדירו את ה-**State** שלו ל-**ON** ולחצו על **Allow** כאשר תתבקשו.
+4. העתיקו את מספר **Client ID** מטבלת ה-Developer Keys ב-Canvas. חזרו אל FastComments, הדביקו אותו בשדה **Client ID** ולחצו על **Save & Continue**.
+5. סקרו את סיכום התצורה ולחצו על **Enable Integration** כדי לצאת לאוויר.
+6. התקינו את האפליקציה החיצונית ב-Canvas (**Admin > Settings > Apps > + App > By Client ID**). תגובות יופיעו באופן אוטומטי מתחת למטלות. מורים יכולים להוסיף FastComments לדפים (Pages), חידונים (Quizzes) והכרזות (Announcements) באמצעות כפתור סרגל הכלים של עורך התוכן העשיר (Rich Content Editor), או כפריט מודול, תוך בחירה בכל פעם בין תגובות בשרשור (threaded Comments) לבין צ'אט שיתופי (Collab Chat).

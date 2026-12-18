@@ -1,6 +1,6 @@
-1. Go to <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">귀하의 FastComments LTI 구성</a>.
-2. **Configuration Name**과 **Platform URL**을 입력하세요 (예: `https://yourschool.instructure.com`). 활성화할 **Placements**를 선택하세요 (Assignment View 및/또는 Editor Button — 둘 다 기본적으로 켜져 있습니다). **Create Configuration**을 클릭하세요. 마법사가 2단계로 진행되며 **Configuration URL**을 표시합니다.
-3. Canvas에서 **Admin > Developer Keys > + Developer Key > LTI Key**로 이동합니다. **Method**를 "Enter URL"로 설정하고 구성 URL을 붙여넣습니다. 키를 저장한 다음 **State**를 **ON**으로 설정하고 요청 시 **Allow**를 클릭하세요.
-4. Canvas의 Developer Keys 표에서 **Client ID** 번호를 복사합니다. FastComments로 돌아가 **Client ID** 필드에 붙여넣고 **Save & Continue**를 클릭하세요.
-5. 구성 요약을 검토한 후 **Enable Integration**을 클릭하여 활성화합니다.
-6. Canvas에 External App을 설치합니다 (**Admin > Settings > Apps > + App > By Client ID**). 댓글은 과제 아래에 자동으로 표시되며, 강사는 Rich Content Editor 도구 모음 버튼을 통해 Pages, Quizzes, 및 Announcements에 FastComments를 삽입할 수 있습니다.
+1. <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">FastComments LTI 설정</a> 페이지로 이동합니다.
+2. **구성 이름(Configuration Name)**과 **플랫폼 URL**(예: `https://yourschool.instructure.com`)을 입력합니다. 활성화할 **배치(Placements)**를 선택합니다(Assignment View 및/또는 Editor Button, 기본적으로 둘 다 활성화되어 있음; 모듈 항목으로 FastComments 추가는 항상 사용 가능). **Create Configuration**을 클릭합니다. 마법사가 2단계로 진행되며 **구성 URL(Configuration URL)**이 표시됩니다.
+3. Canvas에서 **Admin > Developer Keys > + Developer Key > LTI Key**로 이동합니다. **Method**를 "Enter URL"로 설정하고 구성 URL을 붙여넣습니다. 키를 저장한 후, **State**를 **ON**으로 설정하고 프롬프트가 표시되면 **Allow**를 클릭합니다.
+4. Canvas의 Developer Keys 테이블에서 **Client ID** 번호를 복사합니다. FastComments로 돌아가서 **Client ID** 필드에 붙여넣고 **Save & Continue**를 클릭합니다.
+5. 구성 요약을 검토하고 **Enable Integration**을 클릭하여 라이브로 전환합니다.
+6. Canvas에 External App을 설치합니다(**Admin > Settings > Apps > + App > By Client ID**). 과제 아래에 댓글이 자동으로 표시됩니다. 강사는 Rich Content Editor 툴바 버튼을 통해 Pages, Quizzes, Announcements에 FastComments를 추가하거나, 모듈 항목으로 추가할 수 있으며, 매번 스레드 댓글(Comments) 또는 Collab Chat 읽기를 선택할 수 있습니다.

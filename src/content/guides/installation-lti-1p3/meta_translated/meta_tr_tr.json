@@ -1,6 +1,6 @@
 {
   "name": "LMS Kurulumu (LTI 1.3)",
-  "pageHeader": "LTI 1.3 aracılığıyla LMS'nize Yorum Ekleyin",
+  "pageHeader": "LTI 1.3 ile LMS'nize Yorumlar Ekleyin",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
@@ -19,62 +19,67 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Kayıt URL'si Oluştur",
+      "name": "Kayıt URL'si Oluşturun",
       "file": "lti-generate-url.md",
       "subCat": "FastComments Kurulumu"
     },
     {
-      "name": "D2L Brightspace'te Kayıt Ol",
+      "name": "D2L Brightspace'de Kayıt Yapın",
       "file": "lti-register-d2l.md",
-      "subCat": "Aracı Kaydet"
+      "subCat": "Aracı Kaydedin"
     },
     {
-      "name": "Moodle'da Kayıt Ol",
+      "name": "Moodle'da Kayıt Yapın",
       "file": "lti-register-moodle.md",
-      "subCat": "Aracı Kaydet"
+      "subCat": "Aracı Kaydedin"
     },
     {
-      "name": "Blackboard Learn'de Kayıt Ol",
+      "name": "Blackboard Learn'de Kayıt Yapın",
       "file": "lti-register-blackboard.md",
-      "subCat": "Aracı Kaydet"
+      "subCat": "Aracı Kaydedin"
     },
     {
-      "name": "Sakai veya Schoology'de Kayıt Ol",
+      "name": "Sakai veya Schoology'de Kayıt Yapın",
       "file": "lti-register-other.md",
-      "subCat": "Aracı Kaydet"
+      "subCat": "Aracı Kaydedin"
     },
     {
-      "name": "D2L Kurs İçeriğine Ekle",
+      "name": "D2L Ders İçeriğine Ekleyin",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Bir Kursa Ekle"
+      "subCat": "Derse Ekleyin"
     },
     {
-      "name": "Moodle Kurs İçeriğine Ekle",
+      "name": "Moodle Ders İçeriğine Ekleyin",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Bir Kursa Ekle"
+      "subCat": "Derse Ekleyin"
     },
     {
-      "name": "Blackboard Kurs İçeriğine Ekle",
+      "name": "Blackboard Ders İçeriğine Ekleyin",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Bir Kursa Ekle"
+      "subCat": "Derse Ekleyin"
     },
     {
-      "name": "Sakai veya Schoology Kurs İçeriğine Ekle",
+      "name": "Sakai veya Schoology Ders İçeriğine Ekleyin",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Bir Kursa Ekle"
+      "subCat": "Derse Ekleyin"
+    },
+    {
+      "name": "Yorumlama Stilleri",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Aracı Kullanın"
     },
     {
       "name": "Sorun Giderme",
       "file": "lti-troubleshooting.md",
-      "subCat": "Aracı Kullanma"
+      "subCat": "Aracı Kullanın"
     },
     {
-      "name": "En Az Yetki ve Veri Azaltma",
+      "name": "En Az Ayrıcalık & Veri Küçültme",
       "file": "lti-least-privilege.md",
-      "subCat": "Güvenlik ve Uyumluluk"
+      "subCat": "Güvenlik & Uyumluluk"
     },
     {
-      "name": "LMS Kursunuza Anket Ekleyin",
+      "name": "LMS Dersinize Anketler Ekleyin",
       "file": "lti-polls.md",
       "subCat": "Anketler"
     }

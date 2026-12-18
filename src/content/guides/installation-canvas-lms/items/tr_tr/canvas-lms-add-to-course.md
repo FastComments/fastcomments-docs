@@ -1,32 +1,47 @@
-#### Yorumların Kurslarınızda Nasıl Göründüğü
+#### Yorumların Derslerinizde Nasıl Göründüğü
 
-LTI entegrasyonu etkinleştirildiğinde ve Harici Uygulama yüklendiğinde, FastComments yapılandırdığınız yerleştirmelere göre otomatik olarak çalışır:
+LTI entegrasyonu etkinleştirildikten ve External App yüklendikten sonra, FastComments yapılandırdığınız yerleşimlere göre otomatik olarak çalışır:
 
-#### Ödev Görünümü
+#### Assignment View
 
-Eğer **Assignment View** yerleştirmesi etkinse, yorumlar kurs içindeki her ödevin altında otomatik olarak görünür. Öğrenciler ve eğitmenler bir ödevi görüntülediklerinde bir konu başlıklı yorum bölümü görürler — ödev başına ekstra bir kurulum gerekmez.
+**Assignment View** yerleşimi etkinse, yorumlar dersteki her ödevin altında otomatik olarak görünür. Öğrenciler ve eğitmenler bir ödevi görüntülediklerinde dişli yorum bölümünü görür. Ödev başına ek kurulum gerekmez.
 
-Her ödev kendi ayrı yorum konusuna sahiptir.
+Her ödev kendi ayrı yorum dizisini alır.
 
-#### Zengin İçerik Düzenleyici Düğmesi
+#### Rich Content Editor Button
 
-Eğer **Editor Button** yerleştirmesi etkinse, eğitmenler FastComments'i Zengin İçerik Düzenleyicisi kullanan herhangi bir içeriğe gömebilirler:
+**Editor Button** yerleşimi etkinse, eğitmenler Rich Content Editor kullanan herhangi bir içeriğe FastComments ekleyebilir:
 
-1. **Sayfa**, **Quiz** veya **Duyuru** düzenleyin.  
-2. Zengin İçerik Düzenleyicisi araç çubuğunda, **FastComments** düğmesine tıklayın.  
-3. FastComments otomatik olarak içeriğe gömülür.  
-4. Sayfayı kaydedin.
+1. Bir **Page**, **Quiz** veya **Announcement** düzenleyin.
+2. Rich Content Editor araç çubuğunda **FastComments** düğmesine tıklayın.
+3. Bir yorumlama stili seçin: **Comments**, **Collab Chat** veya **Collab Chat + Comments**. Collab Chat stilleri için okumaya bir başlık verin ve metnini yapıştırın. Bkz. [Commenting Styles](#canvas-lms-commenting-styles).
+4. **Add** düğmesine tıklayın. FastComments içeriğe gömülür.
+5. Sayfayı kaydedin.
 
-Öğrenciler sayfayı görüntülediğinde, gömülü FastComments widget'ı o sayfaya özgü bir yorum konusuyla yüklenir.
+Öğrenciler sayfayı görüntülediğinde, gömülü FastComments o sayfaya özgü bir diziyle yüklenir.
+
+#### Modules
+
+Eğitmenler FastComments'ı bir modül öğesi olarak da ekleyebilir; bu, Collab Chat okuması atamanın olağan yoludur:
+
+1. Dersin **Modules** sayfasını açın.
+2. Bir öğe eklemek için modül üzerindeki **+** düğmesine tıklayın ve **External Tool** seçeneğini seçin.
+3. Listede **FastComments** düğmesine tıklayın.
+4. Bir yorumlama stili seçin ve Collab Chat için okumaya bir başlık verip metnini yapıştırın. **Add** düğmesine tıklayın.
+5. **Add Item** düğmesine tıklayın. Öğrencilerin görmesine hazır olduğunuzda öğeyi yayınlayın.
+
+Canvas, modül öğesinin sayfa başlığını okumanın başlığından alır. Öğrenciler öğeyi açar ve okumayı, ona bağlı Collab Chat ile birlikte görür.
+
+**FastComments, External Tool altında listelenmiyor mu?** Modül öğesi yerleşimi Aralık 2026'da eklendi. Canvas, bir aracın yerleşimlerini Developer Key kaydedildiğinde okur; bu tarihten önce oluşturulan anahtarlar yalnızca Assignment View ve Editor Button yerleşimlerini sunar. Bir Canvas yöneticisi, **Admin > Developer Keys** bölümünü açarak, FastComments anahtarını düzenleyerek ve yeniden kaydederek (böylece Canvas yapılandırmayı Configuration URL'nizden yeniden yükler) bunu ekleyebilir. FastComments bu tarihten önce Dynamic Registration ile yüklendiyse, yerleşimi eklemenize yardımcı olmamız için <a href="https://fastcomments.com/auth/my-account/help" target="_blank">bize ulaşın</a>. Bu arada, Editor Button zaten her yorumlama stilini sunmaktadır.
 
 #### Otomatik SSO
 
-Her iki yerleştirmede de, öğrenciler Canvas hesaplarıyla otomatik olarak oturum açar. İsimler, e-posta adresleri ve avatarlar LTI başlatmasıyla senkronize edilir, ayrı bir giriş gerekmez.
+Her yerleşimde öğrenciler Canvas hesapları aracılığıyla otomatik olarak oturum açar. Adlar, e-postalar ve avatarlar LTI launch üzerinden senkronize edilir; ayrı bir oturum açma gerekmez.
 
-#### Genel Erişimi Kapatma (Önerilir)
+#### Genel Erişimi Kilitleyin (Önerilir)
 
-Varsayılan olarak, FastComments yorum verileri herkese açık olarak okunabilir. Bir konunun URL'sini veya API uç noktasını tahmin edebilen herkes, Canvas dışındaki durumlarda bile yorumları görebilir. Kurs tartışmaları için muhtemelen görüntülemeyi yalnızca kayıtlı öğrencilere sınırlamak istersiniz.
+Varsayılan olarak, FastComments yorum verileri herkese açık şekilde okunabilir. Bir dizinin URL'sini veya API uç noktasını tahmin edebilen herkes, Canvas dışında bile yorumlarını görüntüleyebilir. Ders tartışmaları için görüntülemeyi neredeyse kesinlikle yalnızca kayıtlı öğrencilerle sınırlamak istersiniz.
 
-<a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget özelleştirme sayfası</a>nı açın ve **Require SSO To View Comments** etkinleştirilmiş bir kural oluşturun, ardından güvenlik seviyesini **Secure SSO** olarak ayarlayın, böylece konular yalnızca imzalı LTI başlatmasıyla yüklenebilir.
+<a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget özelleştirme sayfanızı</a> açın ve **Require SSO To View Comments** etkinleştirilmiş bir kural oluşturun, ardından güvenlik düzeyini **Secure SSO** olarak ayarlayın; böylece diziler yalnızca imzalı LTI launch üzerinden yüklenebilir.
 
-Tam kılavuz için [Tek Oturum Açma ile Yorum Konularını Koruma](/guide-customizations-and-configuration.html#sso-require-to-view-comments) sayfasına bakın, kuralı tek bir alan adı veya sayfaya nasıl uygulayacağınızı da içerir.
+Kuralın tek bir alan adına veya sayfaya nasıl kapsamlandırılacağı dahil, tam rehber için bkz. [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments).

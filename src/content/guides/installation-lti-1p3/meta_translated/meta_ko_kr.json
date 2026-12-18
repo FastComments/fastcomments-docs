@@ -44,24 +44,29 @@
       "subCat": "도구 등록"
     },
     {
-      "name": "D2L 코스 콘텐츠에 추가",
+      "name": "D2L 강의 콘텐츠에 추가",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "코스에 추가"
+      "subCat": "강의에 추가"
     },
     {
-      "name": "Moodle 코스 콘텐츠에 추가",
+      "name": "Moodle 강의 콘텐츠에 추가",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "코스에 추가"
+      "subCat": "강의에 추가"
     },
     {
-      "name": "Blackboard 코스 콘텐츠에 추가",
+      "name": "Blackboard 강의 콘텐츠에 추가",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "코스에 추가"
+      "subCat": "강의에 추가"
     },
     {
-      "name": "Sakai 또는 Schoology 코스 콘텐츠에 추가",
+      "name": "Sakai 또는 Schoology 강의 콘텐츠에 추가",
       "file": "lti-other-add-to-course.md",
-      "subCat": "코스에 추가"
+      "subCat": "강의에 추가"
+    },
+    {
+      "name": "댓글 스타일",
+      "file": "lti-commenting-styles.md",
+      "subCat": "도구 사용"
     },
     {
       "name": "문제 해결",
@@ -74,7 +79,7 @@
       "subCat": "보안 및 규정 준수"
     },
     {
-      "name": "LMS 코스에 설문 추가",
+      "name": "LMS 강의에 설문 추가",
       "file": "lti-polls.md",
       "subCat": "설문"
     }

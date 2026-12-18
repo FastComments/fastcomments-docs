@@ -1,8 +1,8 @@
-FastComments se integrira s Canvas LMS-om putem standarda LTI 1.3. Time se vašim Canvas tečajevima dodaju komentiranje uživo i suradnički chat - bez potrebe za instalacijom dodatka na vaš poslužitelj.
+FastComments se integrira s Canvas LMS putem LTI 1.3 standarda. Time se dodaje komentiranje u stvarnom vremenu i Collab Chat izravno u vaše Canvas tečajeve - bez instalacije dodatka na vašem poslužitelju.
 
 <div class="screenshot white-bg">
-    <div class="title">Primjer komentara u tečaju</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-moodle-course-comments.png" alt="Komentari FastComments na Canvas LMS tečaju" />
+    <div class="title">Komentari ispod Canvas zadatka</div>
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-canvas-assignment-comments.png" alt="FastComments nitkani komentari ispod zadatka u Canvas LMS" />
 </div>
 
-Komentari se pojavljuju automatski ispod zadataka, a instruktori mogu ugrađivati FastComments u Stranice, Kvizove i Obavijesti putem Uređivača bogatog sadržaja. SSO se automatski rješava putem LTI pokretanja - studenti komentiraju koristeći svoje Canvas račune bez zasebne prijave. Integracija podržava razgranate komentare, suradnički chat u stvarnom vremenu s isticanjem teksta i automatsko mapiranje uloga.
+Komentari se automatski pojavljuju ispod zadataka. Nastavnici također mogu dodati FastComments na Stranice, Kvizove, Najave i Module te svaki put odabrati stil komentiranja: nitkane Komentare ili Collab Chat, gdje studenti ističu odlomke teksta i raspravljaju o njima odmah uz tekst. SSO se automatski obrađuje putem LTI pokretanja - studenti komentiraju sa svojim Canvas računima bez odvojenog prijave, a Canvas uloge mapiraju se na FastComments uloge.

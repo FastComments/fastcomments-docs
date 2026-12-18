@@ -1,129 +1,129 @@
-Ta stran pokriva dodajanje FastComments v tečaj Brightspace potem, ko je skrbnik registriral orodje in ustvaril nameščanje (deployment). Če orodje še ni registrirano, si najprej oglejte vodnik za registracijo D2L.
+Ta stran opisuje dodajanje FastComments v tečaj Brightspace, potem ko je skrbnik registriral orodje in ustvaril namestitev (deployment). Če orodje še ni registrirano, si najprej oglejte vodič za registracijo D2L.
 
 <div class="screenshot white-bg">
     <div class="title">FastComments vgrajen kot tema enote v Brightspace</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments running inside a Brightspace unit, showing threaded comments and an @-mention picker" />
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments znotraj enote v Brightspace, prikazani so nitkasti komentarji in izbirnik @-omenjanj" />
 </div>
 
-Brightspace ponuja dve izkušnji ustvarjanja vsebine: **Klasična vsebina** in **Nova izkušnja vsebine** (imenovana tudi **Lessons**). Oba omogočata FastComments, vendar se poti v meniju razlikujejo. Vsak razdelek spodaj obravnava obe, kjer se razlikujeta.
+Brightspace ponuja dve izkušnji urejanja vsebine: **Classic Content** in **New Content Experience** (imenovana tudi **Lessons**). Obe podpirata FastComments, a se poti v meniju razlikujejo. Spodnji razdelki pokrivajo obe, kjer se razlikujejo.
 
-#### Poiščite orodje FastComments
+#### Iskanje orodja FastComments
 
-Orodje FastComments se prikaže na dveh mestih v urejevalniku vsebine tečaja:
+Orodje FastComments se pojavi na dveh mestih v urejevalniku vsebine tečaja:
 
-1. Izbirnik dejavnosti, do katerega pridete iz gumba **Dodaj obstoječe** modula/enote (v starejših različicah Brightspace označeno kot **Add Existing Activities**). FastComments se v novejših gradah Brightspace prikaže neposredno v izbirniku; v starejših različicah je v podmeniju **External Learning Tools**. Vsaka pot doda FastComments kot samostojno temo.
-2. Pogovorno okno **Vstavi vsebino** znotraj HTML urejevalnika, pod **LTI Advantage**. To vgradi FastComments inline v HTML temo preko LTI deep linking toka.
+1. Izbirnik dejavnosti, do katerega pridete prek gumba **Add Existing** pri modulu/enoti (v starejših različicah Brightspace označen kot **Add Existing Activities**). V trenutnih različicah Brightspace se FastComments prikaže neposredno v izbirniku; starejše različice ga imajo v podmeniju **External Learning Tools**. Obe poti dodata FastComments kot samostojno temo.
+2. Pogovorno okno **Insert Stuff** v urejevalniku HTML, pod **LTI Advantage**. To vgradi FastComments v sredino teme HTML prek poteka LTI deep linking.
 
-Če se FastComments ne prikaže v nobenem izbirniku, nameščanje ni omogočeno za org enoto, ki drži tečaj. Prosite svojega skrbnika Brightspace, naj odpre **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments tool > **View Deployments**, odpre deployment in doda org enoto tečaja (ali nadrejeno org enoto) pod **Org Units**.
+Če se FastComments ne prikaže v nobenem izbirniku, namestitev ni omogočena za organizacijsko enoto, ki vsebuje tečaj. Prosite skrbnika Brightspace, da odpre **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > orodje FastComments > **View Deployments**, odpre namestitev in pod **Org Units** doda organizacijsko enoto tečaja (ali starševsko organizacijsko enoto).
 
-#### Dodajte FastComments kot temo v modul
+#### Dodajanje FastComments kot teme v modul
 
-Klasična vsebina:
+Classic Content:
 
-1. Odprite tečaj in kliknite **Vsebina** v navigacijski vrstici.
-2. Izberite modul, ki naj vsebuje razpravo (ali ga ustvarite preko **Dodaj modul**).
-3. Kliknite **Dodaj obstoječe** (starejši Brightspace: **Add Existing Activities** > **External Learning Tools**).
+1. Odprite tečaj in v navigacijski vrstici kliknite **Content**.
+2. Izberite modul, v katerem naj bo razprava (ali ustvarite novega prek **Add a module**).
+3. Kliknite **Add Existing** (starejši Brightspace: **Add Existing Activities** > **External Learning Tools**).
 4. V izbirniku kliknite **FastComments**. Brightspace ustvari temo v modulu in vas vrne v pogled vsebine.
-5. Kliknite novo temo. Preimenujte jo v nekaj opisnega, na primer `FastComments Discussion` z uporabo urejevalnika naslova v vrstici.
+5. Kliknite novo temo. Preimenujte jo v nekaj opisnega, npr. `FastComments Discussion`, z uporabo vgrajenega urejevalnika naslova.
 
-Nova izkušnja vsebine (Lessons):
+New Content Experience (Lessons):
 
-1. Odprite tečaj in kliknite **Vsebina**.
-2. Odprite enoto in lekcijo, ki naj vsebujeta razpravo.
-3. Kliknite **Dodaj** > **Obstoječa dejavnost** in izberite **FastComments** (starejši Brightspace: gnezdi se pod **External Learning Tools**).
-4. Dejavnost se doda v lekcijo.
+1. Odprite tečaj in kliknite **Content**.
+2. Odprite enoto in lekcijo, v kateri naj bo razprava.
+3. Kliknite **Add** > **Existing Activity** in izberite **FastComments** (starejši Brightspace: vgnezdeno pod **External Learning Tools**).
+4. Dejavnost je dodana v lekcijo.
 5. Kliknite naslov dejavnosti, da jo preimenujete.
 
-Prvič, ko kateri koli uporabnik (inštruktor ali študent) odpre temo, FastComments inicializira nit za to povezavo vira. Nit je vezana na ID resource link, zato preimenovanje ali premikanje teme ne spremeni, katera nit se naloži.
+Ko kateri koli uporabnik (učitelj ali študent) prvič odpre temo, FastComments inicializira nit za ta vir (resource link). Nit je vezana na ID vira, zato preimenovanje ali premikanje teme ne spremeni, katera nit se naloži.
 
-#### Vgradite FastComments inline v HTML temo
+#### Vgrajevanje FastComments v sredino teme HTML
 
-Uporabite ta pot, ko želite, da se komentarji prikažejo pod besedilom, videom ali drugo vsebino znotraj iste strani teme namesto kot ločena tema.
+Uporabite ta potek, kadar želite, da se komentarji prikažejo pod branjem, videom ali drugo vsebino na isti strani teme, namesto kot ločena tema.
 
-1. Odprite ali ustvarite HTML temo v modulu/lekciji.
-2. Kliknite **Uredi HTML**, da odprete Brightspace HTML urejevalnik.
-3. Postavite kurzor na mesto, kjer naj se prikaže nit komentarjev.
-4. Kliknite gumb **Vstavi vsebino** (ikonica sestavljanke v orodni vrstici urejevalnika).
-5. V pogovornem oknu Vstavi vsebino se pomaknite do **LTI Advantage** in kliknite **FastComments**.
-6. FastComments odpre picker za deep linking. Potrdite položaj (privzete možnosti delujejo za razprave o vsebini); kliknite **Vstavi** ali **Nadaljuj**.
-7. Brightspace se vrne v HTML urejevalnik s prikaznim blokom, ki predstavlja LTI zagon. Kliknite **Shrani in zapri** na temi.
+1. Odprite ali ustvarite temo HTML v modulu/lekciji.
+2. Kliknite **Edit HTML**, da odprete urejevalnik HTML v Brightspace.
+3. Postavite kazalec tam, kjer naj se prikaže nit komentarjev.
+4. Kliknite gumb **Insert Stuff** (ikona sestavljanke v orodni vrstici urejevalnika).
+5. V pogovornem oknu Insert Stuff se pomaknite do **LTI Advantage** in kliknite **FastComments**.
+6. FastComments vpraša po slogu komentiranja. Pustite **Comments** za nit komentarjev ali izberite **Collab Chat** (ali **Collab Chat + Comments**) in prilepite besedilo, ki naj ga študenti označujejo in komentirajo. Kliknite **Add**. Glejte [Slogi komentiranja](#lti-commenting-styles).
+7. Brightspace se vrne v urejevalnik HTML z ogradi (placeholder), ki predstavlja LTI zagon. Kliknite **Save and Close** na temi.
 
-Ko se tema naloži, Brightspace nadomesti prikazni blok z iframe-om, ki samodejno zažene FastComments preko LTI. Študenti vidijo nit razprave inline.
+Ko se tema naloži, Brightspace zamenja ograd z iframe, ki samodejno zažene FastComments prek LTI. Študenti vidijo nit razprave v sredini strani.
 
-Ena HTML tema lahko vsebuje več deep-linked FastComments vgraditev. Vsaka vgraditev dobi svojo nit, ker vsak deep link ustvarja ločen resource link ID.
+Ena tema HTML lahko vsebuje več deep-linked vgraditev FastComments. Vsaka vgraditev dobi svojo nit, ker vsaka deep povezava ustvari svoj ID vira.
 
-#### Tema modula proti inline hitri povezavi
+#### Tema v modulu ali vgrajena hitra povezava
 
-Izberite pristop **tema modula**, kadar:
+Izberite pristop **teme v modulu**, kadar:
 
-- Je razprava glavna dejavnost za ta korak v modulu.
-- Želite, da se tema prikaže v kazalu vsebine Brightspace, pri sledenju dokončanja in v Class Progress.
+- je razprava glavna dejavnost za ta korak v modulu;
+- želite, da se tema prikaže v kazalu vsebine Brightspace, sledenju dokončanja in Class Progress.
 
-Izberite pristop **inline vgradnje**, kadar:
+Izberite pristop **vgrajene vgraditve**, kadar:
 
-- Naj bodo komentarji pod drugo vsebino na isti strani.
-- Ne želite ločene postavke, sledljive v kazalu vsebine.
+- naj bodo komentarji pod drugo vsebino na isti strani;
+- ne želite ločenega elementa, ki ga je mogoče slediti pri dokončanju, v kazalu vsebine.
 
-#### Vidnost, osnutek in pogoji sprostitve
+#### Vidnost, osnutek in pogoji za objavo
 
-Nova tema FastComments je privzeto vidna študentom. Če jo želite skriti med nastavljanjem:
+Nova tema FastComments je privzeto vidna študentom. Da jo skrijete med nastavljanjem:
 
-1. V urejevalniku vsebine kliknite naslov teme (Klasično) ali meni s tremi pikami na dejavnosti (Nova izkušnja vsebine).
-2. Nastavite status na **Osnutek** (Klasično) ali izklopite preklopnik **Vidnost** (Nova izkušnja vsebine).
+1. V urejevalniku vsebine kliknite naslov teme (Classic) ali meni s tremi pikami pri dejavnosti (New Content Experience).
+2. Nastavite stanje na **Draft** (Classic) ali izklopite **Visibility** (New Content Experience).
 
-Osnutke teme študenti ne vidijo. Inštruktorji in asistenti jih še vedno vidijo z značko "Osnutek".
+Teme v osnutku so študentom nevidne. Učitelji in asistenti jih še vedno vidijo z značko "Draft".
 
-Za omejitev teme na določeno skupino ali oddelek:
+Če želite temo omejiti na določeno skupino ali sekcijo:
 
 1. Odprite temo.
-2. Kliknite meni naslova teme > **Uredi lastnosti na mestu** (Klasično) ali **Uredi** > **Omejitve** (Nova izkušnja vsebine).
-3. Pod **Pogoji sprostitve** kliknite **Ustvari**.
+2. Kliknite meni naslova teme > **Edit Properties In-place** (Classic) ali **Edit** > **Restrictions** (New Content Experience).
+3. Pod **Release Conditions** kliknite **Create**.
 4. Izberite **Group enrollment** ali **Section enrollment**, izberite skupino/sekcijo in shranite.
 
-Pogoji sprostitve se seštevajo s FastComments-ovim lastnim preslikavanjem vlog. Študenti, ki ne morejo videti teme, ne dobijo LTI zagona.
+Pogoji za objavo se seštevajo z lastnim preslikavanjem vlog FastComments. Študenti, ki teme ne vidijo, ne dobijo LTI zagona.
 
-#### Kaj študent vidi ob prvem zagonu
+#### Kaj študenti vidijo ob prvem zagonu
 
-Ko študent klikne temo (ali naloži HTML temo z vgradnjo):
+Ko študent klikne temo (ali naloži temo HTML z vgraditvijo):
 
-1. Brightspace izvede LTI 1.3 zagon v ozadju.
-2. FastComments prejme študentovo ime, e-pošto, URL avatarja in vlogo v LMS ter ga samodejno prijavi. Ni poziva za prijavo v FastComments.
-3. Nit komentarjev za to povezavo vira se prikaže znotraj Brightspace iframe-a.
+1. Brightspace v ozadju izvede LTI 1.3 zagon.
+2. FastComments prejme ime, e-pošto, URL avatarja in vlogo v LMS študenta ter ga samodejno prijavi. Ni poziva za prijavo v FastComments.
+3. Nit komentarjev za ta vir se izriše znotraj iframe v Brightspace.
 
 Preslikava vlog ob zagonu:
 
-- Brightspace `Administrator` postane FastComments **admin** za nit (polno moderiranje, brisanje, prepoved in dostop do konfiguracije).
-- Brightspace `Instructor` postane FastComments **moderator** (pripni, skrij, izbriši, prepovej).
-- Vse druge vloge (`Learner`, `TeachingAssistant`, itd.) postanejo običajni komentatorji.
+- Brightspace `Administrator` postane FastComments **admin** za nit (polna moderacija, brisanje, blokiranje in dostop do nastavitev).
+- Brightspace `Instructor` postane FastComments **moderator** (pripinjanje, skrivanje, brisanje, blokiranje).
+- Vse ostale vloge (`Learner`, `TeachingAssistant` itd.) postanejo običajni komentatorji.
 
-Komentarji so pripisani študentovemu Brightspace računu. Če študent spremeni svoje ime ali avatar v Brightspace, naslednji LTI zagon sinhronizira spremembo.
+Komentarji se pripisujejo računu študenta v Brightspace. Če študent spremeni svoje ime ali avatar v Brightspace, se sprememba sinhronizira ob naslednjem LTI zagonu.
 
-#### Omejite javni dostop (priporočeno)
+#### Omejitev javnega dostopa (priporočeno)
 
-Privzeto so podatki komentarjev FastComments javno berljivi. Vsak, ki lahko uganiti URL niti ali API končno točko, lahko vidi komentarje, tudi zunaj Brightspace. Za razprave v tečaju skoraj zagotovo želite omejiti ogled samo na vpisane udeležence.
+Privzeto so podatki komentarjev FastComments javno berljivi. Vsak, ki ugane URL niti ali API končno točko, lahko vidi komentarje, tudi izven Brightspace. Za razprave v tečajih si skoraj zagotovo želite omejiti ogled na vpisane študente.
 
-Odprite svojo <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stran za prilagajanje vtičnika</a> in ustvarite pravilo z omogočeno možnostjo **Require SSO To View Comments**, nato nastavite raven varnosti na **Secure SSO**, da se niti lahko naložijo le preko podpisanega LTI zagona.
+Odprite svojo <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stran za prilagoditev pripomočka</a> in ustvarite pravilo z omogočeno možnostjo **Require SSO To View Comments**, nato nastavite varnostno raven na **Secure SSO**, da se niti lahko naložijo samo prek podpisanega LTI zagona.
 
-Oglejte si [Zaščita nitk komentarjev z enotno prijavo (SSO)](/guide-customizations-and-configuration.html#sso-require-to-view-comments) za celoten vodič, vključno s tem, kako omejiti pravilo na en sam domeno ali stran.
+Glejte [Zaščita niti komentarjev z enotno prijavo](/guide-customizations-and-configuration.html#sso-require-to-view-comments) za celoten postopek, vključno s tem, kako pravilo omejiti na eno domeno ali stran.
 
-#### Višina iframe-a in spreminjanje velikosti
+#### Višina iframe in spreminjanje velikosti
 
-FastComments pošlje postMessage `org.imsglobal.lti.frameResize` ob vsakem renderiranju nitke in ob spremembah vsebine (nov komentar, razširi odgovore). Brightspace posluša to sporočilo in prilagodi višino iframe-a, da nit ni odrezana in da se ne prikaže notranji drsnik.
+FastComments oddaja `org.imsglobal.lti.frameResize` postMessage ob vsakem izrisu niti in ob spremembah vsebine (nov komentar, razširitev odgovorov). Brightspace posluša to sporočilo in prilagodi višino iframe, da nit ni odrezana in ne prikazuje notranjega drsnika.
 
 Če iframe ostane na fiksni nizki višini:
 
-- Potrdite, da je tečaj naložen preko HTTPS. Poslušalec postMessage v Brightspace zavrne iframe-e z mešano vsebino.
-- Potrdite, da nobeno razširitev brskalnika ne blokira kanala postMessage.
-- Za inline vgradnje v HTML temi ne sme biti nadrejenega elementa, ki zavije iframe v vsebnik s fiksno višino. Odstranite kakršen koli inline `style="height: ..."` iz nadrejenega elementa.
+- Preverite, da se tečaj nalaga prek HTTPS. Poslušalnik postMessage v Brightspace zavrača vsebine z mešano vsebino.
+- Preverite, da nobena razširitev brskalnika ne blokira kanala postMessage.
+- Pri vgrajenih vgraditvah v temi HTML okoljski HTML ne sme oviti iframe v vsebnik s fiksno višino. Odstranite morebiten vgrajen `style="height: ..."` iz starševskega elementa.
 
-#### Brightspace-specifične pasti
+#### Značilne pasti Brightspace
 
-**Orodje se ne prikaže v izbirniku Dodaj obstoječe.** Nameščanje ni omogočeno za org enoto tega tečaja. Skrbnik mora dodati org enoto (ali nadrejeno) na seznam Org Units nameščanja. Sama registracija orodja ni dovolj; deployment določa, kateri tečaji vidijo orodje.
+**Orodje se ne prikaže v izbirniku Add Existing.** Namestitev ni omogočena za organizacijsko enoto tega tečaja. Skrbnik mora dodati organizacijsko enoto (ali starševsko) na seznam **Org Units** namestitve. Sama registracija orodja ne zadošča; namestitev določa, kateri tečaji vidijo orodje.
 
-**`deployment_id` ne ustreza ob zagonu.** FastComments TOFU-pripne prvi `deployment_id`, ki ga zazna za registracijo. Če skrbnik izbriše izvorno deployment in ustvari novega, se zagoni iz novega deploymenta zavrnejo z napako neusklajenosti deploymenta. Rešitev je ponovno registrirati FastComments (ustvarite nov URL za registracijo (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">pridobite ga tukaj</a>) in znova zaženite dinamično registracijo); stari zapis konfiguracije se nadomesti.
+**Neujemanje `deployment_id` ob zagonu.** FastComments TOFU-pripne prvi `deployment_id`, ki ga vidi za registracijo. Če skrbnik izbriše izvirno namestitev in ustvari novo, se zagoni iz nove namestitve zavrnejo z napako neujemanja namestitve. Rešitev je ponovna registracija FastComments (ustvarite nov URL registracije (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">dobite ga tukaj</a>) in znova izvedite Dynamic Registration); stari konfiguracijski zapis se zamenja.
 
-**Orodje se zažene, vendar prikaže "Invalid LTI launch".** Tečaj je v drugi strukturi najemnika/org, kot jo pokriva deployment, ali pa je bil deployment onemogočen po registraciji. Ponovno preverite **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > preklopnik **Enabled** in seznam org enot deploymenta.
+**Orodje se zažene, a prikaže "Invalid LTI launch".** Tečaj je v drugi strukturi najemnika/organizacije, kot jo pokriva namestitev, ali pa je bila namestitev po registraciji onemogočena. Ponovno preverite **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > stikalo **Enabled** in seznam organizacijskih enot namestitve.
 
-**Imena in vloge manjkajo znotraj FastComments.** Brightspace pošilja LTI zagone z zahtevki Names and Role Provisioning Services (NRPS). Če je bil tečaj nadgrajen iz starejše LTI 1.1 povezave, zagoni nimajo zahtevkov `name` in `email`. Ponovno dodajte FastComments temo preko **Dodaj obstoječe** (ne migrirajte stare povezave), da zagoni uporabljajo LTI 1.3.
+**Imena in vloge manjkajo znotraj FastComments.** Brightspace pošilja LTI zagone z zahtevki Names and Role Provisioning Services (NRPS). Če je bil tečaj nadgrajen iz starejše povezave LTI 1.1, zagonu manjkajo zahtevki `name` in `email`. Ponovno dodajte temo FastComments prek **Add Existing** (ne preseljujte stare povezave), da zagon uporabi LTI 1.3.
 
-**Vgradnja prikaže zaslon za prijavo namesto samodejne SSO.** HTML tema je bila vstavljena kot običajen `<iframe>`, ki kaže na FastComments, namesto preko **Vstavi vsebino** > **LTI Advantage**. Običajni iframe-i preskočijo LTI zagon in uporabnike usmerijo na javno stran FastComments. Izbrišite iframe in ga ponovno vstavite preko toka Vstavi vsebino.
+**Vgraditev prikaže prijavni zaslon namesto samodejnega SSO.** Tema HTML je bila vstavljena kot navaden `<iframe>`, ki kaže na FastComments, namesto prek **Insert Stuff** > **LTI Advantage**. Navadni iframe preskoči LTI zagon in uporabnike pripelje na javno stran FastComments. Izbrišite iframe in ga ponovno vstavite prek poteka Insert Stuff.

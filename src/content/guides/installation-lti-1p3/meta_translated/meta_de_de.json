@@ -4,64 +4,69 @@
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
-      "name": "Preisgestaltung",
+      "name": "Preise",
       "file": "lti-plans.md",
-      "subCat": "Kurzfassung"
+      "subCat": "TLDR"
     },
     {
       "name": "Schnellstart",
       "file": "lti-quick-start.md",
-      "subCat": "Kurzfassung"
+      "subCat": "TLDR"
     },
     {
       "name": "Unterstützte Plattformen",
       "file": "lti-supported-platforms.md",
-      "subCat": "Kurzfassung"
+      "subCat": "TLDR"
     },
     {
-      "name": "Registrierungs-URL erzeugen",
+      "name": "Registrierungs-URL generieren",
       "file": "lti-generate-url.md",
-      "subCat": "FastComments Einrichtung"
+      "subCat": "FastComments-Einrichtung"
     },
     {
-      "name": "Registrierung in D2L Brightspace",
+      "name": "In D2L Brightspace registrieren",
       "file": "lti-register-d2l.md",
       "subCat": "Tool registrieren"
     },
     {
-      "name": "Registrierung in Moodle",
+      "name": "In Moodle registrieren",
       "file": "lti-register-moodle.md",
       "subCat": "Tool registrieren"
     },
     {
-      "name": "Registrierung in Blackboard Learn",
+      "name": "In Blackboard Learn registrieren",
       "file": "lti-register-blackboard.md",
       "subCat": "Tool registrieren"
     },
     {
-      "name": "Registrierung in Sakai oder Schoology",
+      "name": "In Sakai oder Schoology registrieren",
       "file": "lti-register-other.md",
       "subCat": "Tool registrieren"
     },
     {
-      "name": "Zu D2L Kursinhalt hinzufügen",
+      "name": "Zu D2L-Kursinhalten hinzufügen",
       "file": "lti-d2l-add-to-course.md",
       "subCat": "Zu einem Kurs hinzufügen"
     },
     {
-      "name": "Zu Moodle Kursinhalt hinzufügen",
+      "name": "Zu Moodle-Kursinhalten hinzufügen",
       "file": "lti-moodle-add-to-course.md",
       "subCat": "Zu einem Kurs hinzufügen"
     },
     {
-      "name": "Zu Blackboard Kursinhalt hinzufügen",
+      "name": "Zu Blackboard-Kursinhalten hinzufügen",
       "file": "lti-blackboard-add-to-course.md",
       "subCat": "Zu einem Kurs hinzufügen"
     },
     {
-      "name": "Zu Sakai- oder Schoology-Kursinhalt hinzufügen",
+      "name": "Zu Sakai- oder Schoology-Kursinhalten hinzufügen",
       "file": "lti-other-add-to-course.md",
       "subCat": "Zu einem Kurs hinzufügen"
+    },
+    {
+      "name": "Kommentierstile",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Tool verwenden"
     },
     {
       "name": "Fehlerbehebung",
@@ -69,7 +74,7 @@
       "subCat": "Tool verwenden"
     },
     {
-      "name": "Minimalrechte & Datenminimierung",
+      "name": "Geringste Berechtigung & Datenminimierung",
       "file": "lti-least-privilege.md",
       "subCat": "Sicherheit & Compliance"
     },

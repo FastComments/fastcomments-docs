@@ -1,4 +1,4 @@
-FastComments prend également en charge l'enregistrement dynamique LTI 1.3 dans Canvas. Au lieu de créer une clé de développeur et de copier manuellement un Client ID, Canvas enregistre FastComments pour vous, et un code d'enregistrement le lie à votre compte FastComments.
+FastComments prend également en charge l'enregistrement dynamique LTI 1.3 dans Canvas. Au lieu de créer une clé de développeur et de copier un Client ID à la main, Canvas enregistre FastComments pour vous, et un code d'enregistrement le lie à votre compte FastComments.
 
 #### Obtenir un code d'enregistrement
 
@@ -16,8 +16,8 @@ FastComments prend également en charge l'enregistrement dynamique LTI 1.3 dans 
    ```
 
 3. Canvas ouvre un écran FastComments demandant un code d'enregistrement. Collez l'URL de l'étape précédente (ou uniquement le code à la fin de celle-ci) et cliquez sur **Connect**.
-4. Vérifiez l'application dans Canvas et terminez l'installation. FastComments demande les emplacements **Assignment View** et **Rich Content Editor** ainsi que le niveau de confidentialité **Public**, de sorte que les noms, e-mails et avatars sont utilisés pour connecter les étudiants et les instructeurs.
+4. Vérifiez l'application dans Canvas et terminez l'installation. FastComments demande les emplacements **Assignment View**, **Rich Content Editor** et **Link Selection** (élément de module) ainsi que le niveau de confidentialité **Public**, de sorte que les noms, e-mails et avatars soient utilisés pour connecter les étudiants et les instructeurs.
 
-La nouvelle configuration apparaît sur <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">votre page Canvas LTI FastComments</a>, et les lancements fonctionnent de la même manière qu'une configuration réalisée avec une clé de développeur. Continuez avec [Ajouter à un cours](#canvas-lms-add-to-course).
+La nouvelle configuration apparaît sur <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">votre page Canvas LTI FastComments</a>, et les lancements fonctionnent de la même manière qu'une configuration créée avec une clé de développeur. Continuez avec [Ajouter à un cours](#canvas-lms-add-to-course).
 
 Si l'écran du code indique que le code n'a pas été trouvé, il a expiré ou a déjà été utilisé. Générez une nouvelle URL et réessayez.

@@ -1,75 +1,75 @@
-FastComments の LTI 1.3 統合は最小特権の原則に従います: ユーザーを識別し、コメントを正しいコースとリソースに紐づけ、ロールベースの権限を適用するために必要なランチクレームのみを使用します。
+FastComments の LTI 1.3 統合は最小権限の原則に従っています。ユーザーの識別、コメントを正しいコースとリソースに紐付け、ロールベースの権限を適用するために必要な起動クレームのみを使用します。
 
-このページの残りの部分では、統合が消費するすべてのクレーム、要求しないすべての LTI Advantage サービス、および収集しないすべてのデータカテゴリをマッピングしています。セキュリティおよび調達のレビュアーは、下の表から直接回答を抜き出すことができます。
+このページの残りの部分では、統合が消費するすべてのクレーム、リクエストしないすべての LTI Advantage サービス、収集しないすべてのカテゴリのデータを一覧化しています。セキュリティおよび調達レビュー担当者は、以下の表からそのまま回答を引用できます。
 
-## LMS から受け取るデータ要素
+## LMS から受信するデータ要素
 
-すべての LTI 1.3 ランチは LMS からの署名付き JWT を伴います。FastComments はその JWT から以下のクレームを抽出し、それ以外は使用しません:
+すべての LTI 1.3 起動には、LMS からの署名済み JWT が含まれています。FastComments はその JWT から以下のクレームを抽出し、それ以外は一切使用しません:
 
-| Field | LTI claim | Purpose | Required | Stored |
+| フィールド | LTI クレーム | 目的 | 必須 | 保存 |
 |-------|-----------|---------|----------|--------|
-| User identifier | `sub` | ランチ間でユーザーを一貫して識別し、同一人物が同じ FastComments SSO ユーザーに解決されるようにする | Yes | Yes, as part of a stable internal SSO ID |
-| Display name | `name` | ユーザーのコメントの横に表示される表示名 | Yes (falls back to "LMS User" if absent) | Yes |
-| Email | `email` | アカウント照合、通知、モデレーション、サポート対応 | Optional (the integration works without it) | Yes when provided |
-| Avatar URL | `picture` | ユーザーのコメントに表示される | Optional | URL only; FastComments does not download or rehost the image |
-| Roles | `https://purl.imsglobal.org/spec/lti/claim/roles` | ユーザーが管理者、インストラクター（モデレーター）、学習者のいずれかかを判定する | Yes | Derived `isAdmin` / `isModerator` flags on the SSO session |
-| Course context | `https://purl.imsglobal.org/spec/lti/claim/context` (`id`, `title`) | コメントスレッドを正しい LMS コースに紐づける | Yes | Yes, as part of the resolved page identifier |
-| Resource link | `https://purl.imsglobal.org/spec/lti/claim/resource_link` (`id`) | コース内の正しいアクティビティまたはツール配置にコメントを紐づける | Yes when present | Yes, as part of the resolved page identifier |
-| Deployment ID | `https://purl.imsglobal.org/spec/lti/claim/deployment_id` | ランチを正しい FastComments テナント設定にルーティングする | Yes | Yes, on the FastComments LTI configuration record |
+| ユーザー識別子 | `sub` | 起動間で一貫してユーザーを識別し、同じ人物が同じ FastComments SSO ユーザーに解決されるようにする | はい | はい、安定した内部 SSO ID の一部として |
+| 表示名 | `name` | ユーザーのコメントの横に表示される署名 | はい(ない場合は「LMS User」にフォールバック) | はい |
+| メールアドレス | `email` | アカウントの照合、通知、モデレーション、サポート対応 | 任意(なくても統合は機能します) | 提供された場合ははい |
+| アバター URL | `picture` | ユーザーのコメントに表示 | 任意 | URL のみ。FastComments は画像をダウンロードまたは再ホストしません |
+| ロール | `https://purl.imsglobal.org/spec/lti/claim/roles` | ユーザーが管理者、インストラクター(モデレーター)、学習者のいずれであるかを判定 | はい | SSO セッション上の派生 `isAdmin` / `isModerator` フラグ |
+| コースコンテキスト | `https://purl.imsglobal.org/spec/lti/claim/context` (`id`, `title`) | コメントスレッドを正しい LMS コースに紐付け | はい | はい、解決されたページ識別子の一部として |
+| リソースリンク | `https://purl.imsglobal.org/spec/lti/claim/resource_link` (`id`) | コメントをコース内の正しいアクティビティまたはツール配置に紐付け | 存在する場合ははい | はい、解決されたページ識別子の一部として |
+| デプロイメント ID | `https://purl.imsglobal.org/spec/lti/claim/deployment_id` | 起動を正しい FastComments テナント設定にルーティング | はい | はい、FastComments LTI 設定レコード上に |
 
 ## 登録時に宣言されるクレームとスコープ
 
-LTI 1.3 のダイナミック登録中に、FastComments は `scope: ""`（追加の OAuth スコープなし）で自身を登録し、次の OpenID Connect クレームのみを宣言します:
+LTI 1.3 ダイナミック登録の際、FastComments は `scope: ""`(追加の OAuth スコープなし)で自身を登録し、以下の OpenID Connect クレームのみを宣言します:
 
 `iss`, `sub`, `name`, `email`, `picture`
 
-次の 2 つのメッセージタイプを登録します:
+2 つのメッセージタイプを登録します:
 
-- `LtiResourceLinkRequest` - FastComments への標準的なコースランチ。
-- `LtiDeepLinkingRequest` - インストラクターがコース内に FastComments ツールを配置できるようにするもの。
+- `LtiResourceLinkRequest` - FastComments への標準的なコース起動。
+- `LtiDeepLinkingRequest` - インストラクターがコース内に FastComments ツールを配置できるようにします。
 
-LMS から追加のアクセストークンは要求しません。
+LMS から追加のアクセストークンは要求されません。
 
-## 要求しない LTI Advantage サービス
+## リクエストされない LTI Advantage サービス
 
-| Service / scope | Requested? | Reason |
+| サービス / スコープ | リクエストするか | 理由 |
 |------------------|------------|--------|
-| Names and Role Provisioning Services (NRPS) | No | 統合はコース名簿を必要としません; ユーザーの身元は各ランチで渡されます |
-| Assignment and Grade Services (AGS) - lineitem, score, result scopes | No | 統合は成績簿に対応していません |
-| Deep Linking beyond the standard placement return | No additional data | ディープリンクはインストラクターによるツール配置のためにのみ使用されます; コースコンテンツの列挙は行いません |
+| Names and Role Provisioning Services (NRPS) | いいえ | 統合にコースの名簿は不要です。ユーザーの識別情報は各起動とともに届きます |
+| Assignment and Grade Services (AGS) - lineitem、score、result スコープ | いいえ | 統合は成績簿を認識しません |
+| 標準的な配置の戻りを超える Deep Linking | 追加データなし | Deep Linking はインストラクターによるツール配置にのみ使用され、コースコンテンツは列挙されません。Collab Chat スタイルの場合、FastComments はインストラクターが独自のピッカーに入力したタイトルとテキストを保存するのであり、LMS から読み取ったものではありません |
 
 ## 収集しないデータ
 
-LTI 自体を超えて、FastComments は LMS またはユーザーから次のものを要求または受信しません:
+LTI 自体を除き、FastComments は LMS またはユーザーから以下のデータを要求または受信しません:
 
-| Category | Collected? |
+| カテゴリ | 収集するか |
 |----------|------------|
-| Student grades | No |
-| Assignment submissions | No |
-| Attendance records | No |
-| Full course rosters | No |
-| Government identifiers | No |
-| Date of birth | No |
-| Postal address or phone number | No |
-| Financial information | No |
-| LMS administrator credentials | No |
+| 学生の成績 | いいえ |
+| 課題の提出物 | いいえ |
+| 出席記録 | いいえ |
+| コースの完全な名簿 | いいえ |
+| 政府発行の識別子 | いいえ |
+| 生年月日 | いいえ |
+| 郵送先住所または電話番号 | いいえ |
+| 金融情報 | いいえ |
+| LMS 管理者の認証情報 | いいえ |
 
 ## アクセスの境界
 
-- FastComments が受け取るデータは、LMS の登録鍵で署名された許可された LTI 1.3 ランチ内のデータのみです。統合は追加情報のために LMS にコールバックしません。
-- ランチトークンは一度きりで短期間有効です。再生されたトークンや有効期限切れのトークンは拒否されます。
-- LMS 管理者はツールがプラットフォーム内のどこに配置されるかを制御します。例えば D2L Brightspace はデプロイごとの org-unit スコーピングとデプロイごとのセキュリティ設定をサポートしており、管理者はツールをグローバルに利用可能にするのではなく、特定のコースや組織単位に限定できます。Moodle、Blackboard、Sakai、および Schoology もそれぞれの LTI 1.3 実装で同等のデプロイごとの制御を提供します。
+- FastComments は、LMS の登録済み鍵によって署名された、許可された LTI 1.3 起動内のデータのみを受信します。統合は追加情報のために LMS へのコールバックを行いません。
+- 起動トークンは使い捨てで短命です。リプレイされたトークンや期限切れのトークンは拒否されます。
+- LMS 管理者は、自プラットフォーム内でツールをどこに配置するかを制御します。例えば D2L Brightspace はデプロイメントごとの org-unit スコーピングとデプロイメントごとのセキュリティ設定をサポートしており、管理者はツールをグローバルに利用可能にするのではなく、特定のコースや org ユニットに制限できます。Moodle、Blackboard、Sakai、Schoology も、それぞれの LTI 1.3 実装において同等のデプロイメントごとの制御を提供しています。
 
 ## 保存と保持
 
-FastComments はアクティブなコメントサービスの期間中および顧客が設定した保持設定に従って LTI 派生データを保持します。コメントデータは保存時に暗号化された本番ストレージに保存されます。アカウント終了または書面による削除要求があった場合、FastComments は適用される契約に従って顧客データを削除または匿名化します。
+FastComments は、アクティブなコメントサービスの期間中、および顧客が設定した保持設定に従って、LTI 由来のデータを保持します。コメントデータは、保存時に暗号化された本番ストレージに保存されます。アカウントの解約時または書面による削除依頼時に、FastComments は適用される契約に従って顧客データを削除または匿名化します。
 
-完全な保存およびデータ取り扱いの詳細については、<a href="https://fastcomments.com/privacy-policy" target="_blank">FastComments プライバシーポリシー</a> を参照してください。
+保存およびデータ取り扱いの詳細については、<a href="https://fastcomments.com/privacy-policy" target="_blank">FastComments プライバシーポリシー</a>をご覧ください。
 
 ## レビューの頻度
 
-追加のクレーム、スコープ、または LTI Advantage サービスを必要とする新しい LTI 機能は、要求されたアクセスが提供される機能に対して必要かつ比例的であることを確認するためにリリース前にレビューされます。
+追加のクレーム、スコープ、または LTI Advantage サービスを必要とする新しい LTI 機能は、リリース前にレビューされ、要求されたアクセスが出荷される機能にとって必要かつ適切であることを確認します。
 
-## セキュリティ質問票向けの短い声明
+## セキュリティアンケート用の簡潔な説明文
 
-> FastComments は LTI 1.3 統合において最小特権とデータ最小化を適用します。統合はユーザーを認証するために必要な LTI ランチクレーム（`sub`, `name`, `email`, `picture`）、ユーザーの役割を判断するための情報、そしてコメントが属するコースとリソースを特定するための情報のみを使用します。FastComments は Names and Role Provisioning Services、Assignment and Grade Services、成績データ、出席情報、フルロスター、または LMS 管理者アクセスを要求しません。LMS 管理者はツールが利用可能な組織単位、コース、およびデプロイを引き続き制御します。
+> FastComments は、その LTI 1.3 統合において最小権限とデータ最小化を適用しています。この統合は、ユーザーの認証(`sub`、`name`、`email`、`picture`)、ロールの判定、コメントが属するコースとリソースの識別に必要な LTI 起動クレームのみを使用します。FastComments は、Names and Role Provisioning Services、Assignment and Grade Services、成績簿データ、出席情報、完全な名簿、LMS 管理者アクセスを要求しません。LMS 管理者は、ツールが利用可能な org ユニット、コース、デプロイメントを引き続き制御します。

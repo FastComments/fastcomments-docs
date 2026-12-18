@@ -11,21 +11,23 @@ Preencha os seguintes campos:
 - **Nome da Configuração** - um rótulo opcional para identificar esta configuração (útil se você conectar várias instâncias do Canvas).
 - **URL da Plataforma** - a URL da sua instância do Canvas (ex.: `https://yourschool.instructure.com`). Este campo é obrigatório.
 
-#### Escolher Posicionamentos
+#### Escolher as Colocações (Placements)
 
-Abaixo da URL da Plataforma, você pode escolher onde o FastComments aparece em seus cursos do Canvas. Ambos os posicionamentos estão habilitados por padrão:
+Abaixo da URL da Plataforma, você pode escolher onde o FastComments aparecerá em seus cursos do Canvas. Ambas as colocações estão habilitadas por padrão:
 
-- **Visualização de Atividade** - os comentários aparecem automaticamente abaixo das atividades.
-- **Botão do Editor de Conteúdo Rico** - os instrutores podem incorporar o FastComments em Páginas, Questionários e Anúncios usando o botão da barra de ferramentas no Editor de Conteúdo Rico.
+- **Assignment View** - os comentários aparecem automaticamente abaixo das tarefas.
+- **Botão do Rich Content Editor** - os instrutores podem incorporar o FastComments em Páginas, Questionários e Anúncios usando o botão da barra de ferramentas no Rich Content Editor.
 
-Você pode habilitar um ou ambos. Pelo menos um posicionamento deve estar habilitado.
+Você pode habilitar uma ou ambas. Pelo menos uma colocação deve estar habilitada.
 
-Clique em **Criar Configuração**.
+O FastComments também está sempre disponível como um item de módulo (**Modules > + > External Tool**), que é como os instrutores geralmente adicionam uma leitura de Collab Chat. Consulte [Estilos de Comentários](#canvas-lms-commenting-styles).
+
+Clique em **Create Configuration**.
 
 #### Copiar a URL de Configuração
 
-Após criar a configuração, o assistente avança para a **Etapa 2: Conectar**. Uma **URL de Configuração** em destaque é exibida no topo da página com um botão **Copiar**.
+Após criar a configuração, o assistente avança para a **Etapa 2: Conectar**. Uma **URL de Configuração** em destaque é exibida no topo da página com um botão **Copy**.
 
-Copie esta URL. Você precisará dela na próxima etapa para criar uma Chave de Desenvolvedor no Canvas.
+Copie esta URL. Você precisará dela na próxima etapa para criar uma Developer Key no Canvas.
 
 A página também mostra instruções numeradas sobre o que fazer no Canvas, além de campos para inserir o **Client ID** e o **Deployment ID** opcional assim que você os tiver.

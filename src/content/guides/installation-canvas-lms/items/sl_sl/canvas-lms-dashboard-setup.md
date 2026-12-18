@@ -1,6 +1,6 @@
-#### Pojdite na LTI konfiguracijo
+#### Pomaknite se na LTI Config
 
-Pojdite na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vašo FastComments LTI konfiguracijo</a>.
+Pojdite na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vašo FastComments LTI Config</a>.
 
 Stran za nastavitev uporablja vodenega čarovnika, ki vas vodi skozi vsak korak. Začeli boste pri **Korak 1: Ustvari**.
 
@@ -8,24 +8,26 @@ Stran za nastavitev uporablja vodenega čarovnika, ki vas vodi skozi vsak korak.
 
 Izpolnite naslednja polja:
 
-- **Ime konfiguracije** - neobvezna oznaka za identifikacijo te konfiguracije (uporabno, če povežete več primerkov Canvas).
-- **Platform URL** - URL vašega primerka Canvas (npr. `https://yourschool.instructure.com`). To polje je obvezno.
+- **Ime konfiguracije** - neobvezna oznaka za prepoznavanje te konfiguracije (uporabno, če povezujete več instanc Canvas).
+- **URL platforme** - URL vaše instance Canvas (npr. `https://yourschool.instructure.com`). To polje je obvezno.
 
 #### Izberite umestitve
 
-Pod Platform URL lahko izberete, kje se bo FastComments prikazoval v vaših Canvas tečajih. Obe umestitvi sta privzeto omogočeni:
+Pod URL-jem platforme lahko izberete, kje se FastComments prikaže v vaših tečajih Canvas. Obe umestitvi sta privzeto omogočeni:
 
-- **Prikaz naloge** - komentarji se samodejno prikažejo pod nalogami.
-- **Gumb urejevalnika bogate vsebine** - inštruktorji lahko vstavijo FastComments v strani, kvize in obvestila z gumbom na orodni vrstici v urejevalniku bogate vsebine.
+- **Pogled nalog** - komentarji se samodejno prikažejo pod nalogami.
+- **Gumb urejevalnika obogatenih vsebin** - učitelji lahko vgradijo FastComments v strani, kvize in objave z gumbom orodne vrstice v urejevalniku obogatenih vsebin.
 
 Lahko omogočite eno ali obe. Vsaj ena umestitev mora biti omogočena.
+
+FastComments je vedno na voljo tudi kot element modula (**Modules > + > External Tool**), kar je običajen način, kako učitelji dodajo branje Collab Chat. Glejte [Slogi komentiranja](#canvas-lms-commenting-styles).
 
 Kliknite **Ustvari konfiguracijo**.
 
 #### Kopirajte URL konfiguracije
 
-Po ustvarjanju konfiguracije se čarovnik premakne na **Korak 2: Poveži**. Na vrhu strani je prikazan izstopajoč **Configuration URL** z gumbom **Kopiraj**.
+Po ustvarjanju konfiguracije čarovnik preide na **Korak 2: Poveži**. Na vrhu strani je prikazan izrazit **URL konfiguracije** z gumbom **Kopiraj**.
 
-Kopirajte ta URL. Potrebovali ga boste v naslednjem koraku za ustvarjanje Developer Key v Canvas.
+Kopirajte ta URL. Potrebovali ga boste v naslednjem koraku za ustvarjanje razvijalskega ključa v Canvas.
 
-Stran prav tako prikazuje oštevilčena navodila, kaj narediti v Canvas, ter polja za vnos **Client ID** in neobveznega **Deployment ID**, ko ju imate.
+Stran prikazuje tudi oštevilčena navodila, kaj narediti v Canvas, ter polji za vnos **Client ID** in neobveznega **Deployment ID**, ko ju imate.

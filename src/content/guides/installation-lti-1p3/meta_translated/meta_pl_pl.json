@@ -19,29 +19,29 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Wygeneruj URL rejestracji",
+      "name": "Wygeneruj adres URL rejestracji",
       "file": "lti-generate-url.md",
-      "subCat": "Ustawienia FastComments"
+      "subCat": "Konfiguracja FastComments"
     },
     {
-      "name": "Zarejestruj w D2L Brightspace",
+      "name": "Rejestracja w D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Zarejestruj narzędzie"
+      "subCat": "Rejestracja narzędzia"
     },
     {
-      "name": "Zarejestruj w Moodle",
+      "name": "Rejestracja w Moodle",
       "file": "lti-register-moodle.md",
-      "subCat": "Zarejestruj narzędzie"
+      "subCat": "Rejestracja narzędzia"
     },
     {
-      "name": "Zarejestruj w Blackboard Learn",
+      "name": "Rejestracja w Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Zarejestruj narzędzie"
+      "subCat": "Rejestracja narzędzia"
     },
     {
-      "name": "Zarejestruj w Sakai lub Schoology",
+      "name": "Rejestracja w Sakai lub Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Zarejestruj narzędzie"
+      "subCat": "Rejestracja narzędzia"
     },
     {
       "name": "Dodaj do treści kursu D2L",
@@ -64,17 +64,22 @@
       "subCat": "Dodaj do kursu"
     },
     {
+      "name": "Style komentowania",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Używanie narzędzia"
+    },
+    {
       "name": "Rozwiązywanie problemów",
       "file": "lti-troubleshooting.md",
       "subCat": "Używanie narzędzia"
     },
     {
-      "name": "Najmniejsze uprawnienia i minimalizacja danych",
+      "name": "Zasada minimalnych uprawnień i minimalizacja danych",
       "file": "lti-least-privilege.md",
       "subCat": "Bezpieczeństwo i zgodność"
     },
     {
-      "name": "Dodaj ankiety do swojego kursu LMS",
+      "name": "Dodaj ankiety do kursu w swoim LMS",
       "file": "lti-polls.md",
       "subCat": "Ankiety"
     }

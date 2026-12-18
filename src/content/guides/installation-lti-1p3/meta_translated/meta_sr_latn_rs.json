@@ -4,7 +4,7 @@
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
-      "name": "Cenovnik",
+      "name": "Cene",
       "file": "lti-plans.md",
       "subCat": "TLDR"
     },
@@ -21,47 +21,52 @@
     {
       "name": "Generišite URL za registraciju",
       "file": "lti-generate-url.md",
-      "subCat": "Podešavanje FastComments"
+      "subCat": "FastComments podešavanje"
     },
     {
-      "name": "Registrujte se u D2L Brightspace",
+      "name": "Registracija u D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Registrujte se u Moodle",
+      "name": "Registracija u Moodle",
       "file": "lti-register-moodle.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Registrujte se u Blackboard Learn",
+      "name": "Registracija u Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Registrujte se u Sakai ili Schoology",
+      "name": "Registracija u Sakai ili Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Dodajte u sadržaj kursa D2L",
+      "name": "Dodavanje u sadržaj D2L kursa",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Dodavanje u kurs"
     },
     {
-      "name": "Dodajte u sadržaj kursa Moodle",
+      "name": "Dodavanje u sadržaj Moodle kursa",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Dodavanje u kurs"
     },
     {
-      "name": "Dodajte u sadržaj kursa Blackboard",
+      "name": "Dodavanje u sadržaj Blackboard kursa",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Dodavanje u kurs"
     },
     {
-      "name": "Dodajte u sadržaj kursa Sakai ili Schoology",
+      "name": "Dodavanje u sadržaj Sakai ili Schoology kursa",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Dodavanje u kurs"
+    },
+    {
+      "name": "Stilovi komentara",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Korišćenje alata"
     },
     {
       "name": "Rešavanje problema",
@@ -69,7 +74,7 @@
       "subCat": "Korišćenje alata"
     },
     {
-      "name": "Najmanje privilegije i minimizacija podataka",
+      "name": "Najmanje povlašćenje i minimizacija podataka",
       "file": "lti-least-privilege.md",
       "subCat": "Bezbednost i usklađenost"
     },

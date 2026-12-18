@@ -1,6 +1,6 @@
 {
   "name": "Installazione LMS (LTI 1.3)",
-  "pageHeader": "Aggiungi commenti al tuo LMS tramite LTI 1.3",
+  "pageHeader": "Aggiungi Commenti al Tuo LMS tramite LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
@@ -9,72 +9,77 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Avvio rapido",
+      "name": "Avvio Rapido",
       "file": "lti-quick-start.md",
       "subCat": "TLDR"
     },
     {
-      "name": "Piattaforme supportate",
+      "name": "Piattaforme Supportate",
       "file": "lti-supported-platforms.md",
       "subCat": "TLDR"
     },
     {
-      "name": "Genera URL di registrazione",
+      "name": "Genera URL di Registrazione",
       "file": "lti-generate-url.md",
       "subCat": "Configurazione FastComments"
     },
     {
-      "name": "Registrati in D2L Brightspace",
+      "name": "Registrazione in D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Registra lo strumento"
+      "subCat": "Registra lo Strumento"
     },
     {
-      "name": "Registrati in Moodle",
+      "name": "Registrazione in Moodle",
       "file": "lti-register-moodle.md",
-      "subCat": "Registra lo strumento"
+      "subCat": "Registra lo Strumento"
     },
     {
-      "name": "Registrati in Blackboard Learn",
+      "name": "Registrazione in Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Registra lo strumento"
+      "subCat": "Registra lo Strumento"
     },
     {
-      "name": "Registrati in Sakai o Schoology",
+      "name": "Registrazione in Sakai o Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Registra lo strumento"
+      "subCat": "Registra lo Strumento"
     },
     {
-      "name": "Aggiungi al contenuto del corso D2L",
+      "name": "Aggiungi ai Contenuti del Corso D2L",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Aggiungi a un corso"
+      "subCat": "Aggiungi a un Corso"
     },
     {
-      "name": "Aggiungi al contenuto del corso Moodle",
+      "name": "Aggiungi ai Contenuti del Corso Moodle",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Aggiungi a un corso"
+      "subCat": "Aggiungi a un Corso"
     },
     {
-      "name": "Aggiungi al contenuto del corso Blackboard",
+      "name": "Aggiungi ai Contenuti del Corso Blackboard",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Aggiungi a un corso"
+      "subCat": "Aggiungi a un Corso"
     },
     {
-      "name": "Aggiungi al contenuto del corso Sakai o Schoology",
+      "name": "Aggiungi ai Contenuti del Corso Sakai o Schoology",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Aggiungi a un corso"
+      "subCat": "Aggiungi a un Corso"
     },
     {
-      "name": "Risoluzione dei problemi",
+      "name": "Stili di Commento",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Usa lo Strumento"
+    },
+    {
+      "name": "Risoluzione dei Problemi",
       "file": "lti-troubleshooting.md",
-      "subCat": "Usa lo strumento"
+      "subCat": "Usa lo Strumento"
     },
     {
-      "name": "Minimo privilegio e minimizzazione dei dati",
+      "name": "Privilegi Minimi e Minimizzazione dei Dati",
       "file": "lti-least-privilege.md",
-      "subCat": "Sicurezza e conformità"
+      "subCat": "Sicurezza e Conformità"
     },
     {
-      "name": "Aggiungi sondaggi al tuo corso LMS",
+      "name": "Aggiungi Sondaggi al Tuo Corso LMS",
       "file": "lti-polls.md",
       "subCat": "Sondaggi"
     }

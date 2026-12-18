@@ -1,6 +1,6 @@
 {
   "name": "Namestitev LMS (LTI 1.3)",
-  "pageHeader": "Dodajte komentarje v vaš LMS prek LTI 1.3",
+  "pageHeader": "Dodajanje komentarjev v vaš LMS prek LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
@@ -9,7 +9,7 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Hiter začetek",
+      "name": "Hitri začetek",
       "file": "lti-quick-start.md",
       "subCat": "TLDR"
     },
@@ -19,49 +19,54 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Ustvari URL za registracijo",
+      "name": "Ustvarjanje URL-ja za registracijo",
       "file": "lti-generate-url.md",
       "subCat": "Nastavitev FastComments"
     },
     {
-      "name": "Registriraj se v D2L Brightspace",
+      "name": "Registracija v D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Registriraj orodje"
+      "subCat": "Registracija orodja"
     },
     {
-      "name": "Registriraj se v Moodle",
+      "name": "Registracija v Moodle",
       "file": "lti-register-moodle.md",
-      "subCat": "Registriraj orodje"
+      "subCat": "Registracija orodja"
     },
     {
-      "name": "Registriraj se v Blackboard Learn",
+      "name": "Registracija v Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Registriraj orodje"
+      "subCat": "Registracija orodja"
     },
     {
-      "name": "Registriraj se v Sakai ali Schoology",
+      "name": "Registracija v Sakai ali Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Registriraj orodje"
+      "subCat": "Registracija orodja"
     },
     {
-      "name": "Dodaj v vsebino tečaja D2L",
+      "name": "Dodajanje v vsebino tečaja D2L",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Dodaj v tečaj"
+      "subCat": "Dodajanje v tečaj"
     },
     {
-      "name": "Dodaj v vsebino tečaja Moodle",
+      "name": "Dodajanje v vsebino tečaja Moodle",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Dodaj v tečaj"
+      "subCat": "Dodajanje v tečaj"
     },
     {
-      "name": "Dodaj v vsebino tečaja Blackboard",
+      "name": "Dodajanje v vsebino tečaja Blackboard",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Dodaj v tečaj"
+      "subCat": "Dodajanje v tečaj"
     },
     {
-      "name": "Dodaj v vsebino tečaja Sakai ali Schoology",
+      "name": "Dodajanje v vsebino tečaja Sakai ali Schoology",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Dodaj v tečaj"
+      "subCat": "Dodajanje v tečaj"
+    },
+    {
+      "name": "Slogi komentiranja",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Uporaba orodja"
     },
     {
       "name": "Odpravljanje težav",
@@ -69,12 +74,12 @@
       "subCat": "Uporaba orodja"
     },
     {
-      "name": "Najmanjše pravice in minimizacija podatkov",
+      "name": "Najmanjše privilegije in minimizacija podatkov",
       "file": "lti-least-privilege.md",
       "subCat": "Varnost in skladnost"
     },
     {
-      "name": "Dodaj ankete v vaš LMS tečaj",
+      "name": "Dodajanje anket v tečaj vašega LMS",
       "file": "lti-polls.md",
       "subCat": "Ankete"
     }

@@ -8,16 +8,16 @@ FastComments takođe podržava LTI 1.3 dinamičku registraciju u Canvasu. Umesto
 
 #### Registrujte FastComments u Canvasu
 
-1. Prijavite se u Canvas kao administrator i idite na **Admin** > vaš nalog > **Apps** > **Manage**.
+1. Prijavite se na Canvas kao administrator i idite na **Admin** > vaš nalog > **Apps** > **Manage**.
 2. Kliknite **Install a New App**, izaberite **Dynamic Registration** i unesite ovaj **Dynamic Registration URL**:
 
    ```
    https://fastcomments.com/lti/v1p3/register
    ```
 
-3. Canvas otvara FastComments ekran koji traži registracioni kod. Nalepite URL iz prethodnog koraka (ili samo kod sa njegovog kraja) i kliknite **Connect**.
-4. Pregledajte aplikaciju u Canvasu i završite instalaciju. FastComments zahteva plasmane **Assignment View** i **Rich Content Editor** kao i nivo privatnosti **Public**, tako da se imena, imejlovi i avatari koriste za prijavu studenata i instruktora.
+3. Canvas otvara FastComments ekran koji traži registracioni kod. Nalepite URL iz prethodnog koraka (ili samo kod na njegovom kraju) i kliknite **Connect**.
+4. Pregledajte aplikaciju u Canvasu i završite instalaciju. FastComments zahteva plasmane **Assignment View**, **Rich Content Editor** i **Link Selection** (stavka modula) kao i nivo privatnosti **Public**, tako da se imena, imejlovi i avatari koriste za prijavu studenata i instruktora.
 
 Nova konfiguracija se pojavljuje na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vašoj FastComments Canvas LTI stranici</a>, a pokretanja rade na isti način kao kod konfiguracije napravljene pomoću Developer Key-a. Nastavite sa [Dodavanje u kurs](#canvas-lms-add-to-course).
 
-Ako ekran za kod kaže da kod nije pronađen, istekao je ili je već iskorišćen. Generišite novi URL i pokušajte ponovo.
+Ako ekran za kod kaže da kod nije pronađen, on je istekao ili je već iskorišćen. Generišite novi URL i pokušajte ponovo.

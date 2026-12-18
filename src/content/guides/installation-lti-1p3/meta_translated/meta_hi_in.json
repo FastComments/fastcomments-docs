@@ -19,7 +19,7 @@
       "subCat": "TLDR"
     },
     {
-      "name": "पंजीकरण URL जेनरेट करें",
+      "name": "पंजीकरण URL जनरेट करें",
       "file": "lti-generate-url.md",
       "subCat": "FastComments सेटअप"
     },
@@ -62,6 +62,11 @@
       "name": "Sakai या Schoology कोर्स सामग्री में जोड़ें",
       "file": "lti-other-add-to-course.md",
       "subCat": "कोर्स में जोड़ें"
+    },
+    {
+      "name": "टिप्पणी शैलियाँ",
+      "file": "lti-commenting-styles.md",
+      "subCat": "टूल का उपयोग करें"
     },
     {
       "name": "समस्या निवारण",

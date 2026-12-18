@@ -16,9 +16,11 @@ Udfyld følgende felter:
 Under Platform-URL kan du vælge, hvor FastComments vises i dine Canvas-kurser. Begge placeringer er aktiveret som standard:
 
 - **Assignment View** - kommentarer vises automatisk under opgaver.
-- **Rich Content Editor-knap** - undervisere kan indlejre FastComments i sider, quizzer og meddelelser via værktøjslinjeknappen i Rich Content Editor.
+- **Rich Content Editor-knap** - undervisere kan indlejre FastComments i Sider, Quizzer og Meddelelser via værktøjslinjeknappen i Rich Content Editor.
 
 Du kan aktivere én eller begge. Mindst én placering skal være aktiveret.
+
+FastComments er også altid tilgængelig som et modulelement (**Modules > + > External Tool**), hvilket er den måde, undervisere normalt tilføjer en Collab Chat-læsning på. Se [Kommentarstilarter](#canvas-lms-commenting-styles).
 
 Klik på **Create Configuration**.
 
@@ -28,4 +30,4 @@ Efter oprettelse af konfigurationen går wizarden videre til **Trin 2: Forbind**
 
 Kopiér denne URL. Du får brug for den i næste trin for at oprette en Developer Key i Canvas.
 
-Siden viser også nummererede instruktioner om, hvad du skal gøre i Canvas, samt felter til at indtaste **Client ID** og en valgfri **Deployment ID**, når du har dem.
+Siden viser også nummererede instruktioner for, hvad du skal gøre i Canvas, samt felter til at indtaste **Client ID** og valgfri **Deployment ID**, når du har dem.

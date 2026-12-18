@@ -1,6 +1,6 @@
 {
   "name": "התקנת LMS (LTI 1.3)",
-  "pageHeader": "הוספת תגובות ל‑LMS שלך דרך LTI 1.3",
+  "pageHeader": "הוספת תגובות ל-LMS שלך באמצעות LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
@@ -24,44 +24,49 @@
       "subCat": "הגדרת FastComments"
     },
     {
-      "name": "רישום ב‑D2L Brightspace",
+      "name": "רישום ב-D2L Brightspace",
       "file": "lti-register-d2l.md",
       "subCat": "רישום הכלי"
     },
     {
-      "name": "רישום ב‑Moodle",
+      "name": "רישום ב-Moodle",
       "file": "lti-register-moodle.md",
       "subCat": "רישום הכלי"
     },
     {
-      "name": "רישום ב‑Blackboard Learn",
+      "name": "רישום ב-Blackboard Learn",
       "file": "lti-register-blackboard.md",
       "subCat": "רישום הכלי"
     },
     {
-      "name": "רישום ב‑Sakai או Schoology",
+      "name": "רישום ב-Sakai או Schoology",
       "file": "lti-register-other.md",
       "subCat": "רישום הכלי"
     },
     {
-      "name": "הוספה לתוכן הקורס ב‑D2L",
+      "name": "הוספה לתוכן קורס ב-D2L",
       "file": "lti-d2l-add-to-course.md",
       "subCat": "הוספה לקורס"
     },
     {
-      "name": "הוספה לתוכן הקורס ב‑Moodle",
+      "name": "הוספה לתוכן קורס ב-Moodle",
       "file": "lti-moodle-add-to-course.md",
       "subCat": "הוספה לקורס"
     },
     {
-      "name": "הוספה לתוכן הקורס ב‑Blackboard",
+      "name": "הוספה לתוכן קורס ב-Blackboard",
       "file": "lti-blackboard-add-to-course.md",
       "subCat": "הוספה לקורס"
     },
     {
-      "name": "הוספה לתוכן הקורס ב‑Sakai או Schoology",
+      "name": "הוספה לתוכן קורס ב-Sakai או Schoology",
       "file": "lti-other-add-to-course.md",
       "subCat": "הוספה לקורס"
+    },
+    {
+      "name": "סגנונות תגובה",
+      "file": "lti-commenting-styles.md",
+      "subCat": "שימוש בכלי"
     },
     {
       "name": "פתרון בעיות",
@@ -69,12 +74,12 @@
       "subCat": "שימוש בכלי"
     },
     {
-      "name": "מינימום הרשאות והפחתת נתונים",
+      "name": "הרשאות מינימליות ומזעור נתונים",
       "file": "lti-least-privilege.md",
-      "subCat": "אבטחה וציות"
+      "subCat": "אבטחה ותאימות"
     },
     {
-      "name": "הוספת סקרים לקורס LMS שלך",
+      "name": "הוספת סקרים לקורס ב-LMS שלך",
       "file": "lti-polls.md",
       "subCat": "סקרים"
     }

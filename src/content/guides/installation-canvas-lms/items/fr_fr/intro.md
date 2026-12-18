@@ -1,8 +1,8 @@
-FastComments s'intègre à Canvas LMS via la norme LTI 1.3. Cela ajoute des commentaires en direct et un chat collaboratif directement à vos cours Canvas - aucun plugin à installer sur votre serveur.
+FastComments s'intègre à Canvas LMS via la norme LTI 1.3. Cela ajoute les commentaires en direct et le Collab Chat directement à vos cours Canvas - sans plugin à installer sur votre serveur.
 
 <div class="screenshot white-bg">
-    <div class="title">Exemple de commentaires de cours</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-moodle-course-comments.png" alt="Commentaires FastComments sur un cours Canvas LMS" />
+    <div class="title">Commentaires sous un devoir Canvas</div>
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-canvas-assignment-comments.png" alt="Commentaires en fil de discussion FastComments sous un devoir dans Canvas LMS" />
 </div>
 
-Les commentaires apparaissent automatiquement sous les devoirs, et les instructeurs peuvent intégrer FastComments dans Pages, Quizzes et Announcements via l'Éditeur de contenu riche. Le SSO est géré automatiquement via le lancement LTI - les étudiants commentent avec leurs comptes Canvas sans connexion séparée. L'intégration prend en charge les commentaires en fil de discussion, le chat collaboratif en temps réel avec surlignage de texte, et l'attribution automatique des rôles.
+Les commentaires apparaissent automatiquement sous les devoirs. Les instructeurs peuvent également ajouter FastComments aux Pages, Quiz, Annonces et Modules, et choisir un style de commentaires à chaque fois : les Commentaires en fil de discussion, ou le Collab Chat, où les étudiants surlignent des passages d'une lecture et en discutent juste à côté du texte. Le SSO est géré automatiquement via le lancement LTI - les étudiants commentent avec leurs comptes Canvas sans connexion séparée, et les rôles Canvas correspondent aux rôles FastComments.

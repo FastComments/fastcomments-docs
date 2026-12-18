@@ -1,4 +1,4 @@
-FastComments također podržava LTI 1.3 Dynamic Registration u Canvasu. Umjesto ručnog stvaranja Developer Keya i kopiranja Client ID-a, Canvas registrira FastComments za vas, a registracijski kod povezuje ga s vašim FastComments računom.
+FastComments također podržava LTI 1.3 dinamičku registraciju u Canvasu. Umjesto ručnog stvaranja Developer Key-a i kopiranja Client ID-a, Canvas registrira FastComments za vas, a registracijski kod povezuje ga s vašim FastComments računom.
 
 #### Nabavite registracijski kod
 
@@ -16,8 +16,8 @@ FastComments također podržava LTI 1.3 Dynamic Registration u Canvasu. Umjesto 
    ```
 
 3. Canvas otvara FastComments zaslon koji traži registracijski kod. Zalijepite URL iz prethodnog koraka (ili samo kod na njegovom kraju) i kliknite **Connect**.
-4. Pregledajte aplikaciju u Canvasu i završite instalaciju. FastComments zahtijeva pozicije **Assignment View** i **Rich Content Editor** te razinu privatnosti **Public**, tako da se imena, e-adrese i avati koriste za prijavu studenata i nastavnika.
+4. Pregledajte aplikaciju u Canvasu i završite instalaciju. FastComments zahtijeva postavljanja **Assignment View**, **Rich Content Editor** i **Link Selection** (stavka modula) te razinu privatnosti **Public**, tako da se imena, e-pošta i avatari koriste za prijavu studenata i instruktora.
 
-Nova konfiguracija pojavljuje se na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vašoj FastComments Canvas LTI stranici</a>, a pokretanja rade na isti način kao kod konfiguracije napravljene s Developer Keyom. Nastavite s [Add to a Course](#canvas-lms-add-to-course).
+Nova konfiguracija pojavljuje se na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vašoj FastComments Canvas LTI stranici</a>, a pokretanja rade na isti način kao kod konfiguracije napravljene s Developer Key-om. Nastavite s [Add to a Course](#canvas-lms-add-to-course).
 
 Ako zaslon s kodom kaže da kod nije pronađen, istekao je ili je već iskorišten. Generirajte novi URL i pokušajte ponovno.

@@ -1,31 +1,33 @@
-#### Navigieren Sie zur LTI-Konfiguration
+#### Zu LTI-Konfiguration navigieren
 
-Gehen Sie zu <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">Ihre FastComments LTI-Konfiguration</a>.
+Gehen Sie zu <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">Ihrer FastComments LTI-Konfiguration</a>.
 
 Die Einrichtungsseite verwendet einen geführten Assistenten, der Sie durch jeden Schritt führt. Sie beginnen bei **Schritt 1: Erstellen**.
 
-#### Erstellen einer neuen LTI-Konfiguration
+#### Neue LTI-Konfiguration erstellen
 
 Füllen Sie die folgenden Felder aus:
 
-- **Configuration Name** - ein optionales Label zur Identifizierung dieser Konfiguration (nützlich, wenn Sie mehrere Canvas-Instanzen verbinden).
-- **Platform URL** - die URL Ihrer Canvas-Instanz (z. B. `https://yourschool.instructure.com`). Dieses Feld ist erforderlich.
+- **Konfigurationsname** - ein optionales Label zur Identifizierung dieser Konfiguration (nützlich, wenn Sie mehrere Canvas-Instanzen verbinden).
+- **Plattform-URL** - die URL Ihrer Canvas-Instanz (z. B. `https://yourschool.instructure.com`). Dieses Feld ist erforderlich.
 
-#### Platzierungen auswählen
+#### Platzierungen wählen
 
-Unter der Platform URL können Sie auswählen, wo FastComments in Ihren Canvas-Kursen angezeigt wird. Beide Platzierungen sind standardmäßig aktiviert:
+Unterhalb der Plattform-URL können Sie auswählen, wo FastComments in Ihren Canvas-Kursen erscheint. Beide Platzierungen sind standardmäßig aktiviert:
 
-- **Assignment View** - Kommentare erscheinen automatisch unter Aufgaben.
-- **Rich Content Editor Button** - Lehrkräfte können FastComments in Seiten, Quizzen und Ankündigungen über die Schaltfläche in der Symbolleiste des Rich Content Editor einbetten.
+- **Aufgabenansicht** - Kommentare erscheinen automatisch unterhalb von Aufgaben.
+- **Rich Content Editor Button** - Dozenten können FastComments in Seiten, Quiz und Ankündigungen über die Schaltfläche in der Symbolleiste des Rich Content Editors einbetten.
 
 Sie können eine oder beide aktivieren. Mindestens eine Platzierung muss aktiviert sein.
 
+FastComments ist außerdem immer als Modul-Element verfügbar (**Module > + > External Tool**), was die übliche Methode ist, wie Dozenten einen Collab-Chat zum Lesen hinzufügen. Siehe [Kommentierstile](#canvas-lms-commenting-styles).
+
 Klicken Sie auf **Konfiguration erstellen**.
 
-#### Kopieren der Konfigurations-URL
+#### Konfigurations-URL kopieren
 
-Nachdem Sie die Konfiguration erstellt haben, wechselt der Assistent zu **Schritt 2: Verbinden**. Oben auf der Seite wird eine gut sichtbare **Konfigurations-URL** mit einer **Kopieren**-Schaltfläche angezeigt.
+Nach dem Erstellen der Konfiguration gelangt der Assistent zu **Schritt 2: Verbinden**. Eine hervorgehobene **Konfigurations-URL** wird oben auf der Seite mit einer **Kopieren**-Schaltfläche angezeigt.
 
 Kopieren Sie diese URL. Sie benötigen sie im nächsten Schritt, um einen Developer Key in Canvas zu erstellen.
 
-Die Seite zeigt außerdem nummerierte Anweisungen, was in Canvas zu tun ist, sowie Felder zum Eingeben der **Client ID** und optionalen **Deployment ID**, sobald Sie diese haben.
+Die Seite zeigt auch nummerierte Anweisungen, was in Canvas zu tun ist, sowie Felder zur Eingabe der **Client ID** und optionalen **Deployment ID**, sobald Sie diese haben.

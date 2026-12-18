@@ -1,126 +1,126 @@
-Ko je FastComments registriran v platformi, ga inštruktorji dodajo v vsebino tečaja z uporabo standardnih postopkov platforme za zunanja orodja. Ta stran pokriva Sakai 23.x in Schoology Enterprise.
+Ko je FastComments registriran na platformi, ga predavatelji dodajo vsebini tečaja s standardnimi tokovi zunanjih orodij platforme. Ta stran pokriva Sakai 23.x in Schoology Enterprise.
 
-#### Zaklenite javni dostop (priporočeno)
+#### Zakleni javni dostop (priporočeno)
 
-Privzeto so podatki komentarjev FastComments na obeh platformah javno berljivi. Kdor koli, ki lahko ugane URL niti ali API končno točko, si lahko ogleda komentarje, tudi zunaj Sakai ali Schoology. Za razprave v tečajih boste skoraj zagotovo želeli omejiti ogled samo na vpisane študente.
+Privzeto so podatki komentarjev FastComments javno berljivi na obeh platformah. Vsak, ki ugane URL niti ali API končno točko, si lahko ogleda komentarje, tudi zunaj Sakai ali Schoology. Za diskusije v tečajih skoraj zagotovo želite omejiti ogled samo na vpisane študente.
 
-Odprite vašo <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stran za prilagoditev widgeta</a> in ustvarite pravilo z omogočeno možnostjo **Require SSO To View Comments**, nato nastavite varnostno raven na **Secure SSO**, da se niti naložijo samo preko podpisanega LTI zagona.
+Odprite svojo <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stran za prilagoditve widgeta</a> in ustvarite pravilo z omogočeno možnostjo **Require SSO To View Comments**, nato nastavite varnostno raven na **Secure SSO**, da se niti lahko naložijo samo prek podpisanega LTI zagona.
 
-Oglejte si [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) za celoten vodič, vključno s tem, kako omejiti veljavnost pravila na eno domeno ali stran.
+Za celoten vodnik glejte [Zaščita niti komentarjev z enotno prijavo](/guide-customizations-and-configuration.html#sso-require-to-view-comments), vključno z omejitvijo pravila na eno domeno ali stran.
 
 #### Sakai
 
-**1. Add FastComments to a site**
+**1. Dodajanje FastComments na spletno mesto**
 
-Vzdrževalec spletnega mesta omogoči orodje za posamezno spletno mesto:
+Upravitelj mesta omogoči orodje za vsako mesto posebej:
 
-1. Odprite spletno mesto in kliknite **Site Info** v levem meniju.
+1. Odprite mesto in kliknite **Site Info** v levi navigaciji.
 2. Kliknite **Manage Tools**.
-3. Pomaknite se do seznama **External Tools** in vklopite **FastComments**.
-4. Kliknite **Continue**, preglejte seznam orodij, nato kliknite **Finish**.
+3. Pomaknite se na seznam **External Tools** in vklopite **FastComments**.
+4. Kliknite **Continue**, preglejte seznam orodij in kliknite **Finish**.
 
-FastComments se zdaj prikaže kot element v levem meniju na spletnem mestu.
+FastComments se zdaj prikaže kot element leve navigacije na mestu.
 
-**2. Reorder the left-nav entry**
+**2. Prerazporeditev vnosa v levi navigaciji**
 
-Pojdite na **Site Info** > **Tool Order**. Povlecite **FastComments** na želeno mesto in kliknite **Save**. Iz istega zaslona lahko tudi preimenujete oznako v meniju in jo skrijete pred študenti.
+Pojdite na **Site Info** > **Tool Order**. Povlecite **FastComments** na želeno mesto in kliknite **Save**. Na tem zaslonu lahko tudi preimenujete oznako v navigaciji in jo skrijete pred študenti.
 
-**3. Embed inline in a Lessons page**
+**3. Vgradnja v stran Lessons**
 
-Če želite FastComments postaviti neposredno znotraj strani Lessons namesto kot samostojno orodje v levem meniju:
+Če želite postaviti FastComments neposredno v stran Lessons namesto kot samostojno orodje v levi navigaciji:
 
-1. Odprite orodje **Lessons** na spletnem mestu.
+1. Odprite orodje **Lessons** na mestu.
 2. Kliknite **Add Content** > **Add External Tool**.
-3. Iz seznama izberite **FastComments**.
-4. Če je FastComments med registracijo oglaševal Deep Linking, Sakai odpre izbirnik vsebine orodja, tako da lahko izberete ali označite nit. Če Deep Linking ni bil oglaševan, Sakai vstavi privzeto zagonsko povezavo.
-5. Shrani element Lessons.
+3. Izberite **FastComments** s seznama.
+4. Če je FastComments med registracijo oglaševal Deep Linking, Sakai odpre izbirnik stila komentarjev FastComments: obdržite **Comments** ali izberite **Collab Chat** (ali **Collab Chat + Comments**) in prilepite branje, nato kliknite **Add**. Če Deep Linking ni bil oglaševan, Sakai vstavi privzeto povezavo zagona s komentarji.
+5. Shranite element Lessons.
 
-Vsaka vdelana instanca dobi svojo nit, omejeno na to povezavo do vira.
+Vsaka vgrajena instanca dobi svojo nit, obseženo na to povezavo vira.
 
-**4. Permission tweaks for student access**
+**4. Prilagoditve dovoljenj za dostop študentov**
 
-Sakai nadzoruje zagone zunanjih orodij preko Realms. Za potrditev, da lahko študenti zaženete FastComments:
+Sakai nadzira zagona zunanjih orodij prek Realms. Da potrdite, da lahko študentje zaženejo FastComments:
 
-1. Prijavite se kot Sakai skrbnik in odprite **Administration Workspace** > **Realms**.
-2. Odprite ustrezen realm (na primer `!site.template.course` ali specifičen realm za spletno mesto).
-3. Potrdite, da ima vloga `access` omogočen `lti.launch` in da so dovoljenja vlog v skupini **external.tools** dodeljena.
-4. Shrani realm.
+1. Prijavite se kot skrbnik Sakai in odprite **Administration Workspace** > **Realms**.
+2. Odprite ustrezen realm (na primer `!site.template.course` ali določen realm mesta).
+3. Potrdite, da ima vloga `access` omogočen `lti.launch` in da so dovoljenja vloge v skupini **external.tools** podeljena.
+4. Shranite realm.
 
-Za spremembe na ravni spletnega mesta lahko vzdrževalec prilagodi vidnost orodja po vlogah v **Site Info** > **Tool Order** s skrivanjem ali prikazom FastComments za posamezne vloge.
+Za preglasitve na ravni mesta lahko upravitelj prilagodi vidnost orodja po vlogah na **Site Info** > **Tool Order** tako, da skrije ali prikaže FastComments za posamezno vlogo.
 
-**5. What students see**
+**5. Kaj vidijo študentje**
 
-Študenti kliknejo element FastComments v levem meniju (ali se pomaknejo do vdelanega bloka Lessons) in pristanejo neposredno v pogledu razprave z nitmi. SSO je samodejen: Sakai pošlje identiteto uporabnika v LTI zagon in FastComments ga prijavi pod njegovim Sakai računom.
+Študentje kliknejo element FastComments v levi navigaciji (ali se pomaknejo do vgrajenega bloka Lessons) in pristanejo neposredno v nitenem pogledu komentarjev. SSO je samodejen: Sakai pošlje identiteto uporabnika v LTI zagonu in FastComments jih prijavi pod njihov račun Sakai.
 
-Role mapping:
+Preslikava vlog:
 
-- Sakai `Instructor` -> FastComments moderator
-- Sakai `Admin` (admin in Administration Workspace) -> FastComments admin
-- Sakai `Student` / `access` -> FastComments commenter
+- Sakai `Instructor` -> moderator FastComments
+- Sakai `Admin` (skrbnik v Administration Workspace) -> skrbnik FastComments
+- Sakai `Student` / `access` -> komentator FastComments
 
-**6. Pogoste težave pri Sakai**
+**6. Pasti pri Sakai**
 
-- **Tool not visible in Manage Tools.** Če se FastComments ne prikaže na seznamu External Tools, mora Sakai skrbnik odpreti register orodij (**Administration Workspace** > **External Tools** > **FastComments**) in nastaviti **Stealthed** na `false`. Stealthed orodja so skrita pred izbirnikom Manage Tools za posamezno spletno mesto.
-- **Launches breaking in shared-session browsers.** CSRF žeton portala Sakai je vezan na sejo brskalnika. Če je študent prijavljen v dveh Sakai mestih v različnih zavihkih ali ima zastarelo sejo, zagon vrne 403. Rešitev: zaprite druge zavihke Sakai, se odjavite, ponovno prijavite in znova zaženite. Skrbniki lahko tudi povečajo `sakai.csrf.token.cache.ttl`, če se to pojavlja po grozdu (cluster-wide).
-- **Frame embedding.** Potrdite, da je `lti.frameheight` v `sakai.properties` dovolj velik (600 ali več), da nit komentarjev ne bo odrezana znotraj strani Lessons.
+- **Orodje ni vidno v Manage Tools.** Če se FastComments ne prikaže v seznamu External Tools, mora skrbnik Sakai odpreti register orodij (**Administration Workspace** > **External Tools** > **FastComments**) in nastaviti **Stealthed** na `false`. Skrita (stealthed) orodja so skrita v izbirniku Manage Tools za posamezno mesto.
+- **Zagoni se pokvarijo v brskalnikih s skupno sejo.** CSRF žeton portala Sakai je vezan na sejo brskalnika. Če je študent prijavljen na dve Sakai mesti v različnih zavihkih ali ima zastarelo sejo, zagon vrne 403. Rešitev: zaprite druge zavihke Sakai, se odjavite, znova prijavite in ponovno zaženite. Skrbniki lahko tudi povečajo `sakai.csrf.token.cache.ttl`, če se to zgodi na celotnem grozdu.
+- **Vgradnja v okvir.** Potrdite, da je `lti.frameheight` v `sakai.properties` dovolj velik (600 ali več), da nit komentarjev ni obrezana znotraj strani Lessons.
 
 #### Schoology
 
-Schoology Enterprise ima dva scenarija namestitve. Pred dodajanjem orodja v tečaj potrdite, kateri od njima velja.
+Schoology Enterprise ima dva scenarija namestitve. Pred dodajanjem orodja v tečaj potrdite, kateri velja.
 
-**1. Two installation scenarios**
+**1. Dva scenarija namestitve**
 
-- **(a) Enterprise-level install.** Sistemski skrbnik Schoology je namestil FastComments na ravni organizacije in ga dodelil vsem tečajem ali specifičnim predlogam tečajev. Inštruktorji preskočijo namestitev in gredo neposredno na "Add Materials".
-- **(b) Instructor self-install.** Inštruktor namesti orodje v posamezen tečaj iz **Course Options** > **External Tools** > **Install LTI Apps**. Samostojna namestitev zahteva, da je sistemski skrbnik najprej odobril aplikacijo FastComments na ravni organizacije.
+- **(a) Namestitev na ravni Enterprise.** Sistemski skrbnik Schoology je namestil FastComments na ravni organizacije in ga dodelil vsem tečajem ali določenim predlogam tečajev. Predavatelji preskočijo namestitev in gredo naravnost na "Add Materials".
+- **(b) Samostojna namestitev predavatelja.** Predavatelj namesti orodje v posamezen tečaj prek **Course Options** > **External Tools** > **Install LTI Apps**. Samostojna namestitev zahteva, da je sistemski skrbnik najprej odobril aplikacijo FastComments na ravni organizacije.
 
-**2. Add FastComments as a course material**
+**2. Dodajanje FastComments kot gradiva tečaja**
 
 Znotraj tečaja:
 
 1. Odprite tečaj in pojdite na **Materials**.
 2. Kliknite **Add Materials** > **Add File/Link/External Tool**.
 3. Izberite **External Tool**.
-4. Iz seznama registriranih orodij izberite **FastComments**.
-5. Nastavite **Name** (to je tisto, kar študenti vidijo na seznamu gradiv) in po želji dodajte **Description**.
-6. Pustite **Enable Grading** (grade passback) **OFF**. FastComments ne pošilja ocen nazaj v Schoology, zato vklop povratka ocen ustvari prazen stolpec v ocenah.
+4. Izberite **FastComments** s seznama registriranih orodij.
+5. Nastavite **Name** (to vidijo študentje v seznamu gradiv) in neobvezni **Description**.
+6. Pustite **Enable Grading** (prenos ocen) **IZKLOPLJEN**. FastComments ne poroča ocen nazaj v Schoology, zato omogočanje prenosa ocen ustvari prazen stolpec v ocenjevalniku.
 7. Kliknite **Submit**.
 
-Gradivo se zdaj prikaže na seznamu gradiv v tečaju in ob kliku odpre nit FastComments.
+Gradivo se zdaj prikaže v seznamu gradiv tečaja in ob kliku odpre nit FastComments.
 
-**3. Inline embedding via the Rich Text editor**
+**3. Vgradnja v vrstico prek urejevalnika Rich Text**
 
-Če je sistemski skrbnik med registracijo omogočil Deep Linking placement za FastComments, lahko inštruktorji vstavijo nit komentarjev v katerokoli polje Rich Text (navodila za nalogo, vsebina strani, pozivi k razpravi):
+Če je sistemski skrbnik med registracijo omogočil umestitev Deep Linking za FastComments, lahko predavatelji vgradijo nit komentarjev v katero koli polje Rich Text (navodila nalog, vsebine strani, pozive k diskusiji):
 
-1. Odprite Rich Text urejevalnik na ciljni strani.
-2. Kliknite ikono **External Tool** (puzzle piece) v orodni vrstici.
+1. Odprite urejevalnik Rich Text na ciljni strani.
+2. Kliknite ikono **External Tool** (sestavljanke) v orodni vrstici.
 3. Izberite **FastComments**.
-4. Konfigurirajte vdelavo v pogovornem oknu za deep-linking in kliknite **Insert**.
-5. Shrani stran.
+4. V izbirniku stila komentarjev FastComments obdržite **Comments** ali izberite stil Collab Chat in prilepite branje, nato kliknite **Add**. Glejte [Stili komentarjev](#lti-commenting-styles).
+5. Shranite stran.
 
-Če gumb External Tool ne prikazuje v Rich Text urejevalniku, je za to orodje na tem najemniku onemogočen Deep Linking. Glejte spodnje nasvete za težave.
+Če gumb External Tool ni prikazan v urejevalniku Rich Text, je Deep Linking za to orodje na tem najemniku onemogočen. Glejte pasti spodaj.
 
-**4. Visibility and section assignments**
+**4. Vidnost in dodelitve sekcij**
 
-Schoology upravlja razpoložljivost orodij po sekcijah preko Course Options:
+Schoology obsežuje razpoložljivost orodja na ravni sekcij prek Course Options:
 
 1. Iz tečaja kliknite **Course Options** > **External Tools**.
-2. Za vsako nameščeno LTI aplikacijo nadzirate, ali je na voljo vsem sekcijam znotraj tečaja ali le določenim sekcijam.
-3. Če želite omejiti FastComments na določene sekcije, odznačite sekcije, ki orodja ne bi smele videti.
+2. Za vsako nameščeno LTI aplikacijo nadzorujete, ali je na voljo vsem sekcijam v tečaju ali samo določenim sekcijam.
+3. Če želite omejiti FastComments na določene sekcije, odstranite kljukice pri sekcijah, ki naj orodja ne vidijo.
 4. Dostop na ravni sekcije tudi nadzira, katere sekcije vidijo vnos **Add Materials** > **External Tool** za FastComments.
 
-**5. What students see**
+**5. Kaj vidijo študentje**
 
-Študenti kliknejo gradivo FastComments (ali se pomaknejo do vdelave) in pristanejo v razpravi z nitmi. SSO je samodejen preko Schoology LTI zagona pod njihovim Schoology računom.
+Študentje kliknejo gradivo FastComments (ali se pomaknejo do vgrajene vsebine) in pristanejo v niteni diskusiji. SSO je samodejen prek LTI zagona Schoology pod njihovim računom Schoology.
 
-Role mapping:
+Preslikava vlog:
 
-- Schoology `Administrator` -> FastComments admin
-- Schoology `Instructor` -> FastComments moderator
-- Schoology `Student` -> FastComments commenter
+- Schoology `Administrator` -> skrbnik FastComments
+- Schoology `Instructor` -> moderator FastComments
+- Schoology `Student` -> komentator FastComments
 
-**6. Schoology gotchas**
+**6. Pasti pri Schoology**
 
-- **Enterprise-only.** Osebni in brezplačni računi Schoology ne morejo namestiti orodij LTI 1.3. Če je vaš najemnik na brezplačnem nivoju, možnost **External Tools** ni prisotna v Course Options. Nadgradite na Schoology Enterprise za uporabo FastComments.
-- **Deep Linking disabled by tenant default.** Nekateri najemniki Schoology omejijo Deep Linking placement na ravni organizacije. Ko je temu tako, inštruktorji vidijo le potek **Add Materials** > **External Tool** in ne gumb External Tool v Rich Text urejevalniku. Za omogočanje vdelave mora sistemski skrbnik iti v **System Settings** > **Integration** > **LTI 1.3** > **FastComments** in omogočiti postavko **Content Item / Deep Linking**, nato shraniti.
-- **Per-section assignment override.** Če je FastComments dodeljen na ravni podjetja, vendar ga inštruktor ne more videti v **Add Materials**, je sekcija tečaja izključena v dodelitvi na ravni organizacije. Prosite sistemskega skrbnika, naj doda sekcijo v dodelitev aplikacije FastComments.
-- **Material name vs. thread identity.** Preimenovanje gradiva v Schoology ne premakne niti komentarjev. Niti so ključene na ID-ju LTI resource link, tako da preimenovanje ohrani isto nit; brisanje in ponovno ustvarjanje gradiva pa ustvari novo, prazno nit.
+- **Samo Enterprise.** Osebni in brezplačni računi Schoology ne morejo namestiti orodij LTI 1.3. Če je vaš najemnik na brezplačni ravni, možnost **External Tools** ni na voljo v Course Options. Za uporabo FastComments nadgradite na Schoology Enterprise.
+- **Deep Linking privzeto onemogočen na ravni najemnika.** Nekateri najemniki Schoology omejujejo umestitev Deep Linking na ravni organizacije. V tem primeru predavatelji vidijo samo tok **Add Materials** > **External Tool** in ne gumba External Tool v urejevalniku Rich Text. Za omogočanje vgradnje v vrstico sistemski skrbnik odpre **System Settings** > **Integration** > **LTI 1.3** > **FastComments** in omogoči umestitev **Content Item / Deep Linking**, nato shrani.
+- **Preglasitev dodelitve na ravni sekcije.** Če je FastComments dodeljen na ravni enterprise, a ga predavatelj ne vidi v **Add Materials**, je sekcija tečaja izključena iz dodelitve na ravni organizacije. Prosite sistemskega skrbnika, da sekcijo doda v dodelitev aplikacije FastComments.
+- **Ime gradiva v nasprotju z identiteto niti.** Preimenovanje gradiva v Schoology ne premakne niti komentarjev. Niti so ključane na ID povezave LTI vira, zato preimenovanje ohrani isto nit; brisanje in ponovno ustvarjanje gradiva ustvari novo, prazno nit.

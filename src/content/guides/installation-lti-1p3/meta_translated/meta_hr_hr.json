@@ -21,47 +21,52 @@
     {
       "name": "Generirajte URL za registraciju",
       "file": "lti-generate-url.md",
-      "subCat": "Postavljanje FastComments"
+      "subCat": "Postavljanje FastCommentsa"
     },
     {
-      "name": "Registrirajte se u D2L Brightspace",
+      "name": "Registracija u D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Registrirajte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Registrirajte se u Moodle",
+      "name": "Registracija u Moodleu",
       "file": "lti-register-moodle.md",
-      "subCat": "Registrirajte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Registrirajte se u Blackboard Learn",
+      "name": "Registracija u Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Registrirajte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Registrirajte se u Sakai ili Schoology",
+      "name": "Registracija u Sakai ili Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Registrirajte alat"
+      "subCat": "Registracija alata"
     },
     {
-      "name": "Dodajte u sadržaj tečaja D2L",
+      "name": "Dodavanje u sadržaj D2L tečaja",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Dodajte u tečaj"
+      "subCat": "Dodavanje u tečaj"
     },
     {
-      "name": "Dodajte u sadržaj tečaja Moodle",
+      "name": "Dodavanje u sadržaj Moodle tečaja",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Dodajte u tečaj"
+      "subCat": "Dodavanje u tečaj"
     },
     {
-      "name": "Dodajte u sadržaj tečaja Blackboard",
+      "name": "Dodavanje u sadržaj Blackboard tečaja",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Dodajte u tečaj"
+      "subCat": "Dodavanje u tečaj"
     },
     {
-      "name": "Dodajte u sadržaj tečaja Sakai ili Schoology",
+      "name": "Dodavanje u sadržaj Sakai ili Schoology tečaja",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Dodajte u tečaj"
+      "subCat": "Dodavanje u tečaj"
+    },
+    {
+      "name": "Stilovi komentiranja",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Korištenje alata"
     },
     {
       "name": "Rješavanje problema",
@@ -69,7 +74,7 @@
       "subCat": "Korištenje alata"
     },
     {
-      "name": "Najmanje privilegije i minimiziranje podataka",
+      "name": "Najmanje povlastice i minimizacija podataka",
       "file": "lti-least-privilege.md",
       "subCat": "Sigurnost i usklađenost"
     },

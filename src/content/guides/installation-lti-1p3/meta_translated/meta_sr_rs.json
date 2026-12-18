@@ -1,82 +1,87 @@
 {
-  "name": "Instalacija LMS-a (LTI 1.3)",
-  "pageHeader": "Dodajte komentare u vaš LMS putem LTI 1.3",
+  "name": "Инсталација LMS (LTI 1.3)",
+  "pageHeader": "Додајте коментаре у свој LMS преко LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
-      "name": "Cenovnik",
+      "name": "Цене",
       "file": "lti-plans.md",
-      "subCat": "TLDR"
+      "subCat": "Укратко"
     },
     {
-      "name": "Brzi početak",
+      "name": "Брзи почетак",
       "file": "lti-quick-start.md",
-      "subCat": "TLDR"
+      "subCat": "Укратко"
     },
     {
-      "name": "Podržane platforme",
+      "name": "Подржане платформе",
       "file": "lti-supported-platforms.md",
-      "subCat": "TLDR"
+      "subCat": "Укратко"
     },
     {
-      "name": "Generišite URL za registraciju",
+      "name": "Генеришите URL за регистрацију",
       "file": "lti-generate-url.md",
-      "subCat": "Podešavanje FastComments"
+      "subCat": "FastComments подешавање"
     },
     {
-      "name": "Registrujte se u D2L Brightspace",
+      "name": "Регистрација у D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Регистрација алата"
     },
     {
-      "name": "Registrujte se u Moodle",
+      "name": "Регистрација у Moodle",
       "file": "lti-register-moodle.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Регистрација алата"
     },
     {
-      "name": "Registrujte se u Blackboard Learn",
+      "name": "Регистрација у Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Регистрација алата"
     },
     {
-      "name": "Registrujte se u Sakai ili Schoology",
+      "name": "Регистрација у Sakai или Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Registrujte alat"
+      "subCat": "Регистрација алата"
     },
     {
-      "name": "Dodajte u sadržaj kursa D2L",
+      "name": "Додавање у садржај D2L курса",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Додавање у курс"
     },
     {
-      "name": "Dodajte u sadržaj Moodle kursa",
+      "name": "Додавање у садржај Moodle курса",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Додавање у курс"
     },
     {
-      "name": "Dodajte u sadržaj Blackboard kursa",
+      "name": "Додавање у садржај Blackboard курса",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Додавање у курс"
     },
     {
-      "name": "Dodajte u sadržaj kursa Sakai ili Schoology",
+      "name": "Додавање у садржај Sakai или Schoology курса",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Dodajte u kurs"
+      "subCat": "Додавање у курс"
     },
     {
-      "name": "Rešavanje problema",
+      "name": "Стилови коментарисања",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Коришћење алата"
+    },
+    {
+      "name": "Решавање проблема",
       "file": "lti-troubleshooting.md",
-      "subCat": "Korišćenje alata"
+      "subCat": "Коришћење алата"
     },
     {
-      "name": "Najmanje privilegije i minimizacija podataka",
+      "name": "Минималне привилегије и минимизација података",
       "file": "lti-least-privilege.md",
-      "subCat": "Bezbednost i usklađenost"
+      "subCat": "Безбедност и усаглашеност"
     },
     {
-      "name": "Dodajte ankete u vaš LMS kurs",
+      "name": "Додајте анкете у свој LMS курс",
       "file": "lti-polls.md",
-      "subCat": "Ankete"
+      "subCat": "Анкете"
     }
   ]
 }

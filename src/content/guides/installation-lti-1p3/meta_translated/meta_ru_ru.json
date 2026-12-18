@@ -1,25 +1,25 @@
 {
   "name": "Установка LMS (LTI 1.3)",
-  "pageHeader": "Добавьте комментарии в вашу LMS через LTI 1.3",
+  "pageHeader": "Добавляйте комментарии в вашу LMS через LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
-      "name": "Ценообразование",
+      "name": "Тарифы",
       "file": "lti-plans.md",
-      "subCat": "Кратко"
+      "subCat": "TLDR"
     },
     {
       "name": "Быстрый старт",
       "file": "lti-quick-start.md",
-      "subCat": "Кратко"
+      "subCat": "TLDR"
     },
     {
       "name": "Поддерживаемые платформы",
       "file": "lti-supported-platforms.md",
-      "subCat": "Кратко"
+      "subCat": "TLDR"
     },
     {
-      "name": "Создать URL регистрации",
+      "name": "Создание URL регистрации",
       "file": "lti-generate-url.md",
       "subCat": "Настройка FastComments"
     },
@@ -44,24 +44,29 @@
       "subCat": "Регистрация инструмента"
     },
     {
-      "name": "Добавить в контент курса D2L",
+      "name": "Добавление в содержимое курса D2L",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "Добавить в курс"
+      "subCat": "Добавление в курс"
     },
     {
-      "name": "Добавить в контент курса Moodle",
+      "name": "Добавление в содержимое курса Moodle",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "Добавить в курс"
+      "subCat": "Добавление в курс"
     },
     {
-      "name": "Добавить в контент курса Blackboard",
+      "name": "Добавление в содержимое курса Blackboard",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "Добавить в курс"
+      "subCat": "Добавление в курс"
     },
     {
-      "name": "Добавить в контент курса Sakai или Schoology",
+      "name": "Добавление в содержимое курса Sakai или Schoology",
       "file": "lti-other-add-to-course.md",
-      "subCat": "Добавить в курс"
+      "subCat": "Добавление в курс"
+    },
+    {
+      "name": "Стили комментирования",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Использование инструмента"
     },
     {
       "name": "Устранение неполадок",
@@ -69,12 +74,12 @@
       "subCat": "Использование инструмента"
     },
     {
-      "name": "Принцип наименьших привилегий и минимизация данных",
+      "name": "Минимальные привилегии и минимизация данных",
       "file": "lti-least-privilege.md",
-      "subCat": "Безопасность и соответствие"
+      "subCat": "Безопасность и соответствие требованиям"
     },
     {
-      "name": "Добавить опросы в ваш курс LMS",
+      "name": "Добавление опросов в ваш курс LMS",
       "file": "lti-polls.md",
       "subCat": "Опросы"
     }

@@ -1,8 +1,34 @@
-FastComments は Canvas コースにスレッド形式のコメント機能を追加します。標準の FastComments ウィジェットがページに表示されます。ユーザーはスレッド形式のコメントを投稿したり、返信や投票を行ったり、その他の標準機能を利用できます。
+講師がPage、Quiz、Announcement、またはModuleにFastCommentsを追加するたびに、FastCommentsはどのコメントスタイルを使用するかを尋ねます。これらは、Moodle、Open LMS、Chamilo、Open edXプラグインと同じ3つのスタイルです。
 
 <div class="screenshot white-bg">
-    <div class="title">コースページ上のコメントウィジェット</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-moodle-course-comments.png" alt="Canvas コース上の FastComments コメント" />
+    <div class="title">Canvasでのコメントスタイルの選択</div>
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-canvas-collab-chat-picker.png" alt="CanvasのLink Resource from External Toolダイアログ内のFastCommentsコメントスタイルピッカー" />
 </div>
 
-コメントは各コースページまたはリソースリンクに紐づけられるため、ディスカッションはページ、課題、モジュールごとに整理されます。
+#### Comments(コメント)
+
+スレッド形式のディスカッションです。ユーザーはコメントの投稿、返信、投票、メンションの利用ができます。**Comments**はデフォルトで選択されており、以前のバージョンの統合と同じコメントスレッドが追加されます。コメントのみを希望する講師は**Add**をクリックするだけで完了です。
+
+課題の下のコメント(**Assignment View**の配置)は、常にこのスタイルを使用します。そこでは何も尋ねられません。
+
+#### Collab Chat(コラボチャット)
+
+読み物のソーシャルアノテーション(社会的注釈)用です。講師は読み物にタイトルを付け、そのテキスト(ドキュメント、Webページ、またはその他の場所から)を貼り付けます。見出し、リスト、リンク、表、書式は保持されます。画像は`https`経由で読み込まれる場合に保持されます。
+
+学生はCanvasで読み物を開き、任意の箇所をハイライトし、そのすぐ隣に開くチャットでその箇所について議論します。コースの全員がハイライトされた箇所を見ることができ、各ディスカッションに参加できます。読み物の上にあるバーには、ディスカッションの数とオンラインのユーザーが表示されます。
+
+<div class="screenshot white-bg">
+    <div class="title">Canvasモジュール内のCollab Chat読み物</div>
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-canvas-collab-chat-reading.png" alt="ハイライトされた箇所と、1つのディスカッションを表示するCollab ChatバーがあるCanvasの読み物" />
+</div>
+
+#### Collab Chat + Comments(コラボチャット+コメント)
+
+インラインディスカッション付きの同じ読み物に加え、読み物全体についての議論のために、その下にスレッド形式のコメントセクションがあります。
+
+#### 読み物に関する注意事項
+
+- **各配置にはそれぞれ独自のディスカッションがあります。** 2つのコースに追加された読み物や、次学期のコースにコピーされた読み物は、それぞれで新しいディスカッションから始まります。読み物のテキストは共有されます。
+- **変更を加える場合は新しい読み物を追加してください。** ハイライトは読み物の正確なテキストに固定されています。学生が議論を始めた後は、改訂版のために新しい読み物を追加してください。古いディスカッションが移行されることは期待しないでください。
+- **貼り付けられたコンテンツはクリーンアップされます。** スクリプト、スタイル、埋め込みフレーム、およびプレーンなドキュメント書式以外のものは、読み物の保存時に削除されます。読み物は、クリーンアップ後に約500 KBまでのテキストにすることができます。
+- **画像は元のホストから読み込まれます。** 読み物に貼り付けられた画像は、Canvasページのアドレスを送信することなく、ホストされている場所から読み込まれますが、そのホストは学生のIPアドレスを見ることができます。所属機関が信頼するホストからの画像を使用してください。

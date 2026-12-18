@@ -1,70 +1,75 @@
 {
-  "name": "LMS 安裝 (LTI 1.3)",
-  "pageHeader": "透過 LTI 1.3 為您的 LMS 添加評論",
+  "name": "LMS 安裝（LTI 1.3）",
+  "pageHeader": "透過 LTI 1.3 在您的 LMS 中新增留言",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
-      "name": "價格",
+      "name": "定價",
       "file": "lti-plans.md",
-      "subCat": "摘要"
+      "subCat": "TLDR"
     },
     {
       "name": "快速入門",
       "file": "lti-quick-start.md",
-      "subCat": "摘要"
+      "subCat": "TLDR"
     },
     {
-      "name": "支援平台",
+      "name": "支援的平台",
       "file": "lti-supported-platforms.md",
-      "subCat": "摘要"
+      "subCat": "TLDR"
     },
     {
-      "name": "產生註冊 URL",
+      "name": "產生註冊網址",
       "file": "lti-generate-url.md",
       "subCat": "FastComments 設定"
     },
     {
-      "name": "在 D2L Brightspace 註冊",
+      "name": "在 D2L Brightspace 中註冊",
       "file": "lti-register-d2l.md",
       "subCat": "註冊工具"
     },
     {
-      "name": "在 Moodle 註冊",
+      "name": "在 Moodle 中註冊",
       "file": "lti-register-moodle.md",
       "subCat": "註冊工具"
     },
     {
-      "name": "在 Blackboard Learn 註冊",
+      "name": "在 Blackboard Learn 中註冊",
       "file": "lti-register-blackboard.md",
       "subCat": "註冊工具"
     },
     {
-      "name": "在 Sakai 或 Schoology 註冊",
+      "name": "在 Sakai 或 Schoology 中註冊",
       "file": "lti-register-other.md",
       "subCat": "註冊工具"
     },
     {
-      "name": "加入 D2L 課程內容",
+      "name": "新增至 D2L 課程內容",
       "file": "lti-d2l-add-to-course.md",
-      "subCat": "加入課程"
+      "subCat": "新增至課程"
     },
     {
-      "name": "加入 Moodle 課程內容",
+      "name": "新增至 Moodle 課程內容",
       "file": "lti-moodle-add-to-course.md",
-      "subCat": "加入課程"
+      "subCat": "新增至課程"
     },
     {
-      "name": "加入 Blackboard 課程內容",
+      "name": "新增至 Blackboard 課程內容",
       "file": "lti-blackboard-add-to-course.md",
-      "subCat": "加入課程"
+      "subCat": "新增至課程"
     },
     {
-      "name": "加入 Sakai 或 Schoology 課程內容",
+      "name": "新增至 Sakai 或 Schoology 課程內容",
       "file": "lti-other-add-to-course.md",
-      "subCat": "加入課程"
+      "subCat": "新增至課程"
     },
     {
-      "name": "故障排除",
+      "name": "留言樣式",
+      "file": "lti-commenting-styles.md",
+      "subCat": "使用工具"
+    },
+    {
+      "name": "疑難排解",
       "file": "lti-troubleshooting.md",
       "subCat": "使用工具"
     },
@@ -74,7 +79,7 @@
       "subCat": "安全與合規"
     },
     {
-      "name": "在您的 LMS 課程中添加投票",
+      "name": "在您的 LMS 課程中新增投票",
       "file": "lti-polls.md",
       "subCat": "投票"
     }

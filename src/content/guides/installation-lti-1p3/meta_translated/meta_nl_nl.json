@@ -1,6 +1,6 @@
 {
   "name": "LMS-installatie (LTI 1.3)",
-  "pageHeader": "Voeg opmerkingen toe aan uw LMS via LTI 1.3",
+  "pageHeader": "Voeg opmerkingen toe aan je LMS via LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
@@ -9,7 +9,7 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Snelstart",
+      "name": "Snelle start",
       "file": "lti-quick-start.md",
       "subCat": "TLDR"
     },
@@ -19,29 +19,29 @@
       "subCat": "TLDR"
     },
     {
-      "name": "Genereer registratie-URL",
+      "name": "Registratie-URL genereren",
       "file": "lti-generate-url.md",
-      "subCat": "FastComments-configuratie"
+      "subCat": "FastComments-installatie"
     },
     {
       "name": "Registreren in D2L Brightspace",
       "file": "lti-register-d2l.md",
-      "subCat": "Registreer de tool"
+      "subCat": "De tool registreren"
     },
     {
       "name": "Registreren in Moodle",
       "file": "lti-register-moodle.md",
-      "subCat": "Registreer de tool"
+      "subCat": "De tool registreren"
     },
     {
       "name": "Registreren in Blackboard Learn",
       "file": "lti-register-blackboard.md",
-      "subCat": "Registreer de tool"
+      "subCat": "De tool registreren"
     },
     {
       "name": "Registreren in Sakai of Schoology",
       "file": "lti-register-other.md",
-      "subCat": "Registreer de tool"
+      "subCat": "De tool registreren"
     },
     {
       "name": "Toevoegen aan D2L-cursusinhoud",
@@ -64,17 +64,22 @@
       "subCat": "Toevoegen aan een cursus"
     },
     {
-      "name": "Probleemoplossing",
-      "file": "lti-troubleshooting.md",
-      "subCat": "Gebruik de tool"
+      "name": "Reactiestijlen",
+      "file": "lti-commenting-styles.md",
+      "subCat": "De tool gebruiken"
     },
     {
-      "name": "Minimale rechten & gegevensminimalisatie",
+      "name": "Problemen oplossen",
+      "file": "lti-troubleshooting.md",
+      "subCat": "De tool gebruiken"
+    },
+    {
+      "name": "Minimale rechten & dataminimalisatie",
       "file": "lti-least-privilege.md",
       "subCat": "Beveiliging & naleving"
     },
     {
-      "name": "Voeg polls toe aan uw LMS-cursus",
+      "name": "Polls toevoegen aan je LMS-cursus",
       "file": "lti-polls.md",
       "subCat": "Polls"
     }

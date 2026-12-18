@@ -1,89 +1,89 @@
-Ten przewodnik opisuje dodawanie FastComments do kursu Moodle 4.x po tym, jak administrator witryny zarejestrował narzędzie i ustawił je tak, aby było widoczne w wyborze aktywności. Jeśli FastComments nie jest jeszcze zarejestrowany, najpierw zobacz przewodnik rejestracji Moodle.
+Ten przewodnik opisuje dodawanie FastComments do kursu Moodle 4.x po tym, jak administrator witryny zarejestrował narzędzie i ustawił jego wyświetlanie w wyborze aktywności. Jeśli FastComments nie jest jeszcze zarejestrowane, najpierw zapoznaj się z przewodnikiem rejestracji w Moodle.
 
 #### Otwórz kurs w trybie edycji
 
-1. Zaloguj się do Moodle jako Editing Teacher (lub wyżej) dla danego kursu.
+1. Zaloguj się do Moodle jako Editing Teacher (lub wyższa rola) dla danego kursu.
 2. Otwórz kurs.
-3. Włącz przełącznik **Edit mode** w prawym górnym rogu nagłówka kursu.
+3. Włącz **Tryb edycji** za pomocą przełącznika w prawym górnym rogu nagłówka kursu.
 
-Moodle 4.x zastąpił stare rozwijane menu "Add an activity or resource" z wersji 3.x dialogiem wyboru aktywności na pełnym ekranie. Moodle 4.5 zachowuje ten sam wybór, ale dodaje wiersz z ulubionymi/oznaczonymi gwiazdką na górze, więc przypięcie FastComments raz ułatwia jego znalezienie w kolejnych sekcjach.
+Moodle 4.x zastąpił starszą listę rozwijaną „Dodaj aktywność lub zasób" z wersji 3.x pełnoekranowym oknem wyboru aktywności. Moodle 4.5 zachowuje to samo okno wyboru, ale dodaje u góry wiersz z ulubionymi (gwiazdkami), więc przypięcie FastComments raz ułatwia dostęp w kolejnych sekcjach.
 
 #### Dodaj aktywność FastComments
 
-1. Przewiń do sekcji kursu (temat lub tydzień), w której powinna się znajdować dyskusja.
-2. Kliknij **Add an activity or resource** na dole tej sekcji.
-3. W oknie wyboru wybierz **FastComments**. Jeśli go nie widzisz, przejdź do sekcji o problemach poniżej.
+1. Przewiń do sekcji kursu (temat lub tydzień), w której ma się znaleźć dyskusja.
+2. Kliknij **Dodaj aktywność lub zasób** na dole tej sekcji.
+3. W oknie wyboru wybierz **FastComments**. Jeśli go nie widzisz, przejdź do sekcji z pułapkami poniżej.
 
-Otworzy się formularz ustawień aktywności. Pola, które mają znaczenie:
+Otwiera się formularz ustawień aktywności. Istotne pola:
 
-- **Activity name** (wymagane). Wyświetlane na stronie kursu i w dzienniku ocen. Przykład: `Week 3 Discussion`.
-- **Activity description**. Opcjonalny tekst wprowadzający renderowany nad wątkiem komentarzy.
-- **Show description on course page**. Zaznacz to, jeśli chcesz, aby opis był widoczny bez konieczności wchodzenia do aktywności.
-- **Preconfigured tool**. Ustawione na `FastComments` (automatycznie wybrane po uruchomieniu z wybieraka). Nie zmieniaj.
-- **Launch container**. Ustaw na **New window**. Zobacz sekcję o problemach, dlaczego opcja "Same window" może powodować błędy w niektórych wdrożeniach Moodle.
-- **Tool URL**, **Public key**, **Shared secret**, **Custom parameters**. Pozostaw puste. Dynamic Registration obsłużyło to na poziomie witryny.
+- **Nazwa aktywności** (wymagane). Wyświetlana na stronie kursu i w dzienniku ocen. Przykład: `Week 3 Discussion`.
+- **Opis aktywności**. Opcjonalny tekst wprowadzający wyświetlany nad wątkiem komentarzy.
+- **Pokaż opis na stronie kursu**. Zaznacz, jeśli chcesz, aby opis był widoczny bez wchodzenia do aktywności.
+- **Wstępnie skonfigurowane narzędzie**. Ustawione na `FastComments` (wybierane automatycznie przy uruchomieniu z okna wyboru). Nie zmieniaj.
+- **Kontener uruchamiania**. Ustaw na **Nowe okno**. Zobacz sekcję z pułapkami, dlaczego „To samo okno" powoduje problemy w niektórych wdrożeniach Moodle.
+- **URL narzędzia**, **Klucz publiczny**, **Wspólny sekret**, **Parametry niestandardowe**. Pozostaw puste. Dynamiczna rejestracja obsłużyła te ustawienia na poziomie witryny.
 
-Przewiń na dół i kliknij **Save and return to course** (lub **Save and display**, aby od razu otworzyć aktywność).
+Przewiń na dół i kliknij **Zapisz i wróć do kursu** (lub **Zapisz i wyświetl**, aby od razu otworzyć aktywność).
 
-Aktywność pojawi się jako wiersz w sekcji z ikoną FastComments. Studenci klikają wiersz, aby otworzyć wątek komentarzy.
+Aktywność pojawia się jako wiersz w sekcji z ikoną FastComments. Studenci klikają wiersz, aby otworzyć wątek komentarzy.
 
-#### Osadź FastComments inline w edytorze
+#### Osadzanie FastComments w edytorze
 
-Dla wątku wewnątrz Page, rozdziału Book, Lesson lub dowolnego innego zasobu używającego edytora Atto lub TinyMCE:
+Aby umieścić wątek wewnątrz Strony, rozdziału Książki, Lekcji lub innego zasobu korzystającego z edytora Atto lub TinyMCE:
 
 1. Otwórz zasób w trybie edycji.
-2. Umieść kursor w miejscu, gdzie powinien pojawić się wątek.
-3. W pasku narzędzi edytora kliknij przycisk **LTI** / **External tool**. W Atto jest oznaczony jako "Insert LTI Advantage content". W TinyMCE (domyślnie w Moodle 4.3+) znajduje się w menu **More** jako **External tools**.
+2. Umieść kursor w miejscu, gdzie ma się pojawić wątek.
+3. Na pasku narzędzi edytora kliknij przycisk **LTI** / **Narzędzie zewnętrzne**. W Atto jest oznaczony jako „Insert LTI Advantage content". W TinyMCE (domyślnym w Moodle 4.3+) znajduje się w menu **Więcej** jako **Narzędzia zewnętrzne**.
 4. Wybierz **FastComments** z listy narzędzi.
-5. FastComments otworzy wybierak deep-linking. Potwierdź tytuł wątku i kliknij **Embed**.
+5. FastComments zapyta o styl komentowania. Zachowaj **Comments** dla wątku komentarzy lub wybierz **Collab Chat** (lub **Collab Chat + Comments**) i wklej tekst do przeczytania, aby studenci mogli go oznaczać i dyskutować w treści. Kliknij **Add**. Zobacz [Style komentowania](#lti-commenting-styles).
 6. Edytor wstawia blok zastępczy LTI. Zapisz zasób.
 
-Każda osadzona instancja to odrębny wątek identyfikowany na podstawie ID elementu deep-link, więc strona Page z trzema osadzeniami FastComments będzie miała trzy niezależne wątki.
+Każde osadzone wystąpienie to osobny wątek powiązany z identyfikatorem elementu deep-link, więc Strona z trzema osadzeniami FastComments otrzyma trzy niezależne wątki.
 
-#### Ograniczenia dostępu i ustawienia grup
+#### Ograniczenie dostępu i ustawienia grup
 
 Standardowe ustawienia aktywności Moodle mają zastosowanie do aktywności FastComments:
 
-- **Common module settings** > **Group mode**. Ustawienie na **Separate groups** lub **Visible groups** nie dzieli automatycznie FastComments na wątki per grupa. Tryb grup w Moodle jedynie filtruje dziennik ocen i listę członków. Aby uruchomić oddzielny wątek dla każdej grupy, dodaj po jednej aktywności FastComments dla każdej grupy i użyj **Restrict access**, aby ograniczyć zasięg każdej z nich.
-- **Restrict access** > **Add restriction**. Obsługuje standardowe warunki Moodle: **Date**, **Grade**, **Group**, **Grouping**, **User profile** oraz zagnieżdżone zestawy ograniczeń. Użyj **Group**, aby przypisać aktywność FastComments do jednej grupy.
-- **Activity completion**. Ustaw na **Students must view this activity to complete it**, jeśli chcesz śledzić ukończenie. FastComments obecnie nie zgłasza do Moodle zdarzenia ukończenia poza uruchomieniem.
+- **Typowe ustawienia modułu** > **Tryb grupowy**. Ustawienie na **Oddzielne grupy** lub **Widoczne grupy** samo w sobie nie dzieli FastComments na wątki per grupa. Tryb grupowy Moodle filtruje tylko dziennik ocen i listę członków. Aby uruchomić osobny wątek dla każdej grupy, dodaj jedną aktywność FastComments na grupę i użyj **Ogranicz dostęp**, aby ograniczyć każdą z nich.
+- **Ogranicz dostęp** > **Dodaj ograniczenie**. Obsługuje standardowe warunki Moodle: **Data**, **Ocena**, **Grupa**, **Grupowanie**, **Profil użytkownika** oraz zagnieżdżone zestawy ograniczeń. Użyj **Grupa**, aby zablokować aktywność FastComments dla jednej grupy.
+- **Ukończenie aktywności**. Ustaw na **Studenci muszą wyświetlić tę aktywność, aby ją ukończyć**, jeśli chcesz śledzić ukończenie. FastComments obecnie nie raportuje zdarzenia ukończenia z powrotem do Moodle poza samym uruchomieniem.
 
 #### Mapowanie ról
 
-FastComments odczytuje roszczenie `roles` LTI, które Moodle wysyła przy każdym uruchomieniu i mapuje je w następujący sposób:
+FastComments odczytuje deklarację LTI `roles`, którą Moodle wysyła przy każdym uruchomieniu, i mapuje ją w następujący sposób:
 
 - Moodle **Manager** lub **Site administrator** -> FastComments **admin**
 - Moodle **Editing teacher** lub **Non-editing teacher** -> FastComments **moderator**
 - Moodle **Student** -> FastComments **commenter**
 - Moodle **Guest** -> tylko do odczytu
 
-Administratorzy mogą usuwać dowolne komentarze, blokować użytkowników i edytować ustawienia wątku. Moderatorzy mogą usuwać i zatwierdzać komentarze wewnątrz wątku, do którego zostali uruchomieni. Niestandardowe role Moodle dziedziczą mapowanie archetypu, od którego zostały sklonowane.
+Administratorzy mogą usuwać dowolny komentarz, blokować użytkowników i edytować ustawienia wątku. Moderatorzy mogą usuwać i zatwierdzać komentarze w wątku, do którego się uruchomili. Niestandardowe role Moodle dziedziczą mapowanie archetypu, z którego zostały sklonowane.
 
 #### Co widzą studenci
 
-Studenci klikają aktywność FastComments (lub przewijają do osadzonego bloku wewnątrz Page lub Book). Moodle wysyła ich tożsamość do FastComments za pomocą uruchomienia LTI:
+Studenci klikają aktywność FastComments (lub przewijają do osadzonego bloku wewnątrz Strony lub Książki). Moodle przekazuje ich tożsamość do FastComments za pośrednictwem uruchomienia LTI:
 
 - Brak ekranu logowania. FastComments loguje ich przy użyciu konta Moodle.
-- Ich nazwa wyświetlana, e-mail i avatar pochodzą z Moodle.
-- Wątek jest ograniczony do (Moodle site, course, resource link ID), więc ta sama aktywność zduplikowana w innym kursie otrzymuje nowy wątek.
-- Odpowiedzi w wątkach, głosowanie i powiadomienia działają tak samo, jak w samodzielnym wątku FastComments.
+- Ich nazwa wyświetlana, e-mail i awatar pochodzą z Moodle.
+- Wątek jest ograniczony do `(witryna Moodle, kurs, identyfikator linku zasobu)`, więc ta sama aktywność zduplikowana do innego kursu otrzyma nowy wątek.
+- Odpowiedzi wątkowane, głosowanie i powiadomienia działają tak samo jak w samodzielnym wątku FastComments.
 
-#### Zablokuj publiczny dostęp (zalecane)
+#### Zablokuj dostęp publiczny (zalecane)
 
-Domyślnie dane komentarzy FastComments są publicznie czytelne. Każdy, kto potrafi odgadnąć URL wątku lub punkt końcowy API, może przeglądać jego komentarze, nawet poza Moodle. Dla dyskusji kursowych prawie na pewno chcesz ograniczyć podgląd tylko do zapisanych studentów.
+Domyślnie dane komentarzy FastComments są publicznie czytelne. Każdy, kto odgadnie URL wątku lub endpoint API, może wyświetlić jego komentarze, nawet poza Moodle. W przypadku dyskusji kursowych niemal na pewno chcesz ograniczyć wyświetlanie wyłącznie do zapisanych studentów.
 
-Otwórz swoją <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stronę dostosowywania widgetu</a> i utwórz regułę z włączoną opcją **Require SSO To View Comments**, a następnie ustaw poziom bezpieczeństwa na **Secure SSO**, aby wątki mogły być ładowane tylko przez podpisane uruchomienie LTI.
+Otwórz swoją <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stronę dostosowania widżetu</a> i utwórz regułę z włączoną opcją **Require SSO To View Comments**, a następnie ustaw poziom zabezpieczeń na **Secure SSO**, aby wątki mogły być ładowane wyłącznie przez podpisane uruchomienie LTI.
 
-Zobacz [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) po pełny przewodnik krok po kroku, w tym jak ograniczyć regułę do pojedynczej domeny lub strony.
+Zobacz [Ochrona wątków komentarzy za pomocą Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments), aby zapoznać się z pełnym przewodnikiem, w tym jak ograniczyć regułę do pojedynczej domeny lub strony.
 
-#### Problemy Moodle
+#### Pułapki Moodle
 
-**Brak FastComments w wyborze aktywności.** Administrator witryny zarejestrował narzędzie, ale nie ustawił **Tool configuration usage** na **Show in activity chooser and as a preconfigured tool**. Napraw to w **Site administration** > **Plugins** > **Activity modules** > **External tool** > **Manage tools** > ikona koła zębatego na kafelku FastComments.
+**FastComments nie ma w oknie wyboru aktywności.** Administrator witryny zarejestrował narzędzie, ale nie ustawił **Tool configuration usage** na **Show in activity chooser and as a preconfigured tool**. Napraw to w **Administracja witryną** > **Wtyczki** > **Moduły aktywności** > **Narzędzie zewnętrzne** > **Zarządzaj narzędziami** > ikona zębatki na kafelku FastComments.
 
-**Uruchomienie kończy się niepowodzeniem lub pokazuje puste okno, gdy ustawione na "Same window".** Ciasteczka sesyjne Moodle używają domyślnie `SameSite=Lax`, a niektóre przeglądarki usuwają je podczas cross-site POST, którego używa LTI 1.3, aby wrócić z FastComments. Ustaw **Launch container** na **New window** przy aktywności. To twardy wymóg dla osadzonego FastComments wewnątrz Page lub Book, ponieważ ścieżka uruchamiania osadzona przez edytor zawsze otwiera nowe okno.
+**Uruchomienie kończy się niepowodzeniem lub pokazuje pustą ramkę przy ustawieniu „To samo okno".** Ciasteczka sesji Moodle domyślnie używają `SameSite=Lax`, a niektóre przeglądarki je usuwają przy żądaniu POST między witrynami, którego LTI 1.3 używa do powrotu z FastComments. Ustaw **Kontener uruchamiania** na **Nowe okno** w aktywności. To twarde wymaganie dla osadzonego FastComments wewnątrz Strony lub Książki, ponieważ ścieżka uruchamiania osadzona w edytorze zawsze otwiera nowe okno.
 
-**Roszczenie `iss` to URL strony Moodle, a nie identyfikator tenanta.** FastComments używa URL strony Moodle (wartość konfiguracyjna `wwwroot`) jako wydawcy LTI. Jeśli Twoja instancja Moodle zostanie przeniesiona na nową domenę lub zmienisz `wwwroot`, istniejące wątki FastComments pozostaną powiązane ze starym wydawcą i nie będą pasować do nowych uruchomień. Zarejestruj narzędzie ponownie dla nowego URL i w razie potrzeby przenieś wątki przez panel administracyjny FastComments.
+**Deklaracja `iss` to URL witryny Moodle, a nie identyfikator dzierżawy.** FastComments używa URL witryny Moodle (wartości konfiguracyjnej `wwwroot`) jako wystawcy LTI. Jeśli Twoja instancja Moodle przeniesie się na nową domenę lub zmienisz `wwwroot`, istniejące wątki FastComments pozostaną powiązane ze starym wystawcą i nie będą pasować do nowych uruchomień. Zarejestruj narzędzie ponownie pod nowym URL i w razie potrzeby zmigruj wątki przez panel administracyjny FastComments.
 
-**Kopia zapasowa i przywracanie aktywności.** Wykonanie kopii zapasowej kursu i przywrócenie go do nowego kursu tworzy nowe ID resource link, więc przywrócone aktywności FastComments zaczynają z pustymi wątkami. Oryginalny kurs zachowuje oryginalne wątki. To zamierzone zachowanie, a nie błąd.
+**Kopia zapasowa i przywracanie aktywności.** Utworzenie kopii zapasowej kursu i przywrócenie go jako nowego kursu tworzy nowe identyfikatory linków zasobów, więc przywrócone aktywności FastComments zaczynają od pustych wątków. Oryginalny kurs zachowuje oryginalne wątki. To zamierzone zachowanie, a nie błąd.
 
-**TinyMCE jako domyślny w Moodle 4.5.** Moodle 4.5 jest dostarczany z TinyMCE jako domyślnym edytorem dla nowych instalacji. Przycisk External tool znajduje się w menu **More** (`...`) zamiast na głównym pasku narzędzi. Starsze witryny zaktualizowane z 4.1 zachowują Atto, chyba że administrator zmienił domyślny edytor.
+**Domyślny TinyMCE w Moodle 4.5.** Moodle 4.5 dostarczany jest z TinyMCE jako domyślnym edytorem dla nowych instalacji. Przycisk Narzędzie zewnętrzne znajduje się w menu **Więcej** (`...`), a nie na głównym pasku narzędzi. Starsze witryny zaktualizowane z 4.1 zachowują Atto, chyba że administrator zmienił domyślny edytor.

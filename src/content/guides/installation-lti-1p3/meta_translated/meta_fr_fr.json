@@ -1,67 +1,72 @@
 {
-  "name": "Installation du LMS (LTI 1.3)",
+  "name": "Installation LMS (LTI 1.3)",
   "pageHeader": "Ajouter des commentaires à votre LMS via LTI 1.3",
   "icon": "3rd-party-products/lti.png",
   "itemsOrdered": [
     {
       "name": "Tarification",
       "file": "lti-plans.md",
-      "subCat": "En bref"
+      "subCat": "TLDR"
     },
     {
       "name": "Démarrage rapide",
       "file": "lti-quick-start.md",
-      "subCat": "En bref"
+      "subCat": "TLDR"
     },
     {
       "name": "Plateformes prises en charge",
       "file": "lti-supported-platforms.md",
-      "subCat": "En bref"
+      "subCat": "TLDR"
     },
     {
-      "name": "Générer l'URL d'enregistrement",
+      "name": "Générer une URL d'enregistrement",
       "file": "lti-generate-url.md",
       "subCat": "Configuration FastComments"
     },
     {
-      "name": "Enregistrer dans D2L Brightspace",
+      "name": "Enregistrement dans D2L Brightspace",
       "file": "lti-register-d2l.md",
       "subCat": "Enregistrer l'outil"
     },
     {
-      "name": "Enregistrer dans Moodle",
+      "name": "Enregistrement dans Moodle",
       "file": "lti-register-moodle.md",
       "subCat": "Enregistrer l'outil"
     },
     {
-      "name": "Enregistrer dans Blackboard Learn",
+      "name": "Enregistrement dans Blackboard Learn",
       "file": "lti-register-blackboard.md",
       "subCat": "Enregistrer l'outil"
     },
     {
-      "name": "Enregistrer dans Sakai ou Schoology",
+      "name": "Enregistrement dans Sakai ou Schoology",
       "file": "lti-register-other.md",
       "subCat": "Enregistrer l'outil"
     },
     {
-      "name": "Ajouter au contenu du cours D2L",
+      "name": "Ajouter au contenu de cours D2L",
       "file": "lti-d2l-add-to-course.md",
       "subCat": "Ajouter à un cours"
     },
     {
-      "name": "Ajouter au contenu du cours Moodle",
+      "name": "Ajouter au contenu de cours Moodle",
       "file": "lti-moodle-add-to-course.md",
       "subCat": "Ajouter à un cours"
     },
     {
-      "name": "Ajouter au contenu du cours Blackboard",
+      "name": "Ajouter au contenu de cours Blackboard",
       "file": "lti-blackboard-add-to-course.md",
       "subCat": "Ajouter à un cours"
     },
     {
-      "name": "Ajouter au contenu du cours Sakai ou Schoology",
+      "name": "Ajouter au contenu de cours Sakai ou Schoology",
       "file": "lti-other-add-to-course.md",
       "subCat": "Ajouter à un cours"
+    },
+    {
+      "name": "Styles de commentaires",
+      "file": "lti-commenting-styles.md",
+      "subCat": "Utiliser l'outil"
     },
     {
       "name": "Dépannage",
@@ -69,9 +74,9 @@
       "subCat": "Utiliser l'outil"
     },
     {
-      "name": "Principe du moindre privilège & minimisation des données",
+      "name": "Privilège minimal et minimisation des données",
       "file": "lti-least-privilege.md",
-      "subCat": "Sécurité & conformité"
+      "subCat": "Sécurité et conformité"
     },
     {
       "name": "Ajouter des sondages à votre cours LMS",

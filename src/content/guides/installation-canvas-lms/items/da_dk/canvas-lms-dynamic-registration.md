@@ -16,8 +16,8 @@ FastComments understøtter også LTI 1.3 Dynamic Registration i Canvas. I stedet
    ```
 
 3. Canvas åbner et FastComments-skærmbillede, der beder om en registreringskode. Indsæt URL'en fra det forrige trin (eller kun koden i slutningen af den), og klik på **Connect**.
-4. Gennemgå appen i Canvas og afslut installationen. FastComments anmoder om placeringerne **Assignment View** og **Rich Content Editor** samt privatlivsniveauet **Public**, så navne, e-mails og avatarer bruges til at logge studerende og undervisere ind.
+4. Gennemgå appen i Canvas og gennemfør installationen. FastComments anmoder om placeringerne **Assignment View**, **Rich Content Editor** og **Link Selection** (modul-element) samt privatlivsniveauet **Public**, så navne, e-mails og avatarer bruges til at logge studerende og undervisere ind.
 
-Den nye konfiguration vises på <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">din FastComments Canvas LTI-side</a>, og opstarter fungerer på samme måde som en konfiguration oprettet med en Developer Key. Fortsæt med [Add to a Course](#canvas-lms-add-to-course).
+Den nye konfiguration vises på <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">din FastComments Canvas LTI-side</a>, og opstart fungerer på samme måde som en konfiguration oprettet med en Developer Key. Fortsæt med [Add to a Course](#canvas-lms-add-to-course).
 
-Hvis kodens skærmbillede siger, at koden ikke blev fundet, er den udløbet eller allerede brugt. Generér en ny URL, og prøv igen.
+Hvis kodeskærmen siger, at koden ikke blev fundet, er den udløbet eller allerede brugt. Generér en ny URL, og prøv igen.

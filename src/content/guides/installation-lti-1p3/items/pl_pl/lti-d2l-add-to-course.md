@@ -1,129 +1,129 @@
-Ta strona opisuje dodawanie FastComments do kursu Brightspace po tym, jak administrator zarejestrował narzędzie i utworzył wdrożenie. Jeśli narzędzie nie zostało jeszcze zarejestrowane, najpierw zobacz przewodnik rejestracji D2L.
+Ta strona opisuje dodawanie FastComments do kursu Brightspace po tym, jak administrator zarejestrował narzędzie i utworzył deployment. Jeśli narzędzie nie jest jeszcze zarejestrowane, najpierw zapoznaj się z przewodnikiem rejestracji D2L.
 
 <div class="screenshot white-bg">
     <div class="title">FastComments osadzony jako temat jednostki w Brightspace</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments running inside a Brightspace unit, showing threaded comments and an @-mention picker" />
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments działający wewnątrz jednostki Brightspace, pokazujący wątki komentarzy i selektor wzmianek @" />
 </div>
 
-Brightspace oferuje dwa środowiska tworzenia treści: **Classic Content** oraz **New Content Experience** (również nazywane **Lessons**). Oba umożliwiają korzystanie z FastComments, lecz ścieżki w menu się różnią. Każda z poniższych sekcji opisuje oba przypadki tam, gdzie się rozchodzą.
+Brightspace oferuje dwa doświadczenia tworzenia treści: **Classic Content** oraz **New Content Experience** (nazywane również **Lessons**). Oba udostępniają FastComments, ale ścieżki w menu się różnią. Każda poniższa sekcja obejmuje oba warianty tam, gdzie się rozchodzą.
 
-#### Zlokalizuj narzędzie FastComments
+#### Lokalizowanie narzędzia FastComments
 
-Narzędzie FastComments pojawia się w dwóch miejscach w edytorze zawartości kursu:
+Narzędzie FastComments pojawia się w dwóch miejscach w edytorze treści kursu:
 
-1. W selektorze aktywności, dostępnym z przycisku modułu/jednostki **Add Existing** (w starszych wersjach Brightspace oznaczonym jako **Add Existing Activities**). W aktualnych wersjach Brightspace FastComments pojawia się bezpośrednio w selektorze; w starszych wersjach znajduje się w podmenu **External Learning Tools**. Każda z dróg dodaje FastComments jako samodzielny temat.
-2. W oknie dialogowym **Insert Stuff** w edytorze HTML, pod **LTI Advantage**. To osadza FastComments inline w temacie HTML za pomocą przepływu deep linking LTI.
+1. Selektor aktywności, dostępny przez przycisk **Add Existing** modułu/jednostki (w starszych wersjach Brightspace oznaczony jako **Add Existing Activities**). W aktualnych wersjach Brightspace FastComments pojawia się bezpośrednio w selektorze; starsze wersje umieszczają go w podmenu **External Learning Tools**. Każda z tych ścieżek dodaje FastComments jako samodzielny temat.
+2. Okno dialogowe **Insert Stuff** w edytorze HTML, w sekcji **LTI Advantage**. To osadza FastComments w treści tematu HTML za pomocą przepływu LTI deep linking.
 
-Jeśli FastComments nie pojawia się w żadnym z selektorów, wdrożenie nie jest włączone dla jednostki organizacyjnej (org unit) zawierającej kurs. Poproś administratora Brightspace o przejście do **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > narzędzie FastComments > **View Deployments**, otwarcie wdrożenia i dodanie jednostki organizacyjnej kursu (lub jednostki nadrzędnej) w sekcji **Org Units**.
+Jeśli FastComments nie pojawia się w żadnym z selektorów, deployment nie jest włączony dla jednostki organizacyjnej (org unit), do której należy kurs. Poproś administratora Brightspace, aby otworzył **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > narzędzie FastComments > **View Deployments**, otworzył deployment i dodał jednostkę organizacyjną kursu (lub jednostkę nadrzędną) w sekcji **Org Units**.
 
-#### Dodaj FastComments jako temat w module
+#### Dodawanie FastComments jako tematu w module
 
 Classic Content:
 
 1. Otwórz kurs i kliknij **Content** w pasku nawigacyjnym.
-2. Wybierz moduł, który ma zawierać dyskusję (lub utwórz nowy przez **Add a module**).
-3. Kliknij **Add Existing** (starszy Brightspace: **Add Existing Activities** > **External Learning Tools**).
-4. W selektorze kliknij **FastComments**. Brightspace tworzy temat w module i wraca do widoku zawartości.
-5. Kliknij nowy temat. Zmień nazwę na coś opisowego, np. `FastComments Discussion`, używając edytora tytułu inline.
+2. Wybierz moduł, który ma zawierać dyskusję (lub utwórz go przez **Add a module**).
+3. Kliknij **Add Existing** (starsze wersje Brightspace: **Add Existing Activities** > **External Learning Tools**).
+4. W selektorze kliknij **FastComments**. Brightspace tworzy temat w module i wraca do widoku treści.
+5. Kliknij nowy temat. Zmień jego nazwę na coś opisowego, np. `FastComments Discussion`, używając wbudowanego edytora tytułu.
 
 New Content Experience (Lessons):
 
 1. Otwórz kurs i kliknij **Content**.
-2. Otwórz jednostkę i lekcję, która ma zawierać dyskusję.
-3. Kliknij **Add** > **Existing Activity** i wybierz **FastComments** (starszy Brightspace: zagnieżdżone pod **External Learning Tools**).
-4. Aktywność zostanie dodana do lekcji.
-5. Kliknij tytuł aktywności, aby go zmienić.
+2. Otwórz jednostkę i lekcję, które mają zawierać dyskusję.
+3. Kliknij **Add** > **Existing Activity** i wybierz **FastComments** (starsze wersje Brightspace: zagnieżdżone pod **External Learning Tools**).
+4. Aktywność zostaje dodana do lekcji.
+5. Kliknij tytuł aktywności, aby zmienić jego nazwę.
 
-Za pierwszym razem, gdy którykolwiek użytkownik (instruktor lub student) otworzy temat, FastComments inicjalizuje wątek dla tego resource link. Wątek jest powiązany z identyfikatorem resource link, więc zmiana nazwy lub przeniesienie tematu nie zmienia wczytywanego wątku.
+Za pierwszym razem, gdy dowolny użytkownik (instruktor lub student) otworzy temat, FastComments inicjalizuje wątek dla tego resource linka. Wątek jest powiązany z identyfikatorem resource linka, więc zmiana nazwy lub przeniesienie tematu nie zmienia tego, który wątek jest ładowany.
 
-#### Osadź FastComments inline w temacie HTML
+#### Osadzanie FastComments w treści tematu HTML
 
-Użyj tego przepływu, gdy chcesz, aby komentarze pojawiały się poniżej materiału do przeczytania, wideo lub innej zawartości w tej samej stronie tematu, zamiast jako oddzielny temat.
+Użyj tego przepływu, gdy chcesz, aby komentarze pojawiały się pod lekturą, wideo lub inną treścią na tej samej stronie tematu, a nie jako osobny temat.
 
 1. Otwórz lub utwórz temat HTML w module/lekcji.
 2. Kliknij **Edit HTML**, aby otworzyć edytor HTML Brightspace.
 3. Umieść kursor w miejscu, gdzie ma się pojawić wątek komentarzy.
-4. Kliknij przycisk **Insert Stuff** (ikonka puzzla na pasku narzędzi edytora).
-5. W oknie Insert Stuff przewiń do **LTI Advantage** i kliknij **FastComments**.
-6. FastComments otworzy selektor deep linking. Potwierdź miejsce umieszczenia (domyślne opcje działają dla dyskusji z treści); kliknij **Insert** lub **Continue**.
-7. Brightspace wróci do edytora HTML z blokiem zastępczym reprezentującym uruchomienie LTI. Kliknij **Save and Close** w temacie.
+4. Kliknij przycisk **Insert Stuff** (ikona puzzla na pasku narzędzi edytora).
+5. W oknie dialogowym Insert Stuff przewiń do **LTI Advantage** i kliknij **FastComments**.
+6. FastComments zapyta o styl komentowania. Zachowaj **Comments** dla wątku komentarzy lub wybierz **Collab Chat** (lub **Collab Chat + Comments**) i wklej tekst do czytania, aby studenci mogli go oznaczać i omawiać w treści. Kliknij **Add**. Zobacz [Style komentowania](#lti-commenting-styles).
+7. Brightspace wraca do edytora HTML z blokiem zastępczym reprezentującym uruchomienie LTI. Kliknij **Save and Close** w temacie.
 
-Gdy temat się załaduje, Brightspace zastąpi blok zastępczy iframe’em, który automatycznie uruchomi FastComments przez LTI. Studenci zobaczą wątek dyskusji inline.
+Gdy temat się ładuje, Brightspace zastępuje blok zastępczy ramką iframe, która automatycznie uruchamia FastComments przez LTI. Studenci widzą wątek dyskusji w treści.
 
-Pojedynczy temat HTML może zawierać wiele deep-linked osadzeń FastComments. Każde osadzenie otrzymuje własny wątek, ponieważ każdy deep link generuje odrębny identyfikator resource link.
+Pojedynczy temat HTML może zawierać wiele osadzonych elementów FastComments z deep linkami. Każde osadzenie ma własny wątek, ponieważ każdy deep link generuje odrębny identyfikator resource linka.
 
 #### Temat modułu vs osadzenie inline (Quicklink)
 
-Wybierz podejście **temat modułu**, gdy:
+Wybierz podejście **tematu modułu**, gdy:
 
 - Dyskusja jest główną aktywnością dla tego kroku w module.
-- Chcesz, aby temat pojawiał się w spisie treści Brightspace, w śledzeniu ukończeń i w Class Progress.
+- Chcesz, aby temat pojawiał się w spisie treści Brightspace, śledzeniu ukończenia i Class Progress.
 
 Wybierz podejście **osadzenia inline**, gdy:
 
-- Komentarze powinny znajdować się pod inną treścią na tej samej stronie.
-- Nie chcesz oddzielnego elementu śledzonego w spisie treści.
+- Komentarze mają znajdować się pod inną treścią na tej samej stronie.
+- Nie chcesz osobnego elementu śledzonego pod kątem ukończenia w spisie treści.
 
-#### Widoczność, wersja robocza i warunki publikacji
+#### Widoczność, szkic i warunki udostępnienia
 
 Nowy temat FastComments jest domyślnie widoczny dla studentów. Aby go ukryć podczas konfiguracji:
 
-1. W edytorze zawartości kliknij tytuł tematu (Classic) lub menu trzech kropek przy aktywności (New Content Experience).
+1. W edytorze treści kliknij tytuł tematu (Classic) lub menu z trzema kropkami przy aktywności (New Content Experience).
 2. Ustaw status na **Draft** (Classic) lub wyłącz przełącznik **Visibility** (New Content Experience).
 
-Tematy w wersji roboczej są niewidoczne dla studentów. Instruktorzy i asystenci dydaktyczni nadal widzą je z odznaką "Draft".
+Tematy w stanie szkicu są niewidoczne dla studentów. Instruktorzy i asystenci nadal je widzą z odznaką „Draft".
 
 Aby ograniczyć temat do konkretnej grupy lub sekcji:
 
 1. Otwórz temat.
 2. Kliknij menu tytułu tematu > **Edit Properties In-place** (Classic) lub **Edit** > **Restrictions** (New Content Experience).
 3. W sekcji **Release Conditions** kliknij **Create**.
-4. Wybierz **Group enrollment** lub **Section enrollment**, wybierz grupę/sekcję i zapisz.
+4. Wybierz **Group enrollment** lub **Section enrollment**, zaznacz grupę/sekcję i zapisz.
 
-Warunki publikacji sumują się z mapowaniem ról FastComments. Studenci, którzy nie widzą tematu, nie otrzymują uruchomienia LTI.
+Warunki udostępnienia nakładają się na własne mapowanie ról FastComments. Studenci, którzy nie widzą tematu, nie uruchamiają LTI.
 
 #### Co widzą studenci przy pierwszym uruchomieniu
 
 Gdy student kliknie temat (lub załaduje temat HTML z osadzeniem):
 
 1. Brightspace wykonuje uruchomienie LTI 1.3 w tle.
-2. FastComments otrzymuje imię i nazwisko studenta, e-mail, URL avatara oraz rolę w LMS i automatycznie loguje go. Nie pojawia się monit logowania do FastComments.
-3. Wątek komentarzy dla tego resource link renderuje się wewnątrz iframe Brightspace.
+2. FastComments otrzymuje imię i nazwisko studenta, e-mail, URL awatara oraz rolę w LMS i automatycznie go loguje. Nie ma ekranu logowania FastComments.
+3. Wątek komentarzy dla tego resource linka renderuje się wewnątrz ramki iframe Brightspace.
 
 Mapowanie ról przy uruchomieniu:
 
-- Brightspace `Administrator` staje się w FastComments administratorem wątku (pełne uprawnienia do moderacji, usuwania, banowania i dostępu do konfiguracji).
-- Brightspace `Instructor` staje się w FastComments moderatorem (pin, ukrywanie, usuwanie, banowanie).
-- Wszystkie inne role (`Learner`, `TeachingAssistant` itp.) stają się zwykłymi komentującymi.
+- Brightspace `Administrator` staje się **administratorem** FastComments dla wątku (pełna moderacja, usuwanie, banowanie i dostęp do konfiguracji).
+- Brightspace `Instructor` staje się **moderatorem** FastComments (przypinanie, ukrywanie, usuwanie, banowanie).
+- Wszystkie pozostałe role (`Learner`, `TeachingAssistant` itd.) stają się zwykłymi komentującymi.
 
-Komentarze są przypisywane do konta Brightspace studenta. Jeśli student zmieni swoje imię lub avatar w Brightspace, następne uruchomienie LTI zsynchronizuje zmianę.
+Komentarze są przypisywane do konta Brightspace studenta. Jeśli student zmieni swoje imię lub awatar w Brightspace, kolejne uruchomienie LTI zsynchronizuje zmianę.
 
-#### Zabezpiecz publiczny dostęp (zalecane)
+#### Blokowanie dostępu publicznego (zalecane)
 
-Domyślnie dane komentarzy FastComments są publicznie odczytywalne. Każdy, kto potrafi odgadnąć URL wątku lub punkt końcowy API, może zobaczyć komentarze, także poza Brightspace. W przypadku dyskusji kursowych niemal na pewno chcesz ograniczyć przeglądanie tylko do zapisanych uczestników.
+Domyślnie dane komentarzy FastComments są publicznie czytelne. Każdy, kto odgadnie URL wątku lub endpoint API, może zobaczyć jego komentarze, nawet poza Brightspace. W przypadku dyskusji kursowych niemal na pewno chcesz ograniczyć wgląd wyłącznie do zapisanych studentów.
 
-Otwórz swoją <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stronę dostosowywania widgetu</a> i utwórz regułę z włączoną opcją **Require SSO To View Comments**, następnie ustaw poziom zabezpieczeń na **Secure SSO**, aby wątki mogły być ładowane tylko przez podpisane uruchomienie LTI.
+Otwórz swoją <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stronę dostosowywania widżetu</a> i utwórz regułę z włączoną opcją **Require SSO To View Comments**, a następnie ustaw poziom bezpieczeństwa na **Secure SSO**, aby wątki mogły być ładowane wyłącznie przez podpisane uruchomienie LTI.
 
-Zobacz [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) po pełny przewodnik, w tym jak ograniczyć regułę do pojedynczej domeny lub strony.
+Zobacz [Ochrona wątków komentarzy za pomocą Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) dla pełnego opisu, w tym jak ograniczyć regułę do jednej domeny lub strony.
 
-#### Wysokość iframe i zmiana rozmiaru
+#### Wysokość ramki iframe i zmiana rozmiaru
 
-FastComments wysyła postMessage `org.imsglobal.lti.frameResize` przy każdym renderowaniu wątku i przy zmianach zawartości (nowy komentarz, rozwinięcie odpowiedzi). Brightspace nasłuchuje tego komunikatu i dostosowuje wysokość iframe, aby wątek nie był przycinany i nie pokazywał wewnętrznego paska przewijania.
+FastComments wysyła postMessage `org.imsglobal.lti.frameResize` przy każdym renderowaniu wątku oraz przy zmianach treści (nowy komentarz, rozwinięcie odpowiedzi). Brightspace nasłuchuje tej wiadomości i dostosowuje wysokość ramki iframe, dzięki czemu wątek nie jest ucinany i nie pojawia się wewnętrzny pasek przewijania.
 
-Jeśli iframe pozostaje na stałej małej wysokości:
+Jeśli ramka iframe pozostaje na stałej, małej wysokości:
 
-- Upewnij się, że kurs ładuje się przez HTTPS. Nasłuchiwacz postMessage Brightspace odrzuca ramki mieszanej zawartości.
-- Upewnij się, że żadna wtyczka przeglądarki nie blokuje kanału postMessage.
-- Dla osadzeń inline w temacie HTML, otaczający HTML nie może owijać iframe’a w kontener o stałej wysokości. Usuń wszelkie inline `style="height: ..."` z elementu nadrzędnego.
+- Upewnij się, że kurs jest ładowany przez HTTPS. Nasłuchiwacz postMessage Brightspace odrzuca ramki z mieszaną zawartością.
+- Upewnij się, że żadne rozszerzenie przeglądarki nie blokuje kanału postMessage.
+- W przypadku osadzeń inline w temacie HTML otaczający kod HTML nie może zawijać ramki iframe w kontener o stałej wysokości. Usuń wszelkie inline `style="height: ..."` z elementu nadrzędnego.
 
-#### Specyficzne problemy w Brightspace
+#### Specyficzne pułapki Brightspace
 
-**Narzędzie nie pokazuje się w selektorze Add Existing.** Wdrożenie nie jest włączone dla jednostki organizacyjnej tego kursu. Administrator musi dodać jednostkę organizacyjną (lub jednostkę nadrzędną) do listy **Org Units** wdrożenia. Sama rejestracja narzędzia nie wystarczy; wdrożenie określa, które kursy widzą narzędzie.
+**Narzędzie nie pojawia się w selektorze Add Existing.** Deployment nie jest włączony dla jednostki organizacyjnej tego kursu. Administrator musi dodać jednostkę organizacyjną (lub jednostkę nadrzędną) do listy **Org Units** deploymentu. Sama rejestracja narzędzia nie wystarczy; deployment określa, które kursy widzą narzędzie.
 
-**Niepasujący `deployment_id` przy uruchomieniu.** FastComments zapamiętuje (TOFU) pierwszy `deployment_id`, który zobaczy przy rejestracji. Jeśli administrator usunie oryginalne wdrożenie i stworzy nowe, uruchomienia z nowego wdrożenia będą odrzucane z błędem niezgodności deployment. Rozwiązaniem jest ponowna rejestracja FastComments (wygenerowanie nowego URL rejestracji (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">pobierz go tutaj</a>) i ponowne uruchomienie Dynamic Registration); stary rekord konfiguracji zostanie zastąpiony.
+**Niezgodność `deployment_id` przy uruchomieniu.** FastComments przypina (TOFU) pierwszy `deployment_id`, jaki zobaczy dla rejestracji. Jeśli administrator usunie oryginalny deployment i utworzy nowy, uruchomienia z nowego deploymentu są odrzucane z błędem niezgodności deploymentu. Rozwiązaniem jest ponowna rejestracja FastComments (wygeneruj nowy URL rejestracji (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">pobierz go tutaj</a>) i ponownie uruchom Dynamic Registration); stary rekord konfiguracji zostaje zastąpiony.
 
-**Narzędzie uruchamia się, ale pokazuje "Invalid LTI launch".** Kurs znajduje się w innej strukturze tenant/organizacji niż ta, którą obejmuje wdrożenie, lub wdrożenie zostało wyłączone po rejestracji. Sprawdź ponownie **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > przełącznik **Enabled** oraz listę jednostek organizacyjnych wdrożenia.
+**Narzędzie się uruchamia, ale pokazuje „Invalid LTI launch".** Kurs znajduje się w innej strukturze tenant/org niż ta objęta deploymentem, albo deployment został wyłączony po rejestracji. Sprawdź ponownie **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > przełącznik **Enabled** oraz listę jednostek organizacyjnych deploymentu.
 
-**Brakuje imion i ról w FastComments.** Brightspace wysyła uruchomienia LTI z roszczeniami Names and Role Provisioning Services (NRPS). Jeśli kurs został zaktualizowany ze starszego linku LTI 1.1, uruchomienie może nie zawierać roszczeń `name` i `email`. Dodaj ponownie temat FastComments przez **Add Existing** (nie migruj starego linku), aby uruchomienie używało LTI 1.3.
+**Brak imion, nazwisk i ról w FastComments.** Brightspace wysyła uruchomienia LTI z roszczeniami Names and Role Provisioning Services (NRPS). Jeśli kurs został zaktualizowany ze starszego linku LTI 1.1, uruchomienie nie zawiera roszczeń `name` i `email`. Dodaj ponownie temat FastComments przez **Add Existing** (nie migruj starego linku), aby uruchomienie używało LTI 1.3.
 
-**Osadzenie pokazuje ekran logowania zamiast auto-SSO.** Temat HTML został wstawiony jako zwykły `<iframe>` wskazujący na FastComments zamiast przez **Insert Stuff** > **LTI Advantage**. Zwykłe iframe’y pomijają uruchomienie LTI i kierują użytkowników na publiczną stronę FastComments. Usuń iframe i ponownie wstaw go przez przepływ Insert Stuff.
+**Osadzenie pokazuje ekran logowania zamiast automatycznego SSO.** Temat HTML został wstawiony jako zwykły `<iframe>` wskazujący na FastComments, a nie przez **Insert Stuff** > **LTI Advantage**. Zwykłe ramki iframe pomijają uruchomienie LTI i kierują użytkowników na publiczną stronę FastComments. Usuń ramkę iframe i wstaw ją ponownie przez przepływ Insert Stuff.

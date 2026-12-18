@@ -1,31 +1,33 @@
-#### Pređite na LTI konfiguraciju
+#### Navigacija na LTI Config
 
-Idite na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vašu FastComments LTI konfiguraciju</a>.
+Idite na <a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">vaš FastComments LTI Config</a>.
 
-Stranica za podešavanje koristi vođenog čarobnjaka koji vas vodi kroz svaki korak. Počećete na **Korak 1: Kreiranje**.
+Stranica za podešavanje koristi vođenog čarobnjaka koji vas provodi kroz svaki korak. Počećete na **Korak 1: Create**.
 
 #### Kreiranje nove LTI konfiguracije
 
 Popunite sledeća polja:
 
-- **Naziv konfiguracije** - opciona oznaka za identifikaciju ove konfiguracije (korisno ako povežete više Canvas instanci).
-- **URL platforme** - URL vaše Canvas instance (npr. `https://yourschool.instructure.com`). Ovo polje je obavezno.
+- **Configuration Name** - opciona oznaka za identifikaciju ove konfiguracije (korisno ako povezujete više Canvas instanci).
+- **Platform URL** - URL vaše Canvas instance (npr. `https://yourschool.instructure.com`). Ovo polje je obavezno.
 
-#### Izaberite lokacije prikaza
+#### Izbor plasmana
 
-Ispod URL platforme možete izabrati gde će se FastComments pojavljivati u vašim Canvas kursevima. Obe lokacije su podrazumevano omogućene:
+Ispod Platform URL-a, možete izabrati gde će se FastComments pojavljivati u vašim Canvas kursevima. Oba plasmana su podrazumevano omogućena:
 
-- **Prikaz zadatka** - komentari se automatski pojavljuju ispod zadataka.
-- **Dugme Rich Content Editora** - instruktori mogu da ubace FastComments u Stranice, Testove i Obaveštenja koristeći dugme u alatnoj traci Rich Content Editora.
+- **Assignment View** - komentari se automatski pojavljuju ispod zadataka.
+- **Rich Content Editor Button** - instruktori mogu da ugrade FastComments u Pages, Quizzes i Announcements pomoću dugmeta na traci alata u Rich Content Editor-u.
 
-Možete omogućiti jedno ili obe. Najmanje jedna lokacija mora biti omogućena.
+Možete omogućiti jedan ili oba. Najmanje jedan plasman mora biti omogućen.
 
-Kliknite **Kreiraj konfiguraciju**.
+FastComments je takođe uvek dostupan kao stavka modula (**Modules > + > External Tool**), što je način na koji instruktori obično dodaju Collab Chat čitanje. Vidite [Commenting Styles](#canvas-lms-commenting-styles).
 
-#### Kopirajte URL konfiguracije
+Kliknite na **Create Configuration**.
 
-Nakon kreiranja konfiguracije, čarobnjak prelazi na **Korak 2: Povezivanje**. Na vrhu stranice istaknuto je **URL konfiguracije** sa dugmetom **Kopiraj**.
+#### Kopiranje URL-a konfiguracije
 
-Kopirajte ovaj URL. Trebaće vam u narednom koraku za kreiranje Developer Key-a u Canvas-u.
+Nakon kreiranja konfiguracije, čarobnjak prelazi na **Korak 2: Connect**. Istaknuti **Configuration URL** se prikazuje na vrhu stranice sa dugmetom **Copy**.
 
-Stranica takođe prikazuje numerisana uputstva šta treba uraditi u Canvasu, kao i polja za unos **Client ID** i opcionog **Deployment ID** kada ih budete imali.
+Kopirajte ovaj URL. Biće vam potreban u sledećem koraku za kreiranje Developer Key-a u Canvas-u.
+
+Stranica takođe prikazuje numerisana uputstva za šta treba uraditi u Canvas-u, plus polja za unos **Client ID**-a i opcionog **Deployment ID**-a kada ih dobijete.

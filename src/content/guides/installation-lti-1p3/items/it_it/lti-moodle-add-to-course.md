@@ -1,89 +1,89 @@
-Questa guida spiega come aggiungere FastComments a un corso Moodle 4.x dopo che un amministratore del sito ha registrato lo strumento e lo ha impostato per essere mostrato nel selettore di attività. Se FastComments non è ancora registrato, consultare prima la guida alla registrazione di Moodle.
+Questa guida copre l'aggiunta di FastComments a un corso Moodle 4.x dopo che un amministratore del sito ha registrato lo strumento e lo ha impostato per la visualizzazione nel selettore delle attività. Se FastComments non è ancora stato registrato, consulta prima la guida alla registrazione di Moodle.
 
-#### Aprire il corso in modalità di modifica
+#### Aprire il Corso in Modalità Modifica
 
-1. Accedi a Moodle come Docente con permessi di modifica (o ruolo superiore) per il corso.
+1. Accedi a Moodle come Insegnante con permessi di modifica (o superiore) per il corso.
 2. Apri il corso.
-3. Attiva la **Modalità modifica** usando l'interruttore nell'angolo in alto a destra dell'intestazione del corso.
+3. Attiva **Modalità modifica** usando l'interruttore nell'angolo in alto a destra dell'intestazione del corso.
 
-Moodle 4.x ha sostituito il vecchio menu a discesa "Aggiungi un'attività o una risorsa" usato nella 3.x con una finestra di selezione attività a schermo intero. Moodle 4.5 mantiene lo stesso selettore ma aggiunge una riga con elementi preferiti/stellati in alto, quindi appuntare FastComments una volta rende più veloce raggiungerlo nelle sezioni successive.
+Moodle 4.x ha sostituito il menu a tendina legacy "Aggiungi un'attività o una risorsa" usato in 3.x con una finestra di dialogo a schermo intero per la scelta delle attività. Moodle 4.5 mantiene lo stesso selettore ma aggiunge una riga di preferiti in alto, quindi fissare FastComments una volta lo rende più rapido da raggiungere nelle sezioni successive.
 
-#### Aggiungere l'attività FastComments
+#### Aggiungere l'Attività FastComments
 
-1. Scorri fino alla sezione del corso (argomento o settimana) a cui appartiene la discussione.
-2. Clicca **Aggiungi un'attività o una risorsa** nella parte inferiore di quella sezione.
-3. Nella finestra di selezione, seleziona **FastComments**. Se non lo vedi, passa alla sezione sulle avvertenze qui sotto.
+1. Scorri fino alla sezione del corso (argomento o settimana) in cui dovrebbe trovarsi la discussione.
+2. Fai clic su **Aggiungi un'attività o una risorsa** in fondo a quella sezione.
+3. Nella finestra di dialogo del selettore, seleziona **FastComments**. Se non lo vedi, vai alla sezione sugli avvertenze qui sotto.
 
 Si apre il modulo delle impostazioni dell'attività. I campi che contano:
 
-- **Activity name** (obbligatorio). Visualizzato nella pagina del corso e nel registro voti. Esempio: `Week 3 Discussion`.
-- **Activity description**. Testo introduttivo facoltativo visualizzato sopra il thread di commenti.
-- **Show description on course page**. Seleziona questa opzione se vuoi che la descrizione sia visibile senza entrare nell'attività.
-- **Preconfigured tool**. Impostato su `FastComments` (selezionato automaticamente quando lanciato dal selettore). Non modificarlo.
-- **Launch container**. Impostare su **Nuova finestra**. Vedi la sezione sulle avvertenze per il motivo per cui "Stessa finestra" può causare problemi in alcune installazioni Moodle.
-- **Tool URL**, **Public key**, **Shared secret**, **Custom parameters**. Lasciare vuoti. La Registrazione Dinamica gestisce questi valori a livello di sito.
+- **Nome attività** (obbligatorio). Mostrato nella pagina del corso e nel registro dei voti. Esempio: `Week 3 Discussion`.
+- **Descrizione attività**. Testo introduttivo opzionale visualizzato sopra il thread dei commenti.
+- **Mostra descrizione nella pagina del corso**. Spunta questa opzione se vuoi che la descrizione sia visibile senza dover accedere all'attività.
+- **Strumento preconfigurato**. Impostato su `FastComments` (selezionato automaticamente quando avviato dal selettore). Non modificarlo.
+- **Contenitore di avvio**. Imposta su **Nuova finestra**. Vedi la sezione avvertenze per il motivo per cui "Stessa finestra" si rompe in alcune distribuzioni Moodle.
+- **URL strumento**, **Chiave pubblica**, **Segreto condiviso**, **Parametri personalizzati**. Lascia vuoti. La Registrazione Dinamica li ha gestiti a livello di sito.
 
-Scorri fino in fondo e clicca **Salva e torna al corso** (o **Salva e visualizza** per aprire subito l'attività).
+Scorri in fondo e fai clic su **Salva e torna al corso** (oppure **Salva e visualizza** per aprire subito l'attività).
 
-L'attività appare come una riga nella sezione con l'icona FastComments. Gli studenti cliccano sulla riga per aprire il thread di commenti.
+L'attività appare come una riga nella sezione con l'icona di FastComments. Gli studenti fanno clic sulla riga per aprire il thread dei commenti.
 
-#### Incorporare FastComments inline nell'editor
+#### Incorporare FastComments in Linea con l'Editor
 
-Per un thread all'interno di una Pagina, capitolo di Book, Lezione o qualsiasi altra risorsa che utilizzi l'editor Atto o TinyMCE:
+Per un thread all'interno di una Pagina, capitolo di un Libro, Lezione o qualsiasi altra risorsa che usa l'editor Atto o TinyMCE:
 
-1. Apri la risorsa in modalità di modifica.
-2. Posiziona il cursore dove deve apparire il thread.
-3. Nella barra degli strumenti dell'editor, clicca il pulsante **LTI** / **Strumento esterno**. In Atto è etichettato "Insert LTI Advantage content". In TinyMCE (di default in Moodle 4.3+) si trova nel menu **Altro** come **Strumenti esterni**.
-4. Scegli **FastComments** dalla lista degli strumenti.
-5. FastComments apre un selettore di deep-linking. Conferma il titolo del thread e clicca **Incorpora**.
+1. Apri la risorsa in modalità modifica.
+2. Posiziona il cursore dove dovrebbe apparire il thread.
+3. Nella barra degli strumenti dell'editor, fai clic sul pulsante **LTI** / **Strumento esterno**. In Atto è etichettato "Inserisci contenuto LTI Advantage". In TinyMCE (predefinito in Moodle 4.3+) si trova nel menu **Altro** come **Strumenti esterni**.
+4. Scegli **FastComments** dall'elenco degli strumenti.
+5. FastComments chiede uno stile di commento. Mantieni **Comments** per un thread di commenti, oppure scegli **Collab Chat** (o **Collab Chat + Comments**) e incolla un testo di lettura affinché gli studenti lo evidenzino e ne discutano in linea. Fai clic su **Aggiungi**. Vedi [Stili di Commento](#lti-commenting-styles).
 6. L'editor inserisce un blocco segnaposto LTI. Salva la risorsa.
 
-Ogni istanza incorporata è un thread distinto indicizzato sull'ID dell'elemento di deep-linking, quindi una Pagina con tre embed di FastComments genera tre thread indipendenti.
+Ogni istanza incorporata è un thread distinto associato all'ID dell'elemento di contenuto deep-link, quindi una Pagina con tre incorporamenti FastComments ottiene tre thread indipendenti.
 
-#### Restrizioni di accesso e impostazioni dei gruppi
+#### Limitare l'Accesso e Impostazioni di Gruppo
 
-Le impostazioni standard delle attività di Moodle si applicano alle attività FastComments:
+Le impostazioni standard delle attività Moodle si applicano alle attività FastComments:
 
-- **Common module settings** > **Group mode**. Impostare questo su **Gruppi separati** o **Gruppi visibili** non divide automaticamente FastComments in thread per gruppo. La modalità gruppi di Moodle filtra solo il registro voti e l'elenco dei membri. Per avere un thread separato per ogni gruppo, aggiungi un'attività FastComments per ogni gruppo e usa **Restrict access** per delimitare ciascuna.
-- **Restrict access** > **Add restriction**. Supporta le condizioni standard di Moodle: **Date**, **Grade**, **Group**, **Grouping**, **User profile**, e insiemi di restrizioni nidificati. Usa **Group** per bloccare un'attività FastComments a un singolo gruppo.
-- **Activity completion**. Imposta su **Gli studenti devono visualizzare questa attività per completarla** se vuoi il tracciamento del completamento. FastComments attualmente non invia un evento di completamento a Moodle oltre al lancio.
+- **Impostazioni comuni del modulo** > **Modalità gruppo**. Impostarla su **Gruppi separati** o **Gruppi visibili** non divide da sola FastComments in thread per gruppo. La modalità gruppo di Moodle filtra solo il registro dei voti e l'elenco dei membri. Per eseguire un thread separato per gruppo, aggiungi un'attività FastComments per gruppo e usa **Limita accesso** per delimitare ciascuna.
+- **Limita accesso** > **Aggiungi restrizione**. Supporta le condizioni standard di Moodle: **Data**, **Voto**, **Gruppo**, **Raggruppamento**, **Profilo utente** e insiemi di restrizioni annidati. Usa **Gruppo** per bloccare un'attività FastComments a un singolo gruppo.
+- **Completamento attività**. Imposta su **Gli studenti devono visualizzare questa attività per completarla** se vuoi il tracciamento del completamento. FastComments attualmente non riporta a Moodle un evento di completamento oltre all'avvio.
 
-#### Mappatura dei ruoli
+#### Mappatura dei Ruoli
 
-FastComments legge la claim LTI `roles` che Moodle invia ad ogni lancio e la mappa come segue:
+FastComments legge il claim LTI `roles` che Moodle invia a ogni avvio e lo mappa come segue:
 
-- Moodle **Manager** o **Site administrator** -> FastComments **admin**
-- Moodle **Editing teacher** o **Non-editing teacher** -> FastComments **moderator**
-- Moodle **Student** -> FastComments **commenter**
-- Moodle **Guest** -> sola lettura
+- Moodle **Manager** o **Amministratore del sito** -> FastComments **admin**
+- Moodle **Insegnante con permessi di modifica** o **Insegnante senza permessi di modifica** -> FastComments **moderator**
+- Moodle **Studente** -> FastComments **commenter**
+- Moodle **Ospite** -> sola lettura
 
-Gli admin possono cancellare qualsiasi commento, bannare utenti e modificare le impostazioni del thread. I moderator possono cancellare e approvare i commenti all'interno del thread in cui sono entrati. I ruoli Moodle personalizzati ereditano la mappatura dall'archetipo da cui sono stati clonati.
+Gli amministratori possono eliminare qualsiasi commento, bannare utenti e modificare le impostazioni del thread. I moderatori possono eliminare e approvare i commenti all'interno del thread in cui sono stati avviati. I ruoli Moodle personalizzati ereditano la mappatura dell'archetipo da cui sono stati clonati.
 
-#### Cosa vedono gli studenti
+#### Cosa Vedono gli Studenti
 
-Gli studenti cliccano sull'attività FastComments (o scorrono fino al blocco incorporato dentro una Pagina o Book). Moodle invia la loro identità a FastComments tramite il lancio LTI:
+Gli studenti fanno clic sull'attività FastComments (o scorrono fino al blocco incorporato all'interno di una Pagina o di un Libro). Moodle invia la loro identità a FastComments tramite l'avvio LTI:
 
-- Nessuna schermata di login. FastComments li autentica usando l'account Moodle.
+- Nessuna schermata di accesso. FastComments li autentica usando l'account Moodle.
 - Il loro nome visualizzato, email e avatar provengono da Moodle.
-- Il thread è vincolato a `(Moodle site, course, resource link ID)`, quindi la stessa attività duplicata in un altro corso ottiene un thread nuovo.
-- Le risposte annidate, le votazioni e le notifiche funzionano come in un thread FastComments indipendente.
+- Il thread è delimitato da `(Moodle site, course, resource link ID)`, quindi la stessa attività duplicata in un altro corso ottiene un thread nuovo.
+- Risposte in thread, votazioni e notifiche funzionano allo stesso modo di un thread FastComments autonomo.
 
-#### Limitare l'accesso pubblico (consigliato)
+#### Bloccare l'Accesso Pubblico (Consigliato)
 
-Per impostazione predefinita, i dati dei commenti FastComments sono leggibili pubblicamente. Chiunque possa indovinare l'URL di un thread o un endpoint API può visualizzarne i commenti, anche al di fuori di Moodle. Per le discussioni del corso quasi certamente vorrai limitare la visualizzazione agli studenti iscritti soltanto.
+Per impostazione predefinita, i dati dei commenti FastComments sono leggibili pubblicamente. Chiunque riesca a indovinare l'URL di un thread o un endpoint API può visualizzarne i commenti, anche al di fuori di Moodle. Per le discussioni di un corso quasi certamente vorrai limitare la visualizzazione ai soli studenti iscritti.
 
-Apri la tua <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">pagina di personalizzazione del widget</a> e crea una regola con **Require SSO To View Comments** abilitato, quindi imposta il livello di sicurezza su **Secure SSO** in modo che i thread possano essere caricati solo tramite il lancio LTI firmato.
+Apri la tua <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">pagina di personalizzazione del widget</a> e crea una regola con **Require SSO To View Comments** abilitato, poi imposta il livello di sicurezza su **Secure SSO** affinché i thread possano essere caricati solo tramite l'avvio LTI firmato.
 
-Vedi [Proteggere i thread di commento con Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) per la procedura completa, incluso come limitare la regola a un singolo dominio o pagina.
+Vedi [Proteggere i Thread di Commenti con Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) per la procedura completa, incluso come delimitare la regola a un singolo dominio o pagina.
 
-#### Problematiche di Moodle
+#### Avvertenze su Moodle
 
-**FastComments non presente nel selettore di attività.** L'amministratore del sito ha registrato lo strumento ma non ha impostato **Tool configuration usage** su **Show in activity chooser and as a preconfigured tool**. Correggi questo sotto **Site administration** > **Plugins** > **Activity modules** > **External tool** > **Manage tools** > icona a ingranaggio sulla tessera FastComments.
+**FastComments mancante nel selettore delle attività.** L'amministratore del sito ha registrato lo strumento ma non ha impostato **Utilizzo configurazione strumento** su **Mostra nel selettore attività e come strumento preconfigurato**. Correggi questo in **Amministrazione del sito** > **Plugin** > **Moduli attività** > **Strumento esterno** > **Gestisci strumenti** > icona ingranaggio sul riquadro FastComments.
 
-**Il lancio fallisce o mostra un frame vuoto quando impostato su "Stessa finestra".** I cookie di sessione di Moodle usano `SameSite=Lax` per impostazione predefinita e alcuni browser li rimuovono sulla POST cross-site che LTI 1.3 usa per il ritorno da FastComments. Imposta **Launch container** su **Nuova finestra** nell'attività. Questa è una richiesta stringente per i FastComments incorporati all'interno di una Pagina o Book, poiché il percorso di lancio incorporato dall'editor apre sempre una nuova finestra.
+**L'avvio fallisce o mostra un frame vuoto quando impostato su "Stessa finestra".** I cookie di sessione di Moodle usano `SameSite=Lax` per impostazione predefinita, e alcuni browser li eliminano sulla POST cross-site che LTI 1.3 usa per tornare da FastComments. Imposta **Contenitore di avvio** su **Nuova finestra** nell'attività. Questo è un requisito imprescindibile per FastComments incorporato all'interno di una Pagina o di un Libro, poiché il percorso di avvio incorporato nell'editor apre sempre una nuova finestra.
 
-**La claim `iss` è l'URL del sito Moodle, non un tenant ID.** FastComments usa l'URL del sito Moodle (il valore di configurazione `wwwroot`) come issuer LTI. Se la tua istanza Moodle viene spostata su un nuovo dominio o cambi `wwwroot`, i thread FastComments esistenti rimangono legati al vecchio issuer e non corrisponderanno ai nuovi lanci. Registrare di nuovo lo strumento contro il nuovo URL e migrare i thread tramite l'admin di FastComments se necessario.
+**Il claim `iss` è l'URL del sito Moodle, non un ID tenant.** FastComments usa l'URL del sito Moodle (il valore di configurazione `wwwroot`) come issuer LTI. Se la tua istanza Moodle si sposta su un nuovo dominio o cambi `wwwroot`, i thread FastComments esistenti restano legati al vecchio issuer e non corrisponderanno ai nuovi avvii. Registra nuovamente lo strumento con il nuovo URL e migra i thread tramite l'amministrazione di FastComments se necessario.
 
-**Backup e ripristino dell'attività.** Effettuare il backup di un corso e ripristinarlo in un nuovo corso crea nuovi resource link ID, quindi le attività FastComments ripristinate iniziano con thread vuoti. Il corso originale mantiene i thread originali. Questo è un comportamento voluto, non un bug.
+**Backup e ripristino dell'attività.** Eseguire il backup di un corso e ripristinarlo in un nuovo corso crea nuovi ID di link di risorsa, quindi le attività FastComments ripristinate partono con thread vuoti. Il corso originale conserva i thread originali. Questo è un comportamento previsto, non un bug.
 
-**TinyMCE di default in Moodle 4.5.** Moodle 4.5 viene fornito con TinyMCE come editor predefinito per le nuove installazioni. La posizione del pulsante Strumento esterno è sotto il menu **Altro** (`...`) invece che nella barra principale. I siti più vecchi che sono stati aggiornati dalla 4.1 mantengono Atto a meno che un amministratore non abbia cambiato il predefinito.
+**TinyMCE predefinito in Moodle 4.5.** Moodle 4.5 viene fornito con TinyMCE come editor predefinito per le nuove installazioni. Il pulsante Strumento esterno si trova nel menu **Altro** (`...`) anziché nella barra degli strumenti principale. I siti più vecchi aggiornati da 4.1 mantengono Atto a meno che un amministratore non abbia cambiato il predefinito.

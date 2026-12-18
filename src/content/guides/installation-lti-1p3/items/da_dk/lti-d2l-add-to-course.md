@@ -1,129 +1,129 @@
-Denne side dækker tilføjelse af FastComments til et Brightspace-kursus efter en administrator har registreret værktøjet og oprettet en deployment. Hvis værktøjet ikke er registreret endnu, se først D2L-registreringsguiden.
+Denne side dækker tilføjelse af FastComments til et Brightspace-kursus, efter at en administrator har registreret værktøjet og oprettet en deployment. Hvis værktøjet endnu ikke er registreret, se først D2L-registreringsguiden.
 
 <div class="screenshot white-bg">
-    <div class="title">FastComments indlejret som et emne i Brightspace</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments running inside a Brightspace unit, showing threaded comments and an @-mention picker" />
+    <div class="title">FastComments indlejret som et emne i et modul i Brightspace</div>
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments kørende inde i et Brightspace-modul, med trådede kommentarer og en @-mention-vælger" />
 </div>
 
-Brightspace leverer to indholdsoprettelsesoplevelser: **Classic Content** og **New Content Experience** (også kaldet **Lessons**). Begge gør FastComments tilgængeligt, men menupunkterne adskiller sig. Hvert afsnit nedenfor dækker begge, hvor de divergerer.
+Brightspace leveres med to indholdsredigeringsoplevelser: **Classic Content** og **New Content Experience** (også kaldet **Lessons**). Begge understøtter FastComments, men menustierne adskiller sig. Hvert afsnit nedenfor dækker begge, hvor de afviger.
 
 #### Find FastComments-værktøjet
 
-FastComments-værktøjet vises to steder inde i en kursusindholdseditor:
+FastComments-værktøjet vises to steder i en kursusindholdsredigering:
 
-1. Aktivitetspickeret, som nås fra et modul/units **Add Existing**-knap (mærket **Add Existing Activities** i ældre Brightspace-versioner). FastComments vises direkte i pickeret i nyere Brightspace-builds; ældre versioner ligger det under en **External Learning Tools**-undermenu. Begge stier tilføjer FastComments som et separat emne.
-2. **Insert Stuff**-dialogen inde i HTML-editoren, under **LTI Advantage**. Dette indlejrer FastComments inline i et HTML-emne via LTI deep linking-flowet.
+1. Aktivitetsvælgeren, som nås fra et moduls/units **Add Existing**-knap (mærket **Add Existing Activities** i ældre Brightspace-versioner). FastComments vises direkte i vælgeren i aktuelle Brightspace-builds; ældre versioner placerer den under en **External Learning Tools**-undermenu. Begge veje tilføjer FastComments som et selvstændigt emne.
+2. **Insert Stuff**-dialogen i HTML-editoren, under **LTI Advantage**. Dette indlejrer FastComments inline i et HTML-emne via LTI deep linking-flowet.
 
-Hvis FastComments ikke vises i nogen af pickerne, er deployment ikke aktiveret for den organisatoriske enhed (org unit), der holder kurset. Bed din Brightspace-administrator om at åbne **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments tool > **View Deployments**, åbne deploymenten og tilføje kursets org unit (eller en overordnet org unit) under **Org Units**.
+Hvis FastComments ikke vises i nogen af vælgerne, er deploymenten ikke aktiveret for den org-unit, der indeholder kurset. Bed din Brightspace-administrator om at åbne **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments-værktøjet > **View Deployments**, åbne deploymenten og tilføje kursets org-unit (eller en overordnet org-unit) under **Org Units**.
 
 #### Tilføj FastComments som et emne i et modul
 
 Classic Content:
 
-1. Åbn kurset og klik på **Content** i navigationsbaren.
+1. Åbn kurset og klik på **Content** i navbar'en.
 2. Vælg det modul, der skal indeholde diskussionen (eller opret et via **Add a module**).
 3. Klik på **Add Existing** (ældre Brightspace: **Add Existing Activities** > **External Learning Tools**).
-4. I pickeret, klik på **FastComments**. Brightspace opretter et emne i modulet og returnerer dig til indholdsvisningen.
-5. Klik på det nye emne. Omdøb det til noget beskrivende som `FastComments Discussion` ved hjælp af den inline titelditor.
+4. I vælgeren skal du klikke på **FastComments**. Brightspace opretter et emne i modulet og returnerer dig til indholdsvisningen.
+5. Klik på det nye emne. Omdøb det til noget beskrivende som `FastComments Discussion` via den inline titelredigering.
 
 New Content Experience (Lessons):
 
 1. Åbn kurset og klik på **Content**.
-2. Åbn unit og lesson, som skal indeholde diskussionen.
-3. Klik **Add** > **Existing Activity** og vælg **FastComments** (ældre Brightspace: indlejret under **External Learning Tools**).
-4. Aktiviteten bliver tilføjet til lesson.
-5. Klik på aktivitetstitlen for at omdøbe den.
+2. Åbn den unit og det lesson, der skal indeholde diskussionen.
+3. Klik på **Add** > **Existing Activity** og vælg **FastComments** (ældre Brightspace: indlejret under **External Learning Tools**).
+4. Aktiviteten tilføjes til lesson'en.
+5. Klik på aktivitetens titel for at omdøbe den.
 
-Første gang en bruger (underviser eller studerende) åbner emnet, initialiserer FastComments tråden for det resource link. Tråden er bundet til resource link ID, så omdøbning eller flytning af emnet ændrer ikke hvilken tråd der indlæses.
+Første gang en bruger (instruktør eller studerende) åbner emnet, initialiserer FastComments tråden for den pågældende resource link. Tråden er bundet til resource link-ID'et, så omdøbning eller flytning af emnet ændrer ikke, hvilken tråd der indlæses.
 
-#### Indlejr FastComments inline i et HTML-emne
+#### Indlejring af FastComments inline i et HTML-emne
 
-Brug dette flow når du ønsker, at kommentarer skal vises under en læsning, video eller andet indhold inde på samme emneside i stedet for som et separat emne.
+Brug dette flow, når du ønsker, at kommentarer skal vises under en læsning, en video eller andet indhold på samme emneside i stedet for som et separat emne.
 
-1. Åbn eller opret et HTML-emne i modulet/lesson.
-2. Klik **Edit HTML** for at åbne Brightspace HTML-editoren.
-3. Placér cursor hvor kommentartråden skal vises.
-4. Klik på **Insert Stuff**-knappen (puslespilsikonet i editorens værktøjslinje).
-5. I Insert Stuff-dialogen, rul til **LTI Advantage** og klik **FastComments**.
-6. FastComments åbner en deep linking-picker. Bekræft placeringen (standardindstillingerne fungerer til indholdsdiskussioner); klik **Insert** eller **Continue**.
-7. Brightspace vender tilbage til HTML-editoren med en pladsholderblok, der repræsenterer LTI-launch. Klik **Save and Close** på emnet.
+1. Åbn eller opret et HTML-emne i modulet/lesson'en.
+2. Klik på **Edit HTML** for at åbne Brightspace HTML-editoren.
+3. Placer markøren der, hvor kommentartråden skal vises.
+4. Klik på **Insert Stuff**-knappen (puslespils-ikonet i editor-værktøjslinjen).
+5. I Insert Stuff-dialogen skal du rulle til **LTI Advantage** og klikke på **FastComments**.
+6. FastComments spørger til en kommentarstil. Behold **Comments** for en kommentartråd, eller vælg **Collab Chat** (eller **Collab Chat + Comments**) og indsæt en tekst, som de studerende kan fremhæve og diskutere inline. Klik på **Add**. Se [Commenting Styles](#lti-commenting-styles).
+7. Brightspace vender tilbage til HTML-editoren med en pladsholder-blok, der repræsenterer LTI-launchen. Klik på **Save and Close** på emnet.
 
-Når emnet indlæses, erstatter Brightspace pladsholderen med en iframe, der automatisk starter FastComments via LTI. Studerende ser diskussionstråden inline.
+Når emnet indlæses, erstatter Brightspace pladsholderen med en iframe, der automatisk starter FastComments via LTI. De studerende ser diskussionstråden inline.
 
-Et enkelt HTML-emne kan indeholde flere deep-linked FastComments-indsættelser. Hver indlejring får sin egen tråd, fordi hvert deep link genererer et særskilt resource link ID.
+Et enkelt HTML-emne kan indeholde flere deep-linked FastComments-indlejringer. Hver indlejring får sin egen tråd, fordi hver deep link producerer et distinkt resource link-ID.
 
-#### Modul-emne vs Inline Quicklink
+#### Modul-emne vs. inline Quicklink
 
-Vælg tilgangen med et **modul-emne** når:
+Vælg **modul-emne**-tilgangen, når:
 
 - Diskussionen er den primære aktivitet for det trin i modulet.
-- Du ønsker, at emnet skal vises i Brightspace' indholdsfortegnelse, fuldførelsessporing og Class Progress.
+- Du ønsker, at emnet skal vises i Brightspace's indholdsfortegnelse, completion tracking og Class Progress.
 
-Vælg **inline embed**-tilgangen når:
+Vælg **inline-indlejring**-tilgangen, når:
 
-- Kommentarer skal stå under andet indhold på samme side.
-- Du ikke ønsker et separat punkt i indholdsfortegnelsen, der kan spores for fuldførelse.
+- Kommentarer skal placeres under andet indhold på samme side.
+- Du ikke ønsker et separat completion-sporbart element i indholdsfortegnelsen.
 
-#### Synlighed, kladde og frigivelsesbetingelser
+#### Synlighed, udkast og release conditions
 
-Et nyt FastComments-emne er som standard synligt for studerende. For at skjule det mens du opsætter det:
+Et nyt FastComments-emne er som standard synligt for de studerende. For at skjule det, mens du opsætter det:
 
-1. I indholdseditoren, klik emnets titel (Classic) eller de tre prikker på aktiviteten (New Content Experience).
+1. I indholdsredigeringen skal du klikke på emnets titel (Classic) eller tre-punkts-menuen på aktiviteten (New Content Experience).
 2. Sæt status til **Draft** (Classic) eller slå **Visibility** fra (New Content Experience).
 
-Kladde-emner er usynlige for studerende. Undervisere og TA'er ser dem stadig med et "Draft"-mærke.
+Udkast-emner er usynlige for de studerende. Instruktører og TAs ser dem stadig med et "Draft"-mærke.
 
 For at begrænse emnet til en specifik gruppe eller sektion:
 
 1. Åbn emnet.
-2. Klik emnets titelmenu > **Edit Properties In-place** (Classic) eller **Edit** > **Restrictions** (New Content Experience).
-3. Under **Release Conditions**, klik **Create**.
-4. Vælg **Group enrollment** eller **Section enrollment**, vælg gruppen/sektionen, og gem.
+2. Klik på emnets titelmenu > **Edit Properties In-place** (Classic) eller **Edit** > **Restrictions** (New Content Experience).
+3. Under **Release Conditions** skal du klikke på **Create**.
+4. Vælg **Group enrollment** eller **Section enrollment**, vælg gruppen/sektionen og gem.
 
-Frigivelsesbetingelser stables oven i FastComments' egen rolle-mapping. Studerende som ikke kan se emnet får ikke en LTI-launch.
+Release conditions stables sammen med FastComments' egen rolletilknytning. Studerende, der ikke kan se emnet, får ikke en LTI-launch.
 
-#### Hvad studerende ser ved første launch
+#### Hvad de studerende ser ved første launch
 
-Når en studerende klikker emnet (eller indlæser et HTML-emne med en indlejring):
+Når en studerende klikker på emnet (eller indlæser et HTML-emne med en indlejring):
 
-1. Brightspace udfører LTI 1.3-launch i baggrunden.
-2. FastComments modtager den studerendes navn, e-mail, avatar-URL og LMS-rolle, og logger dem automatisk ind. Der er ingen FastComments-loginprompt.
-3. Kommentartråden for det resource link gengives inde i Brightspace-iframe'en.
+1. Brightspace udfører LTI 1.3-launchen i baggrunden.
+2. FastComments modtager den studerendes navn, e-mail, avatar-URL og LMS-rolle og logger dem automatisk ind. Der er intet FastComments-loginprompt.
+3. Kommentartråden for den pågældende resource link vises inde i Brightspace-iframe'en.
 
-Rolle-mapping ved launch:
+Rolletilknytning ved launch:
 
-- Brightspace `Administrator` bliver en FastComments **admin** for tråden (fuld moderation, sletning, udelukkelse og konfigurationsadgang).
-- Brightspace `Instructor` bliver en FastComments **moderator** (pin, skjul, slet, udeluk).
-- Alle andre roller (`Learner`, `TeachingAssistant`, osv.) bliver almindelige kommentatorer.
+- Brightspace `Administrator` bliver FastComments **admin** for tråden (fuld moderering, sletning, ban og konfigurationsadgang).
+- Brightspace `Instructor` bliver FastComments **moderator** (pin, hide, delete, ban).
+- Alle andre roller (`Learner`, `TeachingAssistant` osv.) bliver standardkommentatorer.
 
-Kommentarer tilskrives den studerendes Brightspace-konto. Hvis den studerende ændrer deres navn eller avatar i Brightspace, synkroniserer næste LTI-launch ændringen.
+Kommentarer tilskrives den studerendes Brightspace-konto. Hvis den studerende redigerer deres navn eller avatar i Brightspace, synkroniseres ændringen ved næste LTI-launch.
 
-#### Luk offentlig adgang (anbefalet)
+#### Lås offentlig adgang (anbefalet)
 
-Som standard er FastComments-kommentardata offentligt læsbare. Enhver, der kan gætte en tråds URL eller API-endpoint, kan se dens kommentarer, også uden for Brightspace. For kursusdiskussioner vil du næsten helt sikkert begrænse visningen til kun indskrevne deltagere.
+Som standard er FastComments-kommentardata offentligt læsbare. Enhver, der kan gætte en tråds URL eller API-endpoint, kan se dens kommentarer, selv uden for Brightspace. Til kursusdiskussioner vil du næsten helt sikkert begrænse visning til kun tilmeldte studerende.
 
-Åbn din <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget-tilpasningsside</a> og opret en regel med **Require SSO To View Comments** aktiveret, og sæt sikkerhedsniveauet til **Secure SSO**, så tråde kun kan indlæses gennem den signerede LTI-launch.
+Åbn din <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget-tilpasningsside</a> og opret en regel med **Require SSO To View Comments** aktiveret, og sæt derefter sikkerhedsniveauet til **Secure SSO**, så tråde kun kan indlæses via den signerede LTI-launch.
 
-Se [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) for den fulde gennemgang, inklusive hvordan du afgrænser reglen til et enkelt domæne eller en side.
+Se [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) for den fulde gennemgang, herunder hvordan du afgrænser reglen til et enkelt domæne eller en enkelt side.
 
 #### Iframe-højde og resize
 
-FastComments udsender `org.imsglobal.lti.frameResize` postMessage ved hver trådgengivelse og ved indholdsændringer (ny kommentar, udvid svar). Brightspace lytter efter denne besked og justerer iframe-højden, så tråden ikke bliver klippet og ikke viser en indre scrollbar.
+FastComments udsender `org.imsglobal.lti.frameResize` postMessage ved hver trådrendering og ved indholdsændringer (ny kommentar, udvid svar). Brightspace lytter efter denne besked og justerer iframe-højden, så tråden ikke klippes og ikke viser en indre scrollbar.
 
-Hvis iframe'en forbliver på en fast lav højde:
+Hvis iframe'en forbliver på en fast, lav højde:
 
-- Bekræft at kurset indlæses over HTTPS. Brightspace' postMessage-listener afviser mixed-content frames.
-- Bekræft at ingen browserudvidelse blokerer postMessage-kanalen.
-- For inline-indlejringer i et HTML-emne må den omgivende HTML ikke pakke iframe'en ind i en container med fast højde. Fjern enhver inline `style="height: ..."` fra parent-elementet.
+- Bekræft, at kurset indlæses over HTTPS. Brightspace's postMessage-listener afviser mixed-content-frames.
+- Bekræft, at ingen browserudvidelse blokerer postMessage-kanalen.
+- For inline-indlejringer i et HTML-emne må den omgivende HTML ikke pakke iframe'en ind i en container med fast højde. Fjern eventuel inline `style="height: ..."` fra det overordnede element.
 
-#### Brightspace-specifikke problemer
+#### Brightspace-specifikke faldgruber
 
-**Værktøj vises ikke i Add Existing-pickeret.** Deployment er ikke aktiveret for dette kursus' org unit. En administrator skal tilføje org unit (eller en overordnet) til deploymentens **Org Units**-liste. Værktøjsregistrering alene er ikke nok; deployment bestemmer hvilke kurser der ser værktøjet.
+**Værktøjet vises ikke i Add Existing-vælgeren.** Deploymenten er ikke aktiveret for dette kursus' org-unit. En administrator skal tilføje org-uniten (eller en overordnet) til deploymentens **Org Units**-liste. Værktøjsregistrering alene er ikke nok; deploymenten afgrænser, hvilke kurser der ser værktøjet.
 
-**`deployment_id` mismatch ved launch.** FastComments TOFU-pinner det første `deployment_id` det ser for en registrering. Hvis en administrator sletter den oprindelige deployment og opretter en ny, afvises launches fra den nye deployment med en deployment mismatch-fejl. Løsningen er at genregistrere FastComments (generer en ny registrerings-URL (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">hent den her</a>) og kør Dynamic Registration igen); den gamle konfigurationspost bliver erstattet.
+**`deployment_id`-mismatch ved launch.** FastComments TOFU-fastsætter den første `deployment_id`, den ser for en registrering. Hvis en administrator sletter den oprindelige deployment og opretter en ny, afvises launches fra den nye deployment med en deployment mismatch-fejl. Løsningen er at registrere FastComments igen (generér en ny registrerings-URL (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">få den her</a>) og kør Dynamic Registration igen); den gamle konfigurationspost erstattes.
 
-**Værktøjet starter men viser "Invalid LTI launch".** Kurset er i en anden tenant/org-struktur end deploymenten dækker, eller deploymenten blev deaktiveret efter registrering. Tjek igen **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > **Enabled**-toggle og deploymentens org unit-liste.
+**Værktøjet launcher, men viser "Invalid LTI launch".** Kurset er i en anden tenant/org-struktur end deploymenten dækker, eller deploymenten blev deaktiveret efter registrering. Tjek igen **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > **Enabled**-kontakten og deploymentens org-unit-liste.
 
-**Navne og roller mangler i FastComments.** Brightspace sender LTI-launches med Names and Role Provisioning Services (NRPS) claims. Hvis et kursus blev opgraderet fra et ældre LTI 1.1-link, mangler launch `name` og `email` claims. Tilføj FastComments-emnet igen via **Add Existing** (migrer ikke det gamle link), så launch bruger LTI 1.3.
+**Navne og roller mangler i FastComments.** Brightspace sender LTI-launches med Names and Role Provisioning Services (NRPS)-claims. Hvis et kursus blev opgraderet fra et ældre LTI 1.1-link, mangler launchen `name`- og `email`-claims. Tilføj FastComments-emnet igen via **Add Existing** (migrér ikke det gamle link), så launchen bruger LTI 1.3.
 
-**Indlejringen viser en login-skærm i stedet for auto-SSO.** HTML-emnet blev indsat som en almindelig <iframe> pegende direkte på FastComments i stedet for via **Insert Stuff** > **LTI Advantage**. Almindelige iframes springer LTI-launch over og lander brugere på den offentlige FastComments-side. Slet iframe'en og indsæt den igen via Insert Stuff-flowet.
+**Indlejringen viser en loginskærm i stedet for auto-SSO.** HTML-emnet blev indsat som en almindelig `<iframe>`, der peger på FastComments, i stedet for via **Insert Stuff** > **LTI Advantage**. Almindelige iframes springer LTI-launchen over og lander brugerne på den offentlige FastComments-side. Slet iframe'en og indsæt den igen via Insert Stuff-flowet.

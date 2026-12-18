@@ -1,75 +1,75 @@
-Integracja FastComments LTI 1.3 stosuje zasadę najmniejszych uprawnień: używa tylko tych roszczeń z uruchomienia, które są wymagane do zidentyfikowania użytkownika, przypisania komentarzy do właściwego kursu i zasobu oraz zastosowania uprawnień opartych na rolach.
+Integracja FastComments LTI 1.3 opiera się na zasadzie minimalnych uprawnień: wykorzystuje wyłącznie claims z launchu wymagane do identyfikacji użytkownika, przypisania komentarzy do właściwego kursu i zasobu oraz zastosowania uprawnień opartych na rolach.
 
-Reszta tej strony mapuje każde roszczenie używane przez integrację, każdą usługę LTI Advantage, o którą nie występuje żądanie, oraz każdą kategorię danych, których nie zbiera. Recenzenci ds. bezpieczeństwa i zamówień mogą bezpośrednio wykorzystać odpowiedzi z tabel poniżej.
+Dalsza część tej strony opisuje każdy claim wykorzystywany przez integrację, każdą usługę LTI Advantage, o którą nie jest wysyłane żądanie, oraz każdą kategorię danych, które nie są zbierane. Osoby dokonujące przeglądu bezpieczeństwa i zakupów mogą bezpośrednio skorzystać z odpowiedzi zawartych w poniższych tabelach.
 
-## Elementy danych otrzymywane od LMS
+## Elementy Danych Otrzymywane z LMS
 
-Każde uruchomienie LTI 1.3 zawiera podpisany JWT od LMS. FastComments wyodrębnia z tego JWT następujące roszczenia i nie używa niczego więcej:
+Każdy launch LTI 1.3 zawiera podpisany JWT od LMS. FastComments wyodrębnia z tego JWT następujące claims i nie używa niczego innego:
 
-| Field | LTI claim | Purpose | Required | Stored |
+| Pole | Claim LTI | Cel | Wymagane | Przechowywane |
 |-------|-----------|---------|----------|--------|
-| User identifier | `sub` | Identyfikuje użytkownika konsekwentnie między uruchomieniami, tak aby ta sama osoba była rozpoznawana jako ten sam użytkownik SSO FastComments | Tak | Tak, jako część stabilnego wewnętrznego ID SSO |
-| Display name | `name` | Atrybucja wyświetlana obok komentarzy użytkownika | Tak (zwraca „Użytkownik LMS”, jeżeli brak) | Tak |
-| Email | `email` | Dopasowanie konta, powiadomienia, moderacja, korespondencja wsparcia | Opcjonalny (integracja działa bez niego) | Tak, jeśli dostarczony |
-| Avatar URL | `picture` | Wyświetlane przy komentarzach użytkownika | Opcjonalny | Tylko URL; FastComments nie pobiera ani nie hostuje ponownie obrazu |
-| Roles | `https://purl.imsglobal.org/spec/lti/claim/roles` | Określa, czy użytkownik jest administratorem, instruktorem (moderator), czy uczestnikiem | Tak | Wyprowadzone flagi `isAdmin` / `isModerator` na sesji SSO |
-| Course context | `https://purl.imsglobal.org/spec/lti/claim/context` (`id`, `title`) | Wiąże wątek komentarzy z właściwym kursem w LMS | Tak | Tak, jako część rozwiązanej identyfikacji strony |
-| Resource link | `https://purl.imsglobal.org/spec/lti/claim/resource_link` (`id`) | Przypisuje komentarze do właściwej aktywności lub miejsca narzędzia w kursie | Tak, jeśli obecny | Tak, jako część rozwiązanej identyfikacji strony |
-| Deployment ID | `https://purl.imsglobal.org/spec/lti/claim/deployment_id` | Kieruje uruchomienie do właściwej konfiguracji dzierżawy FastComments | Tak | Tak, w rekordzie konfiguracji LTI FastComments |
+| Identyfikator użytkownika | `sub` | Spójna identyfikacja użytkownika w kolejnych launchach, dzięki czemu ta sama osoba jest powiązana z tym samym użytkownikiem SSO FastComments | Tak | Tak, jako część stabilnego wewnętrznego identyfikatora SSO |
+| Nazwa wyświetlana | `name` | Atrybucja wyświetlana obok komentarzy użytkownika | Tak (w przypadku braku stosowany jest fallback "LMS User") | Tak |
+| Email | `email` | Dopasowanie kont, powiadomienia, moderacja, korespondencja z pomocą techniczną | Opcjonalne (integracja działa bez niego) | Tak, jeśli podany |
+| URL awatara | `picture` | Wyświetlany przy komentarzach użytkownika | Opcjonalne | Tylko URL; FastComments nie pobiera ani nie hostuje ponownie obrazu |
+| Role | `https://purl.imsglobal.org/spec/lti/claim/roles` | Określa, czy użytkownik jest administratorem, instruktorem (moderatorem) czy uczniem | Tak | Wygenerowane flagi `isAdmin` / `isModerator` w sesji SSO |
+| Kontekst kursu | `https://purl.imsglobal.org/spec/lti/claim/context` (`id`, `title`) | Powiązanie wątku komentarzy z właściwym kursem w LMS | Tak | Tak, jako część rozwiązany identyfikator strony |
+| Resource link | `https://purl.imsglobal.org/spec/lti/claim/resource_link` (`id`) | Powiązanie komentarzy z właściwą aktywnością lub miejscem umieszczenia narzędzia w kursie | Tak, jeśli obecny | Tak, jako część rozwiązany identyfikator strony |
+| Deployment ID | `https://purl.imsglobal.org/spec/lti/claim/deployment_id` | Kieruje launch do właściwej konfiguracji tenanta FastComments | Tak | Tak, w rekordzie konfiguracji FastComments LTI |
 
-## Roszczenia i zakresy zadeklarowane podczas rejestracji
+## Claims i Zakresy Deklarowane przy Rejestracji
 
-Podczas dynamicznej rejestracji LTI 1.3 FastComments rejestruje się z `scope: ""` (bez dodatkowych zakresów OAuth) i deklaruje tylko te roszczenia OpenID Connect:
+Podczas Dynamic Registration LTI 1.3 FastComments rejestruje się z `scope: ""` (brak dodatkowych zakresów OAuth) i deklaruje wyłącznie następujące claims OpenID Connect:
 
 `iss`, `sub`, `name`, `email`, `picture`
 
 Rejestruje dwa typy wiadomości:
 
-- `LtiResourceLinkRequest` - standardowe uruchomienie kursu do FastComments.
+- `LtiResourceLinkRequest` - standardowy launch kursu do FastComments.
 - `LtiDeepLinkingRequest` - pozwala instruktorom umieścić narzędzie FastComments wewnątrz kursu.
 
-Z LMS nie są żądane żadne dodatkowe tokeny dostępu.
+Żadne dodatkowe tokeny dostępu nie są wymagane od LMS.
 
-## Usługi LTI Advantage, o które nie występuje żądanie
+## Usługi LTI Advantage, o Które Nie Jest Wysyłane Żądanie
 
-| Service / scope | Requested? | Reason |
+| Usługa / zakres | Czy wymagana? | Powód |
 |------------------|------------|--------|
-| Names and Role Provisioning Services (NRPS) | Nie | Integracja nie potrzebuje listy uczestników kursu; tożsamość użytkownika jest dostarczana przy każdym uruchomieniu |
-| Assignment and Grade Services (AGS) - lineitem, score, result scopes | Nie | Integracja nie jest powiązana z dziennikiem ocen |
-| Deep Linking beyond the standard placement return | Brak dodatkowych danych | Deep linking jest używany tylko do umieszczania narzędzia przez instruktora; żadne treści kursu nie są wyliczane |
+| Names and Role Provisioning Services (NRPS) | Nie | Integracja nie potrzebuje listy uczestników kursu; tożsamość użytkownika przychodzi z każdym launchem |
+| Assignment and Grade Services (AGS) - zakresy lineitem, score, result | Nie | Integracja nie jest zintegrowana z dziennikiem ocen |
+| Deep Linking poza standardowym powrotem z umieszczania | Brak dodatkowych danych | Deep linking jest używany wyłącznie do umieszczania narzędzia przez instruktora; żadna treść kursu nie jest wyliczana. W przypadku stylów Collab Chat FastComments przechowuje tytuł i tekst, które instruktor wkleja we własnym pickerze, a nie cokolwiek odczytanego z LMS |
 
-## Dane, które nie są zbierane
+## Dane, Które Nie Są Zbierane
 
-Poza samym LTI, FastComments nie żąda ani nie otrzymuje następujących od LMS lub użytkownika:
+Poza samym LTI FastComments nie wymaga ani nie otrzymuje od LMS ani użytkownika następujących danych:
 
-| Category | Collected? |
+| Kategoria | Czy zbierane? |
 |----------|------------|
-| Student grades | Nie |
-| Assignment submissions | Nie |
-| Attendance records | Nie |
-| Full course rosters | Nie |
-| Government identifiers | Nie |
-| Date of birth | Nie |
-| Postal address or phone number | Nie |
-| Financial information | Nie |
-| LMS administrator credentials | Nie |
+| Oceny uczniów | Nie |
+| Przesłane zadania | Nie |
+| Rejestry obecności | Nie |
+| Pełne listy uczestników kursów | Nie |
+| Identyfikatory rządowe | Nie |
+| Data urodzenia | Nie |
+| Adres pocztowy lub numer telefonu | Nie |
+| Informacje finansowe | Nie |
+| Dane logowania administratora LMS | Nie |
 
-## Granice dostępu
+## Granice Dostępu
 
-- FastComments otrzymuje dane wyłącznie w ramach autoryzowanego uruchomienia LTI 1.3 podpisanego kluczami zarejestrowanymi przez LMS. Integracja nie dzwoni z powrotem do LMS po dodatkowe informacje.
-- Tokeny uruchomienia są jednorazowe i krótkotrwałe. Zduplikowane lub wygasłe tokeny są odrzucane.
-- Administratorzy LMS kontrolują, gdzie narzędzie jest wdrożone w ich platformie. D2L Brightspace, na przykład, obsługuje zakresowanie org-unit dla poszczególnych wdrożeń i ustawienia bezpieczeństwa na poziomie wdrożenia, co pozwala administratorom ograniczyć narzędzie do konkretnych kursów lub jednostek organizacyjnych zamiast udostępniać je globalnie. Moodle, Blackboard, Sakai i Schoology oferują równoważne kontrole na poziomie wdrożeń w swoich implementacjach LTI 1.3.
+- FastComments otrzymuje dane wyłącznie w ramach autoryzowanego launchu LTI 1.3 podpisanego przez zarejestrowane klucze LMS. Integracja nie odwołuje się do LMS w celu uzyskania dodatkowych informacji.
+- Tokeny launchu są jednorazowe i krótkotrwałe. Tokeny powtórnie użyte lub wygasłe są odrzucane.
+- Administratorzy LMS kontrolują, gdzie narzędzie jest wdrażane w ich platformie. Na przykład D2L Brightspace obsługuje ograniczanie per-deployment do jednostek organizacyjnych (org-unit) oraz ustawienia zabezpieczeń per-deployment, co pozwala administratorom ograniczyć narzędzie do konkretnych kursów lub jednostek organizacyjnych zamiast udostępniać je globalnie. Moodle, Blackboard, Sakai i Schoology oferują równoważne mechanizmy kontroli per-deployment w swoich implementacjach LTI 1.3.
 
-## Przechowywanie i retencja
+## Przechowywanie i Retencja
 
-FastComments przechowuje dane pochodzące z LTI przez okres aktywnej usługi komentowania i zgodnie z ustawieniami retencji skonfigurowanymi przez klienta. Dane komentarzy są przechowywane w produkcyjnym magazynie szyfrowanym w stanie spoczynku. Po zakończeniu konta lub na pisemne żądanie usunięcia FastComments usuwa lub anonimizuje dane klienta zgodnie z obowiązującą umową.
+FastComments przechowuje dane pochodzące z LTI przez czas trwania aktywnej usługi komentowania oraz zgodnie z ustawieniami retencji skonfigurowanymi przez klienta. Dane komentarzy są przechowywane w produkcyjnym magazynie szyfrowanym w spoczynku. W przypadku zakończenia konta lub pisemnego żądania usunięcia FastComments usuwa lub anonimizuje dane klienta zgodnie z obowiązującą umową.
 
-Szczegółowe informacje o przechowywaniu i przetwarzaniu danych znajdują się w <a href="https://fastcomments.com/privacy-policy" target="_blank">Polityce prywatności FastComments</a>.
+Pełne informacje o przechowywaniu i obsłudze danych znajdują się w <a href="https://fastcomments.com/privacy-policy" target="_blank">Polityce Prywatności FastComments</a>.
 
-## Częstotliwość przeglądu
+## Częstotliwość Przeglądów
 
-Każda nowa funkcja LTI, która wymagałaby dodatkowych roszczeń, zakresów lub usług LTI Advantage, jest przeglądana przed wydaniem, aby potwierdzić, że żądany dostęp jest konieczny i proporcjonalny do dostarczanej funkcjonalności.
+Każda nowa funkcja LTI, która wymagałaby dodatkowych claims, zakresów lub usług LTI Advantage, jest przeglądana przed wydaniem w celu potwierdzenia, że wymagany dostęp jest konieczny i proporcjonalny do wdrażanej funkcji.
 
-## Krótkie oświadczenie do ankiet bezpieczeństwa
+## Krótkie Oświadczenie do Kwestionariuszy Bezpieczeństwa
 
-> FastComments stosuje zasadę najmniejszych uprawnień i minimalizację danych w swojej integracji LTI 1.3. Integracja używa tylko roszczeń uruchomienia LTI wymaganych do uwierzytelnienia użytkownika (`sub`, `name`, `email`, `picture`), określenia jego roli oraz identyfikacji kursu i zasobu, do których należą komentarze. FastComments nie żąda Names and Role Provisioning Services, Assignment and Grade Services, danych dziennika ocen, obecności, pełnych list uczestników ani dostępu administracyjnego do LMS. Administratorzy LMS zachowują kontrolę nad tym, w których jednostkach organizacyjnych, kursach i wdrożeniach narzędzie jest dostępne.
+> FastComments stosuje zasadę minimalnych uprawnień i minimalizacji danych w swojej integracji LTI 1.3. Integracja wykorzystuje wyłącznie claims z launchu LTI wymagane do uwierzytelnienia użytkownika (`sub`, `name`, `email`, `picture`), określenia jego roli oraz identyfikacji kursu i zasobu, do których należą komentarze. FastComments nie wymaga Names and Role Provisioning Services, Assignment and Grade Services, danych dziennika ocen, obecności, pełnych list uczestników ani dostępu administracyjnego do LMS. Administratorzy LMS zachowują kontrolę nad tym, w których jednostkach organizacyjnych, kursach i wdrożeniach narzędzie jest dostępne.

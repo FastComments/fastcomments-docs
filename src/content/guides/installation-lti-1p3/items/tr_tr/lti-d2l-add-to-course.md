@@ -1,129 +1,129 @@
-Bu sayfa, bir yönetici aracı kaydettikten ve bir dağıtım oluşturduktan sonra FastComments'ın bir Brightspace dersine nasıl ekleneceğini açıklar. Araç henüz kaydedilmediyse önce D2L kayıt kılavuzuna bakın.
+Bu sayfa, bir yönetici aracı kaydettikten ve bir dağıtım (deployment) oluşturduktan sonra FastComments'in bir Brightspace dersine nasıl ekleneceğini anlatır. Araç henüz kaydedilmemişse, önce D2L kayıt rehberine bakın.
 
 <div class="screenshot white-bg">
-    <div class="title">Brightspace'te bir birim konusu olarak gömülü FastComments</div>
-    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="FastComments Brightspace birimi içinde çalışıyor, dizili yorumları ve bir @-mention seçiciyi gösteriyor" />
+    <div class="title">Brightspace'te bir ünite konusu olarak gömülü FastComments</div>
+    <img class="screenshot-image" src="/images/installation-guides/installation-guide-d2l-comments-in-unit.png" alt="Bir Brightspace ünitesi içinde çalışan FastComments; dallanmış yorumları ve bir @-bahsetme seçiciyi gösterir" />
 </div>
 
-Brightspace iki içerik oluşturma deneyimi sunar: **Classic Content** ve **New Content Experience** (aynı zamanda **Lessons** olarak da adlandırılır). Her ikisi de FastComments'ı sunar, ancak menü yolları farklıdır. Aşağıdaki her bölüm, farklılaştıkları yerleri kapsar.
+Brightspace iki içerik yazma deneyimi sunar: **Classic Content** ve **New Content Experience** (ayrıca **Lessons** olarak da bilinir). Her ikisi de FastComments'i kullanıma sunar, ancak menü yolları farklıdır. Aşağıdaki her bölüm, ikisinin farklılaştığı yerlerde ikisini de kapsar.
 
-#### FastComments Araç öğesini Bulma
+#### FastComments Aracını Bulma
 
-FastComments aracı, ders içerik düzenleyicisinin içinde iki yerde görünür:
+FastComments aracı, bir ders içerik düzenleyicisinde iki yerde görünür:
 
-1. Bir modül/birimdeki **Add Existing** düğmesinden (eski Brightspace sürümlerinde **Add Existing Activities** olarak etiketlenir) erişilen etkinlik seçicisinde. Güncel Brightspace sürümlerinde FastComments doğrudan seçicide görünür; eski sürümlerde **External Learning Tools** alt menüsünün altında yer alır. Her iki yol da FastComments'ı bağımsız bir konu olarak ekler.
-2. HTML editörü içindeki **Insert Stuff** iletişim kutusunda, **LTI Advantage** altında. Bu, LTI derin bağlantı akışı ile FastComments'ı bir HTML konusu içinde satır içi olarak gömer.
+1. Bir modülün/ünitenin **Add Existing** düğmesinden ulaşılan etkinlik seçici (eski Brightspace sürümlerinde **Add Existing Activities** olarak etiketlenmiştir). Güncel Brightspace sürümlerinde FastComments doğrudan seçicide görünür; eski sürümlerde bir **External Learning Tools** alt menüsünün altına yerleştirilmiştir. Her iki yol da FastComments'i bağımsız bir konu (topic) olarak ekler.
+2. HTML düzenleyicisinin içindeki, **LTI Advantage** altındaki **Insert Stuff** iletişim kutusu. Bu, FastComments'i LTI deep linking akışı aracılığıyla bir HTML konusuna satır içi olarak gömer.
 
-FastComments her iki seçicide de görünmüyorsa, dağıtım dersi barındıran örgüt birimi için etkinleştirilmemiş demektir. Brightspace yöneticinize **Yönetici Araçları** > **Uzantıları Yönet** > **LTI Advantage** > FastComments aracı > **Dağıtımları Görüntüle** yolunu açmasını, dağıtımı açmasını ve dersin org birimini (veya bir üst org birimini) **Org Units** altında eklemesini isteyin.
+FastComments her iki seçicide de görünmüyorsa, dağıtım dersi barındıran org unit için etkinleştirilmemiş demektir. Brightspace yöneticinizden **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments aracı > **View Deployments** yolunu açmasını, dağıtımı açmasını ve dersin org unit'ini (veya bir üst org unit'i) **Org Units** altına eklemesini isteyin.
 
-#### Bir Modüle FastComments Konusu Ekleme
+#### FastComments'i Bir Modülde Konu Olarak Ekleme
 
 Classic Content:
 
-1. Dersi açın ve gezinme çubuğunda **Content** öğesine tıklayın.
-2. Tartışmanın yer alacağı modülü seçin (veya **Add a module** ile bir tane oluşturun).
-3. **Add Existing** (eski Brightspace: **Add Existing Activities** > **External Learning Tools**) öğesine tıklayın.
-4. Seçicide **FastComments**'a tıklayın. Brightspace modülde bir konu oluşturur ve sizi içerik görünümüne geri getirir.
-5. Yeni konuya tıklayın. Satır içi başlık düzenleyicisini kullanarak adını `FastComments Discussion` gibi açıklayıcı bir şeyle değiştirin.
+1. Dersi açın ve navbar'daki **Content** düğmesine tıklayın.
+2. Tartışmayı barındırması gereken modülü seçin (veya **Add a module** ile bir tane oluşturun).
+3. **Add Existing** düğmesine tıklayın (eski Brightspace: **Add Existing Activities** > **External Learning Tools**).
+4. Seçicide **FastComments** düğmesine tıklayın. Brightspace modülde bir konu oluşturur ve sizi içerik görünümüne geri döndürür.
+5. Yeni konuya tıklayın. Satır içi başlık düzenleyicisini kullanarak `FastComments Discussion` gibi açıklayıcı bir adla yeniden adlandırın.
 
 New Content Experience (Lessons):
 
-1. Dersi açın ve **Content** öğesine tıklayın.
-2. Tartışmanın yer alacağı birimi ve dersi açın.
-3. **Add** > **Existing Activity** öğesine tıklayın ve **FastComments**'ı seçin (eski Brightspace: **External Learning Tools** altında iç içe).
+1. Dersi açın ve **Content** düğmesine tıklayın.
+2. Tartışmayı barındırması gereken üniteyi ve dersi (lesson) açın.
+3. **Add** > **Existing Activity** yolunu izleyin ve **FastComments** seçeneğini seçin (eski Brightspace: **External Learning Tools** altında iç içe geçmiş).
 4. Etkinlik derse eklenir.
-5. Etkinlik başlığına tıklayarak yeniden adlandırın.
+5. Yeniden adlandırmak için etkinlik başlığına tıklayın.
 
-Herhangi bir kullanıcı (öğretim üyesi veya öğrenci) konuyu ilk açtığında, FastComments kaynağa ait bağlantı için tartışma dizisini başlatır. Diziler kaynak bağlantı kimliğine bağlıdır, bu yüzden konunun adını değiştirmek veya taşımak hangi dizinin yüklendiğini etkilemez.
+Herhangi bir kullanıcı (eğitmen veya öğrenci) konuyu ilk kez açtığında, FastComments o resource link için ileti dizisini (thread) başlatır. İleti dizisi resource link ID'sine bağlıdır, bu nedenle konuyu yeniden adlandırmak veya taşımak hangi ileti dizisinin yüklendiğini değiştirmez.
 
-#### Bir HTML Konusunda FastComments'ı Satır İçi Gömme
+#### FastComments'i Bir HTML Konusuna Satır İçi Gömme
 
-Okumanın, videonun veya diğer içeriğin altında yorumların aynı konu sayfasında, ayrı bir konu olarak değil de görünmesini istediğinizde bu akışı kullanın.
+Bu akışı, yorumların ayrı bir konu olarak değil, aynı konu sayfasındaki bir okuma materyalinin, videonun veya diğer içeriğin altında görünmesini istediğinizde kullanın.
 
 1. Modülde/derste bir HTML konusu açın veya oluşturun.
-2. Brightspace HTML editörünü açmak için **Edit HTML**'ye tıklayın.
-3. Yorum dizisinin görünmesini istediğiniz yere imleci yerleştirin.
-4. **Insert Stuff** düğmesine (editör araç çubuğundaki puzzle-parça simgesi) tıklayın.
-5. Insert Stuff iletişim kutusunda **LTI Advantage** bölümüne kadar kaydırın ve **FastComments**'a tıklayın.
-6. FastComments bir derin bağlantı seçici açar. Yerleşimi onaylayın (varsayılan seçenekler içerik tartışmaları için uygundur); **Insert** veya **Continue**'a tıklayın.
-7. Brightspace, LTI başlatmasını temsil eden bir yer tutucu bloğu ile HTML editörüne geri döner. Konu üzerinde **Save and Close**'a tıklayın.
+2. Brightspace HTML düzenleyicisini açmak için **Edit HTML** düğmesine tıklayın.
+3. İmleci yorum ileti dizisinin görünmesini istediğiniz yere getirin.
+4. **Insert Stuff** düğmesine tıklayın (düzenleyici araç çubuğundaki yapboz parçası simgesi).
+5. Insert Stuff iletişim kutusunda **LTI Advantage** bölümüne ilerleyin ve **FastComments** düğmesine tıklayın.
+6. FastComments bir yorumlama stili ister. Bir yorum ileti dizisi için **Comments** seçeneğini koruyun veya **Collab Chat** (ya da **Collab Chat + Comments**) seçeneğini seçin ve öğrencilerin satır içi olarak vurgulayıp tartışmaları için bir okuma materyali yapıştırın. **Add** düğmesine tıklayın. Bkz. [Commenting Styles](#lti-commenting-styles).
+7. Brightspace, LTI başlatmasını temsil eden bir yer tutucu blokla HTML düzenleyicisine geri döner. Konuda **Save and Close** düğmesine tıklayın.
 
-Konu yüklendiğinde, Brightspace yer tutucuyu bir iframe ile değiştirir ve iframe LTI aracılığıyla FastComments'ı otomatik başlatır. Öğrenciler tartışma dizisini satır içinde görür.
+Konu yüklendiğinde, Brightspace yer tutucuyu LTI aracılığıyla FastComments'i otomatik başlatan bir iframe ile değiştirir. Öğrenciler tartışma ileti dizisini satır içinde görür.
 
-Tek bir HTML konu birden fazla derin bağlı FastComments gömmesini barındırabilir. Her gömme kendi dizisini alır çünkü her derin bağlantı ayrı bir kaynak bağlantı kimliği üretir.
+Tek bir HTML konusu birden fazla deep-linked FastComments gömme öğesi barındırabilir. Her deep link ayrı bir resource link ID'si ürettiği için her gömme kendi ileti dizisini alır.
 
-#### Modül Konusu vs Satır İçi Hızlı Bağlantı
+#### Modül Konusu mu, Satır İçi Quicklink mi?
 
-Aşağıdaki durumlarda **modül konusu** yaklaşımını seçin:
+**Modül konusu** yaklaşımını şu durumlarda seçin:
 
-- Tartışma, modüldeki adım için birincil etkinlikse.
-- Konunun Brightspace içindekiler tablosunda, tamamlanma takibinde ve Sınıf İlerlemesinde görünmesini istiyorsanız.
+- Tartışma, modüldeki o adımın birincil etkinliğiyse.
+- Konunun Brightspace'in içindekiler tablosunda, tamamlama takibinde ve Class Progress'te görünmesini istiyorsanız.
 
-Aşağıdaki durumlarda **satır içi gömme** yaklaşımını seçin:
+**Satır içi gömme** yaklaşımını şu durumlarda seçin:
 
-- Yorumların aynı sayfadaki diğer içeriğin altında yer almasını istiyorsanız.
-- İçindekiler tablosunda ayrı, tamamlanma takibi yapılabilen bir öğe istemiyorsanız.
+- Yorumların aynı sayfadaki diğer içeriğin altında durmasını istiyorsanız.
+- İçindekiler tablosunda ayrı, tamamlanabilir bir öğe istemiyorsanız.
 
-#### Görünürlük, Taslak ve Serbest Bırakma Koşulları
+#### Görünürlük, Taslak ve Yayın Koşulları
 
-Yeni bir FastComments konusu varsayılan olarak öğrencilere görünür. Kurulum sırasında gizlemek için:
+Yeni bir FastComments konusu varsayılan olarak öğrencilere görünürdür. Kurulum yaparken gizlemek için:
 
-1. İçerik düzenleyicisinde konu başlığına (Classic) veya etkinlikteki üç nokta menüsüne (New Content Experience) tıklayın.
-2. Durumu Classic için **Draft** olarak ayarlayın veya New Content Experience için **Visibility**'yi kapatın.
+1. İçerik düzenleyicide konu başlığına (Classic) veya etkinliğin üç nokta menüsüne (New Content Experience) tıklayın.
+2. Durumu **Draft** olarak ayarlayın (Classic) veya **Visibility** düğmesini kapatın (New Content Experience).
 
-Taslak konular öğrencilere görünmez. Öğretim üyeleri ve asistanlar onları "Draft" rozeti ile görmeye devam eder.
+Taslak konular öğrencilere görünmez. Eğitmenler ve TA'lar bunları "Draft" rozetiyle görmeye devam eder.
 
-Konuyu belirli bir grup veya bölüme sınırlamak için:
+Konuyu belirli bir grup veya bölümle sınırlamak için:
 
 1. Konuyu açın.
-2. Konu başlığı menüsü > **Edit Properties In-place** (Classic) veya **Edit** > **Restrictions** (New Content Experience) öğesine tıklayın.
-3. **Release Conditions** altında **Create**'a tıklayın.
-4. **Group enrollment** veya **Section enrollment**'ı seçin, grup/bölümü seçin ve kaydedin.
+2. Konu başlığı menüsü > **Edit Properties In-place** (Classic) veya **Edit** > **Restrictions** (New Content Experience) yolunu izleyin.
+3. **Release Conditions** altında **Create** düğmesine tıklayın.
+4. **Group enrollment** veya **Section enrollment** seçeneğini seçin, grubu/bölümü seçin ve kaydedin.
 
-Serbest bırakma koşulları, FastComments'ın kendi rol eşlemesi ile üst üste biner. Konuyu göremeyen öğrenciler LTI başlatması almaz.
+Yayın koşulları, FastComments'in kendi rol eşlemesiyle birikir. Konuyu göremeyen öğrenciler bir LTI başlatması alamaz.
 
-#### Öğrencilerin İlk Başlatmada Gördükleri
+#### Öğrenciler İlk Başlatmada Ne Görür?
 
-Bir öğrenci konuya tıkladığında (veya bir gömme içeren bir HTML konusu yüklendiğinde):
+Bir öğrenci konuya tıkladığında (veya gömme içeren bir HTML konusu yüklediğinde):
 
-1. Brightspace arka planda LTI 1.3 başlatmasını gerçekleştirir.
-2. FastComments öğrencinin adını, e-postasını, avatar URL'sini ve LMS rolünü alır ve onları otomatik olarak oturum açtırır. FastComments giriş istemi olmaz.
-3. O kaynağa ait yorum dizisi Brightspace iframe'i içinde görüntülenir.
+1. Brightspace LTI 1.3 başlatmasını arka planda gerçekleştirir.
+2. FastComments öğrencinin adını, e-postasını, avatar URL'sini ve LMS rolünü alır ve onu otomatik olarak oturum açar. FastComments giriş istemi görünmez.
+3. O resource link için yorum ileti dizisi, Brightspace iframe'inin içinde görüntülenir.
 
 Başlatmadaki rol eşlemesi:
 
-- Brightspace `Administrator` dizide FastComments üzerinde tam yönetim (tam moderasyon, silme, engelleme ve yapılandırma erişimi) sağlayan bir FastComments **admin** olur.
-- Brightspace `Instructor` FastComments'ta bir **moderator** olur (pin, gizle, sil, engelle).
-- Diğer tüm roller (`Learner`, `TeachingAssistant`, vb.) standart yorumcu olurlar.
+- Brightspace `Administrator`, ileti dizisi için FastComments **admin** olur (tam moderasyon, silme, yasaklama ve yapılandırma erişimi).
+- Brightspace `Instructor`, FastComments **moderator** olur (sabitleme, gizleme, silme, yasaklama).
+- Diğer tüm roller (`Learner`, `TeachingAssistant` vb.) standart yorumcu olur.
 
-Yorumlar öğrencinin Brightspace hesabına atfedilir. Öğrenci Brightspace'te adını veya avatarını düzenlerse, bir sonraki LTI başlatması bu değişikliği senkronize eder.
+Yorumlar öğrencinin Brightspace hesabına atfedilir. Öğrenci adını veya avatarını Brightspace'te düzenlerse, bir sonraki LTI başlatması bu değişikliği senkronize eder.
 
-#### Genel Erişimi Kapatma (Önerilir)
+#### Genel Erişimi Kilitleme (Önerilir)
 
-Varsayılan olarak, FastComments yorum verileri genel olarak okunabilir. Birisi bir dizinin URL'sini veya API uç noktasını tahmin edebilirse, Brightspace dışında bile yorumlarını görebilir. Ders tartışmaları için neredeyse kesinlikle görüntülemeyi yalnızca kayıtlı öğrencilerle sınırlandırmak istersiniz.
+Varsayılan olarak FastComments yorum verileri herkese açık şekilde okunabilir. Bir ileti dizisinin URL'sini veya API uç noktasını tahmin edebilen herkes, Brightspace dışında bile yorumlarını görüntüleyebilir. Ders tartışmaları için görüntülemeyi neredeyse kesinlikle yalnızca kayıtlı öğrencilerle sınırlamak istersiniz.
 
-<a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget özelleştirme sayfanızı</a> açın ve **Require SSO To View Comments** etkin olan bir kural oluşturun, ardından güvenlik düzeyini **Secure SSO** olarak ayarlayın, böylece diziler yalnızca imzalı LTI başlatması aracılığıyla yüklenebilir.
+<a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget özelleştirme sayfanızı</a> açın, **Require SSO To View Comments** etkinleştirilmiş bir kural oluşturun ve ardından güvenlik düzeyini **Secure SSO** olarak ayarlayın; böylece ileti dizileri yalnızca imzalı LTI başlatması aracılığıyla yüklenebilir.
 
-Tam yürütme için, bir kuralı tek bir alan adı veya sayfayla nasıl sınırlandıracağınızı da içeren [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) bölümüne bakın.
+Kuralın tek bir alan adına veya sayfaya nasıl kapsanacağı dahil, tam rehber için [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) sayfasına bakın.
 
 #### Iframe Yüksekliği ve Yeniden Boyutlandırma
 
-FastComments her dizin render'ında ve içerik değişikliklerinde (yeni yorum, cevapları genişletme) `org.imsglobal.lti.frameResize` postMessage'ını yayınlar. Brightspace bu mesajı dinler ve iframe yüksekliğini ayarlar, böylece dizi kesilmez ve iç kaydırma çubuğu göstermez.
+FastComments, her ileti dizisi görüntülemesinde ve içerik değişikliklerinde (yeni yorum, yanıtları genişletme) `org.imsglobal.lti.frameResize` postMessage'ını yayar. Brightspace bu mesajı dinler ve iframe yüksekliğini ayarlar; böylece ileti dizisi kesilmez ve iç kaydırma çubuğu gösterilmez.
 
-Iframe sabit kısa bir yükseklikte kalıyorsa:
+Iframe sabit ve kısa bir yükseklikte kalıyorsa:
 
-- Dersin HTTPS üzerinden yüklendiğini doğrulayın. Brightspace'in postMessage dinleyicisi karışık içerikli frameleri reddeder.
+- Dersin HTTPS üzerinden yüklendiğini doğrulayın. Brightspace'in postMessage dinleyicisi karışık içerikli çerçeveleri reddeder.
 - Hiçbir tarayıcı uzantısının postMessage kanalını engellemediğini doğrulayın.
-- Bir HTML konusundaki satır içi gömmeler için, çevreleyen HTML iframe'i sabit yükseklikte bir kapsayıcı içine sarmamalıdır. Ebeveyn öğeden herhangi bir inline `style="height: ..."` ifadesini kaldırın.
+- Bir HTML konusundaki satır içi gömmeler için, çevresindeki HTML iframe'i sabit yükseklikli bir kapsayıcıya sarmamalıdır. Üst öğeden tüm satır içi `style="height: ..."` ifadelerini kaldırın.
 
-#### Brightspace'e Özgü Dikkat Edilmesi Gerekenler
+#### Brightspace'e Özgü Tuzaklar
 
-**Araç Add Existing seçicisinde görünmüyor.** Dağıtım bu dersin org birimi için etkinleştirilmemiştir. Bir yönetici dağıtımın **Org Units** listesine org birimini (veya bir üstünü) eklemelidir. Araç kaydı tek başına yeterli değildir; dağıtım hangi derslerin aracı gördüğünü sınırlar.
+**Araç, Add Existing seçicide görünmüyor.** Dağıtım, bu dersin org unit'i için etkinleştirilmemiş. Bir yöneticinin org unit'i (veya bir üst birimi) dağıtımın **Org Units** listesine eklemesi gerekir. Yalnızca araç kaydı yeterli değildir; dağıtım, hangi derslerin aracı göreceğini belirler.
 
-**Başlatmada `deployment_id` uyuşmazlığı.** FastComments bir kayıt için gördüğü ilk `deployment_id`'yi TOFU (Trust On First Use) ile sabitler. Bir yönetici orijinal dağıtımı silip yenisini oluşturursa, yeni dağıtımdan yapılan başlatmalar dağıtım uyuşmazlığı hatasıyla reddedilir. Düzeltme, FastComments'ı yeniden kaydetmektir (yeni kayıt URL'si oluşturun (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">buradan edinin</a>) ve Dinamik Kaydı tekrar çalıştırın); eski yapılandırma kaydı yeni olanla değiştirilir.
+**Başlatmada `deployment_id` uyuşmazlığı.** FastComments, bir kayıt için gördüğü ilk `deployment_id`'yi TOFU-pins ile sabitler. Bir yönetici orijinal dağıtımı silip yenisini oluşturursa, yeni dağıtımdan gelen başlatmalar bir dağıtım uyuşmazlığı hatasıyla reddedilir. Çözüm, FastComments'i yeniden kaydetmektir (yeni bir kayıt URL'si oluşturun (<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">buradan alın</a>) ve Dynamic Registration'ı yeniden çalıştırın); eski yapılandırma kaydı değiştirilir.
 
-**Araç başlatılıyor ama "Invalid LTI launch" gösteriyor.** Ders, dağıtımın kapsadığı kiracı/örgüt yapısının dışında veya dağıtım kayıt sonrası devre dışı bırakılmış olabilir. **Yönetici Araçları** > **Uzantıları Yönet** > **LTI Advantage** > FastComments > **Enabled** geçişini ve dağıtımın org birimi listesini tekrar kontrol edin.
+**Araç başlatılıyor ancak "Invalid LTI launch" gösteriyor.** Ders, dağıtımın kapsadığından farklı bir tenant/org yapısındadır veya dağıtım kayıttan sonra devre dışı bırakılmıştır. **Admin Tools** > **Manage Extensibility** > **LTI Advantage** > FastComments > **Enabled** düğmesini ve dağıtımın org unit listesini yeniden kontrol edin.
 
-**FastComments içinde isimler ve roller eksik.** Brightspace, NRPS (Names and Role Provisioning Services) iddialarıyla LTI başlatmaları gönderir. Bir ders daha eski bir LTI 1.1 bağlantısından yükseltildiyse, başlatma `name` ve `email` iddialarından yoksun olabilir. FastComments konusunu **Add Existing** ile yeniden ekleyin (eski bağlantıyı migrate etmeyin) ki başlatma LTI 1.3 kullansın.
+**FastComments içinde adlar ve roller eksik.** Brightspace, LTI başlatmalarını Names and Role Provisioning Services (NRPS) claim'leriyle gönderir. Bir ders eski bir LTI 1.1 bağlantısından yükseltildiyse, başlatmada `name` ve `email` claim'leri eksiktir. FastComments konusunu **Add Existing** ile yeniden ekleyin (eski bağlantıyı taşımayın); böylece başlatma LTI 1.3 kullanır.
 
-**Gömme, otomatik SSO yerine bir giriş ekranı gösteriyor.** HTML konusu, **Insert Stuff** > **LTI Advantage** yoluyla değil de doğrudan FastComments'a işaret eden düz bir `<iframe>` olarak eklenmiş olabilir. Düz iframeler LTI başlatmasını atlar ve kullanıcıları halka açık FastComments sayfasına götürür. Iframe'i silin ve Insert Stuff akışı ile yeniden ekleyin.
+**Gömme, otomatik SSO yerine bir giriş ekranı gösteriyor.** HTML konusu, **Insert Stuff** > **LTI Advantage** yoluyla değil, FastComments'i işaret eden düz bir `<iframe>` olarak eklenmiş. Düz iframe'ler LTI başlatmasını atlar ve kullanıcıları herkese açık FastComments sayfasına götürür. Iframe'i silin ve Insert Stuff akışıyla yeniden ekleyin.

@@ -1,89 +1,89 @@
-Ta vodič pokriva dodajanje FastComments v Moodle 4.x predmet po tem, ko je skrbnik spletnega mesta registriral orodje in ga nastavil, da se prikazuje v izbirniku aktivnosti. Če FastComments še ni registriran, si najprej oglejte vodič za registracijo Moodla.
+Ta vodnik obravnava dodajanje FastComments v tečaj Moodle 4.x, potem ko je skrbnik spletnega mesta registriral orodje in nastavil, da se prikaže v izbirniku dejavnosti. Če FastComments še ni registriran, si najprej oglejte vodnik za registracijo v Moodle.
 
-#### Odprite predmet v načinu urejanja
+#### Odpiranje tečaja v načinu urejanja
 
-1. Prijavite se v Moodle kot Urejevalni učitelj (ali višje) za ta predmet.
-2. Odprite predmet.
-3. Vklopite **Način urejanja** s stikalom v zgornjem desnem kotu glave predmeta.
+1. Prijavite se v Moodle kot Urejevalni učitelj (ali višja vloga) za tečaj.
+2. Odprite tečaj.
+3. Vklopite **Način urejanja** s stikalom v zgornjem desnem kotu glave tečaja.
 
-Moodle 4.x je nadomestil staro spustno vrstico "Dodaj aktivnost ali vir", ki jo je uporabljal 3.x, z dialogom izbora aktivnosti na celozaslonskem oknu. Moodle 4.5 ohranja isti izbirnik, vendar doda vrstico z zvezdicami/priljubljenimi na vrhu, zato je pripenjanje FastComments enkrat koristno, da ga boste lažje dosegli v kasnejših razdelkih.
+Moodle 4.x je zamenjal starejši spustni meni "Dodaj dejavnost ali vir", ki ga je uporabljal 3.x, z celozaslonskim pogovornim oknom izbirnika dejavnosti. Moodle 4.5 ohranja isti izbirnik, a dodaja vrstico z zvezdicami/priljubljenimi na vrhu, tako da enkratno pripinanje FastComments pospeši dostop v kasnejših razdelkih.
 
-#### Dodajte aktivnost FastComments
+#### Dodajanje dejavnosti FastComments
 
-1. Pomaknite se do razdelka predmeta (teme ali tedna), kjer pripada razprava.
-2. Kliknite **Dodaj aktivnost ali vir** na dnu tega razdelka.
-3. V dialogu izbora izberite **FastComments**. Če ga ne vidite, skočite na razdelek o težavah spodaj.
+1. Pomaknite se do razdelka tečaja (tema ali teden), kamor spada razprava.
+2. Kliknite **Dodaj dejavnost ali vir** na dnu tega razdelka.
+3. V pogovornem oknu izbirnika izberite **FastComments**. Če ga ne vidite, pojdite na razdelek s pastmi spodaj.
 
-Odpre se obrazec z nastavitvami aktivnosti. Polja, ki so pomembna:
+Odpre se obrazec nastavitev dejavnosti. Pomembna polja:
 
-- **Activity name** (obvezno). Prikazano na strani predmeta in v dnevniku ocen. Primer: `Week 3 Discussion`.
-- **Activity description**. Neobvezno uvodno besedilo, prikazano nad nitjo komentarjev.
-- **Show description on course page**. Označite, če želite, da je opis viden brez klika v aktivnost.
-- **Preconfigured tool**. Nastavljeno na `FastComments` (samodejno izbrano ob zagonu iz izbirnika). Ne spreminjajte.
-- **Launch container**. Nastavite na **New window**. Oglejte si razdelek o težavah, zakaj "Same window" v nekaterih namestitvah Moodla povzroča težave.
-- **Tool URL**, **Public key**, **Shared secret**, **Custom parameters**. Pustite prazno. Dinamična registracija je to uredila na ravni mesta.
+- **Ime dejavnosti** (obvezno). Prikazuje se na strani tečaja in v ocenjevalniku. Primer: `Week 3 Discussion`.
+- **Opis dejavnosti**. Neobvezen uvodni besedilo, prikazano nad niti komentarjev.
+- **Prikaži opis na strani tečaja**. Označite to, če želite, da je opis viden brez klikanja v dejavnost.
+- **Prednastavljeno orodje**. Nastavite na `FastComments` (samodejno izbrano, ko se zažene iz izbirnika). Ne spreminjajte.
+- **Vsebnik zagona**. Nastavite na **Novo okno**. Glejte razdelek s pastmi za razlog, zakaj "Isto okno" ne deluje v nekaterih namestitvah Moodle.
+- **URL orodja**, **Javni ključ**, **Deljena skrivnost**, **Parametri po meri**. Pustite prazno. Dinamična registracija je to obravnavala na ravni spletnega mesta.
 
-Pomaknite se na dno in kliknite **Save and return to course** (ali **Save and display**, da takoj odprete aktivnost).
+Pomaknite se na dno in kliknite **Shrani in vrni se na tečaj** (ali **Shrani in prikaži** za takojšnje odpiranje dejavnosti).
 
-Aktivnost se prikaže kot vrstica v razdelku z ikono FastComments. Študenti kliknejo vrstico, da odprejo nit komentarjev.
+Dejavnost se prikaže kot vrstica v razdelku z ikono FastComments. Študenti kliknejo vrstico, da odprejo nit komentarjev.
 
-#### Vdelajte FastComments neposredno v urejevalnik
+#### Vdelava FastComments v urejevalnik
 
-Za nit znotraj strani Page, poglavja Book, lekcije Lesson ali katerega koli drugega vira, ki uporablja urejevalnik Atto ali TinyMCE:
+Za nit znotraj strani, poglavja knjige, lekcije ali katerega koli drugega vira, ki uporablja urejevalnik Atto ali TinyMCE:
 
 1. Odprite vir v načinu urejanja.
-2. Postavite kazalec na mesto, kjer naj se prikaže nit.
-3. V orodni vrstici urejevalnika kliknite gumb **LTI** / **External tool**. V Atto je označen z "Insert LTI Advantage content". V TinyMCE (privzeto v Moodle 4.3+) je v meniju **More** kot **External tools**.
+2. Postavite kazalec na mesto, kjer naj se nit prikaže.
+3. V orodni vrstici urejevalnika kliknite gumb **LTI** / **Zunanje orodje**. V Atto je označen kot "Vstavi LTI Advantage vsebino". V TinyMCE (privzeto v Moodle 4.3+) je pod menijem **Več** kot **Zunanja orodja**.
 4. Izberite **FastComments** s seznama orodij.
-5. FastComments odpre izbirnik za deep-linking. Potrdite naslov niti in kliknite **Embed**.
-6. Urejevalnik vstavi LTI nadomestni blok. Shrani vir.
+5. FastComments vpraša za slog komentiranja. Obdržite **Comments** za nit komentarjev ali izberite **Collab Chat** (ali **Collab Chat + Comments**) in prilepite besedilo za branje, ki naj ga študenti označijo in komentirajo. Kliknite **Add**. Glejte [Slogi komentiranja](#lti-commenting-styles).
+6. Urejevalnik vstavi nadomestni blok LTI. Shranite vir.
 
-Vsaka vdelana instanca je ločena nit, ključena na deep-link content item ID, tako da stran s tremi vdelavami FastComments ustvari tri neodvisne niti.
+Vsaka vdelana instanca je ločena nit, ključana na ID-ju elementa globoke povezave, tako da stran s tremi vdelavami FastComments dobi tri neodvisne niti.
 
-#### Omejite dostop in nastavitve skupin
+#### Omejevanje dostopa in nastavitve skupin
 
-Standardne nastavitve aktivnosti Moodla veljajo za aktivnosti FastComments:
+Standardne nastavitve dejavnosti Moodle veljajo za dejavnosti FastComments:
 
-- **Common module settings** > **Group mode**. Nastavitev na **Separate groups** ali **Visible groups** sama po sebi ne razdeli FastComments na niti za vsako skupino. Skupinski način Moodla samo filtrira dnevnik ocen in seznam članov. Če želite ločeno nit za vsako skupino, dodajte eno FastComments aktivnost za vsako skupino in uporabite **Restrict access**, da omejite obseg vsake.
-- **Restrict access** > **Add restriction**. Podpira standardne pogoje Moodla: **Date**, **Grade**, **Group**, **Grouping**, **User profile** in gnezdene nize omejitev. Uporabite **Group**, da zaklenete FastComments aktivnost za eno skupino.
-- **Activity completion**. Nastavite na **Students must view this activity to complete it**, če želite sledenje dokončanja. FastComments trenutno ne poroča o dogodku dokončanja nazaj v Moodle razen samega zagona.
+- **Splošne nastavitve modula** > **Način skupin**. Nastavitev na **Ločene skupine** ali **Vidne skupine** sama po sebi ne razdeli FastComments na niti po skupinah. Način skupin v Moodle filtrira le ocenjevalnik in seznam članov. Za ločeno nit na skupino dodajte eno dejavnost FastComments na skupino in uporabite **Omeji dostop** za obseg vsake.
+- **Omeji dostop** > **Dodaj omejitev**. Podpira standardne pogoje Moodle: **Datum**, **Ocena**, **Skupina**, **Združevanje skupin**, **Profil uporabnika** in gnezdene nize omejitev. Uporabite **Skupina**, da zaklenete dejavnost FastComments na eno skupino.
+- **Dokončanje dejavnosti**. Nastavite na **Študentje morajo videti to dejavnost, da jo dokončajo**, če želite sledenje dokončanju. FastComments trenutno ne poroča o dogodku dokončanja nazaj v Moodle poleg zagona.
 
 #### Preslikava vlog
 
-FastComments prebere zahtevani LTI `roles` claim, ki ga Moodle pošilja ob vsakem zagonu, in ga preslika takole:
+FastComments bere LTI trditev `roles`, ki jo Moodle pošlje ob vsakem zagonu, in jo preslika takole:
 
-- Moodle **Manager** ali **Site administrator** -> FastComments **admin**
-- Moodle **Editing teacher** ali **Non-editing teacher** -> FastComments **moderator**
-- Moodle **Student** -> FastComments **commenter**
-- Moodle **Guest** -> samo za branje
+- Moodle **Upravitelj** ali **Skrbnik spletnega mesta** -> FastComments **admin**
+- Moodle **Urejevalni učitelj** ali **Neurejevalni učitelj** -> FastComments **moderator**
+- Moodle **Študent** -> FastComments **commenter**
+- Moodle **Gost** -> samo branje
 
-Administratorji lahko izbrišejo kateri koli komentar, prepovejo uporabnike in urejajo nastavitve nití. Moderatorji lahko brišejo in odobravajo komentarje znotraj niti, v katero so se zagnali. Srednje po meri v Moodlu podedujejo preslikavo arhetipa, iz katerega so bili klonirani.
+Skrbniki lahko izbrišejo kateri koli komentar, blokirajo uporabnike in urejajo nastavitve niti. Moderatorji lahko izbrišejo in odobrijo komentarje znotraj niti, v katero so se zagnali. Vloge po meri v Moodle podedujejo preslikavo arhetipa, iz katerega so bile klonirane.
 
 #### Kaj vidijo študenti
 
-Študenti kliknejo FastComments aktivnost (ali se pomaknejo do vdelanega bloka znotraj Page ali Book). Moodle pošlje njihovo identiteto FastComments prek LTI zagona:
+Študenti kliknejo dejavnost FastComments (ali se pomaknejo do vdelanega bloka znotraj strani ali knjige). Moodle pošlje njihovo identiteto FastComments prek LTI zagona:
 
-- Brez zaslona za prijavo. FastComments jih prijavi z uporabo Moodle računa.
-- Njihovo prikazno ime, e-pošta in avatar prihajajo iz Moodla.
-- Nit je omejena na `(Moodle site, course, resource link ID)`, tako da enaka aktivnost, podvojena v drugem predmetu, dobi novo nit.
-- Vezane (threaded) odgovore, glasovanje in obvestila delujejo enako kot samostojna nit FastComments.
+- Brez prijavnega zaslona. FastComments jih prijavi z uporabo računa Moodle.
+- Njihovo prikazano ime, e-pošta in avatar prihajajo iz Moodle.
+- Nit je obsegana na `(Moodle site, course, resource link ID)`, tako da ista dejavnost, podvojena v drug tečaj, dobi svežo nit.
+- Nitni odgovori, glasovanje in obvestila delujejo enako kot v samostojni niti FastComments.
 
-#### Zavarujte javni dostop (priporočeno)
+#### Zaklepanje javnega dostopa (priporočeno)
 
-Privzeto so podatki komentarjev FastComments javno berljivi. Kdor koli, ki zna uganiti URL niti ali API končno točko, si lahko ogleda komentarje, tudi zunaj Moodla. Za razprave v predmetih skoraj zagotovo želite omejiti ogled samo na vpisane študente.
+Privzeto so podatki komentarjev FastComments javno berljivi. Vsak, ki lahko ugane URL niti ali API končno točko, si lahko ogleda njene komentarje, tudi zunaj Moodle. Za razprave v tečajih si skoraj zagotovo želite omejiti ogled samo na vpisane študente.
 
-Odprite svojo <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stran za prilagajanje gradnika</a> in ustvarite pravilo z omogočeno možnostjo **Require SSO To View Comments**, nato nastavite varnostno raven na **Secure SSO**, da se niti lahko naložijo samo prek podpisanega LTI zagona.
+Odprite svojo <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">stran za prilagoditev pripomočka</a> in ustvarite pravilo z omogočeno možnostjo **Require SSO To View Comments**, nato nastavite varnostno raven na **Secure SSO**, da se niti lahko naložijo samo prek podpisanega LTI zagona.
 
-Oglejte si [Zaščita niti komentarjev s Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) za celoten potek, vključno s tem, kako omejiti pravilo na eno domeno ali stran.
+Glejte [Zaščita niti komentarjev z enotno prijavo](/guide-customizations-and-configuration.html#sso-require-to-view-comments) za celoten postopek, vključno s tem, kako obsegati pravilo na eno domeno ali stran.
 
-#### Težave v Moodlu
+#### Pasti v Moodle
 
-**FastComments manjka v izbirniku aktivnosti.** Skrbnik mesta je orodje registriral, vendar ni nastavil **Tool configuration usage** na **Show in activity chooser and as a preconfigured tool**. Popravite to v **Site administration** > **Plugins** > **Activity modules** > **External tool** > **Manage tools** > ikona zobnika na ploščici FastComments.
+**FastComments manjka v izbirniku dejavnosti.** Skrbnik spletnega mesta je registriral orodje, a ni nastavil **Uporaba konfiguracije orodja** na **Prikaži v izbirniku dejavnosti in kot prednastavljeno orodje**. Popravite to pod **Administracija spletnega mesta** > **Vtičniki** > **Moduli dejavnosti** > **Zunanje orodje** > **Upravljanje orodij** > ikona zobnika na ploščici FastComments.
 
-**Zagon ne uspe ali prikazuje praznega okvirja, ko je nastavljen na "Same window".** Sejne piškotke Moodla uporabljajo `SameSite=Lax` po privzetku, in nekateri brskalniki jih odstranijo pri med-sitnem POSTu, ki ga LTI 1.3 uporablja za vrnitev iz FastComments. Nastavite **Launch container** na **New window** pri aktivnosti. To je trdna zahteva za vdelan FastComments znotraj Page ali Book, saj pot zagona, vdelan v urejevalnik, vedno odpre novo okno.
+**Zagon ne uspe ali prikaže praznega okvirja, ko je nastavljeno na "Isto okno".** Piškotki seje Moodle privzeto uporabljajo `SameSite=Lax`, nekateri brskalniki pa jih odstranijo pri med spletnih mestih POST zahtevi, ki jo LTI 1.3 uporablja za vrnitev iz FastComments. Nastavite **Vsebnik zagona** na **Novo okno** pri dejavnosti. To je trda zahteva za vdelane FastComments znotraj strani ali knjige, saj pot zagona, vdelan v urejevalnik, vedno odpre novo okno.
 
-**The `iss` claim is the Moodle site URL, not a tenant ID.** FastComments uporablja URL spletnega mesta Moodle (konfiguracijsko vrednost `wwwroot`) kot LTI izdajatelja. Če se vaša instanca Moodla premakne na novo domeno ali spremenite `wwwroot`, obstoječe niti FastComments ostanejo vezane na starega izdajatelja in se ne bodo ujemale z novimi zagoni. Ponovno registrirajte orodje za novi URL in po potrebi migrirajte niti prek upravljanja FastComments.
+**Trditev `iss` je URL spletnega mesta Moodle, ne ID najemnika.** FastComments uporablja URL spletnega mesta Moodle (vrednost konfiguracije `wwwroot`) kot LTI izdajatelja. Če se vaša instanca Moodle preseli na novo domeno ali spremenite `wwwroot`, obstoječe niti FastComments ostanejo vezane na stari izdajatelj in se ne bodo ujemale z novimi zagoni. Ponovno registrirajte orodje na novem URL-ju in po potrebi preselite nite prek skrbniškega vmesnika FastComments.
 
-**Varnostna kopija in obnovitev aktivnosti.** Varnostno kopiranje predmeta in obnova v nov predmet ustvari nove resource link ID-je, zato obnovljene FastComments aktivnosti začnejo z praznimi nitmi. Izvirni predmet obdrži izvirne niti. To je namerno vedenje, ne napaka.
+**Varnostna kopija in obnovitev dejavnosti.** Varnostno kopiranje tečaja in njegova obnovitev v nov tečaj ustvari nove ID-je povezav virov, tako da obnovljene dejavnosti FastComments začnejo s praznimi nitmi. Izvirni tečaj ohrani izvirne niti. To je namerno vedenje, ne napaka.
 
-**Moodle 4.5 TinyMCE privzeto.** Moodle 4.5 je privzeto opremljen s TinyMCE kot privzetim urejevalnikom za nove namestitve. Gumb External tool se nahaja v meniju **More** (`...`) namesto v glavni orodni vrstici. Starejša mesta, ki so nadgrajena iz 4.1, obdržijo Atto, razen če je skrbnik spremenil privzeto.
+**Privzeto TinyMCE v Moodle 4.5.** Moodle 4.5 prihaja s TinyMCE kot privzetim urejevalnikom za nove namestitve. Gumb Zunanje orodje je pod menijem **Več** (`...`) in ne v glavni orodni vrstici. Starejša mesta, nadgrajena iz 4.1, obdržijo Atto, razen če skrbnik ni spremenil privzetega.

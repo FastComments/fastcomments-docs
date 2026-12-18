@@ -8,7 +8,7 @@ La page de configuration utilise un assistant guidé qui vous accompagne à chaq
 
 Remplissez les champs suivants :
 
-- **Nom de la configuration** - une étiquette facultative pour identifier cette configuration (utile si vous connectez plusieurs instances Canvas).
+- **Nom de la configuration** - un libellé facultatif pour identifier cette configuration (utile si vous connectez plusieurs instances Canvas).
 - **URL de la plateforme** - l'URL de votre instance Canvas (par exemple `https://yourschool.instructure.com`). Ce champ est obligatoire.
 
 #### Choisir les emplacements
@@ -20,9 +20,11 @@ Sous l'URL de la plateforme, vous pouvez choisir où FastComments apparaît dans
 
 Vous pouvez activer l'un ou les deux. Au moins un emplacement doit être activé.
 
+FastComments est également toujours disponible comme élément de module (**Modules > + > Outil externe**), ce qui est la façon dont les instructeurs ajoutent généralement une lecture de Collab Chat. Voir [Styles de commentaires](#canvas-lms-commenting-styles).
+
 Cliquez sur **Créer la configuration**.
 
-#### Copier l'URL de configuration
+#### Copier l'URL de la configuration
 
 Après avoir créé la configuration, l'assistant passe à l'**Étape 2 : Connecter**. Une **URL de configuration** bien visible s'affiche en haut de la page avec un bouton **Copier**.
 

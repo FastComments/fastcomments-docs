@@ -1,126 +1,126 @@
-FastComments platforma kaydedildikten sonra eğitmenler, platformun standart dış araç akışlarını kullanarak onu ders içeriğine ekler. Bu sayfa Sakai 23.x ve Schoology Enterprise'ı kapsar.
+FastComments platforma kaydedildikten sonra, eğitmenler onu platformun standart harici araç akışlarını kullanarak ders içeriğine ekler. Bu sayfa Sakai 23.x ve Schoology Enterprise sürümlerini kapsar.
 
-#### Genel Erişimi Kısıtlayın (Önerilen)
+#### Genel Erişimi Kilitleyin (Önerilir)
 
-Varsayılan olarak, FastComments yorum verileri her iki platformda da herkese açık okunabilir durumdadır. Bir kişi bir konunun URL’sini veya API uç noktasını tahmin edebilirse, Sakai veya Schoology dışında olsalar bile yorumları görebilirler. Ders tartışmaları için görüntülemeyi büyük olasılıkla yalnızca derse kayıtlı öğrencilerle sınırlamak istersiniz.
+Varsayılan olarak, FastComments yorum verileri her iki platformda da herkese açık şekilde okunabilir. Bir thread'in URL'sini veya API endpoint'ini tahmin edebilen herkes, Sakai veya Schoology dışında bile yorumlarını görüntüleyebilir. Ders tartışmaları için görüntülemeyi neredeyse kesinlikle yalnızca kayıtlı öğrencilerle sınırlamak istersiniz.
 
-<a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">Widget özelleştirme sayfanızı</a> açın ve **Yorumları Görmek İçin SSO Gerekli** etkin olan bir kural oluşturun, ardından güvenlik düzeyini **Güvenli SSO** olarak ayarlayın, böylece konular yalnızca imzalı LTI başlatmasıyla yüklenebilir.
+<a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">widget özelleştirme sayfanızı</a> açın ve **Require SSO To View Comments** seçeneği etkinleştirilmiş bir kural oluşturun, ardından güvenlik düzeyini **Secure SSO** olarak ayarlayın; böylece thread'ler yalnızca imzalı LTI başlatma işlemi üzerinden yüklenebilir.
 
-Tam adım adım kılavuz için, kuralı tek bir alan adına veya sayfaya nasıl sınırlayacağınızı da içeren [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) sayfasına bakın.
+Kuralın tek bir alan adına veya sayfaya nasıl kapsamlandırılacağı dahil, tam adım adım rehber için [Protecting Comment Threads With Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) sayfasına bakın.
 
 #### Sakai
 
-**1. FastComments'i bir siteye ekleyin**
+**1. Bir siteye FastComments ekleyin**
 
 Site yöneticisi aracı site bazında etkinleştirir:
 
-1. Siteyi açın ve sol gezinti menüsünde **Site Info**'ya tıklayın.
-2. **Manage Tools**'a tıklayın.
-3. **External Tools** listesini kaydırın ve **FastComments**'i açık duruma getirin.
-4. **Continue**'a tıklayın, araç listesini gözden geçirin, ardından **Finish**'e tıklayın.
+1. Siteyi açın ve sol gezinmede **Site Info** seçeneğine tıklayın.
+2. **Manage Tools** seçeneğine tıklayın.
+3. **External Tools** listesine ilerleyin ve **FastComments** seçeneğini açın.
+4. **Continue** seçeneğine tıklayın, araç listesini gözden geçirin ve ardından **Finish** seçeneğine tıklayın.
 
-FastComments artık sitede sol gezinti öğesi olarak görünür.
+FastComments artık sitede sol gezinme öğesi olarak görünür.
 
-**2. Sol gezinme girişinin sırasını değiştirme**
+**2. Sol gezinme öğesini yeniden sıralayın**
 
-**Site Info** > **Tool Order** bölümüne gidin. **FastComments**'i istediğiniz konuma sürükleyin ve **Save**'e tıklayın. Bu ekranda gezinme etiketinin adını da değiştirebilir ve öğrencilerden gizleyebilirsiniz.
+**Site Info** > **Tool Order** bölümüne gidin. **FastComments** öğesini istediğiniz konuma sürükleyin ve **Save** seçeneğine tıklayın. Bu ekrandan gezinme etiketini yeniden adlandırabilir ve öğrencilerden gizleyebilirsiniz.
 
-**3. Lessons sayfasına satır içi gömme**
+**3. Bir Lessons sayfasına satır içi gömme**
 
-FastComments'i bağımsız bir sol gezinme aracı olarak değil, Lessons sayfasının içine doğrudan yerleştirmek için:
+FastComments'u bağımsız bir sol gezinme aracı olarak değil, doğrudan bir Lessons sayfasının içine yerleştirmek için:
 
-1. Sitede **Lessons** aracını açın.
-2. **Add Content** > **Add External Tool**'a tıklayın.
-3. Listeden **FastComments**'i seçin.
-4. FastComments kayıt sırasında Deep Linking'i duyurduysa, Sakai aracın içerik seçicisini açar ve konuyu seçmenize veya etiketlemenize olanak tanır. Deep Linking duyurulmadıysa, Sakai varsayılan bir başlatma bağlantısı ekler.
+1. Sitedeki **Lessons** aracını açın.
+2. **Add Content** > **Add External Tool** seçeneğine tıklayın.
+3. Listeden **FastComments** seçeneğini seçin.
+4. FastComments kayıt sırasında Deep Linking duyurduysa, Sakai FastComments yorumlama stili seçicisini açar: **Comments** seçeneğini koruyun veya **Collab Chat** (ya da **Collab Chat + Comments**) seçeneğini seçip bir okuma yapıştırın ve ardından **Add** seçeneğine tıklayın. Deep Linking duyurulmadıysa, Sakai yorumlarla birlikte varsayılan bir başlatma bağlantısı ekler.
 5. Lessons öğesini kaydedin.
 
-Her gömülü örnek, o kaynak bağlantısına yönelik kendi konusu ile ayrı bir konu alır.
+Gömülü her örnek, o kaynak bağlantısına özgü kendi thread'ine sahiptir.
 
-**4. Öğrenci erişimi için izin ayarları**
+**4. Öğrenci erişimi için izin ayarlamaları**
 
-Sakai, dış araç başlatmalarını Realms üzerinden sınırlar. Öğrencilerin FastComments'i başlatabildiğini doğrulamak için:
+Sakai, harici araç başlatmalarını Realms üzerinden kontrol eder. Öğrencilerin FastComments'u başlatabildiğini doğrulamak için:
 
-1. Sakai yöneticisi olarak oturum açın ve **Administration Workspace** > **Realms**'i açın.
-2. İlgili realm'i açın (örneğin `!site.template.course` veya belirli site realm'i).
-3. `access` rolünün `lti.launch` etkinleştirildiğini ve **external.tools** grubundaki rol izinlerinin verildiğini onaylayın.
+1. Sakai yöneticisi olarak oturum açın ve **Administration Workspace** > **Realms** bölümünü açın.
+2. İlgili realm'i açın (örneğin, `!site.template.course` veya belirli site realm'i).
+3. `access` rolünde `lti.launch` izninin etkin olduğunu ve **external.tools** grubundaki rol izinlerinin verildiğini doğrulayın.
 4. Realm'i kaydedin.
 
-Site düzeyinde geçersiz kılmalar için, site yöneticisi **Site Info** > **Tool Order** üzerinden rol başına araç görünürlüğünü FastComments'i gizleyerek veya göstererek ayarlayabilir.
+Site düzeyinde geçersiz kılmalar için, yönetici **Site Info** > **Tool Order** bölümünden rol bazında araç görünürlüğünü ayarlayarak FastComments'u rol bazında gizleyebilir veya gösterebilir.
 
-**5. Öğrencilerin gördükleri**
+**5. Öğrenciler ne görür**
 
-Öğrenciler FastComments sol gezinme öğesine tıklar (veya gömülü Lessons bloğuna kaydırırlar) ve doğrudan dizili yorum görünümüne gelirler. SSO otomatiktir: Sakai, kullanıcının kimliğini LTI başlatmasında gönderir ve FastComments onları Sakai hesaplarıyla oturum açmış şekilde tanımlar.
+Öğrenciler FastComments sol gezinme öğesine tıklar (veya gömülü Lessons bloğuna ilerler) ve doğrudan dallanmış yorum görünümüne ulaşır. SSO otomatiktir: Sakai, kullanıcının kimliğini LTI başlatma işleminde iletir ve FastComments onları Sakai hesapları altında oturum açar.
 
 Rol eşlemesi:
 
-- Sakai `Instructor` -> FastComments moderator
-- Sakai `Admin` (Administration Workspace yöneticisi) -> FastComments admin
-- Sakai `Student` / `access` -> FastComments commenter
+- Sakai `Instructor` -> FastComments moderatörü
+- Sakai `Admin` (Administration Workspace'te yönetici) -> FastComments yöneticisi
+- Sakai `Student` / `access` -> FastComments yorumcusu
 
-**6. Sakai ile ilgili sorunlar**
+**6. Sakai tuzakları**
 
-- **Manage Tools içinde araç görünmüyor.** FastComments External Tools listesinde görünmüyorsa, Sakai yöneticisi araç kaydını açmalı (**Administration Workspace** > **External Tools** > **FastComments**) ve **Stealthed**'i `false` olarak ayarlamalıdır. Stealthed yapılan araçlar site bazlı Manage Tools seçicisinden gizlenir.
-- **Paylaşılan oturumlu tarayıcılarda başlatmaların bozulması.** Sakai portal CSRF belirteci tarayıcı oturumuna bağlıdır. Bir öğrenci farklı sekmelerde iki Sakai sitesine aynı anda oturum açmışsa veya oturum süresi dolmuşsa, başlatma 403 döndürebilir. Çözüm: diğer Sakai sekmelerini kapatın, çıkış yapın, tekrar giriş yapın ve yeniden başlatın. Yöneticiler, bu durum küme genelinde oluyorsa `sakai.csrf.token.cache.ttl` değerini artırabilir.
-- **Çerçeve (frame) gömme.** Yorum konusunun Lessons sayfası içinde kırpılmaması için `sakai.properties` içindeki `lti.frameheight` değerinin yeterince büyük (600 veya daha yüksek) olduğundan emin olun.
+- **Araç, Manage Tools içinde görünmüyor.** FastComments, External Tools listesinde görünmüyorsa, Sakai yöneticisinin araç kayıt defterini açması (**Administration Workspace** > **External Tools** > **FastComments**) ve **Stealthed** değerini `false` olarak ayarlaması gerekir. Stealthed araçlar, site bazındaki Manage Tools seçicide gizlenir.
+- **Paylaşılan oturumlu tarayıcılarda başlatmaların bozulması.** Sakai'nin portal CSRF token'ı tarayıcı oturumuna bağlıdır. Bir öğrenci farklı sekmelerde iki Sakai sitesinde oturum açmışsa veya eski bir oturumu varsa, başlatma işlemi 403 döndürür. Çözüm: diğer Sakai sekmelerini kapatın, oturumu kapatın, yeniden oturum açın ve yeniden başlatın. Bu durum küme genelinde gerçekleşiyorsa, yöneticiler `sakai.csrf.token.cache.ttl` değerini de yükseltebilir.
+- **Çerçeve gömme.** Yorum thread'inin bir Lessons sayfası içinde kesilmemesi için `sakai.properties` içindeki `lti.frameheight` değerinin yeterince büyük olduğunu (600 veya üzeri) doğrulayın.
 
 #### Schoology
 
-Schoology Enterprise için iki kurulum senaryosu vardır. Araca eklemeden önce hangisinin geçerli olduğunu doğrulayın.
+Schoology Enterprise'ın iki kurulum senaryosu vardır. Aracı bir derse eklemeden önce hangisinin geçerli olduğunu doğrulayın.
 
 **1. İki kurulum senaryosu**
 
-- **(a) Kurum düzeyinde kurulum.** Schoology Sistem Yöneticisi FastComments'i kuruluş düzeyinde kurdu ve tüm kurslara veya belirli kurs şablonlarına atadı. Eğitmenler kurulumu atlayıp doğrudan "Add Materials" bölümüne geçer.
-- **(b) Eğitmenin kendi kendine yüklemesi.** Eğitmen, aracı tek bir kursa **Course Options** > **External Tools** > **Install LTI Apps** üzerinden kurar. Kendi kendine yükleme, önce Sistem Yöneticisinin FastComments uygulamasını kuruluş düzeyinde onaylamış olmasını gerektirir.
+- **(a) Enterprise düzeyinde kurulum.** Schoology Sistem Yöneticisi, FastComments'u kuruluş düzeyinde kurmuş ve tüm derslere veya belirli ders şablonlarına atamıştır. Eğitmenler kurulumu atlar ve doğrudan "Add Materials" adımına gider.
+- **(b) Eğitmen kendi kendine kurulum.** Eğitmen, aracı tek bir derse **Course Options** > **External Tools** > **Install LTI Apps** bölümünden kurar. Kendi kendine kurulum, Sistem Yöneticisinin FastComments uygulamasını önce kuruluş düzeyinde onaylamış olmasını gerektirir.
 
-**2. FastComments'i kurs materyali olarak ekleme**
+**2. FastComments'u ders materyali olarak ekleyin**
 
-Kurs içinde:
+Dersin içinde:
 
-1. Kursu açın ve **Materials**'a gidin.
-2. **Add Materials** > **Add File/Link/External Tool**'a tıklayın.
-3. **External Tool**'u seçin.
-4. Kayıtlı araçlar listesinden **FastComments**'i seçin.
-5. Bir **Name** belirleyin (öğrencilerin materyal listesinde gördüğü ad) ve isteğe bağlı bir **Description** ekleyin.
-6. **Enable Grading**'i (not geri bildirimi) KAPALI bırakın. FastComments notları Schoology'ye raporlamaz, bu yüzden not geri bildirimi etkinleştirmek boş bir not defteri sütunu oluşturur.
-7. **Submit**'e tıklayın.
+1. Dersi açın ve **Materials** bölümüne gidin.
+2. **Add Materials** > **Add File/Link/External Tool** seçeneğine tıklayın.
+3. **External Tool** seçeneğini seçin.
+4. Kayıtlı araçlar listesinden **FastComments** seçeneğini seçin.
+5. Bir **Name** belirleyin (öğrencilerin materyaller listesinde göreceği budur) ve isteğe bağlı bir **Description** girin.
+6. **Enable Grading** (not geri gönderimi) seçeneğini **KAPALI** bırakın. FastComments, notları Schoology'ye geri bildirmez; bu nedenle not geri gönderimini etkinleştirmek boş bir not defteri sütunu oluşturur.
+7. **Submit** seçeneğine tıklayın.
 
-Materyal şimdi kurs materyalleri listesinde görünür ve tıklanınca FastComments konusunu açar.
+Materyal artık ders materyalleri listesinde görünür ve tıklandığında FastComments thread'ini açar.
 
-**3. Zengin Metin düzenleyici ile satır içi gömme**
+**3. Rich Text düzenleyicisi üzerinden satır içi gömme**
 
-Sistem Yöneticisi kayıt sırasında FastComments için Deep Linking yerleşimini etkinleştirdiyse, eğitmenler yorum konusunu herhangi bir Zengin Metin alanına (ödev talimatları, sayfa gövdeleri, tartışma yönlendirmeleri) gömebilir:
+Sistem Yöneticisi, kayıt sırasında FastComments için Deep Linking yerleşimini etkinleştirdiyse, eğitmenler yorum thread'ini herhangi bir Rich Text alanının içine gömebilir (ödev talimatları, sayfa gövdeleri, tartışma istemleri):
 
-1. Hedef sayfadaki Zengin Metin düzenleyicisini açın.
-2. Araç çubuğunda **External Tool** (yapboz parçası) simgesine tıklayın.
-3. **FastComments**'i seçin.
-4. Deep-linking iletişim kutusunda gömmeyi yapılandırın ve **Insert**'e tıklayın.
+1. Hedef sayfada Rich Text düzenleyicisini açın.
+2. Araç çubuğundaki **External Tool** (puzzle parçası) simgesine tıklayın.
+3. **FastComments** seçeneğini seçin.
+4. FastComments yorumlama stili seçicisinde **Comments** seçeneğini koruyun veya bir Collab Chat stili seçip bir okuma yapıştırın ve ardından **Add** seçeneğine tıklayın. Bkz. [Commenting Styles](#lti-commenting-styles).
 5. Sayfayı kaydedin.
 
-Eğer External Tool düğmesi Zengin Metin düzenleyicisinde görünmüyorsa, bu tenant için Deep Linking devre dışı bırakılmış demektir. Aşağıdaki sorun giderme bölümüne bakın.
+External Tool düğmesi Rich Text düzenleyicisinde görünmüyorsa, bu araç için bu kiracıda (tenant) Deep Linking devre dışıdır. Aşağıdaki tuzaklara bakın.
 
-**4. Görünürlük ve bölüm atamaları**
+**4. Görünürlük ve bölüm (section) atamaları**
 
-Schoology, araç kullanılabilirliğini Kurs Seçenekleri üzerinden bölüm bazında sınırlar:
+Schoology, araç kullanılabilirliğini Course Options üzerinden bölüm bazında kapsar:
 
-1. Kurstan **Course Options** > **External Tools**'a tıklayın.
-2. Kurulu her LTI uygulaması için, uygulamanın kurstaki tüm bölümlere mi yoksa belirli bölümlere mi açık olacağını kontrol edersiniz.
-3. FastComments'i belirli bölümlere sınırlamak için, aracı görmemesi gereken bölümlerin seçimlerini kaldırın.
-4. Bölüm düzeyindeki erişim ayrıca hangi bölümlerin **Add Materials** > **External Tool** girişini görmesini de sınırlar.
+1. Dersten, **Course Options** > **External Tools** seçeneğine tıklayın.
+2. Kurulu her LTI uygulaması için, uygulamanın dersteki tüm bölümlere mi yoksa belirli bölümlere mi açık olduğunu kontrol edersiniz.
+3. FastComments'u belirli bölümlerle sınırlamak için, aracı görmemesi gereken bölümlerin işaretini kaldırın.
+4. Bölüm düzeyindeki erişim, hangi bölümlerin FastComments için **Add Materials** > **External Tool** girişini göreceğini de belirler.
 
-**5. Öğrencilerin gördükleri**
+**5. Öğrenciler ne görür**
 
-Öğrenciler FastComments materyaline tıklar (veya satır içi gömülmüş alana kaydırır) ve dizili tartışmaya gelirler. SSO, Schoology LTI başlatması ile onların Schoology hesapları üzerinden otomatik olarak gerçekleştirilir.
+Öğrenciler FastComments materyaline tıklar (veya satır içi gömülü alana ilerler) ve dallanmış tartışmaya ulaşır. SSO, Schoology LTI başlatma işlemi aracılığıyla kendi Schoology hesapları altında otomatik olarak gerçekleşir.
 
 Rol eşlemesi:
 
-- Schoology `Administrator` -> FastComments admin
-- Schoology `Instructor` -> FastComments moderator
-- Schoology `Student` -> FastComments commenter
+- Schoology `Administrator` -> FastComments yöneticisi
+- Schoology `Instructor` -> FastComments moderatörü
+- Schoology `Student` -> FastComments yorumcusu
 
-**6. Schoology ile ilgili sorunlar**
+**6. Schoology tuzakları**
 
-- **Sadece Enterprise.** Kişisel ve ücretsiz Schoology hesapları LTI 1.3 araçlarını yükleyemez. Tenantınız ücretsiz plandaysa, **External Tools** seçeneği Course Options içinde bulunmaz. FastComments kullanmak için Schoology Enterprise'a geçin.
-- **Tenant varsayılanı olarak Deep Linking devre dışı.** Bazı Schoology tenant’ları kuruluş düzeyinde Deep Linking yerleştirmesini kısıtlar. Bu durumda eğitmenler sadece **Add Materials** > **External Tool** akışını görür ve Zengin Metin düzenleyicisinde External Tool düğmesini görmezler. Satır içi gömme etkinleştirmek için Sistem Yöneticisi **System Settings** > **Integration** > **LTI 1.3** > **FastComments** bölümüne gidip **Content Item / Deep Linking** yerleşimini etkinleştirip kaydeder.
-- **Bölüm bazlı atama geçersiz kılma.** FastComments kurum düzeyinde atanmışsa ancak eğitmen **Add Materials** içinde göremiyorsa, kursun bölümü kuruluş düzeyindeki atamada hariç tutulmuştur. Sistem Yöneticisinden FastComments uygulaması atamasına bölümü eklemesini isteyin.
-- **Materyal adı ile konu kimliği arasındaki fark.** Schoology'de materyalin adını değiştirmek yorum konusunu taşımaz. Konular LTI kaynak bağlantı kimliğine göre anahtarlanır, bu nedenle yeniden adlandırma aynı konuyu korur; materyali silip yeniden oluşturmak yeni, boş bir konu oluşturur.
+- **Yalnızca Enterprise.** Kişisel ve ücretsiz Schoology hesapları LTI 1.3 araçlarını kuramaz. Kiracınız ücretsiz katmandaysa, **External Tools** seçeneği Course Options bölümünde bulunmaz. FastComments'u kullanmak için Schoology Enterprise'a yükseltin.
+- **Kiracı varsayılanı olarak Deep Linking devre dışı.** Bazı Schoology kiracıları, Deep Linking yerleşimini kuruluş düzeyinde kısıtlar. Bu durumda, eğitmenler yalnızca **Add Materials** > **External Tool** akışını görür ve Rich Text düzenleyicisinde External Tool düğmesini görmez. Satır içi gömmeyi etkinleştirmek için, Sistem Yöneticisi **System Settings** > **Integration** > **LTI 1.3** > **FastComments** bölümüne gider, **Content Item / Deep Linking** yerleşimini etkinleştirir ve kaydeder.
+- **Bölüm bazında atama geçersiz kılma.** FastComments kuruluş düzeyinde atanmışsa ancak eğitmen onu **Add Materials** içinde göremiyorsa, dersin bölümü kuruluş düzeyindeki atamadan hariç tutulmuştur. Sistem Yöneticisinden bölümü FastComments uygulama atamasına eklemesini isteyin.
+- **Materyal adı ile thread kimliği.** Materyalin Schoology'de yeniden adlandırılması, yorum thread'ini taşımaz. Thread'ler LTI resource link ID'sine göre anahtarlanır; bu nedenle yeniden adlandırma aynı thread'i korur; materyali silip yeniden oluşturmak ise yeni ve boş bir thread oluşturur.

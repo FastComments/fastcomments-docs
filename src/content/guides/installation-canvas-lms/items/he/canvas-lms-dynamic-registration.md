@@ -1,23 +1,23 @@
-FastComments תומך גם ב-LTI 1.3 Dynamic Registration ב-Canvas. במקום ליצור Developer Key ולהעתיק Client ID באופן ידני, Canvas רושם את FastComments עבורכם, וקוד רישום מקשר אותו לחשבון ה-FastComments שלכם.
+FastComments תומך גם ב-LTI 1.3 Dynamic Registration ב-Canvas. במקום ליצור Developer Key ולהעתיק Client ID באופן ידני, Canvas רושם את FastComments עבורך, וקוד הרשמה מקשר אותו לחשבון ה-FastComments שלך.
 
-#### קבלת קוד רישום
+#### קבלת קוד הרשמה
 
-1. עברו ל<a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">דף תצורת ה-LTI 1.3 של FastComments שלכם</a>.
-2. השאירו את **Platform** על **Auto-detect** ולחצו על **Generate URL**.
-3. שמרו את ה-URL שמופיע. הקוד הוא החלק האחרון שלו. הוא פג תוקף 30 דקות לאחר היווצרותו ופועל פעם אחת בלבד.
+1. עבור אל <a href="https://fastcomments.com/auth/my-account/lti-config" target="_blank">עמוד הגדרות ה-LTI 1.3 של FastComments שלך</a>.
+2. השאר את **Platform** על **Auto-detect** ולחץ על **Generate URL**.
+3. שמור את ה-URL שמופיע. הקוד הוא החלק האחרון שלו. הוא פג תוקף 30 דקות לאחר היווצרותו ועובד פעם אחת בלבד.
 
 #### רישום FastComments ב-Canvas
 
-1. התחברו ל-Canvas כמנהל מערכת ועברו אל **Admin** > החשבון שלכם > **Apps** > **Manage**.
-2. לחצו על **Install a New App**, בחרו **Dynamic Registration**, והזינו את **Dynamic Registration URL** הבא:
+1. התחבר ל-Canvas כמנהל מערכת ועבור אל **Admin** > החשבון שלך > **Apps** > **Manage**.
+2. לחץ על **Install a New App**, בחר **Dynamic Registration**, והזן את **Dynamic Registration URL** הבא:
 
    ```
    https://fastcomments.com/lti/v1p3/register
    ```
 
-3. Canvas פותח מסך FastComments המבקש קוד רישום. הדביקו את ה-URL מהשלב הקודם (או רק את הקוד בסופו) ולחצו על **Connect**.
-4. סקרו את האפליקציה ב-Canvas והשלימו את ההתקנה. FastComments מבקש את המיקומים **Assignment View** ו-**Rich Content Editor** ואת רמת הפרטיות **Public**, ולכן שמות, כתובות דוא"ל ותמונות פרופיל משמשים להתחברות של תלמידים ומורים.
+3. Canvas פותח מסך של FastComments המבקש קוד הרשמה. הדבק את ה-URL מהשלב הקודם (או רק את הקוד בסופו) ולחץ על **Connect**.
+4. סקור את האפליקציה ב-Canvas והשלם את ההתקנה. FastComments מבקש את מיקומי ה-**Assignment View**, **Rich Content Editor** ו-**Link Selection** (פריט מודול) ואת רמת הפרטיות **Public**, כך ששמות, אימיילים ותמונות פרופיל משמשים להתחברות של תלמידים ומורים.
 
-התצורה החדשה מופיעה ב<a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">דף ה-Canvas LTI של FastComments שלכם</a>, וההפעלות עובדות באותו אופן כמו תצורה שנוצרה עם Developer Key. המשיכו אל [Add to a Course](#canvas-lms-add-to-course).
+ההגדרה החדשה מופיעה ב-<a href="https://fastcomments.com/auth/my-account/canvas-lti-config" target="_blank">עמוד ה-Canvas LTI של FastComments שלך</a>, וההשקות פועלות באותו אופן כמו הגדרה שנוצרה עם Developer Key. המשך עם [Add to a Course](#canvas-lms-add-to-course).
 
-אם מסך הקוד אומר שהקוד לא נמצא, פג תוקפו או שכבר נעשה בו שימוש. צרו URL חדש ונסו שוב.
+אם מסך הקוד אומר שהקוד לא נמצא, פג תוקפו או שהוא כבר נוצל. צור URL חדש ונסה שוב.
