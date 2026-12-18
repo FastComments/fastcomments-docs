@@ -6,32 +6,12 @@
     {
       "name": "Install the FastComments Component",
       "file": "framer-component.md",
-      "subCat": "FastComments Component"
+      "subCat": "Framer Installation"
     },
     {
       "name": "Component Properties",
       "file": "framer-component-properties.md",
-      "subCat": "FastComments Component"
-    },
-    {
-      "name": "Step 1: Open Editor",
-      "file": "framer-step-1.md",
-      "subCat": "Alternative: Embed Block"
-    },
-    {
-      "name": "Step 2: Add Embed Block",
-      "file": "framer-step-2.md",
-      "subCat": "Alternative: Embed Block"
-    },
-    {
-      "name": "Step 3: Copy and Paste Framer-Specific FastComments Code",
-      "file": "framer-step-3.md",
-      "subCat": "Alternative: Embed Block"
-    },
-    {
-      "name": "Step 4: Adjust Widget and Page Height",
-      "file": "framer-step-4.md",
-      "subCat": "Alternative: Embed Block"
+      "subCat": "Framer Installation"
     },
     {
       "name": "Domain Errors",

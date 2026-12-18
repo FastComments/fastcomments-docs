@@ -1,4 +1,4 @@
-The easiest way to add FastComments to Framer is the FastComments code component. It takes no code, and it sizes itself to the comment thread, so there are no fixed heights to manage.
+FastComments installs on Framer as a component from the Framer Marketplace. It takes no code, and it sizes itself to the comment thread, so there are no fixed heights to manage.
 
 1. Open [FastComments on the Framer Marketplace](https://www.framer.com/marketplace/components/fastcomments/) and add it to your project.
 2. Drop the component on a page. To give every blog post or other CMS item its own thread, drop it on the CMS collection page template instead.
@@ -11,5 +11,3 @@ The easiest way to add FastComments to Framer is the FastComments code component
 </div>
 
 The Framer canvas shows a placeholder for the component. The live widget runs in Preview and on your published site.
-
-The component source is on [GitHub](https://github.com/FastComments/fastcomments-framer) if you'd rather paste it into a new code file by hand.
