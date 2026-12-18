@@ -1,1 +1,1 @@
-Voeg live reacties toe aan een Framer site met de FastComments component uit de Framer Marketplace, of met een Embed block en de Framer-specifieke snippet.
+Voeg live reacties toe aan een Framer-site met de gratis FastComments-component uit de Framer Marketplace. Sleep de component op een pagina, stel je Tenant ID in en publiceer.

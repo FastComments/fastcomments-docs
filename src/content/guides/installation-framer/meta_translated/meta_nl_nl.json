@@ -1,0 +1,32 @@
+{
+  "name": "Framer Installatie",
+  "pageHeader": "Voeg Live Reacties Toe aan Framer Sites",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Installeer de FastComments Component",
+      "file": "framer-component.md",
+      "subCat": "Framer Installatie"
+    },
+    {
+      "name": "Componenteigenschappen",
+      "file": "framer-component-properties.md",
+      "subCat": "Framer Installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "framer-domain-errors.md",
+      "subCat": "Framer Installatie"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "framer-customize.md",
+      "subCat": "Framer Installatie"
+    },
+    {
+      "name": "Voeg Polls Toe aan Je Framer Site",
+      "file": "framer-polls.md",
+      "subCat": "Polls"
+    }
+  ]
+}

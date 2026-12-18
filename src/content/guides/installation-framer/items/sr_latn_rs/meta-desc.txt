@@ -1,1 +1,1 @@
-Dodajte komentare uživo na Framer sajt pomoću FastComments komponente sa Framer Marketplace-a, ili pomoću Embed bloka i Framer-specifičnog isečka.
+Dodajte live komentare na Framer sajt uz besplatnu FastComments komponentu sa Framer Marketplace-a. Ubacite je na stranicu, podesite svoj Tenant ID i objavite.

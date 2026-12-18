@@ -1,1 +1,1 @@
-通过 Framer Marketplace 中的 FastComments 组件，或使用 Embed 块和 Framer 专用代码片段，为 Framer 网站添加实时评论。
+使用来自 Framer Marketplace 的免费 FastComments 组件，为您的 Framer 网站添加实时评论。将其拖放到页面上，设置您的 Tenant ID，然后发布即可。

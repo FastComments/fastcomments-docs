@@ -1,1 +1,1 @@
-Framer Marketplace से FastComments कंपोनेंट का उपयोग करके, या Embed ब्लॉक और Framer-विशिष्ट स्निपेट के साथ, Framer साइट में लाइव कमेंट्स जोड़ें।
+Framer Marketplace से मुफ्त FastComments कंपोनेंट के साथ Framer साइट पर लाइव कमेंट जोड़ें। इसे पेज पर रखें, अपनी Tenant ID सेट करें, और प्रकाशित करें।

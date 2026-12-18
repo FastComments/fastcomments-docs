@@ -1,1 +1,1 @@
-Framer Marketplace의 FastComments 컴포넌트를 사용하거나, Embed 블록과 Framer 전용 스니펫을 사용하여 Framer 사이트에 실시간 댓글을 추가하세요.
+Framer Marketplace의 무료 FastComments 컴포넌트를 사용하여 Framer 사이트에 실시간 댓글을 추가하세요. 페이지에 배치하고, Tenant ID를 설정한 후, 게시하기만 하면 됩니다.

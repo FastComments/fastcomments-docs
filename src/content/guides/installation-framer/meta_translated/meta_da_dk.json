@@ -1,0 +1,32 @@
+{
+  "name": "Framer Installation",
+  "pageHeader": "Tilføj Live Kommentering til Framer Sites",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Installer FastComments-komponenten",
+      "file": "framer-component.md",
+      "subCat": "Framer Installation"
+    },
+    {
+      "name": "Komponentegenskaber",
+      "file": "framer-component-properties.md",
+      "subCat": "Framer Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "framer-domain-errors.md",
+      "subCat": "Framer Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "framer-customize.md",
+      "subCat": "Framer Installation"
+    },
+    {
+      "name": "Tilføj Afstemninger til dit Framer-site",
+      "file": "framer-polls.md",
+      "subCat": "Afstemninger"
+    }
+  ]
+}

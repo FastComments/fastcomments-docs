@@ -1,5 +1,5 @@
-Med FastComments kan vi nemt tilføje live-kommentering til ethvert site bygget med Framer.
+Med FastComments kan vi nemt tilføje live-kommentering til ethvert websted bygget med Framer.
 
-Der er to måder at installere det på. FastComments-komponenten fra Framer Marketplace er den nemmeste: du trækker den ind på en side og angiver din Tenant ID, uden kode. Embed block-metoden længere nede fungerer også, hvis du hellere vil indsætte et kodestykke.
+Du installerer det med FastComments-komponenten fra Framer Marketplace: træk den ind på en side, angiv din Tenant ID, og udgiv. Der er ingen kode at skrive eller indsætte.
 
-Hvis du har brug for hjælp til at installere andre widgets eller til at opsætte SSO, er du velkommen til at oprette en supportticket.
+Hvis du har brug for hjælp til at installere andre widgets eller til at konfigurere SSO, er du velkommen til at oprette en supportticket.

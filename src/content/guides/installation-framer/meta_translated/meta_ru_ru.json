@@ -1,0 +1,32 @@
+{
+  "name": "Установка Framer",
+  "pageHeader": "Добавьте живые комментарии на сайты Framer",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Установка компонента FastComments",
+      "file": "framer-component.md",
+      "subCat": "Установка Framer"
+    },
+    {
+      "name": "Свойства компонента",
+      "file": "framer-component-properties.md",
+      "subCat": "Установка Framer"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "framer-domain-errors.md",
+      "subCat": "Установка Framer"
+    },
+    {
+      "name": "Настройка",
+      "file": "framer-customize.md",
+      "subCat": "Установка Framer"
+    },
+    {
+      "name": "Добавление опросов на ваш сайт Framer",
+      "file": "framer-polls.md",
+      "subCat": "Опросы"
+    }
+  ]
+}

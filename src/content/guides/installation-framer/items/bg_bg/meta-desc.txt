@@ -1,1 +1,1 @@
-Добавете живи коментари към сайт във Framer с компонента FastComments от Framer Marketplace, или с Embed блок и специфичния за Framer кодов фрагмент.
+Добавете коментари на живо към сайт във Framer с безплатния FastComments компонент от Framer Marketplace. Поставете го на страница, задайте своя Tenant ID и публикувайте.

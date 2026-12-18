@@ -1,1 +1,1 @@
-Dodaj komentarze na żywo do witryny Framer za pomocą komponentu FastComments z Framer Marketplace lub za pomocą bloku Embed i fragmentu kodu specyficznego dla Framer.
+Dodaj komentarze na żywo do witryny Framer za pomocą darmowego komponentu FastComments z Framer Marketplace. Przeciągnij go na stronę, ustaw swój Tenant ID i opublikuj.

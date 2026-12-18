@@ -1,1 +1,1 @@
-Framer sitesine canlı yorumlar eklemek için Framer Marketplace'ten FastComments bileşenini veya bir Embed bloğu ile Framer'e özel snippet'i kullanın.
+Framer Marketplace'teki ücretsiz FastComments bileşeniyle bir Framer sitesine canlı yorumlar ekleyin. Bileşeni bir sayfaya bırakın, Tenant ID'nizi ayarlayın ve yayınlayın.

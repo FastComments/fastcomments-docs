@@ -1,0 +1,32 @@
+{
+  "name": "התקנת Framer",
+  "pageHeader": "הוספת תגובות חיות לאתרי Framer",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "התקנת רכיב FastComments",
+      "file": "framer-component.md",
+      "subCat": "התקנת Framer"
+    },
+    {
+      "name": "מאפייני הרכיב",
+      "file": "framer-component-properties.md",
+      "subCat": "התקנת Framer"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "framer-domain-errors.md",
+      "subCat": "התקנת Framer"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "framer-customize.md",
+      "subCat": "התקנת Framer"
+    },
+    {
+      "name": "הוספת סקרים לאתר ה-Framer שלך",
+      "file": "framer-polls.md",
+      "subCat": "סקרים"
+    }
+  ]
+}

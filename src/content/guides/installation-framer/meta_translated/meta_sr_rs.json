@@ -1,0 +1,32 @@
+{
+  "name": "Инсталација за Framer",
+  "pageHeader": "Додајте коментаре уживо на Framer сајтове",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Инсталирајте FastComments компоненту",
+      "file": "framer-component.md",
+      "subCat": "Инсталација за Framer"
+    },
+    {
+      "name": "Својства компоненте",
+      "file": "framer-component-properties.md",
+      "subCat": "Инсталација за Framer"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "framer-domain-errors.md",
+      "subCat": "Инсталација за Framer"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "framer-customize.md",
+      "subCat": "Инсталација за Framer"
+    },
+    {
+      "name": "Додајте анкете на ваш Framer сајт",
+      "file": "framer-polls.md",
+      "subCat": "Анкете"
+    }
+  ]
+}

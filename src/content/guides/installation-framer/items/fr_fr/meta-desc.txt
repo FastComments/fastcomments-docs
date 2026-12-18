@@ -1,1 +1,1 @@
-Ajoutez des commentaires en direct à un site Framer avec le composant FastComments du Framer Marketplace, ou avec un bloc Embed et le snippet spécifique à Framer.
+Ajoutez des commentaires en direct à un site Framer avec le composant FastComments gratuit du Framer Marketplace. Déposez-le sur une page, définissez votre Tenant ID et publiez.

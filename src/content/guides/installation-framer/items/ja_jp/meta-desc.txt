@@ -1,1 +1,1 @@
-Framer MarketplaceのFastCommentsコンポーネント、またはEmbedブロックとFramer専用スニペットを使用して、Framerサイトにライブコメントを追加します。
+Framer Marketplaceの無料FastCommentsコンポーネントを使って、Framerサイトにライブコメントを追加しましょう。ページに配置して、テナントIDを設定し、公開するだけです。

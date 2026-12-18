@@ -1,1 +1,1 @@
-Fügen Sie Live-Kommentare zu einer Framer-Website hinzu – entweder mit der FastComments-Komponente aus dem Framer Marketplace oder mit einem Embed-Block und dem Framer-spezifischen Snippet.
+Fügen Sie einer Framer-Website Live-Kommentare mit der kostenlosen FastComments-Komponente aus dem Framer Marketplace hinzu. Platzieren Sie sie auf einer Seite, legen Sie Ihre Tenant ID fest und veröffentlichen Sie.

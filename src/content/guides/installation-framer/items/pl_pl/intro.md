@@ -1,5 +1,5 @@
 Dzięki FastComments możemy łatwo dodać komentarze na żywo do dowolnej strony zbudowanej we Framerze.
 
-Istnieją dwa sposoby instalacji. Komponent FastComments z Framer Marketplace jest najprostszy: wystarczy przeciągnąć go na stronę i ustawić swój Tenant ID, bez kodu. Metoda z blokiem Embed, opisana poniżej, również działa, jeśli wolisz wkleić fragment kodu.
+Instalacja odbywa się za pomocą komponentu FastComments z Framer Marketplace: przeciągnij go na stronę, ustaw swój Tenant ID i opublikuj. Nie musisz pisać ani wklejać żadnego kodu.
 
-Jeśli potrzebujesz pomocy przy instalacji innych widżetów lub konfiguracji SSO, śmiało utwórz zgłoszenie wsparcia.
+Jeśli potrzebujesz pomocy przy instalacji innych widżetów lub konfiguracji SSO, śmiało utwórz zgłoszenie do działu wsparcia.

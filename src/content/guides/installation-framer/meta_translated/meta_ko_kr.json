@@ -1,0 +1,32 @@
+{
+  "name": "Framer 설치",
+  "pageHeader": "Framer 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "FastComments 컴포넌트 설치",
+      "file": "framer-component.md",
+      "subCat": "Framer 설치"
+    },
+    {
+      "name": "컴포넌트 속성",
+      "file": "framer-component-properties.md",
+      "subCat": "Framer 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "framer-domain-errors.md",
+      "subCat": "Framer 설치"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "framer-customize.md",
+      "subCat": "Framer 설치"
+    },
+    {
+      "name": "Framer 사이트에 투표 추가",
+      "file": "framer-polls.md",
+      "subCat": "투표"
+    }
+  ]
+}

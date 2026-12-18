@@ -1,0 +1,32 @@
+{
+  "name": "Инсталиране на Framer",
+  "pageHeader": "Добавете коментиране на живо към сайтове във Framer",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Инсталиране на компонента FastComments",
+      "file": "framer-component.md",
+      "subCat": "Инсталиране на Framer"
+    },
+    {
+      "name": "Свойства на компонента",
+      "file": "framer-component-properties.md",
+      "subCat": "Инсталиране на Framer"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "framer-domain-errors.md",
+      "subCat": "Инсталиране на Framer"
+    },
+    {
+      "name": "Персонализация",
+      "file": "framer-customize.md",
+      "subCat": "Инсталиране на Framer"
+    },
+    {
+      "name": "Добавяне на анкети към вашия Framer сайт",
+      "file": "framer-polls.md",
+      "subCat": "Анкети"
+    }
+  ]
+}

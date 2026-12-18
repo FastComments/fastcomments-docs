@@ -1,1 +1,1 @@
-透過 Framer Marketplace 的 FastComments 元件，或使用 Embed 區塊與 Framer 專屬程式碼片段，為 Framer 網站新增即時留言。
+使用 Framer Marketplace 提供的免費 FastComments 元件，為 Framer 網站新增即時留言。將它拖放到頁面上、設定您的 Tenant ID，然後發佈即可。

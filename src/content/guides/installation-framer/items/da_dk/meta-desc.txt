@@ -1,1 +1,1 @@
-Tilføj live kommentarer til et Framer-site med FastComments-komponenten fra Framer Marketplace, eller med en Embed-blok og Framer-specifik-kodestykket.
+Tilføj live kommentarer til et Framer-site med den gratis FastComments-komponent fra Framer Marketplace. Placer den på en side, angiv din Tenant ID, og publicér.

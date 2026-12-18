@@ -1,1 +1,1 @@
-הוסיפו תגובות חיות לאתר Framer באמצעות רכיב FastComments מה-Framer Marketplace, או באמצעות בלוק Embed וקטע הקוד הייעודי ל-Framer.
+הוסיפו תגובות חיות לאתר Framer עם רכיב FastComments החינמי מ-Framer Marketplace. פשוט גררו אותו לדף, הגדירו את ה-Tenant ID שלכם, ופרסמו.

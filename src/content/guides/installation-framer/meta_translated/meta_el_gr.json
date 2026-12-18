@@ -1,0 +1,32 @@
+{
+  "name": "Εγκατάσταση Framer",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους Framer",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Εγκατάσταση του Στοιχείου FastComments",
+      "file": "framer-component.md",
+      "subCat": "Εγκατάσταση Framer"
+    },
+    {
+      "name": "Ιδιότητες Στοιχείου",
+      "file": "framer-component-properties.md",
+      "subCat": "Εγκατάσταση Framer"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "framer-domain-errors.md",
+      "subCat": "Εγκατάσταση Framer"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "framer-customize.md",
+      "subCat": "Εγκατάσταση Framer"
+    },
+    {
+      "name": "Προσθέστε Δημοσκοπήσεις στον Ιστότοπό σας Framer",
+      "file": "framer-polls.md",
+      "subCat": "Δημοσκοπήσεις"
+    }
+  ]
+}

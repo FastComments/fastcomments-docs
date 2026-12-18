@@ -1,1 +1,1 @@
-Adicione comentários ao vivo a um site Framer com o componente FastComments do Framer Marketplace, ou com um bloco Embed e o snippet específico do Framer.
+Adicione comentários ao vivo a um site Framer com o componente gratuito FastComments do Framer Marketplace. Arraste-o para uma página, defina seu Tenant ID e publique.

@@ -1,0 +1,32 @@
+{
+  "name": "Installazione di Framer",
+  "pageHeader": "Aggiungi Commenti in Tempo Reale ai Siti Framer",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "Installa il Componente FastComments",
+      "file": "framer-component.md",
+      "subCat": "Installazione di Framer"
+    },
+    {
+      "name": "Proprietà del Componente",
+      "file": "framer-component-properties.md",
+      "subCat": "Installazione di Framer"
+    },
+    {
+      "name": "Errori di Dominio",
+      "file": "framer-domain-errors.md",
+      "subCat": "Installazione di Framer"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "framer-customize.md",
+      "subCat": "Installazione di Framer"
+    },
+    {
+      "name": "Aggiungi Sondaggi al Tuo Sito Framer",
+      "file": "framer-polls.md",
+      "subCat": "Sondaggi"
+    }
+  ]
+}

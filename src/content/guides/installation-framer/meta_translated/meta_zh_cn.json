@@ -1,0 +1,32 @@
+{
+  "name": "Framer 安装",
+  "pageHeader": "为 Framer 网站添加实时评论功能",
+  "icon": "3rd-party-products/framer.png",
+  "itemsOrdered": [
+    {
+      "name": "安装 FastComments 组件",
+      "file": "framer-component.md",
+      "subCat": "Framer 安装"
+    },
+    {
+      "name": "组件属性",
+      "file": "framer-component-properties.md",
+      "subCat": "Framer 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "framer-domain-errors.md",
+      "subCat": "Framer 安装"
+    },
+    {
+      "name": "自定义设置",
+      "file": "framer-customize.md",
+      "subCat": "Framer 安装"
+    },
+    {
+      "name": "为您的 Framer 网站添加投票功能",
+      "file": "framer-polls.md",
+      "subCat": "投票"
+    }
+  ]
+}
