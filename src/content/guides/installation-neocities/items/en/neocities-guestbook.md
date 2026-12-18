@@ -22,7 +22,6 @@ A guestbook is a page with a single comment thread that visitors sign. On Neocit
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -33,9 +32,8 @@ A guestbook is a page with a single comment thread that visitors sign. On Neocit
 
 The page is published at `/guestbook` on the site. Link to it from the other pages, for example with `<a href="/guestbook">Guestbook</a>`.
 
-The code sets three options:
+The code sets two options:
 
-- `urlId: 'guestbook'` gives the thread a fixed identifier. The entries stay attached to the guestbook if the file is renamed or moved.
 - `defaultSortDirection: 'NF'` shows the newest entries first.
 - `showLiveRightAway: true` adds new entries to the page as visitors sign. Without it, new entries are held behind a button such as "Show 2 New Comments". See [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
