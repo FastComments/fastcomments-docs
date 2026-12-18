@@ -1198,6 +1198,11 @@ table tbody tr:hover {
     padding-top: 6px;
 }
 
+/* Chrome's find-in-page searches closed <details> and force-opens them on a match; display:none takes the list out of find. */
+.lang-dropdown:not([open]) .lang-list {
+    display: none;
+}
+
 .lang-item {
     display: flex;
     align-items: center;
