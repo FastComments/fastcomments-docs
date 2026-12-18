@@ -22,7 +22,6 @@ Guestbook je stranica s jednom nit komentara koju posjetitelji potpisuju. Na Neo
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -31,16 +30,15 @@ Guestbook je stranica s jednom nit komentara koju posjetitelji potpisuju. Na Neo
 </html>
 [inline-code-end]
 
-Stranica je objavljena na `/guestbook` na web-lokaciji. Povežite je s ostalim stranicama, na primjer pomoću `<a href="/guestbook">Guestbook</a>`.
+Stranica je objavljena na `/guestbook` na web-lokaciji. Povežite je s drugim stranicama, na primjer pomoću `<a href="/guestbook">Guestbook</a>`.
 
-Kod postavlja tri opcije:
+Kôd postavlja dvije opcije:
 
-- `urlId: 'guestbook'` daje niti fiksni identifikator. Unosi ostaju povezani s guestbookom ako se datoteka preimenuje ili premjesti.
 - `defaultSortDirection: 'NF'` prikazuje najnovije unose prve.
-- `showLiveRightAway: true` dodaje nove unose na stranicu čim posjetitelji potpišu. Bez toga novi unosi drže se iza gumba poput "Show 2 New Comments". Pogledajte [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
+- `showLiveRightAway: true` dodaje nove unose na stranicu čim ih posjetitelji potpišu. Bez toga, novi unosi se drže iza gumba poput "Show 2 New Comments". Pogledajte [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
-Za dodavanje guestbooka na postojeću stranicu, zalijepite samo `<div>` i dva `<script>` taga u tu stranicu.
+Da biste dodali guestbook na postojeću stranicu, zalijepite samo `<div>` i dva `<script>` taga u tu stranicu.
 
-Unosi se upravljaju sa stranice [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) u FastComments nadzornoj ploči. Za držanje novih unosa dok se ne odobre, pogledajte [How Approvals Work](/guide-moderation.html#moderation-approvals).
+Unosi se upravljaju sa stranice [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) FastComments nadzorne ploče. Da biste zadržali nove unose dok se ne odobre, pogledajte [How Approvals Work](/guide-moderation.html#moderation-approvals).
 
-Stranica [Modern Guestbook](https://fastcomments.com/modern-guestbook) opisuje što FastComments guestbook pruža i prikazuje isti kod za druge platforme web-lokacija.
+Stranica [Modern Guestbook](https://fastcomments.com/modern-guestbook) opisuje što FastComments guestbook pruža i prikazuje isti kôd za druge platforme web-lokacija.

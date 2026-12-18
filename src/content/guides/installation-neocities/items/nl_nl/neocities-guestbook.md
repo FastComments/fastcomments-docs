@@ -22,7 +22,6 @@ Een gastenboek is een pagina met één commentaardraad die bezoekers ondertekene
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -33,14 +32,13 @@ Een gastenboek is een pagina met één commentaardraad die bezoekers ondertekene
 
 De pagina wordt gepubliceerd op `/guestbook` op de site. Link ernaar vanaf de andere pagina's, bijvoorbeeld met `<a href="/guestbook">Guestbook</a>`.
 
-De code stelt drie opties in:
+De code stelt twee opties in:
 
-- `urlId: 'guestbook'` geeft de draad een vaste identificatie. De berichten blijven aan het gastenboek gekoppeld als het bestand wordt hernoemd of verplaatst.
-- `defaultSortDirection: 'NF'` toont de nieuwste berichten eerst.
-- `showLiveRightAway: true` voegt nieuwe berichten direct aan de pagina toe zodra bezoekers ondertekenen. Zonder deze optie worden nieuwe berichten achter een knop gehouden, zoals "Show 2 New Comments". Zie [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
+- `defaultSortDirection: 'NF'` toont de nieuwste items eerst.
+- `showLiveRightAway: true` voegt nieuwe items direct aan de pagina toe wanneer bezoekers tekenen. Zonder dit worden nieuwe items achter een knop gehouden, zoals "Show 2 New Comments". Zie [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
 Om het gastenboek aan een bestaande pagina toe te voegen, plak je alleen de `<div>` en de twee `<script>` tags in die pagina.
 
-Berichten worden beheerd via de pagina [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) van het FastComments-dashboard. Om nieuwe berichten vast te houden tot ze zijn goedgekeurd, zie [How Approvals Work](/guide-moderation.html#moderation-approvals).
+Items worden beheerd vanaf de [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) pagina van het FastComments dashboard. Om nieuwe items vast te houden tot ze zijn goedgekeurd, zie [How Approvals Work](/guide-moderation.html#moderation-approvals).
 
-De pagina [Modern Guestbook](https://fastcomments.com/modern-guestbook) beschrijft wat een FastComments gastenboek biedt en toont dezelfde code voor andere websiteplatforms.
+De [Modern Guestbook](https://fastcomments.com/modern-guestbook) pagina beschrijft wat een FastComments gastenboek biedt en toont dezelfde code voor andere websiteplatforms.

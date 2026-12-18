@@ -22,7 +22,6 @@
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -31,16 +30,15 @@
 </html>
 [inline-code-end]
 
-이 페이지는 사이트의 `/guestbook` 경로에 게시됩니다. 다른 페이지에서 `<a href="/guestbook">Guestbook</a>`과 같은 방식으로 이 페이지에 링크를 걸어 주세요.
+이 페이지는 사이트의 `/guestbook` 경로에 게시됩니다. 다른 페이지에서 `<a href="/guestbook">Guestbook</a>`과 같은 방식으로 링크를 걸어주세요.
 
-이 코드는 세 가지 옵션을 설정합니다:
+이 코드는 두 가지 옵션을 설정합니다:
 
-- `urlId: 'guestbook'`은 스레드에 고정 식별자를 부여합니다. 파일 이름이 변경되거나 이동되더라도 항목은 방명록에 그대로 유지됩니다.
 - `defaultSortDirection: 'NF'`는 최신 항목을 먼저 표시합니다.
-- `showLiveRightAway: true`는 방문자가 서명할 때 새 항목을 페이지에 즉시 추가합니다. 이 옵션이 없으면 새 항목은 "Show 2 New Comments"와 같은 버튼 뒤에 보류됩니다. 자세한 내용은 [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away)를 참조하세요.
+- `showLiveRightAway: true`는 방문자가 서명할 때 새 항목을 페이지에 즉시 추가합니다. 이 옵션이 없으면 새 항목은 "Show 2 New Comments"와 같은 버튼 뒤에 보류됩니다. 자세한 내용은 [실시간 댓글 즉시 표시](/guide-customizations-and-configuration.html#show-live-right-away)를 참조하세요.
 
 기존 페이지에 방명록을 추가하려면 `<div>`와 두 개의 `<script>` 태그만 해당 페이지에 붙여넣으면 됩니다.
 
-항목은 FastComments 대시보드의 [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) 페이지에서 관리할 수 있습니다. 새 항목을 승인될 때까지 보류하려면 [How Approvals Work](/guide-moderation.html#moderation-approvals)를 참조하세요.
+항목은 FastComments 대시보드의 [댓글 검토](https://fastcomments.com/auth/my-account/moderate-comments) 페이지에서 관리할 수 있습니다. 새 항목을 승인될 때까지 보류하려면 [승인 작동 방식](/guide-moderation.html#moderation-approvals)을 참조하세요.
 
-[Modern Guestbook](https://fastcomments.com/modern-guestbook) 페이지에서는 FastComments 방명록이 제공하는 기능을 설명하고 다른 웹사이트 플랫폼용 동일한 코드를 보여줍니다.
+[모던 방명록](https://fastcomments.com/modern-guestbook) 페이지에서는 FastComments 방명록이 제공하는 기능을 설명하고 다른 웹사이트 플랫폼용 동일한 코드를 보여줍니다.

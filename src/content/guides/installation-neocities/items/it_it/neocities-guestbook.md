@@ -1,4 +1,4 @@
-Un guestbook è una pagina con un unico thread di commenti che i visitatori firmano. Su Neocities è un file HTML separato che contiene il widget FastComments.
+Un guestbook è una pagina con un singolo thread di commenti che i visitatori firmano. Su Neocities è un file HTML separato che contiene il widget FastComments.
 
 1. Nella [Dashboard](https://neocities.org/dashboard) di Neocities, clicca su `New File`.
 2. Inserisci `guestbook.html` e clicca su `Create`.
@@ -22,7 +22,6 @@ Un guestbook è una pagina con un unico thread di commenti che i visitatori firm
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -31,16 +30,15 @@ Un guestbook è una pagina con un unico thread di commenti che i visitatori firm
 </html>
 [inline-code-end]
 
-La pagina viene pubblicata all'indirizzo `/guestbook` del sito. Collegala dalle altre pagine, ad esempio con `<a href="/guestbook">Guestbook</a>`.
+La pagina viene pubblicata all'indirizzo `/guestbook` sul sito. Collegala dalle altre pagine, ad esempio con `<a href="/guestbook">Guestbook</a>`.
 
-Il codice imposta tre opzioni:
+Il codice imposta due opzioni:
 
-- `urlId: 'guestbook'` assegna al thread un identificatore fisso. Le firme restano collegate al guestbook anche se il file viene rinominato o spostato.
-- `defaultSortDirection: 'NF'` mostra prima le firme più recenti.
-- `showLiveRightAway: true` aggiunge le nuove firme alla pagina man mano che i visitatori firmano. Senza di essa, le nuove firme restano nascoste dietro un pulsante come "Show 2 New Comments". Vedi [Mostra i Commenti in Diretta Subito](/guide-customizations-and-configuration.html#show-live-right-away).
+- `defaultSortDirection: 'NF'` mostra prima le voci più recenti.
+- `showLiveRightAway: true` aggiunge le nuove voci alla pagina man mano che i visitatori firmano. Senza di essa, le nuove voci vengono trattenute dietro un pulsante come "Show 2 New Comments". Vedi [Mostra i Commenti Live Immediatamente](/guide-customizations-and-configuration.html#show-live-right-away).
 
 Per aggiungere il guestbook a una pagina esistente, incolla solo il `<div>` e i due tag `<script>` in quella pagina.
 
-Le firme vengono gestite dalla pagina [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) della dashboard di FastComments. Per mettere in attesa le nuove firme fino alla loro approvazione, vedi [Come Funzionano le Approvazioni](/guide-moderation.html#moderation-approvals).
+Le voci vengono gestite dalla pagina [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) della dashboard di FastComments. Per trattenere le nuove voci fino alla loro approvazione, vedi [Come Funzionano le Approvazioni](/guide-moderation.html#moderation-approvals).
 
 La pagina [Modern Guestbook](https://fastcomments.com/modern-guestbook) descrive cosa offre un guestbook FastComments e mostra lo stesso codice per altre piattaforme di siti web.

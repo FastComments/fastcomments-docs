@@ -1,11 +1,11 @@
 За замовчуванням віджет запитує у відвідувача адресу електронної пошти перед першим коментарем. Для книги відгуків це можна вимкнути, щоб відвідувачі підписувалися лише ім'ям.
 
 1. Відкрийте [інтерфейс налаштування віджета](https://fastcomments.com/auth/my-account/customize-widget) і створіть правило налаштування.
-2. Введіть `guestbook` у полі `URL ID`. Тоді правило застосовуватиметься лише до віджета, у якого `urlId` дорівнює `guestbook`. Залиште поле порожнім, щоб правило застосовувалося до всіх сторінок.
+2. Введіть `*/guestbook` у полі `URL ID`. Тоді правило застосовуватиметься лише до сторінки книги відгуків. Залиште поле порожнім, щоб застосувати правило до всіх сторінок.
 3. У розділі `Anonymization` увімкніть `Allow Anonymous Comments`. Поле електронної пошти стане необов'язковим.
 4. Щоб прибрати поле електронної пошти, також увімкніть `Hide Email Inputs`.
 5. Збережіть правило.
 
 Ці налаштування зберігаються в обліковому записі FastComments і не є частиною коду на сторінці.
 
-Пов'язані налаштування описано в розділах [Дозвіл анонімних коментарів](/guide-customizations-and-configuration.html#allow-anon), [Вимкнення полів електронної пошти](/guide-customizations-and-configuration.html#disable-email-inputs) та [Вимкнення мітки «не перевірено»](/guide-customizations-and-configuration.html#disable-unverified-label).
+Пов'язані налаштування описано в розділах [Дозвіл анонімних коментарів](/guide-customizations-and-configuration.html#allow-anon), [Вимкнення полів електронної пошти](/guide-customizations-and-configuration.html#disable-email-inputs) та [Вимкнення мітки «не підтверджено»](/guide-customizations-and-configuration.html#disable-unverified-label).

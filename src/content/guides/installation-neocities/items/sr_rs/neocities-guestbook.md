@@ -1,4 +1,4 @@
-Књига гостију је страница са једном нитком коментара коју посетиоци потписују. На Neocities-у то је засебан HTML фајл који садржи FastComments виџет.
+Књига гостију (guestbook) је страница са једном нити коментара коју посећивачи потписују. На Neocities-у то је засебан HTML фајл који садржи FastComments виџет.
 
 1. На Neocities [Dashboard](https://neocities.org/dashboard) страници, кликните `New File`.
 2. Унесите `guestbook.html` и кликните `Create`.
@@ -22,7 +22,6 @@
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -31,16 +30,15 @@
 </html>
 [inline-code-end]
 
-Страница је објављена на `/guestbook` на сајту. Повежите је са осталим страницама, на пример са `<a href="/guestbook">Guestbook</a>`.
+Страница је објављена на `/guestbook` на сајту. Повежите је са осталим страницама, на пример помоћу `<a href="/guestbook">Guestbook</a>`.
 
-Код поставља три опције:
+Код поставља две опције:
 
-- `urlId: 'guestbook'` даје нитки фиксни идентификатор. Уноси остају везани за књигу гостију чак и ако се фајл преименује или премести.
 - `defaultSortDirection: 'NF'` приказује најновије уносе прве.
-- `showLiveRightAway: true` додаје нове уносе на страницу како их посетиоци потписују. Без тога, нови уноси се задржавају иза дугмета као што је "Show 2 New Comments". Видите [Прикажи уживо коментаре одмах](/guide-customizations-and-configuration.html#show-live-right-away).
+- `showLiveRightAway: true` додаје нове уносе на страницу како их посећивачи потписују. Без тога, нови уноси се држе иза дугмета као што је "Show 2 New Comments". Погледајте [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
-Да бисте додали књигу гостију на постојећу страницу, налепите само `<div>` и два `<script>` тега у ту страницу.
+Да бисте додали књигу гостију на постојећу страницу, налепите само `<div>` и два `<script>` тага у ту страницу.
 
-Уноси се управљају са странице [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) FastComments контролне табле. Да бисте задржали нове уносе док не буду одобрени, видите [Како функционишу одобрења](/guide-moderation.html#moderation-approvals).
+Уноси се управљају са странице [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) FastComments контролне табле. Да бисте задржали нове уносе док се не одобре, погледајте [How Approvals Work](/guide-moderation.html#moderation-approvals).
 
 Страница [Modern Guestbook](https://fastcomments.com/modern-guestbook) описује шта књига гостију од FastComments-а пружа и приказује исти код за друге платформе за веб-сајтове.

@@ -1,4 +1,4 @@
-Un libro de visitas (guestbook) es una página con un único hilo de comentarios que los visitantes firman. En Neocities es un archivo HTML separado que contiene el widget de FastComments.
+Un libro de visitas es una página con un único hilo de comentarios que los visitantes firman. En Neocities es un archivo HTML aparte que contiene el widget de FastComments.
 
 1. En el [Dashboard](https://neocities.org/dashboard) de Neocities, haz clic en `New File`.
 2. Escribe `guestbook.html` y haz clic en `Create`.
@@ -22,7 +22,6 @@ Un libro de visitas (guestbook) es una página con un único hilo de comentarios
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -31,13 +30,12 @@ Un libro de visitas (guestbook) es una página con un único hilo de comentarios
 </html>
 [inline-code-end]
 
-La página se publica en `/guestbook` en el sitio. Enlázala desde las otras páginas, por ejemplo con `<a href="/guestbook">Guestbook</a>`.
+La página se publica en `/guestbook` en el sitio. Enlázala desde las demás páginas, por ejemplo con `<a href="/guestbook">Guestbook</a>`.
 
-El código establece tres opciones:
+El código establece dos opciones:
 
-- `urlId: 'guestbook'` le da al hilo un identificador fijo. Las entradas permanecen asociadas al libro de visitas aunque el archivo sea renombrado o movido.
 - `defaultSortDirection: 'NF'` muestra primero las entradas más recientes.
-- `showLiveRightAway: true` añade las nuevas entradas a la página a medida que los visitantes firman. Sin esta opción, las nuevas entradas se mantienen detrás de un botón como "Show 2 New Comments". Consulta [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
+- `showLiveRightAway: true` añade las nuevas entradas a la página a medida que los visitantes firman. Sin esta opción, las nuevas entradas se mantienen ocultas detrás de un botón como "Show 2 New Comments". Consulta [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
 Para añadir el libro de visitas a una página existente, pega solo el `<div>` y las dos etiquetas `<script>` en esa página.
 

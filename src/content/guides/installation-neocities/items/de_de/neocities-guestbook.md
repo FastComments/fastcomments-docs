@@ -22,7 +22,6 @@ Ein Gästebuch ist eine Seite mit einem einzelnen Kommentar-Thread, den Besucher
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -33,14 +32,13 @@ Ein Gästebuch ist eine Seite mit einem einzelnen Kommentar-Thread, den Besucher
 
 Die Seite wird unter `/guestbook` auf der Website veröffentlicht. Verlinken Sie sie von den anderen Seiten aus, zum Beispiel mit `<a href="/guestbook">Guestbook</a>`.
 
-Der Code setzt drei Optionen:
+Der Code setzt zwei Optionen:
 
-- `urlId: 'guestbook'` gibt dem Thread eine feste Kennung. Die Einträge bleiben dem Gästebuch zugeordnet, wenn die Datei umbenannt oder verschoben wird.
 - `defaultSortDirection: 'NF'` zeigt die neuesten Einträge zuerst an.
-- `showLiveRightAway: true` fügt neue Einträge der Seite hinzu, sobald Besucher signieren. Ohne diese Option werden neue Einträge hinter einem Button wie „Show 2 New Comments" zurückgehalten. Siehe [Live-Kommentare sofort anzeigen](/guide-customizations-and-configuration.html#show-live-right-away).
+- `showLiveRightAway: true` fügt neue Einträge der Seite hinzu, sobald Besucher signieren. Ohne diese Option werden neue Einträge hinter einer Schaltfläche wie „Show 2 New Comments" zurückgehalten. Siehe [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
 Um das Gästebuch zu einer bestehenden Seite hinzuzufügen, fügen Sie nur das `<div>` und die beiden `<script>`-Tags in diese Seite ein.
 
-Einträge werden über die Seite [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) im FastComments-Dashboard verwaltet. Um neue Einträge bis zur Freigabe zurückzuhalten, siehe [Wie Freigaben funktionieren](/guide-moderation.html#moderation-approvals).
+Einträge werden über die Seite [Moderate Comments](https://fastcomments.com/auth/my-account/moderate-comments) im FastComments-Dashboard verwaltet. Um neue Einträge bis zur Freigabe zurückzuhalten, siehe [How Approvals Work](/guide-moderation.html#moderation-approvals).
 
 Die Seite [Modern Guestbook](https://fastcomments.com/modern-guestbook) beschreibt, was ein FastComments-Gästebuch bietet, und zeigt denselben Code für andere Website-Plattformen.

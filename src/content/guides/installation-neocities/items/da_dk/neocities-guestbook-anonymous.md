@@ -1,7 +1,7 @@
-Som standard beder widgetten den besøgende om en e-mailadresse før den første kommentar. For en gæstebog kan dette slås fra, så besøgende kun skriver under med et navn.
+Som standard beder widget'en en besøgende om en e-mailadresse før den første kommentar. For en gæstebog kan dette slås fra, så besøgende kun skriver under med et navn.
 
 1. Åbn [Widget Customization UI](https://fastcomments.com/auth/my-account/customize-widget) og opret en tilpasningsregel.
-2. Indtast `guestbook` i feltet `URL ID`. Reglen gælder derefter kun for widgetten, hvis `urlId` er `guestbook`. Lad feltet stå tomt for at anvende reglen på alle sider.
+2. Indtast `*/guestbook` i feltet `URL ID`. Reglen gælder derefter kun for gæstebogssiden. Lad feltet stå tomt for at gøre reglen gældende for alle sider.
 3. Under `Anonymization` skal du aktivere `Allow Anonymous Comments`. E-mailfeltet bliver valgfrit.
 4. For at fjerne e-mailfeltet skal du også aktivere `Hide Email Inputs`.
 5. Gem reglen.

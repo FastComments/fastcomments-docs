@@ -1,12 +1,12 @@
-Knjiga gostiju je stranica sa jednom nit komentara koju posetioci potpisuju. Na Neocities-u je to zaseban HTML fajl koji sadrži FastComments vidžet.
+Knjiga gostiju je stranica sa jednom nit komentara koju posetioci potpisuju. Na Neocities-u je to zasebna HTML datoteka koja sadrži FastComments vidžet.
 
-1. Na Neocities [Dashboard](https://neocities.org/dashboard), kliknite `New File`.
+1. Na Neocities [Dashboard](https://neocities.org/dashboard)-u, kliknite `New File`.
 2. Unesite `guestbook.html` i kliknite `Create`.
-3. Pređite mišem preko `guestbook.html` i kliknite `Edit`.
-4. Zamenite sadržaj fajla sledećom stranicom.
+3. Pređite kursorom preko `guestbook.html` i kliknite `Edit`.
+4. Zamenite sadržaj datoteke sledećom stranom.
 5. Kliknite `Save`.
 
-[inline-code-attrs-start title = 'Neocities stranica knjige gostiju'; type = 'html'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Neocities Stranica Knjige Gostiju'; type = 'html'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <!DOCTYPE html>
 <html lang="en">
@@ -22,7 +22,6 @@ Knjiga gostiju je stranica sa jednom nit komentara koju posetioci potpisuju. Na 
     <script>
         window.FastCommentsUI(document.getElementById('fastcomments-widget'), {
             tenantId: 'demo',
-            urlId: 'guestbook',
             defaultSortDirection: 'NF',
             showLiveRightAway: true
         });
@@ -31,13 +30,12 @@ Knjiga gostiju je stranica sa jednom nit komentara koju posetioci potpisuju. Na 
 </html>
 [inline-code-end]
 
-Stranica je objavljena na `/guestbook` na sajtu. Linkujte je sa drugih stranica, na primer sa `<a href="/guestbook">Guestbook</a>`.
+Stranica je objavljena na `/guestbook` na sajtu. Povežite je sa ostalim stranama, na primer sa `<a href="/guestbook">Guestbook</a>`.
 
-Kod postavlja tri opcije:
+Kod postavlja dve opcije:
 
-- `urlId: 'guestbook'` daje niti fiksni identifikator. Unosi ostaju vezani za knjigu gostiju ako se fajl preimenuje ili premešta.
 - `defaultSortDirection: 'NF'` prikazuje najnovije unose prve.
-- `showLiveRightAway: true` dodaje nove unose na stranicu čim posetioci potpišu. Bez toga, novi unosi se drže iza dugmeta poput "Show 2 New Comments". Pogledajte [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
+- `showLiveRightAway: true` dodaje nove unose na stranicu čim posetioci potpišu. Bez toga, novi unosi se drže iza dugmeta kao što je "Show 2 New Comments". Pogledajte [Show Live Comments Right Away](/guide-customizations-and-configuration.html#show-live-right-away).
 
 Da biste dodali knjigu gostiju na postojeću stranicu, nalepite samo `<div>` i dva `<script>` taga u tu stranicu.
 
