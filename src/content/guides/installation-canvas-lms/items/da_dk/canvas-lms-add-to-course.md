@@ -14,11 +14,13 @@ Hvis placeringen **Editor Button** er aktiveret, kan undervisere tilføje FastCo
 
 1. Rediger en **Page**, **Quiz** eller **Announcement**.
 2. Klik på **FastComments**-knappen i Rich Content Editor-værktøjslinjen.
-3. Vælg en kommentarstil: **Comments**, **Collab Chat** eller **Collab Chat + Comments**. For Collab Chat-stilene skal du give læsningen en titel og indsætte dens tekst. Se [Kommentarstilarter](#canvas-lms-commenting-styles).
+3. Vælg en kommentarstil: **Comments**, **Collab Chat** eller **Collab Chat + Comments**. For Collab Chat-stilene skal du give læsningen en titel og indsætte dens tekst. Se [Kommentarstile](#canvas-lms-commenting-styles).
 4. Klik på **Add**. FastComments indlejres i indholdet.
 5. Gem siden.
 
 Når studerende ser siden, indlæses den indlejrede FastComments med en tråd, der er unik for den pågældende side.
+
+**Ser du et FastComments-link i stedet?** Før december 2026 indsatte editor-knappen et link til diskussionen i stedet for at indlejre den. Disse links virker stadig: studerende kan åbne diskussionen fra dem. For at indlejre den på siden skal du tilføje FastComments igen med editor-knappen. Den indlejrede tråd er en ny, så behold det gamle link, hvis det allerede har en diskussion, som studerende stadig skal kunne finde.
 
 #### Moduler
 
@@ -28,20 +30,20 @@ Undervisere kan også tilføje FastComments som et modulelement, hvilket er den 
 2. Klik på **+** på et modul for at tilføje et element, og vælg **External Tool**.
 3. Klik på **FastComments** på listen.
 4. Vælg en kommentarstil, og for Collab Chat skal du give læsningen en titel og indsætte dens tekst. Klik på **Add**.
-5. Klik på **Add Item**. Udgiv elementet, når du er klar til, at de studerende kan se det.
+5. Klik på **Add Item**. Publicer elementet, når du er klar til, at de studerende skal se det.
 
 Canvas viser modulelementets sidetitel fra læsningens titel. De studerende åbner elementet og ser læsningen med Collab Chat knyttet til den.
 
-**Vises FastComments ikke under External Tool?** Placeringen for modulelementer blev tilføjet i december 2026. Canvas læser et værktøjs placeringer, når Developer Key gemmes, så nøgler oprettet før det tidspunkt tilbyder kun placeringerne Assignment View og Editor Button. En Canvas-administrator kan tilføje den ved at åbne **Admin > Developer Keys**, redigere FastComments-nøglen og gemme den igen, så Canvas genindlæser konfigurationen fra din Configuration URL. Hvis FastComments blev installeret via Dynamic Registration før det tidspunkt, <a href="https://fastcomments.com/auth/my-account/help" target="_blank">kontakt os</a>, så hjælper vi dig med at tilføje placeringen. Editor Button tilbyder i mellemtiden allerede alle kommentarstilarter.
+**Står FastComments ikke under External Tool?** Placeringen for modulelementer blev tilføjet i december 2026. Canvas læser et værktøjs placeringer, når Developer Key gemmes, så nøgler oprettet før da tilbyder kun placeringerne Assignment View og Editor Button. En Canvas-administrator kan tilføje den ved at åbne **Admin > Developer Keys**, redigere FastComments-nøglen og gemme den igen, så Canvas genindlæser konfigurationen fra din Configuration URL. Hvis FastComments blev installeret via Dynamic Registration før da, så <a href="https://fastcomments.com/auth/my-account/help" target="_blank">kontakt os</a>, og vi hjælper dig med at tilføje placeringen. Editor-knappen tilbyder i mellemtiden allerede alle kommentarstile.
 
 #### Automatisk SSO
 
-I alle placeringer logges de studerende automatisk ind via deres Canvas-konto. Navne, e-mails og avatare synkroniseres via LTI-launch, og der kræves ingen separat login.
+I alle placeringer logges de studerende automatisk ind via deres Canvas-konto. Navne, e-mails og avatarer synkroniseres via LTI-launch, og der kræves ingen separat login.
 
 #### Lås offentlig adgang (anbefales)
 
-Som standard er FastComments' kommentardata offentligt læsbare. Alle, der kan gætte en tråds URL eller API-endpoint, kan se dens kommentarer, også uden for Canvas. Til kursusdiskussioner vil du næsten helt sikkert begrænse visningen til kun tilmeldte studerende.
+Som standard er FastComments-kommentardata offentligt læsbare. Alle, der kan gætte en tråds URL eller API-endpoint, kan se dens kommentarer, også uden for Canvas. Til kursusdiskussioner vil du næsten helt sikkert begrænse visningen til kun tilmeldte studerende.
 
-Åbn din <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">side til widgettilpasning</a> og opret en regel med **Require SSO To View Comments** aktiveret, og indstil derefter sikkerhedsniveauet til **Secure SSO**, så tråde kun kan indlæses via den signerede LTI-launch.
+Åbn din <a href="https://fastcomments.com/auth/my-account/customize-widget" target="_blank">side til widget-tilpasning</a> og opret en regel med **Require SSO To View Comments** aktiveret, og sæt derefter sikkerhedsniveauet til **Secure SSO**, så tråde kun kan indlæses via den signerede LTI-launch.
 
-Se [Beskyttelse af kommentartråde med Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) for en komplet gennemgang, herunder hvordan du afgrænser reglen til et enkelt domæne eller en enkelt side.
+Se [Beskyttelse af kommentartråde med Single-Sign-On](/guide-customizations-and-configuration.html#sso-require-to-view-comments) for den fulde gennemgang, herunder hvordan du afgrænser reglen til et enkelt domæne eller en enkelt side.
