@@ -1,1 +1,1 @@
-The FastComments LTI 1.3 integration is included on the Flex, Plus, Business, and Pro plans at no additional cost.
+The FastComments LTI 1.3 integration is included on the Flex and Pro plans, and on the Plus and Business plans, at no additional cost.
