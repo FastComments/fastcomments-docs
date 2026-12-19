@@ -20,6 +20,8 @@ If the **Editor Button** placement is enabled, instructors can add FastComments 
 
 When students view the page, the embedded FastComments loads with a thread unique to that page.
 
+**Seeing a FastComments link instead?** Before December 2026, the editor button inserted a link to the discussion rather than embedding it. Those links still work: students can open the discussion from them. To embed it in the page, add FastComments again with the editor button. The embedded thread is a new one, so keep the old link if it already has a discussion students should still find.
+
 #### Modules
 
 Instructors can also add FastComments as a module item, which is the usual way to assign a Collab Chat reading:
