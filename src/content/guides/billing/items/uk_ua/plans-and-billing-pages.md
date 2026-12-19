@@ -1,18 +1,18 @@
 FastComments має два типи планів:
 
-- **Фіксовані плани** (`FastComments Mini`, `FastComments Plus` та `FastComments Business`). Фіксована місячна або річна ціна з обмеженнями на використання. Річна оплата на 15% дешевша за місячну. Облікові записи, які вже підписані на старіші плани `FastComments for Creators` та `FastComments Pro`, зберігають їх за тією ж ціною та з тими ж обмеженнями.
-- **Flex**. Оплата за використанням. Ви платите за те, що використали протягом місяця, з невеликим місячним мінімумом. Flex завжди виставляється щомісяця та включає видалення брендингу.
+- **Фіксовані плани** (`FastComments For Creators` та `FastComments Pro`). Фіксована місячна або річна ціна з обмеженнями використання. Річна оплата на 15% дешевша за місячну. Акаунти, які підписалися на `FastComments Mini`, `FastComments Plus` або `FastComments Business`, що пропонувалися протягом короткого часу в грудні 2026 року, зберігають їх за тією ж ціною та з тими ж обмеженнями.
+- **Flex**. Оплата за використання. Ви платите за те, що використали протягом місяця, з невеликим місячним мінімумом. Flex завжди виставляється щомісяця та включає де брендування.
 
-Поточні ціни та обмеження наведено на [сторінці цін](https://fastcomments.com/traffic-pricing), а [калькулятор цін](https://fastcomments.com/pricing-calculator) оцінює рахунок Flex на основі вашого очікуваного трафіку.
+Поточні ціни та обмеження наведено на [сторінці тарифів](https://fastcomments.com/traffic-pricing), а [калькулятор тарифів](https://fastcomments.com/pricing-calculator) оцінює рахунок Flex на основі вашого очікуваного трафіку.
 
 ### Де що знаходиться
 
-- [Інформація про білінг](https://fastcomments.com/auth/my-account/billing-info): ваш план, адреса для білінгу та картка. Облікові записи Flex також бачать тут підсумок плану, `Next Invoice Amount` та `Monthly spend limit`.
-- [Історія білінгу](https://fastcomments.com/auth/my-account/billing-history) (кнопка `View Invoices`): усі рахунки з кнопками `View`, `PDF` та `Pay Now` для неоплачених.
-- [Налаштування рахунків](https://fastcomments.com/auth/my-account/invoice-settings): електронна пошта для білінгу, назва компанії, адреса для білінгу, VAT / Tax ID та валюта рахунків.
-- [Аналітика білінгу](https://fastcomments.com/auth/my-account/analytics/billing): використання щодо ваших обмежень цього місяця, а на Flex — детальний розрахунок наступного рахунку. Дивіться [посібник з аналітики](/guide-analytics.html#analytics-billing).
-- `Manage Credits`: передплачені кредити, розглянуто в розділі [Кредити](#credits) нижче.
+- [Billing Info](https://fastcomments.com/auth/my-account/billing-info): ваш план, платіжна адреса та картка. Акаунти Flex також бачать тут підсумок плану, `Next Invoice Amount` та `Monthly spend limit`.
+- [Billing History](https://fastcomments.com/auth/my-account/billing-history) (кнопка `View Invoices`): кожен рахунок із `View`, `PDF` та `Pay Now` для будь-чого неоплаченого.
+- [Invoice Settings](https://fastcomments.com/auth/my-account/invoice-settings): електронна пошта для рахунків, назва компанії, платіжна адреса, VAT / Tax ID та валюта рахунків.
+- [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing): використання відносно ваших обмежень цього місяця, а на Flex — постатейна вартість наступного рахунку. Дивіться [посібник з Analytics](/guide-analytics.html#analytics-billing).
+- `Manage Credits`: передплачені кредити, розглянуто в розділі [Credits](#credits) нижче.
 
-Усі ці розділи доступні через `Settings` на панелі керування або через меню аватара у верхньому правому куті.
+Усі ці розділи доступні через `Settings` на панелі керування або з меню аватара у верхньому правому куті.
 
 Платежі обробляються через Stripe. FastComments ніколи не зберігає дані вашої картки.

@@ -1,1 +1,1 @@
-שילוב ה-LTI 1.3 של FastComments כלול בתוכניות Flex, Plus, Business ו-Pro ללא עלות נוספת. הוא עובד עם כל LMS התומך במפרט IMS LTI 1.3 Advantage, כולל Dynamic Registration.
+האינטגרציה של FastComments ל-LTI 1.3 כלולה בתוכניות Flex ו-Pro, ובתוכניות Plus ו-Business, ללא עלות נוספת. היא עובדת עם כל LMS שתומך במפרט IMS LTI 1.3 Advantage, כולל Dynamic Registration.

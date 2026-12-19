@@ -1,12 +1,12 @@
 SSO, ou single-sign-on (login único), é um conjunto de convenções usadas para permitir que você ou seus usuários usem o FastComments sem precisar criar outra conta.
 
 Assumindo que você não permite comentários anônimos, uma conta é necessária para comentar com o FastComments. Tornamos esse processo de cadastro muito fácil - o usuário apenas deixa seu e-mail ao comentar.
-No entanto, entendemos que mesmo isso é uma fricção extra que alguns sites desejam evitar.
+No entanto, entendemos que mesmo isso é um atrito extra que alguns sites desejam evitar.
 
-Podemos reduzir essa fricção tendo apenas um fluxo de login para todo o seu site.
+Podemos reduzir esse atrito tendo apenas um fluxo de login para todo o seu site.
 
-### Como eu consigo?
-Todos os tipos de conta atualmente têm acesso ao SSO. No entanto, o número máximo de usuários SSO variará dependendo do seu pacote. Assim como outros recursos, os planos Plus, Business e Pro e superiores oferecem suporte direto ao desenvolvimento.
+### Como obtenho isso?
+Todos os tipos de conta atualmente têm acesso ao SSO. No entanto, o número máximo de usuários SSO varia dependendo do seu pacote. Como com outros recursos, os planos Pro, Plus e Business e superiores oferecem suporte direto ao desenvolvimento.
 
 Vamos comparar as opções e, em seguida, entrar nos detalhes de cada uma.
 
@@ -20,34 +20,34 @@ está migrando, pois incorpora tratamento de erros, extração e upload de avata
 Os usuários em si são adicionados automaticamente ao visualizar as threads de comentários pela primeira vez. Alternativamente, eles podem ser pré-adicionados via API, mas esse trabalho não tem
 muitas vantagens.
 
-Se os comentários forem importados, e os usuários SSO não forem adicionados manualmente via API, então os comentários serão automaticamente migrados para a conta do usuário na primeira
+Se os comentários forem importados, e os usuários SSO não forem adicionados manualmente via API, os comentários serão automaticamente migrados para a conta do usuário na primeira
 vez que ela for criada quando ele visualizar qualquer thread de comentários. Eles então poderão gerenciar, editar e excluir os comentários que originalmente escreveram.
 
-A migração automática é feita via e-mail ou nome de usuário. Algumas plataformas não fornecem e-mails na exportação, como o Disqus, então usamos o nome de usuário como fallback nesse caso.
-- Contanto que você passe um nome de usuário correspondente e um e-mail no payload do SSO, adicionaremos o e-mail aos objetos de comentários individuais para que notificações e menções funcionem.
+A migração automática é feita via e-mail ou nome de usuário. Algumas plataformas não fornecem e-mails na exportação, como o Disqus, então usamos o nome de usuário como alternativa nesse caso.
+- Contanto que você passe um nome de usuário correspondente e um e-mail no payload SSO, adicionaremos o e-mail aos objetos de comentários individuais para que notificações e menções funcionem.
 
-Se for desejado importar seus comentários e usuários de uma vez, trabalhe com o suporte para migrar os comentários para as contas respectivas dos usuários depois que os usuários forem importados
+Se for desejado importar seus comentários e usuários de uma vez, trabalhe com o suporte para migrar os comentários para as contas respectivas dos usuários após os usuários serem importados
 via API.
 
 Então, para resumir o caminho mais fácil para a migração:
 
 1. Importe os comentários.
-   1. Avatares e outras mídias são migrados automaticamente se estiver usando a UI de Importação em `Manage Data -> Imports`.
+   1. Avatares e outras mídias são migrados automaticamente se você usar a UI de Importação em `Manage Data -> Imports`.
 2. Configure o SSO Seguro ou Simples.
 3. Deixe a migração acontecer por usuário automaticamente quando ele fizer login pela primeira vez.
    1. Isso geralmente adiciona menos de um segundo ao tempo de carregamento da página se o usuário tiver menos de 50 mil comentários.
 
 ### Usuários do WordPress
-Se você está usando nosso <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">plugin do WordPress</a>, então não há código para escrever! Basta ir à página de Admin do plugin, clicar em SSO Settings e, em seguida, Enable.
+Se você está usando nosso <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">plugin do WordPress</a>, não há código para escrever! Basta ir à página Admin do plugin, clicar em SSO Settings e depois em Enable.
 
-Isso levará você a um assistente de clique único que criará sua chave de API, a enviará para sua instalação do WordPress e ativará o SSO. Consolidamos isso em um único clique de botão para você.
+Isso levará você a um assistente de um único clique que criará sua chave de API, a enviará para a sua instalação do WordPress e ativará o SSO. Consolidamos isso em um único clique de botão para você.
 
-Observe que se você estiver instalando o plugin pela primeira vez, terá que concluir o processo de configuração antes de ver a página de admin com o botão SSO Settings.
+Observe que se você estiver instalando o plugin pela primeira vez, terá que concluir o processo de configuração antes de ver a página de administração com o botão SSO Settings.
 
-#### SSO do WordPress - Moderadores
+#### WordPress SSO - Moderadores
 
-Observe que atualmente, para que o badge "Moderator" apareça ao lado dos seus moderadores quando eles comentarem com o plugin FastComments do WordPress,
-eles também devem ser adicionados como Moderadores no painel do FastComments e ter seus e-mails verificados.
+Observe que atualmente, para que o selo "Moderator" apareça ao lado dos seus moderadores quando eles comentarem com o plugin FastComments do WordPress,
+eles também devem ser adicionados como Moderadores no painel do FastComments e ter seu e-mail verificado.
 
 ### Integrações Personalizadas
 
@@ -55,11 +55,11 @@ Para integrações personalizadas, existem duas opções.
 
 ### Opção Um - SSO Seguro
 
-Com o SSO Seguro, o FastComments sabe que o usuário que comenta, vota e lê comentários é um usuário real do seu site.
+Com o SSO Seguro, o FastComments sabe que o usuário que comenta, vota e lê comentários é um usuário real no seu site.
 
 Contanto que você crie um payload válido, o usuário sempre terá uma experiência de comentários sem interrupções.
 
-Com o SSO Seguro, o payload do SSO é criado **no servidor** usando autenticação HMAC e depois passado para o widget no **cliente**.
+Com o SSO Seguro, o payload SSO é criado **no servidor** usando autenticação HMAC e depois passado para o widget no **cliente**.
 
 Com o SSO Seguro, a conta do usuário é **completamente separada** do restante da base de usuários do FastComments. Isso significa que se tivermos dois parceiros,
 Empresa A e Empresa B, cada um pode ter um usuário SSO com o nome de usuário "Bob".
@@ -79,7 +79,7 @@ Empresa A e Empresa B, cada um pode ter um usuário SSO com o nome de usuário "
 #### Atualizando Dados do Usuário
 
 Com o SSO Seguro, cada vez que você passa o payload do usuário sso, atualizamos o usuário dele com as informações mais recentes. Por exemplo, se
-o usuário tem um nome de usuário `X`, e você passa `Y` no payload do SSO, o nome de usuário dele se tornará `Y`.
+o usuário tem um nome de usuário `X`, e você passa `Y` no payload SSO, o nome de usuário dele se tornará `Y`.
 
 Se você quiser remover valores usando essa abordagem, defina-os como `null` (não `undefined`).
 
@@ -113,4 +113,4 @@ Idealmente, o SSO Simples deve ser escolhido apenas ao desenvolver em uma plataf
 
 #### API do SSO Simples
 
-Usuários criados automaticamente via fluxo do SSO Simples são armazenados como objetos `SSOUser`. Eles podem ser acessados e gerenciados via API `SSOUser`. Veja [a documentação](/guide-api.html#sso-user-structure).
+Os usuários criados automaticamente via fluxo do SSO Simples são armazenados como objetos `SSOUser`. Eles podem ser acessados e gerenciados via API `SSOUser`. Veja [a documentação](/guide-api.html#sso-user-structure).

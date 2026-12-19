@@ -4,22 +4,21 @@ Um das Limit für die Anzahl der Domains in Ihrem Konto herauszufinden, besuchen
 
 Die Preise variieren je nach Paket:
 
-1. FastComments Mini
-   - Im Paketpreis enthalten. Limit von einer Website.
+1. FastComments For Creators
+   - In den Paketpreisen enthalten. Limit von drei Websites.
 2. FastComments Flex
    - Die erste Website ist enthalten. Jede zusätzliche Website kostet 10 $/Monat.
-3. FastComments Plus
-   - Im Paketpreis enthalten. Limit von drei Websites.
-4. FastComments Business
-   - Im Paketpreis enthalten. Limit von zehn Websites.
+3. FastComments Pro
+   - In den Paketpreisen enthalten. Limit von zehn Websites.
 
-Konten, die sich vor diesen Limits registriert haben, behalten die Anzahl der Websites, die ihr Paket bereits enthielt. Dies umfasst die älteren Pläne FastComments for Creators und FastComments Pro sowie Mini- oder Plus-Abonnements, die mit einem höheren Website-Limit gestartet wurden.
+Konten mit den Plänen FastComments Mini, Plus oder Business, die für kurze Zeit im Dezember 2026 angeboten wurden, behalten die Anzahl der Websites, die ihr Plan enthielt: eine Website bei Mini (drei für Abonnements, die vor dem 10. Dezember 2026 gestartet wurden), drei bei Plus (fünf für Abonnements, die vor dem 10. Dezember 2026 gestartet wurden) und zehn bei Business.
 
 ### Traffic-Limits & Domains
 
-Wenn Sie sich beispielsweise auf einem Tarif mit fünf Millionen monatlichen Seitenaufrufen befinden und fünf Domains zu Ihrem Konto hinzugefügt haben, und jede Domain am Ende eine Million Seitenaufrufe erhält, haben Sie Ihr monatliches Kontingent erreicht.
+In dem Beispiel, in dem Sie sich auf einem Tarif mit fünf Millionen monatlichen Seitenaufrufen befinden und fünf Domains zu Ihrem Konto hinzugefügt haben, und
+jede Domain am Ende eine Million Seitenaufrufe erhält, haben Sie Ihr monatliches Kontingent erreicht.
 
-Zusammenfassend lässt sich sagen, dass Traffic-Beschränkungen pro Konto gelten, nicht pro Domain.
+Zusammenfassend lässt sich sagen, dass die Traffic-Beschränkungen pro Konto und nicht pro Domain gelten.
 
 Beachten Sie, dass wir benutzerdefinierte Pakete für Websites unterschiedlicher Größe anbieten – kontaktieren Sie einfach den Support.
 

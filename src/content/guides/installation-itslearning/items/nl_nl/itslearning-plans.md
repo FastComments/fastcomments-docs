@@ -1,3 +1,3 @@
-De FastComments LTI 1.3-integratie is inbegrepen bij de Flex, Plus, Business en Pro abonnementen zonder extra kosten.
+De FastComments LTI 1.3-integratie is inbegrepen bij de Flex- en Pro-plannen, en bij de Plus- en Business-plannen, zonder extra kosten.
 
-De Manage apps-documentatie van itslearning vermeldt dat het starten van een extensie persoonlijke gegevens naar de derde partij kan sturen, en dat dit een juridische regeling vereist, zoals een verwerkersovereenkomst. De FastComments verwerkersovereenkomst is beschikbaar op <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.
+De Manage apps-documentatie van itslearning stelt dat het starten van een extensie persoonlijke gegevens naar de derde partij kan sturen, en dat dit een juridische regeling vereist, zoals een verwerkersovereenkomst. De FastComments verwerkersovereenkomst is beschikbaar op <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

@@ -1,3 +1,3 @@
-Integracija FastComments LTI 1.3 uključena je u Flex, Plus, Business i Pro planove bez dodatnih troškova.
+FastComments LTI 1.3 integracija je uključena u Flex i Pro planove, te u Plus i Business planove, bez dodatnih troškova.
 
-itslearning dokumentacija za Manage apps navodi da pokretanje proširenja može poslati osobne podatke trećoj strani te da to zahtijeva pravni aranžman poput ugovora o obradi podataka. Ugovor o obradi podataka FastComments dostupan je na <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.
+itslearning dokumentacija za Manage apps navodi da pokretanje ekstenzije može poslati osobne podatke trećoj strani, te da to zahtijeva pravni aranžman poput ugovora o obradi podataka. FastComments ugovor o obradi podataka dostupan je na <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a>.

@@ -1,6 +1,6 @@
-Les AI Agents sont disponibles sur les offres **Flex**, **Plus**, **Business** et **Pro**. Les offres Mini et Creators ne les incluent pas.
+Les AI Agents sont disponibles sur les offres **Flex** et **Pro**, ainsi que sur les offres **Plus** et **Business** pour les comptes qui en disposent. Les offres Creators et Mini ne les incluent pas.
 
-### Limites par offre
+### Limites au niveau de l'offre
 
 Chaque niveau d'offre définit :
 
@@ -8,13 +8,13 @@ Chaque niveau d'offre définit :
 
 Les chiffres exacts sont affichés sur la [page de tarification](https://fastcomments.com/traffic-pricing) et sur la page de facturation de votre compte. Ils sont également affichés directement dans le formulaire d'édition de l'agent, afin que vous n'ayez jamais à quitter le formulaire pour trouver votre plafond.
 
-FastComments Plus inclut 50 $/mois d'utilisation d'IA, et FastComments Business et FastComments Pro en incluent 200 $/mois. Flex est facturé au tarif de 20 $ par million de tokens. Les agents utilisent le dernier modèle z.ai GLM ou DeepSeek, selon votre choix, au même tarif.
+FastComments Pro et FastComments Business incluent 200 $/mois d'utilisation de l'IA, et FastComments Plus en inclut 50 $/mois. Flex est facturé au tarif de 20 $ par million de tokens. Les agents utilisent le dernier modèle z.ai GLM ou DeepSeek, selon votre choix, au même tarif.
 
 ### La facturation doit être valide
 
-Les AI Agents ne s'exécutent que si le tenant dispose d'une **facturation valide enregistrée**. Si le moyen de paiement devient invalide, tous les agents sont mis en pause et la page AI Agents affiche une bannière demandant à la personne ayant le rôle **Billing Admin** de mettre à jour la facturation. Les agents reprennent automatiquement une fois la facturation rétablie - aucune reprise ni rattrapage des déclencheurs déclenchés pendant l'interruption.
+Les AI Agents ne s'exécutent que si le tenant dispose d'une **facturation valide enregistrée**. Si le moyen de paiement devient invalide, tous les agents sont mis en pause et la page AI Agents affiche une bannière demandant à la personne ayant le rôle **Billing Admin** de mettre à jour la facturation. Les agents reprennent d'eux-mêmes une fois la facturation rétablie - aucune relecture ni rattrapage des déclencheurs déclenchés pendant la panne.
 
-C'est une condition préalable stricte : la consommation de tokens est facturée sur votre compte, la plateforme n'enverra donc aucun appel LLM sans moyen de paiement fonctionnel.
+Il s'agit d'une condition préalable stricte : les dépenses de tokens sont facturées sur votre compte, la plateforme n'enverra donc aucun appel LLM sans un moyen de paiement fonctionnel.
 
 ### Qui peut gérer les agents
 

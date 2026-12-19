@@ -1,19 +1,17 @@
-For at finde grænsen for antallet af domæner i din konto, besøg [Betalingssiden](https://fastcomments.com/auth/my-account/billing-info).
+For at finde grænsen for antallet af domæner på din konto, kan du besøge [Betalingssiden](https://fastcomments.com/auth/my-account/billing-info).
 
 ### Prissætning
 
 Prissætningen varierer afhængigt af pakken:
 
-1. FastComments Mini
-   - Inkluderet i pakkeprisen. Begrænsning på ét site.
+1. FastComments For Creators
+   - Inkluderet i pakkens pris. Begrænsning på tre sider.
 2. FastComments Flex
-   - Første site er inkluderet. Hvert ekstra site koster $10/måned.
-3. FastComments Plus
-   - Inkluderet i pakkeprisen. Begrænsning på tre sites.
-4. FastComments Business
-   - Inkluderet i pakkeprisen. Begrænsning på ti sites.
+   - Den første side er inkluderet. Hver ekstra side koster $10/måned.
+3. FastComments Pro
+   - Inkluderet i pakkens pris. Begrænsning på ti sider.
 
-Konti, der tilmeldte sig før disse grænser, beholder antallet af sites, som deres pakke allerede inkluderede. Det gælder de ældre FastComments for Creators- og FastComments Pro-planer samt Mini- eller Plus-abonnementer startet med en højere site-grænse.
+Konti på FastComments Mini-, Plus- eller Business-planerne, som blev tilbudt i en kort periode i december 2026, beholder antallet af sider, deres plan inkluderede: én side på Mini (tre for abonnementer påbegyndt før den 10. december 2026), tre på Plus (fem for abonnementer påbegyndt før den 10. december 2026) og ti på Business.
 
 ### Trafikgrænser & Domæner
 
@@ -22,6 +20,6 @@ hvert domæne ender med en million sideindlæsninger, har du opfyldt din månedl
 
 For at opsummere: Trafikbegrænsninger gælder pr. konto, ikke pr. domæne.
 
-Bemærk, at vi tilbyder skræddersyede pakker til sites af forskellige størrelser – kontakt blot support.
+Bemærk, at vi tilbyder skræddersyede pakker til sider af forskellige størrelser – kontakt blot support.
 
-For at se, hvordan sites og resten af en Flex-faktura tælles, se [Sådan måles Flex-forbrug](/guide-billing.html#how-flex-usage-is-measured) i Betalingsguiden.
+For at se, hvordan sider og resten af en Flex-faktura tælles, kan du se [Sådan måles Flex-forbrug](/guide-billing.html#how-flex-usage-is-measured) i Betalingsguiden.

@@ -1,48 +1,48 @@
-SSO, czyli single-sign-on, to zestaw konwencji umożliwiających Tobie lub Twoim użytkownikom korzystanie z FastComments bez konieczności tworzenia kolejnego konta.
+SSO, czyli single-sign-on (logowanie jednokrotne), to zestaw konwencji umożliwiających Tobie lub Twoim użytkownikom korzystanie z FastComments bez konieczności tworzenia kolejnego konta.
 
-Zakładając, że nie zezwalasz na anonimowe komentowanie, konto jest wymagane, aby komentować za pomocą FastComments. Proces rejestracji jest bardzo prosty - użytkownik podaje jedynie swój adres e-mail podczas komentowania.
-Rozumiemy jednak, że nawet to jest dodatkową barierą, której niektóre strony chcą uniknąć.
+Zakładając, że nie zezwalasz na anonimowe komentowanie, konto jest wymagane, aby komentować w FastComments. Proces rejestracji jest bardzo prosty - użytkownik podaje jedynie swój adres e-mail przy komentowaniu.
+Jednak rozumiemy, że nawet to stanowi dodatkowe tarcie, którego niektóre strony chcą uniknąć.
 
-Możemy zmniejszyć tę barierę, mając tylko jeden proces logowania dla całej Twojej witryny.
+Możemy zredukować to tarcie, mając tylko jeden proces logowania dla całej Twojej strony.
 
 ### Jak to zdobyć?
-Obecnie wszystkie typy kont mają dostęp do SSO. Maksymalna liczba użytkowników SSO będzie jednak różnić się w zależności od Twojego pakietu. Podobnie jak w przypadku innych funkcji, plany Plus, Business i Pro oraz wyższe zapewniają bezpośrednie wsparcie dla programistów.
+Obecnie wszystkie typy kont mają dostęp do SSO. Maksymalna liczba użytkowników SSO będzie jednak różnić się w zależności od Twojego pakietu. Podobnie jak w przypadku innych funkcji, plany Pro, Plus i Business oraz wyższe zapewniają bezpośrednie wsparcie deweloperskie.
 
-Porównajmy opcje, a następnie omówimy szczegóły każdej z nich.
+Porównajmy opcje, a następnie przejdźmy do szczegółów każdej z nich.
 
 ### Migracja użytkowników i komentarzy
 
 Podczas migracji z platformy z SSO, takiej jak Disqus, będziesz już mieć użytkowników i ich komentarze.
 
-Komentarze są importowane w ramach migracji, albo przez API, nasz Import UI, albo przez dział wsparcia klienta. Import UI jest preferowany, jeśli obsługuje platformę, z której
+Komentarze są importowane w ramach migracji, poprzez API, nasz Import UI lub wsparcie klienta. Import UI jest preferowany, jeśli obsługuje platformę, z której
 migrujesz, ponieważ zawiera obsługę błędów, ekstrakcję i przesyłanie awatarów oraz mediów, a także system monitorowania zadań wsadowych.
 
 Sami użytkownicy są dodawani automatycznie przy pierwszym wyświetleniu wątków komentarzy. Alternatywnie mogą być dodani wcześniej przez API, ale ta praca nie daje
 wielu korzyści.
 
-Jeśli komentarze są importowane, a użytkownicy SSO nie zostali dodani ręcznie przez API, to komentarze zostaną automatycznie zmigrowane na konto użytkownika przy pierwszym
+Jeśli komentarze są importowane, a użytkownicy SSO nie są dodawani ręcznie przez API, to komentarze zostaną automatycznie zmigrowane na konto użytkownika przy pierwszym
 jego utworzeniu, gdy wyświetli dowolny wątek komentarzy. Będzie wtedy mógł zarządzać, edytować i usuwać komentarze, które pierwotnie napisał.
 
-Automatyczna migracja odbywa się za pomocą adresu e-mail lub nazwy użytkownika. Niektóre platformy nie udostępniają adresów e-mail przy eksporcie, jak Disqus, więc w takim przypadku używamy nazwy użytkownika.
-- Dopóki przekażesz pasującą nazwę użytkownika oraz adres e-mail w payload SSO, dodamy adres e-mail do poszczególnych obiektów komentarzy, aby powiadomienia i wzmianki działały.
+Automatyczna migracja odbywa się po adresie e-mail lub nazwie użytkownika. Niektóre platformy nie udostępniają adresów e-mail przy eksporcie, jak Disqus, więc w takim przypadku używamy nazwy użytkownika.
+- Dopóki przekażesz pasującą nazwę użytkownika oraz adres e-mail w ładunku SSO, dodamy adres e-mail do poszczególnych obiektów komentarzy, aby powiadomienia i wzmianki działały.
 
-Jeśli chcesz zaimportować swoje komentarze i użytkowników jednocześnie, współpracuj z działem wsparcia, aby zmigrować komentarze na konta odpowiednich użytkowników po zaimportowaniu użytkowników
+Jeśli chcesz zaimportować komentarze i użytkowników jednocześnie, współpracuj z działem wsparcia, aby zmigrować komentarze na konta odpowiednich użytkowników po zaimportowaniu użytkowników
 przez API.
 
 Podsumowując, najłatwiejsza ścieżka migracji to:
 
 1. Import komentarzy.
-   1. Awatary i inne media są migrowane automatycznie, jeśli korzystasz z Import UI w `Manage Data -> Imports`.
+   1. Awatary i inne media są migrowane automatycznie, jeśli używasz Import UI w `Manage Data -> Imports`.
 2. Konfiguracja Secure lub Simple SSO.
 3. Pozwól, aby migracja odbywała się automatycznie dla każdego użytkownika przy jego pierwszym logowaniu.
    1. Zwykle dodaje to mniej niż sekundę do czasu ładowania strony, jeśli użytkownik ma mniej niż 50 tys. komentarzy.
 
 ### Użytkownicy WordPress
-Jeśli korzystasz z naszego <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">wtyczki WordPress</a>, nie musisz pisać żadnego kodu! Po prostu przejdź do strony Admin wtyczki, kliknij SSO Settings, a następnie Enable.
+Jeśli korzystasz z naszego <a href="https://wordpress.org/plugins/fastcomments/" target="_blank">wtyczki WordPress</a>, nie musisz pisać żadnego kodu! Po prostu przejdź do strony administracyjnej wtyczki, kliknij SSO Settings, a następnie Enable.
 
-Spowoduje to uruchomienie kreatora z jednym przyciskiem, który utworzy Twój klucz API, wyśle go do Twojej instalacji WordPress i włączy SSO. Skonsolidowaliśmy to w jedno kliknięcie przycisku dla Ciebie.
+Zabierze Cię to do kreatora z jednym przyciskiem, który utworzy Twój klucz API, wyśle go do Twojej instalacji WordPress i włączy SSO. Skonsolidowaliśmy to w jedno kliknięcie przycisku dla Ciebie.
 
-Zauważ, że jeśli instalujesz wtyczkę po raz pierwszy, musisz najpierw przejść przez proces konfiguracji, zanim zobaczysz stronę admina z przyciskiem SSO Settings.
+Zauważ, że jeśli instalujesz wtyczkę po raz pierwszy, musisz najpierw przejść proces konfiguracji, zanim zobaczysz stronę administracyjną z przyciskiem SSO Settings.
 
 #### WordPress SSO - Moderatorzy
 
@@ -55,17 +55,17 @@ W przypadku integracji niestandardowych istnieją dwie opcje.
 
 ### Opcja pierwsza - Secure SSO
 
-Dzięki Secure SSO, FastComments wie, że użytkownik komentujący, głosujący i czytający komentarze jest prawdziwym użytkownikiem Twojej witryny.
+Dzięki Secure SSO, FastComments wie, że użytkownik komentujący, głosujący i czytający komentarze to prawdziwy użytkownik Twojej strony.
 
-Dopóki tworzysz prawidłowy payload, użytkownik zawsze będzie miał płynne doświadczenie komentowania.
+Dopóki tworzysz prawidłowy ładunek, użytkownik zawsze będzie miał płynne doświadczenie komentowania.
 
-W Secure SSO payload SSO jest tworzony **po stronie serwera** przy użyciu uwierzytelniania HMAC, a następnie przekazywany do widżetu **po stronie klienta**.
+W Secure SSO ładunek SSO jest tworzony **po stronie serwera** przy użyciu uwierzytelniania HMAC, a następnie przekazywany do widżetu **po stronie klienta**.
 
 W Secure SSO konto użytkownika jest **całkowicie oddzielone** od reszty bazy użytkowników FastComments. Oznacza to, że jeśli mamy dwóch partnerów,
 Firmę A i Firmę B, każda z nich może mieć użytkownika SSO o nazwie "Bob".
 
 #### Wymagania
-- Podstawowa wiedza na temat programowania backendu.
+- Podstawowa wiedza na temat programowania backendowego.
 - Podstawowa wiedza na temat pracy z tajnymi kluczami API.
 - Podstawowa wiedza na temat tworzenia API lub renderowania po stronie serwera.
 
@@ -74,20 +74,20 @@ Firmę A i Firmę B, każda z nich może mieć użytkownika SSO o nazwie "Bob".
 - Płynne doświadczenie komentowania.
 
 #### Wady
-- Wymaga programowania backendu.
+- Wymaga programowania backendowego.
 
 #### Aktualizacja danych użytkownika
 
-W Secure SSO, za każdym razem, gdy przekazujesz payload użytkownika sso, aktualizujemy jego dane użytkownika o najnowsze informacje. Na przykład, jeśli
-użytkownik ma nazwę `X`, a Ty przekażesz `Y` w payload SSO, jego nazwa użytkownika stanie się `Y`.
+W Secure SSO, za każdym razem, gdy przekazujesz ładunek użytkownika SSO, aktualizujemy jego konto o najnowsze informacje. Na przykład, jeśli
+użytkownik ma nazwę `X`, a przekażesz `Y` w ładunku SSO, jego nazwa użytkownika stanie się `Y`.
 
 Jeśli chcesz usunąć wartości za pomocą tego podejścia, ustaw je na `null` (nie `undefined`).
 
-#### Secure SSO API
+#### API Secure SSO
 
 Zapewniamy również API do interakcji z użytkownikami SSO. Zobacz [dokumentację](/guide-api.html#sso-user-structure).
 
-Zauważ, że przy korzystaniu z Secure SSO użytkownicy są automatycznie tworzeni w tle przy ładowaniu strony. Nie musisz masowo importować swoich użytkowników.
+Zauważ, że przy użyciu Secure SSO użytkownicy są automatycznie tworzeni w tle przy ładowaniu strony. Nie musisz masowo importować swoich użytkowników.
 
 ### Opcja druga - Simple SSO
 
@@ -109,8 +109,8 @@ Idealnie, Simple SSO powinno być wybierane tylko podczas tworzenia na platformi
 - Użytkownik nigdy nie podaje swojej nazwy użytkownika ani adresu e-mail.
 
 #### Wady
-- Mniej bezpieczne niż Secure SSO, ponieważ payload po stronie klienta mógłby zostać spreparowany, aby stać się dowolnym użytkownikiem.
+- Mniej bezpieczne niż Secure SSO, ponieważ ładunek po stronie klienta mógłby zostać spreparowany, aby stać się dowolnym użytkownikiem.
 
-#### Simple SSO API
+#### API Simple SSO
 
-Użytkownicy automatycznie utworzeni za pomocą przepływu Simple SSO są przechowywani jako obiekty `SSOUser`. Można nimi zarządzać i uzyskiwać do nich dostęp za pomocą API `SSOUser`. Zobacz [dokumentację](/guide-api.html#sso-user-structure).
+Użytkownicy automatycznie utworzeni w przepływie Simple SSO są przechowywani jako obiekty `SSOUser`. Można do nich uzyskać dostęp i zarządzać nimi przez API `SSOUser`. Zobacz [dokumentację](/guide-api.html#sso-user-structure).

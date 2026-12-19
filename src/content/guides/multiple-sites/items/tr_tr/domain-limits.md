@@ -1,23 +1,21 @@
-Hesabınızdaki alan adı sayısı limitini öğrenmek için [Faturalandırma Sayfası](https://fastcomments.com/auth/my-account/billing-info) adresini ziyaret edin.
+Hesabınızdaki alan adı sayısı limitini öğrenmek için [Faturalandırma Sayfası](https://fastcomments.com/auth/my-account/billing-info) sayfasını ziyaret edin.
 
 ### Fiyatlandırma
 
 Fiyatlandırma pakete göre değişir:
 
-1. FastComments Mini
-   - Paket fiyatlandırmasına dahildir. Tek site limiti vardır.
-2. FastComments Flex
-   - İlk site dahildir. Her ek site için $10/ay ücret alınır.
-3. FastComments Plus
+1. FastComments For Creators
    - Paket fiyatlandırmasına dahildir. Üç site limiti vardır.
-4. FastComments Business
+2. FastComments Flex
+   - İlk site dahildir. Her ek site için aylık 10 $ ücret alınır.
+3. FastComments Pro
    - Paket fiyatlandırmasına dahildir. On site limiti vardır.
 
-Bu limitler öncesinde kayıt olan hesaplar, paketlerinin zaten içerdiği site sayısını korur. Bu, eski FastComments for Creators ve FastComments Pro planlarını ve daha yüksek site limitiyle başlatılan Mini veya Plus aboneliklerini kapsar.
+Aralık 2026'da kısa bir süre sunulan FastComments Mini, Plus veya Business planlarındaki hesaplar, planlarına dahil olan site sayısını korur: Mini'de bir site (10 Aralık 2026'dan önce başlanan abonelikler için üç), Plus'ta üç (10 Aralık 2026'dan önce başlanan abonelikler için beş) ve Business'ta on site.
 
-### Trafik Limitleri & Alan Adları
+### Trafik Limitleri ve Alan Adları
 
-Hesabınıza beş alan adı eklenmiş, aylık beş milyon sayfa yükleme içeren bir pakette olduğunuz ve her alan adının birer milyon sayfa yüklemesine ulaştığı örnekte, aylık kotenizi karşılamış olursunuz.
+Aylık beş milyon sayfa yüklemesi olan bir katmanda olduğunuz ve hesabınıza beş alan adı eklediğiniz örnekte, her alan adı birer milyon sayfa yüklemesiyle sonuçlanırsa, aylık kotenize ulaşmış olursunuz.
 
 Özetlemek gerekirse, trafik sınırlamaları alan adı başına değil, hesap başınadır.
 

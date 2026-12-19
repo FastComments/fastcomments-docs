@@ -1,1 +1,1 @@
-Integracija FastComments LTI 1.3 je vključena v paketih Flex, Plus, Business in Pro brez dodatnih stroškov.
+Integracija FastComments LTI 1.3 je vključena v paketih Flex in Pro ter v paketih Plus in Business, brez dodatnih stroškov.

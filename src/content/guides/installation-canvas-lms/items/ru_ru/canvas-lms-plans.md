@@ -1,1 +1,1 @@
-Интеграция FastComments LTI 1.3 включена в тарифные планы Flex, Plus, Business и Pro без дополнительной оплаты.
+Интеграция FastComments LTI 1.3 включена в тарифные планы Flex и Pro, а также в планы Plus и Business, без дополнительной оплаты.

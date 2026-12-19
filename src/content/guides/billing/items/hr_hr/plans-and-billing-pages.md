@@ -1,7 +1,7 @@
 FastComments ima dvije vrste planova:
 
-- **Fiksni planovi** (`FastComments Mini`, `FastComments Plus` i `FastComments Business`). Fiksna mjesečna ili godišnja cijena s ograničenjima korištenja. Godišnje plaćanje je 15% jeftinije od mjesečnog. Računi koji su već pretplaćeni na starije planove `FastComments for Creators` i `FastComments Pro` ih zadržavaju, po istoj cijeni i ograničenjima.
-- **Flex**. Osnovan na korištenju. Plaćate ono što ste potrošili tijekom mjeseca, uz maleni mjesečni minimum. Flex se uvijek naplaćuje mjesečno i uključuje uklanjanje brendiranja.
+- **Fiksni planovi** (`FastComments For Creators` i `FastComments Pro`). Fiksna mjesečna ili godišnja cijena s ograničenjima korištenja. Godišnje plaćanje je 15% jeftinije od mjesečnog. Računi koji su pretplaćeni na `FastComments Mini`, `FastComments Plus` ili `FastComments Business`, koji su bili ponuđeni kratko vrijeme u prosincu 2026., zadržavaju ih po istoj cijeni i ograničenjima.
+- **Flex**. Osnovan na korištenju. Plaćate ono što ste koristili tijekom mjeseca, uz malu mjesečnu minimalnu naknadu. Flex se uvijek naplaćuje mjesečno i uključuje uklanjanje brendiranja.
 
 Trenutne cijene i ograničenja nalaze se na [stranici s cijenama](https://fastcomments.com/traffic-pricing), a [kalkulator cijena](https://fastcomments.com/pricing-calculator) procjenjuje Flex račun na temelju očekivanog prometa.
 
@@ -13,6 +13,6 @@ Trenutne cijene i ograničenja nalaze se na [stranici s cijenama](https://fastco
 - [Analitika naplate](https://fastcomments.com/auth/my-account/analytics/billing): korištenje u odnosu na vaša ograničenja ovog mjeseca, a na Flexu i trošak sljedećeg računa po stavkama. Pogledajte [vodič za analitiku](/guide-analytics.html#analytics-billing).
 - `Manage Credits`: prepaid kredit, obrađen u odjeljku [Krediti](#credits) u nastavku.
 
-Sve se to otvara iz `Settings` na nadzornoj ploči ili iz izbornika avatara u gornjem desnom kutu.
+Sve se to otvara iz `Settings` na nadzornoj ploči ili iz izbornika avata u gornjem desnom kutu.
 
 Plaćanja obrađuje Stripe. FastComments nikada ne pohranjuje podatke vaše kartice.

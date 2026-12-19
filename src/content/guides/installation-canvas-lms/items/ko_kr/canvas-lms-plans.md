@@ -1,1 +1,1 @@
-FastComments LTI 1.3 통합은 Flex, Plus, Business, Pro 플랜에 추가 비용 없이 포함되어 있습니다.
+FastComments LTI 1.3 통합은 Flex 및 Pro 플랜에 포함되어 있으며, Plus 및 Business 플랜에서도 추가 비용 없이 제공됩니다.

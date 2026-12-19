@@ -1,10 +1,10 @@
 Proces konfiguracji White Labeling wygląda następująco:
 
-1. Wybierz sposób rozliczania.
-   1. Z FastComments Plus, Business lub Pro płacisz stałą kwotę za określoną liczbę white labelowanych tenantów.
-   2. Z FastComments Flex płacisz za każdego tenanta oraz za jego użycie.
-   3. W obu przypadkach sam ustawiasz limity każdego tenanta.
-      1. Limity można dostosować indywidualnie dla każdego tenanta. Dodatkowo, jeśli zaktualizujesz sprzedawane pakiety, możesz to zrobić bez zakłócania cen już oferowanych istniejącym klientom.
+1. Wybierz sposób rozliczeń.
+   1. W przypadku FastComments Pro, Plus lub Business płacisz stałą kwotę za określoną liczbę white labeled tenants.
+   2. W przypadku FastComments Flex płacisz za każdego tenanta oraz za jego użycie.
+   3. W obu przypadkach to Ty ustalasz limity każdego tenanta.
+      1. Limity można dostosowywać indywidualnie dla każdego tenanta. Dodatkowo, jeśli zaktualizujesz sprzedawane pakiety, możesz to zrobić bez zakłócania cen już oferowanych istniejącym klientom.
 2. Zapoznaj się z terminologią FastComments.com:
    1. `Tenant` to "klient".
    2. `TenantUser` to administrator z zestawem uprawnień w ramach `Tenant`.

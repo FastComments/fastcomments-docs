@@ -1,9 +1,9 @@
 El proceso para configurar White Labeling es el siguiente:
 
-1. Elija cómo se manejará la facturación.
-   1. Con FastComments Plus, Business o Pro, usted paga una cantidad fija por hasta un cierto número de tenants con marca blanca.
+1. Elija cómo se gestionará la facturación.
+   1. Con FastComments Pro, Plus o Business, usted paga una cantidad fija por hasta un cierto número de tenants de marca blanca.
    2. Con FastComments Flex, usted paga por cada tenant y por el uso de ese tenant.
-   3. Usted establece los límites de cada tenant en ambos casos.
+   3. En ambos casos, usted establece los límites de cada tenant.
       1. Los límites se pueden personalizar por tenant. Además, si actualiza los paquetes que vende, puede hacerlo sin alterar los precios que ya ha proporcionado a los clientes existentes.
 2. Familiarícese con la terminología de FastComments.com:
    1. `Tenant` es un "cliente".

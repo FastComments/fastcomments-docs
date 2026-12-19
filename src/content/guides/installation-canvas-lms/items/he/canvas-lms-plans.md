@@ -1,1 +1,1 @@
-האינטגרציה של FastComments LTI 1.3 כלולה בתוכניות Flex, Plus, Business ו-Pro ללא עלות נוספת.
+אינטגרציית ה-LTI 1.3 של FastComments כלולה בתוכניות Flex ו-Pro, ובתוכניות Plus ו-Business, ללא עלות נוספת.

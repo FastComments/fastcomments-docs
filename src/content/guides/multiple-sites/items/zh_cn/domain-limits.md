@@ -1,23 +1,21 @@
-要查看您账户中域名数量的限制，请访问[账单页面](https://fastcomments.com/auth/my-account/billing-info)。
+要查询您账户中域名数量的限制，请访问[账单页面](https://fastcomments.com/auth/my-account/billing-info)。
 
 ### 定价
 
 定价因套餐而异：
 
-1. FastComments Mini
-   - 包含在套餐定价中。限制为一个站点。
-2. FastComments Flex
-   - 第一个站点包含在内。每个额外站点为 $10/月。
-3. FastComments Plus
+1. FastComments For Creators
    - 包含在套餐定价中。限制为三个站点。
-4. FastComments Business
+2. FastComments Flex
+   - 第一个站点已包含。每个额外站点为 $10/月。
+3. FastComments Pro
    - 包含在套餐定价中。限制为十个站点。
 
-在这些限制生效之前注册的账户保留其套餐原本包含的站点数量。这包括较旧的 FastComments for Creators 和 FastComments Pro 套餐，以及以更高站点限制开始的 Mini 或 Plus 订阅。
+在 2026 年 12 月短暂提供的 FastComments Mini、Plus 或 Business 套餐的账户，保留其套餐所含的站点数量：Mini 为一个站点（2026 年 12 月 10 日之前开始的订阅为三个），Plus 为三个站点（2026 年 12 月 10 日之前开始的订阅为五个），Business 为十个站点。
 
 ### 流量限制与域名
 
-举例来说，如果您所在的套餐每月有五百万次页面加载量，并且您的账户中添加了五个域名，而每个域名的页面加载量达到一百万次，那么您将达到每月配额。
+举例来说，如果您所在的套餐每月有五百万次页面加载量，并且您的账户中添加了五个域名，而每个域名的加载量最终为一百万次，那么您将达到每月配额。
 
 总而言之，流量限制是按账户计算的，而不是按域名计算的。
 
