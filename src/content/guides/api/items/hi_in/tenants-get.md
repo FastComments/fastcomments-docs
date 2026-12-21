@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'Tenant'; route = 'GET /api/v1/tenants'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Tenant'; route = 'GET /api/v1/tenants'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 यह API उन tenants को लौटाती है जो आपके tenant द्वारा प्रबंधित हैं।
 
-पेजिनेशन `skip` क्वेरी पैरामीटर द्वारा प्रदान की जाती है। Tenants `100` के पेजों में लौटाए जाते हैं, जो `signUpDate` और `id` के अनुसार क्रमबद्ध होते हैं।
+पेजिनेशन `skip` क्वेरी पैरामीटर द्वारा प्रदान की जाती है। Tenants `100` के पृष्ठों में लौटाए जाते हैं, `signUpDate` और `id` के अनुसार क्रमित।
 
-लागत लौटाए गए tenants की संख्या पर आधारित है, जो `1 credit per 10` लौटाए गए tenants के अनुसार है।
+लागत लौटाए गए tenants की संख्या पर आधारित है, प्रति `10` लौटाए गए tenants पर `1 credit`।
 
 [inline-code-attrs-start title = 'Tenant cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -12,7 +12,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenants?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-आप `Tenant` ऑब्जेक्ट्स पर `meta` पैरामीटर परिभाषित कर सकते हैं और मेल खाते tenants के लिए क्वेरी कर सकते हैं। उदाहरण के लिए, कुंजी `someKey` और meta मान `some-value` के लिए, हम इस कुंजी/मान जोड़ी के साथ एक JSON ऑब्जेक्ट बना सकते हैं और फिर इसे फ़िल्टर करने के लिए एक क्वेरी पैरामीटर के रूप में URI एनकोड कर सकते हैं:
+आप `Tenant` ऑब्जेक्ट्स पर `meta` पैरामीटर परिभाषित कर सकते हैं और मेल खाते tenants के लिए क्वेरी कर सकते हैं। उदाहरण के लिए, कुंजी `someKey` और meta मान `some-value` के लिए, हम इस कुंजी/मान जोड़ी के साथ एक JSON ऑब्जेक्ट बना सकते हैं और फिर इसे फ़िल्टर करने के लिए क्वेरी पैरामीटर के रूप में URI एनकोड कर सकते हैं:
 
 [inline-code-attrs-start title = 'Meta द्वारा Tenant क्वेरी cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή παρέχει τη δυνατότητα αντικατάστασης ενός μόνου `TenantUser`.
+Αυτή η διαδρομή παρέχει τη δυνατότητα αντικατάστασης ενός μεμονωμένου `TenantUser`.
 
-Η αντικατάσταση ενός `TenantUser` έχει τους ακόλουθους περιορισμούς:
+Η αντικατάσταση ενός `TenantUser` έχει τους εξής περιορισμούς:
 
-- Η `signUpDate` δεν μπορεί να είναι στο μέλλον.
-- Η `locale` πρέπει να είναι στη λίστα των [Υποστηριζόμενων Τοπικών Ρυθμίσεων](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- Το `username` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό είναι πρόβλημα, προτείνουμε να χρησιμοποιήσετε SSO αντί αυτού.
-- Το `email` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό είναι πρόβλημα, προτείνουμε να χρησιμοποιήσετε SSO αντί αυτού.
+- Το `signUpDate` δεν μπορεί να βρίσκεται στο μέλλον.
+- Το `locale` πρέπει να ανήκει στη λίστα των [Υποστηριζόμενων Τοπικών Ρυθμίσεων](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- Το `username` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό αποτελεί πρόβλημα, προτείνουμε τη χρήση SSO.
+- Το `email` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό αποτελεί πρόβλημα, προτείνουμε τη χρήση SSO.
 - Δεν μπορείτε να ενημερώσετε το `tenantId` ενός χρήστη.
 
-Μπορούμε να δημιουργήσουμε έναν `TenantUser` ως εξής
+Μπορούμε να δημιουργήσουμε ένα `TenantUser` ως εξής
 
-[inline-code-attrs-start title = 'Αντικατάσταση TenantUser cURL Παράδειγμα'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Αντικατάστασης TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \

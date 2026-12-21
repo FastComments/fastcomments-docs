@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API, `skip` sorgu parametresiyle sağlanan sayfalandırmayı kullanır. TenantPackages, `createdAt` ve `id`'ye göre sıralanmış olarak, `100` öğelik sayfalar halinde döndürülür.
+Bu API, `skip` sorgu parametresi ile sağlanan sayfalama kullanır. TenantPackage'ler `createdAt` ve `id`'ye göre sıralanmış şekilde `100`'lük sayfalar halinde döndürülür.
 
-Maliyet, döndürülen tenant paketlerinin sayısına göre hesaplanır; döndürülen tenant paketleri için maliyet `1 credit per 10`'dur.
+Maliyet, döndürülen tenant paketi sayısına bağlıdır ve döndürülen her `10` tenant paketi için `1 kredi` tutarındadır.
 
 [inline-code-attrs-start title = 'TenantPackage cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Sayfalandırma için atlanacak tenant paketlerinin sayısı. **/
+    /** Sayfalama için atlanacak tenant paketi sayısı. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantPackagesRequestQueryParams {
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Hata durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Hata durumunda dahil edilir. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

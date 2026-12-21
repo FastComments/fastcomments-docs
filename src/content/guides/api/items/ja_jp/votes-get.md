@@ -1,18 +1,20 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 投票は `urlId` によって取得する必要があります。
 
+コストは返される投票数に基づいており、返された投票 `1000件あたり1クレジット`、最低でも `1` クレジットがかかります。
+
 ### 投票の種類
 
-投票には3種類あります。
+投票には3つの種類があります:
 
-- 認証済み投票は対応するコメントに適用されます。これらはこのAPIを通じて作成できます。
-- 検証が**保留中**の認証済み投票であり、そのためまだコメントに適用されていません。これはユーザーが FastComments.com の *ログインして投票* 機能を使用したときに作成されます。
-- 匿名投票は対応するコメントに適用されます。これらは匿名コメントとともに作成されます。
+- 認証済み投票。対応するコメントに適用されます。このAPIを通じて作成できます。
+- 認証済み投票のうち、検証が**保留中**のため、まだコメントに適用されていないもの。これらはユーザーがFastComments.comの*ログインして投票*メカニズムを使用した際に作成されます。
+- 匿名投票。対応するコメントに適用されます。これらは匿名コメントと共に作成されます。
 
-これらは混乱を避けるためにAPIでは別々のリストで返されます。
+混乱を避けるため、これらはAPIで別々のリストとして返されます。
 
-[inline-code-attrs-start title = '投票の cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '投票のcURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test'
@@ -35,17 +37,17 @@ interface VotesResponse {
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
     /** 失敗時に含まれます。 **/
     reason?: string
-    /** 認証済みで検証済みの投票。対応するコメントに適用されます。 **/
+    /** 認可され、検証済みで、対応するコメントに適用された投票。 **/
     appliedAuthorizedVotes: Vote[]
-    /** 匿名投票。対応するコメントに適用されます。 **/
+    /** 対応するコメントに適用された匿名投票。 **/
     appliedAnonymousVotes: Vote[]
-    /** 検証が保留中の投票。まだ対応するコメントに適用されていません。 **/
+    /** 検証待ちで、まだ対応するコメントに適用されていない投票。 **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
-#### 匿名投票の注意点
+#### 匿名投票に関する注意
 
-このAPIを通じて作成された匿名投票は `appliedAuthorizedVotes` リストに表示されることに注意してください。これらはAPIで API key を使って作成されたため、承認済みと見なされます。
+このAPIを通じて作成された匿名投票は、`appliedAuthorizedVotes` リストに表示されることに注意してください。これらはAPIキーを使ってAPI経由で作成されたため、認可されたものとみなされます。
 
-`appliedAnonymousVotes` は、メールや API key などがない状態で作成された投票用の構造です。
+`appliedAnonymousVotes` 構造は、メールアドレスやAPIキーなどなしで作成された投票のためのものです。

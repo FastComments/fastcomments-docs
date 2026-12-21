@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Dohvata objave u feedu, od najnovijih. Paginacija je zasnovana na kursoru: prosledite `id` poslednje objave koju ste primili kao
+Dohvata objave u feedu, od najnovijih ka najstarijim. Paginacija je zasnovana na kursoru: prosledite `id` poslednje objave koju ste primili kao
 `afterId` da biste dobili sledeću stranicu.
 
 Košta jedan kredit na svakih deset vraćenih objava, sa minimumom od jednog kredita.

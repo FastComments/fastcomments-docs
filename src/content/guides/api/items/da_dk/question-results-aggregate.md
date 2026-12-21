@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Her sker aggregering af resultater.
+Det er her, aggregering af resultater foregår.
 
-Aggregerings-svarstrukturen er som følger:
+Aggregeringssvarens struktur er som følger:
 
 [inline-code-attrs-start title = 'QuestionResultsAggregationResult Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -26,9 +26,9 @@ interface QuestionResultsAggregationResult {
 }
 [inline-code-end]
 
-Her er query-parametrene tilgængelige for aggregering:
+Her er de query-parametre, der er tilgængelige for aggregering:
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Request Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -46,7 +46,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Her er et eksempel på en anmodning:
+Her er et eksempel på en forespørgsel:
 
 [inline-code-attrs-start title = 'QuestionResultsAggregation Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -78,7 +78,7 @@ Eksempel på svar:
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Svar Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Ydelsesbemærkninger
 
-- For en cache-miss tager aggregeringer generelt fem sekunder pr. million resultater.
-- Ellers er anmodninger konstant-tid.
+- Ved cache-miss tager aggregeringer generelt fem sekunder per million resultater.
+- Ellers er forespørgsler konstant-tid.
 
-### Caching og Omkostningsbemærkninger
+### Caching- og omkostningsbemærkninger
 
 - Når `forceRecalculate` er angivet, er omkostningen altid `10` i stedet for de normale `2`.
-- Hvis cachen udløber og data genberegnes, er omkostningen stadig en konstant `2`, hvis `forceRecalculate` ikke er angivet. Cachen udløber baseret på datasættets størrelse, der aggregeres (kan variere mellem 30 sekunder og 5 minutter).
-- Dette er for at tilskynde brug af cachen.
+- Hvis cachen udløber, og data genberegnes, er omkostningen stadig en konstant `2`, hvis `forceRecalculate` ikke er angivet. Cachen udløber baseret på størrelsen af det aggregerede datasæt (kan variere mellem 30 sekunder og 5 minutter).
+- Dette er for at incitamentere brugen af cachen.

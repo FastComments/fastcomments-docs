@@ -1,9 +1,9 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Henter opslag i et feed, nyeste først. Paginering er cursor-baseret: send `id` på det sidste opslag, du modtog, som
 `afterId` for at få den næste side.
 
-Koster én kredit per ti returnerede opslag, med et minimum på én kredit.
+Koster én credit pr. ti returnerede opslag, med et minimum på én credit.
 
 [inline-code-attrs-start title = 'FeedPost cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -16,11 +16,11 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Returner opslag efter dette opslag-id. Udelad for den første side. Fejler med pagination-id-not-found, når der ikke findes et sådant opslag. **/
+    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
     afterId?: string
-    /** Standard er 10. Maksimum 1000. **/
+    /** Defaults to 10. Maximum 1000. **/
     limit?: number
-    /** Returner kun opslag med disse tags. Gentag parameteren for mere end ét tag. **/
+    /** Only return posts with these tags. Repeat the parameter for more than one tag. **/
     tags?: string[]
 }
 [inline-code-end]
@@ -29,11 +29,11 @@ interface FeedPostsRequestQueryParams {
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** Inkluderet ved fejl. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
-    /** Inkluderet ved fejl. **/
+    /** Included on failure. **/
     reason?: string
-    /** Hvert opslag har et id i stedet for _id. **/
+    /** Each post has an id instead of _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

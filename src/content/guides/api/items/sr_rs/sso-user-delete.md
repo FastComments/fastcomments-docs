@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ова рута омогућава уклањање једног SSO корисника по његовом id-у.
+Ова рута омогућава брисање једног SSO корисника према његовом id-у.
 
-Имајте у виду да поновно учитавање видгета коментара са payload-ом за овог корисника једноставно ће поново креирати корисника без прекида.
+Имајте у виду да ће поновно учитавање виџета за коментаре са payload-ом за овог корисника једноставно поново креирати корисника без прекида.
 
-Брисање корисникових коментара је могуће помоћу `deleteComments` query параметра. Имајте у виду да ако је ово true:
+Брисање коментара корисника је могуће преко `deleteComments` query параметра. Имајте у виду да ако је ово true:
 
-1. Сви корисникови коментари биће обрисани уживо.
-2. Сви __child__ (сада сирочад) коментари биће обрисани или анонимизовани у зависности од конфигурације странице повезане са сваким коментаром. На пример, ако је режим брисања нити "anonymize", онда одговори остају, а корисникови коментари ће бити анонимизовани. Ово се примењује само када је `commentDeleteMode` `Remove` (подразумевана вредност).
+1. Сви коментари корисника биће обрисани уживо.
+2. Сви __child__ (сада сиромашни) коментари биће обрисани или анонимизирани на основу конфигурације странице повезане са сваким коментаром. На пример, ако је режим брисања нити "anonymize", одговори ће остати, а коментари корисника биће анонимизирани. Ово важи само када је `commentDeleteMode` `Remove` (подразумевана вредност).
 3. `creditsCost` постаје `2`.
 
-### Анонимизовани коментари
+### Анонимизирани коментари
 
-Можете задржати корисникове коментаре али их једноставно анонимизовати постављањем `commentDeleteMode=1`.
+Можете задржати коментаре корисника, али их једноставно анонимизирати постављањем `commentDeleteMode=1`.
 
-Ако су корисникови коментари анонимизовани онда следеће вредности се постављају на null:
+Ако су коментари корисника анонимизирани, следеће вредности се постављају на null:
 
     - commenterName
     - commenterEmail
@@ -26,20 +26,20 @@
 
 `isDeleted` и `isDeletedUser` се постављају на `true`.
 
-При рендеровању, видгет коментара ће за име корисника користити `DELETED_USER_PLACEHOLDER` (подразумевано: "[deleted]") и `DELETED_CONTENT_PLACEHOLDER` за сам коментар. Ово се може прилагодити преко корисничког интерфејса за прилагођавање видгета.
+Приликом приказивања, виџет за коментаре ће користити `DELETED_USER_PLACEHOLDER` (подразумевано: "[deleted]") за име корисника и `DELETED_CONTENT_PLACEHOLDER` за коментар. Ово се може прилагодити преко Widget Customization UI-а.
 
 ### Примери
 
-[inline-code-attrs-start title = 'Пример cURL захтева за уклањање SSO корисника'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за брисање SSOUser-а'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура захтева за уклањање SSO корисника'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура захтева за брисање SSOUser-а'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
-    Remove = 0, // подразумевано
+    Remove = 0, // default
     Anonymize = 1
 }
 
@@ -53,14 +53,14 @@ interface SSOUsersDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора за уклањање SSO корисника'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора за брисање SSOUser-а'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Укључено при неуспеху. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'user-does-not-exist'
-    /** Укључено при неуспеху. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // На успех враћамо уклоњеног корисника.
+    user?: SSOUser; // We return the removed user on success.
 }
 [inline-code-end]

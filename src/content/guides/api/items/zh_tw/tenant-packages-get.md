@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 使用分頁，透過 `skip` 查詢參數提供。TenantPackages 以每頁 `100` 筆回傳，依 `createdAt` 與 `id` 排序。
+此 API 使用分頁，由 `skip` 查詢參數提供。TenantPackages 以每頁 `100` 筆的方式返回，並按 `createdAt` 和 `id` 排序。
 
-費用依回傳的 TenantPackages 數量計算，成本為 `1 credit per 10` 回傳的 TenantPackages。
+費用取決於返回的租戶套件數量，每返回 `10` 個租戶套件收取 `1 credit`。
 
 [inline-code-attrs-start title = 'TenantPackage cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 分頁時要跳過的 tenant packages 數量。 **/
+    /** The number of tenant packages to skip for pagination. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantPackagesRequestQueryParams {
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** 僅於失敗時包含。 **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 僅於失敗時包含。 **/
+    /** Included on failure. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

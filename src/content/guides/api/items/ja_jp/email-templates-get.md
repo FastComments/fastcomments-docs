@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このAPIはページネーションを使用しており、`page` クエリパラメータで指定します。EmailTemplates は `100` 件ごとのページで返され、`createdAt` の後に `id` で並びます。
+このAPIは、`page` クエリパラメータによるページネーションを使用します。EmailTemplateは `createdAt`、続いて `id` の順にソートされ、`100` 件ずつのページで返されます。
 
-[inline-code-attrs-start title = 'EmailTemplate の cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+コストは返されたメールテンプレートの数に基づき、`10件あたり1クレジット`、最低 `1` クレジットです。
+
+[inline-code-attrs-start title = 'EmailTemplate cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/email-templates?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
@@ -13,7 +15,7 @@ curl --request GET \
 interface EmailTemplatesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 取得するページ。0から始まります。 **/
+    /** 取得するページ番号、0から開始。 **/
     page: number
 }
 [inline-code-end]

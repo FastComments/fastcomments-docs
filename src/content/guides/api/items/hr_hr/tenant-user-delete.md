@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Ova ruta omogućuje uklanjanje `TenantUser` po id-u.
+Ova ruta omogućuje uklanjanje `TenantUser` objekta prema id-u.
 
-Brisanje korisnikovih komentara moguće je putem query parametra `deleteComments`. Imajte na umu da ako je ovo true:
+Brisanje korisničkih komentara moguće je putem query parametra `deleteComments`. Imajte na umu da je ako je ovo true:
 
-1. Svi korisnikovi komentari bit će izbrisani odmah.
-2. Svi __child__ (sada siročad) komentari bit će izbrisani ili anonimizirani na temelju konfiguracije stranice povezane s pojedinim komentarom. Na primjer, ako je način brisanja threadova "anonymize", tada će odgovori ostati, a komentari korisnika će biti anonimizirani. Ovo se primjenjuje samo kada je `commentDeleteMode` `Remove` (zadana vrijednost).
-3. `creditsCost` postaje `2`.
+1. Svi korisnički komentari bit će izbrisani uživo.
+2. Svi __podređeni__ (sada siročad) komentari bit će izbrisani ili anonimizirani na temelju konfiguracije stranice povezane s each komentarom. Na primjer, ako je način brisanja niti "anonymize", odgovori će ostati, a korisnički komentari bit će anonimizirani. Ovo vrijedi samo kada je `commentDeleteMode` `Remove` (zadana vrijednost).
+3. `creditsCost` postaje `10`.
 
 ### Anonimizirani komentari
 
-Možete zadržati komentare korisnika, ali ih jednostavno anonimizirati postavljanjem `commentDeleteMode=1`.
+Možete zadržati korisničke komentare, ali ih jednostavno anonimizirati postavljanjem `commentDeleteMode=1`.
 
-Ako su komentari korisnika anonimizirani, sljedeće vrijednosti se postavljaju na null:
+Ako su korisnički komentari anonimizirani, sljedeće vrijednosti postavljaju se na null:
 
     - commenterName
     - commenterEmail
@@ -22,9 +22,9 @@ Ako su komentari korisnika anonimizirani, sljedeće vrijednosti se postavljaju n
     - mentions
     - badges
 
-`isDeleted` i `isDeletedUser` postavljeni su na `true`.
+`isDeleted` i `isDeletedUser` postavljaju se na `true`.
 
-Prilikom prikaza, widget komentara koristit će `DELETED_USER_PLACEHOLDER` (zadano: "[deleted]") za ime korisnika i `DELETED_CONTENT_PLACEHOLDER` za sadržaj komentara. To se može prilagoditi putem sučelja za prilagodbu widgeta.
+Prilikom renderiranja, widget za komentare koristit će `DELETED_USER_PLACEHOLDER` (zadano: "[deleted]") za korisničko ime i `DELETED_CONTENT_PLACEHOLDER` za komentar. Ove vrijednosti mogu se prilagoditi putem Widget Customization UI-ja.
 
 ### Primjeri
 
@@ -37,16 +37,16 @@ curl --request DELETE \
 [inline-code-attrs-start title = 'Struktura zahtjeva za uklanjanje TenantUsera'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum TenantUserCommentDeleteMode {
-    Remove = 0, // zadano
+    Remove = 0, // default
     Anonymize = 1
 }
 
 interface TenantUserDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** Možete postaviti ovo na true da biste također izbrisali komentare korisnika. To će udvostručiti trošak kredita. **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** Možete ovo postaviti prema potrebi kako biste odredili kako postupati s komentarima korisnika. **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: TenantUserCommentDeleteMode
 }
 [inline-code-end]
@@ -55,9 +55,9 @@ interface TenantUserDeleteQueryParams {
 [inline-code-start]
 interface TenantUserDeleteResponse {
     status: 'success' | 'failed'
-    /** Uključeno u slučaju neuspjeha. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'not-found' | 'unauthorized'
-    /** Uključeno u slučaju neuspjeha. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

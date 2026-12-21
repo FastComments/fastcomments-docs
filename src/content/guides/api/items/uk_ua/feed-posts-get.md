@@ -1,9 +1,9 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Отримує публікації зі стрічки, спочатку найновіші. Пагінація базується на курсорах: передайте `id` останньої отриманої публікації як
+Отримує публікації у стрічці, спочатку найновіші. Пагінація базується на курсорах: передайте `id` останньої отриманої публікації як
 `afterId`, щоб отримати наступну сторінку.
 
-Вартість — один кредит за кожні десять повернених публікацій, мінімум один кредит.
+Вартість — один кредит за кожні десять повернутих публікацій, мінімум один кредит.
 
 [inline-code-attrs-start title = 'Приклад cURL для FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

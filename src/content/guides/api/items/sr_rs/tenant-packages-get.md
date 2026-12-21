@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Овај API користи пагинацију, обезбеђену параметром упита `skip`. TenantPackages се враћају у страницама од `100`, поређани по `createdAt` и `id`.
+Овај API користи пагинацију, обезбеђену преко `skip` query параметра. TenantPackages се враћају у страницама од `100`, сортирани по `createdAt` и `id`.
 
-Трошак се заснива на броју враћених tenant packages, при чему кошта `1 кредит по 10` враћених tenant packages.
+Цена се заснива на броју враћених tenant пакета, и износи `1 кредит на 10` враћених tenant пакета.
 
 [inline-code-attrs-start title = 'TenantPackage cURL пример'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Број tenant packages које треба прескочити за пагинацију. **/
+    /** Број tenant пакета које треба прескочити за пагинацију. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantPackagesRequestQueryParams {
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају грешке. **/
+    /** Укључено у случају неуспеха. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Укључено у случају грешке. **/
+    /** Укључено у случају неуспеха. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

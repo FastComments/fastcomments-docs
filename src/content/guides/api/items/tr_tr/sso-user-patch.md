@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Bu rota, tek bir SSO kullanıcısını güncelleme olanağı sağlar.
 
@@ -26,9 +26,9 @@ interface SSOUserPatchQueryParams {
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
-    /** Hata durumunda dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
-    /** Hata durumunda dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     user?: SSOUser; // Başarı durumunda güncellenmiş kullanıcının tamamını döndürürüz.
 }

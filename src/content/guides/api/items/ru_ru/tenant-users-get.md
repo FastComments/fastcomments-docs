@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот API использует пагинацию, задаваемую параметром запроса `skip`. TenantUsers возвращаются страницами по `100`, упорядоченными по `signUpDate`, `username` и `id`.
+Этот API использует пагинацию, предоставляемую параметром запроса `skip`. TenantUsers возвращаются страницами по `100`, отсортированные по `signUpDate`, `username` и `id`.
 
-Стоимость зависит от количества возвращённых tenant users: `1 credit per 10`.
+Стоимость зависит от количества возвращённых пользователей тенанта: `1 кредит за каждые 10` возвращённых пользователей тенанта.
 
-[inline-code-attrs-start title = 'Пример cURL для TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL-запроса TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-users?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantUsersRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Количество tenant users для пропуска при пагинации. **/
+    /** Количество пользователей тенанта, которые нужно пропустить для пагинации. **/
     skip?: number
 }
 [inline-code-end]

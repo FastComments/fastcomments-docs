@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Sayfa Geçişleri'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota, bir [`POST /api/v1/pages/migrations`](#pages-migrations-post) işinden yapılan tüm göçleri tersine çevirir. Tamamlanmış göç işinden [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) ile `undoId` değerini alın. Bir `undoId` 90 gün boyunca ve yalnızca bir kez kullanılabilir.
+Bu rota, tek bir [`POST /api/v1/pages/migrations`](#pages-migrations-post) işinden yapılan tüm geçişleri geri alır. `undoId` değerini, tamamlanmış geçiş işinden [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) ile alın. Bir `undoId` 90 gün boyunca ve yalnızca bir kez kullanılabilir.
 
-Geri alma, göç gibi bir toplu iş (batch job) olarak çalışır ve yanıt, onun `batchJobId` değerini içerir. İş tamamlandığında, `pageMigrationUndoResult` şu bilgileri raporlar:
+Geri alma, geçişin kendisi gibi bir toplu iş (batch job) olarak çalışır ve yanıt, `batchJobId` değerini içerir. İş tamamlandığında, `pageMigrationUndoResult` şunları bildirir:
 
-- `restored`: göçten önceki değerlerine geri döndürülen kayıtlar.
-- `skipped`: göçten sonra değiştiği veya artık mevcut olmayan kayıtlar bırakılır. Daha sonraki bir düzenleme asla üzerine yazılmaz.
-- `notRestorable`: iki sayfa birleştirilirken veya yinelenen sayfa tepkileri kaldırılırken göç tarafından silinen kayıtlar. Bunlar geri getirilemez.
+- `restored`: geçişten önceki değerlerine geri getirilen kayıtlar.
+- `skipped`: geçişten sonra değiştikleri için veya artık mevcut olmadıkları için dokunulmayan kayıtlar. Sonraki bir düzenleme asla üzerine yazılmaz.
+- `notRestorable`: geçiş sırasında iki sayfa birleştirilirken veya yinelenen sayfa tepkileri kaldırılırken silinen kayıtlar. Bunlar geri getirilemez.
 
-Göçler, en yenisinden başlayarak tersine çevrilir, bu yüzden `a`'dan `b`'ye, ardından `b`'den `c`'ye olan bir zincir `a`'ya geri sarılır. Kısmen başarısız olan bir göç işi bile geri alınabilir; bu, başarısız olmadan önce yaptığı değişiklikleri tersine çevirir.
+Geçişler en yeniden en eskiye doğru geri alınır, yani `a`'dan `b`'ye ve ardından `b`'den `c`'ye giden bir zincir `a`'ya kadar geri sarılır. Yarıda başarısız olmuş bir geçiş işi de geri alınabilir; bu, başarısız olmadan önce yaptığı değişiklikleri geri alır.
 
-Geri almayı kuyruğa eklemek ücretsizdir. İş tamamlandığında, geri getirilen her `1000` kayıt için `1` kredi, minimum `1` kredi ücretlendirilir.
+Bir geri alma işini kuyruğa almak ücretsizdir. İş tamamlandığında, geri getirilen her `1000` kayıt için `1` kredi ücret alınır; minimum `1`'dir.
 
-[inline-code-attrs-start title = 'Sayfa Göçlerini Geri Alma cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Sayfa Geçişlerini Geri Alma cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/pages/migrations/my-undo-id/undo?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Sayfa Göçlerini Geri Alma İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Sayfa Geçişlerini Geri Alma İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface UndoPageMigrationsQueryParams {
     tenantId: string
@@ -26,19 +26,19 @@ interface UndoPageMigrationsQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Sayfa Göçlerini Geri Alma Yanıt Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Sayfa Geçişlerini Geri Alma Yanıt Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface UndoPageMigrationsResponse {
     status: 'success' | 'failed'
     /**
-     * Included on failure.
-     * undo-not-found (404): no migration has this undoId, or it is older than 90 days.
-     * already-undone (409) and undo-in-progress (409): the migration has been undone, or an undo of it is queued or running.
+     * Başarısızlık durumunda dahil edilir.
+     * undo-not-found (404): bu undoId'ye sahip bir geçiş yok veya 90 günden daha eski.
+     * already-undone (409) ve undo-in-progress (409): geçiş geri alınmış veya geri alma işlemi kuyrukta ya da çalışıyor.
      **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'undo-not-found' | 'already-undone' | 'undo-in-progress' | 'internal'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** İlerleme ve sonuç için GET /api/v1/batch-jobs/:id adresine iletin. **/
     batchJobId?: string
 }
 [inline-code-end]

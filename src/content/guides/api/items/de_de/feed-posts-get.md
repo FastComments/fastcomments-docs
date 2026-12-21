@@ -1,11 +1,11 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ruft Beiträge in einem Feed ab, neueste zuerst. Die Paginierung erfolgt cursor-basiert: Übergeben Sie die `id` des zuletzt erhaltenen Beitrags als
+Ruft Beiträge in einem Feed ab, neueste zuerst. Die Paginierung basiert auf Cursorn: Übergeben Sie die `id` des zuletzt empfangenen Beitrags als
 `afterId`, um die nächste Seite zu erhalten.
 
-Kostet ein Guthaben pro zehn zurückgegebenen Beiträgen, mindestens jedoch ein Guthaben.
+Kostet ein Guthaben pro zehn zurückgegebenen Beiträgen, mit einem Minimum von einem Guthaben.
 
-[inline-code-attrs-start title = 'FeedPost cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'FeedPost cURL-Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/feed-posts?tenantId=demo&limit=10&API_KEY=DEMO_API_SECRET'

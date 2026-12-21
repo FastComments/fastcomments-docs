@@ -1,17 +1,21 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Esta API se utiliza para obtener comentarios para mostrarlos a un usuario. Por ejemplo, filtra automáticamente
 los comentarios no aprobados o marcados como spam.
 
+El costo se basa en el número de comentarios devueltos, con un costo de `1 crédito por cada 30` comentarios devueltos, con un mínimo de `1`.
+Las solicitudes sin un `urlId`, `userId` o `hashTag` buscan en todo tu tenant y cuestan `10x` más. Por ejemplo, obtener 150 comentarios
+cuesta `5` créditos con un `urlId`, y `50` créditos solo con un `fromDate`.
+
 ### Paginación
 
-La paginación se puede hacer de dos maneras, dependiendo de los requisitos de rendimiento y del caso de uso:
+La paginación se puede realizar de dos maneras, dependiendo de los requisitos de rendimiento y el caso de uso:
 
 1. La más rápida: **Paginación Precalculada**:
-   1. Así funciona FastComments cuando utilizas nuestros widgets y clientes prediseñados.
+   1. Así funciona FastComments cuando usas nuestros widgets y clientes preconstruidos.
    2. Hacer clic en "siguiente" simplemente incrementa el número de página.
    3. Puedes pensar en esto como si se recuperara de un almacén clave-valor.
-   4. De esta manera, simplemente define un parámetro `page` que comience en `0` y una dirección de ordenación como `direction`.
+   4. De esta manera, simplemente define un parámetro `page` comenzando en `0` y una dirección de ordenación como `direction`.
    5. Los tamaños de página se pueden personalizar mediante reglas de personalización.
 2. La más flexible: **Paginación Flexible**:
    1. De esta manera puedes definir parámetros personalizados `limit` y `skip`. No pases `page`.
@@ -26,12 +30,12 @@ La paginación se puede hacer de dos maneras, dependiendo de los requisitos de r
 
 1. Al usar `Precalculated Pagination`, los comentarios se agrupan por *página* y los comentarios en hilos afectan la página general.
    1. De esta manera, los hilos se pueden determinar en el cliente basándose en `parentId`.
-   2. Por ejemplo, con una página que tiene un comentario de nivel superior y 29 respuestas, y estableciendo `page=0` en la API - obtendrás solo el comentario de nivel superior y los 29 hijos.
+   2. Por ejemplo, con una página con un comentario de nivel superior y 29 respuestas, y estableciendo `page=0` en la API - obtendrás solo el comentario de nivel superior y los 29 hijos.
 2. Al usar `Flexible Pagination`, puedes definir un parámetro `parentId`.
    1. Establece esto en null para obtener solo los comentarios de nivel superior.
    2. Luego, para ver los hilos, llama a la API de nuevo y pasa `parentId`.
    3. Una solución común es hacer una llamada a la API para los comentarios de nivel superior y luego hacer llamadas paralelas a la API para obtener los comentarios de los hijos de cada comentario.
-3. __NUEVO A partir de Feb 2023!__ Obtener como un árbol usando `&asTree=true`.
+3. __NUEVO A partir de febrero de 2023!__ Obtén como un árbol usando `&asTree=true`.
    1. Puedes pensar en esto como `Flexible Pagination as a Tree`.
    2. Solo los comentarios de nivel superior cuentan en la paginación.
    3. Establece `parentId=null` para comenzar el árbol en la raíz (debes establecer `parentId`).
@@ -42,7 +46,7 @@ La paginación se puede hacer de dos maneras, dependiendo de los requisitos de r
 
 ### Árboles Explicados
 
-Al usar `asTree`, puede ser difícil razonar sobre la paginación. Aquí hay una gráfica útil:
+Al usar `asTree`, puede ser difícil razonar sobre la paginación. Aquí tienes un gráfico útil:
 
 <div class="screenshot white-bg">
     <div class="title">Diagrama de Paginación en Árbol</div>
@@ -100,17 +104,17 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&urlId=test&API_KEY=DEMO_API_SECRET&direction=MR&skip=20&limit=10&contextUserId=my-user-id&parentId=null&asTree=true&maxTreeDepth=1&limitChildren=10'
 [inline-code-end]
 
-Sin embargo, en tu interfaz de usuario podrías necesitar saber si mostrar un botón de "mostrar respuestas" en
-cada comentario. Al obtener comentarios mediante un árbol, hay una propiedad `hasChildren` etiquetada
-en los comentarios cuando aplica.
+Sin embargo, en tu interfaz de usuario es posible que necesites saber si mostrar un botón de "mostrar respuestas" en
+cada comentario. Al obtener comentarios como un árbol, hay una propiedad `hasChildren` etiquetada
+en los comentarios cuando corresponde.
 
-### Obtener Comentarios como un Árbol, Buscando por Hashtag
+### Obtener Comentarios como un Árbol, Buscando por Hash Tag
 
-Es posible buscar por hashtag usando la API, a través de todo tu tenant (no limitado a una página, o `urlId`).
+Es posible buscar por hashtag usando la API, en todo tu tenant (no limitado a una página, o `urlId`).
 
 En este ejemplo, omitimos `urlId`, y buscamos por múltiples hashtags. La API solo devolverá comentarios que tengan todos los hashtags solicitados.
 
-[inline-code-attrs-start title = 'Comentarios Como Árbol en Contexto de Usuario, Por Hashtag'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Comentarios Como Árbol en Contexto de Usuario, Por Hash Tag'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&direction=MR&skip=20&limit=10&contextUserId=my-user-id&parentId=null&asTree=true&hashTag=TestTag&hashTag=OtherTestTag'
@@ -129,7 +133,11 @@ interface CommentsRequestQueryParams {
     userId?: string
     /** Usa esto para buscar por hashtag. Para profundizar en la intersección de múltiples hashtags, haz &hashTag=a&hashTag=b. **/
     hashTag?: string
-    /** La dirección de ordenación. Por defecto es MR (Más Relevante). Otras opciones son OF (Más Antiguos Primero) y NF (Más Nuevos Primero). **/
+    /** Solo devuelve comentarios con una fecha en o después de este tiempo, en milisegundos desde epoch. Sin urlId, userId, o hashTag el costo en créditos es 10x. **/
+    fromDate?: number
+    /** Solo devuelve comentarios con una fecha en o antes de este tiempo, en milisegundos desde epoch. Sin urlId, userId, o hashTag el costo en créditos es 10x. **/
+    toDate?: number
+    /** La dirección de ordenación. Por defecto es MR (Most Relevant). Otras opciones son OF (Oldest First) y NF (Newest First). **/
     direction?: 'MR' | 'OF' | 'NF'
     /** Paginación Precalculada: La página a obtener, comenzando con 0. Pasa -1 para todos los comentarios (hasta 250). **/
     page?: number
@@ -181,6 +189,6 @@ Para comentarios anónimos probablemente quieras pasar `anonUserId` al obtener c
 
 (!) Esto es requerido por muchas tiendas de aplicaciones, ya que los usuarios deben poder marcar contenido creado por usuarios que puedan ver, incluso si no han iniciado sesión. No hacerlo puede causar que tu aplicación sea eliminada de dicha tienda.
 
-#### Comentarios Que No Se Devuelven
+#### Comentarios que No se Devuelven
 
 Verifica que tus comentarios estén aprobados y que no sean spam.

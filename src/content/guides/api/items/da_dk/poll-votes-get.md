@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Lister de enkelte stemmer bag én afstemnings tællinger, ældste først. Én kredit pr. 100 returnerede stemmer.
 
@@ -16,7 +16,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/poll-votes?tenantId=demo&API_KEY=DEMO_API_SECRET&commentId=comment-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'PollVotes Get Forespørgselsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'PollVotes Get Request-struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetQueryParams {
     tenantId: string
@@ -28,7 +28,7 @@ interface PollVotesGetQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'PollVotes Get Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'PollVotes Get Response-struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetResponse {
     status: 'success' | 'failed'

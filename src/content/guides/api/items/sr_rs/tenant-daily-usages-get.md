@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ова рута омогућава претрагу коришћења tenant-а по години, месецу и дану. Може се вратити до 365 објеката, а трошак је 1 API кредит на сваких 10 објеката.
+Ова рута омогућава претрагу коришћења тенанта по години, месецу и дану. Може се вратити до 365 објеката, а цена је 1 API кредит на 10 објеката.
 
-Објекти одговора су сортирани по датуму када су креирани (најстарији први).
+Објекти у одговору су сортирани по датуму настанка (најстарији прво).
 
 [inline-code-attrs-start title = 'Пример cURL претраге TenantDailyUsage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,11 +15,11 @@ curl --request GET \
 interface TenantDailyUsageQueryParams {
     tenantId: string
     API_KEY: string
-    /** На основу UTC. **/
+    /** Based on UTC. **/
     yearNumber?: number
-    /** Нула-базирано. На основу UTC. **/
+    /** Zero-based. Based on UTC. **/
     monthNumber?: number
-    /** Почиње од 1. На основу UTC. **/
+    /** One-based. Based on UTC. **/
     dayNumber?: number
 }
 [inline-code-end]
@@ -28,9 +28,9 @@ interface TenantDailyUsageQueryParams {
 [inline-code-start]
 interface TenantDailyUsageResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     reason?: string
     tenantDailyUsages: TenantDailyUsage[]
 }

@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-API זה משתמש בעימוד, המסופק על ידי פרמטר השאילתה `skip`. TenantUsers מוחזרים בעמודים של `100`, מסודרים לפי `signUpDate`, `username` ו-`id`.
+API זו משתמשת בעימוד, המסופק באמצעות פרמטר השאילתה `skip`. TenantUsers מוחזרים בדפים של `100`, ממוינים לפי `signUpDate`, `username` ו-`id`.
 
-העלות מבוססת על מספר משתמשי השוכר שהוחזרו, בעלות של `1 קרדיט לכל 10` משתמשי שוכר שהוחזרו.
+העלות מבוססת על מספר משתמשי הטננט שהוחזרו, בתעריף של `1 קרדיט לכל 10` משתמשי טננט שהוחזרו.
 
 [inline-code-attrs-start title = 'דוגמת cURL ל-TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,18 +15,18 @@ curl --request GET \
 interface TenantUsersRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** The number of tenant users to skip for pagination. **/
+    /** מספר משתמשי הטננט לדילוג לצורך עימוד. **/
     skip?: number
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובה של TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUsersResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     reason?: string
     tenantUsers?: TenantUser[]
 }

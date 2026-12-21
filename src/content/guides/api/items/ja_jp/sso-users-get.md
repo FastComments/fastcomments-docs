@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは SSO ユーザーを `100` 件ずつのページで返します。ページネーションは `skip` パラメータで提供されます。ユーザーは `signUpDate` と `id` によってソートされます。
+このルートはSSOユーザーを`100`件ずつのページで返します。ページネーションは`skip`パラメーターによって提供されます。ユーザーは`signUpDate`と`id`でソートされます。
 
-[inline-code-attrs-start title = 'SSOUsers cURL の例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+コストは返されたSSOユーザーの数に基づき、`30ユーザーごとに1クレジット`、最低`1`クレジットです。
+
+[inline-code-attrs-start title = 'SSOUsers cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'

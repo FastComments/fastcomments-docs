@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Wyświetla poszczególne głosy stojące za liczbami jednej ankiety, najstarsze najpierw. Jeden kredyt za każde 100 zwróconych głosów.
+Wyświetla poszczególne głosy stojące za wynikami jednej ankiety, od najstarszych. Jeden kredyt za każde 100 zwróconych głosów.
 
-Ankieta należy do komentarza, więc głosy są odczytywane jedną ankietę na raz i wymaga się `commentId`. Można dodatkowo zawęzić
-przy pomocy `voterId`, aby sprawdzić, jak zagłosowała konkretna osoba, lub przy pomocy `optionId`, aby wylistować wszystkich, którzy wybrali daną opcję.
+Ankieta należy do komentarza, więc głosy są odczytywane dla jednej ankiety naraz, a `commentId` jest wymagane. Możesz zawęzić wyniki
+za pomocą `voterId`, aby sprawdzić, jak głosowała jedna osoba, lub za pomocą `optionId`, aby wyświetlić wszystkich, którzy wybrali daną opcję.
 
 Maksymalnie 1000 głosów jest zwracanych na jedno wywołanie. Użyj `skip`, aby stronicować dalej.
 
-Ustawienie `privacy` ankiety jest respektowane: głosy w anonimowej ankiecie nie mogą być odczytane, a żądanie kończy się niepowodzeniem
-z kodem `poll-anonymous`. Zobacz strukturę `PollVote` po szczegóły.
+Ustawienie `privacy` ankiety jest respektowane: głosów w anonimowej ankiecie nie można odczytać, a żądanie kończy się błędem
+`poll-anonymous`. Szczegóły znajdziesz w strukturze `PollVote`.
 
-[inline-code-attrs-start title = 'Przykład cURL Pobierania PollVotes'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład cURL dla PollVotes Get'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/poll-votes?tenantId=demo&API_KEY=DEMO_API_SECRET&commentId=comment-id'
@@ -32,9 +32,9 @@ interface PollVotesGetQueryParams {
 [inline-code-start]
 interface PollVotesGetResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-comment-id' | 'poll-not-found' | 'poll-anonymous'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
     pollVotes: PollVote[]
 }
@@ -42,11 +42,11 @@ interface PollVotesGetResponse {
 
 ### Zliczanie głosów na opcję
 
-Nie musisz sumować ich, aby uzyskać wyniki – ankieta posiada własne liczniki. Zamiast tego odczytaj ankietę za pomocą
-`GET /api/v1/polls/:commentId`, i użyj tego API, gdy potrzebujesz wiedzieć, kto zagłosował.
+Nie musisz ich sumować, aby uzyskać wyniki - ankieta przechowuje własne liczniki. Odczytaj ankietę za pomocą
+`GET /api/v1/polls/:commentId` i używaj tego API, gdy potrzebujesz wiedzieć, kto głosował.
 
 ### Każda ankieta na stronie
 
-Nie ma listy głosów obejmującej całą stronę. Aby sporządzić raport dla całej strony, pobierz jej komentarze za pomocą
-`GET /api/v1/comments`, które zwracają ankietę każdego komentarza oraz jej liczniki, a następnie odczytaj głosy dla
+Nie ma listy głosów dla całej strony. Aby raportować dla całej strony, pobierz jej komentarze za pomocą
+`GET /api/v1/comments`, które zwracają ankietę każdego komentarza wraz z jego licznikami, a następnie odczytaj głosy dla
 ankiet, które Cię interesują.

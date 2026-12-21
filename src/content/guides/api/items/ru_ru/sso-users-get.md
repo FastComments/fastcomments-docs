@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот маршрут возвращает SSO пользователей страницами по `100`. Пагинация осуществляется с помощью параметра `skip`. Пользователи сортируются по их `signUpDate` и `id`.
+Этот маршрут возвращает SSO-пользователей страницами по `100`. Пагинация осуществляется с помощью параметра `skip`. Пользователи сортируются по `signUpDate` и `id`.
 
-[inline-code-attrs-start title = 'Пример cURL запроса SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Стоимость зависит от количества возвращённых SSO-пользователей: `1 кредит за каждые 30` возвращённых SSO-пользователей, минимум `1`.
+
+[inline-code-attrs-start title = 'Пример cURL-запроса SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -21,9 +23,9 @@ interface SSOUsersRequestQueryParams {
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     reason?: string
     users: SSOUser[]
 }

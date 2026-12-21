@@ -1,18 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Dette API aggregerer dokumenter ved at gruppere dem (hvis groupBy er provided) og anvende flere operationer. Forskellige operationer (f.eks. sum, countDistinct, avg osv.) understøttes.
+Denne API aggregerer dokumenter ved at gruppere dem (hvis groupBy er angivet) og anvende flere operationer.
+Forskellige operationer (f.eks. sum, countDistinct, avg osv.) understøttes.
 
-Omkostningen er **variabel**. Hver 500 scannede objekter koster 1 API-kredit.
+Omkostningerne er **variable**. Hver 500 scannede objekter koster 1 API-kredit.
 
-Den maksimale hukommelsesbrug tilladt pr. API-kald er som standard 64MB, og som standard må du kun have én aggregation kørende ad gangen. Hvis du sender flere aggregationer samtidig, vil de blive sat i kø og kørt i den rækkefølge, de blev sendt. Ventende aggregationer vil vente maksimalt 60 sekunder; derefter vil anmodningen timeoute. Individuelle aggregationer kan køre i op til 5 minutter.
+Den maksimale tilladte hukommelsesbrug pr. API-kald er som standard 64MB, og som standard kan du kun have én aggregation kørende ad gangen. Hvis du indsender flere
+aggregationer samtidigt, vil de blive sat i kø og kørt i den rækkefølge, de blev indsendt. Ventende aggregationer venter i maksimalt 60 sekunder, derefter
+tidsudløber anmodningen. Individuelle aggregationer kan køre i op til 5 minutter.
 
-Hvis du har managed tenants, kan du aggregere alle child tenant resources i ét kald ved at angive query-parameteren `parentTenantId`.
+Hvis du har administrerede tenants, kan du aggregere alle under-tenant-ressourcer i ét kald ved at sende `parentTenantId` som query-param.
 
 ## Eksempler
 
 ### Eksempel: Tæl unikke
 
-[inline-code-attrs-start title = 'cURL-eksempel: Antal unikke værdier'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tæl unikke værdier cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -23,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Svar: Antal unikke værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på tælling af unikke værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -48,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Eksempel: Antal distinkte
+### Eksempel: Tæl distinkte
 
-[inline-code-attrs-start title = 'cURL-eksempel: Antal distinkte værdier'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tæl distinkte værdier cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -63,7 +66,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Antal distinkte værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på tælling af distinkte værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -77,9 +80,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Sum af værdier for flere felter
+### Eksempel: Sum af værdier fra flere felter
 
-[inline-code-attrs-start title = 'cURL-eksempel: Sum af værdier'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Sum af værdier cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -92,7 +95,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Sum af værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på sum af værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -106,9 +109,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Gennemsnit af værdier for flere felter
+### Eksempel: Gennemsnit af værdier fra flere felter
 
-[inline-code-attrs-start title = 'cURL-eksempel: Gennemsnit af værdier'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Gennemsnit af værdier cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -121,7 +124,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Gennemsnit af værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på gennemsnit af værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -135,9 +138,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Min/Max for flere felter
+### Eksempel: Min/Maks-værdier fra flere felter
 
-[inline-code-attrs-start title = 'cURL-eksempel: Min/max-værdier'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Min/Maks-værdier cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -152,7 +155,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Min/max-værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på min/maks-værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -168,9 +171,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Tæl unikke værdier for flere felter
+### Eksempel: Tæl unikke værdier fra flere felter
 
-[inline-code-attrs-start title = 'cURL-eksempel: Antal unikke værdier'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tæl unikke værdier cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -183,7 +186,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Antal unikke værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på tælling af unikke værdier'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -206,9 +209,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Oprettelse af forespørgsel
+### Eksempel: Eksempel på oprettelse af query
 
-[inline-code-attrs-start title = 'cURL-eksempel: Oprettelse af forespørgsel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Oprettelse af query cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -225,7 +228,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Oprettelse af forespørgsel'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på oprettelse af query'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -239,9 +242,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Tæl kommentarer, der venter på gennemgang
+### Eksempel: Tæl kommentarer der afventer gennemgang
 
-[inline-code-attrs-start title = 'cURL-eksempel: Tæl kommentarer, der venter på gennemgang'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tæl kommentarer der afventer gennemgang cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -256,7 +259,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Tæl kommentarer, der venter på gennemgang'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på tælling af kommentarer der afventer gennemgang'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -267,9 +270,9 @@ Svar:
 }
 [inline-code-end]
 
-### Eksempel: Opdeling af godkendte, gennemgåede og spam-kommentarer
+### Eksempel: Fordeling af godkendte, gennemgåede og spam-kommentarer
 
-[inline-code-attrs-start title = 'cURL-eksempel: Opdeling af kommentarer'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Fordeling af kommentarer cURL-eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -283,7 +286,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Svar:
 
-[inline-code-attrs-start title = 'Svar: Opdeling af kommentarer'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svar på fordeling af kommentarer'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -300,7 +303,7 @@ Svar:
 
 ### Strukturer
 
-[inline-code-attrs-start title = 'Struktur for aggregationsanmodning'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktur for Aggregate-anmodning'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
@@ -310,7 +313,7 @@ export interface AggregationOperation {
     field: string;
     /** Typen af operation */
     op: AggregationOpType;
-    /** Valgfrit alias for output; hvis ikke angivet, beregnes et standardalias */
+    /** Valgfrit alias for outputtet; hvis det ikke er angivet, beregnes et standardalias */
     alias?: string;
     expandArray?: boolean;
 }
@@ -344,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktur for aggregationssvar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktur for Aggregate-svar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

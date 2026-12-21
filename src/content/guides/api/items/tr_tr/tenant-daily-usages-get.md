@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota, bir tenant'ın kullanımını yıl, ay ve güne göre aramaya olanak tanır. En fazla 365 nesne döndürülebilir ve maliyet 10 nesne için 1 API kredisi.
+Bu rota, bir kiracının (tenant) kullanımını yıl, ay ve güne göre aramayı sağlar. En fazla 365 nesne döndürülebilir ve maliyet her 10 nesne için 1 api kredisidir.
 
-Yanıt nesneleri oluşturuldukları tarihe göre sıralanır (en eski önce).
+Yanıt nesneleri, oluşturuldukları tarihe göre sıralanır (en eskisi önce).
 
 [inline-code-attrs-start title = 'TenantDailyUsage Arama cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,11 +15,11 @@ curl --request GET \
 interface TenantDailyUsageQueryParams {
     tenantId: string
     API_KEY: string
-    /** UTC'ye göre. **/
+    /** UTC esas alınır. **/
     yearNumber?: number
-    /** Sıfır tabanlı. UTC'ye göre. **/
+    /** Sıfır tabanlıdır. UTC esas alınır. **/
     monthNumber?: number
-    /** Bir tabanlı. UTC'ye göre. **/
+    /** Bir tabanlıdır. UTC esas alınır. **/
     dayNumber?: number
 }
 [inline-code-end]

@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ovaj endpoint omogućava ažuriranje jednog SSO korisnika.
+Ova ruta omogućava ažuriranje jednog SSO korisnika.
 
 [inline-code-attrs-start title = 'Primer cURL zahteva za ažuriranje SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Kada se promeni email ili korisničko ime, možete ovo postaviti na true da biste takođe ažurirali komentare korisnika. Ovo će udvostručiti trošak kredita. **/
+    /** Kada se promeni email ili username, možete postaviti ovo na true da biste ažurirali i korisničke komentare. To udvostručuje cenu u kreditima. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]

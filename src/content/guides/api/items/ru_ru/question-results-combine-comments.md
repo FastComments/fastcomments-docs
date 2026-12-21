@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Здесь происходит объединение результатов с комментариями. Полезно, например, для создания графика «недавних положительных и отрицательных комментариев» для продукта.
+Здесь происходит объединение результатов с комментариями. Полезно, например, для создания графика «недавние положительные и отрицательные комментарии» для продукта.
 
 Вы можете выполнять поиск по диапазону значений (включительно), по одному или нескольким вопросам, а также по начальной дате (включительно).
 
@@ -33,14 +33,14 @@ interface QuestionResultsCombinedWithCommentsResponse {
 }
 [inline-code-end]
 
-Вот параметры запроса, доступные для агрегации:
+Ниже приведены параметры запроса, доступные для агрегации:
 
 [inline-code-attrs-start title = 'Структура запроса QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Вы можете агрегировать результаты по одному или нескольким вопросам. **/
+    /** Вы можете агрегировать результаты для одного или нескольких вопросов. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -100,9 +100,9 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Включается при ошибке. **/
+    /** Включается при сбое. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включается при ошибке. **/
+    /** Включается при сбое. **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
@@ -111,5 +111,5 @@ interface QuestionResultsCombineCommentsResponse {
 ### Примечания о кэшировании и стоимости
 
 - Если указан параметр `forceRecalculate`, стоимость всегда составляет `10` вместо обычных `2`.
-- Если кэш истёк и данные пересчитываются, стоимость остаётся постоянной — `2`, если `forceRecalculate` не указан.
+- Если кэш истёк и данные пересчитываются, стоимость по-прежнему остаётся фиксированной `2`, если `forceRecalculate` не указан.
 - Это сделано для стимулирования использования кэша.

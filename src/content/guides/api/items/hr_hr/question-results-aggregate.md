@@ -1,34 +1,34 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Ovdje se vrši agregacija rezultata.
+Ovdje se provodi agregacija rezultata.
 
 Struktura odgovora agregacije je sljedeća:
 
 [inline-code-attrs-start title = 'Struktura QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** Mapa vrijednosti na broj pojavljivanja te vrijednosti za trenutnu točku podataka (grupa po datumu ili stranica). **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Napomena - null je kada timeBucket nije specificiran. **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** Ukupan broj rezultata koji su agregirani. **/
+    /** Ukupan broj agregiranih rezultata. **/
     total: number
-    /** Dobiveni ponderirani prosjek. To je float, obično s dvije decimale ili manje. **/
+    /** Rezultirajući težinski prosjek. To je decimalni broj, obično s dva ili manje decimale. **/
     average: number
-    /** Datum u obliku stringa koji predstavlja kada su ovi podaci izračunati, budući da mogu doći iz cachea. **/
+    /** Datumski niz koji predstavlja kada su ti podaci izračunati, budući da mogu doći iz predmemorije. **/
     createdAt: string
 }
 [inline-code-end]
 
-Ovdje su dostupni parametri upita za agregaciju:
+Evo parametara upita dostupnih za agregaciju:
 
-[inline-code-attrs-start title = 'Struktura zahtjeva QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionResultsAggregation zahtjeva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -37,11 +37,11 @@ interface QuestionResultsAggregateRequestQueryParams {
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Agregiraj za određenu stranicu. **/
+    /** Agregacija za određenu stranicu. **/
     urlId?: string
-    /** Agregiraj za određenog korisnika. **/
+    /** Agregacija za određenog korisnika. **/
     userId?: string
-    /** Prisilno ponovno izračunaj sada i ažuriraj predmemoriju. **/
+    /** Forsiraj ponovni izračun sada i ažuriraj predmemoriju. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -82,9 +82,9 @@ Primjer odgovora:
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Uključeno pri neuspjehu. **/
+    /** Uključeno u slučaju neuspjeha. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Uključeno pri neuspjehu. **/
+    /** Uključeno u slučaju neuspjeha. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Napomene o performansama
 
-- Ako nema u cacheu (cache miss), agregacije obično traju pet sekundi po milijunu rezultata.
-- U suprotnom, zahtjevi se izvršavaju u konstantnom vremenu.
+- U slučaju promašaja predmemorije, agregacije općenito traju pet sekundi po milijunu rezultata.
+- Inače, zahtjevi su konstantnog vremena izvršavanja.
 
-### Napomene o keširanju i troškovima
+### Napomene o predmemoriji i trošku
 
-- Kada je `forceRecalculate` naveden, trošak je uvijek `10`, umjesto uobičajenih `2`.
-- Ako cache istekne i podaci se ponovno izračunaju, trošak je i dalje konstantan `2` ako `forceRecalculate` nije naveden. Cache istječe ovisno o veličini prikupljenog skupa podataka (može varirati između 30 sekundi i 5 minuta).
-- Ovo služi kao poticaj za korištenje cachea.
+- Kada je naveden `forceRecalculate`, trošak je uvijek `10`, umjesto uobičajenih `2`.
+- Ako predmemorija istekne i podaci se ponovno izračunaju, trošak je i dalje konstantnih `2` ako `forceRecalculate` nije naveden. Predmemorija istječe na temelju veličine agregiranog skupa podataka (može varirati između 30 sekundi i 5 minuta).
+- To je kako bi se potaknulo korištenje predmemorije.

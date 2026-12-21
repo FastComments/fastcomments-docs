@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API, bir kiracı için tüm `DomainConfig` nesnelerini getirme yeteneği sağlar.
+Bu API, bir kiracı (tenant) için tüm `DomainConfig` nesnelerini getirme yeteneği sağlar.
+
+Maliyet, döndürülen alan yapılandırması sayısına bağlıdır; döndürülen her `1000 alan yapılandırması` için `1 kredi` olmak üzere, minimum `1` kredi ücretlendirilir.
 
 [inline-code-attrs-start title = 'DomainConfig GET cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -20,9 +22,9 @@ interface GetDomainConfigsRequestQueryParams {
 [inline-code-start]
 interface GetDomainConfigsResponse {
     status: 'success' | 'failed'
-    /** Hata durumunda dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Hata durumunda dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     /** Yapılandırmalar! **/
     configurations: DomainConfig[] | null

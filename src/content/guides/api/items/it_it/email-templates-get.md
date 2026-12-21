@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Questa API utilizza la paginazione, fornita dal parametro di query `page`. Gli EmailTemplates vengono restituiti in pagine da `100`, ordinati per `createdAt` e poi per `id`.
+Questa API utilizza la paginazione, fornita dal parametro di query `page`. Gli EmailTemplate vengono restituiti in pagine di `100`, ordinati per `createdAt` e poi per `id`.
 
-[inline-code-attrs-start title = 'Esempio cURL per EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Il costo si basa sul numero di modelli email restituiti, con un costo di `1 credito ogni 10` modelli email restituiti, con un minimo di `1`.
+
+[inline-code-attrs-start title = 'Esempio cURL di EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/email-templates?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della richiesta EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della Richiesta EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface EmailTemplatesRequestQueryParams {
     tenantId: string
@@ -18,7 +20,7 @@ interface EmailTemplatesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della risposta EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della Risposta EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface EmailTemplatesResponse {
     status: 'success' | 'failed'

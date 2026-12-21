@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'Tenant'; route = 'GET /api/v1/tenants'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Tenant'; route = 'GET /api/v1/tenants'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-To API zwraca tenantów, którymi zarządza Twój tenant.
+To API zwraca dzierżawców (tenants) zarządzanych przez Twoją dzierżawę.
 
-Paginacja jest realizowana za pomocą parametru zapytania `skip`. Tenanci są zwracani stronami po `100`, posortowane według `signUpDate` i `id`.
+Paginacja jest zapewniana za pomocą parametru zapytania `skip`. Dzierżawy są zwracane w stronach po `100`, posortowane według `signUpDate` oraz `id`.
 
-Koszt jest naliczany na podstawie liczby zwróconych tenantów, wynosząc `1 credit per 10` zwróconych tenantów.
+Koszt zależy od liczby zwróconych dzierżaw i wynosi `1 kredyt za 10` zwróconych dzierżaw.
 
 [inline-code-attrs-start title = 'Przykład cURL dla Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -12,9 +12,10 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenants?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-Możesz zdefiniować parametry `meta` na obiektach `Tenant` i wyszukiwać pasujących tenantów. Na przykład, dla klucza `someKey` i wartości meta `some-value`, możemy skonstruować obiekt JSON z tą parą klucz/wartość, a następnie zakodować go do URI jako parametr zapytania, aby przefiltrować:
+Możesz definiować parametry `meta` na obiektach `Tenant` i wyszukiwać pasujące dzierżawy. Na przykład dla klucza `someKey` i wartości meta `some-value` możemy
+zbudować obiekt JSON z tą parą klucz/wartość, a następnie zakodować go w URI jako parametr zapytania do filtrowania:
 
-[inline-code-attrs-start title = 'Przykład cURL zapytania Tenant według meta'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład cURL wyszukiwania Tenant po meta'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenants?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET&meta=%7B%22someKey%22%3A%22some-value%22%7D'
@@ -25,9 +26,9 @@ curl --request GET \
 interface TenantsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Liczba tenantów do pominięcia w paginacji. **/
+    /** Liczba dzierżaw do pominięcia w paginacji. **/
     skip?: number
-    /** Filtrowanie według parametrów meta. **/
+    /** Filtruj po parametrach meta. **/
     meta?: string
 }
 [inline-code-end]
@@ -36,9 +37,9 @@ interface TenantsRequestQueryParams {
 [inline-code-start]
 interface TenantsResponse {
     status: 'success' | 'failed'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     reason?: string
     tenants?: Tenant[]
 }

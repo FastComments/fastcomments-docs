@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-C'est ici que l'agrégation des résultats se produit.
+C'est ici que s'effectue l'agrégation des résultats.
 
-La structure de réponse d'agrégation est la suivante:
+La structure de la réponse d'agrégation est la suivante :
 
 [inline-code-attrs-start title = 'Structure de QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -26,9 +26,9 @@ interface QuestionResultsAggregationResult {
 }
 [inline-code-end]
 
-Voici les paramètres de requête disponibles pour l'agrégation:
+Voici les paramètres de requête disponibles pour l'agrégation :
 
-[inline-code-attrs-start title = 'Structure de Requête de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la requête QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -46,7 +46,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Voici un exemple de requête:
+Voici un exemple de requête :
 
 [inline-code-attrs-start title = 'Exemple de QuestionResultsAggregation'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -54,9 +54,9 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
 [inline-code-end]
 
-Exemple de réponse:
+Exemple de réponse :
 
-[inline-code-attrs-start title = 'Exemple de Réponse de QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple de réponse de QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,7 +78,7 @@ Exemple de réponse:
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Réponse de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la réponse de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
@@ -90,13 +90,13 @@ interface QuestionResultsAggregationResponse {
 }
 [inline-code-end]
 
-### Notes de Performance
+### Notes sur les performances
 
-- Pour un échec de cache, les agrégations prennent généralement cinq secondes par million de résultats.
-- Sinon, les requêtes sont en temps constant.
+- En cas d'absence dans le cache, les agrégations prennent généralement cinq secondes par million de résultats.
+- Sinon, les requêtes s'exécutent en temps constant.
 
-### Notes sur le Cache et les Coûts
+### Notes sur le cache et le coût
 
-- Lorsque `forceRecalculate` est spécifié, le coût est toujours `10`, au lieu du `2` normal.
-- Si le cache expire et que les données sont recalculées, le coût reste un constant `2` si `forceRecalculate` n'est pas spécifié. Le cache expire en fonction de la taille de l'ensemble de données agrégé (peut varier entre 30 secondes et 5 minutes).
-- Ceci est pour encourager l'utilisation du cache.
+- Lorsque `forceRecalculate` est spécifié, le coût est toujours de `10`, au lieu du coût normal de `2`.
+- Si le cache expire et que les données sont recalculées, le coût reste constant à `2` si `forceRecalculate` n'est pas spécifié. Le cache expire en fonction de la taille du jeu de données agrégé (cela peut varier entre 30 secondes et 5 minutes).
+- Ceci vise à encourager l'utilisation du cache.

@@ -1,9 +1,9 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Recupera i post di un feed, dal più recente al più vecchio. La paginazione è basata su cursor: passa l'`id` dell'ultimo post ricevuto come
 `afterId` per ottenere la pagina successiva.
 
-Costa un credito ogni dieci post restituiti, con un minimo di un credito.
+Il costo è di un credito ogni dieci post restituiti, con un minimo di un credito.
 
 [inline-code-attrs-start title = 'Esempio cURL di FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

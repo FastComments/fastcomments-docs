@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Esta API fornece a capacidade de recuperar todos os objetos `DomainConfig` de um tenant.
+Esta API fornece a capacidade de buscar todos os objetos `DomainConfig` de um tenant.
 
-[inline-code-attrs-start title = 'Exemplo cURL GET de DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+O custo é baseado no número de configurações de domínio retornadas, custando `1 crédito por 1000` configurações de domínio retornadas, com um mínimo de `1`.
+
+[inline-code-attrs-start title = 'Exemplo de requisição GET cURL para DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Requisição GET de DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da requisição GET de DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsRequestQueryParams {
     tenantId: string
@@ -16,7 +18,7 @@ interface GetDomainConfigsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Resposta GET de DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da resposta GET de DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsResponse {
     status: 'success' | 'failed'

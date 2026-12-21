@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ovaj API koristi paginaciju, koju pruža query parametar `skip`. Moderatori se vraćaju u stranicama po `100`, poredani po `createdAt` i `id`.
+Ovaj API koristi paginaciju, koju omogućuje `skip` query parametar. Moderatori se vraćaju u stranicama od `100`, sortirani po `createdAt` i `id`.
 
-Trošak se temelji na broju vraćenih moderatora, iznosi `1 credit per 10` vraćenih moderatora.
+Cijena se temelji na broju vraćenih moderatora, i iznosi `1 kredit na 10` vraćenih moderatora.
 
-[inline-code-attrs-start title = 'Primjer cURL zahtjeva za Moderator'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primjer cURL zahtjeva za moderatore'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/moderators?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahtjeva za Moderator'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahtjeva za moderatore'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface ModeratorsRequestQueryParams {
     tenantId: string
@@ -20,7 +20,7 @@ interface ModeratorsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora za Moderator'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora za moderatore'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface ModeratorsResponse {
     status: 'success' | 'failed'

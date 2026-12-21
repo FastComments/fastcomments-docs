@@ -1,18 +1,20 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Голоса должны извлекаться по `urlId`.
+Голоса должны запрашиваться по `urlId`.
+
+Стоимость зависит от количества возвращённых голосов: `1 кредит за 1000` возвращённых голосов, минимум `1`.
 
 ### Типы голосов
 
 Существует три типа голосов:
 
-- Авторизованные голоса, которые применяются к соответствующему комментарию. Вы можете создавать их через этот API.
-- Авторизованные голоса, которые **в ожидании подтверждения**, и поэтому ещё не применены к комментарию. Они создаются, когда пользователь использует FastComments.com *вход для голосования*.
-- Анонимные голоса, которые применяются к соответствующему комментарию. Они создаются вместе с анонимными комментариями.
+- Аутентифицированные голоса, которые применяются к соответствующему комментарию. Вы можете создавать их через этот API.
+- Аутентифицированные голоса, которые **ожидают** проверки и поэтому ещё не применены к комментарию. Они создаются, когда пользователь использует механизм *login to vote* на FastComments.com.
+- Анонимные голоса, которые применяются к соответствующему комментарию. Они создаются вместе с анонимным комментированием.
 
-Они возвращаются в отдельных списках в API для уменьшения путаницы.
+Они возвращаются в отдельных списках API, чтобы избежать путаницы.
 
-[inline-code-attrs-start title = 'Пример cURL-запроса голосов'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример запроса голосов через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test'
@@ -31,21 +33,21 @@ interface VotesRequestQueryParams {
 [inline-code-start]
 interface VotesResponse {
     status: 'success' | 'failed'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     reason?: string
-    /** Авторизованные, подтверждённые голоса, применённые к соответствующим комментариям. **/
+    /** Authorized, verified votes, applied to their corresponding comments. **/
     appliedAuthorizedVotes: Vote[]
-    /** Анонимные голоса, применённые к соответствующим комментариям. **/
+    /** Anonymous votes, applied to their corresponding comments. **/
     appliedAnonymousVotes: Vote[]
-    /** Голоса, ожидающие проверки, ещё не применённые к соответствующим комментариям. **/
+    /** Votes pending verification, not yet applied to their corresponding comments. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
-#### Примечания по анонимным голосам
+#### Примечания об анонимных голосах
 
-Обратите внимание, что анонимные голоса, созданные через этот API, будут появляться в списке `appliedAuthorizedVotes`. Они считаются авторизованными, поскольку были созданы через API с использованием API-ключа.
+Обратите внимание, что анонимные голоса, созданные через этот API, появятся в списке `appliedAuthorizedVotes`. Они считаются авторизованными, так как были созданы через API с использованием API-ключа.
 
-Структура `appliedAnonymousVotes` предназначена для голосов, созданных без электронной почты, API-ключа и т.д.
+Структура `appliedAnonymousVotes` предназначена для голосов, созданных без email, API-ключа и т.д.

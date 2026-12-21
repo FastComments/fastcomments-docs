@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Busca as publicações de um feed, das mais recentes para as mais antigas. A paginação é baseada em cursor: passe o `id` da última publicação que você recebeu como
+Busca as publicações de um feed, da mais recente para a mais antiga. A paginação é baseada em cursor: passe o `id` da última publicação recebida como
 `afterId` para obter a próxima página.
 
 Custa um crédito a cada dez publicações retornadas, com um mínimo de um crédito.
@@ -11,29 +11,29 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/feed-posts?tenantId=demo&limit=10&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Requisição FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da requisição FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
+    /** Retorna as publicações após este id de publicação. Omita para a primeira página. Falha com pagination-id-not-found quando não existe tal publicação. **/
     afterId?: string
-    /** Defaults to 10. Maximum 1000. **/
+    /** O padrão é 10. Máximo de 1000. **/
     limit?: number
-    /** Only return posts with these tags. Repeat the parameter for more than one tag. **/
+    /** Retorna apenas publicações com estas tags. Repita o parâmetro para mais de uma tag. **/
     tags?: string[]
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Resposta FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da resposta FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Incluído em caso de falha. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
-    /** Included on failure. **/
+    /** Incluído em caso de falha. **/
     reason?: string
-    /** Each post has an id instead of _id. **/
+    /** Cada publicação tem um id em vez de _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

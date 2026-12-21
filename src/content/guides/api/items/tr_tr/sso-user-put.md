@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota tek bir SSO kullanıcısını güncelleme yeteneği sağlar.
+Bu rota, tek bir SSO kullanıcısını güncelleme olanağı sağlar.
 
 [inline-code-attrs-start title = 'SSOUser Güncelleme cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -22,7 +22,7 @@ Bu örnekte erişim kontrolü için `groupIds` belirtiyoruz, ancak bu isteğe ba
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** E-posta veya kullanıcı adı değiştirildiğinde, kullanıcının yorumlarını da güncellemek için bunu 'true' olarak ayarlayabilirsiniz. Bu kredi maliyetini iki katına çıkaracaktır. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -31,10 +31,10 @@ interface SSOUserPutQueryParams {
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-exists'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // Başarı durumunda güncellenen kullanıcıyı döndürürüz.
+    user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]

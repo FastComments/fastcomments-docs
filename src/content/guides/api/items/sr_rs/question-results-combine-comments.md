@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Овде се врши комбиновање резултата са коментарима. Корисно је, на пример, за креирање графикона „скорашњи позитивни и негативни коментари" за производ.
+Овде се врши комбиновање резултата са коментарима. Корисно, на пример, за креирање графикона „скорашњи позитивни и негативни коментари" за производ.
 
-Можете претраживати помоћу опсега вредности (укључиво), једног или више питања, као и помоћу почетног датума (укључиво).
+Можете претраживати преко опсега вредности (укључиво), једног или више питања, и преко почетног датума (укључиво).
 
 Структура одговора је следећа:
 
-[inline-code-attrs-start title = 'Структура QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SimpleComment {
     id: string
@@ -33,7 +33,7 @@ interface QuestionResultsCombinedWithCommentsResponse {
 }
 [inline-code-end]
 
-Ево параметара упита доступних за агрегацију:
+Ево доступних параметара упита за агрегацију:
 
 [inline-code-attrs-start title = 'Структура захтева QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

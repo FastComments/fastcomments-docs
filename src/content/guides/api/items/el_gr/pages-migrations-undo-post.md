@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή αντιστρέφει κάθε μετανάστευση από μία εργασία [`POST /api/v1/pages/migrations`](#pages-migrations-post). Λάβετε το `undoId` από την ολοκληρωμένη εργασία μετανάστευσης με το [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). Ένα `undoId` μπορεί να χρησιμοποιηθεί για 90 ημέρες και μόνο μία φορά.
+Αυτή η διαδρομή αναιρεί κάθε μετανάστευση από μία εργασία [`POST /api/v1/pages/migrations`](#pages-migrations-post). Λάβετε το `undoId` από την ολοκληρωμένη εργασία μετανάστευσης με [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). Ένα `undoId` μπορεί να χρησιμοποιηθεί για 90 ημέρες, και μόνο μία φορά.
 
-Η ενέργεια undo εκτελείται ως παρτίδα εργασίας, όπως και η μετανάστευση, και η απάντηση περιέχει το `batchJobId`. Μόλις ολοκληρωθεί η εργασία, το `pageMigrationUndoResult` της αναφέρει:
+Η αναίρεση εκτελείται ως εργασία παρτίδας, όπως η μετανάστευση, και η απάντηση περιέχει το `batchJobId` της. Μόλις ολοκληρωθεί η εργασία, το `pageMigrationUndoResult` της αναφέρει:
 
-- `restored`: εγγραφές που επανήλθαν στις τιμές τους πριν τη μετανάστευση.
-- `skipped`: εγγραφές που άφησαν αμετάβλητες επειδή άλλαξαν μετά τη μετανάστευση, ή δεν υπάρχουν πλέον. Μια μεταγενέστερη επεξεργασία δεν αντικαθίσταται ποτέ.
-- `notRestorable`: εγγραφές που η μετανάστευση διέγραψε κατά τη συγχώνευση δύο σελίδων ή κατά την αφαίρεση διπλών αντιδράσεων σελίδας. Αυτές δεν μπορούν να επαναφερθούν.
+- `restored`: εγγραφές που επαναφέρθηκαν στις τιμές τους πριν από τη μετανάστευση.
+- `skipped`: εγγραφές που δεν πειράχθηκαν επειδή άλλαξαν μετά τη μετανάστευση, ή δεν υπάρχουν πλέον. Μια μεταγενέστερη επεξεργασία δεν αντικαθίσταται ποτέ.
+- `notRestorable`: εγγραφές που διέγραψε η μετανάστευση κατά τη συγχώνευση δύο σελίδων, ή κατά την αφαίρεση διπλότυπων page reacts. Αυτές δεν μπορούν να επαναφερθούν.
 
-Οι μετανάστευσεις αντιστρέφονται από τις πιο πρόσφατες πρώτα, έτσι μια αλυσίδα όπως `a` προς `b` ακολουθούμενη από `b` προς `c` ξετυλίγεται πίσω στο `a`. Μια εργασία μετανάστευσης που απέτυχε ενδιάμεσα μπορεί ακόμη να αναιρεθεί, κάτι που αντιστρέφει τις αλλαγές που έκανε πριν αποτύχει.
+Οι μεταναστεύσεις αναιρούνται από τις νεότερες προς τις παλαιότερες, οπότε μια αλυσίδα όπως `a` προς `b` και στη συνέχεια `b` προς `c` ξετυλίγεται πίσω στο `a`. Μια εργασία μετανάστευσης που απέτυχε μερικώς μπορεί ακόμη να αναιρεθεί, κάτι που αναιρεί τις αλλαγές που έκανε πριν την αποτυχία.
 
-Η τοποθέτηση ενός undo στην ουρά δεν κοστίζει τίποτα. Όταν η εργασία ολοκληρωθεί, κοστίζει `1` μονάδα ανά `1000` εγγραφές που επανήλθαν, με ελάχιστο κόστος `1`.
+Η καταχώρηση μιας αναίρεσης δεν κοστίζει τίποτα. Όταν ολοκληρωθεί η εργασία, κοστίζει `1` credit ανά `1000` επαναφερόμενες εγγραφές, με ελάχιστο `1`.
 
-[inline-code-attrs-start title = 'Παράδειγμα cURL Αντιστροφής Μεταναστεύσεων Σελίδας'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Αναίρεσης Μεταναστεύσεων Σελίδων'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/pages/migrations/my-undo-id/undo?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Αντιστροφής Μεταναστεύσεων Σελίδας'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Αιτήματος Αναίρεσης Μεταναστεύσεων Σελίδων'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface UndoPageMigrationsQueryParams {
     tenantId: string
@@ -26,19 +26,19 @@ interface UndoPageMigrationsQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απόκρισης Αντιστροφής Μεταναστεύσεων Σελίδας'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Απάντησης Αναίρεσης Μεταναστεύσεων Σελίδων'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface UndoPageMigrationsResponse {
     status: 'success' | 'failed'
     /**
-     * Included on failure.
-     * undo-not-found (404): no migration has this undoId, or it is older than 90 days.
-     * already-undone (409) and undo-in-progress (409): the migration has been undone, or an undo of it is queued or running.
+     * Συμπεριλαμβάνεται σε αποτυχία.
+     * undo-not-found (404): καμία μετανάστευση δεν έχει αυτό το undoId, ή είναι παλαιότερη των 90 ημερών.
+     * already-undone (409) και undo-in-progress (409): η μετανάστευση έχει ήδη αναιρεθεί, ή μια αναίρεσή της είναι σε ουρά ή εκτελείται.
      **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'undo-not-found' | 'already-undone' | 'undo-in-progress' | 'internal'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε αποτυχία. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** Περάστε στο GET /api/v1/batch-jobs/:id για πρόοδο και αποτέλεσμα. **/
     batchJobId?: string
 }
 [inline-code-end]

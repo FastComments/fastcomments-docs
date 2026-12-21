@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-נתיב זה מספק הסרה של `TenantUser` לפי מזהה.
+מסלול זה מאפשר הסרה של `TenantUser` לפי מזהה.
 
-מחיקת התגובות של המשתמש אפשרית באמצעות פרמטר השאילתה `deleteComments`. שים לב שאם זה true:
+ניתן למחוק את תגובות המשתמש באמצעות פרמטר השאילתה `deleteComments`. שימו לב שאם ערך זה הוא true:
 
-1. כל התגובות של המשתמש יימחקו בזמן אמת.
-2. כל התגובות __ילדים__ (עכשיו יתומות) יימחקו או יאונמו בהתבסס על קונפיגורציית העמוד המשויכת לכל תגובה. לדוגמה אם מצב מחיקת שרשור הוא "anonymize", אז תשובות יישארו, ותגובות המשתמש יאונמו. זה חל רק כאשר `commentDeleteMode` הוא `Remove` (ערך ברירת המחדל).
-3. ה-`creditsCost` הופך ל-`2`.
+1. כל תגובות המשתמש יימחקו בזמן אמת.
+2. כל התגובות __הבנות__ (שהפכו כעת ליתומות) יימחקו או יוסרו מזיהוי המחבר בהתאם להגדרות העמוד המשויך לכל תגובה. לדוגמה, אם מצב מחיקת שרשור הוא "anonymize", התשובות יישארו, ותגובות המשתמש יוסרו מזיהוי המחבר. הדבר חל רק כאשר `commentDeleteMode` הוא `Remove` (ערך ברירת המחדל).
+3. ה-`creditsCost` הופך ל-`10`.
 
-### תגובות מאונמות
+### תגובות אנונימיות
 
-אתה יכול לשמור את התגובות של המשתמש אבל פשוט לאנונם אותן על ידי הגדרת `commentDeleteMode=1`.
+ניתן לשמור על תגובות המשתמש אך להסיר מהן את זיהוי המחבר על ידי הגדרת `commentDeleteMode=1`.
 
-אם התגובות של המשתמש מאונמות אז הערכים הבאים מוגדרים ל-null:
+אם תגובות המשתמש הוסרו מהן זיהוי המחבר, הערכים הבאים יוגדרו כ-null:
 
     - commenterName
     - commenterEmail
@@ -22,9 +22,9 @@
     - mentions
     - badges
 
-`isDeleted` ו-`isDeletedUser` מוגדרים ל-`true`.
+`isDeleted` ו-`isDeletedUser` יוגדרו כ-`true`.
 
-בעת רינדור, ווידג'ט התגובות ישתמש ב-`DELETED_USER_PLACEHOLDER` (ברירת מחדל: "[deleted]") לשם המשתמש ו-`DELETED_CONTENT_PLACEHOLDER` לתגובה. ניתן להתאים אישית אלה דרך ממשק המשתמש של התאמת הווידג'ט.
+בעת הצגת התגובות, הווידג'ט ישתמש ב-`DELETED_USER_PLACEHOLDER` (ברירת מחדל: "[deleted]") עבור שם המשתמש וב-`DELETED_CONTENT_PLACEHOLDER` עבור התוכן. ניתן להתאים אישית אלה דרך ממשק התאמת הווידג'ט.
 
 ### דוגמאות
 
@@ -51,7 +51,7 @@ interface TenantUserDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת הסרת TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת הסרת TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserDeleteResponse {
     status: 'success' | 'failed'

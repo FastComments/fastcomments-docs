@@ -1,26 +1,26 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Dette API bruger paginering, leveret af parametrene `skip`, `limit`, `before` og `after`. AuditLogs returneres i sider på `1000` som standard, op til et maksimalt `limit` på `10000`, sorteret efter `when` og `id`. Siderne er store, fordi dette endpoint normalt bruges til at dump historik i stedet for at bladre gennem den interaktivt.
+Denne API bruger paginering, leveret via parametrene `skip`, `limit`, `before` og `after`. AuditLogs returneres som standard i sider på `1000`, med en maksimal `limit` på `10000`, sorteret efter `when` og `id`. Siderne er store, fordi dette endpoint typisk bruges til at dumpe historik frem for at bladre igennem den interaktivt.
 
-Hvert `100` log, der returneres, har en kreditomkostning på `1`.
+Hver `100` returnerede logfiler koster `1` credit.
 
-Som standard vil du modtage en liste med **de nyeste elementer først**. På denne måde kan du forespørge startende med `skip=0`, paginere indtil du finder den sidste post, du har forbrugt.
+Som standard modtager du en liste med **de nyeste elementer først**. På den måde kan du polle med start ved `skip=0` og paginere, indtil du finder den sidste post, du har forbrugt.
 
-Alternativt kan du sortere ældste først og paginere indtil der ikke er flere poster.
+Alternativt kan du sortere ældst-først og paginere, indtil der ikke er flere poster.
 
-Sortering kan udføres ved at sætte `order` til enten `ASC` eller `DESC`. Standard er `DESC`.
+Sortering kan udføres ved at sætte `order` til enten `ASC` eller `DESC`. Standardværdien er `DESC`.
 
-Forespørgsel efter dato er mulig via `before` og `after` som tidsstempler med millisekunder. `before` og `after` er IKKE inklusiv, og hver kan bruges alene.
+Forespørgsel efter dato er mulig via `before` og `after` som tidsstempler i millisekunder. `before` og `after` er IKKE inkluderende, og hver af dem kan bruges separat.
 
-## Find ud af hvad der skete med en person
+## Finde ud af, hvad der er sket med en person
 
-Hver hændelse registrerer, hvem der udførte den (`username`, `userId`, `ip`) og, separat, hvad den blev udført på. `targetLabel` er en menneskelig læsbar etiket for det objekt, for eksempel `jsmith (jsmith@example.com)`, og `targetId` er dens id. Brug `target` for en case‑insensitiv delstrengssøgning på etiketten, når du kender en persons navn eller e‑mail, men ikke deres id.
+Hver begivenhed registrerer, hvem der udførte den (`username`, `userId`, `ip`) og, separat, hvad den blev udført på. `targetLabel` er en menneskelæsbar etiket for det objekt, f.eks. `jsmith (jsmith@example.com)`, og `targetId` er dets id. Brug `target` til en versalfølsom substring-match på etiketten, når du kender en persons navn eller e-mail, men ikke deres id.
 
-Deletes fanger etiketten på tidspunktet for hændelsen, så en fjernet bruger eller moderator stadig kan identificeres efter den underliggende post er væk.
+Sletninger gemmer etiketten på tidspunktet for begivenheden, så en fjernet bruger eller moderator stadig kan identificeres, efter at den underliggende post er væk.
 
-## Administrerede lejere
+## Administrerede tenants
 
-Hvis din lejer administrerer andre lejere, skal du sætte `includeManagedTenants=true` for at returnere hændelser fra din lejer og alle lejere, den administrerer, i et enkelt svar. Hver returneret logs `tenantId` fortæller dig, hvilken lejer den kom fra.
+Hvis din tenant administrerer andre tenants, så sæt `includeManagedTenants=true` for at returnere begivenheder fra din tenant og alle tenants, den administrerer, i ét svar. Hver returnerede logføringens `tenantId` fortæller dig, hvilken tenant den kom fra.
 
 [inline-code-attrs-start title = 'AuditLog cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,43 +28,43 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/audit-logs?tenantId=demo&API_KEY=DEMO_API_SECRET&skip=0&order=ASC&before=123&after=456'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'AuditLog Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'AuditLog Forespørgselsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsRequestQueryParams {
     tenantId: string
     API_KEY: string
     order?: 'ASC' | 'DESC'
-    /** Max 10000. Defaults to 1000. **/
+    /** Maks 10000. Standard er 1000. **/
     limit?: number
     skip?: number
     before?: number
     after?: number
-    /** Only events performed by this username. **/
+    /** Kun begivenheder udført af dette brugernavn. **/
     username?: string
-    /** Only events from this IP address. **/
+    /** Kun begivenheder fra denne IP-adresse. **/
     ip?: string
-    /** Only events of this type. **/
+    /** Kun begivenheder af denne type. **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** Only events for this resource, e.g. User or Moderator. **/
+    /** Kun begivenheder for denne ressource, f.eks. User eller Moderator. **/
     resourceName?: string
-    /** Only events whose affected object has this id. **/
+    /** Kun begivenheder, hvis berørte objekt har dette id. **/
     targetId?: string
-    /** Case-insensitive substring match on the affected object's label. **/
+    /** Versalfølsom substring-match på det berørte objekts etiket. **/
     target?: string
-    /** Also return events from tenants this tenant manages. **/
+    /** Returner også begivenheder fra tenants, som denne tenant administrerer. **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'AuditLog Svarestruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'AuditLog Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Inkluderet ved fejl. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
-    /** Included on failure. **/
+    /** Inkluderet ved fejl. **/
     reason?: string
-    /** The logs! **/
+    /** Logfilerne! **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

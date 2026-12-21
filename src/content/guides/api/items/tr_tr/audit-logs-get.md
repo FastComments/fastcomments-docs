@@ -1,26 +1,26 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API, `skip`, `limit`, `before` ve `after` parametreleriyle sağlanan sayfalama kullanır. AuditLog'lar varsayılan olarak `1000` kayıtlık sayfalarda döndürülür, maksimum `limit` `10000`'e kadar, `when` ve `id`'ye göre sıralanır. Sayfalar büyüktür çünkü bu uç nokta genellikle geçmişi dökmek için kullanılır, etkileşimli olarak sayfalama yapmak yerine.
+Bu API, `skip`, `limit`, `before` ve `after` parametreleri tarafından sağlanan sayfalandırmayı kullanır. AuditLog kayıtları varsayılan olarak `1000`'lik sayfalar halinde, maksimum `limit` `10000` olacak şekilde, `when` ve `id`'ye göre sıralanarak döndürülür. Sayfalar büyüktür çünkü bu uç nokta genellikle geçmişi etkileşimli olarak sayfalamak için değil, dökmek için kullanılır.
 
-Dönen her `100` log için kredi maliyeti `1`'dir.
+Döndürülen her `100` kayıt için `1` kredi maliyeti vardır.
 
-Varsayılan olarak, **en yeni öğeler önce** olacak bir liste alırsınız. Bu şekilde, `skip=0` ile başlayarak sorgulayabilir, tükettiğiniz son kaydı bulana kadar sayfalayabilirsiniz.
+Varsayılan olarak, **en yeni öğeler önce gelecek şekilde** bir liste alırsınız. Bu sayede `skip=0` ile başlayarak yoklama yapabilir, tükettiğiniz son kaydı bulana kadar sayfalayabilirsiniz.
 
-Alternatif olarak, en eskiyi önce sıralayabilir ve kayıt kalmayana kadar sayfalayabilirsiniz.
+Alternatif olarak, en eskiden yeniye doğru sıralayabilir ve kayıt kalmayana kadar sayfalayabilirsiniz.
 
-Sıralama, `order` parametresini `ASC` veya `DESC` olarak ayarlayarak yapılabilir. Varsayılan `DESC`'tir.
+Sıralama, `order` parametresini `ASC` veya `DESC` olarak ayarlayarak yapılabilir. Varsayılan değer `DESC`'dir.
 
-Tarih sorgulama, milisaniye cinsinden zaman damgaları olarak `before` ve `after` ile mümkündür. `before` ve `after` KAPSAMLI DEĞİLDİR ve her biri tek başına kullanılabilir.
+Tarihe göre sorgulama, milisaniyeli zaman damgaları olan `before` ve `after` ile mümkündür. `before` ve `after` DAHİL EDİCİ DEĞİLDİR ve her ikisi de tek başına kullanılabilir.
 
-## Bir kişinin başına ne geldiğini bulma
+## Bir kişiye ne olduğunu bulma
 
-Her olay, kim tarafından gerçekleştirildiğini (`username`, `userId`, `ip`) ve ayrıca ne üzerinde gerçekleştirildiğini kaydeder. `targetLabel`, o nesne için insan tarafından okunabilir bir etikettir, örneğin `jsmith (jsmith@example.com)`, ve `targetId` onun kimliğidir. Bir kişinin adını veya e-posta adresini biliyor ancak kimliğini bilmiyorsanız, etiketteki alt dizeyi büyük/küçük harfe duyarsız eşleştirmek için `target` kullanın.
+Her olay, onu kimin gerçekleştirdiğini (`username`, `userId`, `ip`) ve ayrıca neyin üzerinde gerçekleştirildiğini kaydeder. `targetLabel`, o nesne için insan tarafından okunabilir bir etikettir, örneğin `jsmith (jsmith@example.com)`, ve `targetId` onun kimliğidir. Bir kişinin adını veya e-postasını biliyorsanız ancak kimliğini bilmiyorsanız, etiket üzerinde büyük/küçük harfe duyarsız alt dize eşleşmesi için `target` kullanın.
 
-Silme işlemleri, olay anındaki etiketi yakalar, böylece temel kayıt silinmiş olsa bile kaldırılan bir kullanıcı veya moderatör hâlâ tanımlanabilir.
+Silme işlemleri, olay anındaki etiketi yakalar, böylece kaldırılmış bir kullanıcı veya moderatör, temel kayıt silinmiş olsa bile tanımlanabilir.
 
 ## Yönetilen kiracılar
 
-Kiracınız diğer kiracıları yönetiyorsa, `includeManagedTenants=true` ayarlayarak bir yanıt içinde kendi kiracınız ve yönettiği tüm kiracılardan gelen olayları döndürün. Dönen her log'un `tenantId` değeri, kaynağın hangi kiracıdan geldiğini gösterir.
+Kiracınız diğer kiracıları yönetiyorsa, kiracınızdan ve yönettiği her kiracıdan gelen olayları tek bir yanıtta döndürmek için `includeManagedTenants=true` ayarlayın. Döndürülen her kaydın `tenantId` değeri, hangi kiracıdan geldiğini söyler.
 
 [inline-code-attrs-start title = 'AuditLog cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -39,19 +39,19 @@ interface AuditLogsRequestQueryParams {
     skip?: number
     before?: number
     after?: number
-    /** Yalnızca bu kullanıcı adıyla gerçekleştirilen olaylar. **/
+    /** Yalnızca bu kullanıcı adı tarafından gerçekleştirilen olaylar. **/
     username?: string
     /** Yalnızca bu IP adresinden gelen olaylar. **/
     ip?: string
-    /** Yalnızca bu tipteki olaylar. **/
+    /** Yalnızca bu türdeki olaylar. **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** Yalnızca bu kaynak için olaylar, örn. Kullanıcı veya Moderatör. **/
+    /** Yalnızca bu kaynak için olan olaylar, örn. User veya Moderator. **/
     resourceName?: string
-    /** Etkilenen nesnenin bu kimliğe sahip olduğu yalnızca olaylar. **/
+    /** Yalnızca etkilenen nesnesi bu kimliğe sahip olan olaylar. **/
     targetId?: string
-    /** Etkilenen nesnenin etiketinde büyük/küçük harfe duyarsız alt dize eşleşmesi. **/
+    /** Etkilenen nesnenin etiketi üzerinde büyük/küçük harfe duyarsız alt dize eşleşmesi. **/
     target?: string
-    /** Ayrıca bu kiracının yönettiği kiracılardan gelen olayları da döndür. **/
+    /** Bu kiracının yönettiği kiracılardan gelen olayları da döndür. **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
@@ -60,11 +60,11 @@ interface AuditLogsRequestQueryParams {
 [inline-code-start]
 interface AuditLogsResponse {
     status: 'success' | 'failed'
-    /** Başarısızlıkta dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
-    /** Başarısızlıkta dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
-    /** Loglar! **/
+    /** Kayıtlar! **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

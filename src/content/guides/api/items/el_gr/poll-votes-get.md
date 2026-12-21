@@ -1,20 +1,22 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Καταγράφει τις μεμονωμένες ψήφους πίσω από τις μετρήσεις μιας δημοσκόπησης, από την παλαιότερη προς τη νεότερη. Ένα credit ανά 100 ψήφους που επιστρέφονται.
+Εμφανίζει τις επιμέρους ψήφους πίσω από τα αποτελέσματα μιας ψηφοφορίας, ξεκινώντας από τις παλαιότερες. Μία μονάδα πίστωσης ανά 100 ψήφους που επιστρέφονται.
 
-Μια δημοσκόπηση ανήκει σε ένα σχόλιο, επομένως οι ψήφοι διαβάζονται μία δημοσκόπηση τη φορά και απαιτείται το `commentId`. Μπορείτε να περιορίσετε περαιτέρω με το `voterId` για να ελέγξετε πώς ψήφισε ένα άτομο, ή με το `optionId` για να εμφανίσετε όλους όσους επέλεξαν μια συγκεκριμένη επιλογή.
+Μια ψηφοφορία ανήκει σε ένα σχόλιο, οπότε οι ψήφοι διαβάζονται μία ψηφοφορία τη φορά και το `commentId` είναι υποχρεωτικό. Περιορίστε περαιτέρω
+με το `voterId` για να δείτε πώς ψήφισε ένα συγκεκριμένο άτομο, ή με το `optionId` για να εμφανίσετε όλους όσους επέλεξαν μια συγκεκριμένη επιλογή.
 
-Μέγιστο αριθμό 1000 ψήφων επιστρέφονται ανά κλήση. Χρησιμοποιήστε το `skip` για σελιδοποίηση.
+Το πολύ 1000 ψήφοι επιστρέφονται ανά κλήση. Χρησιμοποιήστε το `skip` για να σελιδοποιήσετε περισσότερες.
 
-Η ρύθμιση `privacy` της δημοσκόπησης τηρείται: οι ψήφοι σε ανώνυμη δημοσκόπηση δεν μπορούν να διαβαστούν, και το αίτημα αποτυγχάνει με `poll-anonymous`. Δείτε τη δομή `PollVote` για λεπτομέρειες.
+Η ρύθμιση `privacy` της ψηφοφορίας γίνεται σεβαστή: οι ψήφοι μιας ανώνυμης ψηφοφορίας δεν μπορούν να διαβαστούν, και το αίτημα αποτυγχάνει
+με `poll-anonymous`. Δείτε τη δομή `PollVote` για λεπτομέρειες.
 
-[inline-code-attrs-start title = 'Παράδειγμα cURL για Λήψη PollVotes'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL για PollVotes Get'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/poll-votes?tenantId=demo&API_KEY=DEMO_API_SECRET&commentId=comment-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Λήψης PollVotes'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Αιτήματος PollVotes Get'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetQueryParams {
     tenantId: string
@@ -26,7 +28,7 @@ interface PollVotesGetQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απόκρισης Λήψης PollVotes'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Απάντησης PollVotes Get'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetResponse {
     status: 'success' | 'failed'
@@ -38,10 +40,13 @@ interface PollVotesGetResponse {
 }
 [inline-code-end]
 
-### Καταμέτρηση Ψήφων ανά Επιλογή
+### Μέτρηση Ψήφων Ανά Επιλογή
 
-Δεν χρειάζεται να τα προσθέσετε για να λάβετε τα αποτελέσματα – η δημοσκόπηση διαθέτει τις δικές της μετρήσεις. Διαβάστε τη δημοσκόπηση με `GET /api/v1/polls/:commentId` αντί αυτού, και χρησιμοποιήστε αυτό το API όταν χρειάζεται να γνωρίζετε ποιος ψήφισε.
+Δεν χρειάζεται να προσθέσετε αυτούς τους αριθμούς για να πάρετε τα αποτελέσματα - η ψηφοφορία φέρει τους δικούς της μετρητές. Διαβάστε την ψηφοφορία με
+`GET /api/v1/polls/:commentId` αντ' αυτού, και χρησιμοποιήστε αυτό το API όταν χρειάζεται να μάθετε ποιος ψήφισε.
 
-### Κάθε Δημοσκόπηση Σε Μια Σελίδα
+### Κάθε Ψηφοφορία Σε Μια Σελίδα
 
-Δεν υπάρχει λίστα ψήφων για ολόκληρη τη σελίδα. Για να αναφέρετε μια ολόκληρη σελίδα, φέρετε τα σχόλιά της με `GET /api/v1/comments`, το οποίο επιστρέφει τη δημοσκόπηση κάθε σχολίου και τις μετρήσεις της, και στη συνέχεια διαβάστε τις ψήφους για τις δημοσκοπήσεις που σας ενδιαφέρουν.
+Δεν υπάρχει καταχώρηση ψήφων για ολόκληρη τη σελίδα. Για να κάνετε αναφορά σε μια ολόκληρη σελίδα, ανακτήστε τα σχόλιά της με
+`GET /api/v1/comments`, το οποίο επιστρέφει την ψηφοφορία κάθε σχολίου και τους μετρητές του, και στη συνέχεια διαβάστε τις ψήφους για τις
+ψηφοφορίες που σας ενδιαφέρουν.

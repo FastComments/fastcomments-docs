@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-获取动态中的帖子，按最新优先排序。分页基于游标：将您收到的最后一个帖子的 `id` 作为 `afterId` 传入，即可获取下一页。
+获取信息流中的帖子，按最新优先排序。分页基于游标：将你收到的最后一个帖子的 `id` 作为 `afterId` 传入即可获取下一页。
 
 每返回十个帖子消耗一个积分，最低消耗一个积分。
 
@@ -15,7 +15,7 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 返回此帖子 id 之后的帖子。首页时省略。当不存在该帖子时会返回 pagination-id-not-found 错误。 **/
+    /** 返回此帖子 id 之后的帖子。首页时省略。当不存在该帖子时会以 pagination-id-not-found 报错。 **/
     afterId?: string
     /** 默认为 10。最大值为 1000。 **/
     limit?: number
@@ -28,9 +28,9 @@ interface FeedPostsRequestQueryParams {
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** 失败时返回。 **/
+    /** 失败时包含。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
-    /** 失败时返回。 **/
+    /** 失败时包含。 **/
     reason?: string
     /** 每个帖子使用 id 而不是 _id。 **/
     feedPosts: FeedPost[]

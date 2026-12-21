@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Омогућава преузимање гласова које је оставио корисник за одређени `urlId`. Прима `userId` који може бити било који FastComments.com корисник или `SSO User`.
+Омогућава добављање гласова које је корисник оставио на датој `urlId`. Прихвата `userId` који може бити било који FastComments.com или `SSO User`.
 
-Ово је корисно ако желите да прикажете да ли је корисник гласао за коментар. При преузимању коментара, једноставно позовите овај API истовремено за тог корисника са истим `urlId`.
+Трошак се заснива на броју враћених гласова и износи `1 кредит на 1000` враћених гласова, са минимумом од `1`.
+
+Ово је корисно ако желите да прикажете да ли је корисник гласао на коментар. Када добављате коментаре, једноставно позовите овај API истовремено за корисника са истим `urlId`.
 
 Ако користите анонимно гласање, онда треба да проследите `anonUserId` уместо тога.
 
@@ -18,7 +20,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Имајте у виду да ће анонимни гласови бити приказани у листи `appliedAuthorizedVotes`. Они се сматрају овлашћеним јер су креирани путем API-ја са API key-ом.
+Имајте у виду да ће анонимни гласови бити приказани у листи `appliedAuthorizedVotes`. Они се сматрају ауторизованим јер су креирани путем API-ја са API кључем.
 
 [inline-code-attrs-start title = 'Структура захтева за гласове корисника'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -35,13 +37,13 @@ interface VotesForUserRequestQueryParams {
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'invalid-user-id'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     reason?: string
-    /** Овлашћени, верификовани гласови, примењени на одговарајуће коментаре. **/
+    /** Authorized, verified votes, applied to their corresponding comments. **/
     appliedAuthorizedVotes: Vote[]
-    /** Гласови који чекају верификацију, још увек нису примењени на своје одговарајуће коментаре. **/
+    /** Votes pending verification, not yet applied to their corresponding comments. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]

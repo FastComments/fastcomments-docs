@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή παρέχει τη δυνατότητα ενημέρωσης ενός μόνο χρήστη SSO.
+Αυτή η διαδρομή παρέχει τη δυνατότητα ενημέρωσης ενός μεμονωμένου χρήστη SSO.
 
-[inline-code-attrs-start title = 'Ενημέρωση SSOUser cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL για ενημέρωση SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -15,9 +15,9 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-Σε αυτό το παράδειγμα καθορίζουμε `groupIds` για έλεγχο πρόσβασης, αλλά αυτό είναι προαιρετικό.
+Σε αυτό το παράδειγμα ορίζουμε `groupIds` για έλεγχο πρόσβασης, αλλά αυτό είναι προαιρετικό.
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή αιτήματος ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
@@ -27,7 +27,7 @@ interface SSOUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απάντησης ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'

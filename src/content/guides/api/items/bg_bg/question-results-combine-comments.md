@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Тук се извършва комбинирането на резултати с коментари. Полезно е за създаване на диаграма "скорошни положителни и отрицателни коментари" за продукт, например.
+Тук се извършва комбинирането на резултати с коментари. Полезно например за създаване на графика „скорошни положителни и отрицателни коментари" за даден продукт.
 
-Можете да търсите чрез диапазон от стойности (включително), един или повече въпроса и по начална дата (включително).
+Можете да търсите чрез диапазон от стойности (включително), един или повече въпроси, и по начална дата (включително).
 
 Структурата на отговора е следната:
 
@@ -35,7 +35,7 @@ interface QuestionResultsCombinedWithCommentsResponse {
 
 Ето наличните параметри на заявката за агрегиране:
 
-[inline-code-attrs-start title = 'Структура на заявката за QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -108,8 +108,8 @@ interface QuestionResultsCombineCommentsResponse {
 }
 [inline-code-end]
 
-### Бележки за кеширане и цена
+### Бележки за кеширане и разход
 
-- Когато е указано `forceRecalculate`, цената винаги е `10` вместо нормалните `2`.
-- Ако кешът изтече и данните се преизчисляват, цената все още е константа `2`, ако `forceRecalculate` не е указано.
-- Това е за да се стимулира използването на кеша.
+- Когато е указан `forceRecalculate`, разходът винаги е `10`, вместо нормалните `2`.
+- Ако кешът изтече и данните бъдат преизчислени, разходът все пак остава постоянен `2`, ако `forceRecalculate` не е указан.
+- Това е с цел насърчаване на използването на кеша.

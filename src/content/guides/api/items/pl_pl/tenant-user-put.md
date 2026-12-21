@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta trasa umożliwia zastąpienie pojedynczego `TenantUser`.
+Ten endpoint umożliwia zastąpienie pojedynczego `TenantUser`.
 
-Zastępowanie `TenantUser` ma następujące ograniczenia:
+Zastąpienie `TenantUser` podlega następującym ograniczeniom:
 
-- Pole `signUpDate` nie może mieć daty w przyszłości.
-- Wartość `locale` musi znajdować się na liście [Obsługiwane lokalizacje](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- Pole `username` musi być unikalne w całym FastComments.com. Jeśli to stanowi problem, sugerujemy zamiast tego użycie SSO.
-- Pole `email` musi być unikalne w całym FastComments.com. Jeśli to stanowi problem, sugerujemy zamiast tego użycie SSO.
-- Nie można zaktualizować `tenantId` użytkownika.
+- `signUpDate` nie może być datą z przyszłości.
+- `locale` musi znajdować się na liście [obsługiwanych lokalizacji](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- `username` musi być unikalny w całej witrynie FastComments.com. Jeśli to stanowi problem, zalecamy skorzystanie z SSO.
+- `email` musi być unikalny w całej witrynie FastComments.com. Jeśli to stanowi problem, zalecamy skorzystanie z SSO.
+- Nie można zaktualizować pola `tenantId` użytkownika.
 
-Możemy zastąpić `TenantUser` w następujący sposób
+Możemy utworzyć `TenantUser` w następujący sposób
 
 [inline-code-attrs-start title = 'Przykład cURL zastąpienia TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,7 +28,7 @@ curl --request PUT \
 interface TenantUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** Gdy zmieniany jest email lub nazwa użytkownika, możesz ustawić to na true, aby również zaktualizować komentarze użytkownika. Spowoduje to podwojenie kosztu kredytów. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -37,9 +37,9 @@ interface TenantUserPutQueryParams {
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'sign-up-date-in-future' | 'unsupported-locale' | 'unauthorized' | 'username-taken' | 'email-taken' | 'unauthorized' | 'no-package' | 'invalid-package' | 'tenant-user-limit-reached' | 'user-does-not-exist'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

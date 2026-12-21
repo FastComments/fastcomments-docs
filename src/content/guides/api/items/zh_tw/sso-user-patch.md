@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 此路由提供更新單一 SSO 使用者的功能。
 
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** 當電子郵件或使用者名稱被更改時，您可以將此設定為 true 以同時更新該使用者的評論。這會使信用成本增加一倍。 **/
+    /** 當 email 或 username 被更改時，您可以將此設為 true 以同時更新該使用者的留言。這將使點數成本加倍。 **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -26,10 +26,10 @@ interface SSOUserPatchQueryParams {
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
-    /** 在失敗時會包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
-    /** 在失敗時會包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
-    user?: SSOUser; // 在成功時會回傳完整更新後的使用者。
+    user?: SSOUser; // 成功時我們會回傳完整的已更新使用者。
 }
 [inline-code-end]

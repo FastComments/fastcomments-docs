@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή παρέχει την αφαίρεση ενός μόνο χρήστη SSO με βάση το id του.
+Αυτή η διαδρομή παρέχει την αφαίρεση ενός μεμονωμένου χρήστη SSO μέσω του id του.
 
-Σημειώστε ότι η φόρτωση του widget σχολίων ξανά με ένα φορτίο για αυτόν τον χρήστη θα αναδημιουργήσει απλά τον χρήστη απρόσκοπτα.
+Σημειώστε ότι η επαναφόρτωση του widget σχολίων με ένα payload για αυτόν τον χρήστη θα απλώς δημιουργήσει ξανά τον χρήστη απρόσκοπτα.
 
-Η διαγραφή των σχολίων του χρήστη είναι δυνατή μέσω της παραμέτρου ερωτήματος `deleteComments`. Σημειώστε ότι αν αυτή είναι αληθής:
+Η διαγραφή των σχολίων του χρήστη είναι δυνατή μέσω της παραμέτρου query `deleteComments`. Σημειώστε ότι αν αυτή είναι true:
 
-1. Όλα τα σχόλια του χρήστη θα διαγραφούν ζωντανά.
-2. Όλα τα __παιδικά__ (τώρα ορφανά) σχόλια θα διαγραφούν ή θα ανωνυμοποιηθούν με βάση τη διαμόρφωση της συσχετισμένης σελίδας κάθε σχολίου. Για παράδειγμα αν η λειτουργία διαγραφής νήματος είναι "ανωνυμοποίηση", τότε οι απαντήσεις θα παραμείνουν, και τα σχόλια του χρήστη θα ανωνυμοποιηθούν. Αυτό ισχύει μόνο όταν το `commentDeleteMode` είναι `Remove` (η προεπιλεγμένη τιμή).
+1. Όλα τα σχόλια του χρήστη θα διαγραφούν live.
+2. Όλα τα __child__ (πλέον ορφανά) σχόλια θα διαγραφούν ή θα ανωνυμοποιηθούν βάσει της ρύθμισης σελίδας που σχετίζεται με κάθε σχόλιο. Για παράδειγμα, αν η λειτουργία διαγραφής thread είναι "anonymize", τότε οι απαντήσεις θα παραμείνουν και τα σχόλια του χρήστη θα ανωνυμοποιηθούν. Αυτό ισχύει μόνο όταν το `commentDeleteMode` είναι `Remove` (η προεπιλεγμένη τιμή).
 3. Το `creditsCost` γίνεται `2`.
 
 ### Ανωνυμοποιημένα Σχόλια
 
-Μπορείτε να διατηρήσετε τα σχόλια του χρήστη αλλά απλά να τα ανωνυμοποιήσετε ορίζοντας `commentDeleteMode=1`.
+Μπορείτε να διατηρήσετε τα σχόλια του χρήστη αλλά απλώς να τα ανωνυμοποιήσετε ορίζοντας `commentDeleteMode=1`.
 
-Αν τα σχόλια του χρήστη ανωνυμοποιηθούν τότε οι ακόλουθες τιμές ορίζονται σε null:
+Αν τα σχόλια του χρήστη ανωνυμοποιηθούν, τότε οι ακόλουθες τιμές ορίζονται σε null:
 
     - commenterName
     - commenterEmail
@@ -26,11 +26,11 @@
 
 Τα `isDeleted` και `isDeletedUser` ορίζονται σε `true`.
 
-Κατά την απόδοση, το widget σχολίων θα χρησιμοποιεί το `DELETED_USER_PLACEHOLDER` (προεπιλογή: "[deleted]") για το όνομα του χρήστη και το `DELETED_CONTENT_PLACEHOLDER` για το σχόλιο. Αυτά μπορούν να προσαρμοστούν μέσω του UI Προσαρμογής Widget.
+Κατά την απόδοση, το widget σχολίων θα χρησιμοποιήσει το `DELETED_USER_PLACEHOLDER` (προεπιλογή: "[deleted]") για το όνομα του χρήστη και το `DELETED_CONTENT_PLACEHOLDER` για το σχόλιο. Αυτά μπορούν να προσαρμοστούν μέσω του Widget Customization UI.
 
 ### Παραδείγματα
 
-[inline-code-attrs-start title = 'Αφαίρεση SSOUser cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Αφαίρεσης SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'

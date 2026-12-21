@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Denne rute giver mulighed for at opdatere en enkelt SSO-bruger.
 
@@ -12,7 +12,7 @@ curl --request PATCH \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser Opdatering Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Opdateringsforespørgsel Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPatchQueryParams {
     tenantId: string
@@ -22,7 +22,7 @@ interface SSOUserPatchQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser Opdatering Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Opdateringssvar Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'

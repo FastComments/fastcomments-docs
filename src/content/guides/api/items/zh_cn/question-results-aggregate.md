@@ -1,27 +1,27 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-这里进行结果的聚合。
+这里是进行结果聚合的地方。
 
 聚合响应结构如下：
 
 [inline-code-attrs-start title = 'QuestionResultsAggregationResult 结构'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** 当前数据点（日期桶或页面）中值到该值出现次数的映射。 **/
+    /** 当前数据点（日期桶或页面）中每个值出现次数的映射。 **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** 注意 - 当未指定 timeBucket 时为 null。 **/
+    /** 注意 - 未指定 timeBucket 时为 null。 **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** 聚合的结果总数。 **/
+    /** 聚合结果的总数。 **/
     total: number
-    /** 计算得到的加权平均值。它是一个浮点数，通常保留两位小数或更少。 **/
+    /** 加权平均结果。它是一个浮点数，通常不超过两位小数。 **/
     average: number
-    /** 表示计算该数据时间的日期字符串，因为数据可能来自缓存。 **/
+    /** 表示此数据计算时间的日期字符串，因为它可能来自缓存。 **/
     createdAt: string
 }
 [inline-code-end]
@@ -33,7 +33,7 @@ interface QuestionResultsAggregationResult {
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 您可以对一个或多个问题的结果进行聚合。 **/
+    /** 您可以聚合一个或多个问题的结果。 **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
@@ -46,7 +46,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-下面是一个示例请求：
+以下是一个请求示例：
 
 [inline-code-attrs-start title = 'QuestionResultsAggregation 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -54,7 +54,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
 [inline-code-end]
 
-示例响应：
+响应示例：
 
 [inline-code-attrs-start title = 'QuestionResultsAggregation 响应示例'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### 性能说明
 
-- 对于缓存未命中的情况，聚合通常每百万条结果大约需要五秒。
-- 否则，请求为常数时间。
+- 缓存未命中时，聚合通常每百万条结果需要五秒钟。
+- 否则，请求是恒定时间的。
 
 ### 缓存与费用说明
 
-- `forceRecalculate` 指定时，费用始终为 `10`，而不是通常的 `2`。
-- 如果缓存到期且数据被重新计算，在未指定 `forceRecalculate` 的情况下费用仍然是固定的 `2`。缓存到期时间取决于所聚合的数据集大小（可在 30 秒到 5 分钟之间变化）。
-- 这是为了鼓励使用缓存。
+- 指定 `forceRecalculate` 时，费用始终为 `10`，而不是正常的 `2`。
+- 如果缓存过期且数据被重新计算，在未指定 `forceRecalculate` 的情况下，费用仍为恒定的 `2`。缓存根据聚合的数据集大小过期（可在 30 秒到 5 分钟之间变化）。
+- 这是为了激励使用缓存。

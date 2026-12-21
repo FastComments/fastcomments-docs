@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta ruta vrača SSO uporabnike po 100 na stran. Straničenje je zagotovljeno z parametrom `skip`. Uporabniki so razvrščeni po njihovem `signUpDate` in `id`.
+Ta pot vrne uporabnike SSO na straneh po `100`. Straničenje omogoča parameter `skip`. Uporabniki so razvrščeni po njihovem `signUpDate` in `id`.
 
-[inline-code-attrs-start title = 'Primer cURL zahteve za SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Stroški temeljijo na številu vrnjenih uporabnikov SSO, in sicer `1 kredit na 30` vrnjenih uporabnikov SSO, z najmanj `1`.
+
+[inline-code-attrs-start title = 'Primer cURL za SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -21,9 +23,9 @@ interface SSOUsersRequestQueryParams {
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
     reason?: string
     users: SSOUser[]
 }

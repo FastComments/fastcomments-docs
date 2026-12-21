@@ -1,19 +1,19 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-API זה מצבר מסמכים על ידי קיבוצם (אם groupBy מסופק) והחלת פעולות מרובות.
-פעולות שונות (למשל sum, countDistinct, avg וכו') נתמכות.
+ה-API הזה מבצע אגרגציה של מסמכים על ידי קיבוצם (אם groupBy מסופק) והחלת מספר פעולות.
+נתמכות פעולות שונות (למשל sum, countDistinct, avg וכו').
 
 העלות היא **משתנה**. כל 500 אובייקטים שנסרקים עולים 1 קרדיט API.
 
-שימוש הזיכרון המקסימלי המותר לקריאת API היא 64MB כברירת מחדל, וכברירת מחדל מותר לך להריץ רק צבירה אחת בכל פעם. אם תשלח מספר
-צבירות בו-זמנית, הן יתווספו לתור ויורצו בסדר שהוגשו. צבירות ממתינות יחכו מקסימום 60 שניות, לאחר מכן
-הבקשה תפוג. צבירות בודדות יכולות לרוץ עד 5 דקות.
+שימוש הזיכרון המרבי המותר לכל קריאת API כברירת מחדל הוא 64MB, וכברירת מחדל ניתן להריץ אגרגציה אחת בלבד בכל רגע נתון. אם תשלחו מספר
+אגרגציות בו-זמנית, הן ייכנסו לתור וירוצו לפי סדר השליחה. אגרגציות ממתינות ימתינו 60 שניות לכל היותר, ולאחר מכן
+הבקשה תפוג. אגרגציה בודדת עשויה לרוץ עד 5 דקות.
 
-אם יש לך שוכרים מנוהלים, אתה יכול לצבור את כל משאבי שוכרי הילדים בקריאה אחת על ידי העברת פרמטר השאילתה `parentTenantId`.
+אם יש לכם דיירים מנוהלים (managed tenants), תוכלו לבצע אגרגציה על כל משאבי דיירי הבן בקריאה אחת על ידי העברת פרמטר השאילתה `parentTenantId`.
 
 ## דוגמאות
 
-### דוגמה: ספירת ייחודיים
+### דוגמה: ספירת ערכים ייחודיים
 
 [inline-code-attrs-start title = 'דוגמת cURL לספירת ערכים ייחודיים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'תגובת ספירת ערכים ייחודיים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לספירת ערכים ייחודיים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,7 +51,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: ספירת נבדלים
+### דוגמה: ספירת ערכים נבדלים
 
 [inline-code-attrs-start title = 'דוגמת cURL לספירת ערכים נבדלים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -64,9 +64,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת ספירת ערכים נבדלים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לספירת ערכים נבדלים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -80,9 +80,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: סיכום ערכים של שדות מרובים
+### דוגמה: סכימת ערכים של מספר שדות
 
-[inline-code-attrs-start title = 'דוגמת cURL לסיכום ערכים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמת cURL לסכימת ערכים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -93,9 +93,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת סיכום ערכים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לסכימת ערכים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -109,7 +109,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: ממוצע ערכים של שדות מרובים
+### דוגמה: ממוצע ערכים של מספר שדות
 
 [inline-code-attrs-start title = 'דוגמת cURL לממוצע ערכים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -122,9 +122,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת ממוצע ערכים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לממוצע ערכים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -138,7 +138,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: ערכי מינימום/מקסימום של שדות מרובים
+### דוגמה: ערכי מינימום/מקסימום של מספר שדות
 
 [inline-code-attrs-start title = 'דוגמת cURL לערכי מינימום/מקסימום'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -153,9 +153,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת ערכי מינימום/מקסימום'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לערכי מינימום/מקסימום'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -171,7 +171,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: ספירת ערכים ייחודיים של שדות מרובים
+### דוגמה: ספירת ערכים ייחודיים של מספר שדות
 
 [inline-code-attrs-start title = 'דוגמת cURL לספירת ערכים ייחודיים'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -184,9 +184,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת ספירת ערכים ייחודיים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לספירת ערכים ייחודיים'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -209,7 +209,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: יצירת שאילתה
+### דוגמה: דוגמה ליצירת שאילתה
 
 [inline-code-attrs-start title = 'דוגמת cURL ליצירת שאילתה'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -226,9 +226,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת יצירת שאילתה'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה ליצירת שאילתה'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -257,9 +257,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת ספירת תגובות הממתינות לבדיקה'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לספירת תגובות הממתינות לבדיקה'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -270,9 +270,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### דוגמה: פירוט תגובות מאושרות, נבדקות וספאם
+### דוגמה: פילוח תגובות מאושרות, נבדקות וספאם
 
-[inline-code-attrs-start title = 'דוגמת cURL לפירוט תגובות'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמת cURL לפילוח תגובות'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -284,9 +284,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-תגובה:
+תשובה:
 
-[inline-code-attrs-start title = 'תגובת פירוט תגובות'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'תשובה לפילוח תגובות'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,7 +303,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### מבנים
 
-[inline-code-attrs-start title = 'מבנה בקשת צבירה'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה בקשת אגרגציה'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת צבירה'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת אגרגציה'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 
@@ -361,7 +361,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-המשאבים הבאים ניתנים לצבירה:
+ניתן לבצע אגרגציה על המשאבים הבאים:
 
 - AffiliateEvent
 - AnonymousVote

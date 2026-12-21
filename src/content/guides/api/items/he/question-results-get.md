@@ -1,9 +1,9 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מחזיר עד 1000 אובייקטי `QuestionResults` בכל פעם, מעומדים. העלות היא 1 לכל 100 אובייקטים. הם
-ממוינים לפי `createdAt`, בסדר עולה. אתה יכול לסנן לפי פרמטרים שונים.
+הנתיב הזה מחזיר עד 1000 אובייקטים של `QuestionResults` בכל פעם, בעימוד. העלות היא 1 עבור כל 100 אובייקטים. הם
+ממוינים לפי `createdAt`, בסדר עולה. ניתן לסנן לפי פרמטרים שונים.
 
-[inline-code-attrs-start title = 'דוגמת QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמה ל-QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -27,7 +27,7 @@ interface QuestionResultsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת QuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובה של QuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'

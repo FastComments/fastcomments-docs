@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ова рута омогућава ажурирање појединачног SSO корисника.
+Ова рута омогућава ажурирање једног SSO корисника.
 
-[inline-code-attrs-start title = 'Пример cURL захтева за ажурирање SSO корисника'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за ажурирање SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -15,19 +15,19 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-У овом примеру наводимо `groupIds` за контролу приступа, али ово је опционално.
+У овом примеру наводимо `groupIds` за контролу приступа, али ово није обавезно.
 
-[inline-code-attrs-start title = 'Структура захтева за ажурирање SSO корисника'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура захтева за ажурирање SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** Када се мења имејл или корисничко име, можете поставити ово на true да бисте такође ажурирали коментаре корисника. Ово ће удвостручити трошкове у кредитима. **/
+    /** Када се промени email или username, можете поставити ово на true да бисте такође ажурирали коментаре корисника. Ово удвостручава трошак кредита. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора за ажурирање SSO корисника'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора за ажурирање SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'

@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-API זה משתמש בעימוד, המסופק על ידי פרמטר השאילתה `skip`. TenantPackages מוחזרים בעמודים של `100`, מסודרים לפי `createdAt` ו-`id`.
+API זו משתמשת בעימוד, המסופק באמצעות פרמטר השאילתה `skip`. TenantPackages מוחזרים בדפים של `100`, ממוינים לפי `createdAt` ו-`id`.
 
-העלות מבוססת על מספר חבילות השוכר שהוחזרו, בעלות של `1 קרדיט לכל 10` חבילות שוכר שהוחזרו.
+העלות מבוססת על מספר חבילות הטננט שהוחזרו, בתעריף של `1 קרדיט לכל 10` חבילות טננט שהוחזרו.
 
 [inline-code-attrs-start title = 'דוגמת cURL ל-TenantPackage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,18 +15,18 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** The number of tenant packages to skip for pagination. **/
+    /** מספר חבילות הטננט לדילוג לצורך עימוד. **/
     skip?: number
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת TenantPackage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת TenantPackage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

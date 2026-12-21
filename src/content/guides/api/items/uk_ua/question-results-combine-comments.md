@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Тут відбувається комбінування результатів із коментарями. Корисно, наприклад, для створення діаграми «останні позитивні та негативні коментарі» для продукту.
+Саме тут відбувається об'єднання результатів із коментарями. Корисно, наприклад, для створення діаграми «останні позитивні та негативні коментарі» для продукту.
 
-Ви можете шукати за діапазоном значень (включно), за одним або кількома питаннями, та за початковою датою (включно).
+Ви можете здійснювати пошук за діапазоном значень (включно), за одним або кількома запитаннями, а також за початковою датою (включно).
 
 Структура відповіді виглядає так:
 
@@ -27,20 +27,20 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** Рядок дати, що вказує коли ці дані були обчислені, оскільки вони могли бути взяті з кешу. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-Ось доступні параметри запиту для агрегації:
+Ось параметри запиту, доступні для агрегації:
 
 [inline-code-attrs-start title = 'Структура запиту QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Ви можете агрегувати результати для одного або кількох питань. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -53,7 +53,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 
 Ось приклад запиту:
 
-[inline-code-attrs-start title = 'Приклад запиту QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation/combine/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id&minValue=5&maxValue=10'
@@ -100,9 +100,9 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Включається у разі помилки. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включається у разі помилки. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
@@ -110,6 +110,6 @@ interface QuestionResultsCombineCommentsResponse {
 
 ### Примітки щодо кешування та вартості
 
-- Якщо вказано `forceRecalculate`, вартість завжди становить `10`, замість звичних `2`.
-- Якщо термін дії кешу минув і дані перераховуються, вартість все ще залишається постійною `2`, якщо `forceRecalculate` не вказано.
-- Це зроблено, щоб стимулювати використання кешу.
+- Якщо вказано `forceRecalculate`, вартість завжди становить `10`, замість звичайних `2`.
+- Якщо кеш закінчується і дані перераховуються, вартість залишається постійною — `2`, якщо `forceRecalculate` не вказано.
+- Це зроблено для того, щоб заохочувати використання кешу.

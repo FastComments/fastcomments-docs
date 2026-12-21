@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-API זה משתמש בעימוד, המסופק על ידי פרמטר השאילתה `page`. תבניות אימייל מוחזרות בעמודים של `100`, ממוינות לפי `createdAt` ולאחר מכן `id`.
+API זה משתמש בעימוד, המסופק באמצעות פרמטר השאילתה `page`. EmailTemplates מוחזרים בעמודים של `100`, ממוינים לפי `createdAt` ולאחר מכן לפי `id`.
 
-[inline-code-attrs-start title = 'דוגמת cURL לתבנית אימייל'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+העלות מבוססת על מספר תבניות האימייל שהוחזרו, בעלות של `1 credit per 10` תבניות אימייל שהוחזרו, עם מינימום של `1`.
+
+[inline-code-attrs-start title = 'דוגמת cURL ל-EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/email-templates?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה בקשת תבנית אימייל'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה בקשת EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface EmailTemplatesRequestQueryParams {
     tenantId: string
@@ -18,7 +20,7 @@ interface EmailTemplatesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת תבנית אימייל'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תגובת EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface EmailTemplatesResponse {
     status: 'success' | 'failed'

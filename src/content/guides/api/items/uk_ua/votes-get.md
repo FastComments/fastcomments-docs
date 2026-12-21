@@ -1,18 +1,20 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Голоси потрібно отримувати за допомогою `urlId`.
+Голоси потрібно отримувати за `urlId`.
+
+Вартість залежить від кількості повернутих голосів — `1 кредит за 1000` голосів, з мінімумом `1`.
 
 ### Типи голосів
 
 Існує три типи голосів:
 
-- Авторизовані голоси, які застосовуються до відповідного коментаря. Ви можете створити їх через цей API.
-- Авторизовані голоси, які перебувають у **очікуванні** верифікації, і тому ще не застосовані до коментаря. Вони створюються, коли користувач використовує на FastComments.com механізм *увійти, щоб проголосувати*.
+- Автентифіковані голоси, які застосовуються до відповідного коментаря. Ви можете створювати їх через цей API.
+- Автентифіковані голоси, які **очікують** перевірки і тому ще не застосовані до коментаря. Вони створюються, коли користувач використовує механізм *login to vote* на FastComments.com.
 - Анонімні голоси, які застосовуються до відповідного коментаря. Вони створюються разом з анонімним коментуванням.
 
-Щоб уникнути плутанини, вони повертаються в окремих списках у API.
+Вони повертаються в окремих списках в API, щоб зменшити плутанину.
 
-[inline-code-attrs-start title = 'Приклад cURL-запиту для голосів'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад запиту голосів через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test'
@@ -31,21 +33,21 @@ interface VotesRequestQueryParams {
 [inline-code-start]
 interface VotesResponse {
     status: 'success' | 'failed'
-    /** Включено у разі помилки. **/
+    /** Включається у разі помилки. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Включено у разі помилки. **/
+    /** Включається у разі помилки. **/
     reason?: string
-    /** Авторизовані, підтверджені голоси, застосовані до відповідних коментарів. **/
+    /** Авторизовані, перевірені голоси, застосовані до відповідних коментарів. **/
     appliedAuthorizedVotes: Vote[]
     /** Анонімні голоси, застосовані до відповідних коментарів. **/
     appliedAnonymousVotes: Vote[]
-    /** Голоси, які очікують верифікації і ще не застосовані до відповідних коментарів. **/
+    /** Голоси, що очікують перевірки, ще не застосовані до відповідних коментарів. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
 #### Примітки щодо анонімних голосів
 
-Зауважте, що анонімні голоси, створені через цей API, з’являться у списку `appliedAuthorizedVotes`. Вони вважаються авторизованими, оскільки були створені через API з використанням API key.
+Зверніть увагу, що анонімні голоси, створені через цей API, з’являться в списку `appliedAuthorizedVotes`. Вони вважаються авторизованими, оскільки були створені через API з API-ключем.
 
-Структура `appliedAnonymousVotes` призначена для голосів, створених без електронної пошти, API key тощо.
+Структура `appliedAnonymousVotes` призначена для голосів, створених без email, API-ключа тощо.

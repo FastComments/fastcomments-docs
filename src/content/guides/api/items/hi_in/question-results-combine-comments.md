@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-यहीं पर परिणामों और टिप्पणियों का संयोजन होता है। उदाहरण के लिए, किसी उत्पाद के लिए "हाल की सकारात्मक और नकारात्मक टिप्पणियों" का चार्ट बनाने के लिए उपयोगी।
+यहीं पर परिणामों का टिप्पणियों के साथ संयोजन होता है। उदाहरण के लिए, किसी उत्पाद के लिए "हाल की सकारात्मक और नकारात्मक टिप्पणियों" का चार्ट बनाने के लिए उपयोगी।
 
-आप मानों की एक श्रेणी (समावेशी), एक या अधिक प्रश्नों, और एक प्रारंभ तिथि (समावेशी) के आधार पर खोज कर सकते हैं।
+आप मानों की एक श्रेणी (समावेशी), एक या अधिक प्रश्नों, और एक प्रारंभ तिथि (समावेशी) के माध्यम से खोज कर सकते हैं।
 
-प्रतिक्रिया की संरचना इस प्रकार है:
+प्रतिक्रिया संरचना इस प्रकार है:
 
 [inline-code-attrs-start title = 'QuestionResultsCombinedWithCommentsResponse संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,7 +27,7 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** A date string representing when this data was calculated, since it might come from cache. **/
+    /** एक तिथि स्ट्रिंग जो दर्शाती है कि यह डेटा कब गणना किया गया था, क्योंकि यह कैश से आ सकता है। **/
     createdAt: string
     results: CommentAndResult[]
 }
@@ -40,7 +40,7 @@ interface QuestionResultsCombinedWithCommentsResponse {
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** You can aggregate results for one or more questions. **/
+    /** आप एक या अधिक प्रश्नों के लिए परिणाम एग्रीगेट कर सकते हैं। **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -100,9 +100,9 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** विफलता पर शामिल। **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** विफलता पर शामिल। **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
@@ -111,5 +111,5 @@ interface QuestionResultsCombineCommentsResponse {
 ### कैशिंग और लागत संबंधी नोट्स
 
 - जब `forceRecalculate` निर्दिष्ट किया जाता है, तो लागत सामान्य `2` के बजाय हमेशा `10` होती है।
-- यदि कैश समाप्त हो जाता है और डेटा पुनर्गणना की जाती है, तो भी लागत स्थिर `2` रहती है यदि `forceRecalculate` निर्दिष्ट नहीं किया गया हो।
+- यदि कैश समाप्त हो जाता है और डेटा पुनर्गणना किया जाता है, तो भी लागत एक स्थिर `2` रहती है यदि `forceRecalculate` निर्दिष्ट नहीं किया गया हो।
 - यह कैश के उपयोग को प्रोत्साहित करने के लिए है।

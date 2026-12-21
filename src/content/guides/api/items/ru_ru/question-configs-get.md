@@ -1,6 +1,7 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот маршрут возвращает до 100 `QuestionConfig` объектов за раз, с пагинацией. Стоимость — 1 за каждые 100 объектов. Они отсортированы по тексту вопроса в порядке возрастания (поле `question`).
+Этот маршрут возвращает до 1000 объектов `QuestionConfig` за один запрос с пагинацией. Стоимость составляет 1 кредит за каждые 100 объектов. Они
+отсортированы по тексту вопроса по возрастанию (поле `question`).
 
 [inline-code-attrs-start title = 'Пример QuestionConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -22,9 +23,9 @@ interface QuestionConfigRequestByIdQueryParams {
 [inline-code-start]
 interface QuestionConfigByIdResponse {
     status: 'success' | 'failed'
-    /** Указывается при ошибке. **/
+    /** Включается при ошибке. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Указывается при ошибке. **/
+    /** Включается при ошибке. **/
     reason?: string
     questionConfigs: QuestionConfig[]
 }

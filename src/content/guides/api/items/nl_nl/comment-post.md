@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Dit API-eindpunt biedt de mogelijkheid om reacties te maken.
+Dit API-endpoint biedt de mogelijkheid om reacties aan te maken.
 
-Veelvoorkomende gebruikssituaties zijn aangepaste UIs, integraties of imports.
+Veelvoorkomende use cases zijn aangepaste UI's, integraties of imports.
 
 Opmerkingen:
 
-- Deze API kan het reactiewidget "live" bijwerken indien gewenst (dit verhoogt de `creditsCost` van `1` naar `2`).
-- Deze API maakt automatisch gebruikersobjecten in ons systeem aan als een e-mailadres wordt opgegeven.
-- Poging om twee reacties op te slaan met verschillende e-mails, maar dezelfde gebruikersnaam, resulteert in een fout voor de tweede reactie. 
-- Als u `parentId` opgeeft, en een kindreactie heeft `notificationSentForParent` als false, **zullen wij meldingen voor de ouderreactie verzenden**. Dit gebeurt elk uur (we groeperen de meldingen om het aantal verzonden e-mails te verminderen).
-- Als u welkomst-e-mails wilt verzenden bij het aanmaken van gebruikers, of e-mails voor reactie-verificatie, zet `sendEmails` op `true` in de queryparameters.
-- Reacties die via deze API worden gemaakt verschijnen in de Analytics- en Moderation-pagina's van de beheerapp.
-- "ongepaste woorden" blijven nog steeds gemaskeerd in de namen van reageerders en de reactietekst als de instelling is ingeschakeld.
-- Reacties gemaakt via deze API kunnen desgewenst nog steeds op spam worden gecontroleerd.
-- Configuraties zoals maximale reactielengte, indien geconfigureerd via de Customization Rule-beheerpagina, zijn hier van toepassing.
+- Deze API kan de comment widget desgewenst "live" bijwerken (dit verhoogt `creditsCost` van `1` naar `2`).
+- Deze API maakt automatisch gebruikersobjecten aan in ons systeem als er een e-mailadres wordt meegegeven.
+- Wanneer je twee reacties probeert op te slaan met verschillende e-mailadressen, maar dezelfde gebruikersnaam, resulteert dit in een foutmelding voor de tweede reactie.
+- Als je `parentId` opgeeft en een onderliggende reactie heeft `notificationSentForParent` op false, **versturen wij notificaties voor de bovenliggende reactie**. Dit gebeurt elk uur (we bundelen de notificaties om het aantal verstuurde e-mails te verminderen).
+- Als je welkomste-mails wilt versturen bij het aanmaken van gebruikers, of verificatie-e-mails voor reacties, zet dan `sendEmails` op `true` in de query parameters.
+- Reacties die via deze API worden aangemaakt, verschijnen in de Analytics- en Moderatie-pagina's van de admin app.
+- "scheldwoorden" worden nog steeds gemaskeerd in de namen van reageerders en de reactietekst als deze instelling is ingeschakeld.
+- Reacties die via deze API worden aangemaakt, kunnen desgewenst alsnog op spam worden gecontroleerd.
+- Configuratie zoals de maximale reactielengte, indien geconfigureerd via de Customization Rule admin-pagina, is hier ook van toepassing.
 
-De minimale gegevens die vereist zijn om te verzenden en die in het reactiewidget worden weergegeven, zijn als volgt:
+De minimale gegevens die nodig zijn om een reactie in te dienen die in de comment widget verschijnt, zijn als volgt:
 
-[inline-code-attrs-start title = 'Minimaal Comment POST cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Minimale reactie POST cURL-voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-Een realistischer verzoek kan er als volgt uitzien:
+Een realistischere aanvraag kan er als volgt uitzien:
 
-[inline-code-attrs-start title = 'Comment POST cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Reactie POST cURL-voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,31 +63,31 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van Comment POST-verzoek'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structuur van reactie POST-aanvraag'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Of de reactie "live" moet verschijnen voor gebruikers die instanties van het reactiewidget met dezelfde urlId bekijken. OPMERKING: Verdubbelt de credits-kosten van 1 naar 2. **/
+	/** Whether the comment should appear "live" to users viewing instances of the comment widget with the same urlId. NOTE: Doubles credit cost from 1 to 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van Comment POST-respons'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structuur van reactie POST-antwoord'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij mislukking. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** Opgenomen bij mislukking. **/
+    /** Included on failure. **/
     reason?: string
-    /** De aangemaakte reactie. **/
+    /** The created comment. **/
     comment?: Comment
-    /** De bijbehorende gebruiker, die mogelijk al bestond of niet. **/
+    /** The associated user, which may or may not have already existed. **/
     user?: User
 }
 [inline-code-end]

@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот API использует пагинацию, осуществляемую с помощью параметра запроса `skip`. TenantPackages возвращаются страницами по `100`, упорядоченные по `createdAt` и `id`.
+Этот API использует пагинацию, предоставляемую параметром запроса `skip`. TenantPackages возвращаются страницами по `100`, отсортированные по `createdAt` и `id`.
 
-Стоимость рассчитывается на основе количества возвращаемых tenant packages и составляет `1 credit per 10` tenant packages.
+Стоимость зависит от количества возвращённых пакетов тенантов — `1 кредит за каждые 10` возвращённых пакетов тенантов.
 
-[inline-code-attrs-start title = 'Пример cURL для TenantPackage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL-запроса TenantPackage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-packages?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Количество tenant packages, которые нужно пропустить для пагинации. **/
+    /** Количество пакетов тенантов, которые нужно пропустить для пагинации. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantPackagesRequestQueryParams {
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** Присутствует в случае ошибки. **/
+    /** Включается при ошибке. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Присутствует в случае ошибки. **/
+    /** Включается при ошибке. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

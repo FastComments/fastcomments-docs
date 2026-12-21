@@ -1,11 +1,11 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Получает посты в ленте, начиная с самых новых. Пагинация основана на курсорах: передайте `id` последнего полученного поста в качестве
+Возвращает посты в ленте, начиная с самых новых. Пагинация основана на курсорах: передайте `id` последнего полученного поста в качестве
 `afterId`, чтобы получить следующую страницу.
 
 Стоимость — один кредит за каждые десять возвращённых постов, минимум один кредит.
 
-[inline-code-attrs-start title = 'Пример cURL-запроса FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL для FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/feed-posts?tenantId=demo&limit=10&API_KEY=DEMO_API_SECRET'
@@ -16,11 +16,11 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
+    /** Возвращать посты после этого id поста. Опустите для первой страницы. Возвращает ошибку pagination-id-not-found, если такого поста нет. **/
     afterId?: string
-    /** Defaults to 10. Maximum 1000. **/
+    /** По умолчанию 10. Максимум 1000. **/
     limit?: number
-    /** Only return posts with these tags. Repeat the parameter for more than one tag. **/
+    /** Возвращать только посты с этими тегами. Повторите параметр для нескольких тегов. **/
     tags?: string[]
 }
 [inline-code-end]
@@ -29,11 +29,11 @@ interface FeedPostsRequestQueryParams {
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Включается при ошибке. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
-    /** Included on failure. **/
+    /** Включается при ошибке. **/
     reason?: string
-    /** Each post has an id instead of _id. **/
+    /** Каждый пост имеет id вместо _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

@@ -1,20 +1,22 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Изброява индивидуалните гласове зад брояча на една анкета, най-старите първи. Един кредит за всеки 100 върнати гласа.
+Изброява отделните гласове зад броячите на една анкета, започвайки от най-старите. Един кредит на всеки 100 върнати гласа.
 
-Анкета принадлежи на коментар, затова гласовете се четат по една анкета наведнъж и `commentId` е задължително. Ограничете още повече с `voterId`, за да проверите как е гласувал конкретен потребител, или с `optionId`, за да изброите всички, които са избрали дадена опция.
+Анкетата принадлежи на коментар, така че гласовете се четат по една анкета наведнъж и `commentId` е задължителен. Можете допълнително да стесните
+търсенето с `voterId`, за да проверите как е гласувал даден човек, или с `optionId`, за да изброите всички, които са избрали дадена опция.
 
-Най‑много 1000 гласа се връщат за едно повикване. Използвайте `skip`, за да преминавате към следващите.
+На едно извикване се връщат най-много 1000 гласа. Използвайте `skip`, за да прелистите още.
 
-Настройката за `privacy` на анкетата се спазва: гласовете в анонимна анкета не могат да се четат и заявката се проваля с `poll-anonymous`. Вижте структурата `PollVote` за подробности.
+Настройката `privacy` на анкетата се зачита: гласовете на анонимна анкета не могат да бъдат прочетени и заявката се проваля
+с `poll-anonymous`. Вижте структурата на `PollVote` за подробности.
 
-[inline-code-attrs-start title = 'PollVotes Get cURL пример'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за PollVotes Get с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/poll-votes?tenantId=demo&API_KEY=DEMO_API_SECRET&commentId=comment-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'PollVotes Get заявка структура'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката PollVotes Get'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetQueryParams {
     tenantId: string
@@ -26,7 +28,7 @@ interface PollVotesGetQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'PollVotes Get отговор структура'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на отговора PollVotes Get'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetResponse {
     status: 'success' | 'failed'
@@ -38,10 +40,13 @@ interface PollVotesGetResponse {
 }
 [inline-code-end]
 
-### Броене на гласове по опция
+### Броене на гласовете по опция
 
-Не е необходимо да сумирате тези гласове, за да получите резултатите – анкетата съдържа собствените си броячи. Прочетете анкетата с `GET /api/v1/polls/:commentId` вместо това и използвайте това API, когато трябва да знаете кой е гласувал.
+Не е нужно да събирате тези числа, за да получите резултатите - анкетата носи собствени броячи. Прочетете анкетата с
+`GET /api/v1/polls/:commentId` вместо това и използвайте този API, когато трябва да знаете кой е гласувал.
 
 ### Всяка анкета на страница
 
-Няма списък с гласове за цялата страница. За да отчетете цяла страница, извлечете нейните коментари с `GET /api/v1/comments`, което връща анкетата и брояча за всеки коментар, след което прочетете гласовете за анкетите, които ви интересуват.
+Няма списък на гласовете за цялата страница. За да направите отчет за цяла страница, извлечете нейните коментари с
+`GET /api/v1/comments`, което връща анкетата на всеки коментар и нейните броячи, а след това прочетете гласовете за
+анкетите, които ви интересуват.

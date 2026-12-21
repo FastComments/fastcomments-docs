@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή μετακινεί σχόλια και σελίδες από ένα `urlId` ή domain σε άλλο, το ίδιο όπως το [Domain Migration tool](/guide-migrations.html#migrating-domains) στον πίνακα ελέγχου. Μπορούν να αποσταλούν έως 100 μεταναστεύσεις ανά αίτημα. Εκτελούνται με τη σειρά που δίνονται, έτσι η μεταφορά από `a` σε `b` ακολουθούμενη από `b` σε `c` λειτουργεί.
+Αυτή η διαδρομή μεταφέρει σχόλια και σελίδες από ένα `urlId` ή domain σε άλλο, όπως ακριβώς το [Εργαλείο Μεταφοράς Domain](/guide-migrations.html#migrating-domains) στο dashboard. Μπορούν να σταλούν έως 100 μεταφορές ανά αίτημα. Εκτελούνται με τη σειρά που δίνονται, οπότε η μεταφορά από `a` σε `b` ακολουθούμενη από `b` σε `c` λειτουργεί σωστά.
 
-Κάθε μετανάστευση έχει ένα `type`:
+Κάθε μεταφορά έχει ένα `type`:
 
-- `urlId` μετακινεί τη σελίδα της οποίας το `urlId` είναι ακριβώς `from`. Το `post-1` δεν ταιριάζει με το `post-10`.
-- `domain` βρίσκει/αντικαθιστά το `from` μέσα σε κάθε `urlId` και `url`, και ενημερώνει το `domain` κάθε σχολίου. Και οι δύο τιμές πρέπει να είναι ένα domain, όπως `old.example.com`.
+- Το `urlId` μεταφέρει τη σελίδα της οποίας το `urlId` είναι ακριβώς το `from`. Το `post-1` δεν ταιριάζει με το `post-10`.
+- Το `domain` αντικαθιστά το `from` μέσα σε κάθε `urlId` και `url`, και ενημερώνει το `domain` κάθε σχολίου. Και οι δύο τιμές πρέπει να είναι ένα domain, όπως `old.example.com`.
 
-Τα σχόλια, η σελίδα, οι αντιδράσεις της σελίδας, οι ψήφοι, οι ειδοποιήσεις και οι συνδρομές μετακινούνται όλα. Εάν υπάρχει ήδη μια σελίδα στο `to`, οι δύο σελίδες συγχωνεύονται.
+Τα σχόλια, η σελίδα, οι αντιδράσεις σελίδας, οι ψήφοι, οι ειδοποιήσεις και οι συνδρομές μεταφέρονται όλα. Αν υπάρχει ήδη μια σελίδα στο `to`, οι δύο σελίδες συγχωνεύονται.
 
-Η μετανάστευση εκτελείται ως παρτίδα εργασίας. Η απάντηση περιέχει ένα `batchJobId`. Κάντε poll στο [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) για να παρακολουθήσετε την πρόοδό του. Μόλις η εργασία ολοκληρωθεί, έχει ένα αποτέλεσμα ανά μετανάστευση, και ένα `undoId` που μπορείτε να περάσετε στο [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) εντός 90 ημερών.
+Η μεταφορά εκτελείται ως εργασία δέσμης (batch job). Η απάντηση περιέχει ένα `batchJobId`. Ερωτήστε το [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) για να παρακολουθείτε την πρόοδό του. Μόλις ολοκληρωθεί η εργασία, έχει ένα αποτέλεσμα ανά μεταφορά, και ένα `undoId` που μπορείτε να περάσετε στο [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) εντός 90 ημερών.
 
-Το αίτημα επικυρώνεται πριν οτιδήποτε τοποθετηθεί στην ουρά. Εάν κάποια μετανάστευση είναι μη έγκυρη, ολόκληρο το αίτημα αποτυγχάνει με κωδικό `422` και δεν εκτελείται τίποτα.
+Το αίτημα επικυρώνεται πριν οτιδήποτε μπει στην ουρά. Αν οποιαδήποτε μεταφορά είναι άκυρη, ολόκληρο το αίτημα αποτυγχάνει με `422` και δεν εκτελείται τίποτα.
 
-Η τοποθέτηση μιας μετανάστευσης στην ουρά δεν κοστίζει τίποτα. Όταν η εργασία ολοκληρωθεί, κοστίζει `1` μονάδα ανά `1000` σχόλια που μεταφέρθηκαν, με ελάχιστο κόστος `1`.
+Η τοποθέτηση μιας μεταφοράς στην ούρα δεν κοστίζει τίποτα. Όταν η εργασία ολοκληρωθεί, κοστίζει `1` credit ανά `1000` μεταφερόμενα σχόλια, με ελάχιστο το `1`.
 
-[inline-code-attrs-start title = 'Παράδειγμα cURL Μετανάστευσης Σελίδων'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL για Page Migrations'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/pages/migrations?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -28,7 +28,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Μετανάστευσης Σελίδων'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Αιτήματος Page Migrations'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsQueryParams {
     tenantId: string
@@ -36,34 +36,34 @@ interface PageMigrationsQueryParams {
 }
 
 interface PageMigrationsBody {
-    /** Run in the order given. At most 100. **/
+    /** Εκτελούνται με τη σειρά που δίνονται. Το πολύ 100. **/
     migrations: PageMigration[]
 }
 
 interface PageMigration {
-    /** At most 1000 characters. Leading and trailing whitespace is removed. **/
+    /** Το πολύ 1000 χαρακτήρες. Τα κενά στην αρχή και το τέλος αφαιρούνται. **/
     from: string
-    /** Must be different from "from". At most 1000 characters. **/
+    /** Πρέπει να διαφέρει από το "from". Το πολύ 1000 χαρακτήρες. **/
     to: string
-    /** "urlId" only matches the exact urlId. "domain" find/replaces the value inside every urlId and url. **/
+    /** Το "urlId" ταιριάζει μόνο το ακριβές urlId. Το "domain" αντικαθιστά την τιμή μέσα σε κάθε urlId και url. **/
     type: 'urlId' | 'domain'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απόκρισης Μετανάστευσης Σελίδων'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Απάντησης Page Migrations'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε αποτυχία. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-migrations' | 'too-many-migrations' | 'invalid-migration' | 'internal'
-    /** Included on failure. For invalid-migration, this names the index of the first invalid migration. **/
+    /** Συμπεριλαμβάνεται σε αποτυχία. Για invalid-migration, ονομάζει τον δείκτη της πρώτης άκυρης μεταφοράς. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** Περάστε το στο GET /api/v1/batch-jobs/:id για πρόοδο και αποτέλεσμα. **/
     batchJobId?: string
 }
 [inline-code-end]
 
 #### Σημειώσεις
 
-- Οι εργασίες για έναν ενοικιαστή εκτελούνται μία τη φορά, πρώτα οι παλαιότερες. Μια δεύτερη μετανάστευση περιμένει να ολοκληρωθεί η πρώτη.
-- `PATCH /api/v1/pages/:id` με ένα νέο `urlId` αλλάζει μόνο τη σελίδα, όχι τα σχόλιά της. Χρησιμοποιήστε αυτή τη διαδρομή για να μετακινήσετε τα σχόλια μιας σελίδας.
+- Οι εργασίες για έναν tenant εκτελούνται μία τη φορά, οι παλαιότερες πρώτες. Μια δεύτερη μεταφορά περιμένει να ολοκληρωθεί η πρώτη.
+- Το `PATCH /api/v1/pages/:id` με ένα νέο `urlId` αλλάζει μόνο τη σελίδα, όχι τα σχόλιά της. Χρησιμοποιήστε αυτή τη διαδρομή για να μεταφέρετε τα σχόλια μιας σελίδας.

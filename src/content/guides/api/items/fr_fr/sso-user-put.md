@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Cette route fournit la capacité de mettre à jour un seul utilisateur SSO.
+Cette route permet de mettre à jour un utilisateur SSO unique.
 
-[inline-code-attrs-start title = 'Exemple cURL de Mise à Jour de SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple cURL de mise à jour d\'un SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -15,9 +15,9 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-Dans cet exemple, nous spécifions `groupIds` pour le contrôle d'accès, mais c'est optionnel.
+Dans cet exemple, nous spécifions `groupIds` pour le contrôle d'accès, mais cela est facultatif.
 
-[inline-code-attrs-start title = 'Structure de Requête de Mise à Jour de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la requête de mise à jour d\'un SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
@@ -27,7 +27,7 @@ interface SSOUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Réponse de Mise à Jour de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la réponse de mise à jour d\'un SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
@@ -38,4 +38,3 @@ interface SSOUserPutResponse {
     user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]
-

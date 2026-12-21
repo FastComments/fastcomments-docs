@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ce endpoint API fournit la capacité de créer des commentaires.
+Ce point d'API permet de créer des commentaires.
 
-Les cas d'utilisation courants sont les interfaces personnalisées, les intégrations ou les importations.
+Les cas d'utilisation courants sont les interfaces personnalisées, les intégrations ou les imports.
 
-Notes :
+Remarques :
 
-- Cette API peut mettre à jour le widget de commentaires "en direct" si désiré (cela augmente le `creditsCost` de `1` à `2`).
-- Cette API créera automatiquement des objets utilisateur dans notre système si un email est fourni.
-- Essayer d'enregistrer deux commentaires avec des emails différents, mais le même nom d'utilisateur, entraînera une erreur pour le deuxième commentaire.
-- Si vous spécifiez `parentId`, et qu'un commentaire enfant a `notificationSentForParent` à false, **nous enverrons des notifications pour le commentaire parent**. Cela se fait toutes les heures (nous regroupons les notifications pour diminuer le nombre d'emails envoyés).
-- Si vous voulez envoyer des emails de bienvenue lors de la création d'utilisateurs, ou des emails de vérification de commentaires, définissez `sendEmails` à `true` dans les paramètres de requête.
-- Les commentaires créés via cette API apparaîtront dans les pages Analytique et Modération de l'application admin.
-- Les "mauvais mots" sont toujours masqués dans les noms des commentateurs et le texte des commentaires si le paramètre est activé.
-- Les commentaires créés via cette API peuvent toujours être vérifiés pour le spam si désiré.
-- Les configurations telles que la longueur maximale des commentaires, si configurées via la page d'administration des règles de personnalisation, s'appliqueront ici.
+- Cette API peut mettre à jour le widget de commentaires « en direct » si souhaité (cela augmente `creditsCost` de `1` à `2`).
+- Cette API créera automatiquement les objets utilisateur dans notre système si l'email est fourni.
+- Essayer d'enregistrer deux commentaires avec des emails différents, mais le même nom d'utilisateur, entraînera une erreur pour le second commentaire.
+- Si vous spécifiez `parentId`, et qu'un commentaire enfant a `notificationSentForParent` à false, **nous enverrons les notifications pour le commentaire parent**. Cela est fait toutes les heures (nous regroupons les notifications pour réduire le nombre d'emails envoyés).
+- Si vous souhaitez envoyer des emails de bienvenue lors de la création d'utilisateurs, ou des emails de vérification de commentaire, définissez `sendEmails` à `true` dans les paramètres de requête.
+- Les commentaires créés via cette API apparaîtront dans les pages Analytics et Modération de l'application d'administration.
+- Les « gros mots » restent masqués dans les noms des commentateurs et le texte des commentaires si le paramètre est activé.
+- Les commentaires créés via cette API peuvent toujours être vérifiés pour le spam si souhaité.
+- La configuration telle que la longueur maximale des commentaires, si elle est configurée via la page d'administration Customization Rule, s'appliquera ici.
 
-Les données minimales requises pour soumettre qui s'afficheront dans le widget de commentaires sont les suivantes :
+Les données minimales requises pour soumettre un commentaire qui apparaîtra dans le widget de commentaires sont les suivantes :
 
-[inline-code-attrs-start title = 'Exemple cURL Minimum de POST de Commentaire'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple cURL minimal de POST de commentaire'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -36,7 +36,7 @@ curl --request POST \
 
 Une requête plus réaliste pourrait ressembler à :
 
-[inline-code-attrs-start title = 'Exemple cURL de POST de Commentaire'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple cURL de POST de commentaire'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,7 +63,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Requête POST de Commentaire'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la requête POST de commentaire'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
@@ -76,7 +76,7 @@ interface CommentPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Réponse POST de Commentaire'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la réponse POST de commentaire'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {

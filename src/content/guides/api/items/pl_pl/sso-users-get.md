@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta trasa zwraca SSO Users w stronach po `100`. Paginacja jest zapewniona przez parametr `skip`. Użytkownicy są sortowani według `signUpDate` i `id`.
+Ta trasa zwraca użytkowników SSO w stronach po `100`. Paginacja jest zapewniana przez parametr `skip`. Użytkownicy są sortowani według `signUpDate` i `id`.
 
-[inline-code-attrs-start title = 'Przykład cURL SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Koszt zależy od liczby zwróconych użytkowników SSO i wynosi `1 kredyt za 30` zwróconych użytkowników SSO, z minimum `1`.
+
+[inline-code-attrs-start title = 'Przykład cURL dla SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -21,9 +23,9 @@ interface SSOUsersRequestQueryParams {
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     reason?: string
     users: SSOUser[]
 }

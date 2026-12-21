@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Denne rute giver mulighed for fjernelse af en `TenantUser` efter id.
+Denne rute giver mulighed for at fjerne en `TenantUser` via id.
 
-Sletning af brugerens kommentarer er mulig via `deleteComments`-forespørgselsparameteren. Bemærk at hvis dette er true:
+Det er muligt at slette brugerens kommentarer via `deleteComments` query-parameteren. Bemærk, at hvis denne er true:
 
-1. Alle brugerens kommentarer vil blive slettet live.
-2. Alle __underordnede__ (nu forældreløse) kommentarer vil blive slettet eller anonymiseret baseret på hver kommentars tilknyttede sidekonfiguration. For eksempel, hvis trådsletningsmode er "anonymiser", vil svar forblive, og brugerens kommentarer vil blive anonymiseret. Dette gælder kun når `commentDeleteMode` er `Remove` (standardværdien).
-3. `creditsCost` bliver `2`.
+1. Alle brugerens kommentarer slettes live.
+2. Alle __underordnede__ (nu forældreløse) kommentarer slettes eller anonymiseres baseret på hver kommentars tilknyttede sidekonfiguration. For eksempel, hvis trådsletningstilstanden er "anonymize", forbliver svarene, og brugerens kommentarer anonymiseres. Dette gælder kun, når `commentDeleteMode` er `Remove` (standardværdien).
+3. `creditsCost` bliver `10`.
 
-### Anonymiserede Kommentarer
+### Anonymiserede kommentarer
 
-Du kan bevare brugerens kommentarer, men blot anonymisere dem ved at sætte `commentDeleteMode=1`.
+Du kan beholde brugerens kommentarer, men blot anonymisere dem ved at sætte `commentDeleteMode=1`.
 
 Hvis brugerens kommentarer anonymiseres, sættes følgende værdier til null:
 
@@ -24,17 +24,17 @@ Hvis brugerens kommentarer anonymiseres, sættes følgende værdier til null:
 
 `isDeleted` og `isDeletedUser` sættes til `true`.
 
-Ved rendering vil kommentar-widget'en bruge `DELETED_USER_PLACEHOLDER` (standard: "[deleted]") for brugerens navn og `DELETED_CONTENT_PLACEHOLDER` for kommentaren. Disse kan tilpasses via Widget-tilpasnings-UI'et.
+Ved rendering vil kommentar-widgetten bruge `DELETED_USER_PLACEHOLDER` (standard: "[deleted]") som brugerens navn og `DELETED_CONTENT_PLACEHOLDER` for kommentaren. Disse kan tilpasses via Widget Customization UI.
 
 ### Eksempler
 
-[inline-code-attrs-start title = 'TenantUser Fjernelse cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'cURL-eksempel på fjernelse af TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'TenantUser Fjernelse Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Anmodningsstruktur for fjernelse af TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum TenantUserCommentDeleteMode {
     Remove = 0, // default
@@ -51,7 +51,7 @@ interface TenantUserDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'TenantUser Fjernelse Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svarstruktur for fjernelse af TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserDeleteResponse {
     status: 'success' | 'failed'

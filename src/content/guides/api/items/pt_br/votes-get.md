@@ -1,18 +1,20 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Os votos devem ser buscados por `urlId`.
+
+O custo é baseado no número de votos retornados, custando `1 crédito por 1000` votos retornados, com um mínimo de `1`.
 
 ### Tipos de Votos
 
 Existem três tipos de votos:
 
-- Authenticated Votes, que são aplicados ao comentário correspondente. Você pode criar esses via esta API.
-- Authenticated Votes, que estão **pendentes** de verificação e, portanto, ainda não foram aplicados ao comentário. Esses são criados quando um usuário usa o mecanismo *login para votar* do FastComments.com.
-- Anonymous Votes, que são aplicados ao comentário correspondente. Eles são criados juntamente com o comentário anônimo.
+- Votos Autenticados, que são aplicados ao comentário correspondente. Você pode criá-los através desta API.
+- Votos Autenticados, que estão **pendentes** de verificação e, portanto, ainda não foram aplicados ao comentário. Estes são criados quando um usuário usa o mecanismo de *login to vote* do FastComments.com.
+- Votos Anônimos, que são aplicados ao comentário correspondente. Estes são criados junto com comentários anônimos.
 
-Estes são retornados em listas separadas na API para reduzir confusão.
+Eles são retornados em listas separadas na API para reduzir a confusão.
 
-[inline-code-attrs-start title = 'Exemplo cURL de Votos'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de cURL para Votos'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test'
@@ -46,6 +48,6 @@ interface VotesResponse {
 
 #### Observações sobre Votos Anônimos
 
-Observe que votos anônimos criados via esta API aparecerão na lista `appliedAuthorizedVotes`. Eles são considerados autorizados, uma vez que foram criados através da API com uma API key.
+Observe que os votos anônimos criados através desta API aparecerão na lista `appliedAuthorizedVotes`. Eles são considerados autorizados, pois foram criados via API com uma chave de API.
 
-A estrutura `appliedAnonymousVotes` é para votos criados sem um email, API key, etc.
+A estrutura `appliedAnonymousVotes` é para votos criados sem um e-mail, chave de API, etc.

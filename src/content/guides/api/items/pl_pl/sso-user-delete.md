@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta ścieżka umożliwia usunięcie pojedynczego użytkownika SSO na podstawie jego id.
+Ta trasa umożliwia usunięcie pojedynczego użytkownika SSO na podstawie jego identyfikatora.
 
-Zwróć uwagę, że ponowne załadowanie widżetu komentarzy z danymi tego użytkownika spowoduje po prostu bezproblemowe ponowne utworzenie użytkownika.
+Zauważ, że ponowne załadowanie widżetu komentarzy z danymi (payload) dla tego użytkownika po prostu odtworzy go bezproblemowo.
 
-Usunięcie komentarzy użytkownika jest możliwe za pomocą parametru zapytania `deleteComments`. Zauważ, że jeśli ma on wartość true:
+Usunięcie komentarzy użytkownika jest możliwe za pomocą parametru zapytania `deleteComments`. Zauważ, że jeśli jest to prawda (true):
 
 1. Wszystkie komentarze użytkownika zostaną usunięte na żywo.
-2. Wszystkie __child__ (teraz osierocone) komentarze zostaną usunięte lub zanonimizowane na podstawie konfiguracji strony powiązanej z każdym komentarzem. Na przykład, jeśli tryb usuwania wątku to "anonymize", odpowiedzi pozostaną, a komentarze użytkownika zostaną zanonimizowane. Dotyczy to tylko, gdy `commentDeleteMode` jest ustawione na `Remove` (wartość domyślna).
-3. Wartość `creditsCost` staje się `2`.
+2. Wszystkie __potomne__ (obecnie osierocone) komentarze zostaną usunięte lub zanonimizowane w zależności od konfiguracji strony powiązanej z każdym komentarzem. Na przykład, jeśli tryb usuwania wątku to "anonymize", odpowiedzi pozostaną, a komentarze użytkownika zostaną zanonimizowane. Dotyczy to tylko sytuacji, gdy `commentDeleteMode` ma wartość `Remove` (wartość domyślna).
+3. `creditsCost` staje się `2`.
 
 ### Zanonimizowane komentarze
 
-Możesz zachować komentarze użytkownika, ale po prostu je zanonimizować ustawiając `commentDeleteMode=1`.
+Możesz zachować komentarze użytkownika, ale po prostu je zanonimizować, ustawiając `commentDeleteMode=1`.
 
-Jeśli komentarze użytkownika zostaną zanonimizowane, następujące wartości zostaną ustawione na null:
+Jeśli komentarze użytkownika zostały zanonimizowane, następujące wartości są ustawiane na null:
 
     - commenterName
     - commenterEmail
@@ -24,43 +24,43 @@ Jeśli komentarze użytkownika zostaną zanonimizowane, następujące wartości 
     - mentions
     - badges
 
-Właściwości `isDeleted` i `isDeletedUser` są ustawiane na `true`.
+`isDeleted` i `isDeletedUser` są ustawiane na `true`.
 
-Podczas renderowania widżet komentarzy użyje `DELETED_USER_PLACEHOLDER` (domyślnie: "[deleted]") dla nazwy użytkownika oraz `DELETED_CONTENT_PLACEHOLDER` dla treści komentarza. Można to dostosować za pomocą interfejsu dostosowywania widżetu (Widget Customization UI).
+Podczas renderowania widżet komentarzy użyje `DELETED_USER_PLACEHOLDER` (domyślnie: "[deleted]") jako nazwy użytkownika oraz `DELETED_CONTENT_PLACEHOLDER` dla komentarza. Można je dostosować za pomocą interfejsu Widget Customization UI.
 
 ### Przykłady
 
-[inline-code-attrs-start title = 'Przykład cURL usunięcia SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład cURL usuwania SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura żądania usunięcia SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura żądania usuwania SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
-    Remove = 0, // domyślnie
+    Remove = 0, // default
     Anonymize = 1
 }
 
 interface SSOUsersDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** Możesz ustawić to na true, aby również usunąć komentarze użytkownika. Spowoduje to podwojenie kosztu kredytów. **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** Możesz ustawić to według potrzeb, aby określić, jak obsłużyć komentarze użytkownika. **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: SSOUserCommentDeleteMode
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odpowiedzi usunięcia SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odpowiedzi usuwania SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'user-does-not-exist'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // Zwracamy usuniętego użytkownika w przypadku powodzenia.
+    user?: SSOUser; // We return the removed user on success.
 }
 [inline-code-end]

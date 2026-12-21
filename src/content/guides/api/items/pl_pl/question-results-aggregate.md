@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 Tutaj odbywa się agregacja wyników.
 
@@ -7,21 +7,21 @@ Struktura odpowiedzi agregacji wygląda następująco:
 [inline-code-attrs-start title = 'Struktura QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** Mapa wartości na liczbę wystąpień tej wartości dla bieżącego punktu danych (kubełka daty lub strony). **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Uwaga - jest null, gdy timeBucket nie jest określony. **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** Całkowita liczba zagregowanych wyników. **/
+    /** The total number of results aggregated. **/
     total: number
-    /** Obliczona średnia ważona. Jest to liczba zmiennoprzecinkowa, zazwyczaj z dwoma miejscami po przecinku lub mniej. **/
+    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
     average: number
-    /** Łańcuch daty reprezentujący moment obliczenia tych danych, ponieważ mogą pochodzić z pamięci podręcznej. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
 }
 [inline-code-end]
@@ -33,15 +33,15 @@ Oto parametry zapytania dostępne dla agregacji:
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Możesz agregować wyniki dla jednego lub więcej pytań. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Agreguj dla konkretnej strony. **/
+    /** Aggregate for a specific page. **/
     urlId?: string
-    /** Agreguj dla konkretnego użytkownika. **/
+    /** Aggregate for a specific user. **/
     userId?: string
-    /** Wymuś ponowne obliczenie teraz i zaktualizuj pamięć podręczną. **/
+    /** Force recalculate now and update the cache. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -82,9 +82,9 @@ Przykładowa odpowiedź:
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Uwagi dotyczące wydajności
 
-- W przypadku braku w pamięci podręcznej agregacje zazwyczaj zajmują pięć sekund na milion wyników.
-- W przeciwnym razie żądania wykonują się w stałym czasie.
+- W przypadku braku w pamięci podręcznej agregacje zazwyczaj trwają pięć sekund na milion wyników.
+- W przeciwnym razie żądania działają w stałym czasie.
 
-### Uwagi dotyczące pamięci podręcznej i kosztów
+### Uwagi dotyczące buforowania i kosztów
 
-- Gdy `forceRecalculate` jest określone, koszt zawsze wynosi `10`, zamiast standardowego `2`.
-- Jeżeli pamięć podręczna wygaśnie i dane zostaną przeliczone, koszt wciąż wynosi stałe `2`, jeśli `forceRecalculate` nie jest określone. Pamięć podręczna wygasa w zależności od rozmiaru agregowanego zestawu danych (może się wahać między 30 sekundami a 5 minutami).
-- Ma to na celu zachęcenie do korzystania z pamięci podręcznej.
+- Gdy określono `forceRecalculate`, koszt wynosi zawsze `10`, zamiast normalnego `2`.
+- Jeśli pamięć podręczna wygaśnie i dane zostaną przeliczone ponownie, koszt nadal wynosi stałe `2`, jeśli nie określono `forceRecalculate`. Pamięć podręczna wygasa w zależności od rozmiaru agregowanego zbioru danych (może wynosić od 30 sekund do 5 minut).
+- Ma to zachęcać do korzystania z pamięci podręcznej.

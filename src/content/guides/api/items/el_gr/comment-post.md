@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Αυτό το API endpoint παρέχει τη δυνατότητα δημιουργίας σχολίων.
 
-Συνήθεις περιπτώσεις χρήσης είναι προσαρμοσμένα UI, ενσωματώσεις ή εισαγωγές.
+Συνηθισμένες περιπτώσεις χρήσης είναι προσαρμοσμένα UI, ενσωματώσεις ή εισαγωγές δεδομένων.
 
 Σημειώσεις:
 
-- Αυτό το API μπορεί να ενημερώσει το comment widget "live" αν επιθυμείτε (αυτό αυξάνει το `creditsCost` από `1` σε `2`).
-- Αυτό το API θα δημιουργήσει αυτόματα αντικείμενα χρηστών στο σύστημά μας αν παρέχεται email.
-- Η προσπάθεια αποθήκευσης δύο σχολίων με διαφορετικά emails, αλλά το ίδιο username, θα οδηγήσει σε σφάλμα για το δεύτερο σχόλιο.
-- Αν καθορίζετε `parentId`, και ένα θυγατρικό σχόλιο έχει `notificationSentForParent` ως false, **θα στείλουμε ειδοποιήσεις για το γονικό σχόλιο**. Αυτό γίνεται κάθε ώρα (συγκεντρώνουμε τις ειδοποιήσεις μαζί για να μειώσουμε τον αριθμό των emails που αποστέλλονται).
-- Αν θέλετε να στείλετε emails καλωσορίσματος κατά τη δημιουργία χρηστών, ή emails επαλήθευσης σχολίων, ορίστε `sendEmails` σε `true` στις παραμέτρους query.
-- Τα σχόλια που δημιουργούνται μέσω αυτού του API θα εμφανίζονται στις σελίδες Analytics και Moderation της εφαρμογής διαχείρισης.
-- Οι "κακές λέξεις" εξακολουθούν να καλύπτονται στα ονόματα σχολιαστών και στο κείμενο σχολίου αν η ρύθμιση είναι ενεργοποιημένη.
-- Τα σχόλια που δημιουργούνται μέσω αυτού του API μπορούν ακόμα να ελεγχθούν για spam αν επιθυμείτε.
-- Διαμόρφωση όπως μέγιστο μήκος σχολίου, αν διαμορφωθεί μέσω της σελίδας διαχείρισης Customization Rule, θα εφαρμοστεί εδώ.
+- Αυτό το API μπορεί να ενημερώσει το widget σχολίων "live" αν επιθυμείται (αυτό αυξάνει το `creditsCost` από `1` σε `2`).
+- Αυτό το API θα δημιουργήσει αυτόματα αντικείμενα χρηστών στο σύστημά μας αν δοθεί email.
+- Η προσπάθεια αποθήκευσης δύο σχολίων με διαφορετικά emails αλλά το ίδιο username θα οδηγήσει σε σφάλμα για το δεύτερο σχόλιο.
+- Αν ορίζετε `parentId`, και ένα σχόλιο-παιδί έχει `notificationSentForParent` ως false, **θα στείλουμε ειδοποιήσεις για το γονικό σχόλιο**. Αυτό γίνεται κάθε ώρα (ομαδοποιούμε τις ειδοποιήσεις για να μειώσουμε τον αριθμό των emails που αποστέλλονται).
+- Αν θέλετε να στέλνετε emails καλωσορίσματος κατά τη δημιουργία χρηστών, ή emails επαλήθευσης σχολίων, ορίστε το `sendEmails` σε `true` στις παραμέτρους του query.
+- Τα σχόλια που δημιουργούνται μέσω αυτού του API εμφανίζονται στις σελίδες Analytics και Moderation της εφαρμογής διαχείρισης.
+- Οι "κακές λέξεις" εξακολουθούν να καλύπτονται στα ονόματα των σχολιαστών και στο κείμενο των σχολίων αν η ρύθμιση είναι ενεργοποιημένη.
+- Τα σχόλια που δημιουργούνται μέσω αυτού του API μπορούν, αν επιθυμείται, να ελέγχονται και για spam.
+- Ρυθμίσεις όπως το μέγιστο μήκος σχολίου, αν έχουν ρυθμιστεί μέσω της σελίδας διαχείρισης Customization Rule, ισχύουν και εδώ.
 
-Τα ελάχιστα δεδομένα που απαιτούνται για υποβολή που θα εμφανίζονται στο comment widget, είναι τα εξής:
+Τα ελάχιστα δεδομένα που απαιτούνται για την υποβολή, ώστε να εμφανιστούν στο widget σχολίων, είναι τα εξής:
 
-[inline-code-attrs-start title = 'Ελάχιστη Δημιουργία Σχολίου POST cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα ελάχιστου POST αιτήματος σχολίου με cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-Ένα πιο ρεαλιστικό αίτημα μπορεί να μοιάζει με:
+Ένα πιο ρεαλιστικό αίτημα μπορεί να μοιάζει ως εξής:
 
-[inline-code-attrs-start title = 'Δημιουργία Σχολίου POST cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα POST αιτήματος σχολίου με cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,7 +63,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Δημιουργίας Σχολίου POST'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή POST αιτήματος σχολίου'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
@@ -76,7 +76,7 @@ interface CommentPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Δημιουργίας Σχολίου POST'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απάντησης POST σχολίου'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {

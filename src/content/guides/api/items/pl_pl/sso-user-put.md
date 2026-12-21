@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta trasa umożliwia aktualizację pojedynczego użytkownika SSO.
+Ten endpoint umożliwia aktualizację pojedynczego użytkownika SSO.
 
 [inline-code-attrs-start title = 'Przykład cURL aktualizacji SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -22,7 +22,7 @@ W tym przykładzie określamy `groupIds` dla kontroli dostępu, ale jest to opcj
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** Gdy e-mail lub nazwa użytkownika zostaną zmienione, możesz ustawić to na true, aby również zaktualizować komentarze użytkownika. Spowoduje to podwojenie kosztu w kredytach. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -31,10 +31,10 @@ interface SSOUserPutQueryParams {
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-exists'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // Zwracamy zaktualizowanego użytkownika w przypadku powodzenia.
+    user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]

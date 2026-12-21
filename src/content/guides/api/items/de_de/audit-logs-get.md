@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Diese API verwendet Paginierung, bereitgestellt durch die Parameter `skip`, `limit`, `before` und `after`. AuditLogs werden standardmäßig in Seiten von `1000` zurückgegeben, bis zu einer maximalen `limit` von `10000`, sortiert nach `when` und `id`. Die Seiten sind groß, weil dieser Endpunkt normalerweise verwendet wird, um den Verlauf zu exportieren, anstatt interaktiv durch ihn zu blättern.
+Diese API verwendet Paginierung, bereitgestellt durch die Parameter `skip`, `limit`, `before` und `after`. AuditLogs werden standardmäßig in Seiten von `1000` zurückgegeben, bis zu einem maximalen `limit` von `10000`, sortiert nach `when` und `id`. Die Seiten sind groß, weil dieser Endpunkt normalerweise verwendet wird, um den Verlauf zu exportieren, anstatt interaktiv durch ihn zu blättern.
 
 Jede zurückgegebene Menge von `100` Logs kostet `1` Credit.
 
 Standardmäßig erhalten Sie eine Liste mit **den neuesten Einträgen zuerst**. Auf diese Weise können Sie mit `skip=0` beginnen und paginieren, bis Sie den zuletzt verarbeiteten Datensatz gefunden haben.
 
-Alternativ können Sie aufsteigend sortieren (älteste zuerst) und paginieren, bis keine weiteren Datensätze mehr vorhanden sind.
+Alternativ können Sie absteigend nach dem ältesten Eintrag sortieren und paginieren, bis keine Datensätze mehr vorhanden sind.
 
 Die Sortierung kann durch Setzen von `order` auf `ASC` oder `DESC` erfolgen. Der Standardwert ist `DESC`.
 
@@ -14,15 +14,15 @@ Eine Abfrage nach Datum ist über `before` und `after` als Zeitstempel mit Milli
 
 ## Herausfinden, was mit einer Person passiert ist
 
-Jedes Ereignis zeichnet auf, wer es ausgeführt hat (`username`, `userId`, `ip`) und, separat, worauf es ausgeführt wurde. `targetLabel` ist ein menschenlesbares Label für dieses Objekt, zum Beispiel `jsmith (jsmith@example.com)`, und `targetId` ist dessen ID. Verwenden Sie `target` für eine Übereinstimmung ohne Groß-/Kleinschreibung als Teilstring auf dem Label, wenn Sie den Namen oder die E-Mail einer Person kennen, aber nicht deren ID.
+Jedes Ereignis zeichnet auf, wer es ausgeführt hat (`username`, `userId`, `ip`) und separat, woran es ausgeführt wurde. `targetLabel` ist ein menschenlesbares Label für dieses Objekt, zum Beispiel `jsmith (jsmith@example.com)`, und `targetId` ist dessen ID. Verwenden Sie `target` für eine Groß-/Kleinschreibung-unabhängige Teilstring-Übereinstimmung auf dem Label, wenn Sie den Namen oder die E-Mail einer Person kennen, aber nicht deren ID.
 
-Löschungen erfassen das Label zum Zeitpunkt des Ereignisses, sodass ein entfernter Benutzer oder Moderator auch dann identifiziert werden kann, wenn der zugrunde liegende Datensatz nicht mehr existiert.
+Löschungen erfassen das Label zum Zeitpunkt des Ereignisses, sodass ein entfernter Benutzer oder Moderator auch dann noch identifiziert werden kann, wenn der zugrunde liegende Datensatz gelöscht wurde.
 
 ## Verwaltete Tenants
 
-Wenn Ihr Tenant andere Tenants verwaltet, setzen Sie `includeManagedTenants=true`, um Ereignisse von Ihrem Tenant und jedem von ihm verwalteten Tenant in einer Antwort zurückzugeben. Die `tenantId` jedes zurückgegebenen Logs zeigt Ihnen, von welchem Tenant es stammt.
+Wenn Ihr Tenant andere Tenants verwaltet, setzen Sie `includeManagedTenants=true`, um Ereignisse von Ihrem Tenant und jedem von ihm verwalteten Tenant in einer Antwort zu erhalten. Die `tenantId` jedes zurückgegebenen Logs verrät Ihnen, von welchem Tenant es stammt.
 
-[inline-code-attrs-start title = 'AuditLog cURL-Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'AuditLog cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/audit-logs?tenantId=demo&API_KEY=DEMO_API_SECRET&skip=0&order=ASC&before=123&after=456'

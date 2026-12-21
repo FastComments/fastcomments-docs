@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 此 API 端点提供创建评论的功能。
 
 常见用例包括自定义 UI、集成或导入。
 
-注意：
+注意事项：
 
-- 如果需要，此 API 可以将评论小部件实时更新（这会将 `creditsCost` 从 `1` 增加到 `2`）。
-- 如果提供了电子邮件地址，此 API 会在我们的系统中自动创建用户对象。
-- 尝试保存两个电子邮件不同但用户名相同的评论，会导致第二条评论出现错误。 
-- 如果您指定了 `parentId`，并且子评论的 `notificationSentForParent` 为 false，**我们会为父评论发送通知**。此操作每小时进行一次（我们会将通知合并以减少发送的邮件数量）。
+- 如果需要，此 API 可以“实时”更新评论组件（这会将 `creditsCost` 从 `1` 增加到 `2`）。
+- 如果提供了电子邮件，此 API 将自动在我们的系统中创建用户对象。
+- 尝试保存两条电子邮件不同但用户名相同的评论时，第二条评论会报错。
+- 如果您指定了 `parentId`，且子评论的 `notificationSentForParent` 为 false，**我们将为父评论发送通知**。此操作每小时执行一次（我们将通知批量处理，以减少发送的电子邮件数量）。
 - 如果您希望在创建用户时发送欢迎邮件，或发送评论验证邮件，请在查询参数中将 `sendEmails` 设置为 `true`。
-- 通过此 API 创建的评论会显示在管理应用的分析 (Analytics) 和审核 (Moderation) 页面中。
-- 如果启用了该设置，评论者名称和评论文本中的“脏词”仍会被屏蔽。
-- 通过此 API 创建的评论仍然可以（如需）进行垃圾评论检查。
-- 通过自定义规则管理页面配置的设置（例如最大评论长度）也将适用于此处。
+- 通过此 API 创建的评论会显示在管理应用的 Analytics 和 Moderation 页面中。
+- 如果该设置已开启，评论者姓名和评论文本中的“敏感词”仍会被屏蔽。
+- 如有需要，通过此 API 创建的评论仍可进行垃圾评论检查。
+- 如果通过 Customization Rule 管理页面配置了诸如最大评论长度之类的配置，这些配置也将在此处生效。
 
-要在评论小部件中显示，提交的最低数据如下：
+提交后能在评论组件中显示所需的最少数据如下：
 
-[inline-code-attrs-start title = '最小评论 POST cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '最少评论 POST cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,7 +34,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-更现实的请求可能如下所示：
+更贴近实际的请求可能如下所示：
 
 [inline-code-attrs-start title = '评论 POST cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -69,7 +69,7 @@ interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** 指示该评论是否应对查看相同 urlId 的评论小部件实例的用户“实时”显示。注意：会将信用点消耗从 1 翻倍为 2。 **/
+	/** 该评论是否应对查看具有相同 urlId 的评论组件实例的用户“实时”显示。注意：信用点消耗从 1 翻倍至 2。 **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
@@ -87,7 +87,7 @@ interface CommentPostResponse {
     reason?: string
     /** 创建的评论。 **/
     comment?: Comment
-    /** 关联的用户，可能已存在也可能是新创建的。 **/
+    /** 关联的用户，可能已存在，也可能不存在。 **/
     user?: User
 }
 [inline-code-end]

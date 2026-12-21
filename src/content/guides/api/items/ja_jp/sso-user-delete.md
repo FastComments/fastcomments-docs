@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは、IDによって単一のSSOユーザーを削除します。
+このルートは、IDを指定して単一のSSOユーザーを削除します。
 
-このユーザーのペイロードでコメントウィジェットを再度読み込むと、そのユーザーはシームレスに再作成されることに注意してください。
+このユーザー向けのペイロードを指定してコメントウィジェットを再度読み込むと、ユーザーはシームレスに再作成されることに注意してください。
 
-ユーザーのコメントは `deleteComments` クエリパラメータで削除できます。これが true の場合、次のことに注意してください：
+`deleteComments` クエリパラメータを使用すると、ユーザーのコメントを削除できます。これを true に設定した場合、以下の点に注意してください:
 
-1. ユーザーのすべてのコメントが即時に削除されます。
-2. すべての __child__（現在孤立した）コメントは、各コメントに紐づくページの設定に基づいて削除または匿名化されます。たとえば、スレッド削除モードが "anonymize" の場合は返信は残り、ユーザーのコメントは匿名化されます。これは `commentDeleteMode` が `Remove`（デフォルト値）の場合にのみ適用されます。
+1. ユーザーのすべてのコメントがリアルタイムで削除されます。
+2. すべての __子__ (孤立した) コメントは、各コメントに関連付けられたページの設定に基づいて、削除または匿名化されます。例えば、スレッド削除モードが「anonymize」の場合、返信は残り、ユーザーのコメントは匿名化されます。これは `commentDeleteMode` が `Remove` (デフォルト値) の場合にのみ適用されます。
 3. `creditsCost` は `2` になります。
 
 ### 匿名化されたコメント
 
-ユーザーのコメントを保持したまま匿名化するには、`commentDeleteMode=1` に設定します。
+`commentDeleteMode=1` を設定することで、ユーザーのコメントを保持したまま匿名化することができます。
 
-ユーザーのコメントが匿名化されると、次の値が null に設定されます：
+ユーザーのコメントが匿名化された場合、以下の値が null に設定されます:
 
     - commenterName
     - commenterEmail
@@ -26,7 +26,7 @@
 
 `isDeleted` と `isDeletedUser` は `true` に設定されます。
 
-レンダリング時、コメントウィジェットはユーザー名に `DELETED_USER_PLACEHOLDER`（デフォルト: "[deleted]"）を、コメントには `DELETED_CONTENT_PLACEHOLDER` を使用します。これらはウィジェットカスタマイズUIから変更できます。
+レンダリング時、コメントウィジェットはユーザー名に `DELETED_USER_PLACEHOLDER` (デフォルト: "[deleted]") を、コメントに `DELETED_CONTENT_PLACEHOLDER` を使用します。これらはウィジェットカスタマイズUIからカスタマイズできます。
 
 ### 例
 
@@ -36,31 +36,31 @@ curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser 削除リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser 削除リクエストの構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
-    Remove = 0, // デフォルト
+    Remove = 0, // default
     Anonymize = 1
 }
 
 interface SSOUsersDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** ユーザーのコメントも削除するにはこれを true に設定できます。これによりクレジットコストが2倍になります。 **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** ユーザーのコメントの扱い方法を決定するために任意に設定できます。 **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: SSOUserCommentDeleteMode
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser 削除レスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser 削除レスポンスの構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** 失敗時に含まれます。 **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'user-does-not-exist'
-    /** 失敗時に含まれます。 **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // 成功時に削除されたユーザーを返します。
+    user?: SSOUser; // We return the removed user on success.
 }
 [inline-code-end]

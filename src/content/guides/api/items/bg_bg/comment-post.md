@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Тази API крайна точка предоставя възможност за създаване на коментари.
+Този API endpoint предоставя възможност за създаване на коментари.
 
-Често срещани случаи на употреба са персонализирани потребителски интерфейси, интеграции или импортиране.
+Често срещани случаи на употреба са персонализирани UI, интеграции или импортиране.
 
 Забележки:
 
-- Този API може да актуализира уиджета за коментари "на живо" ако желаете (това увеличава `creditsCost` от `1` на `2`).
-- Този API автоматично ще създаде потребителски обекти в нашата система, ако е предоставен имейл.
-- Опитът да запазите два коментара с различни имейли, но с едно и също потребителско име, ще доведе до грешка за втория коментар.
-- Ако посочвате `parentId` и дъщерният коментар има `notificationSentForParent` като false, **ние ще изпратим известия за родителския коментар**. Това се прави на всеки час (групираме известията заедно, за да намалим броя на изпратените имейли).
-- Ако искате да изпращате приветствени имейли при създаване на потребители или имейли за потвърждение на коментари, задайте `sendEmails` на `true` в параметрите на заявката.
-- Коментарите, създадени чрез този API, ще се показват в страниците за анализ и модерация на административното приложение.
-- "лошите думи" все още се маскират в имената на коментиращите и текста на коментарите, ако настройката е включена.
-- Коментарите, създадени чрез този API, все още могат да бъдат проверявани за спам, ако желаете.
-- Конфигурацията като максимална дължина на коментара, ако е конфигурирана чрез административната страница за правила за персонализация, ще се прилага тук.
+- Този API може да обновява comment widget-а "на живо", ако е желано (това увеличава `creditsCost` от `1` на `2`).
+- Този API автоматично създава user обекти в нашата система, ако е предоставен имейл.
+- Опитът за запазване на два коментара с различни имейли, но с едно и също потребителско име, ще доведе до грешка за втория коментар.
+- Ако задавате `parentId` и child коментар има `notificationSentForParent` като false, **ние ще изпратим известия за parent коментара**. Това се прави всеки час (групираме известията заедно, за да намалим броя на изпратените имейли).
+- Ако искате да изпращате welcome имейли при създаване на потребители или имейли за потвърждение на коментари, задайте `sendEmails` на `true` в query параметрите.
+- Коментарите, създадени чрез този API, ще се показват в страниците Analytics и Moderation на admin приложението.
+- "Лошите думи" все още се маскират в имената на коментиращите и текста на коментара, ако настройката е включена.
+- Коментарите, създадени чрез този API, все още могат да бъдат проверявани за спам, ако е желано.
+- Конфигурация като максимална дължина на коментара, ако е настроена чрез страницата Customization Rule в admin, ще се прилага и тук.
 
-Минималните данни, необходими за изпращане, които ще се показват в уиджета за коментари, са следните:
+Минималните данни, необходими за изпращане, които ще се показват в comment widget-а, са следните:
 
-[inline-code-attrs-start title = 'Пример за минимален POST на коментар с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Минимален пример за Comment POST с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -36,7 +36,7 @@ curl --request POST \
 
 По-реалистична заявка може да изглежда така:
 
-[inline-code-attrs-start title = 'Пример за POST на коментар с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за Comment POST заявка с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,31 +63,31 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на заявката за POST на коментар'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на Comment POST заявката'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Whether the comment should appear "live" to users viewing instances of the comment widget with the same urlId. NOTE: Doubles credit cost from 1 to 2. **/
+	/** Дали коментарът да се показва "на живо" на потребителите, които разглеждат инстанции на comment widget-а със същия urlId. ЗАБЕЛЕЖКА: Удвоява цената в кредити от 1 на 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговора за POST на коментар'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на Comment POST отговора'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Включва се при неуспех. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** Included on failure. **/
+    /** Включва се при неуспех. **/
     reason?: string
-    /** The created comment. **/
+    /** Създаденият коментар. **/
     comment?: Comment
-    /** The associated user, which may or may not have already existed. **/
+    /** Свързаният потребител, който може или не може вече да е съществувал. **/
     user?: User
 }
 [inline-code-end]

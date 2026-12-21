@@ -1,16 +1,18 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 יש לאחזר הצבעות לפי `urlId`.
 
+העלות מבוססת על מספר ההצבעות שמוחזרות, בתעריף של `1 קרדיט לכל 1000` הצבעות שמוחזרות, עם מינימום של `1`.
+
 ### סוגי הצבעות
 
-ישנם שלושה סוגי הצבעות:
+קיימים שלושה סוגי הצבעות:
 
-- הצבעות מאומתות, שמיושמות על התגובה המתאימה. אתה יכול ליצור אלה דרך API זה.
-- הצבעות מאומתות, שהן **ממתינות** לאימות, ולכן עדיין לא מיושמות על התגובה. אלה נוצרות כאשר משתמש משתמש במנגנון *התחבר כדי להצביע* של FastComments.com.
-- הצבעות אנונימיות, שמיושמות על התגובה המתאימה. אלה נוצרות יחד עם תגובות אנונימיות.
+- הצבעות מאומתות, המיושמות על התגובה המתאימה. ניתן ליצור אותן באמצעות ה-API הזה.
+- הצבעות מאומתות שהן **ממתינות** לאימות, ולכן עדיין לא מיושמות על התגובה. אלו נוצרות כאשר משתמש משתמש במנגנון *login to vote* של FastComments.com.
+- הצבעות אנונימיות, המיושמות על התגובה המתאימה. אלו נוצרות יחד עם תגובות אנונימיות.
 
-אלה מוחזרות ברשימות נפרדות ב-API כדי להפחית בלבול.
+הן מוחזרות ברשימות נפרדות ב-API כדי להפחית בלבול.
 
 [inline-code-attrs-start title = 'דוגמת cURL להצבעות'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,25 +29,25 @@ interface VotesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת הצבעות'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת הצבעות'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     reason?: string
-    /** Authorized, verified votes, applied to their corresponding comments. **/
+    /** הצבעות מורשות ומאומתות, המיושמות על התגובות המתאימות להן. **/
     appliedAuthorizedVotes: Vote[]
-    /** Anonymous votes, applied to their corresponding comments. **/
+    /** הצבעות אנונימיות, המיושמות על התגובות המתאימות להן. **/
     appliedAnonymousVotes: Vote[]
-    /** Votes pending verification, not yet applied to their corresponding comments. **/
+    /** הצבעות הממתינות לאימות, שטרם מיושמות על התגובות המתאימות להן. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
-#### הערות הצבעות אנונימיות
+#### הערות לגבי הצבעות אנונימיות
 
-שים לב שהצבעות אנונימיות שנוצרו דרך API זה יופיעו ברשימת `appliedAuthorizedVotes`. הן נחשבות מאושרות מכיוון שנוצרו דרך ה-API עם מפתח API.
+שימו לב שהצבעות אנונימיות שנוצרו באמצעות ה-API הזה יופיעו ברשימה `appliedAuthorizedVotes`. הן נחשבות מורשות מכיוון שנוצרו באמצעות ה-API עם מפתח API.
 
-מבנה `appliedAnonymousVotes` הוא להצבעות שנוצרו ללא אימייל, מפתח API, וכו'.
+המבנה `appliedAnonymousVotes` מיועד להצבעות שנוצרו ללא אימייל, מפתח API וכדומה.

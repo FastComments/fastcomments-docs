@@ -1,7 +1,7 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ovaj ruta vraća do 1000 `QuestionResults` objekata odjednom, paginirano. Cena je 1 za svaka 100 objekata. Oni su
-sorted by `createdAt`, ascending. Možete filtrirati po raznim parametrima.
+Ova ruta vraća do 1000 `QuestionResults` objekata odjednom, paginirano. Cena je 1 kredit na svakih 100 objekata. Rezultati su
+sortirani po `createdAt`, rastuće. Možete filtrirati po različitim parametrima.
 
 [inline-code-attrs-start title = 'Primer QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -9,7 +9,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahteva za QuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionResults zahteva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsRequestQueryParams {
     tenantId: string
@@ -18,22 +18,22 @@ interface QuestionResultsRequestQueryParams {
     skip?: number
     /** Za paginaciju. **/
     limit?: number
-    /** Dobijte rezultate sa određene stranice. **/
+    /** Preuzmi rezultate sa konkretne stranice. **/
     urlId?: string
-    /** Dobijte rezultate od određenog korisnika. **/
+    /** Preuzmi rezultate konkretnog korisnika. **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora za QuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionResults odgovora'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** Uključeno u slučaju neuspeha. **/
+    /** Uključeno u slučaju greške. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Uključeno u slučaju neuspeha. **/
+    /** Uključeno u slučaju greške. **/
     reason?: string
     questionResults: QuestionResults[]
 }

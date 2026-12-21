@@ -1,13 +1,13 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 通过对文档进行分组（如果提供了 groupBy）并应用多个操作来进行聚合。
+此 API 通过对文档进行分组（如果提供了 groupBy）并应用多种操作来聚合文档。
 支持不同的操作（例如 sum、countDistinct、avg 等）。
 
-费用是 **可变** 的。每扫描 500 个对象消耗 1 个 API 积分。
+费用是**可变的**。每扫描 500 个对象消耗 1 个 API 积分。
 
-默认情况下，每次 API 调用允许的最大内存使用量为 64MB，且默认情况下您一次只能运行一个聚合。如果您同时提交多个聚合，它们将按提交顺序排队并运行。待处理的聚合最多等待 60 秒，之后请求将超时。单个聚合最多可运行 5 分钟。
+默认情况下，每次 API 调用允许的最大内存使用量为 64MB，并且默认情况下您一次只能运行一个聚合。如果您同时提交多个聚合，它们将被排队并按提交顺序运行。待处理的聚合最多等待 60 秒，之后请求将超时。单个聚合最多可运行 5 分钟。
 
-如果您有托管租户，您可以通过传递 `parentTenantId` 查询参数在一次调用中聚合所有子租户资源。
+如果您有托管租户，可以通过传递 `parentTenantId` 查询参数在一次调用中聚合所有子租户资源。
 
 ## 示例
 
@@ -24,7 +24,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = '统计唯一值 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '统计唯一值响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -49,9 +49,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：统计不同值
+### 示例：统计去重数量
 
-[inline-code-attrs-start title = '统计不同值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '统计去重数量 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -64,7 +64,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '统计不同值 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '统计去重数量响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -78,9 +78,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：多个字段求和
+### 示例：对多个字段求和
 
-[inline-code-attrs-start title = '求和值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '求和 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -93,7 +93,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '求和值 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '求和响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -107,9 +107,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：多个字段平均值
+### 示例：对多个字段求平均值
 
-[inline-code-attrs-start title = '平均值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '求平均值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -122,7 +122,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '平均值 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '求平均值响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -136,9 +136,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：多个字段最小/最大值
+### 示例：求多个字段的最小值/最大值
 
-[inline-code-attrs-start title = '最小/最大值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '最小值/最大值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -153,7 +153,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '最小/最大值 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '最小值/最大值响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -169,7 +169,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：多个字段统计唯一值
+### 示例：统计多个字段的唯一值
 
 [inline-code-attrs-start title = '统计唯一值 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -184,7 +184,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '统计唯一值 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '统计唯一值响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -207,7 +207,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：创建查询示例
+### 示例：查询创建示例
 
 [inline-code-attrs-start title = '查询创建 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -226,7 +226,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '查询创建 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '查询创建响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -240,7 +240,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 示例：统计待审核评论
+### 示例：统计待审核评论数量
 
 [inline-code-attrs-start title = '统计待审核评论 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -257,7 +257,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '统计待审核评论 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '统计待审核评论响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -284,7 +284,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 响应：
 
-[inline-code-attrs-start title = '评论分类统计 响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '评论分类统计响应'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -301,13 +301,13 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### 结构
 
-[inline-code-attrs-start title = '聚合请求结构'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate 请求结构'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** 将应用于字段的操作 */
+/** 将应用于某个字段的操作 */
 export interface AggregationOperation {
-    /** 操作的字段 */
+    /** 要操作的字段 */
     field: string;
     /** 操作类型 */
     op: AggregationOpType;
@@ -345,7 +345,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = '聚合响应结构'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate 响应结构'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 
@@ -359,7 +359,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-以下资源可被聚合：
+以下资源可以被聚合：
 
 - AffiliateEvent
 - AnonymousVote

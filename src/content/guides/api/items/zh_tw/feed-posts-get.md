@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 取得動態消息中的貼文，由新到舊排列。分頁採用游標機制：將您收到的最後一則貼文的 `id` 作為 `afterId` 傳入，即可取得下一頁。
 
-每回傳十則貼文消耗一點額度，最低消耗一點。
+每回傳十則貼文消耗一點點數，最低消耗一點。
 
 [inline-code-attrs-start title = 'FeedPost cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Questa route consente di aggiornare un singolo utente SSO.
+Questa rotta consente di aggiornare un singolo utente SSO.
 
 [inline-code-attrs-start title = 'Esempio cURL di aggiornamento SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Quando l'email o il nome utente viene cambiato, puoi impostare questo su true per aggiornare anche i commenti dell'utente. Questo raddoppierà il costo in crediti. **/
+    /** Quando email o username vengono modificati, puoi impostare questo a true per aggiornare anche i commenti dell'utente. Questo raddoppia il costo in crediti. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -26,10 +26,10 @@ interface SSOUserPatchQueryParams {
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
-    /** Incluso in caso di fallimento. **/
+    /** Incluso in caso di errore. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
-    /** Incluso in caso di fallimento. **/
+    /** Incluso in caso di errore. **/
     reason?: string
-    user?: SSOUser; // Restituiamo l'utente aggiornato completo in caso di successo.
+    user?: SSOUser; // In caso di successo restituiamo l'utente aggiornato completo.
 }
 [inline-code-end]

@@ -1,6 +1,7 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ovaj endpoint vraća do 100 `QuestionConfig` objekata odjednom, paginirano. Trošak je 1 za svaka 100 objekata. Razvrstani su po tekstu pitanja uzlazno (`question` field).
+Ova ruta vraća do 1000 `QuestionConfig` objekata odjednom, paginirano. Cijena je 1 na svakih 100 objekata. Sortirani su
+po tekstu pitanja uzlazno (`question` polje).
 
 [inline-code-attrs-start title = 'Primjer QuestionConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -8,7 +9,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-configs?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahtjeva za QuestionConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionConfig zahtjeva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionConfigRequestByIdQueryParams {
     tenantId: string
@@ -18,11 +19,11 @@ interface QuestionConfigRequestByIdQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora za QuestionConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionConfig odgovora'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionConfigByIdResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Uključeno u slučaju neuspjeha. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
     /** Uključeno u slučaju neuspjeha. **/
     reason?: string

@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ova ruta omogućava ažuriranje jednog SSO korisnika.
+Ova ruta omogućuje ažuriranje jednog SSO korisnika.
 
 [inline-code-attrs-start title = 'Primjer cURL zahtjeva za ažuriranje SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Ako se promijeni email ili korisničko ime, možete ovo postaviti na true kako biste također ažurirali korisnikove komentare. Ovo će udvostručiti trošak kredita. **/
+    /** Kada se promijeni email ili username, ovo možete postaviti na true kako biste ažurirali i korisnikove komentare. To udvostručuje trošak kredita. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -30,6 +30,6 @@ interface SSOUserPatchResponse {
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
     /** Uključeno u slučaju neuspjeha. **/
     reason?: string
-    user?: SSOUser; // U slučaju uspjeha vraćamo potpuno ažuriranog korisnika.
+    user?: SSOUser; // U slučaju uspjeha vraćamo cijelog ažuriranog korisnika.
 }
 [inline-code-end]

@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Този маршрут позволява търсене на използването на tenant по година, месец и ден. Могат да бъдат върнати до 365 обекта, а цената е 1 api кредит на 10 обекта.
+Този маршрут позволява търсене на използването на tenant по година, месец и ден. Могат да бъдат върнати до 365 обекта, а цената е 1 API кредит на всеки 10 обекта.
 
-Обектите в отговора са сортирани по датата, на която са създадени (най-старите първо).
+Обектите в отговора са сортирани по датата на създаване (най-старите първо).
 
-[inline-code-attrs-start title = 'Пример за търсене на TenantDailyUsage с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за cURL заявка за TenantDailyUsage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-daily-usage?tenantId=demo&API_KEY=DEMO_API_SECRET&yearNumber=2022&monthNumber=2&dayNumber=10'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на заявката за TenantDailyUsage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката TenantDailyUsage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantDailyUsageQueryParams {
     tenantId: string
@@ -24,7 +24,7 @@ interface TenantDailyUsageQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговора за TenantDailyUsage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на отговора TenantDailyUsage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantDailyUsageResponse {
     status: 'success' | 'failed'

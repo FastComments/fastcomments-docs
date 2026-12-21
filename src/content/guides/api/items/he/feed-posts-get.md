@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-מביא פוסטים מהפיד, מהחדש לישן. העימוד מבוסס על סמן (cursor): העבירו את ה-`id` של הפוסט האחרון שקיבלתם בתור
+מביא פוסטים מפיד, מהחדש לישן. העימוד מבוסס סמן (cursor): העבירו את ה-`id` של הפוסט האחרון שקיבלתם בתור
 `afterId` כדי לקבל את העמוד הבא.
 
 העלות היא קרדיט אחד לכל עשרה פוסטים שמוחזרו, במינימום של קרדיט אחד.
@@ -25,7 +25,7 @@ interface FeedPostsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תשובת FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובה של FeedPost'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'

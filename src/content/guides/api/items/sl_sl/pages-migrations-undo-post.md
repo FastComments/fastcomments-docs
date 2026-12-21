@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta pot obrne vsako migracijo iz enega [`POST /api/v1/pages/migrations`](#pages-migrations-post) posla. Pridobite `undoId` iz končanega migracijskega posla z [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). `undoId` je mogoče uporabiti 90 dni in le enkrat.
+Ta pot prekliče vse migracije iz enega posla [`POST /api/v1/pages/migrations`](#pages-migrations-post). Vrednost `undoId` pridobite iz zaključenega posla migracije prek [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). `undoId` je veljaven 90 dni in ga je mogoče uporabiti samo enkrat.
 
-Razveljavitev se izvede kot paketni posel, enako kot migracija, in odgovor vsebuje njegov `batchJobId`. Ko je posel končan, njegov `pageMigrationUndoResult` poroča:
+Preklic teče kot paketni posel, enako kot migracija, in odgovor vsebuje njegov `batchJobId`. Ko je posel končan, `pageMigrationUndoResult` poroča:
 
-- `restored`: zapisi, ki so vrnjeni na svoje vrednosti pred migracijo.
-- `skipped`: zapisi, ki so ostali nespremenjeni, ker so se po migraciji spremenili ali več ne obstajajo. Kasnejša urejanja se nikoli ne prepišejo.
-- `notRestorable`: zapisi, ki jih je migracija izbrisala med združevanjem dveh strani ali odstranjevanjem podvojenih odzivov strani. Ti se ne morejo povrniti.
+- `restored`: zapisi, ki so bili vrnjeni na vrednosti izpred migracije.
+- `skipped`: zapisi, ki so bili puščeni pri miru, ker so se po migraciji spremenili ali ne obstajajo več. Kasnejša sprememba ni nikoli prepisana.
+- `notRestorable`: zapisi, ki jih je migracija izbrisala pri združevanju dveh strani ali pri odstranjevanju podvojenih page reacts. Teh ni mogoče obnoviti.
 
-Migracije se razveljavljajo najprej najnovejše, tako da se veriga, kot je `a` do `b`, sledena z `b` do `c`, razvozi nazaj do `a`. Migracijski posel, ki je delno spodletel, je še vedno mogoče razveljaviti, kar obrne spremembe, ki jih je naredil pred napako.
+Migracije se prekličejo od najnovejše proti najstarejši, zato se veriga, kot je `a` v `b` in nato `b` v `c`, odvije nazaj do `a`. Posel migracije, ki je spodletel na polovici, je še vedno mogoče preklicati, kar povrne spremembe, ki jih je opravil pred spodletom.
 
-Postavitev razveljavitve v čakalno vrsto ne stane nič. Ko se posel konča, stane `1` kredit na `1000` obnovljenih zapisov, z minimalno ceno `1`.
+Vrsta preklica ne stane nič. Ko se posel zaključi, stane `1` kredit na `1000` obnovljenih zapisov, z najmanj `1`.
 
-[inline-code-attrs-start title = 'Razveljavi migracije strani cURL primer'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za preklic migracij strani'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/pages/migrations/my-undo-id/undo?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahteve za razveljavitev migracij strani'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahteve za preklic migracij strani'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface UndoPageMigrationsQueryParams {
     tenantId: string
@@ -26,19 +26,19 @@ interface UndoPageMigrationsQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora za razveljavitev migracij strani'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora za preklic migracij strani'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface UndoPageMigrationsResponse {
     status: 'success' | 'failed'
     /**
      * Vključeno ob napaki.
      * undo-not-found (404): nobena migracija nima tega undoId, ali je starejša od 90 dni.
-     * already-undone (409) in undo-in-progress (409): migracija je bila razveljavljena, ali je razveljavitev v čakanju ali v teku.
+     * already-undone (409) in undo-in-progress (409): migracija je bila že preklicana, ali je preklic v vrsti ali v teku.
      **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'undo-not-found' | 'already-undone' | 'undo-in-progress' | 'internal'
     /** Vključeno ob napaki. **/
     reason?: string
-    /** Posredujte v GET /api/v1/batch-jobs/:id za napredek in rezultat. **/
+    /** Posredujte na GET /api/v1/batch-jobs/:id za napredek in rezultat. **/
     batchJobId?: string
 }
 [inline-code-end]

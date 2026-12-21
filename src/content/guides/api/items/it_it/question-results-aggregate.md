@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 Qui avviene l'aggregazione dei risultati.
 
@@ -28,7 +28,7 @@ interface QuestionResultsAggregationResult {
 
 Ecco i parametri di query disponibili per l'aggregazione:
 
-[inline-code-attrs-start title = 'Struttura della richiesta di QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della Richiesta di QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -56,7 +56,7 @@ curl --request GET \
 
 Esempio di risposta:
 
-[inline-code-attrs-start title = 'Esempio di risposta di QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio di Risposta di QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,7 +78,7 @@ Esempio di risposta:
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della risposta di QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della Risposta di QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
@@ -90,13 +90,13 @@ interface QuestionResultsAggregationResponse {
 }
 [inline-code-end]
 
-### Note sulle prestazioni
+### Note sulle Prestazioni
 
 - In caso di cache miss, le aggregazioni richiedono generalmente cinque secondi per milione di risultati.
-- In caso contrario, le richieste hanno tempo costante.
+- In caso contrario, le richieste sono a tempo costante.
 
-### Note su caching e costi
+### Note su Caching e Costi
 
 - Quando viene specificato `forceRecalculate`, il costo è sempre `10`, invece del normale `2`.
 - Se la cache scade e i dati vengono ricalcolati, il costo rimane comunque costante a `2` se `forceRecalculate` non è specificato. La cache scade in base alla dimensione del set di dati aggregato (può variare tra 30 secondi e 5 minuti).
-- Questo per incentivare l'uso della cache.
+- Questo serve a incentivare l'uso della cache.

@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот API предоставляет возможность получить все объекты `DomainConfig` для тенанта.
+Этот API позволяет получить все объекты `DomainConfig` для тенанта.
 
-[inline-code-attrs-start title = 'Пример cURL-запроса для DomainConfig (GET)'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Стоимость зависит от количества возвращённых конфигураций доменов: `1 кредит за каждые 1000` возвращённых конфигураций, минимум `1`.
+
+[inline-code-attrs-start title = 'Пример cURL-запроса GET DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура запроса DomainConfig (GET)'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура GET-запроса DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsRequestQueryParams {
     tenantId: string
@@ -16,15 +18,15 @@ interface GetDomainConfigsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа DomainConfig (GET)'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура GET-ответа DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsResponse {
     status: 'success' | 'failed'
-    /** Присутствует при ошибке. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Присутствует при ошибке. **/
+    /** Included on failure. **/
     reason?: string
-    /** Конфигурации! **/
+    /** The configurations! **/
     configurations: DomainConfig[] | null
 }
 [inline-code-end]

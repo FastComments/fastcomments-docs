@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Ta trasa umożliwia usunięcie `TenantUser` po id.
+Ta trasa umożliwia usunięcie `TenantUser` po identyfikatorze.
 
-Usunięcie komentarzy użytkownika jest możliwe za pomocą parametru zapytania `deleteComments`. Zauważ, że jeśli to jest true:
+Usunięcie komentarzy użytkownika jest możliwe za pomocą parametru zapytania `deleteComments`. Zauważ, że jeśli jest on ustawiony na true:
 
 1. Wszystkie komentarze użytkownika zostaną usunięte na żywo.
-2. Wszystkie __child__ (teraz osierocone) komentarze zostaną usunięte lub zanonimizowane w zależności od konfiguracji strony powiązanej z każdym komentarzem. Na przykład jeśli tryb usuwania wątku to "anonymize", odpowiedzi pozostaną, a komentarze użytkownika zostaną zanonimizowane. Dotyczy to tylko gdy `commentDeleteMode` ma wartość `Remove` (wartość domyślna).
-3. `creditsCost` zmienia się na `2`.
+2. Wszystkie __potomne__ (obecnie osierocone) komentarze zostaną usunięte lub zanonimizowane w zależności od konfiguracji strony powiązanej z każdym komentarzem. Na przykład, jeśli tryb usuwania wątku to "anonymize", odpowiedzi pozostaną, a komentarze użytkownika zostaną zanonimizowane. Dotyczy to tylko sytuacji, gdy `commentDeleteMode` ma wartość `Remove` (wartość domyślna).
+3. `creditsCost` staje się `10`.
 
 ### Zanonimizowane komentarze
 
-Możesz zachować komentarze użytkownika, ale zanonimizować je, ustawiając `commentDeleteMode=1`.
+Możesz zachować komentarze użytkownika, ale po prostu je zanonimizować, ustawiając `commentDeleteMode=1`.
 
 Jeśli komentarze użytkownika zostaną zanonimizowane, następujące wartości zostaną ustawione na null:
 
@@ -22,9 +22,9 @@ Jeśli komentarze użytkownika zostaną zanonimizowane, następujące wartości 
     - mentions
     - badges
 
-`isDeleted` i `isDeletedUser` zostają ustawione na `true`.
+`isDeleted` i `isDeletedUser` zostaną ustawione na `true`.
 
-Podczas renderowania widget komentarzy użyje `DELETED_USER_PLACEHOLDER` (domyślnie: "[deleted]") jako nazwy użytkownika oraz `DELETED_CONTENT_PLACEHOLDER` dla treści komentarza. Można je dostosować za pomocą interfejsu Widget Customization UI.
+Podczas renderowania widżet komentarzy użyje `DELETED_USER_PLACEHOLDER` (domyślnie: "[deleted]") jako nazwy użytkownika oraz `DELETED_CONTENT_PLACEHOLDER` jako treści komentarza. Można je dostosować za pomocą interfejsu Widget Customization UI.
 
 ### Przykłady
 
@@ -34,30 +34,30 @@ curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura żądania usunięcia TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura żądania usuwania TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum TenantUserCommentDeleteMode {
-    Remove = 0, // domyślnie
+    Remove = 0, // default
     Anonymize = 1
 }
 
 interface TenantUserDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** Możesz ustawić to na true, aby również usunąć komentarze użytkownika. Spowoduje to podwojenie kosztu kredytów. **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** Możesz ustawić to zgodnie z potrzebą, aby określić, jak obsługiwać komentarze użytkownika. **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: TenantUserCommentDeleteMode
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odpowiedzi usunięcia TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odpowiedzi usuwania TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserDeleteResponse {
     status: 'success' | 'failed'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'not-found' | 'unauthorized'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

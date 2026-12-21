@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Diese API bietet die Möglichkeit, alle `DomainConfig`-Objekte für einen Tenant abzurufen.
+
+Die Kosten basieren auf der Anzahl der zurückgegebenen Domain-Konfigurationen, mit `1 Credit pro 1000` zurückgegebenen Domain-Konfigurationen, mindestens jedoch `1`.
 
 [inline-code-attrs-start title = 'DomainConfig GET cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

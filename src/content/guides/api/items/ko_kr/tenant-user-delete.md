@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-이 라우트는 id로 `TenantUser`를 삭제하는 기능을 제공합니다.
+이 라우트는 id를 통해 `TenantUser`를 삭제하는 기능을 제공합니다.
 
 `deleteComments` 쿼리 파라미터를 통해 사용자의 댓글을 삭제할 수 있습니다. 이 값이 true인 경우 다음에 유의하세요:
 
-1. 사용자의 모든 댓글이 실시간으로 삭제됩니다.
-2. 모든 __자식__ (이제 고아가 된) 댓글은 각 댓글에 연결된 페이지 설정에 따라 삭제되거나 익명화됩니다. 예를 들어 스레드 삭제 모드가 "anonymize"인 경우 답글은 남아 있고 사용자의 댓글은 익명화됩니다. 이는 `commentDeleteMode`가 `Remove`(기본값)일 때만 적용됩니다.
-3. `creditsCost`가 `2`가 됩니다.
+1. 해당 사용자의 모든 댓글이 실시간으로 삭제됩니다.
+2. 모든 __자식__(이제 고아가 된) 댓글은 각 댓글에 연결된 페이지 설정에 따라 삭제되거나 익명화됩니다. 예를 들어 스레드 삭제 모드가 "anonymize"인 경우 답글은 유지되고 해당 사용자의 댓글은 익명화됩니다. 이는 `commentDeleteMode`가 `Remove`(기본값)일 때만 적용됩니다.
+3. `creditsCost`가 `10`으로 변경됩니다.
 
 ### 익명화된 댓글
 
@@ -44,9 +44,9 @@ enum TenantUserCommentDeleteMode {
 interface TenantUserDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** 사용자의 댓글도 함께 삭제하려면 이 값을 true로 설정할 수 있습니다. 크레딧 비용이 두 배가 됩니다. **/
+    /** 이 값을 true로 설정하면 사용자의 댓글도 함께 삭제됩니다. 크레딧 비용이 두 배가 됩니다. **/
     deleteComments?: 'true' | 'false'
-    /** 사용자의 댓글을 처리하는 방법을 결정하려면 이 값을 원하는 대로 설정할 수 있습니다. **/
+    /** 사용자의 댓글을 처리하는 방법을 결정하도록 원하는 대로 설정할 수 있습니다. **/
     commentDeleteMode?: TenantUserCommentDeleteMode
 }
 [inline-code-end]

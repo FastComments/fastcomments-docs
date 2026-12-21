@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Diese Route gibt bis zu 1000 `QuestionResults`-Objekte auf einmal zurück, paginiert. Die Kosten betragen 1 pro 100 Objekte. Sie sind
+Diese Route liefert bis zu 1000 `QuestionResults`-Objekte gleichzeitig, paginiert. Die Kosten betragen 1 pro 100 Objekten. Sie sind
 nach `createdAt` aufsteigend sortiert. Sie können nach verschiedenen Parametern filtern.
 
 [inline-code-attrs-start title = 'QuestionResults Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]

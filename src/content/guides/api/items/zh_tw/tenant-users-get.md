@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 使用分頁機制，由 `skip` 查詢參數提供。TenantUsers 以每頁 `100` 筆回傳，排序依序為 `signUpDate`、`username` 與 `id`。
+此 API 使用分頁，由 `skip` 查詢參數提供。TenantUsers 以每頁 `100` 筆的方式回傳，並按 `signUpDate`、`username` 和 `id` 排序。
 
-費用依回傳的租戶使用者數量計算，花費為 `1 credit per 10`（每 10 位租戶使用者）。
+費用取決於回傳的租戶使用者數量，每回傳 `10` 個租戶使用者收取 `1 credit`。
 
 [inline-code-attrs-start title = 'TenantUser cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantUsersRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 分頁時要跳過的租戶使用者數量。 **/
+    /** The number of tenant users to skip for pagination. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantUsersRequestQueryParams {
 [inline-code-start]
 interface TenantUsersResponse {
     status: 'success' | 'failed'
-    /** 失敗時會包含。 **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 失敗時會包含。 **/
+    /** Included on failure. **/
     reason?: string
     tenantUsers?: TenantUser[]
 }

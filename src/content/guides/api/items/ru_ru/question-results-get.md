@@ -1,7 +1,7 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот маршрут возвращает до 1000 объектов `QuestionResults` за раз, с постраничной разбивкой. Стоимость — 1 за каждые 100 объектов. Они
-отсортированы по `createdAt` в порядке возрастания. Вы можете фильтровать по различным параметрам.
+Этот маршрут возвращает до 1000 объектов `QuestionResults` за один запрос с пагинацией. Стоимость составляет 1 кредит за каждые 100 объектов. Результаты
+отсортированы по `createdAt` по возрастанию. Вы можете фильтровать по различным параметрам.
 
 [inline-code-attrs-start title = 'Пример QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -20,7 +20,7 @@ interface QuestionResultsRequestQueryParams {
     limit?: number
     /** Получить результаты с конкретной страницы. **/
     urlId?: string
-    /** Получить результаты от конкретного пользователя. **/
+    /** Получить результаты конкретного пользователя. **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]
@@ -31,9 +31,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** Указывается при ошибке. **/
+    /** Включается при ошибке. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Указывается при ошибке. **/
+    /** Включается при ошибке. **/
     reason?: string
     questionResults: QuestionResults[]
 }

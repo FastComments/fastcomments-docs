@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-現在、アカウントに関連付けられたすべてのページ(または `/by-url-id` 経由で単一のページ)を取得することのみ可能です。より細かい検索をご希望の場合は、[お問い合わせください](https://fastcomments.com/auth/my-account/help)。
+現在、お使いのアカウントに関連付けられたすべてのページ(または `/by-url-id` 経由で単一のページ)を取得することのみ可能です。より細かい検索が必要な場合は、[お問い合わせください](https://fastcomments.com/auth/my-account/help)。
 
-このエンドポイントは、ページネーションなしですべてのページを1つのレスポンスで返します。記事一覧に表示するなど、多数のページのコメント数が必要な場合は、代わりに[一括コメント数エンドポイント](/guide-comment-count-widgets.html#comment-count-apis)を使用してください。1回の呼び出しで最大2,000件の `urlId` 値のカウントを返し、APIクレジットを消費しません。
+コストは返されるページ数に基づいており、返されるページ `1,000 件あたり 1 クレジット`、最低 `1` クレジットです。
+
+このエンドポイントはページネーションなしですべてのページを 1 回のレスポンスで返します。記事リストに表示するなど、多くのページのコメント数が必要な場合は、代わりに[一括コメント数エンドポイント](/guide-comment-count-widgets.html#comment-count-apis)を使用してください。1 回の呼び出しで最大 2,000 件の `urlId` 値のカウントを返し、API クレジットを消費しません。
 
 [inline-code-attrs-start title = 'Pages cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -22,9 +24,9 @@ interface PagesRequestQueryParams {
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** 失敗時に含まれます。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** 失敗時に含まれます。 **/
     reason?: string
     pages: Page[]
 }

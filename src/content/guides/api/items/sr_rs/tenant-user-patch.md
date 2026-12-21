@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Овај рут пружа могућност ажурирања једног `TenantUser`.
+Ова рута омогућава ажурирање једног `TenantUser`.
 
-Ажурирање `TenantUser`-а има следећа ограничења:
+Ажурирање `TenantUser` има следећа ограничења:
 
 - `signUpDate` не сме бити у будућности.
-- `locale` мора бити у листи [Supported Locales](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- `username` мора бити јединствен на целом FastComments.com. Ако је ово проблем, предлажемо да уместо тога користите SSO.
-- `email` мора бити јединствен на целом FastComments.com. Ако је ово проблем, предлажемо да уместо тога користите SSO.
+- `locale` мора бити са листе [подржаних локала](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- `username` мора бити јединствен на целом FastComments.com. Ако ово представља проблем, предлажемо коришћење SSO уместо тога.
+- `email` мора бити јединствен на целом FastComments.com. Ако ово представља проблем, предлажемо коришћење SSO уместо тога.
 - Не можете ажурирати `tenantId` корисника.
 
-Можемо креирати `TenantUser` на следећи начин
+`TenantUser` можемо ажурирати на следећи начин
 
 [inline-code-attrs-start title = 'Пример cURL захтева за ажурирање TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,18 +28,18 @@ curl --request PATCH \
 interface TenantUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Када се мењају email или username, можете поставити ово на true да такође ажурирате коментаре корисника. Ово ће удвостручити цену кредита. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора за ажурирање TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора на ажурирање TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPatchResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'sign-up-date-in-future' | 'unsupported-locale' | 'unauthorized' | 'username-taken' | 'email-taken' | 'unauthorized' | 'no-package' | 'invalid-package' | 'tenant-user-limit-reached' | 'user-does-not-exist'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

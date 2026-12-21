@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Овај API користи пагинацију, обезбеђену параметром упита `skip`. Модератори се враћају у страницама од по `100`, поређани по `createdAt` и `id`.
+Овај API користи пагинацију, обезбеђену преко `skip` query параметра. Модератори се враћају у страницама од `100`, сортирани по `createdAt` и `id`.
 
-Трошак се заснива на броју враћених модератора, при чему кошта `1 кредит по 10` модератора.
+Трошак се заснива на броју враћених модератора, и износи `1 кредит на 10` враћених модератора.
 
-[inline-code-attrs-start title = 'Пример cURL захтева за модератора'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за модераторе'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/moderators?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура захтева за модератора'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура захтева за модераторе'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface ModeratorsRequestQueryParams {
     tenantId: string
@@ -20,7 +20,7 @@ interface ModeratorsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора за модератора'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора за модераторе'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface ModeratorsResponse {
     status: 'success' | 'failed'

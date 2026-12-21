@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは一度に最大1000件の`QuestionResults`オブジェクトをページネーションされた状態で返します。コストは100件ごとに1です。これらは
-`createdAt`で昇順にソートされます。さまざまなパラメータでフィルタできます。
+このルートは最大1000件の `QuestionResults` オブジェクトをページネーション付きで一度に返します。コストは100オブジェクトごとに1クレジットです。結果は `createdAt` の昇順でソートされます。さまざまなパラメータでフィルタリングできます。
 
 [inline-code-attrs-start title = 'QuestionResults の例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,13 +13,13 @@ curl --request GET \
 interface QuestionResultsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** ページネーション用。0から始まります。 **/
+    /** ページネーション用。0から開始。 **/
     skip?: number
     /** ページネーション用。 **/
     limit?: number
-    /** 特定のページからの結果を取得します。 **/
+    /** 特定のページの結果を取得。 **/
     urlId?: string
-    /** 特定のユーザーからの結果を取得します。 **/
+    /** 特定のユーザーの結果を取得。 **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]

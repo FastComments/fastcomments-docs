@@ -1,54 +1,54 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Овде се врши агрегирање резултата.
+Овде се врши агрегација резултата.
 
-Структура одговора агрегирања је следећа:
+Структура одговора агрегације је следећа:
 
-[inline-code-attrs-start title = 'Структура резултата агрегирања питања'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
+    /** Мапа вредности на број појављивања те вредности за тренутну тачку података (датумски скуп или страница). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Note - is null when timeBucket not specified. **/
+    /** Напомена - null је када timeBucket није наведен. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** The total number of results aggregated. **/
+    /** Укупан број агрегираних резултата. **/
     total: number
-    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
+    /** Резултујући пондерисани просек. То је децимални број, обично са два или мање децимале. **/
     average: number
-    /** A date string representing when this data was calculated, since it might come from cache. **/
+    /** Датаумски стринг који представља када су ови подаци израчунати, пошто могу доћи из кеша. **/
     createdAt: string
 }
 [inline-code-end]
 
-Ово су параметри упита доступни за агрегирање:
+Ево параметара упита доступних за агрегацију:
 
-[inline-code-attrs-start title = 'Структура захтева за агрегирање резултата питања'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура захтева QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** You can aggregate results for one or more questions. **/
+    /** Можете агрегирати резултате за једно или више питања. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Aggregate for a specific page. **/
+    /** Агрегација за одређену страницу. **/
     urlId?: string
-    /** Aggregate for a specific user. **/
+    /** Агрегација за одређеног корисника. **/
     userId?: string
-    /** Force recalculate now and update the cache. **/
+    /** Присилно прерачунај одмах и ажурирај кеш. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
 
 Ево примера захтева:
 
-[inline-code-attrs-start title = 'Пример агрегирања резултата питања'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример QuestionResultsAggregation'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
@@ -56,7 +56,7 @@ curl --request GET \
 
 Пример одговора:
 
-[inline-code-attrs-start title = 'Пример одговора агрегирања резултата питања'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример одговора QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,13 +78,13 @@ curl --request GET \
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора агрегирања резултата питања'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Укључено у случају неуспеха. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Укључено у случају неуспеха. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Напомене о перформансама
 
-- За пропуст у кешу, агрегирања обично трају пет секунди по милиону резултата.
+- У случају промашаја кеша, агрегације генерално трају пет секунди по милион резултата.
 - У супротном, захтеви су константног времена.
 
 ### Напомене о кеширању и трошковима
 
-- Када је `forceRecalculate` наведен, трошак је увек `10`, уместо уобичајеног `2`.
-- Ако кеш истекне и подаци се поново израчунају, трошак је и даље константни `2` ако `forceRecalculate` није наведен. Кеш истиче у зависности од величине скупа података који се агрегира (може варирати између 30 секунди и 5 минута).
-- Ово је да се подстакне коришћење кеша.
+- Када је наведен `forceRecalculate`, трошак је увек `10`, уместо уобичајених `2`.
+- Ако кеш истекне и подаци се прерачунају, трошак је и даље константних `2` ако `forceRecalculate` није наведен. Кеш истиче на основу величине агрегираног скупа података (може да варира између 30 секунди и 5 минута).
+- Ово је намењено подстицању коришћења кеша.

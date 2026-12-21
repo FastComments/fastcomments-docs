@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Aquí es donde ocurre la combinación de resultados con comentarios. Útil para crear un gráfico de "comentarios positivos y negativos recientes" para un producto, por ejemplo.
+Aquí es donde se produce la combinación de resultados con comentarios. Útil para crear un gráfico de "comentarios positivos y negativos recientes" para un producto, por ejemplo.
 
-Puede buscar vía un rango de valores (inclusivo), una o más preguntas, y por una fecha de inicio (inclusiva).
+Puede buscar mediante un rango de valores (inclusivo), una o más preguntas, y por una fecha de inicio (inclusiva).
 
-La estructura de respuesta es la siguiente:
+La estructura de la respuesta es la siguiente:
 
 [inline-code-attrs-start title = 'Estructura de QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,20 +27,20 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** A date string representing when this data was calculated, since it might come from cache. **/
+    /** Una cadena de fecha que representa cuándo se calcularon estos datos, ya que podrían provenir de la caché. **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-Aquí están los parámetros de consulta disponibles para agregación:
+Estos son los parámetros de consulta disponibles para la agregación:
 
-[inline-code-attrs-start title = 'Estructura de Solicitud de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la solicitud QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** You can aggregate results for one or more questions. **/
+    /** Puede agregar resultados para una o más preguntas. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -51,7 +51,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Aquí hay una solicitud de ejemplo:
+Aquí tiene un ejemplo de solicitud:
 
 [inline-code-attrs-start title = 'Ejemplo de QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -59,9 +59,9 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation/combine/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id&minValue=5&maxValue=10'
 [inline-code-end]
 
-Respuesta de ejemplo:
+Ejemplo de respuesta:
 
-[inline-code-attrs-start title = 'Ejemplo de Respuesta de QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de respuesta de QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "createdAt": "2023-08-30T00:00:00.000Z",
@@ -96,20 +96,20 @@ Respuesta de ejemplo:
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estructura de Respuesta de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la respuesta de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Incluido en caso de fallo. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Incluido en caso de fallo. **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
 [inline-code-end]
 
-### Notas de Caché y Costo
+### Notas sobre caché y coste
 
-- Cuando se especifica `forceRecalculate` el costo es siempre `10`, en lugar del normal `2`.
-- Si el caché expira y los datos se recalculan, el costo sigue siendo un constante `2` si no se especifica `forceRecalculate`.
-- Esto es para incentivar el uso del caché.
+- Cuando se especifica `forceRecalculate`, el coste siempre es `10`, en lugar del `2` normal.
+- Si la caché expira y los datos se recalculan, el coste sigue siendo un `2` constante si no se especifica `forceRecalculate`.
+- Esto es para incentivar el uso de la caché.

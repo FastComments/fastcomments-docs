@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-이 라우트는 SSO 사용자들을 페이지당 `100`개로 반환합니다. 페이지네이션은 `skip` 파라미터로 제공합니다. 사용자들은 `signUpDate`와 `id`로 정렬됩니다.
+이 경로는 SSO 사용자를 `100`개씩 페이지 단위로 반환합니다. 페이지네이션은 `skip` 파라미터를 통해 제공됩니다. 사용자는 `signUpDate` 및 `id` 기준으로 정렬됩니다.
+
+비용은 반환되는 SSO 사용자 수에 따라 결정되며, 반환되는 SSO 사용자 `30명당 1크레딧`이며 최소 `1`크레딧입니다.
 
 [inline-code-attrs-start title = 'SSOUsers cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

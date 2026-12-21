@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ovaj endpoint omogućava ažuriranje jednog SSO korisnika.
+Ova ruta omogućava ažuriranje jednog SSO korisnika.
 
 [inline-code-attrs-start title = 'Primer cURL zahteva za ažuriranje SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,14 +15,14 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-U ovom primeru navodimo `groupIds` za kontrolu pristupa, ali to je opciono.
+U ovom primeru navodimo `groupIds` za kontrolu pristupa, ali ovo je opciono.
 
 [inline-code-attrs-start title = 'Struktura zahteva za ažuriranje SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** Kada se promeni email ili korisničko ime, možete ovo postaviti na true da takođe ažurirate korisnikove komentare. Ovo će udvostručiti cenu u kreditima. **/
+    /** Kada se promeni email ili username, možete postaviti ovo na true da biste ažurirali i korisnikove komentare. Ovo duplira cenu u kreditima. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -35,6 +35,6 @@ interface SSOUserPutResponse {
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-exists'
     /** Uključeno u slučaju neuspeha. **/
     reason?: string
-    user?: SSOUser; // Vraćamo ažuriranog korisnika pri uspehu.
+    user?: SSOUser; // Vraćamo ažuriranog korisnika u slučaju uspeha.
 }
 [inline-code-end]

@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह API पेजिनेशन का उपयोग करती है, जो `skip` क्वेरी पैरामीटर द्वारा प्रदान की जाती है। मॉडरेटर `100` के पृष्ठों में लौटाए जाते हैं, `createdAt` और `id` के अनुसार क्रमबद्ध।
+यह API पेजिनेशन का उपयोग करती है, जो `skip` क्वेरी पैरामीटर द्वारा प्रदान की जाती है। मॉडरेटर `100` के पेजों में लौटाए जाते हैं, `createdAt` और `id` के अनुसार क्रमबद्ध।
 
-लागत लौटाए गए मॉडरेटर की संख्या पर आधारित है, प्रत्येक `10 मॉडरेटर पर 1 क्रेडिट` की दर से।
+लागत लौटाए गए मॉडरेटर की संख्या पर आधारित है, जो प्रति `10` मॉडरेटर पर `1 क्रेडिट` की होती है।
 
 [inline-code-attrs-start title = 'मॉडरेटर cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

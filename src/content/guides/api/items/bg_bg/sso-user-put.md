@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Този маршрут предоставя възможност за актуализиране на единичен SSO потребител.
+Този маршрут предоставя възможност за актуализиране на един SSO потребител.
 
-[inline-code-attrs-start title = 'Пример за актуализиране на SSOUser с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за cURL заявка за актуализиране на SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -15,7 +15,7 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-В този пример указваме `groupIds` за контрол на достъпа, но това е незадължително.
+В този пример посочваме `groupIds` за контрол на достъпа, но това е по избор.
 
 [inline-code-attrs-start title = 'Структура на заявката за актуализиране на SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,7 +27,7 @@ interface SSOUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговора за актуализиране на SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на отговора при актуализиране на SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
@@ -38,4 +38,3 @@ interface SSOUserPutResponse {
     user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]
-

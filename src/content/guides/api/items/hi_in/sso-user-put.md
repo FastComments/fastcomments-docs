@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 यह रूट एक सिंगल SSO यूज़र को अपडेट करने की सुविधा प्रदान करता है।
 
@@ -22,7 +22,7 @@ curl --request PUT \
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** जब email या username बदला जाता है, तो आप इसे true सेट करके यूज़र की कमेंट्स को भी अपडेट कर सकते हैं। इससे क्रेडिट लागत दोगुनी हो जाएगी। **/
+    /** जब email या username बदला जाता है, तो आप यूज़र की कमेंट्स को भी अपडेट करने के लिए इसे true सेट कर सकते हैं। इससे क्रेडिट लागत दोगुनी हो जाएगी। **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]

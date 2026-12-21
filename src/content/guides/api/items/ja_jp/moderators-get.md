@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このAPIはページネーションを使用しており、`skip` クエリパラメータで提供されます。モデレーターは `100` 件ごとのページで返され、`createdAt` と `id` の順で並びます。
+このAPIは、`skip` クエリパラメータによるページネーションを使用します。モデレーターは `100` 件ずつのページで返され、`createdAt` と `id` の順に並べられます。
 
-コストは返されるモデレーターの数に基づき、`1 credit per 10` モデレーターごとに課金されます。
+コストは返されたモデレーターの数に基づき、`10` 件のモデレーターごとに `1 クレジット` かかります。
 
-[inline-code-attrs-start title = 'モデレーターの cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'モデレーター cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/moderators?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'モデレーターのリクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'モデレーターリクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface ModeratorsRequestQueryParams {
     tenantId: string
@@ -20,7 +20,7 @@ interface ModeratorsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'モデレーターのレスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'モデレーターレスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface ModeratorsResponse {
     status: 'success' | 'failed'

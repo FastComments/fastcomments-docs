@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta API omogoča pridobitev vseh `DomainConfig` objektov za najemnika.
+Ta API omogoča pridobivanje vseh objektov `DomainConfig` za najemnika.
 
-[inline-code-attrs-start title = 'Primer cURL zahteve za DomainConfig GET'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Stroški temeljijo na številu vrnjenih konfiguracij domen, in sicer `1 kredit na 1000` vrnjenih konfiguracij domen, z minimumom `1`.
+
+[inline-code-attrs-start title = 'Primer cURL zahteve GET za DomainConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura GET zahteve DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahteve GET za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsRequestQueryParams {
     tenantId: string
@@ -16,15 +18,15 @@ interface GetDomainConfigsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odziva GET za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora GET za DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsResponse {
     status: 'success' | 'failed'
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
     reason?: string
-    /** Konfiguracije! **/
+    /** The configurations! **/
     configurations: DomainConfig[] | null
 }
 [inline-code-end]

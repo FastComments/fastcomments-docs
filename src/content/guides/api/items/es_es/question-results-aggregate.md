@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Aquí es donde ocurre la agregación de resultados.
+Aquí es donde se produce la agregación de resultados.
 
-La estructura de respuesta de agregación es la siguiente:
+La estructura de la respuesta de agregación es la siguiente:
 
 [inline-code-attrs-start title = 'Estructura de QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -26,9 +26,9 @@ interface QuestionResultsAggregationResult {
 }
 [inline-code-end]
 
-Aquí están los parámetros de consulta disponibles para agregación:
+Estos son los parámetros de consulta disponibles para la agregación:
 
-[inline-code-attrs-start title = 'Estructura de Solicitud de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la solicitud de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -46,7 +46,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Aquí hay una solicitud de ejemplo:
+Aquí hay un ejemplo de solicitud:
 
 [inline-code-attrs-start title = 'Ejemplo de QuestionResultsAggregation'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -54,9 +54,9 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
 [inline-code-end]
 
-Respuesta de ejemplo:
+Ejemplo de respuesta:
 
-[inline-code-attrs-start title = 'Ejemplo de Respuesta de QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de respuesta de QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,7 +78,7 @@ Respuesta de ejemplo:
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estructura de Respuesta de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la respuesta de QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
@@ -90,13 +90,13 @@ interface QuestionResultsAggregationResponse {
 }
 [inline-code-end]
 
-### Notas de Rendimiento
+### Notas de rendimiento
 
-- Para un fallo de caché las agregaciones generalmente toman cinco segundos por millón de resultados.
-- De lo contrario, las solicitudes son de tiempo constante.
+- En caso de fallo de caché, las agregaciones generalmente tardan cinco segundos por millón de resultados.
+- De lo contrario, las solicitudes tienen tiempo constante.
 
-### Notas de Caché y Costo
+### Notas sobre caché y costos
 
-- Cuando se especifica `forceRecalculate` el costo es siempre `10`, en lugar del normal `2`.
-- Si el caché expira y los datos se recalculan, el costo sigue siendo un constante `2` si no se especifica `forceRecalculate`. El caché expira basándose en el tamaño del conjunto de datos agregado (puede variar entre 30 segundos y 5 minutos).
-- Esto es para incentivar el uso del caché.
+- Cuando se especifica `forceRecalculate`, el costo siempre es `10`, en lugar del `2` normal.
+- Si la caché expira y los datos se recalculan, el costo sigue siendo un `2` constante si no se especifica `forceRecalculate`. La caché expira según el tamaño del conjunto de datos agregado (puede variar entre 30 segundos y 5 minutos).
+- Esto es para incentivar el uso de la caché.

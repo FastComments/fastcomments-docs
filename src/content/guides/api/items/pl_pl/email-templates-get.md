@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-To API używa paginacji, dostarczanej przez parametr zapytania `page`. EmailTemplates są zwracane w stronach po `100`, posortowane według `createdAt`, a następnie `id`.
+To API korzysta ze stronicowania, udostępnianego za pomocą parametru zapytania `page`. EmailTemplates są zwracane w stronach po `100`, posortowane według `createdAt`, a następnie `id`.
 
-[inline-code-attrs-start title = 'Przykład żądania cURL EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Koszt zależy od liczby zwróconych szablonów e-mail i wynosi `1 kredyt za 10` zwróconych szablonów e-mail, z minimum `1`.
+
+[inline-code-attrs-start title = 'Przykład cURL dla EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/email-templates?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
@@ -22,9 +24,9 @@ interface EmailTemplatesRequestQueryParams {
 [inline-code-start]
 interface EmailTemplatesResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     reason?: string
     emailTemplates: EmailTemplate[]
 }

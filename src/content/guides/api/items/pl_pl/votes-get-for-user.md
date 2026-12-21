@@ -1,26 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Pozwala pobrać głosy oddane przez użytkownika na danym `urlId`. Przyjmuje `userId`, który może być dowolnym użytkownikiem FastComments.com lub `SSO User`.
+Umożliwia pobieranie głosów oddanych przez użytkownika dla danego `urlId`. Przyjmuje `userId`, którym może być dowolny użytkownik FastComments.com lub `SSO User`.
 
-Jest to przydatne, jeśli chcesz pokazać, czy użytkownik zagłosował na komentarz. Podczas pobierania komentarzy po prostu wywołaj to API jednocześnie dla użytkownika z tym samym `urlId`.
+Koszt zależy od liczby zwróconych głosów i wynosi `1 kredyt za 1000` zwróconych głosów, z minimum `1`.
 
-Jeśli używasz anonimowego głosowania, zamiast tego przekaż `anonUserId`.
+Jest to przydatne, jeśli chcesz pokazać, czy użytkownik zagłosował na komentarz. Podczas pobierania komentarzy wystarczy jednocześnie wywołać to API dla użytkownika z tym samym `urlId`.
 
-[inline-code-attrs-start title = 'Przykład cURL: Głosy dla użytkownika'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Jeśli korzystasz z anonimowego głosowania, zamiast tego powinieneś przekazać `anonUserId`.
+
+[inline-code-attrs-start title = 'Przykład cURL głosów dla użytkownika'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Przykład cURL: Głosy dla anonimowego użytkownika'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład cURL głosów dla użytkownika anonimowego'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Zauważ, że anonimowe głosy pojawią się na liście `appliedAuthorizedVotes`. Są one traktowane jako autoryzowane, ponieważ zostały utworzone za pomocą API z kluczem API.
+Zauważ, że głosy anonimowe pojawią się na liście `appliedAuthorizedVotes`. Są uważane za autoryzowane, ponieważ zostały utworzone przez API z kluczem API.
 
-[inline-code-attrs-start title = 'Struktura żądania: Głosy dla użytkownika'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura żądania Votes For User'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -31,17 +33,17 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odpowiedzi: Głosy dla użytkownika'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odpowiedzi Votes For User'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'invalid-user-id'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
-    /** Autoryzowane, zweryfikowane głosy, zastosowane do odpowiadających im komentarzy. **/
+    /** Authorized, verified votes, applied to their corresponding comments. **/
     appliedAuthorizedVotes: Vote[]
-    /** Głosy oczekujące na weryfikację, jeszcze nie zastosowane do odpowiadających im komentarzy. **/
+    /** Votes pending verification, not yet applied to their corresponding comments. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]

@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota sayfalandırılmış olarak aynı anda en fazla 1000 `QuestionResults` nesnesi döndürür. Ücret her 100 nesne için 1'dir. Onlar
-`createdAt`'e göre artan sırada sıralanırlar. Çeşitli parametrelere göre filtreleyebilirsiniz.
+Bu rota, sayfalanmış şekilde bir seferde 1000 adede kadar `QuestionResults` nesnesi döndürür. Maliyet her 100 nesne için 1 kredidir. Sonuçlar `createdAt` alanına göre artan şekilde sıralanır. Çeşitli parametrelerle filtreleyebilirsiniz.
 
 [inline-code-attrs-start title = 'QuestionResults Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,13 +13,13 @@ curl --request GET \
 interface QuestionResultsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Sayfalandırma için. 0'dan başlar. **/
+    /** Sayfalama için. 0'dan başlar. **/
     skip?: number
-    /** Sayfalandırma için. **/
+    /** Sayfalama için. **/
     limit?: number
-    /** Belirli bir sayfadan sonuçları alır. **/
+    /** Sonuçları belirli bir sayfadan alır. **/
     urlId?: string
-    /** Belirli bir kullanıcıdan sonuçları alır. **/
+    /** Sonuçları belirli bir kullanıcıdan alır. **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]
@@ -31,9 +30,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık halinde eklenir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Başarısızlık halinde eklenir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     questionResults: QuestionResults[]
 }

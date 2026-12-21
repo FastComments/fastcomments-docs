@@ -1,19 +1,19 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このAPIは、ドキュメントをグループ化（groupByが提供されている場合）し、複数の操作を適用して集計を行います。
-sum、countDistinct、avg などのさまざまな操作がサポートされています。
+このAPIは、ドキュメントをグループ化し(if groupBy が指定された場合)、複数の操作を適用して集計します。
+さまざまな操作(sum、countDistinct、avg など)がサポートされています。
 
-コストは**可変**です。500件のオブジェクトをスキャンするごとに1 APIクレジットが消費されます。
+コストは**可変**です。スキャンされた500オブジェクトごとに1APIクレジットがかかります。
 
-デフォルトでは、APIコールごとの最大メモリ使用量は64MBで、デフォルトでは同時に実行できる集計は1つだけです。複数の集計を同時に送信すると、それらはキューに入り、送信された順に実行されます。保留中の集計は最大60秒待機し、それを超えるとリクエストはタイムアウトします。個々の集計は最大で5分間実行される場合があります。
+API呼び出しごとのデフォルトの最大メモリ使用量は64MBで、デフォルトでは一度に実行できる集計は1つだけです。複数の集計を同時に送信した場合、それらはキューに入れられ、送信された順に実行されます。保留中の集計は最大60秒待機し、それを過ぎるとリクエストはタイムアウトします。個々の集計は最大5分間実行できます。
 
-管理されたテナントがある場合、`parentTenantId` クエリパラメータを渡すことで、子テナントのリソースを1回の呼び出しでまとめて集計できます。
+管理対象テナントをお持ちの場合は、`parentTenantId` クエリパラメータを渡すことで、すべての子テナントのリソースを1回の呼び出しで集計できます。
 
 ## 例
 
-### 例: 一意のカウント
+### 例: ユニーク値のカウント
 
-[inline-code-attrs-start title = '一意の値のカウント cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ユニーク値のカウント cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -24,7 +24,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = '一意の値のカウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ユニーク値のカウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -49,9 +49,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: countDistinct（重複を除くカウント）
+### 例: 重複排除カウント
 
-[inline-code-attrs-start title = '重複を除く値のカウント cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '重複排除カウント cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -64,7 +64,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 レスポンス:
 
-[inline-code-attrs-start title = '重複を除く値のカウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '重複排除カウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -78,9 +78,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: 複数フィールドの合計
+### 例: 複数フィールドの値の合計
 
-[inline-code-attrs-start title = '合計値 cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '値の合計 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -93,7 +93,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 レスポンス:
 
-[inline-code-attrs-start title = '合計値 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '値の合計 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -107,9 +107,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: 複数フィールドの平均
+### 例: 複数フィールドの値の平均
 
-[inline-code-attrs-start title = '平均値 cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '値の平均 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -122,7 +122,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 レスポンス:
 
-[inline-code-attrs-start title = '平均値 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '値の平均 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -136,9 +136,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: 複数フィールドの最小/最大値
+### 例: 複数フィールドの最小値/最大値
 
-[inline-code-attrs-start title = '最小/最大値 cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '最小値/最大値 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -153,7 +153,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 レスポンス:
 
-[inline-code-attrs-start title = '最小/最大値 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '最小値/最大値 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -169,9 +169,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: 複数フィールドの一意の値のカウント
+### 例: 複数フィールドのユニーク値のカウント
 
-[inline-code-attrs-start title = '一意の値のカウント cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ユニーク値のカウント cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -184,7 +184,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 レスポンス:
 
-[inline-code-attrs-start title = '一意の値のカウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ユニーク値のカウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -209,7 +209,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### 例: クエリ作成の例
 
-[inline-code-attrs-start title = 'クエリ作成 cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'クエリ作成 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -240,9 +240,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: レビュー保留中のコメント数をカウント
+### 例: レビュー待ちコメントのカウント
 
-[inline-code-attrs-start title = 'レビュー保留のコメント数 cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'レビュー待ちコメントのカウント cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -257,7 +257,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 レスポンス:
 
-[inline-code-attrs-start title = 'レビュー保留のコメント数 レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'レビュー待ちコメントのカウント レスポンス'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -268,9 +268,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 例: 承認済み、レビュー済み、スパムのコメントの内訳
+### 例: 承認済み・レビュー済み・スパムコメントの内訳
 
-[inline-code-attrs-start title = 'コメントの内訳 cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'コメントの内訳 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -301,17 +301,17 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### 構造
 
-[inline-code-attrs-start title = '集計リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** フィールドに対して適用される操作 */
+/** フィールドに適用される操作 */
 export interface AggregationOperation {
     /** 操作対象のフィールド */
     field: string;
     /** 操作の種類 */
     op: AggregationOpType;
-    /** 出力のオプショナルな別名。指定しない場合はデフォルトのエイリアスが計算されます */
+    /** 出力のオプションのエイリアス。指定しない場合はデフォルトのエイリアスが計算される */
     alias?: string;
     expandArray?: boolean;
 }
@@ -345,7 +345,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = '集計レスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate レスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

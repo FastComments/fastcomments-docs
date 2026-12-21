@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ce point de terminaison d'API permet de supprimer un commentaire.
+Ce point d'API permet de supprimer un commentaire.
 
-Remarques:
+Remarques :
 
-- Cette API peut mettre à jour le widget de commentaires "en direct" si souhaité (cela augmente `creditsCost` de `1` à `2`).
+- Cette API peut mettre à jour le widget de commentaire « en direct » si souhaité (cela augmente `creditsCost` de `1` à `2`).
 - Cette API supprimera tous les commentaires enfants.
-- Si le commentaire ciblé est verrouillé (`isLocked: true`), la requête est rejetée avec `code: 'locked'`. Déverrouillez d'abord le commentaire, puis supprimez-le.
+- Si le commentaire cible est verrouillé (`isLocked: true`), la requête est rejetée avec `code: 'locked'`. Déverrouillez d'abord le commentaire, puis supprimez-le.
 
 [inline-code-attrs-start title = 'Exemple cURL de suppression de commentaire'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -21,9 +21,9 @@ curl --request DELETE \
 interface CommentDeleteQueryParams {
     tenantId: string
     API_KEY: string
-	/** L'utilisateur effectuant la mise à jour. Peut être utilisé, si souhaité, pour vérifier qu'il peut supprimer le commentaire.  **/
+	/** The user doing the update. If desired can be used to check that they can delete the comment.  **/
     contextUserId?: string
-	/** Indique si le commentaire doit être supprimé "en direct" pour les utilisateurs visualisant des instances du widget de commentaires avec le même urlId. REMARQUE : double le coût en crédits de 1 à 2. **/
+	/** Whether the comment should be deleted "live" to users viewing instances of the comment widget with the same urlId. NOTE: Doubles credit cost from 1 to 2. **/
     isLive?: 'true' | 'false'
 }
 [inline-code-end]
@@ -33,9 +33,9 @@ interface CommentDeleteQueryParams {
 
 interface CommentDeleteResponse {
     status: 'success' | 'failed'
-    /** Inclus en cas d'échec. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found' | 'locked'
-    /** Inclus en cas d'échec. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-이 API는 페이지네이션을 사용하며, `skip` 쿼리 매개변수로 제공됩니다. TenantUsers는 `100`개 단위의 페이지로 반환되며 `signUpDate`, `username` 및 `id` 순으로 정렬됩니다.
+이 API는 `skip` 쿼리 매개변수로 제공되는 페이지네이션을 사용합니다. TenantUser는 `signUpDate`, `username`, `id` 순으로 정렬되어 `100`개씩 페이지 단위로 반환됩니다.
 
-비용은 반환되는 tenant users 수를 기준으로 계산되며, 반환되는 tenant users 10명당 `1 credit`이 소모됩니다.
+비용은 반환되는 테넌트 사용자 수에 기반하며, 반환되는 테넌트 사용자 `10명당 1 크레딧`의 비용이 듭니다.
 
 [inline-code-attrs-start title = 'TenantUser cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantUsersRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 페이지네이션을 위해 건너뛸 tenant users 수. **/
+    /** 페이지네이션을 위해 건너뛸 테넌트 사용자 수. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantUsersRequestQueryParams {
 [inline-code-start]
 interface TenantUsersResponse {
     status: 'success' | 'failed'
-    /** 실패 시 포함됩니다. **/
+    /** 실패 시 포함됨. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 실패 시 포함됩니다. **/
+    /** 실패 시 포함됨. **/
     reason?: string
     tenantUsers?: TenantUser[]
 }

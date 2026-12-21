@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 यह रूट एक SSO यूज़र को उनकी id के आधार पर हटाने की सुविधा प्रदान करता है।
 
@@ -7,14 +7,14 @@
 `deleteComments` क्वेरी पैरामीटर के माध्यम से यूज़र के कमेंट्स को हटाना संभव है। ध्यान दें कि यदि यह true है:
 
 1. यूज़र के सभी कमेंट्स लाइव हटा दिए जाएंगे।
-2. सभी __child__ (अब अनाथ) कमेंट्स प्रत्येक कमेंट से जुड़े पेज कॉन्फ़िगरेशन के आधार पर हटा दिए जाएंगे या गुमनाम (anonymize) कर दिए जाएंगे। उदाहरण के लिए यदि थ्रेड डिलीशन मोड "anonymize" है, तो रिप्लाई बने रहेंगे, और यूज़र के कमेंट्स गुमनाम कर दिए जाएंगे। यह केवल तब लागू होता है जब `commentDeleteMode` `Remove` हो (डिफ़ॉल्ट मान)।
+2. सभी __child__ (अब अनाथ) कमेंट्स प्रत्येक कमेंट से जुड़े पेज कॉन्फ़िगरेशन के आधार पर हटाए जाएंगे या अनामित (anonymized) किए जाएंगे। उदाहरण के लिए, यदि थ्रेड डिलीशन मोड "anonymize" है, तो रिप्लाई बने रहेंगे और यूज़र के कमेंट्स अनामित कर दिए जाएंगे। यह केवल तब लागू होता है जब `commentDeleteMode` `Remove` हो (डिफ़ॉल्ट मान)।
 3. `creditsCost` `2` हो जाता है।
 
-### गुमनाम किए गए कमेंट्स
+### अनामित (Anonymized) कमेंट्स
 
-आप यूज़र के कमेंट्स को बनाए रख सकते हैं लेकिन `commentDeleteMode=1` सेट करके उन्हें केवल गुमनाम कर सकते हैं।
+आप `commentDeleteMode=1` सेट करके यूज़र के कमेंट्स को बनाए रख सकते हैं लेकिन उन्हें केवल अनामित कर सकते हैं।
 
-यदि यूज़र के कमेंट्स गुमनाम कर दिए गए हैं तो निम्नलिखित मान null सेट कर दिए जाते हैं:
+यदि यूज़र के कमेंट्स अनामित किए जाते हैं तो निम्नलिखित मान null सेट कर दिए जाते हैं:
 
     - commenterName
     - commenterEmail
@@ -36,7 +36,7 @@ curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser हटाने की रिक्वेस्ट संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser हटाने का रिक्वेस्ट स्ट्रक्चर'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
     Remove = 0, // डिफ़ॉल्ट
@@ -53,7 +53,7 @@ interface SSOUsersDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser हटाने की रिस्पॉन्स संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser हटाने का रिस्पॉन्स स्ट्रक्चर'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'

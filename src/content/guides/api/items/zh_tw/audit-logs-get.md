@@ -1,26 +1,26 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 使用分頁，由 `skip`、`limit`、`before` 與 `after` 參數提供。AuditLogs 預設以 `1000` 筆為一頁返回，最大 `limit` 為 `10000`，依 `when` 與 `id` 排序。由於此端點通常用於一次性匯出歷史記錄，而非互動式分頁，頁面會相當大。
+此 API 使用分頁，由 `skip`、`limit`、`before` 和 `after` 參數提供。AuditLogs 預設以每頁 `1000` 筆回傳，最大 `limit` 為 `10000`，並按 `when` 和 `id` 排序。頁面之所以很大，是因為此端點通常用於傾印歷史記錄，而非互動式逐頁瀏覽。
 
-每返回 `100` 筆日誌會消耗 `1` 點信用。
+每回傳 `100` 筆日誌的點數成本為 `1`。
 
-預設情況下，您會收到 **最新項目優先** 的列表。如此，您可以從 `skip=0` 開始輪詢，持續分頁直到找到您已消耗的最後一筆記錄。
+預設情況下，您會收到一個**最新項目在前**的清單。這樣一來，您可以從 `skip=0` 開始輪詢，逐頁翻閱直到找到您最後消費的記錄。
 
-或者，您也可以將排序設為最舊優先，並持續分頁直到沒有更多記錄。
+或者，您可以按最舊在前排序，並逐頁翻閱直到沒有更多記錄。
 
-可透過將 `order` 設為 `ASC` 或 `DESC` 來排序。預設為 `DESC`。
+排序可透過將 `order` 設定為 `ASC` 或 `DESC` 來完成。預設為 `DESC`。
 
-可使用 `before` 與 `after`（以毫秒為單位的時間戳記）進行日期查詢。`before` 與 `after` 為**不含等於**的範圍，且任一參數皆可單獨使用。
+可透過以毫秒為單位的時間戳記 `before` 和 `after` 按日期查詢。`before` 和 `after` 不包含邊界值，且兩者皆可單獨使用。
 
-## 找出某人的發生事件
+## 查找發生在某人身上的事件
 
-每個事件都會記錄執行者（`username`、`userId`、`ip`）以及被執行的對象。`targetLabel` 為該對象的可讀標籤，例如 `jsmith (jsmith@example.com)`，`targetId` 為其 ID。當您知道某人的姓名或電子郵件但不知道其 ID 時，可使用 `target` 進行不區分大小寫的子字串匹配。
+每個事件都會記錄執行者(`username`、`userId`、`ip`),以及被操作的對象。`targetLabel` 是該對象的人類可讀標籤,例如 `jsmith (jsmith@example.com)`,而 `targetId` 則是其 id。當您知道某人的姓名或電子郵件但不知道其 id 時,可使用 `target` 對標籤進行不區分大小寫的子字串比對。
 
-刪除操作會在事件發生時捕獲標籤，因此即使底層記錄已被移除，仍可辨識被刪除的使用者或審核員。
+刪除事件會在事件發生時擷取標籤,因此在底層記錄消失後,仍可識別被移除的使用者或版主。
 
-## 管理的租戶
+## 受管理的租戶
 
-如果您的租戶管理其他租戶，請將 `includeManagedTenants=true`，以在單一回應中返回您租戶及其管理的所有租戶的事件。每筆返回的日誌的 `tenantId` 會告訴您其來源租戶。
+如果您的租戶管理其他租戶,請設定 `includeManagedTenants=true` 以在單一回應中回傳來自您租戶及其管理的所有租戶的事件。每筆回傳日誌的 `tenantId` 會告訴您它來自哪個租戶。
 
 [inline-code-attrs-start title = 'AuditLog cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -39,19 +39,19 @@ interface AuditLogsRequestQueryParams {
     skip?: number
     before?: number
     after?: number
-    /** 僅限此使用者名稱執行的事件。 **/
+    /** 僅限由此使用者名稱執行的事件。 **/
     username?: string
-    /** 僅限此 IP 位址的事件。 **/
+    /** 僅限來自此 IP 位址的事件。 **/
     ip?: string
     /** 僅限此類型的事件。 **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** 僅限此資源的事件，例如 User 或 Moderator。 **/
+    /** 僅限此資源的事件,例如 User 或 Moderator。 **/
     resourceName?: string
-    /** 僅限受影響物件具有此 ID 的事件。 **/
+    /** 僅限受影響對象具有此 id 的事件。 **/
     targetId?: string
-    /** 對受影響物件的標籤進行不區分大小寫的子字串匹配。 **/
+    /** 對受影響對象的標籤進行不區分大小寫的子字串比對。 **/
     target?: string
-    /** 也返回此租戶所管理的租戶的事件。 **/
+    /** 同時回傳來自此租戶所管理租戶的事件。 **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
@@ -64,7 +64,7 @@ interface AuditLogsResponse {
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
     /** 失敗時包含。 **/
     reason?: string
-    /** 日誌！ **/
+    /** 日誌! **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

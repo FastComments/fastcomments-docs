@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מאפשר חיפוש שימוש של שוכר לפי שנה, חודש ויום. ניתן להחזיר עד 365 אובייקטים, והעלות היא 1 קרדיט API לכל 10 אובייקטים.
+מסלול זה מאפשר חיפוש של השימוש של טננט לפי שנה, חודש ויום. ניתן להחזיר עד 365 אובייקטים, והעלות היא 1 קרדיט API לכל 10 אובייקטים.
 
-אובייקטי תגובה ממוינים לפי התאריך שבו נוצרו (הישן ביותר קודם).
+אובייקטי התשובה ממוינים לפי תאריך היצירה שלהם (הישן ביותר ראשון).
 
 [inline-code-attrs-start title = 'דוגמת cURL לחיפוש TenantDailyUsage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -24,7 +24,7 @@ interface TenantDailyUsageQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת TenantDailyUsage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובה של TenantDailyUsage'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantDailyUsageResponse {
     status: 'success' | 'failed'

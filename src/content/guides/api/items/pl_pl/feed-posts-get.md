@@ -1,9 +1,9 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Pobiera wpisy z feedu, od najnowszych. Paginacja oparta jest na kursorze: przekaż `id` ostatniego otrzymanego wpisu jako
 `afterId`, aby pobrać kolejną stronę.
 
-Kosztuje jeden kredyt za każde dziesięć zwróconych wpisów, z minimum jednym kredytem.
+Kosztuje jeden kredyt za każde dziesięć zwróconych wpisów, z minimum jednego kredytu.
 
 [inline-code-attrs-start title = 'Przykład cURL dla FeedPost'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -16,11 +16,11 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
+    /** Zwróć wpisy po tym identyfikatorze wpisu. Pomiń dla pierwszej strony. Zwraca błąd pagination-id-not-found, gdy taki wpis nie istnieje. **/
     afterId?: string
-    /** Defaults to 10. Maximum 1000. **/
+    /** Domyślnie 10. Maksimum 1000. **/
     limit?: number
-    /** Only return posts with these tags. Repeat the parameter for more than one tag. **/
+    /** Zwróć tylko wpisy z tymi tagami. Powtórz parametr dla więcej niż jednego tagu. **/
     tags?: string[]
 }
 [inline-code-end]
@@ -29,11 +29,11 @@ interface FeedPostsRequestQueryParams {
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Dołączane w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
-    /** Included on failure. **/
+    /** Dołączane w przypadku błędu. **/
     reason?: string
-    /** Each post has an id instead of _id. **/
+    /** Każdy wpis ma pole id zamiast _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

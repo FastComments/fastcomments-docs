@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Този маршрут предоставя възможност за заместване на единичен `TenantUser`.
+Този маршрут предоставя възможност за замяна на един `TenantUser`.
 
-Заместването на `TenantUser` има следните ограничения:
+Замяната на `TenantUser` има следните ограничения:
 
 - `signUpDate` не може да бъде в бъдещето.
-- `locale` трябва да бъде в списъка на [Поддържани локали](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- `username` трябва да бъде уникално в целия FastComments.com. Ако това е проблем, предлагаме да използвате SSO вместо това.
-- `email` трябва да бъде уникален в целия FastComments.com. Ако това е проблем, предлагаме да използвате SSO вместо това.
-- Не можете да актуализирате `tenantId` на потребител.
+- `locale` трябва да е от списъка с [Поддържани локали](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- `username` трябва да е уникален в целия FastComments.com. Ако това е проблем, препоръчваме да използвате SSO вместо това.
+- `email` трябва да е уникален в целия FastComments.com. Ако това е проблем, препоръчваме да използвате SSO вместо това.
+- Не можете да обновите `tenantId` на потребител.
 
 Можем да създадем `TenantUser` по следния начин
 
-[inline-code-attrs-start title = 'Пример за заместване на TenantUser с cURL'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример за замяна на TenantUser с cURL'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -23,7 +23,7 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на заявката за заместване на TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката за замяна на TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutQueryParams {
     tenantId: string
@@ -33,7 +33,7 @@ interface TenantUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговора за заместване на TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на отговора за замяна на TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'

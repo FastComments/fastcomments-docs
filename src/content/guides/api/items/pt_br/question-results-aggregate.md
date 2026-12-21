@@ -1,27 +1,27 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-É aqui que a agregação dos resultados acontece.
+É aqui que acontece a agregação de resultados.
 
-A estrutura de resposta da agregação é a seguinte:
+A estrutura da resposta de agregação é a seguinte:
 
 [inline-code-attrs-start title = 'Estrutura de QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** Um mapa de valor para o número de ocorrências desse valor para o ponto de dados atual (intervalo de data ou página). **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Observação - é nulo quando timeBucket não for especificado. **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** O número total de resultados agregados. **/
+    /** The total number of results aggregated. **/
     total: number
-    /** A média ponderada resultante. É um float, geralmente com duas casas decimais ou menos. **/
+    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
     average: number
-    /** Uma string de data que representa quando esses dados foram calculados, pois podem vir do cache. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
 }
 [inline-code-end]
@@ -33,15 +33,15 @@ Aqui estão os parâmetros de consulta disponíveis para agregação:
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Você pode agregar resultados de uma ou mais perguntas. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Agregar para uma página específica. **/
+    /** Aggregate for a specific page. **/
     urlId?: string
-    /** Agregar para um usuário específico. **/
+    /** Aggregate for a specific user. **/
     userId?: string
-    /** Forçar recálculo agora e atualizar o cache. **/
+    /** Force recalculate now and update the cache. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -82,21 +82,21 @@ Exemplo de resposta:
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Incluído em caso de falha. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Incluído em caso de falha. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
 [inline-code-end]
 
-### Observações de Desempenho
+### Notas de Desempenho
 
-- No caso de uma falha de cache, as agregações geralmente levam cinco segundos por milhão de resultados.
+- Em caso de cache miss, as agregações geralmente levam cinco segundos por milhão de resultados.
 - Caso contrário, as requisições têm tempo constante.
 
-### Observações sobre Cache e Custo
+### Notas de Cache e Custo
 
 - Quando `forceRecalculate` é especificado, o custo é sempre `10`, em vez do normal `2`.
-- Se o cache expirar e os dados forem recalculados, o custo ainda será um constante `2` se `forceRecalculate` não estiver especificado. O cache expira com base no tamanho do conjunto de dados agregado (pode variar entre 30 segundos e 5 minutos).
-- Isto é para incentivar o uso do cache.
+- Se o cache expirar e os dados forem recalculados, o custo ainda é um `2` constante se `forceRecalculate` não for especificado. O cache expira com base no tamanho do conjunto de dados agregado (pode variar entre 30 segundos e 5 minutos).
+- Isso serve para incentivar o uso do cache.

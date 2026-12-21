@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Цей API агрегує документи, групуючи їх (якщо groupBy надано) і застосовуючи кілька операцій.
+Цей API агрегує документи, групуючи їх (якщо надано groupBy) та застосовуючи кілька операцій.
 Підтримуються різні операції (наприклад, sum, countDistinct, avg тощо).
 
-Вартість є **змінною**. Кожні 500 об'єктів, що скануються, коштують 1 кредит API.
+Вартість є **змінною**. Кожні 500 просканованих об'єктів коштують 1 кредит API.
 
-За замовчуванням максимальне використання пам'яті на один виклик API становить 64MB, і за замовчуванням ви можете мати лише одну агрегацію, що працює одночасно. Якщо ви надішлете кілька
-агрегацій одночасно, вони будуть поставлені в чергу й виконані в порядку надходження. Очікувані агрегації чекатимуть максимум 60 секунд, після чого
-запит завершиться тайм-аутом. Окремі агрегації можуть виконуватися до 5 хвилин.
+Максимальне використання пам'яті за замовчуванням на один виклик API становить 64 МБ, і за замовчуванням ви можете мати лише одну активну агрегацію одночасно. Якщо ви надішлете кілька
+агрегацій одночасно, вони будуть поставлені в чергу та виконані в порядку надсилання. Агрегації в очікуванні чекають максимум 60 секунд, після чого
+запит завершиться з таймаутом. Окремі агрегації можуть виконуватися до 5 хвилин.
 
-Якщо у вас є managed tenants, ви можете агрегувати всі ресурси дочірніх tenants в одному виклику, передавши параметр запиту `parentTenantId`.
+Якщо у вас є керовані орендарі, ви можете агрегувати всі ресурси дочірніх орендарів в одному виклику, передавши параметр запиту `parentTenantId`.
 
 ## Приклади
 
-### Приклад: Підрахунок унікальних
+### Приклад: Підрахунок унікальних значень
 
-[inline-code-attrs-start title = 'Приклад cURL: Підрахунок унікальних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL підрахунку унікальних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Відповідь: Підрахунок унікальних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь підрахунку унікальних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Приклад: Підрахунок різних
+### Приклад: Підрахунок різних значень
 
-[inline-code-attrs-start title = 'Приклад cURL: Підрахунок різних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL підрахунку різних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -66,7 +66,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Підрахунок різних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь підрахунку різних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -82,7 +82,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Сума значень кількох полів
 
-[inline-code-attrs-start title = 'Приклад cURL: Сума значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL суми значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -95,7 +95,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Сума значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь суми значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -111,7 +111,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Середні значення кількох полів
 
-[inline-code-attrs-start title = 'Приклад cURL: Середні значення'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL середніх значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -124,7 +124,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Середні значення'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь середніх значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -140,7 +140,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Мінімальні/максимальні значення кількох полів
 
-[inline-code-attrs-start title = 'Приклад cURL: Мінімальні/Максимальні значення'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL мінімальних/максимальних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -155,7 +155,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Мінімальні/Максимальні значення'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь мінімальних/максимальних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -173,7 +173,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Підрахунок унікальних значень кількох полів
 
-[inline-code-attrs-start title = 'Приклад cURL: Підрахунок унікальних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL підрахунку унікальних значень'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -186,7 +186,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Підрахунок унікальних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь підрахунку унікальних значень'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -211,7 +211,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Створення запиту
 
-[inline-code-attrs-start title = 'Приклад cURL: Створення запиту'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL створення запиту'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -228,7 +228,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Створення запиту'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь створення запиту'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -244,7 +244,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Підрахунок коментарів, що очікують перевірки
 
-[inline-code-attrs-start title = 'Приклад cURL: Підрахунок коментарів, що очікують перевірки'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL підрахунку коментарів, що очікують перевірки'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -259,7 +259,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Підрахунок коментарів, що очікують перевірки'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь підрахунку коментарів, що очікують перевірки'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -272,7 +272,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Приклад: Розподіл схвалених, перевірених та спам-коментарів
 
-[inline-code-attrs-start title = 'Приклад cURL: Розподіл коментарів'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL розподілу коментарів'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -286,7 +286,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Відповідь:
 
-[inline-code-attrs-start title = 'Відповідь: Розподіл коментарів'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Відповідь розподілу коментарів'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -309,11 +309,11 @@ export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | '
 
 /** Операція, яка буде застосована до поля */
 export interface AggregationOperation {
-    /** Поле, над яким виконуватиметься операція */
+    /** Поле, з яким виконується операція */
     field: string;
     /** Тип операції */
     op: AggregationOpType;
-    /** Необов'язковий псевдонім для виводу; якщо не вказано, обчислюється псевдонім за замовчуванням */
+    /** Необов'язковий псевдонім для виводу; якщо не надано, обчислюється псевдонім за замовчуванням */
     alias?: string;
     expandArray?: boolean;
 }
@@ -361,7 +361,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-Наступні ресурси можуть бути агреговані:
+Наступні ресурси можна агрегувати:
 
 - AffiliateEvent
 - AnonymousVote

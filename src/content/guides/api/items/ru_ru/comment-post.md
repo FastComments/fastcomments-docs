@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот API-эндпойнт предоставляет возможность создавать комментарии.
+Этот API-эндпоинт предоставляет возможность создавать комментарии.
 
-Типичные случаи использования: кастомные интерфейсы, интеграции или импорты.
+Типичные сценарии использования — кастомные интерфейсы, интеграции или импорт.
 
 Примечания:
 
-- Этот API может обновлять виджет комментариев "в реальном времени", если нужно (это увеличивает `creditsCost` с `1` до `2`).
-- Этот API автоматически создаст объекты пользователей в нашей системе, если указан адрес электронной почты.
-- Попытка сохранить два комментария с разными адресами электронной почты, но с одинаковым именем пользователя приведёт к ошибке для второго комментария.
-- Если вы указываете `parentId`, и дочерний комментарий имеет `notificationSentForParent` as false, **мы отправим уведомления для родительского комментария**. Это делается каждый час (мы группируем уведомления вместе, чтобы уменьшить число отправляемых писем).
+- Этот API может обновлять виджет комментариев «в реальном времени», если это необходимо (это увеличивает `creditsCost` с `1` до `2`).
+- Этот API автоматически создаёт объекты пользователей в нашей системе, если указан email.
+- Попытка сохранить два комментария с разными email, но одинаковым именем пользователя приведёт к ошибке для второго комментария.
+- Если вы указываете `parentId`, и у дочернего комментария `notificationSentForParent` равно false, **мы отправим уведомления для родительского комментария**. Это делается каждый час (мы группируем уведомления вместе, чтобы уменьшить количество отправляемых писем).
 - Если вы хотите отправлять приветственные письма при создании пользователей или письма для подтверждения комментариев, установите `sendEmails` в `true` в параметрах запроса.
-- Комментарии, созданные через этот API, будут отображаться на страницах Analytics и Moderation в административном приложении.
-- "bad words" по-прежнему маскируются в именах комментаторов и тексте комментария, если настройка включена.
-- Комментарии, созданные через этот API, по-прежнему можно проверять на спам при необходимости.
-- Настройки, такие как максимальная длина комментария, если они настроены через страницу администрирования Customization Rule, будут применяться и здесь.
+- Комментарии, созданные через этот API, отображаются на страницах Analytics и Moderation в админ-приложении.
+- «Плохие слова» по-прежнему маскируются в именах комментаторов и тексте комментариев, если эта настройка включена.
+- Комментарии, созданные через этот API, при желании всё равно могут проверяться на спам.
+- Конфигурация, такая как максимальная длина комментария, если она настроена через страницу администрирования Customization Rule, будет применяться и здесь.
 
-Минимальные данные, необходимые для отправки и отображения в виджете комментариев, выглядят следующим образом:
+Минимальные данные, необходимые для отправки комментария, который будет отображаться в виджете комментариев, следующие:
 
-[inline-code-attrs-start title = 'Минимальный пример POST cURL для комментария'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример минимального POST-запроса комментария через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -36,7 +36,7 @@ curl --request POST \
 
 Более реалистичный запрос может выглядеть так:
 
-[inline-code-attrs-start title = 'Пример POST cURL для комментария'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример POST-запроса комментария через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -69,25 +69,25 @@ interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Должен ли комментарий отображаться "в реальном времени" для пользователей, просматривающих экземпляры виджета комментариев с тем же urlId. ПРИМЕЧАНИЕ: Удваивает стоимость в кредите с 1 до 2. **/
+	/** Должен ли комментарий отображаться «в реальном времени» для пользователей, просматривающих экземпляры виджета комментариев с тем же urlId. ВНИМАНИЕ: Увеличивает стоимость кредитов с 1 до 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа POST запроса комментария'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура POST-ответа комментария'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** Включается в случае неудачи. **/
+    /** Включается при ошибке. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** Включается в случае неудачи. **/
+    /** Включается при ошибке. **/
     reason?: string
     /** Созданный комментарий. **/
     comment?: Comment
-    /** Связанный пользователь, который мог существовать ранее или быть создан в ходе этого запроса. **/
+    /** Связанный пользователь, который мог уже существовать или нет. **/
     user?: User
 }
 [inline-code-end]

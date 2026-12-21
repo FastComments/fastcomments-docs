@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 此 API 提供获取租户的所有 `DomainConfig` 对象的能力。
+
+费用基于返回的域名配置数量，按每返回 `1000` 个域名配置收取 `1 credit` 计算，最低收费为 `1`。
 
 [inline-code-attrs-start title = 'DomainConfig GET cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -20,11 +22,11 @@ interface GetDomainConfigsRequestQueryParams {
 [inline-code-start]
 interface GetDomainConfigsResponse {
     status: 'success' | 'failed'
-    /** 仅在失败时包含。 **/
+    /** 失败时包含。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 仅在失败时包含。 **/
+    /** 失败时包含。 **/
     reason?: string
-    /** 配置项！ **/
+    /** 这些配置！ **/
     configurations: DomainConfig[] | null
 }
 [inline-code-end]

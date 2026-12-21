@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 यहीं पर परिणामों का समुच्चयन (aggregation) होता है।
 
@@ -7,21 +7,21 @@
 [inline-code-attrs-start title = 'QuestionResultsAggregationResult संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** वर्तमान डेटा पॉइंट (तिथि बकेट या पेज) के लिए किसी मान की घटनाओं की संख्या का मान-से-गिनती मैप। **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** ध्यान दें - timeBucket निर्दिष्ट न होने पर null होता है। **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** समुच्चयित किए गए परिणामों की कुल संख्या। **/
+    /** The total number of results aggregated. **/
     total: number
-    /** परिणामी भारित औसत। यह एक float है, आमतौर पर दो दशमलव या उससे कम। **/
+    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
     average: number
-    /** एक तिथि स्ट्रिंग जो दर्शाती है कि यह डेटा कब गणना किया गया था, क्योंकि यह कैश से आ सकता है। **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
 }
 [inline-code-end]
@@ -33,15 +33,15 @@ interface QuestionResultsAggregationResult {
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** आप एक या अधिक प्रश्नों के लिए परिणाम समुच्चयित कर सकते हैं। **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** किसी विशिष्ट पेज के लिए समुच्चयन। **/
+    /** Aggregate for a specific page. **/
     urlId?: string
-    /** किसी विशिष्ट उपयोगकर्ता के लिए समुच्चयन। **/
+    /** Aggregate for a specific user. **/
     userId?: string
-    /** अभी पुनः गणना करें और कैश अपडेट करें। **/
+    /** Force recalculate now and update the cache. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -82,9 +82,9 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** विफलता पर शामिल। **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** विफलता पर शामिल। **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### परफ़ॉर्मेंस नोट्स
 
-- कैश मिस की स्थिति में समुच्चयन में आमतौर पर प्रति मिलियन परिणाम पाँच सेकंड लगते हैं।
-- अन्यथा, रिक्वेस्ट स्थिर-समय (constant-time) में होती हैं।
+- कैश मिस की स्थिति में, समुच्चयन में आमतौर पर प्रति मिलियन परिणाम पाँच सेकंड लगते हैं।
+- अन्यथा, रिक्वेस्ट स्थिर समय (constant-time) में पूरी होती हैं।
 
 ### कैशिंग और लागत नोट्स
 
 - जब `forceRecalculate` निर्दिष्ट किया जाता है, तो लागत सामान्य `2` के बजाय हमेशा `10` होती है।
-- यदि कैश समाप्त हो जाता है और डेटा पुनः गणना किया जाता है, तो भी लागत एक स्थिर `2` रहती है यदि `forceRecalculate` निर्दिष्ट नहीं किया गया है। कैश समुच्चयित किए गए डेटा सेट के आकार के आधार पर समाप्त होता है (30 सेकंड से 5 मिनट के बीच भिन्न हो सकता है)।
+- यदि कैश समाप्त हो जाता है और डेटा पुनर्गणना (recalculate) की जाती है, तो भी लागत स्थिर `2` रहती है जब तक `forceRecalculate` निर्दिष्ट नहीं किया जाता। कैश समुच्चित किए गए डेटा सेट के आकार के आधार पर समाप्त होता है (30 सेकंड से 5 मिनट के बीच भिन्न हो सकता है)।
 - यह कैश के उपयोग को प्रोत्साहित करने के लिए है।

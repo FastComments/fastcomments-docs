@@ -1,27 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Permite obtener votos dejados por un usuario en un `urlId` dado. Toma un `userId` que puede ser cualquier usuario de FastComments.com o `SSO User`.
+Permite obtener los votos dejados por un usuario en un `urlId` determinado. Recibe un `userId` que puede ser cualquier usuario de FastComments.com o `SSO User`.
 
-Esto es útil si desea mostrar si un usuario ha votado en un comentario. Al obtener comentarios, simplemente llame a esta API al mismo tiempo para el usuario con el
-mismo `urlId`.
+El costo se basa en el número de votos devueltos, con un costo de `1 crédito por cada 1000` votos devueltos, con un mínimo de `1`.
 
-Si está usando votación anónima, entonces querrá pasar `anonUserId` en su lugar.
+Esto es útil si quieres mostrar si un usuario ha votado en un comentario. Al obtener los comentarios, simplemente llama a esta API al mismo tiempo para el usuario con el mismo `urlId`.
 
-[inline-code-attrs-start title = 'Ejemplo cURL de Votes para Usuario'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Si estás usando votación anónima, entonces deberás pasar `anonUserId` en su lugar.
+
+[inline-code-attrs-start title = 'Ejemplo de cURL de votos por usuario'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Ejemplo cURL de Votes para Usuario Anónimo'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de cURL de votos para usuario anónimo'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Tenga en cuenta que los votos anónimos aparecerán en la lista `appliedAuthorizedVotes`. Se consideran autorizados ya que fueron creados a través de la API con una clave de API.
+Ten en cuenta que los votos anónimos aparecerán en la lista `appliedAuthorizedVotes`. Se consideran autorizados ya que fueron creados a través de la API con una clave de API.
 
-[inline-code-attrs-start title = 'Estructura de Solicitud de Votes para Usuario'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la solicitud de votos por usuario'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -32,17 +33,17 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estructura de Respuesta de Votes para Usuario'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la respuesta de votos por usuario'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Incluido en caso de fallo. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'invalid-user-id'
-    /** Included on failure. **/
+    /** Incluido en caso de fallo. **/
     reason?: string
-    /** Authorized, verified votes, applied to their corresponding comments. **/
+    /** Votos autorizados y verificados, aplicados a sus comentarios correspondientes. **/
     appliedAuthorizedVotes: Vote[]
-    /** Votes pending verification, not yet applied to their corresponding comments. **/
+    /** Votos pendientes de verificación, aún no aplicados a sus comentarios correspondientes. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]

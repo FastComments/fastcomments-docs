@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Ta ruta omogoča odstranitev `TenantUser` po id.
+Ta pot omogoča odstranitev `TenantUser` po id.
 
-Brisanje komentarjev uporabnika je možno preko poizvedbenega parametra `deleteComments`. Upoštevajte, da če je to true:
+Brisanje uporabnikovih komentarjev je mogoče prek parametra poizvedbe `deleteComments`. Upoštevajte, da če je ta true:
 
-1. Vsi komentarji uporabnika bodo takoj izbrisani.
-2. Vsi __child__ (sedaj osiroteli) komentarji bodo izbrisani ali anonimizirani glede na konfiguracijo strani, povezane z vsakim komentarjem. Na primer, če je thread deletion mode "anonymize", bodo odgovori ostali, komentatorjevi komentarji pa bodo anonimizirani. To velja samo, ko je `commentDeleteMode` nastavljeno na `Remove` (privzeta vrednost).
-3. Vrednost `creditsCost` postane `2`.
+1. Vsi komentarji uporabnika bodo izbrisani v živo.
+2. Vsi __podrejeni__ (zdaj osiroteli) komentarji bodo izbrisani ali anonimizirani glede na konfiguracijo strani, povezano s posameznim komentarjem. Na primer, če je način brisanja niti "anonymize", bodo odgovori ostali, uporabnikovi komentarji pa bodo anonimizirani. To velja samo, kadar je `commentDeleteMode` nastavljen na `Remove` (privzeta vrednost).
+3. `creditsCost` postane `10`.
 
 ### Anonimizirani komentarji
 
-Komentarje uporabnika lahko obdržite, vendar jih preprosto anonimizirate tako, da nastavite `commentDeleteMode=1`.
+Komentarje uporabnika lahko ohranite in jih preprosto anonimizirate z nastavitvijo `commentDeleteMode=1`.
 
-Če so komentarji uporabnika anonimizirani, se naslednje vrednosti nastavijo na null:
+Če so komentarji uporabnika anonimizirani, so naslednje vrednosti nastavljene na null:
 
     - commenterName
     - commenterEmail
@@ -22,31 +22,31 @@ Komentarje uporabnika lahko obdržite, vendar jih preprosto anonimizirate tako, 
     - mentions
     - badges
 
-`isDeleted` and `isDeletedUser` sta nastavljena na `true`.
+`isDeleted` in `isDeletedUser` sta nastavljena na `true`.
 
-Pri upodabljanju bo komentarni pripomoček za ime uporabnika uporabil `DELETED_USER_PLACEHOLDER` (privzeto: "[deleted]") in `DELETED_CONTENT_PLACEHOLDER` za vsebino komentarja. To je mogoče prilagoditi prek uporabniškega vmesnika za prilagajanje widgeta.
+Pri izrisu uporabniški vidget komentarjev uporabi `DELETED_USER_PLACEHOLDER` (privzeto: "[deleted]") za ime uporabnika in `DELETED_CONTENT_PLACEHOLDER` za komentar. Te vrednosti je mogoče prilagoditi prek uporabniškega vmesnika za prilagoditev vidgetov.
 
 ### Primeri
 
-[inline-code-attrs-start title = 'Primer cURL za odstranitev TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL zahtevka za odstranitev TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahteve za odstranitev TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahtevka za odstranitev TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum TenantUserCommentDeleteMode {
-    Remove = 0, // privzeto
+    Remove = 0, // default
     Anonymize = 1
 }
 
 interface TenantUserDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** To lahko nastavite na true, da prav tako izbrišete komentarje uporabnika. To bo podvojilo strošek kreditov. **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** To lahko nastavite po želji, da določite, kako ravnati s komentarji uporabnika. **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: TenantUserCommentDeleteMode
 }
 [inline-code-end]
@@ -55,9 +55,9 @@ interface TenantUserDeleteQueryParams {
 [inline-code-start]
 interface TenantUserDeleteResponse {
     status: 'success' | 'failed'
-    /** Vključeno ob neuspehu. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'not-found' | 'unauthorized'
-    /** Vključeno ob neuspehu. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

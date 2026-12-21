@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מספק הסרה של משתמש SSO יחיד לפי המזהה שלו.
+מסלול זה מאפשר הסרה של משתמש SSO בודד לפי המזהה שלו.
 
-שים לב שטעינת ווידג'ט התגובות שוב עם מטען עבור משתמש זה פשוט תיצור מחדש את המשתמש בצורה חלקה.
+שימו לב שטעינה מחדש של ווידג'ט התגובות עם payload עבור משתמש זה תיצור את המשתמש מחדש בצורה חלקה.
 
-מחיקת התגובות של המשתמש אפשרית באמצעות פרמטר השאילתה `deleteComments`. שים לב שאם זה true:
+מחיקת התגובות של המשתמש אפשרית באמצעות פרמטר השאילתה `deleteComments`. שימו לב שאם ערכו true:
 
 1. כל התגובות של המשתמש יימחקו בזמן אמת.
-2. כל התגובות __ילדים__ (עכשיו יתומות) יימחקו או יאונמו בהתבסס על קונפיגורציית העמוד המשויכת לכל תגובה. לדוגמה אם מצב מחיקת שרשור הוא "anonymize", אז תשובות יישארו, ותגובות המשתמש יאונמו. זה חל רק כאשר `commentDeleteMode` הוא `Remove` (ערך ברירת המחדל).
+2. כל התגובות ה__צאצאות__ (שהפכו כעת ליתומות) יימחקו או יוסרו מזיהוי בהתאם להגדרות העמוד המשויך לכל תגובה. לדוגמה, אם מצב מחיקת השרשור הוא "anonymize", התשובות יישארו, והתגובות של המשתמש יוסרו מזיהוי. הדבר חל רק כאשר `commentDeleteMode` הוא `Remove` (ערך ברירת המחדל).
 3. ה-`creditsCost` הופך ל-`2`.
 
-### תגובות מאונמות
+### תגובות אנונימיות
 
-אתה יכול לשמור את התגובות של המשתמש אבל פשוט לאנונם אותן על ידי הגדרת `commentDeleteMode=1`.
+ניתן לשמור על התגובות של המשתמש אך להסיר מהן זיהוי על ידי הגדרת `commentDeleteMode=1`.
 
-אם התגובות של המשתמש מאונמות אז הערכים הבאים מוגדרים ל-null:
+אם התגובות של המשתמש הוסרו מזיהוי, הערכים הבאים יוגדרו כ-null:
 
     - commenterName
     - commenterEmail
@@ -24,9 +24,9 @@
     - mentions
     - badges
 
-`isDeleted` ו-`isDeletedUser` מוגדרים ל-`true`.
+`isDeleted` ו-`isDeletedUser` יוגדרו כ-`true`.
 
-בעת רינדור, ווידג'ט התגובות ישתמש ב-`DELETED_USER_PLACEHOLDER` (ברירת מחדל: "[deleted]") לשם המשתמש ו-`DELETED_CONTENT_PLACEHOLDER` לתגובה. ניתן להתאים אישית אלה דרך ממשק המשתמש של התאמת הווידג'ט.
+בעת הצגה, הווידג'ט ישתמש ב-`DELETED_USER_PLACEHOLDER` (ברירת מחדל: "[deleted]") עבור שם המשתמש וב-`DELETED_CONTENT_PLACEHOLDER` עבור התגובה. ניתן להתאים אישית אלה באמצעות ממשק ההתאמה האישית של הווידג'ט.
 
 ### דוגמאות
 
@@ -53,7 +53,7 @@ interface SSOUsersDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת הסרת SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת הסרת SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'

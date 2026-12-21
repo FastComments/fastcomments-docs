@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 Ovde se vrši agregacija rezultata.
 
@@ -28,7 +28,7 @@ interface QuestionResultsAggregationResult {
 
 Evo parametara upita dostupnih za agregaciju:
 
-[inline-code-attrs-start title = 'Struktura QuestionResultsAggregation zahteva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahteva QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -48,7 +48,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 
 Evo primera zahteva:
 
-[inline-code-attrs-start title = 'Primer agregacije rezultata pitanja'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer agregacije QuestionResultsAggregation'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
@@ -56,7 +56,7 @@ curl --request GET \
 
 Primer odgovora:
 
-[inline-code-attrs-start title = 'Primer odgovora agregacije rezultata pitanja'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer odgovora agregacije QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,7 +78,7 @@ Primer odgovora:
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora agregacije rezultata pitanja'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora agregacije QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
@@ -95,8 +95,8 @@ interface QuestionResultsAggregationResponse {
 - U slučaju promašaja keša, agregacija generalno traje pet sekundi po milionu rezultata.
 - U suprotnom, zahtevi su konstantnog vremena izvršavanja.
 
-### Napomene o keširanju i trošku
+### Napomene o keširanju i ceni
 
-- Kada je naveden `forceRecalculate`, trošak je uvek `10`, umesto uobičajenog `2`.
-- Ako keš istekne i podaci se ponovo izračunaju, trošak je i dalje konstantan `2` ako `forceRecalculate` nije naveden. Keš ističe na osnovu veličine agregiranog skupa podataka (može varirati između 30 sekundi i 5 minuta).
+- Kada je naveden `forceRecalculate`, cena je uvek `10`, umesto uobičajenih `2`.
+- Ako keš istekne i podaci se ponovo izračunaju, cena je i dalje konstantnih `2` ako `forceRecalculate` nije naveden. Keš ističe na osnovu veličine agregiranog skupa podataka (može varirati između 30 sekundi i 5 minuta).
 - Ovo je kako bi se podstaklo korišćenje keša.

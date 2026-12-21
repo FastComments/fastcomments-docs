@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Тук се извършва агрегирането на резултати.
+Тук се извършва агрегирането на резултатите.
 
-Структурата на отговора за агрегиране е следната:
+Структурата на отговора при агрегиране е следната:
 
 [inline-code-attrs-start title = 'Структура на QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,7 +28,7 @@ interface QuestionResultsAggregationResult {
 
 Ето наличните параметри на заявката за агрегиране:
 
-[inline-code-attrs-start title = 'Структура на заявката за QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -90,13 +90,13 @@ interface QuestionResultsAggregationResponse {
 }
 [inline-code-end]
 
-### Бележки за производителност
+### Бележки за производителността
 
-- При пропуск на кеша агрегациите обикновено отнемат пет секунди на милион резултата.
-- В противен случай заявките са с константно време.
+- При пропуск в кеша агрегирането обикновено отнема около пет секунди на милион резултата.
+- В противен случай заявките са с постоянно време.
 
-### Бележки за кеширане и цена
+### Бележки за кеширането и разходите
 
-- Когато е указано `forceRecalculate`, цената винаги е `10` вместо нормалните `2`.
-- Ако кешът изтече и данните се преизчисляват, цената все още е константа `2`, ако `forceRecalculate` не е указано. Кешът изтича въз основа на размера на агрегирания набор от данни (може да варира между 30 секунди и 5 минути).
-- Това е за да се стимулира използването на кеша.
+- Когато е указан `forceRecalculate`, разходът винаги е `10`, вместо нормалните `2`.
+- Ако кешът изтече и данните бъдат преизчислени, разходът остава постоянен `2`, ако `forceRecalculate` не е указан. Кешът изтича в зависимост от размера на агрегираните данни (може да варира между 30 секунди и 5 минути).
+- Това е с цел стимулиране на използването на кеша.

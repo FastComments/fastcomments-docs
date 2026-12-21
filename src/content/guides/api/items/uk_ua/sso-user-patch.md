@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Цей маршрут дозволяє оновити одного SSO-користувача.
+Цей маршрут надає можливість оновити одного SSO-користувача.
 
-[inline-code-attrs-start title = 'Приклад cURL-запиту оновлення SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL-запиту для оновлення SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PATCH \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -12,12 +12,12 @@ curl --request PATCH \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура запиту на оновлення SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура запиту оновлення SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Якщо змінено email або username, ви можете встановити це в true, щоб також оновити коментарі користувача. Це подвоїть вартість у кредитах. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -26,10 +26,10 @@ interface SSOUserPatchQueryParams {
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
-    /** Включається у разі невдачі. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
-    /** Включається у разі невдачі. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // Ми повертаємо повністю оновленого користувача у разі успіху.
+    user?: SSOUser; // We return the complete updated user on success.
 }
 [inline-code-end]

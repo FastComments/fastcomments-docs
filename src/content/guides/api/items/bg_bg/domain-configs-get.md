@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/domain-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Този API предоставя възможност за извличане на всички обекти `DomainConfig` за tenant.
+Този API предоставя възможността да извлечете всички `DomainConfig` обекти за даден tenant.
 
-[inline-code-attrs-start title = 'Пример за GET на DomainConfig с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Цената се базира на броя на върнатите domain конфигурации — `1 кредит на 1000` върнати конфигурации, с минимум `1`.
+
+[inline-code-attrs-start title = 'Пример за DomainConfig GET cURL заявка'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/domain-configs?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на заявката за GET на DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на DomainConfig GET заявката'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsRequestQueryParams {
     tenantId: string
@@ -16,7 +18,7 @@ interface GetDomainConfigsRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговора за GET на DomainConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на DomainConfig GET отговора'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface GetDomainConfigsResponse {
     status: 'success' | 'failed'

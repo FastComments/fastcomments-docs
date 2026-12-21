@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή παρέχει τη δυνατότητα ενημέρωσης ενός μόνου `TenantUser`.
+Αυτή η διαδρομή παρέχει τη δυνατότητα ενημέρωσης ενός μεμονωμένου `TenantUser`.
 
-Η ενημέρωση ενός `TenantUser` έχει τους ακόλουθους περιορισμούς:
+Η ενημέρωση ενός `TenantUser` έχει τους εξής περιορισμούς:
 
-- Η `signUpDate` δεν μπορεί να είναι στο μέλλον.
-- Η `locale` πρέπει να είναι στη λίστα των [Υποστηριζόμενων Τοπικών Ρυθμίσεων](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- Το `username` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό είναι πρόβλημα, προτείνουμε να χρησιμοποιήσετε SSO αντί αυτού.
-- Το `email` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό είναι πρόβλημα, προτείνουμε να χρησιμοποιήσετε SSO αντί αυτού.
+- Το `signUpDate` δεν μπορεί να βρίσκεται στο μέλλον.
+- Το `locale` πρέπει να ανήκει στη λίστα των [Υποστηριζόμενων Τοπικών Ρυθμίσεων](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- Το `username` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό αποτελεί πρόβλημα, προτείνουμε τη χρήση SSO.
+- Το `email` πρέπει να είναι μοναδικό σε όλο το FastComments.com. Αν αυτό αποτελεί πρόβλημα, προτείνουμε τη χρήση SSO.
 - Δεν μπορείτε να ενημερώσετε το `tenantId` ενός χρήστη.
 
-Μπορούμε να δημιουργήσουμε έναν `TenantUser` ως εξής
+Μπορούμε να δημιουργήσουμε ένα `TenantUser` ως εξής
 
-[inline-code-attrs-start title = 'Ενημέρωση TenantUser cURL Παράδειγμα'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL ενημέρωσης TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PATCH \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -23,7 +23,7 @@ curl --request PATCH \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Ενημέρωσης TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή αιτήματος ενημέρωσης TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPatchQueryParams {
     tenantId: string
@@ -33,7 +33,7 @@ interface TenantUserPatchQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Ενημέρωσης TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απάντησης ενημέρωσης TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPatchResponse {
     status: 'success' | 'failed'

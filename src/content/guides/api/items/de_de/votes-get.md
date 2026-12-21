@@ -1,16 +1,18 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Abstimmungen müssen nach `urlId` abgerufen werden.
+Votes müssen über `urlId` abgerufen werden.
 
-### Arten von Abstimmungen
+Die Kosten basieren auf der Anzahl der zurückgegebenen Votes, mit `1 Credit pro 1000` zurückgegebenen Votes und einem Minimum von `1`.
 
-Es gibt drei Arten von Abstimmungen:
+### Arten von Votes
 
-- Authentifizierte Abstimmungen, die auf den entsprechenden Kommentar angewendet werden. Diese können Sie über diese API erstellen.
-- Authentifizierte Abstimmungen, die auf Verifizierung **warten**, und daher noch nicht auf den Kommentar angewendet wurden. Diese werden erstellt, wenn ein Benutzer den FastComments.com-*Login-zum-Abstimmen*-Mechanismus verwendet.
-- Anonyme Abstimmungen, die auf den entsprechenden Kommentar angewendet werden. Diese werden zusammen mit anonymen Kommentaren erstellt.
+Es gibt drei Arten von Votes:
 
-Diese werden in separaten Listen in der API zurückgegeben, um Verwirrung zu vermeiden.
+- Authentifizierte Votes, die dem entsprechenden Kommentar zugewiesen werden. Diese können über diese API erstellt werden.
+- Authentifizierte Votes, deren Verifizierung **aussteht** und die daher dem Kommentar noch nicht zugewiesen sind. Diese werden erstellt, wenn ein Benutzer den *Login zum Abstimmen*-Mechanismus von FastComments.com verwendet.
+- Anonyme Votes, die dem entsprechenden Kommentar zugewiesen werden. Diese werden zusammen mit dem anonymen Kommentieren erstellt.
+
+Diese werden in der API in separaten Listen zurückgegeben, um Verwirrung zu vermeiden.
 
 [inline-code-attrs-start title = 'Votes cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -44,8 +46,8 @@ interface VotesResponse {
 }
 [inline-code-end]
 
-#### Hinweise zu anonymen Abstimmungen
+#### Hinweise zu anonymen Votes
 
-Beachten Sie, dass anonyme Abstimmungen, die über diese API erstellt werden, in der `appliedAuthorizedVotes`-Liste erscheinen. Sie gelten als autorisiert, da sie über die API mit einem API-Schlüssel erstellt wurden.
+Beachten Sie, dass anonyme Votes, die über diese API erstellt wurden, in der Liste `appliedAuthorizedVotes` erscheinen. Sie gelten als autorisiert, da sie über die API mit einem API-Schlüssel erstellt wurden.
 
-Die `appliedAnonymousVotes`-Struktur ist für Abstimmungen, die ohne E-Mail, API-Schlüssel usw. erstellt wurden.
+Die Struktur `appliedAnonymousVotes` ist für Votes, die ohne E-Mail, API-Schlüssel usw. erstellt wurden.

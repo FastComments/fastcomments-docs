@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Deze route retourneert SSO-gebruikers in pagina's van `100`. Paginering wordt geregeld met de parameter `skip`. Gebruikers worden gesorteerd op hun `signUpDate` en `id`.
+Dit endpoint retourneert SSO-gebruikers in pagina's van `100`. Paginering wordt verzorgd door de `skip` parameter. Gebruikers worden gesorteerd op hun `signUpDate` en `id`.
+
+De kosten zijn gebaseerd op het aantal geretourneerde SSO-gebruikers, met een kostprijs van `1 credit per 30` geretourneerde SSO-gebruikers, met een minimum van `1`.
 
 [inline-code-attrs-start title = 'SSOUsers cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,13 +19,13 @@ interface SSOUsersRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUsers Responsstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUsers Antwoordstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij een fout. **/
+    /** Inbegrepen bij fout. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Opgenomen bij een fout. **/
+    /** Inbegrepen bij fout. **/
     reason?: string
     users: SSOUser[]
 }

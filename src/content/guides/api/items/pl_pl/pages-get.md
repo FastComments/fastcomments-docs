@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Obecnie możesz pobrać tylko wszystkie strony (lub pojedynczą stronę przez `/by-url-id`) powiązane z Twoim kontem. Jeśli potrzebujesz bardziej szczegółowego wyszukiwania, [skontaktuj się z nami](https://fastcomments.com/auth/my-account/help).
+
+Koszt zależy od liczby zwróconych stron i wynosi `1 kredyt za każde 1000` zwróconych stron, z minimum `1`.
 
 Ten endpoint zwraca wszystkie strony w jednej odpowiedzi, bez paginacji. Jeśli potrzebujesz liczby komentarzy dla wielu stron, na przykład aby wyświetlić je na liście artykułów, użyj zamiast tego
 [endpointu zbiorczego liczenia komentarzy](/guide-comment-count-widgets.html#comment-count-apis): zwraca on liczby dla maksymalnie 2 000 wartości `urlId` w jednym wywołaniu i nie zużywa kredytów API.
@@ -33,4 +35,4 @@ interface PagesResponse {
 
 #### Przydatna wskazówka
 
-API `Comment` wymaga `urlId`. Możesz najpierw wywołać API `Pages`, aby zobaczyć, jak wyglądają wartości `urlId` dostępne dla Ciebie.
+API `Comment` wymaga `urlId`. Możesz najpierw wywołać API `Pages`, aby zobaczyć, jak wyglądają dostępne dla Ciebie wartości `urlId`.

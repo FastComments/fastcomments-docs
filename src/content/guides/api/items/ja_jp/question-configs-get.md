@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは一度に最大100件の `QuestionConfig` オブジェクトをページネートで返します。コストは100件ごとに1です。これらは
-`question` フィールド（質問テキスト）で昇順にソートされます。
+このルートは、最大1000件の `QuestionConfig` オブジェクトを一度に返し、ページネーションに対応しています。コストは100オブジェクトごとに1です。質問テキストの昇順(`question` フィールド)でソートされています。
 
 [inline-code-attrs-start title = 'QuestionConfig の例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,7 +13,7 @@ curl --request GET \
 interface QuestionConfigRequestByIdQueryParams {
     tenantId: string
     API_KEY: string
-    /** ページネーション用。0から始まります。 **/
+    /** ページネーション用。0から開始。 **/
     skip?: number
 }
 [inline-code-end]

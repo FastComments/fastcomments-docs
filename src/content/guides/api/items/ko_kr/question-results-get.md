@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-이 라우트는 한 번에 최대 1000개의 `QuestionResults` 객체를 페이지네이션된 형태로 반환합니다. 비용은 100개당 1입니다. 결과는 `createdAt` 기준 오름차순으로 정렬됩니다. 다양한 매개변수로 필터링할 수 있습니다.
+이 라우트는 한 번에 최대 1000개의 `QuestionResults` 객체를 페이지네이션 형태로 반환합니다. 비용은 100개 객체당 1크레딧입니다. 결과는 `createdAt` 기준 오름차순으로 정렬됩니다. 다양한 파라미터로 필터링할 수 있습니다.
 
-[inline-code-attrs-start title = 'QuestionResults 예시'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResults 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results?tenantId=demo&API_KEY=DEMO_API_SECRET'

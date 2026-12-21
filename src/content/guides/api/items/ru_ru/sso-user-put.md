@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот маршрут позволяет обновлять одного SSO-пользователя.
+Этот маршрут позволяет обновить одного SSO-пользователя.
 
 [inline-code-attrs-start title = 'Пример cURL-запроса обновления SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -22,19 +22,19 @@ curl --request PUT \
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** Если изменяется email или username, вы можете установить это в true, чтобы также обновить комментарии пользователя. Это удвоит стоимость в кредитах. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа при обновлении SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура ответа обновления SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-exists'
-    /** Включается при ошибке. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // Мы возвращаем обновлённого пользователя при успешном запросе.
+    user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]

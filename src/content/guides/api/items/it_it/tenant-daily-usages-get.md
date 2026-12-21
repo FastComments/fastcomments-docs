@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Questa rotta consente di cercare l'utilizzo di un tenant per anno, mese e giorno. È possibile restituire fino a 365 oggetti e il costo è di 1 credito API ogni 10 oggetti.
 
-Gli oggetti della risposta sono ordinati per data di creazione (dal più vecchio al più recente).
+Gli oggetti di risposta sono ordinati per data di creazione (dal più vecchio al più recente).
 
 [inline-code-attrs-start title = 'Esempio cURL di ricerca TenantDailyUsage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

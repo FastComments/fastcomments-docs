@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Şu anda yalnızca hesabınızla ilişkili tüm sayfaları (veya `/by-url-id` üzerinden tek bir sayfayı) getirebilirsiniz. Daha ayrıntılı arama isterseniz, [bize ulaşın](https://fastcomments.com/auth/my-account/help).
 
-Bu uç nokta, sayfalama olmadan her sayfayı tek bir yanıtta döndürür. Örneğin bir makale listesinde göstermek üzere birçok sayfa için yorum sayılarına ihtiyacınız varsa, bunun yerine [toplu yorum sayısı uç noktasını](/guide-comment-count-widgets.html#comment-count-apis) kullanın: tek bir çağrıda 2.000 adede kadar `urlId` değeri için sayıları döndürür ve API kredisi kullanmaz.
+Maliyet, döndürülen sayfa sayısına bağlıdır; döndürülen her `1000 sayfa` için `1 kredi` olmak üzere, minimum `1` kredi üzerinden ücretlendirilir.
+
+Bu uç nokta, sayfalama olmadan her sayfayı tek bir yanıtta döndürür. Birçok sayfa için yorum sayısına ihtiyacınız varsa, örneğin bunları bir makale listesinde göstermek isterseniz, bunun yerine [toplu yorum sayısı uç noktasını](/guide-comment-count-widgets.html#comment-count-apis) kullanın: tek bir çağrıda 2.000 adede kadar `urlId` değeri için sayıları döndürür ve API kredisi kullanmaz.
 
 [inline-code-attrs-start title = 'Sayfalar cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -22,9 +24,9 @@ interface PagesRequestQueryParams {
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     pages: Page[]
 }

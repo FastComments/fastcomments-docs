@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-결과와 댓글을 결합하는 기능이 제공되는 엔드포인트입니다. 예를 들어 제품에 대한 "최근 긍정 및 부정 댓글" 차트를 만드는 데 유용합니다.
+여기서는 결과와 댓글을 결합합니다. 예를 들어, 제품에 대한 "최근 긍정적 및 부정적 댓글" 차트를 만드는 데 유용합니다.
 
-값의 범위(포함), 하나 이상의 질문, 그리고 시작 날짜(포함)로 검색할 수 있습니다.
+범위 값(포함), 하나 이상의 질문, 그리고 시작 날짜(포함)를 통해 검색할 수 있습니다.
 
 응답 구조는 다음과 같습니다:
 
@@ -27,20 +27,20 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** 이 데이터가 계산된 시점을 나타내는 날짜 문자열입니다(캐시에서 제공될 수 있음). **/
+    /** 이 데이터가 계산된 날짜를 나타내는 날짜 문자열입니다. 캐시에서 가져올 수 있기 때문입니다. **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-다음은 집계를 위한 쿼리 매개변수입니다:
+집계에 사용할 수 있는 쿼리 매개변수는 다음과 같습니다:
 
 [inline-code-attrs-start title = 'QuestionResultsCombineComments 요청 구조'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 하나 이상의 질문에 대해 결과를 집계할 수 있습니다. **/
+    /** 하나 이상의 질문에 대한 결과를 집계할 수 있습니다. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -51,17 +51,17 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-다음은 예시 요청입니다:
+요청 예시는 다음과 같습니다:
 
-[inline-code-attrs-start title = 'QuestionResultsCombineComments 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsCombineComments 예시'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation/combine/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id&minValue=5&maxValue=10'
 [inline-code-end]
 
-다음은 예시 응답입니다:
+응답 예시:
 
-[inline-code-attrs-start title = 'QuestionResultsCombineComments 응답 예제'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsCombineComments 응답 예시'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "createdAt": "2023-08-30T00:00:00.000Z",
@@ -108,8 +108,8 @@ interface QuestionResultsCombineCommentsResponse {
 }
 [inline-code-end]
 
-### 캐싱 및 비용 관련 주의사항
+### 캐싱 및 비용 참고 사항
 
-- `forceRecalculate`가 지정된 경우 비용은 일반적인 `2` 대신 항상 `10`입니다.
-- 캐시가 만료되어 데이터가 재계산되는 경우에도, `forceRecalculate`가 지정되지 않았다면 비용은 여전히 고정된 `2`입니다.
-- 이는 캐시 사용을 장려하기 위한 조치입니다.
+- `forceRecalculate`가 지정되면 비용은 일반적인 `2` 대신 항상 `10`입니다.
+- 캐시가 만료되어 데이터가 재계산되는 경우, `forceRecalculate`가 지정되지 않았다면 비용은 여전히 고정된 `2`입니다.
+- 이는 캐시 사용을 장려하기 위한 것입니다.

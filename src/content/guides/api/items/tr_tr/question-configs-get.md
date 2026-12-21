@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota sayfalandırılmış şekilde tek seferde en fazla 100 `QuestionConfig` nesnesi döndürür. Maliyet 100 nesne başına 1'dir. Bunlar
-soru metnine göre artan sırada sıralanırlar (`question` alanı).
+Bu rota, bir seferde sayfalanmış şekilde en fazla 1000 `QuestionConfig` nesnesi döndürür. Maliyet, her 100 nesne için 1 kredidir. Nesneler, soru metnine göre artan şekilde sıralanır (`question` alanı).
 
 [inline-code-attrs-start title = 'QuestionConfig Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

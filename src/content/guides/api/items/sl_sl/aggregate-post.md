@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta API agregira dokumente tako, da jih združi (če je podan groupBy) in uporabi več operacij.
+Ta API agregira dokumente z njihovim združevanjem (če je podan groupBy) in uporabo več operacij.
 Podprte so različne operacije (npr. sum, countDistinct, avg itd.).
 
-Strošek je **spremenljiv**. Vsakih 500 pregledanih objektov stane 1 API kredit.
+Strošek je **spremenljiv**. Vsakih 500 prebranih objektov stane 1 API kredit.
 
-Privzeto je največja dovoljena poraba pomnilnika na klic API 64 MB, privzeto pa lahko hkrati teče samo ena agregacija. Če pošljete več
-agregacij hkrati, bodo postavljene v čakalno vrsto in izvršene v vrstnem redu pošiljanja. Čakanje na obdelavo v čakalni vrsti traja največ 60 sekund, po tem
-poizvedba poteče. Posamezne agregacije se lahko izvršujejo do 5 minut.
+Privzeta največja dovoljena poraba pomnilnika na API klic je 64MB, privzeto pa lahko hkrati teče samo ena agregacija. Če oddate več
+agregacij hkrati, bodo postavljene v vrsto in izvedene v vrstnem redu oddaje. Čakajoče agregacije počakajo največ 60 sekund, po tem
+zahteva časovno poteče. Posamezna agregacija lahko teče do 5 minut.
 
-Če imate upravljane najemnike (managed tenants), lahko v enem klicu agregirate vire vseh otroških najemnikov tako, da pošljete query parameter `parentTenantId`.
+Če imate upravljane najemnike (managed tenants), lahko v enem klicu agregirate vse vire podrejenih najemnikov, tako da podate query parameter `parentTenantId`.
 
 ## Primeri
 
-### Primer: Štetje edinstvenih vrednosti
+### Primer: Štetje unikatnih vrednosti
 
-[inline-code-attrs-start title = 'Primer cURL: Štetje edinstvenih vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za štetje unikatnih vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Odgovor: Štetje edinstvenih vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na štetje unikatnih vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Primer: Štetje različnih
+### Primer: Štetje različnih vrednosti
 
-[inline-code-attrs-start title = 'Primer cURL: Štetje različnih vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za štetje različnih vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -64,9 +64,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Štetje različnih vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na štetje različnih vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -80,9 +80,9 @@ Odgovor:
 }
 [inline-code-end]
 
-### Primer: Seštevek vrednosti več polj
+### Primer: Vsota vrednosti več polj
 
-[inline-code-attrs-start title = 'Primer cURL: Seštevek vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za vsoto vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -93,9 +93,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Seštevek vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na vsoto vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -109,9 +109,9 @@ Odgovor:
 }
 [inline-code-end]
 
-### Primer: Povprečne vrednosti več polj
+### Primer: Povprečje vrednosti več polj
 
-[inline-code-attrs-start title = 'Primer cURL: Povprečne vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za povprečje vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -122,9 +122,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Povprečne vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na povprečje vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -138,9 +138,9 @@ Odgovor:
 }
 [inline-code-end]
 
-### Primer: Minimalne/maksimalne vrednosti več polj
+### Primer: Min/Max vrednosti več polj
 
-[inline-code-attrs-start title = 'Primer cURL: Minimalne/maksimalne vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za min/max vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -153,9 +153,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Minimalne/maksimalne vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na min/max vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -173,7 +173,7 @@ Odgovor:
 
 ### Primer: Štetje unikatnih vrednosti več polj
 
-[inline-code-attrs-start title = 'Primer cURL: Štetje edinstvenih vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za štetje unikatnih vrednosti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -184,9 +184,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Štetje edinstvenih vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na štetje unikatnih vrednosti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -211,7 +211,7 @@ Odgovor:
 
 ### Primer: Primer ustvarjanja poizvedbe
 
-[inline-code-attrs-start title = 'Primer cURL: Ustvarjanje poizvedbe'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za ustvarjanje poizvedbe'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -226,9 +226,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Ustvarjanje poizvedbe'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na ustvarjanje poizvedbe'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -244,7 +244,7 @@ Odgovor:
 
 ### Primer: Štetje komentarjev, ki čakajo na pregled
 
-[inline-code-attrs-start title = 'Primer cURL: Štetje komentarjev, ki čakajo na pregled'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za štetje komentarjev, ki čakajo na pregled'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -257,9 +257,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Štetje komentarjev, ki čakajo na pregled'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na štetje komentarjev, ki čakajo na pregled'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -272,7 +272,7 @@ Odgovor:
 
 ### Primer: Razčlenitev odobrenih, pregledanih in spam komentarjev
 
-[inline-code-attrs-start title = 'Primer cURL: Razčlenitev komentarjev'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za razčlenitev komentarjev'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -284,9 +284,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Odgovor:
+Odziv:
 
-[inline-code-attrs-start title = 'Odgovor: Razčlenitev komentarjev'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Odziv na razčlenitev komentarjev'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,17 +303,17 @@ Odgovor:
 
 ### Strukture
 
-[inline-code-attrs-start title = 'Struktura zahteve za agregacijo'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahteve Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
 /** Operacija, ki bo uporabljena na polju */
 export interface AggregationOperation {
-    /** Polje, na katerem se bo izvajala operacija */
+    /** Polje, na katerem se izvede operacija */
     field: string;
     /** Vrsta operacije */
     op: AggregationOpType;
-    /** Izbiren vzdevek (alias) za izhod; če ni naveden, se izračuna privzeti vzdevek */
+    /** Neobvezen alias za izhod; če ni podan, se izračuna privzeti alias */
     alias?: string;
     expandArray?: boolean;
 }
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora za agregacijo'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odziva Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

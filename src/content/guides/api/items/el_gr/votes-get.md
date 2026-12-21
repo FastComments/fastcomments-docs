@@ -1,24 +1,26 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Οι ψήφοι πρέπει να ανακτηθούν κατά `urlId`.
+Οι ψήφοι πρέπει να ανακτώνται μέσω `urlId`.
+
+Το κόστος βασίζεται στον αριθμό των ψήφων που επιστρέφονται, με κόστος `1 credit per 1000` ψήφους που επιστρέφονται, με ελάχιστο `1`.
 
 ### Τύποι Ψήφων
 
 Υπάρχουν τρεις τύποι ψήφων:
 
-- Επαληθευμένες Ψήφοι, που εφαρμόζονται στο αντίστοιχο σχόλιο. Μπορείτε να τις δημιουργήσετε μέσω αυτού του API.
-- Επαληθευμένες Ψήφοι, που **αναμένουν** επαλήθευση, και επομένως δεν έχουν ακόμα εφαρμοστεί στο σχόλιο. Αυτές δημιουργούνται όταν ένας χρήστης χρησιμοποιεί τον μηχανισμό *σύνδεση για ψηφοφορία* του FastComments.com.
-- Ανώνυμες Ψήφοι, που εφαρμόζονται στο αντίστοιχο σχόλιο. Αυτές δημιουργούνται μαζί με τα ανώνυμα σχόλια.
+- Πιστοποιημένες ψήφοι (Authenticated Votes), οι οποίες εφαρμόζονται στο αντίστοιχο σχόλιο. Μπορείτε να τις δημιουργήσετε μέσω αυτού του API.
+- Πιστοποιημένες ψήφοι (Authenticated Votes), οι οποίες είναι **σε εκκρεμότητα** επαλήθευσης και επομένως δεν έχουν ακόμη εφαρμοστεί στο σχόλιο. Αυτές δημιουργούνται όταν ένας χρήστης χρησιμοποιεί τον μηχανισμό *login to vote* του FastComments.com.
+- Ανώνυμες ψήφοι (Anonymous Votes), οι οποίες εφαρμόζονται στο αντίστοιχο σχόλιο. Αυτές δημιουργούνται μαζί με τα ανώνυμα σχόλια.
 
-Αυτές επιστρέφονται σε ξεχωριστές λίστες στο API για μείωση της σύγχυσης.
+Αυτές επιστρέφονται σε ξεχωριστές λίστες στο API για τη μείωση της σύγχυσης.
 
-[inline-code-attrs-start title = 'Votes cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL για ψήφους'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Votes'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή αιτήματος ψήφων'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesRequestQueryParams {
     tenantId: string
@@ -27,25 +29,25 @@ interface VotesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Votes'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απάντησης ψήφων'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     reason?: string
-    /** Authorized, verified votes, applied to their corresponding comments. **/
+    /** Εξουσιοδοτημένες, επαληθευμένες ψήφοι, εφαρμοσμένες στα αντίστοιχα σχόλιά τους. **/
     appliedAuthorizedVotes: Vote[]
-    /** Anonymous votes, applied to their corresponding comments. **/
+    /** Ανώνυμες ψήφοι, εφαρμοσμένες στα αντίστοιχα σχόλιά τους. **/
     appliedAnonymousVotes: Vote[]
-    /** Votes pending verification, not yet applied to their corresponding comments. **/
+    /** Ψήφοι σε εκκρεμότητα επαλήθευσης, που δεν έχουν ακόμη εφαρμοστεί στα αντίστοιχα σχόλιά τους. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
-#### Σημειώσεις Ανώνυμων Ψήφων
+#### Σημειώσεις για τις ανώνυμες ψήφους
 
-Σημειώστε ότι οι ανώνυμες ψήφοι που δημιουργήθηκαν μέσω αυτού του API θα εμφανιστούν στη λίστα `appliedAuthorizedVotes`. Θεωρούνται εξουσιοδοτημένες αφού δημιουργήθηκαν μέσω του API με κλειδί API.
+Σημειώστε ότι οι ανώνυμες ψήφοι που δημιουργούνται μέσω αυτού του API θα εμφανίζονται στη λίστα `appliedAuthorizedVotes`. Θεωρούνται εξουσιοδοτημένες αφού δημιουργήθηκαν μέσω του API με κλειδί API.
 
-Η δομή `appliedAnonymousVotes` είναι για ψήφους που δημιουργήθηκαν χωρίς email, κλειδί API, κλπ.
+Η δομή `appliedAnonymousVotes` προορίζεται για ψήφους που δημιουργήθηκαν χωρίς email, κλειδί API κ.λπ.

@@ -1,14 +1,18 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Ovaj API se koristi za preuzimanje komentara za prikaz korisniku. Na primer, automatski filtrira
 neodobrene komentare i spam.
+
+Cena se zasniva na broju vraćenih komentara, i iznosi `1 kredit na 30` vraćenih komentara, sa minimumom od `1`.
+Zahtevi bez `urlId`, `userId` ili `hashTag` pretražuju ceo vaš tenant i koštaju `10x` više. Na primer, preuzimanje 150 komentara
+košta `5` kredita sa `urlId`, a `50` kredita samo sa `fromDate`.
 
 ### Paginacija
 
 Paginacija se može izvršiti na jedan od dva načina, u zavisnosti od zahteva za performansama i slučaja upotrebe:
 
 1. Najbrže: **Prethodno izračunata paginacija**:
-   1. tako FastComments radi kada koristite naše gotove vidžete i klijente.
+   1. tako radi FastComments kada koristite naše gotove vidžete i klijente.
    2. Klik na "next" jednostavno povećava broj stranice.
    3. Možete ovo zamisliti kao preuzimanje iz key-value skladišta.
    4. Na ovaj način, jednostavno definišite parametar `page` počevši od `0` i smer sortiranja kao `direction`.
@@ -18,26 +22,26 @@ Paginacija se može izvršiti na jedan od dva načina, u zavisnosti od zahteva z
    2. Podržan je i smer sortiranja `direction`.
    3. `limit` je ukupan broj koji se vraća nakon primene `skip`.
       - Primer: postavite `skip = 200, limit = 100` kada je `page size = 100` i `page = 2`.
-   4. Podređeni komentari se i dalje računaju u paginaciju. Ovo možete zaobići pomoću opcije `asTree`.
-      - Podređene komentare možete paginirati pomoću `limitChildren` i `skipChildren`.
-      - Dubinu vraćenih niti možete ograničiti pomoću `maxTreeDepth`.
+   4. Podređeni komentari se i dalje računaju u paginaciji. Ovo možete zaobići korišćenjem opcije `asTree`.
+      - Podređene komentare možete paginirati preko `limitChildren` i `skipChildren`.
+      - Dubinu vraćenih niti možete ograničiti preko `maxTreeDepth`.
 
 ### Niti (Threads)
 
-1. Kada koristite `Precalculated Pagination`, komentari su grupisani po *stranici* i komentari u nitima utiču na ukupnu stranicu.
+1. Kada koristite `Precalculated Pagination`, komentari su grupisani po *stranici* i komentari u nitima utiču na celu stranicu.
    1. Na ovaj način, niti se mogu odrediti na klijentu na osnovu `parentId`.
    2. Na primer, sa stranicom koja ima jedan komentar najvišeg nivoa i 29 odgovora, i postavljanjem `page=0` u API-ju - dobićete samo komentar najvišeg nivoa i 29 podređenih komentara.
 2. Kada koristite `Flexible Pagination`, možete definisati parametar `parentId`.
-   1. Postavite ovo na null da biste dobili samo komentare najvišeg nivoa.
-   2. Zatim, da biste pregledali niti, ponovo pozovite API i prosledite `parentId`.
-   3. Uobičajeno rešenje je da se napravi API poziv za komentare najvišeg nivoa, a zatim paralelni API pozivi za preuzimanje komentara podređenih elemenata svakog komentara.
-3. __NOVO od Feb 2023!__ Preuzimanje kao stablo korišćenjem `&asTree=true`.
-   1. Ovo možete zamisliti kao `Flexible Pagination as a Tree`.
-   2. Samo komentari najvišeg nivoa se računaju u paginaciju.
+   1. Postavite ga na null da biste dobili samo komentare najvišeg nivoa.
+   2. Zatim, da biste videli niti, ponovo pozovite API i prosledite `parentId`.
+   3. Uobičajeno rešenje je da se napravi API poziv za komentare najvišeg nivoa, a zatim paralelni API pozivi za komentare podređene svakom komentaru.
+3. __NOVO od Feb 2023!__ Preuzimanje u obliku stabla korišćenjem `&asTree=true`.
+   1. Možete ovo zamisliti kao `Flexible Pagination as a Tree`.
+   2. Samo komentari najvišeg nivoa se računaju u paginaciji.
    3. Postavite `parentId=null` da stablo počne od korena (morate postaviti `parentId`).
    4. Postavite `skip` i `limit` za paginaciju.
    5. Postavite `asTree` na `true`.
-   6. Cena u kreditima se povećava `2x`, jer naš backend u ovom scenariju mora da uradi mnogo više posla.
+   6. Cena u kreditima se povećava `2x`, jer naš backend mora da uradi mnogo više posla u ovom scenariju.
    7. Postavite `maxTreeDepth`, `limitChildren` i `skipChildren` po želji.
 
 ### Objašnjenje stabala
@@ -84,7 +88,7 @@ curl --request GET \
 
 ### Preuzimanje komentara kao stablo
 
-Moguće je dobiti komentare vraćene kao stablo, gde paginacija računa samo komentare najvišeg nivoa.
+Moguće je dobiti komentare u obliku stabla, gde paginacija računa samo komentare najvišeg nivoa.
 
 [inline-code-attrs-start title = 'Komentari kao stablo u kontekstu korisnika'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -104,13 +108,13 @@ Međutim, u vašem UI-ju možda treba da znate da li prikazati dugme "prikaži o
 svakom komentaru. Prilikom preuzimanja komentara kao stabla postoji svojstvo `hasChildren` koje se
 dodaje komentarima kada je primenljivo.
 
-### Preuzimanje komentara kao stablo, pretraga po heštegu
+### Preuzimanje komentara kao stablo, pretraga po hash tagu
 
-Moguće je pretraživati po heštegu korišćenjem API-ja, u okviru celog vašeg tenanta (ne ograničeno na jednu stranicu ili `urlId`).
+Moguće je pretraživati po hashtag-u korišćenjem API-ja, u celom vašem tenant-u (ne ograničeno na jednu stranicu ili `urlId`).
 
-U ovom primeru izostavljamo `urlId` i pretražujemo po više heštegova. API će vratiti samo komentare koji imaju sve tražene heštegove.
+U ovom primeru izostavljamo `urlId` i pretražujemo po više hashtag-ova. API će vratiti samo komentare koji imaju sve tražene hashtag-ove.
 
-[inline-code-attrs-start title = 'Komentari kao stablo u kontekstu korisnika, po heštegu'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Komentari kao stablo u kontekstu korisnika, po hash tagu'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&direction=MR&skip=20&limit=10&contextUserId=my-user-id&parentId=null&asTree=true&hashTag=TestTag&hashTag=OtherTestTag'
@@ -129,6 +133,10 @@ interface CommentsRequestQueryParams {
     userId?: string
     /** Use this to search by hashtag. To drill down to the intersection of multiple hashtags, do &hashTag=a&hashTag=b. **/
     hashTag?: string
+    /** Only return comments with a date at or after this time, in milliseconds since epoch. Without urlId, userId, or hashTag the credit cost is 10x. **/
+    fromDate?: number
+    /** Only return comments with a date at or before this time, in milliseconds since epoch. Without urlId, userId, or hashTag the credit cost is 10x. **/
+    toDate?: number
     /** The sort direction. Default is MR (Most Relevant). Other options are OF (Oldest First) and NF (Newest First). **/
     direction?: 'MR' | 'OF' | 'NF'
     /** Precalculated Pagination: The page to fetch, starting with 0. Pass -1 for all comments (up to 250). **/
@@ -179,7 +187,7 @@ Verovatno želite da koristite `Comment` API sa parametrom `urlId`. Prvo možete
 
 Za anonimno komentiranje verovatno želite da prosledite `anonUserId` prilikom preuzimanja komentara, kao i prilikom prijavljivanja i blokiranja.
 
-(!) Ovo je obavezno za mnoge prodavnice aplikacija, jer korisnici moraju moći da prijave sadržaj koji su kreirali korisnici a koji mogu da vide, čak i ako nisu prijavljeni. Nepoštovanje ovoga može dovesti do uklanjanja vaše aplikacije iz date prodavnice.
+(!) Ovo je obavezno za mnoge app store-ove, jer korisnici moraju moći da prijave sadržaj koji su kreirali korisnici a koji mogu da vide, čak i ako nisu prijavljeni. Ne činite li to, vaša aplikacija može biti uklonjena iz tog store-a.
 
 #### Komentari se ne vraćaju
 

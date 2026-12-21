@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Qui avviene la combinazione dei risultati con i commenti. Utile, per esempio, per creare un grafico di "commenti recenti positivi e negativi" per un prodotto.
+Qui avviene la combinazione dei risultati con i commenti. Utile, ad esempio, per creare un grafico dei "commenti positivi e negativi recenti" per un prodotto.
 
-È possibile cercare tramite un intervallo di valori (inclusivo), una o più domande e per data di inizio (inclusiva).
+È possibile effettuare ricerche tramite un intervallo di valori (inclusivo), una o più domande, e tramite una data di inizio (inclusiva).
 
 La struttura della risposta è la seguente:
 
@@ -27,7 +27,7 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** Una stringa di data che rappresenta quando questi dati sono stati calcolati, poiché potrebbero provenire dalla cache. **/
+    /** Una stringa data che rappresenta quando questi dati sono stati calcolati, dato che potrebbero provenire dalla cache. **/
     createdAt: string
     results: CommentAndResult[]
 }
@@ -40,7 +40,7 @@ Ecco i parametri di query disponibili per l'aggregazione:
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** È possibile aggregare i risultati per una o più domande. **/
+    /** Puoi aggregare i risultati per una o più domande. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -51,7 +51,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Ecco una richiesta di esempio:
+Ecco un esempio di richiesta:
 
 [inline-code-attrs-start title = 'Esempio di QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -108,8 +108,8 @@ interface QuestionResultsCombineCommentsResponse {
 }
 [inline-code-end]
 
-### Note sulla cache e sui costi
+### Note su Caching e Costi
 
-- Quando `forceRecalculate` è specificato, il costo è sempre `10`, invece del normale `2`.
-- Se la cache scade e i dati vengono ricalcolati, il costo rimane comunque una costante di `2` se `forceRecalculate` non è specificato.
+- Quando viene specificato `forceRecalculate` il costo è sempre `10`, invece del normale `2`.
+- Se la cache scade e i dati vengono ricalcolati, il costo rimane comunque costante a `2` se `forceRecalculate` non viene specificato.
 - Questo per incentivare l'uso della cache.

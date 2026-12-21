@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 여기서 결과 집계가 이루어집니다.
 
@@ -19,9 +19,9 @@ interface QuestionResultsAggregationResult {
     countsByValue?: Map<ValueAsString, number>
     /** 집계된 결과의 총 개수입니다. **/
     total: number
-    /** 계산된 가중 평균입니다. 부동 소수점 수이며, 보통 소수점 둘째 자리 이하입니다. **/
+    /** 계산된 가중 평균입니다. 부동 소수점 값이며, 보통 소수점 둘째 자리 이하입니다. **/
     average: number
-    /** 이 데이터가 계산된 시점을 나타내는 날짜 문자열입니다. 캐시에서 가져올 수 있기 때문입니다. **/
+    /** 캐시에서 가져올 수 있으므로 이 데이터가 계산된 시점을 나타내는 날짜 문자열입니다. **/
     createdAt: string
 }
 [inline-code-end]
@@ -41,7 +41,7 @@ interface QuestionResultsAggregateRequestQueryParams {
     urlId?: string
     /** 특정 사용자에 대해 집계합니다. **/
     userId?: string
-    /** 지금 즉시 재계산하고 캐시를 업데이트합니다. **/
+    /** 지금 즉시 재계산을 강제하고 캐시를 업데이트합니다. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### 성능 참고 사항
 
-- 캐시 미스 시 집계는 일반적으로 백만 개의 결과당 약 5초가 걸립니다.
-- 그 외의 경우 요청은 일정한 시간 내에 처리됩니다.
+- 캐시 미스 시 집계는 일반적으로 백만 개의 결과당 5초 정도 걸립니다.
+- 그 외의 경우 요청은 일정한 시간(constant-time)에 처리됩니다.
 
 ### 캐싱 및 비용 참고 사항
 
 - `forceRecalculate`가 지정되면 비용은 일반적인 `2` 대신 항상 `10`입니다.
-- 캐시가 만료되어 데이터가 재계산되더라도, `forceRecalculate`가 지정되지 않은 경우 비용은 여전히 일정하게 `2`입니다. 캐시는 집계된 데이터 세트 크기에 따라 만료됩니다(30초에서 5분 사이로 변동 가능).
+- 캐시가 만료되어 데이터가 재계산되더라도, `forceRecalculate`가 지정되지 않은 경우 비용은 여전히 고정된 `2`입니다. 캐시는 집계된 데이터 세트 크기에 따라 만료됩니다(30초에서 5분 사이로 다양).
 - 이는 캐시 사용을 장려하기 위한 것입니다.

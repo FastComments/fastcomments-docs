@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 端點提供建立評論的功能。
+此 API 端點提供建立留言的功能。
 
-常見用例包括自訂使用者介面、整合或匯入。
+常見的使用情境包括自訂 UI、整合或匯入。
 
 注意事項：
 
-- 如果需要，此 API 可以「即時」更新評論小工具（這會將 `creditsCost` 從 `1` 增加到 `2`）。
-- 如果提供了 email，這個 API 會自動在系統中建立使用者物件。
-- 嘗試儲存兩則使用不同 email 但相同使用者名稱的評論，第二則評論會發生錯誤。
-- 如果您指定了 `parentId`，且子評論的 `notificationSentForParent` 為 false，**我們將會為父評論發送通知**。此操作每小時進行（我們會將通知批次一起發送以減少郵件數量）。
-- 如果您想在建立使用者時發送歡迎郵件，或想發送評論驗證郵件，請在查詢參數中將 `sendEmails` 設為 `true`。
-- 透過此 API 建立的評論將顯示在管理應用程式的 Analytics 與 Moderation 頁面中。
-- 如果該設定已開啟，評論者名稱與評論文字中的「髒話」仍會被遮罩。
-- 透過此 API 建立的評論仍可視需要進行垃圾訊息檢查。
-- 若透過「自訂規則」管理頁面設定的配置（例如最大評論長度）將在此處套用。
+- 此 API 可在需要時「即時」更新留言小工具（這會將 `creditsCost` 從 `1` 增加到 `2`）。
+- 若有提供電子郵件，此 API 會自動在我們的系統中建立使用者物件。
+- 嘗試儲存兩則電子郵件不同但使用者名稱相同的留言時，第二則留言將會產生錯誤。
+- 如果您指定了 `parentId`，且子留言的 `notificationSentForParent` 為 false，**我們將會為父留言發送通知**。此操作每小時執行一次（我們會將通知批次處理，以減少發送的電子郵件數量）。
+- 如果您想在建立使用者時發送歡迎郵件，或發送留言驗證郵件，請在查詢參數中將 `sendEmails` 設為 `true`。
+- 透過此 API 建立的留言會顯示在管理應用程式的 Analytics 與 Moderation 頁面中。
+- 若該設定已開啟，「bad words」仍會在留言者名稱與留言文字中被遮蔽。
+- 透過此 API 建立的留言在需要時仍可進行垃圾訊息檢查。
+- 例如最大留言長度等設定，若是透過 Customization Rule 管理頁面設定的，也會在此處套用。
 
-要在評論小工具中顯示，提交的最小資料如下：
+要在留言小工具中顯示所需提交的最少資料如下：
 
-[inline-code-attrs-start title = '最小評論 POST cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '最少留言 POST cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-更實際的請求範例如下：
+一個更貼近實際的請求可能如下：
 
-[inline-code-attrs-start title = '評論 POST cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '留言 POST cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,31 +63,31 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = '評論 POST 請求結構'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '留言 POST 請求結構'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** 是否該評論應對在具有相同 urlId 的評論小工具實例中查看的使用者顯示為「即時」。NOTE: Doubles credit cost from 1 to 2. **/
+	/** 該留言是否應對正在檢視具有相同 urlId 之留言小工具實例的使用者「即時」顯示。注意：點數成本會從 1 增加到 2。 **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = '評論 POST 回應結構'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '留言 POST 回應結構'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** 失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** 失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
-    /** 建立的評論。 **/
+    /** 已建立的留言。 **/
     comment?: Comment
-    /** 關聯的使用者，可能已存在或不存在。 **/
+    /** 相關聯的使用者，可能已存在，也可能尚未存在。 **/
     user?: User
 }
 [inline-code-end]

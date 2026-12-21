@@ -1,16 +1,18 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Glasove je treba pridobiti po `urlId`.
+Glasove je treba pridobiti prek `urlId`.
+
+Stroški temeljijo na številu vrnjenih glasov, in sicer `1 kredit na 1000` vrnjenih glasov, z najmanj `1`.
 
 ### Vrste glasov
 
 Obstajajo tri vrste glasov:
 
-- Avtentificirani glasovi, ki se uporabljajo za ustrezen komentar. Te lahko ustvarite preko tega API-ja.
-- Avtentificirani glasovi, ki so **v postopku preverjanja**, in zato še niso uporabljeni za komentar. Ti se ustvarijo, ko uporabnik uporabi mehanizem FastComments.com *prijava za glasovanje*.
-- Anonimni glasovi, ki se uporabljajo za ustrezen komentar. Ti se ustvarijo skupaj z anonimnim komentiranjem.
+- Avtentificirani glasovi, ki se uporabijo na ustreznem komentarju. Te lahko ustvarite prek tega API-ja.
+- Avtentificirani glasovi, ki so **v čakanju** na preverjanje in zato še niso uporabljeni na komentarju. Ti se ustvarijo, ko uporabnik uporabi mehanizem *login to vote* na FastComments.com.
+- Anonimni glasovi, ki se uporabijo na ustreznem komentarju. Ti se ustvarijo skupaj z anonimnim komentiranjem.
 
-V API-ju so ti vrnjeni v ločenih seznamih, da se zmanjša zmeda.
+Ti so vrnjeni v ločenih seznamih v API-ju, da se zmanjša zmeda.
 
 [inline-code-attrs-start title = 'Primer cURL zahteve za glasove'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -31,21 +33,21 @@ interface VotesRequestQueryParams {
 [inline-code-start]
 interface VotesResponse {
     status: 'success' | 'failed'
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
     reason?: string
-    /** Pooblaščeni, preverjeni glasovi, uporabljeni za ustrezne komentarje. **/
+    /** Authorized, verified votes, applied to their corresponding comments. **/
     appliedAuthorizedVotes: Vote[]
-    /** Anonimni glasovi, uporabljeni za ustrezne komentarje. **/
+    /** Anonymous votes, applied to their corresponding comments. **/
     appliedAnonymousVotes: Vote[]
-    /** Glasovi v postopku preverjanja, še niso uporabljeni za ustrezne komentarje. **/
+    /** Votes pending verification, not yet applied to their corresponding comments. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
 #### Opombe o anonimnih glasovih
 
-Upoštevajte, da se bodo anonimni glasovi, ustvarjeni preko tega API-ja, pojavili v seznamu `appliedAuthorizedVotes`. Štejemo jih za pooblaščene, saj so bili ustvarjeni preko API-ja z API ključem.
+Upoštevajte, da se anonimni glasovi, ustvarjeni prek tega API-ja, prikažejo v seznamu `appliedAuthorizedVotes`. Štejejo se za avtorizirane, saj so bili ustvarjeni prek API-ja z API ključem.
 
-Struktura `appliedAnonymousVotes` je za glasove, ustvarjene brez e-pošte, API ključa itd.
+Struktura `appliedAnonymousVotes` je namenjena glasovom, ustvarjenim brez e-pošte, API ključa itd.

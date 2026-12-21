@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Denne rute returnerer SSO-brugere i sider af `100`. Paginering leveres via `skip`-parameteren. Brugere sorteres efter deres `signUpDate` og `id`.
+Dette endpoint returnerer SSO-brugere i sider af `100`. Paginering leveres via `skip`-parameteren. Brugere sorteres efter deres `signUpDate` og `id`.
+
+Omkostningerne er baseret på antallet af returnerede SSO-brugere, med `1 credit per 30` returnerede SSO-brugere og et minimum på `1`.
 
 [inline-code-attrs-start title = 'SSOUsers cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -8,7 +10,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUsers Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUsers Forespørgselsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersRequestQueryParams {
     tenantId: string

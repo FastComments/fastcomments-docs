@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bir anketin sayımlarının arkasındaki bireysel oyları listeler, en eski oylardan başlayarak. Döndürülen her 100 oy için bir kredi.
+Bir anketin sayılarının arkasındaki bireysel oyları, eskiden yeniye doğru listeler. Döndürülen her 100 oy için bir kredi.
 
-Bir anket bir yoruma aittir, bu yüzden oylar bir seferde bir anket olarak okunur ve `commentId` gereklidir. `voterId` ile bir kişinin nasıl oy kullandığını kontrol ederek, ya da `optionId` ile belirli bir seçeneği seçen herkesi listeleyerek daha da daraltabilirsiniz.
+Bir anket bir yoruma aittir, bu nedenle oylar tek tek anket bazında okunur ve `commentId` zorunludur. `voterId` ile bir kişinin nasıl oy verdiğini kontrol ederek veya `optionId` ile belirli bir seçeneği seçen herkesi listeleyerek aramayı daraltabilirsiniz.
 
-Her çağrıda en fazla 1000 oy döndürülür. Daha fazlasını sayfalamak için `skip` kullanın.
+Çağrı başına en fazla 1000 oy döndürülür. Daha fazlasına sayfa sayfa geçmek için `skip` kullanın.
 
-Anketin `privacy` ayarı dikkate alınır: anonim bir anketteki oylar okunamaz ve istek `poll-anonymous` hatasıyla başarısız olur. Ayrıntılar için `PollVote` yapısına bakın.
+Anketin `privacy` ayarına saygı gösterilir: anonim bir anketin oyları okunamaz ve istek `poll-anonymous` hatasıyla başarısız olur. Ayrıntılar için `PollVote` yapısına bakın.
 
 [inline-code-attrs-start title = 'PollVotes Get cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -30,18 +30,20 @@ interface PollVotesGetQueryParams {
 [inline-code-start]
 interface PollVotesGetResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-comment-id' | 'poll-not-found' | 'poll-anonymous'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     pollVotes: PollVote[]
 }
 [inline-code-end]
 
-### Seçenek Başına Oyları Sayma
+### Seçenek Başına Oy Sayma
 
-Sonuçları elde etmek için bunları toplamanıza gerek yok - anket kendi sayımlarını taşır. Bunun yerine anketi `GET /api/v1/polls/:commentId` ile okuyun ve kimin oy kullandığını bilmeniz gerektiğinde bu API'yi kullanın.
+Sonuçları elde etmek için bunları toplamanıza gerek yok - anket kendi sayılarını taşır. Anketi bunun yerine
+`GET /api/v1/polls/:commentId` ile okuyun ve kimin oy verdiğini bilmeniz gerektiğinde bu API'yi kullanın.
 
-### Bir Sayfadaki Tüm Anketler
+### Bir Sayfadaki Her Anket
 
-Sayfa genelinde bir oy listesi yoktur. Tüm bir sayfayı raporlamak için yorumlarını `GET /api/v1/comments` ile alın; bu, her yorumun anketini ve sayımlarını döndürür ve ardından ilgilendiğiniz anketlerin oylarını okuyabilirsiniz.
+Sayfa genelinde oy listeleme yoktur. Tüm bir sayfa hakkında rapor oluşturmak için, her yorumun anketini ve sayılarını döndüren
+`GET /api/v1/comments` ile yorumlarını alın ve ardından önem verdiğiniz anketlerin oylarını okuyun.

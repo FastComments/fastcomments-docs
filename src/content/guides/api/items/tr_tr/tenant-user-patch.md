@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Bu rota, tek bir `TenantUser` güncelleme olanağı sağlar.
 
@@ -10,7 +10,7 @@ Bir `TenantUser` güncellemenin aşağıdaki kısıtlamaları vardır:
 - `email`, tüm FastComments.com genelinde benzersiz olmalıdır. Bu bir sorunsa, bunun yerine SSO kullanmanızı öneririz.
 - Bir kullanıcının `tenantId` değerini güncelleyemezsiniz.
 
-Bir `TenantUser`'ı aşağıdaki gibi güncelleyebiliriz
+Bir `TenantUser`'ı şu şekilde güncelleyebiliriz:
 
 [inline-code-attrs-start title = 'TenantUser Güncelleme cURL Örneği'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

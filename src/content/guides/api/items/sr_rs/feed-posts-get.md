@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Преузима објаве из фида, од најновијих ка најстаријим. Пагинација је заснована на курсору: проследите `id` последње примљене објаве као
+Преузима објаве из фида, почев од најновијих. Пагинација је заснована на курсору: проследите `id` последње примљене објаве као
 `afterId` да бисте добили следећу страницу.
 
 Кошта један кредит на сваких десет враћених објава, са минимумом од једног кредита.
@@ -16,11 +16,11 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Враћа објаве после ове идентификације објаве. Изоставите за прву страницу. Не успева са pagination-id-not-found када таква објава не постоји. **/
+    /** Return posts after this post id. Omit for the first page. Fails with pagination-id-not-found when there is no such post. **/
     afterId?: string
-    /** Подразумевано 10. Максимум 1000. **/
+    /** Defaults to 10. Maximum 1000. **/
     limit?: number
-    /** Враћа само објаве са овим ознакама. Поновите параметар за више од једне ознаке. **/
+    /** Only return posts with these tags. Repeat the parameter for more than one tag. **/
     tags?: string[]
 }
 [inline-code-end]
@@ -29,11 +29,11 @@ interface FeedPostsRequestQueryParams {
 [inline-code-start]
 interface FeedPostsResponse {
     status: 'success' | 'failed'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'limit-invalid' | 'pagination-id-not-found' | 'internal'
-    /** Укључено у случају неуспеха. **/
+    /** Included on failure. **/
     reason?: string
-    /** Свака објава има id уместо _id. **/
+    /** Each post has an id instead of _id. **/
     feedPosts: FeedPost[]
 }
 [inline-code-end]

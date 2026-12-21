@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Ovde se vrši kombinovanje rezultata sa komentarima. Korisno je, na primer, za kreiranje grafikona "nedavni pozitivni i negativni komentari" za proizvod.
+Ovde se vrši kombinovanje rezultata sa komentarima. Korisno je, na primer, za kreiranje grafikona "nedavnih pozitivnih i negativnih komentara" za proizvod.
 
-Možete pretraživati po opsegu vrednosti (uključivo), po jednom ili više pitanja, i po početnom datumu (uključivo).
+Možete pretraživati po opsegu vrednosti (inkluzivno), po jednom ili više pitanja, i po početnom datumu (inkluzivno).
 
 Struktura odgovora je sledeća:
 
-[inline-code-attrs-start title = 'Struktura odgovora QuestionResultsCombinedWithComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SimpleComment {
     id: string

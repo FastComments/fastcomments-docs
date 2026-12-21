@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは、`urlId` またはドメイン単位でコメントとページを別の場所へ移動します。ダッシュボードの [Domain Migration tool](/guide-migrations.html#migrating-domains) と同様の機能です。1 回のリクエストで最大 100 件のマイグレーションを送信できます。指定された順序で実行されるため、`a` から `b`、続いて `b` から `c` へのマイグレーションが可能です。
+このルートは、コメントとページをある `urlId` またはドメインから別のものへ移動します。ダッシュボードの [ドメイン移行ツール](/guide-migrations.html#migrating-domains) と同じ動作です。1リクエストあたり最大100件の移行を送信できます。指定された順序で実行されるため、`a` から `b`、続いて `b` から `c` という移行が正しく機能します。
 
-各マイグレーションには `type` が存在します。
+各移行には `type` があります:
 
-- `urlId` は、`urlId` が正確に `from` と一致するページを移動します。`post-1` は `post-10` と一致しません。
-- `domain` は、すべての `urlId` と `url` 内の `from` を検索/置換し、各コメントの `domain` を更新します。両方の値は `old.example.com` のようなドメインである必要があります。
+- `urlId` は、`urlId` が `from` と完全に一致するページを移動します。`post-1` は `post-10` には一致しません。
+- `domain` は、すべての `urlId` と `url` 内の `from` を検索して置換し、各コメントの `domain` を更新します。どちらの値も `old.example.com` のようなドメインである必要があります。
 
-コメント、ページ、ページリアクション、投票、通知、購読すべてが移動します。`to` にすでにページが存在する場合、2 つのページはマージされます。
+コメント、ページ、ページのリアクション、投票、通知、サブスクリプションはすべて移動されます。`to` に既にページが存在する場合、2つのページはマージされます。
 
-マイグレーションはバッチジョブとして実行されます。レスポンスには `batchJobId` が含まれます。[`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) をポーリングして進行状況を確認してください。ジョブが完了すると、各マイグレーションの結果と、90 日以内に [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) に渡せる `undoId` が返されます。
+移行はバッチジョブとして実行されます。レスポンスには `batchJobId` が含まれます。進捗を追うには [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) をポーリングしてください。ジョブが完了すると、移行ごとに結果と `undoId` が含まれ、この `undoId` は90日以内に [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) に渡すことができます。
 
-リクエストはキューに入る前に検証されます。いずれかのマイグレーションが無効な場合、全体のリクエストは `422` エラーで失敗し、何も実行されません。
+リクエストは、何かがキューに入る前に検証されます。いずれかの移行が無効な場合、リクエスト全体が `422` で失敗し、何も実行されません。
 
-マイグレーションのキューイング自体には費用がかかりません。ジョブが完了すると、移行された 1000 件のコメントごとに 1 クレジットが消費され、最低でも 1 クレジットが必要です。
+移行のキューイングは無料です。ジョブの完了時には、移行されたコメント `1000` 件あたり `1` クレジットがかかり、最低 `1` クレジットです。
 
-[inline-code-attrs-start title = 'ページマイグレーション cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ページ移行のcURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/pages/migrations?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -28,7 +28,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'ページマイグレーション リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ページ移行のリクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsQueryParams {
     tenantId: string
@@ -36,34 +36,34 @@ interface PageMigrationsQueryParams {
 }
 
 interface PageMigrationsBody {
-    /** 指定された順序で実行されます。最大 100 件です。 **/
+    /** 指定された順序で実行されます。最大100件。 **/
     migrations: PageMigration[]
 }
 
 interface PageMigration {
-    /** 最大 1000 文字です。前後の空白は削除されます。 **/
+    /** 最大1000文字。先頭と末尾の空白は削除されます。 **/
     from: string
-    /** "from" と異なる必要があります。最大 1000 文字です。 **/
+    /** "from" と異なる必要があります。最大1000文字。 **/
     to: string
-    /** "urlId" は正確な urlId のみ一致します。"domain" はすべての urlId と url 内の値を検索/置換します。 **/
+    /** "urlId" は完全に一致するurlIdのみに一致します。"domain" はすべてのurlIdとurl内の値を検索して置換します。 **/
     type: 'urlId' | 'domain'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'ページマイグレーション 応答構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'ページ移行のレスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsResponse {
     status: 'success' | 'failed'
     /** 失敗時に含まれます。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-migrations' | 'too-many-migrations' | 'invalid-migration' | 'internal'
-    /** 失敗時に含まれます。invalid-migration の場合、最初の無効なマイグレーションのインデックスを示します。 **/
+    /** 失敗時に含まれます。invalid-migrationの場合、最初の無効な移行のインデックスを示します。 **/
     reason?: string
-    /** 進捗と結果を取得するために GET /api/v1/batch-jobs/:id に渡します。 **/
+    /** 進捗と結果のために GET /api/v1/batch-jobs/:id に渡します。 **/
     batchJobId?: string
 }
 [inline-code-end]
 
-#### Notes
+#### 注意事項
 
-- 1 つのテナントのジョブは同時に 1 つずつ、古いものから順に実行されます。2 番目のマイグレーションは最初のジョブが完了するまで待機します。
-- `PATCH /api/v1/pages/:id` に新しい `urlId` を指定すると、ページのみが変更され、コメントは変更されません。このルートを使用してページのコメントを移動します。
+- 同一テナントのジョブは1つずつ、古いものから順に実行されます。2つ目の移行は1つ目の完了を待ちます。
+- 新しい `urlId` を指定した `PATCH /api/v1/pages/:id` はページのみを変更し、コメントは変更しません。ページのコメントを移動するには、このルートを使用してください。

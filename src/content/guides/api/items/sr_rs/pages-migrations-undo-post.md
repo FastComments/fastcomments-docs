@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ова рута поништава сваку миграцију из једног [`POST /api/v1/pages/migrations`](#pages-migrations-post) посла. Добијте `undoId` из завршеног посла миграције помоћу [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). `undoId` се може користити 90 дана, и само једном.
+Ова рута поништава сваку миграцију из једног посла [`POST /api/v1/pages/migrations`](#pages-migrations-post). `undoId` преузмите из завршеног посла миграције преко [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). `undoId` може да се користи 90 дана и само једном.
 
-Поништавање се извршава као batch посао, исто као миграција, а одговор садржи његов `batchJobId`. Када се посао заврши, његов `pageMigrationUndoResult` извештава:
+Поништавање се извршава као batch посао, исто као и миграција, а одговор садржи његов `batchJobId`. Када се посао заврши, његов `pageMigrationUndoResult` извештава:
 
-- `restored`: записи враћени на своје вредности пре миграције.
-- `skipped`: записи остављени нетакнути јер су се променили након миграције, или више не постоје. Каснија измена се никада не преписује.
-- `notRestorable`: записи које је миграција обрисала приликом спајања две странице, или уклањања дупликата реакција странице. Ови се не могу вратити.
+- `restored`: записи враћени на вредности из времена пре миграције.
+- `skipped`: записи који су остављени нетакнути јер су измењени након миграције или више не постоје. Каснија измена се никада не преписује.
+- `notRestorable`: записи које је миграција обрисала приликом спајања две странице или уклањања дупликат page reacts. Ови се не могу вратити.
 
-Миграције се поништавају од најновијих према старијим, тако да се ланац попут `a` у `b` а затим `b` у `c` развија назад до `a`. Посао миграције који је пропао на половини и даље се може поништити, што обрће промене које је направио пре пада.
+Миграције се поништавају од најновије ка старијој, тако да се ланац попут `a` у `b`, па `b` у `c`, одмотава назад до `a`. Посао миграције који је пропао на пола пута такође може бити поништен, чиме се поништавају измене које је направио пре него што је пропао.
 
-Стављање поништавања у ред није скупо. Када се посао заврши, кошта `1` кредит по `1000` враћених записа, са минимумом `1`.
+Заказивање поништавања ништа не кошта. Када се посао заврши, кошта `1` кредит по `1000` враћених записа, са минимумом од `1`.
 
 [inline-code-attrs-start title = 'Пример cURL захтева за поништавање миграција страница'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -31,14 +31,14 @@ interface UndoPageMigrationsQueryParams {
 interface UndoPageMigrationsResponse {
     status: 'success' | 'failed'
     /**
-     * Included on failure.
-     * undo-not-found (404): no migration has this undoId, or it is older than 90 days.
-     * already-undone (409) and undo-in-progress (409): the migration has been undone, or an undo of it is queued or running.
+     * Укључено у случају неуспеха.
+     * undo-not-found (404): ниједна миграција нема овај undoId, или је старији од 90 дана.
+     * already-undone (409) и undo-in-progress (409): миграција је већ поништена, или је њено поништавање заказано или у току.
      **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'undo-not-found' | 'already-undone' | 'undo-in-progress' | 'internal'
-    /** Included on failure. **/
+    /** Укључено у случају неуспеха. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** Проследите на GET /api/v1/batch-jobs/:id за напредак и резултат. **/
     batchJobId?: string
 }
 [inline-code-end]

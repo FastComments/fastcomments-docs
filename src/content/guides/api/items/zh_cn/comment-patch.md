@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'Comment'; route = 'PATCH /api/v1/comments/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'PATCH /api/v1/comments/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 端点提供更新单条评论的功能。
+此 API 端点提供更新单条评论的能力。
 
-说明：
+注意事项：
 
-- 如果需要，此 API 可以“实时”更新评论小部件（这会将基础 `creditsCost` 从 `1` 增加到 `2`）。
-  - 这可以使在页面之间迁移评论变为“实时”（更改 `urlId`）。
-  - 迁移会额外消耗 `2` 个积分，因为页面会被预计算，这会消耗大量 CPU。
-- 与创建 API 不同，如果提供了电子邮件，此 API 不会在我们的系统中自动创建用户对象。
-- 通过此 API 更新的评论仍然可以根据需要进行垃圾评论检查。
-- 如果通过“自定义规则”管理页面配置了诸如最大评论长度等设置，那么这些配置在此处仍然适用。
-- 若要允许用户更新其评论文本，您只需在请求体中指定 `comment`。我们将生成相应的 `commentHTML`。
-  - 如果同时定义了 `comment` 和 `commentHTML`，我们将不会自动生成 HTML。
-  - 如果用户在新文本中添加了提及或标签，它仍将像 `POST` API 一样进行处理。
-- 在更新评论的 `commenterEmail` 时，最好也指定 `userId`。否则，您必须确保具有该电子邮件的用户属于您的租户，否则请求将失败。
-- 如果目标评论被锁定（`isLocked: true`），请求将以 `code: 'locked'` 被拒绝。请先解锁评论，进行更新，然后在需要时重新锁定。
+- 如有需要，此 API 可以“实时”更新评论组件（这会将基础 `creditsCost` 从 `1` 增加到 `2`）。
+  - 这可以使评论在页面之间的迁移“实时”进行（更改 `urlId`）。
+  - 迁移会额外消耗 `2` 个积分，因为页面是预先计算的，这会占用大量 CPU 资源。
+- 与创建 API 不同，即使提供了电子邮件，此 API 也不会自动在我们的系统中创建用户对象。
+- 通过此 API 更新的评论仍可根据需要进行垃圾评论检查。
+- 如果通过自定义规则管理页面配置了诸如最大评论长度之类的配置，这些配置也将在此处生效。
+- 要允许用户更新其评论文本，您只需在请求体中指定 `comment`。我们将自动生成相应的 `commentHTML`。
+  - 如果您同时定义了 `comment` 和 `commentHTML`，我们将不会自动生成 HTML。
+  - 如果用户在新文本中添加了提及或话题标签，其处理方式仍与 `POST` API 相同。
+- 在更新评论的 `commenterEmail` 时，最好同时指定 `userId`。否则，您必须确保拥有此电子邮件的用户属于您的租户，否则请求将失败。
+- 如果目标评论已被锁定（`isLocked: true`），请求将被拒绝并返回 `code: 'locked'`。请先解锁评论，更新后再根据需要重新锁定。
 
 
 [inline-code-attrs-start title = '最小评论 PATCH cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
@@ -32,11 +32,11 @@ curl --request PATCH \
 interface CommentPatchQueryParams {
     tenantId: string
     API_KEY: string
-	/** 执行更新的用户。可用于检查他们是否可以编辑该评论。 **/
+	/** 执行更新的用户。如有需要，可用于检查其是否有权编辑该评论。  **/
     contextUserId?: string
-	/** 是否应该检查新评论是否看起来像垃圾评论？ **/
+	/** 是否检查新评论是否疑似垃圾评论？  **/
     doSpamCheck?: 'true' | 'false'
-	/** 评论是否应对查看具有相同 urlId 的评论小部件实例的用户“实时”显示。NOTE: Doubles credit cost from 1 to 2. **/
+	/** 对于使用相同 urlId 查看评论组件实例的用户，该评论是否应“实时”显示。注意：积分消耗从 1 翻倍至 2。 **/
     isLive?: 'true' | 'false'
 }
 [inline-code-end]

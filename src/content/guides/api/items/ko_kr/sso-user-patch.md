@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-이 경로는 단일 SSO 사용자를 업데이트할 수 있는 기능을 제공합니다.
+이 라우트는 단일 SSO 사용자를 업데이트하는 기능을 제공합니다.
 
 [inline-code-attrs-start title = 'SSOUser 업데이트 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** 이메일 또는 사용자 이름을 변경할 때, 사용자의 댓글도 함께 업데이트하려면 이 값을 'true'로 설정할 수 있습니다. 이 경우 크레딧 비용이 두 배가 됩니다. **/
+    /** 이메일 또는 username이 변경될 때, 이 값을 true로 설정하면 해당 사용자의 댓글도 함께 업데이트됩니다. 이 경우 크레딧 비용이 두 배가 됩니다. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]

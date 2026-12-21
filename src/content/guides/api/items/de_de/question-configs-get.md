@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Diese Route gibt bis zu 100 `QuestionConfig`-Objekte auf einmal zurück, paginiert. Die Kosten betragen 1 pro 100 Objekte. Sie sind
+Dieser Endpunkt liefert bis zu 1000 `QuestionConfig`-Objekte gleichzeitig, paginiert. Die Kosten betragen 1 pro 100 Objekte. Sie sind
 nach Fragetext aufsteigend sortiert (`question`-Feld).
 
 [inline-code-attrs-start title = 'QuestionConfig Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
@@ -14,7 +14,7 @@ curl --request GET \
 interface QuestionConfigRequestByIdQueryParams {
     tenantId: string
     API_KEY: string
-    /** For pagination. Starts at 0. **/
+    /** Für Paginierung. Beginnt bei 0. **/
     skip?: number
 }
 [inline-code-end]
@@ -23,9 +23,9 @@ interface QuestionConfigRequestByIdQueryParams {
 [inline-code-start]
 interface QuestionConfigByIdResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Bei Fehlschlag enthalten. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Bei Fehlschlag enthalten. **/
     reason?: string
     questionConfigs: QuestionConfig[]
 }

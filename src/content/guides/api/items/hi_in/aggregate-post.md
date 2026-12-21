@@ -1,19 +1,19 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह API दस्तावेज़ों को समूहित करके (यदि groupBy दिया गया है) और कई ऑपरेशन लागू करके एकत्रित करता है।
+यह API दस्तावेज़ों को समूहित करके (यदि groupBy प्रदान किया गया है) और कई ऑपरेशन लागू करके एकत्रित (aggregate) करता है।
 विभिन्न ऑपरेशन (जैसे sum, countDistinct, avg, आदि) समर्थित हैं।
 
-लागत **परिवर्तनशील** है। स्कैन किए गए प्रत्येक 500 ऑब्जेक्ट पर 1 API क्रेडिट खर्च होता है।
+लागत **परिवर्तनशील** है। स्कैन किए गए हर 500 ऑब्जेक्ट पर 1 API क्रेडिट लगता है।
 
-डिफ़ॉल्ट रूप से प्रति API कॉल अधिकतम अनुमत मेमोरी उपयोग 64MB है, और डिफ़ॉल्ट रूप से आप एक समय में केवल एक एग्रीगेशन चला सकते हैं। यदि आप एक साथ कई
-एग्रीगेशन सबमिट करते हैं, तो उन्हें कतार में रखा जाएगा और सबमिट करने के क्रम में चलाया जाएगा। लंबित एग्रीगेशन अधिकतम 60 सेकंड तक प्रतीक्षा करेंगे, उसके बाद
-अनुरोध टाइम आउट हो जाएगा। प्रत्येक एग्रीगेशन अधिकतम 5 मिनट तक चल सकता है।
+डिफ़ॉल्ट रूप से प्रति API कॉल अधिकतम अनुमत मेमोरी उपयोग 64MB है, और डिफ़ॉल्ट रूप से आप एक समय में केवल एक ही aggregation चला सकते हैं। यदि आप एक साथ कई
+aggregations सबमिट करते हैं, तो उन्हें कतार में रखा जाएगा और सबमिट करने के क्रम में चलाया जाएगा। लंबित aggregations अधिकतम 60 सेकंड प्रतीक्षा करेंगे, उसके बाद
+रिक्वेस्ट टाइम आउट हो जाएगी। प्रत्येक aggregation अधिकतम 5 मिनट तक चल सकती है।
 
-यदि आपके पास managed tenants हैं, तो आप `parentTenantId` क्वेरी पैरामीटर पास करके एक ही कॉल में सभी चाइल्ड टेनेंट रिसोर्स को एकत्रित कर सकते हैं।
+यदि आपके पास managed tenants हैं, तो आप `parentTenantId` क्वेरी पैरामीटर पास करके एक ही कॉल में सभी child tenant संसाधनों को aggregate कर सकते हैं।
 
 ## उदाहरण
 
-### उदाहरण: अद्वितीय गिनती
+### उदाहरण: अद्वितीय (Unique) गिनती
 
 [inline-code-attrs-start title = 'अद्वितीय मान गिनने का cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'अद्वितीय मान गिनने की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'अद्वितीय मान गिनने का रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### उदाहरण: डिस्टिंक्ट गिनती
+### उदाहरण: Distinct गिनती
 
-[inline-code-attrs-start title = 'डिस्टिंक्ट मान गिनने का cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Distinct मान गिनने का cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -64,9 +64,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'डिस्टिंक्ट मान गिनने की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Distinct मान गिनने का रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -80,7 +80,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### उदाहरण: कई फ़ील्ड के मानों का योग
+### उदाहरण: कई फ़ील्ड के मानों का योग (Sum)
 
 [inline-code-attrs-start title = 'मानों का योग cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -93,9 +93,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'मानों के योग की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'मानों का योग रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -109,7 +109,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### उदाहरण: कई फ़ील्ड के मानों का औसत
+### उदाहरण: कई फ़ील्ड के मानों का औसत (Average)
 
 [inline-code-attrs-start title = 'मानों का औसत cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -122,9 +122,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'मानों के औसत की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'मानों का औसत रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -138,9 +138,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### उदाहरण: कई फ़ील्ड के न्यूनतम/अधिकतम मान
+### उदाहरण: कई फ़ील्ड के न्यूनतम/अधिकतम (Min/Max) मान
 
-[inline-code-attrs-start title = 'न्यूनतम/अधिकतम मान cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Min/Max मान cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -153,9 +153,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'न्यूनतम/अधिकतम मानों की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Min/Max मान रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -184,9 +184,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'अद्वितीय मान गिनने की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'अद्वितीय मान गिनने का रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -226,9 +226,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'क्वेरी निर्माण की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'क्वेरी निर्माण रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -242,9 +242,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### उदाहरण: समीक्षा लंबित टिप्पणियों की गिनती
+### उदाहरण: समीक्षा लंबित कमेंट्स की गिनती
 
-[inline-code-attrs-start title = 'समीक्षा लंबित टिप्पणियाँ गिनने का cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'समीक्षा लंबित कमेंट्स गिनने का cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -257,9 +257,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'समीक्षा लंबित टिप्पणियाँ गिनने की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'समीक्षा लंबित कमेंट्स गिनने का रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -270,9 +270,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### उदाहरण: स्वीकृत, समीक्षित और स्पैम टिप्पणियों का विवरण
+### उदाहरण: स्वीकृत, समीक्षित और स्पैम कमेंट्स का विवरण
 
-[inline-code-attrs-start title = 'टिप्पणियों का विवरण cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'कमेंट्स का विवरण cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -284,9 +284,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-प्रतिक्रिया:
+रिस्पॉन्स:
 
-[inline-code-attrs-start title = 'टिप्पणियों के विवरण की प्रतिक्रिया'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'कमेंट्स का विवरण रिस्पॉन्स'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,17 +303,17 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### संरचनाएँ
 
-[inline-code-attrs-start title = 'Aggregate अनुरोध संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate रिक्वेस्ट संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** An operation that will be applied on a field */
+/** एक ऑपरेशन जो किसी फ़ील्ड पर लागू किया जाएगा */
 export interface AggregationOperation {
-    /** The field to operate on */
+    /** जिस फ़ील्ड पर ऑपरेशन करना है */
     field: string;
-    /** The type of operation */
+    /** ऑपरेशन का प्रकार */
     op: AggregationOpType;
-    /** Optional alias for the output; if not provided, a default alias is computed */
+    /** आउटपुट के लिए वैकल्पिक alias; यदि प्रदान नहीं किया गया, तो एक डिफ़ॉल्ट alias गणना किया जाता है */
     alias?: string;
     expandArray?: boolean;
 }
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Aggregate प्रतिक्रिया संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate रिस्पॉन्स संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 
@@ -361,7 +361,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-निम्नलिखित रिसोर्स एकत्रित किए जा सकते हैं:
+निम्नलिखित संसाधनों को aggregate किया जा सकता है:
 
 - AffiliateEvent
 - AnonymousVote

@@ -1,22 +1,22 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このAPIエンドポイントはコメントを作成する機能を提供します。
+このAPIエンドポイントは、コメントを作成する機能を提供します。
 
-一般的な使用例はカスタムUI、統合、またはインポートです。
+一般的なユースケースは、カスタムUI、統合、またはインポートです。
 
-注意事項:
+注意点:
 
-- このAPIは、必要に応じてコメントウィジェットを「ライブ」で更新できます（これにより `creditsCost` が `1` から `2` に増加します）。
-- メールアドレスが提供されると、このAPIはシステム内にユーザーオブジェクトを自動的に作成します。
-- 異なるメールアドレスで同じユーザー名のコメントを2件保存しようとすると、2つ目のコメントでエラーになります。 
-- `parentId` を指定していて、子コメントの `notificationSentForParent` が false の場合、**親コメントに対して通知を送信します**。これは毎時間行われます（送信されるメール数を減らすために通知をまとめて送信します）。
-- ユーザー作成時に歓迎メールを送信したり、コメント検証メールを送信したい場合は、クエリパラメータで `sendEmails` を `true` に設定してください。
-- このAPIで作成されたコメントは、管理アプリの Analytics および Moderation ページに表示されます。
-- 設定がオンになっている場合、コメント投稿者の名前やコメント本文の「悪い言葉」はマスクされます。
-- このAPIで作成されたコメントは、必要に応じてスパムチェックを受けることができます。
-- Customization Rule 管理ページで設定された最大コメント長などの設定は、ここにも適用されます。
+- このAPIは、必要に応じてコメントウィジェットを「ライブ」で更新できます(この場合、`creditsCost` が `1` から `2` に増加します)。
+- メールアドレスが提供された場合、このAPIは自動的にシステム内にユーザーオブジェクトを作成します。
+- 異なるメールアドレスで同じユーザー名のコメントを2つ保存しようとすると、2つ目のコメントでエラーが発生します。
+- `parentId` を指定し、子コメントの `notificationSentForParent` が false の場合、**親コメントの通知を送信します**。これは1時間ごとに行われます(送信されるメールの数を減らすため、通知をまとめてバッチ処理します)。
+- ユーザー作成時にウェルカムメールやコメント確認メールを送信したい場合は、クエリパラメータの `sendEmails` を `true` に設定してください。
+- このAPI経由で作成されたコメントは、管理アプリのアナリティクスページおよびモデレーションページに表示されます。
+- 設定が有効になっている場合、「不適切な言葉」はコメント投稿者名やコメントテキスト内で引き続きマスクされます。
+- このAPI経由で作成されたコメントも、必要に応じてスパムチェックの対象にできます。
+- カスタマイズルール管理ページで設定された最大コメント長などの設定は、ここでも適用されます。
 
-コメントウィジェットに表示されるために送信するのに必要な最小データは、次のとおりです:
+コメントウィジェットに表示されるために必要な最小限のデータは以下の通りです:
 
 [inline-code-attrs-start title = '最小限のコメントPOST cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-より現実的なリクエストは次のようになります:
+より現実的なリクエストは以下のようになります:
 
-[inline-code-attrs-start title = 'コメントPOSTのcURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'コメントPOST cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,20 +63,20 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'コメントPOSTリクエストの構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'コメントPOSTリクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** 同じ urlId を持つコメントウィジェットのインスタンスを閲覧しているユーザーに対してコメントを「ライブ」で表示するかどうか。注意：クレジットコストが1から2に倍増します。 **/
+	/** 同じurlIdを持つコメントウィジェットのインスタンスを閲覧しているユーザーに対して、コメントを「ライブ」で表示するかどうか。注意: クレジットコストが1から2に倍増します。 **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'コメントPOSTレスポンスの構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'コメントPOSTレスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
@@ -87,7 +87,7 @@ interface CommentPostResponse {
     reason?: string
     /** 作成されたコメント。 **/
     comment?: Comment
-    /** 関連するユーザー（既に存在していたかどうかは問わない）。 **/
+    /** 関連するユーザー。既に存在していた場合とそうでない場合があります。 **/
     user?: User
 }
 [inline-code-end]

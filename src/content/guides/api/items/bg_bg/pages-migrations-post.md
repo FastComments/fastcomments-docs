@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Миграции на страници'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Този маршрут премества коментари и страници от един `urlId` или домейн към друг, същото като [инструмента за миграция на домейни](/guide-migrations.html#migrating-domains) в таблото. До 100 миграции могат да бъдат изпратени в една заявка. Те се изпълняват в зададения ред, така че `a` към `b`, последвано от `b` към `c`, работи.
+Този маршрут премества коментари и страници от един `urlId` или домейн към друг, по същия начин като [инструмента за миграция на домейни](/guide-migrations.html#migrating-domains) в таблото за управление. Могат да се изпращат до 100 миграции на заявка. Те се изпълняват в посочения ред, така че `a` към `b`, последвано от `b` към `c`, работи.
 
 Всяка миграция има `type`:
 
 - `urlId` премества страницата, чийто `urlId` е точно `from`. `post-1` не съвпада с `post-10`.
-- `domain` намира/заменя `from` във всеки `urlId` и `url` и актуализира `domain` на всеки коментар. И двете стойности трябва да бъдат домейн, като `old.example.com`.
+- `domain` търси и заменя `from` във всеки `urlId` и `url`, и обновява `domain` на всеки коментар. И двете стойности трябва да са домейни, като `old.example.com`.
 
-Коментарите, страницата, реакциите към страницата, гласовете, известията и абонаментите се преместват. Ако страница вече съществува на `to`, двете страници се обединяват.
+Коментарите, страницата, реакциите на страницата, гласовете, известията и абонаментите се преместват. Ако вече съществува страница на `to`, двете страници се обединяват.
 
-Миграцията се изпълнява като пакетна задача. Отговорът съдържа `batchJobId`. Извършвайте заявки [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id), за да следите прогреса. След като задачата завърши, тя има резултат за всяка миграция и `undoId`, който можете да предадете на [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) в рамките на 90 дни.
+Миграцията се изпълнява като пакетна задача. Отговорът съдържа `batchJobId`. Извиквайте [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id), за да следите напредъка ѝ. Когато задачата приключи, тя има резултат за всяка миграция и `undoId`, който можете да подадете на [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) в рамките на 90 дни.
 
-Заявката се валидира преди да бъде поставена в опашка. Ако някоя миграция е невалидна, цялата заявка се проваля с код `422` и нищо не се изпълнява.
+Заявката се валидира, преди нещо да бъде поставено в опашка. Ако някоя миграция е невалидна, цялата заявка се проваля с `422` и нищо не се изпълнява.
 
-Поставянето в опашка на миграция не струва нищо. Когато задачата завърши, се начислява `1` кредит за всеки `1000` мигрирани коментари, с минимум `1`.
+Поставянето на миграция в опашка не струва нищо. Когато задачата приключи, се таксува `1` кредит на `1000` мигрирани коментара, с минимум `1`.
 
-[inline-code-attrs-start title = 'Пример cURL за миграции на страници'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример с cURL за миграции на страници'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
-  --url 'https://fastcomments.fastcomments.com/api/v1/pages/migrations?tenantId=demo&API_KEY=DEMO_API_SECRET' \
+  --url 'https://fastcomments.com/api/v1/pages/migrations?tenantId=demo&API_KEY=DEMO_API_SECRET' \
   --header 'Content-Type: application/json' \
   --data '{
 	"migrations": [
@@ -28,7 +28,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на заявка за миграции на страници'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката за миграции на страници'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsQueryParams {
     tenantId: string
@@ -36,34 +36,34 @@ interface PageMigrationsQueryParams {
 }
 
 interface PageMigrationsBody {
-    /** Run in the order given. At most 100. **/
+    /** Изпълняват се в посочения ред. Максимум 100. **/
     migrations: PageMigration[]
 }
 
 interface PageMigration {
-    /** At most 1000 characters. Leading and trailing whitespace is removed. **/
+    /** Максимум 1000 символа. Началните и крайните интервали се премахват. **/
     from: string
-    /** Must be different from "from". At most 1000 characters. **/
+    /** Трябва да е различно от "from". Максимум 1000 символа. **/
     to: string
-    /** "urlId" only matches the exact urlId. "domain" find/replaces the value inside every urlId and url. **/
+    /** "urlId" съвпада само с точния urlId. "domain" търси и заменя стойността във всеки urlId и url. **/
     type: 'urlId' | 'domain'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговор за миграции на страници'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на отговора за миграции на страници'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Включва се при неуспех. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-migrations' | 'too-many-migrations' | 'invalid-migration' | 'internal'
-    /** Included on failure. For invalid-migration, this names the index of the first invalid migration. **/
+    /** Включва се при неуспех. За invalid-migration това посочва индекса на първата невалидна миграция. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** Подайте на GET /api/v1/batch-jobs/:id за напредък и резултат. **/
     batchJobId?: string
 }
 [inline-code-end]
 
-#### Notes
+#### Бележки
 
-- Задачите за един наемател се изпълняват една по една, най-старите първо. Втора миграция изчаква първата да завърши.
+- Задачите за един tenant се изпълняват по една наведнъж, най-старата първа. Втората миграция изчаква първата да приключи.
 - `PATCH /api/v1/pages/:id` с нов `urlId` променя само страницата, а не нейните коментари. Използвайте този маршрут, за да преместите коментарите на страница.

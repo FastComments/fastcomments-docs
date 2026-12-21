@@ -1,26 +1,26 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ovaj API koristi paginaciju, koju pružaju parametri `skip`, `limit`, `before` i `after`. AuditLog zapisi se vraćaju u stranicama od `1000` po zadanim postavkama, do maksimalnog `limit` od `10000`, poredani po `when` i `id`. Stranice su velike jer se ovaj krajnji punkt obično koristi za izvoz povijesti, a ne za interaktivno listanje.
+Ovaj API koristi paginaciju, koju omogućavaju parametri `skip`, `limit`, `before` i `after`. AuditLogovi se vraćaju u stranicama od `1000` zapisa po defaultu, s maksimalnim `limit`om od `10000`, sortirani po `when` i `id`. Stranice su velike jer se ovaj endpoint obično koristi za izvoz povijesti, a ne za interaktivno listanje.
 
-Svaki `100` vraćenih zapisa košta `1` kredit.
+Svaki `100` vraćenih zapisa ima cijenu od `1` kredita.
 
-Prema zadanim postavkama, dobit ćete popis s **najnovijim stavkama prvo**. Na ovaj način možete povlačiti podatke počevši od `skip=0`, paginirajući sve dok ne pronađete posljednji zapis koji ste obradili.
+Po defaultu dobit ćete listu s **najnovijim stavkama prvo**. Tako možete započeti s `skip=0` i paginirati dok ne pronađete posljednji zapis koji ste već obradili.
 
-Alternativno, možete sortirati najstarije prvo i paginirati sve dok ne ostane više zapisa.
+Alternativno, možete sortirati od najstarijeg prema najnovijem i paginirati dok više nema zapisa.
 
-Sortiranje se može izvršiti postavljanjem `order` na `ASC` ili `DESC`. Zadano je `DESC`.
+Sortiranje se može postaviti parametrom `order` na `ASC` ili `DESC`. Default je `DESC`.
 
-Upiti po datumu mogu se izvršiti putem `before` i `after` kao vremenskih oznaka u milisekundama. `before` i `after` NISU inkluzivni i svaki se može koristiti samostalno.
+Pretraživanje po datumu moguće je putem `before` i `after` kao vremenskih oznaka s milisekundama. `before` i `after` NISU inkluzivni, a svaki se može koristiti i samostalno.
 
-## Pronalaženje što se dogodilo osobi
+## Pronalaženje što se dogodilo s osobom
 
-Svaki događaj bilježi tko ga je izvršio (`username`, `userId`, `ip`) i, odvojeno, na čemu je izvršen. `targetLabel` je čitljiva oznaka za taj objekt, na primjer `jsmith (jsmith@example.com)`, a `targetId` je njegov ID. Koristite `target` za podudaranje podstringa neosjetljivo na veličinu slova na oznaci kada znate ime ili e‑mail osobe, ali ne i njen ID.
+Svaki zapisuje tko je izvršio događaj (`username`, `userId`, `ip`) te, odvojeno, na čemu je izvršen. `targetLabel` je čitljiva oznaka tog objekta, npr. `jsmith (jsmith@example.com)`, a `targetId` je njegov id. Koristite `target` za pretragu podniza bez obzira na velika/mala slova na oznaci kada znate ime ili e-mail osobe, ali ne i njezin id.
 
-Brisanja bilježe oznaku u trenutku događaja, tako da se uklonjeni korisnik ili moderator i dalje može identificirati nakon što je osnovni zapis izbrisan.
+Brisanja bilježe oznaku u trenutku događaja, tako da se uklonjeni korisnik ili moderator može identificirati i nakon što temeljni zapis nestane.
 
-## Upravljani najmodavci
+## Upravljani tenantovi
 
-Ako vaš najmodavac upravlja drugim najmodavcima, postavite `includeManagedTenants=true` kako biste vratili događaje iz vašeg najmodavca i svih najmodavaca koje on upravlja u jednom odgovoru. Svaki vraćeni zapis ima `tenantId` koji vam govori iz kojeg najmodavca potječe.
+Ako vaš tenant upravlja drugim tenantovima, postavite `includeManagedTenants=true` da biste u jednom odgovoru dobili događaje iz svog tenanta i svih tenantova koje upravlja. `tenantId` svakog vraćenog zapisa govori vam iz kojeg tenanta dolazi.
 
 [inline-code-attrs-start title = 'AuditLog cURL primjer'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,43 +28,43 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/audit-logs?tenantId=demo&API_KEY=DEMO_API_SECRET&skip=0&order=ASC&before=123&after=456'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahtjeva za AuditLog'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura AuditLog zahtjeva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsRequestQueryParams {
     tenantId: string
     API_KEY: string
     order?: 'ASC' | 'DESC'
-    /** Max 10000. Defaults to 1000. **/
+    /** Maksimalno 10000. Default 1000. **/
     limit?: number
     skip?: number
     before?: number
     after?: number
-    /** Only events performed by this username. **/
+    /** Samo događaji koje je izvršio ovaj username. **/
     username?: string
-    /** Only events from this IP address. **/
+    /** Samo događaji s ove IP adrese. **/
     ip?: string
-    /** Only events of this type. **/
+    /** Samo događaji ovog tipa. **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** Only events for this resource, e.g. User or Moderator. **/
+    /** Samo događaji za ovaj resurs, npr. User ili Moderator. **/
     resourceName?: string
-    /** Only events whose affected object has this id. **/
+    /** Samo događaji čiji pogođeni objekt ima ovaj id. **/
     targetId?: string
-    /** Case-insensitive substring match on the affected object's label. **/
+    /** Pretraga podniza bez obzira na velika/mala slova na oznaci pogođenog objekta. **/
     target?: string
-    /** Also return events from tenants this tenant manages. **/
+    /** Također vrati događaje iz tenantova koje ovaj tenant upravlja. **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora za AuditLog'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura AuditLog odgovora'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Uključeno kod neuspjeha. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
-    /** Included on failure. **/
+    /** Uključeno kod neuspjeha. **/
     reason?: string
-    /** The logs! **/
+    /** Zapisi! **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

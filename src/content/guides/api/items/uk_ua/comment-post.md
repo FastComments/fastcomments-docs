@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Цей API-ендпоінт надає можливість створювати коментарі.
 
-Типові варіанти використання: кастомні інтерфейси, інтеграції або імпорти.
+Типові випадки використання — власні інтерфейси користувача, інтеграції або імпорт даних.
 
 Примітки:
 
-- Цей API може оновлювати віджет коментарів "live" за бажанням (це збільшує `creditsCost` з `1` до `2`).
-- Якщо вказано email, цей API автоматично створить об'єкти користувачів у нашій системі.
-- Спроба зберегти два коментарі з різними email, але однаковим іменем користувача, призведе до помилки для другого коментаря. 
-- Якщо ви вказуєте `parentId`, і дочірній коментар має `notificationSentForParent` зі значенням false, **ми відправимо повідомлення для батьківського коментаря**. Це робиться щогодини (ми групуємо повідомлення, щоб зменшити кількість відправлених електронних листів).
-- Якщо ви хочете надсилати вітальні листи при створенні користувачів або листи для верифікації коментарів, встановіть `sendEmails` в `true` у параметрах запиту.
-- Коментарі, створені через цей API, відображатимуться на сторінках Аналітики та Модерації в адмін-додатку.
-- Якщо налаштування увімкнено, "bad words" все ще маскуються в іменах коментаторів та в тексті коментаря.
-- Коментарі, створені через цей API, все ще можуть перевірятися на спам за бажанням.
-- Налаштування, такі як максимальна довжина коментаря, якщо вони вказані через сторінку правил кастомізації в адмін-панелі, застосовуватимуться тут.
+- Цей API може оновлювати віджет коментарів «наживо», якщо потрібно (це збільшує `creditsCost` з `1` до `2`).
+- Цей API автоматично створює об'єкти користувачів у нашій системі, якщо вказано email.
+- Спроба зберегти два коментарі з різними email, але однаковим іменем користувача, призведе до помилки для другого коментаря.
+- Якщо ви вказуєте `parentId`, а у дочірнього коментаря `notificationSentForParent` має значення false, **ми надішлемо сповіщення для батьківського коментаря**. Це робиться щогодини (ми групуємо сповіщення разом, щоб зменшити кількість надісланих листів).
+- Якщо ви хочете надсилати вітальні листи під час створення користувачів або листи для підтвердження коментарів, встановіть `sendEmails` у `true` у параметрах запиту.
+- Коментарі, створені через цей API, відображатимуться на сторінках Analytics та Moderation в адмін-застосунку.
+- «заборонені слова» все одно маскуються в іменах коментаторів та тексті коментарів, якщо відповідне налаштування увімкнено.
+- Коментарі, створені через цей API, за бажанням все одно можуть перевірятися на спам.
+- Конфігурація, наприклад максимальна довжина коментаря, якщо вона налаштована на сторінці адміністрування Customization Rule, застосовуватиметься і тут.
 
-Мінімальні дані, необхідні для відправки і відображення у віджеті коментарів, такі:
+Мінімальні дані, необхідні для надсилання, які відображатимуться у віджеті коментарів, такі:
 
-[inline-code-attrs-start title = 'Мінімальний приклад POST cURL для коментаря'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад мінімального POST-запиту коментаря через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-Більш реальний запит може виглядати так:
+Більш реалістичний запит може виглядати так:
 
-[inline-code-attrs-start title = 'Приклад POST cURL запиту для коментаря'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад POST-запиту коментаря через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -69,25 +69,25 @@ interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Чи повинен коментар з'являтися "live" для користувачів, які переглядають екземпляри віджета коментарів з тим же urlId. ПРИМІТКА: Подвоює вартість у кредитах з 1 до 2. **/
+	/** Чи має коментар з'являтися «наживо» для користувачів, які переглядають екземпляри віджета коментарів з тим самим urlId. ПРИМІТКА: Подвоює вартість кредитів з 1 до 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура відповіді POST для коментаря'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура POST-відповіді коментаря'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** Повертається у разі помилки. **/
+    /** Включається у разі помилки. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** Повертається у разі помилки. **/
+    /** Включається у разі помилки. **/
     reason?: string
     /** Створений коментар. **/
     comment?: Comment
-    /** Пов'язаний користувач — може вже існувати або бути щойно створеним. **/
+    /** Пов'язаний користувач, який міг або не міг існувати раніше. **/
     user?: User
 }
 [inline-code-end]

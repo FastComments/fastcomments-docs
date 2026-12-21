@@ -1,28 +1,28 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот API использует пагинацию, предоставляемую параметрами `skip`, `limit`, `before` и `after`. AuditLogs возвращаются страницами по `1000` записей по умолчанию, до максимального `limit` в `10000`, упорядоченные по `when` и `id`. Страницы большие, потому что этот эндпоинт обычно используется для выгрузки истории, а не для интерактивного постраничного просмотра.
+Этот API использует пагинацию, предоставляемую параметрами `skip`, `limit`, `before` и `after`. AuditLogs по умолчанию возвращаются страницами по `1000` записей, с максимальным `limit` равным `10000`, отсортированные по `when` и `id`. Страницы такие большие, потому что этот эндпоинт обычно используется для выгрузки истории, а не для её интерактивного просмотра.
 
-Каждые `100` возвращаемых записей стоят `1` кредит.
+Каждые `100` возвращённых логов имеют стоимость `1` кредит.
 
-По умолчанию вы получаете список с **самыми новыми элементами первыми**. Таким образом, вы можете опрашивать, начиная с `skip=0`, постранично, пока не найдете последнюю запись, которую вы обработали.
+По умолчанию вы получите список, **отсортированный от самых новых к старым**. Таким образом, вы можете начать опрос с `skip=0` и продолжать пагинацию, пока не найдёте последнюю обработанную вами запись.
 
-Также можно сортировать от старых к новым и постранично получать данные, пока не останется записей.
+В качестве альтернативы, вы можете отсортировать от старых к новым и продолжать пагинацию, пока записи не закончатся.
 
-Сортировку можно задать, установив `order` в `ASC` или `DESC`. По умолчанию — `DESC`.
+Сортировка выполняется установкой `order` в значение `ASC` или `DESC`. По умолчанию используется `DESC`.
 
-Запросы по дате возможны через `before` и `after` в виде меток времени в миллисекундах. `before` и `after` НЕ включают указанные границы, и каждый из них можно использовать отдельно.
+Фильтрация по дате возможна через `before` и `after` в виде временных меток с миллисекундами. `before` и `after` НЕ являются включающими, и каждый из них можно использовать отдельно.
 
-## Поиск событий, связанных с человеком
+## Поиск событий, связанных с пользователем
 
-Каждое событие фиксирует, кто его выполнил (`username`, `userId`, `ip`), а также, над чем оно было выполнено. `targetLabel` — человекочитаемая метка для этого объекта, например `jsmith (jsmith@example.com)`, а `targetId` — его идентификатор. Используйте `target` для поиска подстроки в метке без учёта регистра, когда известны имя или email человека, но не его id.
+Каждое событие записывает, кто его выполнил (`username`, `userId`, `ip`) и, отдельно, над каким объектом оно было выполнено. `targetLabel` — это удобочитаемая метка этого объекта, например `jsmith (jsmith@example.com)`, а `targetId` — его идентификатор. Используйте `target` для поиска подстроки без учёта регистра по метке, когда вы знаете имя или email пользователя, но не его идентификатор.
 
-При удалении сохраняется метка на момент события, поэтому удалённый пользователь или модератор могут быть идентифицированы даже после удаления исходной записи.
+При удалении метка фиксируется на момент события, поэтому удалённого пользователя или модератора всё ещё можно идентифицировать после удаления исходной записи.
 
-## Управляемые арендаторы
+## Управляемые тенанты
 
-Если ваш арендатор управляет другими арендаторами, установите `includeManagedTenants=true`, чтобы получить события как от вашего арендатора, так и от всех арендаторов, которыми он управляет, в одном ответе. `tenantId` каждой возвращённой записи указывает, от какого арендатора она пришла.
+Если ваш тенант управляет другими тенантами, установите `includeManagedTenants=true`, чтобы получить события из вашего тенанта и всех управляемых им тенантов в одном ответе. Поле `tenantId` каждого возвращённого лога указывает, из какого тенанта он пришёл.
 
-[inline-code-attrs-start title = 'Пример cURL для AuditLog'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL-запроса AuditLog'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/audit-logs?tenantId=demo&API_KEY=DEMO_API_SECRET&skip=0&order=ASC&before=123&after=456'
@@ -34,24 +34,24 @@ interface AuditLogsRequestQueryParams {
     tenantId: string
     API_KEY: string
     order?: 'ASC' | 'DESC'
-    /** Max 10000. Defaults to 1000. **/
+    /** Максимум 10000. По умолчанию 1000. **/
     limit?: number
     skip?: number
     before?: number
     after?: number
-    /** Only events performed by this username. **/
+    /** Только события, выполненные этим именем пользователя. **/
     username?: string
-    /** Only events from this IP address. **/
+    /** Только события с этого IP-адреса. **/
     ip?: string
-    /** Only events of this type. **/
+    /** Только события этого типа. **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** Only events for this resource, e.g. User or Moderator. **/
+    /** Только события для этого ресурса, например User или Moderator. **/
     resourceName?: string
-    /** Only events whose affected object has this id. **/
+    /** Только события, у которых затронутый объект имеет этот идентификатор. **/
     targetId?: string
-    /** Case-insensitive substring match on the affected object's label. **/
+    /** Поиск подстроки без учёта регистра по метке затронутого объекта. **/
     target?: string
-    /** Also return events from tenants this tenant manages. **/
+    /** Также возвращать события из тенантов, которыми управляет этот тенант. **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
@@ -60,11 +60,11 @@ interface AuditLogsRequestQueryParams {
 [inline-code-start]
 interface AuditLogsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Включается при ошибке. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
-    /** Included on failure. **/
+    /** Включается при ошибке. **/
     reason?: string
-    /** The logs! **/
+    /** Логи! **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

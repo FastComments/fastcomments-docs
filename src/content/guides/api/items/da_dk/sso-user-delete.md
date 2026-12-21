@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Denne rute giver mulighed for at fjerne en enkelt SSO-bruger efter deres id.
+Denne rute giver mulighed for at fjerne en enkelt SSO-bruger via dennes id.
 
-Bemærk at indlæsning af kommentar-widget'en igen med en payload for denne bruger simpelthen vil genskabe brugeren problemfrit.
+Bemærk, at hvis kommentar-widgetten indlæses igen med en payload for denne bruger, vil brugeren blot blive genskabt problemfrit.
 
-Sletning af brugerens kommentarer er mulig via `deleteComments` query-parameteren. Bemærk at hvis dette er sandt:
+Det er muligt at slette brugerens kommentarer via query-parameteren `deleteComments`. Bemærk, at hvis denne er true:
 
-1. Alle brugerens kommentarer vil blive slettet live.
-2. Alle __underordnede__ (nu forældreløse) kommentarer vil blive slettet eller anonymiseret baseret på hver kommentars tilknyttede sidekonfiguration. For eksempel, hvis trådsletningstilstand er "anonymize", så forbliver svar, og brugerens kommentarer vil blive anonymiseret. Dette gælder kun, når `commentDeleteMode` er `Remove` (standardværdien).
+1. Alle brugerens kommentarer slettes live.
+2. Alle __underordnede__ (nu forældreløse) kommentarer slettes eller anonymiseres baseret på den tilknyttede sidekonfiguration for hver kommentar. Hvis trådsletningstilstanden f.eks. er "anonymize", forbliver svarene, og brugerens kommentarer anonymiseres. Dette gælder kun, når `commentDeleteMode` er `Remove` (standardværdien).
 3. `creditsCost` bliver `2`.
 
-### Anonymiserede Kommentarer
+### Anonymiserede kommentarer
 
 Du kan beholde brugerens kommentarer, men blot anonymisere dem ved at sætte `commentDeleteMode=1`.
 
-Hvis brugerens kommentarer er anonymiseret, så sættes følgende værdier til null:
+Hvis brugerens kommentarer anonymiseres, sættes følgende værdier til null:
 
     - commenterName
     - commenterEmail
@@ -26,17 +26,17 @@ Hvis brugerens kommentarer er anonymiseret, så sættes følgende værdier til n
 
 `isDeleted` og `isDeletedUser` sættes til `true`.
 
-Ved rendering vil kommentar-widget'en bruge `DELETED_USER_PLACEHOLDER` (standard: "[deleted]") for brugerens navn og `DELETED_CONTENT_PLACEHOLDER` for kommentaren. Disse kan tilpasses via Widget Customization UI.
+Ved rendering vil kommentar-widgetten bruge `DELETED_USER_PLACEHOLDER` (standard: "[deleted]") som brugerens navn og `DELETED_CONTENT_PLACEHOLDER` for kommentaren. Disse kan tilpasses via Widget Customization UI.
 
 ### Eksempler
 
-[inline-code-attrs-start title = 'SSOUser Fjernelse cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'cURL-eksempel på fjernelse af SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser Fjernelse Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Anmodningsstruktur for fjernelse af SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
     Remove = 0, // default
@@ -53,7 +53,7 @@ interface SSOUsersDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser Fjernelse Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Svarstruktur for fjernelse af SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'

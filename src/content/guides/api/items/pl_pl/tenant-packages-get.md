@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-To API używa paginacji, zapewnianej przez parametr zapytania `skip`. TenantPackages są zwracane stronami po `100`, uporządkowane według `createdAt` i `id`.
+Ten interfejs API korzysta ze stronicowania, udostępnianego za pomocą parametru zapytania `skip`. TenantPackages są zwracane w stronach po `100`, posortowane według `createdAt` i `id`.
 
-Koszt zależy od liczby zwróconych tenant packages i wynosi `1 credit per 10` zwróconych tenant packages.
+Koszt zależy od liczby zwróconych pakietów dzierżawy i wynosi `1 kredyt za 10` zwróconych pakietów dzierżawy.
 
 [inline-code-attrs-start title = 'Przykład cURL dla TenantPackage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Liczba tenant packages do pominięcia przy paginacji. **/
+    /** Liczba pakietów dzierżawy do pominięcia w stronicowaniu. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantPackagesRequestQueryParams {
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

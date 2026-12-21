@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Questo endpoint sposta commenti e pagine da un `urlId` o dominio a un altro, allo stesso modo dello [Domain Migration tool](/guide-migrations.html#migrating-domains) nella dashboard. È possibile inviare fino a 100 migrazioni per richiesta. Vengono eseguite nell'ordine fornito, quindi `a` a `b` seguito da `b` a `c` funziona.
+Questa rotta sposta i commenti e le pagine da un `urlId` o dominio a un altro, come lo [strumento di migrazione dei domini](/guide-migrations.html#migrating-domains) nella dashboard. È possibile inviare fino a 100 migrazioni per richiesta. Vengono eseguite nell'ordine fornito, quindi da `a` a `b` seguita da `b` a `c` funziona.
 
 Ogni migrazione ha un `type`:
 
-- `urlId` sposta la pagina il cui `urlId` è esattamente `from`. `post-1` non corrisponde a `post-10`.
-- `domain` trova/sostituisce `from` all'interno di ogni `urlId` e `url`, e aggiorna il `domain` di ogni commento. Entrambi i valori devono essere un dominio, ad esempio `old.example.com`.
+- `urlId` sposta la pagina il cui `urlId` corrisponde esattamente a `from`. `post-1` non corrisponde a `post-10`.
+- `domain` trova e sostituisce `from` all'interno di ogni `urlId` e `url`, e aggiorna il `domain` di ogni commento. Entrambi i valori devono essere un dominio, come `old.example.com`.
 
-Commenti, la pagina, le reazioni alla pagina, i voti, le notifiche e le sottoscrizioni vengono tutti spostati. Se una pagina esiste già su `to`, le due pagine vengono unite.
+Commenti, la pagina, le reazioni della pagina, i voti, le notifiche e le sottoscrizioni vengono tutti spostati. Se esiste già una pagina su `to`, le due pagine vengono unite.
 
-La migrazione viene eseguita come un batch job. La risposta contiene un `batchJobId`. Esegui il polling di [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) per seguirne l'avanzamento. Una volta completato il job, contiene un risultato per migrazione e un `undoId` che puoi passare a [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) entro 90 giorni.
+La migrazione viene eseguita come un job batch. La risposta contiene un `batchJobId`. Interroga [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id) per seguirne l'avanzamento. Una volta completato, il job contiene un risultato per ogni migrazione e un `undoId` che puoi passare a [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) entro 90 giorni.
 
-La richiesta viene convalidata prima che venga accodata. Se una migrazione è invalida, l'intera richiesta fallisce con un `422` e nulla viene eseguito.
+La richiesta viene validata prima che qualsiasi cosa venga messa in coda. Se una qualsiasi migrazione non è valida, l'intera richiesta fallisce con un `422` e non viene eseguito nulla.
 
-Accodare una migrazione non costa nulla. Quando il job termina, costa `1` credito per `1000` commenti migrati, con un minimo di `1`.
+Mettere in coda una migrazione non costa nulla. Al termine del job, il costo è di `1` credito per ogni `1000` commenti spostati, con un minimo di `1`.
 
-[inline-code-attrs-start title = 'Esempio cURL per le migrazioni di pagina'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL di Page Migrations'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/pages/migrations?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -28,7 +28,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della richiesta di migrazioni di pagina'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della richiesta di Page Migrations'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsQueryParams {
     tenantId: string
@@ -36,34 +36,34 @@ interface PageMigrationsQueryParams {
 }
 
 interface PageMigrationsBody {
-    /** Run in the order given. At most 100. **/
+    /** Vengono eseguite nell'ordine fornito. Al massimo 100. **/
     migrations: PageMigration[]
 }
 
 interface PageMigration {
-    /** At most 1000 characters. Leading and trailing whitespace is removed. **/
+    /** Al massimo 1000 caratteri. Gli spazi bianchi iniziali e finali vengono rimossi. **/
     from: string
-    /** Must be different from "from". At most 1000 characters. **/
+    /** Deve essere diverso da "from". Al massimo 1000 caratteri. **/
     to: string
-    /** "urlId" only matches the exact urlId. "domain" find/replaces the value inside every urlId and url. **/
+    /** "urlId" corrisponde solo all'urlId esatto. "domain" trova e sostituisce il valore all'interno di ogni urlId e url. **/
     type: 'urlId' | 'domain'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della risposta di migrazioni di pagina'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della risposta di Page Migrations'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PageMigrationsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Incluso in caso di fallimento. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-migrations' | 'too-many-migrations' | 'invalid-migration' | 'internal'
-    /** Included on failure. For invalid-migration, this names the index of the first invalid migration. **/
+    /** Incluso in caso di fallimento. Per invalid-migration, indica l'indice della prima migrazione non valida. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** Passare a GET /api/v1/batch-jobs/:id per l'avanzamento e il risultato. **/
     batchJobId?: string
 }
 [inline-code-end]
 
 #### Note
 
-- I job per un tenant vengono eseguiti uno alla volta, dal più vecchio al più recente. Una seconda migrazione attende che la prima termini.
-- `PATCH /api/v1/pages/:id` con un nuovo `urlId` cambia solo la pagina, non i suoi commenti. Usa questo endpoint per spostare i commenti di una pagina.
+- I job per un singolo tenant vengono eseguiti uno alla volta, dal più vecchio. Una seconda migrazione attende il completamento della prima.
+- `PATCH /api/v1/pages/:id` con un nuovo `urlId` modifica solo la pagina, non i suoi commenti. Usa questa rotta per spostare i commenti di una pagina.

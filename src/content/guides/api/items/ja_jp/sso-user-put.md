@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは単一のSSOユーザーを更新する機能を提供します。
+このルートは、単一のSSOユーザーを更新する機能を提供します。
 
 [inline-code-attrs-start title = 'SSOUser 更新 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,14 +15,14 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-この例ではアクセス制御のために `groupIds` を指定していますが、これは任意です。
+この例では、アクセス制御のために `groupIds` を指定していますが、これは省略可能です。
 
 [inline-code-attrs-start title = 'SSOUser 更新リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** メールまたはユーザー名が変更された場合、これをtrueに設定するとユーザーのコメントも更新できます。これによりクレジットコストが2倍になります。 **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -31,10 +31,10 @@ interface SSOUserPutQueryParams {
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
-    /** 失敗時に含まれます。 **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-exists'
-    /** 失敗時に含まれます。 **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // 成功時に更新されたユーザーを返します。
+    user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]

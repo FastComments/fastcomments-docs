@@ -1,47 +1,47 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Это место, где выполняется агрегирование результатов.
+Здесь происходит агрегация результатов.
 
-Структура ответа агрегации выглядит следующим образом:
+Структура ответа агрегации следующая:
 
 [inline-code-attrs-start title = 'Структура QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** Карта значения к количеству его вхождений для текущей точки данных (датовый бакет или страница). **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Примечание — null, когда timeBucket не указан. **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** Общее количество агрегированных результатов. **/
+    /** The total number of results aggregated. **/
     total: number
-    /** Полученное взвешенное среднее. Это число с плавающей точкой, обычно с двумя знаками после запятой или меньше. **/
+    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
     average: number
-    /** Строка даты, указывающая, когда эти данные были рассчитаны, поскольку они могут браться из кэша. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
 }
 [inline-code-end]
 
-Ниже перечислены параметры запроса, доступные для агрегации:
+Вот параметры запроса, доступные для агрегации:
 
 [inline-code-attrs-start title = 'Структура запроса QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Можно агрегировать результаты для одного или нескольких вопросов. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Агрегировать для конкретной страницы. **/
+    /** Aggregate for a specific page. **/
     urlId?: string
-    /** Агрегировать для конкретного пользователя. **/
+    /** Aggregate for a specific user. **/
     userId?: string
-    /** Принудительно пересчитать сейчас и обновить кэш. **/
+    /** Force recalculate now and update the cache. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -82,21 +82,21 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Включено при ошибке. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включено при ошибке. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
 [inline-code-end]
 
-### Примечания по производительности
+### Замечания по производительности
 
-- При промахе кэша агрегация обычно занимает пять секунд на миллион результатов.
-- В противном случае запросы выполняются за постоянное время.
+- В случае промаха кэша агрегация обычно занимает около пяти секунд на миллион результатов.
+- В остальных случаях запросы выполняются за постоянное время.
 
-### Примечания по кэшированию и стоимости
+### Замечания по кэшированию и стоимости
 
-- Когда указан `forceRecalculate`, стоимость всегда равна `10`, вместо обычных `2`.
-- Если кэш истекает и данные пересчитываются, стоимость по-прежнему составляет постоянные `2`, если `forceRecalculate` не указан. Срок жизни кэша зависит от объема агрегируемого набора данных (может варьироваться от 30 секунд до 5 минут).
+- Если указан `forceRecalculate`, стоимость всегда составляет `10` вместо обычных `2`.
+- Если кэш истёк и данные пересчитаны, стоимость остаётся постоянной — `2`, если `forceRecalculate` не указан. Кэш истекает в зависимости от размера агрегируемого набора данных (может варьироваться от 30 секунд до 5 минут).
 - Это сделано для стимулирования использования кэша.

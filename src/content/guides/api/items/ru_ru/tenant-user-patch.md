@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот маршрут позволяет обновить одного `TenantUser`.
+Этот маршрут позволяет обновить один объект `TenantUser`.
 
 Обновление `TenantUser` имеет следующие ограничения:
 
-- `signUpDate` не может быть в будущем.
-- `locale` должен быть в списке [Поддерживаемые локали](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- `username` должен быть уникальным на всём FastComments.com. Если это проблема, мы рекомендуем вместо этого использовать SSO.
-- `email` должен быть уникальным на всём FastComments.com. Если это проблема, мы рекомендуем вместо этого использовать SSO.
-- Вы не можете обновлять `tenantId` пользователя.
+- Значение `signUpDate` не может быть в будущем.
+- Значение `locale` должно быть из списка [поддерживаемых локалей](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- Значение `username` должно быть уникальным на всём FastComments.com. Если это проблема, мы рекомендуем использовать SSO.
+- Значение `email` должно быть уникальным на всём FastComments.com. Если это проблема, мы рекомендуем использовать SSO.
+- Нельзя обновить `tenantId` пользователя.
 
-Мы можем создать `TenantUser` следующим образом
+Мы можем обновить `TenantUser` следующим образом:
 
 [inline-code-attrs-start title = 'Пример cURL-запроса обновления TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,18 +28,18 @@ curl --request PATCH \
 interface TenantUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Если email или username изменяются, вы можете установить это в true, чтобы также обновить комментарии пользователя. Это удвоит стоимость в кредитах. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа обновления TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура ответа на обновление TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPatchResponse {
     status: 'success' | 'failed'
-    /** Включается при неудаче. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'sign-up-date-in-future' | 'unsupported-locale' | 'unauthorized' | 'username-taken' | 'email-taken' | 'unauthorized' | 'no-package' | 'invalid-package' | 'tenant-user-limit-reached' | 'user-does-not-exist'
-    /** Включается при неудаче. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

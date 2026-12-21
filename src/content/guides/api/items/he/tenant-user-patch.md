@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מספק את היכולת לעדכן `TenantUser` יחיד.
+מסלול זה מאפשר עדכון של `TenantUser` יחיד.
 
-לעדכון `TenantUser` יש את ההגבלות הבאות:
+עדכון של `TenantUser` כפוף למגבלות הבאות:
 
 - ה-`signUpDate` לא יכול להיות בעתיד.
-- ה-`locale` חייב להיות ברשימת [לוקלים נתמכים](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- ה-`username` חייב להיות ייחודי בכל FastComments.com. אם זו בעיה, אנו מציעים להשתמש ב-SSO במקום זאת.
-- ה-`email` חייב להיות ייחודי בכל FastComments.com. אם זו בעיה, אנו מציעים להשתמש ב-SSO במקום זאת.
+- ה-`locale` חייב להיות ברשימת [השפות הנתמכות](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- ה-`username` חייב להיות ייחודי בכל FastComments.com. אם זו בעיה, אנו ממליצים להשתמש ב-SSO במקום זאת.
+- ה-`email` חייב להיות ייחודי בכל FastComments.com. אם זו בעיה, אנו ממליצים להשתמש ב-SSO במקום זאת.
 - לא ניתן לעדכן את ה-`tenantId` של משתמש.
 
-אנחנו יכולים ליצור `TenantUser` כדלקמן
+נוכל ליצור `TenantUser` באופן הבא
 
 [inline-code-attrs-start title = 'דוגמת cURL לעדכון TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -33,7 +33,7 @@ interface TenantUserPatchQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת עדכון TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת עדכון TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPatchResponse {
     status: 'success' | 'failed'

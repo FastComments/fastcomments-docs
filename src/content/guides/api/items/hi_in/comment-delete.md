@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह API एंडपॉइंट एक कमेंट को डिलीट करने की सुविधा प्रदान करता है।
+यह API एंडपॉइंट किसी कमेंट को डिलीट करने की सुविधा प्रदान करता है।
 
 नोट्स:
 
@@ -16,26 +16,26 @@ curl --request DELETE \
 [inline-code-end]
 
 
-[inline-code-attrs-start title = 'Comment DELETE रिक्वेस्ट स्ट्रक्चर'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Comment DELETE रिक्वेस्ट संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentDeleteQueryParams {
     tenantId: string
     API_KEY: string
-	/** अपडेट करने वाला यूज़र। चाहें तो इसका उपयोग यह जांचने के लिए किया जा सकता है कि वे कमेंट डिलीट कर सकते हैं।  **/
+	/** अपडेट करने वाला यूज़र। चाहें तो इसका उपयोग यह जाँचने के लिए किया जा सकता है कि वह कमेंट डिलीट कर सकता है या नहीं।  **/
     contextUserId?: string
 	/** क्या कमेंट को उसी urlId वाले कमेंट विजेट के इंस्टेंस देख रहे यूज़र्स के लिए "live" डिलीट किया जाना चाहिए। नोट: क्रेडिट लागत 1 से बढ़कर 2 हो जाती है। **/
     isLive?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Comment DELETE रिस्पॉन्स स्ट्रक्चर'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Comment DELETE रिस्पॉन्स संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentDeleteResponse {
     status: 'success' | 'failed'
-    /** फेल होने पर शामिल। **/
+    /** विफलता पर शामिल। **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found' | 'locked'
-    /** फेल होने पर शामिल। **/
+    /** विफलता पर शामिल। **/
     reason?: string
 }
 [inline-code-end]

@@ -1,26 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Belirli bir `urlId` üzerinde bir kullanıcı tarafından bırakılan oyları getirmeyi sağlar. Herhangi bir FastComments.com veya `SSO User` olabilecek bir `userId` alır.
+Belirli bir `urlId` için bir kullanıcının bıraktığı oyları getirmenizi sağlar. FastComments.com veya `SSO User` olabilecek herhangi bir kullanıcı olan bir `userId` parametresi alır.
 
-Bu, bir kullanıcının bir yoruma oy verip vermediğini göstermek istiyorsanız yararlıdır. Yorumları getirirken, aynı `urlId` ile kullanıcı için aynı anda bu API'yi çağırmanız yeterlidir.
+Maliyet, döndürülen oy sayısına bağlıdır; döndürülen her `1000 oy için 1 kredi` tutarındadır ve minimum `1` kredidir.
 
-Eğer anonim oy kullanıyorsanız bunun yerine `anonUserId` göndermek isteyeceksiniz.
+Bu, bir kullanıcının bir yoruma oy verip vermediğini göstermek istiyorsanız kullanışlıdır. Yorumları çekerken, aynı `urlId` ile kullanıcı için bu API'yi aynı anda çağırmanız yeterlidir.
 
-[inline-code-attrs-start title = 'Kullanıcı için Oylar cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Anonim oylama kullanıyorsanız, bunun yerine `anonUserId` parametresini geçirmeniz gerekir.
+
+[inline-code-attrs-start title = 'Kullanıcı Oyları cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Anonim Kullanıcı için Oylar cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Anonim Kullanıcı Oyları cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Anonim oyların `appliedAuthorizedVotes` listesinde görüneceğini unutmayın. API anahtarı ile API üzerinden oluşturuldukları için yetkili kabul edilirler.
+Anonim oyların `appliedAuthorizedVotes` listesinde görüneceğini unutmayın. API anahtarı ile API üzerinden oluşturuldukları için yetkilendirilmiş olarak kabul edilirler.
 
-[inline-code-attrs-start title = 'Kullanıcı için Oylar İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Kullanıcı Oyları İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -31,17 +33,17 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Kullanıcı için Oylar Yanıt Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Kullanıcı Oyları Yanıt Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'invalid-user-id'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Included on failure. **/
     reason?: string
-    /** Yetkili ve doğrulanmış oylar; ilgili yorumlara uygulanır. **/
+    /** Authorized, verified votes, applied to their corresponding comments. **/
     appliedAuthorizedVotes: Vote[]
-    /** Doğrulama bekleyen oylar; henüz ilgili yorumlara uygulanmamıştır. **/
+    /** Votes pending verification, not yet applied to their corresponding comments. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]

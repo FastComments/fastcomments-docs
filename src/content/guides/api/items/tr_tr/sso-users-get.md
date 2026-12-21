@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota SSO Kullanıcılarını `100`'erlik sayfalarda döndürür. Sayfalandırma `skip` parametresi ile sağlanır. Kullanıcılar `signUpDate` ve `id` alanlarına göre sıralanır.
+Bu rota, SSO Kullanıcılarını `100`'lük sayfalar halinde döndürür. Sayfalama `skip` parametresi ile sağlanır. Kullanıcılar `signUpDate` ve `id` değerlerine göre sıralanır.
+
+Maliyet, döndürülen SSO kullanıcı sayısına bağlıdır; döndürülen her `30` SSO kullanıcısı için `1 kredi` ücret alınır ve minimum ücret `1`'dir.
 
 [inline-code-attrs-start title = 'SSOUsers cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -21,9 +23,9 @@ interface SSOUsersRequestQueryParams {
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Hata durumunda dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Hata durumunda dahil edilir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     users: SSOUser[]
 }

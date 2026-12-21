@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Diese Route bietet die Möglichkeit, einen einzelnen SSO-Benutzer zu aktualisieren.
 
-[inline-code-attrs-start title = 'SSOUser Aktualisieren cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Update cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -15,9 +15,9 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-In diesem Beispiel geben wir `groupIds` für die Zugriffskontrolle an, aber dies ist optional.
+In diesem Beispiel geben wir `groupIds` für die Zugriffskontrolle an, dies ist jedoch optional.
 
-[inline-code-attrs-start title = 'SSOUser Aktualisieren Anfragestruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Update Anfragestruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
@@ -27,7 +27,7 @@ interface SSOUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser Aktualisieren Antwortstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Update Antwortstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'

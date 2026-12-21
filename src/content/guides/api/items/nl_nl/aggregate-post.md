@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Deze API aggregeert documenten door ze te groeperen (als groupBy is opgegeven) en meerdere bewerkingen toe te passen.
-Verschillende bewerkingen (bijv. sum, countDistinct, avg, enz.) worden ondersteund.
+Verschillende bewerkingen (bijv. sum, countDistinct, avg, etc.) worden ondersteund.
 
-De kosten zijn **variabel**. Elke 500 gescande objecten kost 1 API-credit.
+De kosten zijn **variabel**. Elke 500 gescande objecten kosten 1 API-credit.
 
-Het maximale geheugenverbruik dat standaard per API-aanroep is toegestaan is 64MB, en standaard mag u slechts één aggregatie tegelijk laten draaien. Als u meerdere
-aggregaties gelijktijdig indient, worden deze in de wachtrij geplaatst en uitgevoerd in de volgorde van indiening. In afwachting zijnde aggregaties wachten maximaal 60 seconden, daarna
-loopt het verzoek time-out. Individuele aggregaties kunnen tot 5 minuten draaien.
+Het maximaal toegestane geheugengebruik per API-aanroep is standaard 64MB, en standaard mag je slechts één aggregatie tegelijk actief hebben. Als je meerdere
+aggregaties tegelijk indient, worden ze in de wachtrij geplaatst en uitgevoerd in de volgorde van indiening. In behandeling zijnde aggregaties wachten maximaal 60 seconden, daarna
+raakt het verzoek een time-out. Individuele aggregaties kunnen maximaal 5 minuten draaien.
 
-Als u beheerde tenants heeft, kunt u alle onderliggende tenant-resources in één aanroep aggregeren door de query-parameter `parentTenantId` door te geven.
+Als je beheerde tenants hebt, kun je alle resources van child-tenants in één aanroep aggregeren door de queryparameter `parentTenantId` mee te geven.
 
 ## Voorbeelden
 
 ### Voorbeeld: Unieke waarden tellen
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Unieke waarden tellen'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Unieke waarden tellen cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Antwoord: Unieke waarden tellen'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Unieke waarden tellen respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Voorbeeld: Aantal unieke waarden
+### Voorbeeld: Distinct tellen
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Aantal unieke waarden'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Distinct waarden tellen cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -64,9 +64,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Aantal unieke waarden'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Distinct waarden tellen respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -82,7 +82,7 @@ Antwoord:
 
 ### Voorbeeld: Som van waarden van meerdere velden
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Optellen van waarden'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Som van waarden cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -93,9 +93,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Som van waarden'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Som van waarden respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -109,9 +109,9 @@ Antwoord:
 }
 [inline-code-end]
 
-### Voorbeeld: Gemiddelde waarden van meerdere velden
+### Voorbeeld: Gemiddelde van waarden van meerdere velden
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Gemiddelde waarden'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Gemiddelde van waarden cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -122,9 +122,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Gemiddelde waarden'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Gemiddelde van waarden respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -138,9 +138,9 @@ Antwoord:
 }
 [inline-code-end]
 
-### Voorbeeld: Min/Max waarden van meerdere velden
+### Voorbeeld: Min/Max van waarden van meerdere velden
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Min/Max waarden'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Min/Max van waarden cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -153,9 +153,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Min/Max waarden'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Min/Max van waarden respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -171,9 +171,9 @@ Antwoord:
 }
 [inline-code-end]
 
-### Voorbeeld: Unieke waarden tellen voor meerdere velden
+### Voorbeeld: Unieke waarden van meerdere velden tellen
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Unieke waarden tellen'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Unieke waarden tellen cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -184,9 +184,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Unieke waarden tellen'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Unieke waarden tellen respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -211,7 +211,7 @@ Antwoord:
 
 ### Voorbeeld: Query aanmaken
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Query-aanmaak'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Query aanmaken cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -226,9 +226,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Query-aanmaak'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Query aanmaken respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -242,9 +242,9 @@ Antwoord:
 }
 [inline-code-end]
 
-### Voorbeeld: Aantal opmerkingen in afwachting van beoordeling
+### Voorbeeld: Reacties die wachten op beoordeling tellen
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Aantal opmerkingen in afwachting van beoordeling'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Reacties die wachten op beoordeling tellen cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -257,9 +257,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Aantal opmerkingen in afwachting van beoordeling'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Reacties die wachten op beoordeling tellen respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -270,9 +270,9 @@ Antwoord:
 }
 [inline-code-end]
 
-### Voorbeeld: Opsplitsing van goedgekeurde, beoordeelde en spam-opmerkingen
+### Voorbeeld: Uitsplitsing van goedgekeurde, beoordeelde en spamreacties
 
-[inline-code-attrs-start title = 'Voorbeeld cURL: Opsplitsing van opmerkingen'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Uitsplitsing van reacties cURL voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -284,9 +284,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-Antwoord:
+Respons:
 
-[inline-code-attrs-start title = 'Antwoord: Opsplitsing van opmerkingen'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Uitsplitsing van reacties respons'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,17 +303,17 @@ Antwoord:
 
 ### Structuren
 
-[inline-code-attrs-start title = 'Structuur van Aggregate-aanvraag'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate verzoekstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** Een bewerking die op een veld wordt toegepast */
+/** Een bewerking die wordt toegepast op een veld */
 export interface AggregationOperation {
-    /** Het veld waarop de bewerking wordt toegepast */
+    /** Het veld waarop de bewerking wordt uitgevoerd */
     field: string;
     /** Het type bewerking */
     op: AggregationOpType;
-    /** Optionele alias voor de output; indien niet opgegeven wordt een standaardalias berekend */
+    /** Optionele alias voor de uitvoer; indien niet opgegeven, wordt een standaardalias berekend */
     alias?: string;
     expandArray?: boolean;
 }
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van Aggregate-respons'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate responsstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

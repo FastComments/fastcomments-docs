@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ova ruta vraća SSO korisnike u stranicama po `100`. Paginacija se vrši pomoću parametra `skip`. Korisnici su sortirani po njihovom `signUpDate` i `id`.
+Ova ruta vraća SSO korisnike u stranicama od `100`. Paginacija se omogućuje parametrom `skip`. Korisnici su sortirani prema `signUpDate` i `id`.
+
+Cijena se temelji na broju vraćenih SSO korisnika, košta `1 kredit na 30` vraćenih SSO korisnika, uz minimum od `1`.
 
 [inline-code-attrs-start title = 'SSOUsers cURL primjer'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -21,9 +23,9 @@ interface SSOUsersRequestQueryParams {
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Uključeno u slučaju neuspjeha. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Uključeno u slučaju neuspjeha. **/
+    /** Included on failure. **/
     reason?: string
     users: SSOUser[]
 }

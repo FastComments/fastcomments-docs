@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Esta ruta proporciona la capacidad de reemplazar un único `TenantUser`.
+Esta ruta permite reemplazar un único `TenantUser`.
 
 Reemplazar un `TenantUser` tiene las siguientes restricciones:
 
 - El `signUpDate` no puede estar en el futuro.
-- El `locale` debe estar en la lista de [Locales Soportados](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- El `locale` debe estar en la lista de [Configuraciones regionales compatibles](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
 - El `username` debe ser único en todo FastComments.com. Si esto es un problema, sugerimos usar SSO en su lugar.
 - El `email` debe ser único en todo FastComments.com. Si esto es un problema, sugerimos usar SSO en su lugar.
-- No puede actualizar el `tenantId` de un usuario.
+- No se puede actualizar el `tenantId` de un usuario.
 
-Podemos crear un `TenantUser` de la siguiente manera
+Podemos reemplazar un `TenantUser` de la siguiente manera
 
-[inline-code-attrs-start title = 'Ejemplo cURL de Reemplazo de TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ejemplo de cURL para reemplazar TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -23,7 +23,7 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estructura de Solicitud de Reemplazo de TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la solicitud de reemplazo de TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutQueryParams {
     tenantId: string
@@ -33,7 +33,7 @@ interface TenantUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estructura de Respuesta de Reemplazo de TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estructura de la respuesta de reemplazo de TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'

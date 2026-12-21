@@ -1,14 +1,14 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Esta rota fornece a remoção de um único usuário SSO pelo seu id.
+Esta rota permite a remoção de um único usuário SSO pelo seu id.
 
 Observe que carregar o widget de comentários novamente com um payload para este usuário simplesmente recriará o usuário de forma transparente.
 
-É possível excluir os comentários do usuário através do parâmetro de consulta `deleteComments`. Observe que, se for verdadeiro:
+É possível excluir os comentários do usuário através do parâmetro de consulta `deleteComments`. Observe que, se este for verdadeiro:
 
-1. Todos os comentários do usuário serão excluíados em tempo real.
+1. Todos os comentários do usuário serão excluídos em tempo real.
 2. Todos os comentários __filhos__ (agora órfãos) serão excluídos ou anonimizados com base na configuração de página associada a cada comentário. Por exemplo, se o modo de exclusão de thread for "anonymize", as respostas permanecerão e os comentários do usuário serão anonimizados. Isso se aplica apenas quando `commentDeleteMode` é `Remove` (o valor padrão).
-3. O `creditsCost` se torna `2`.
+3. O `creditsCost` passa a ser `2`.
 
 ### Comentários Anonimizados
 
@@ -26,7 +26,7 @@ Se os comentários do usuário forem anonimizados, os seguintes valores serão d
 
 `isDeleted` e `isDeletedUser` são definidos como `true`.
 
-Ao renderizar, o widget de comentários usará `DELETED_USER_PLACEHOLDER` (padrão: "[deleted]") para o nome do usuário e `DELETED_CONTENT_PLACEHOLDER` para o comentário. Eles podem ser personalizados através da UI de Personalização do Widget.
+Ao renderizar, o widget de comentários usará `DELETED_USER_PLACEHOLDER` (padrão: "[deleted]") para o nome do usuário e `DELETED_CONTENT_PLACEHOLDER` para o comentário. Esses valores podem ser personalizados através da UI de Personalização do Widget.
 
 ### Exemplos
 

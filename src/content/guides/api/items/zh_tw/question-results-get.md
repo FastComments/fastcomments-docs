@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此路由一次最多傳回 1000 個 `QuestionResults` 物件，分頁回傳。費用為每 100 個物件 1。
-它們依 `createdAt` 升序排序。您可以依各種參數進行篩選。
+此路由一次最多回傳 1000 個 `QuestionResults` 物件，並以分頁方式提供。每 100 個物件的成本為 1 點。結果按 `createdAt` 升冪排序。您可以透過各種參數進行篩選。
 
 [inline-code-attrs-start title = 'QuestionResults 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -31,9 +30,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** 失敗時會包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 失敗時會包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
     questionResults: QuestionResults[]
 }

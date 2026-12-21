@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Цей маршрут дозволяє видалити одного SSO-користувача за його id.
+Цей маршрут забезпечує видалення одного SSO-користувача за його ідентифікатором.
 
-Зверніть увагу, що повторне завантаження віджета коментарів з payload для цього користувача просто повторно створить користувача без помітних змін.
+Зверніть увагу, що повторне завантаження віджета коментарів із даними (payload) для цього користувача просто безшовно відтворить користувача.
 
-Видалення коментарів користувача можливе через параметр запиту `deleteComments`. Зауважте, що якщо це true:
+Видалення коментарів користувача можливе за допомогою параметра запиту `deleteComments`. Зверніть увагу, що якщо він має значення true:
 
-1. Усі коментарі користувача будуть видалені в режимі live.
-2. Всі __child__ (тепер сирітські) коментарі будуть видалені або анонімізовані залежно від конфігурації сторінки, пов'язаної з кожним коментарем. Наприклад, якщо режим видалення треду — "anonymize", то відповіді залишаться, а коментарі користувача будуть анонімізовані. Це застосовується лише коли `commentDeleteMode` рівний `Remove` (значення за замовчуванням).
-3. Значення `creditsCost` стає `2`.
+1. Усі коментарі користувача буде видалено в режимі реального часу.
+2. Усі __дочірні__ (тепер осиротілі) коментарі буде видалено або анонімізовано залежно від конфігурації сторінки, пов'язаної з кожним коментарем. Наприклад, якщо режим видалення гілки — "anonymize", відповіді залишаться, а коментарі користувача буде анонімізовано. Це застосовується лише тоді, коли `commentDeleteMode` має значення `Remove` (значення за замовчуванням).
+3. `creditsCost` стає `2`.
 
 ### Анонімізовані коментарі
 
 Ви можете зберегти коментарі користувача, але просто анонімізувати їх, встановивши `commentDeleteMode=1`.
 
-Якщо коментарі користувача анонімізовано, то наступні значення встановлюються в null:
+Якщо коментарі користувача анонімізовано, наступні значення встановлюються в null:
 
     - commenterName
     - commenterEmail
@@ -24,19 +24,19 @@
     - mentions
     - badges
 
-Поля `isDeleted` та `isDeletedUser` встановлюються в `true`.
+`isDeleted` та `isDeletedUser` встановлюються в `true`.
 
-Під час рендерингу віджет коментарів використовуватиме `DELETED_USER_PLACEHOLDER` (за замовчуванням: "[deleted]") для імені користувача та `DELETED_CONTENT_PLACEHOLDER` для коментаря. Це можна налаштувати через інтерфейс налаштування віджета.
+Під час рендерингу віджет коментарів використовуватиме `DELETED_USER_PLACEHOLDER` (за замовчуванням: "[deleted]") для імені користувача та `DELETED_CONTENT_PLACEHOLDER` для коментаря. Їх можна налаштувати через інтерфейс налаштувань віджета (Widget Customization UI).
 
 ### Приклади
 
-[inline-code-attrs-start title = 'Приклад cURL для видалення SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад видалення SSOUser за допомогою cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура запиту для видалення SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура запиту на видалення SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
     Remove = 0, // за замовчуванням
@@ -46,21 +46,21 @@ enum SSOUserCommentDeleteMode {
 interface SSOUsersDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** Ви можете встановити це в true, щоб також видалити коментарі користувача. Це подвоїть вартість у кредитах. **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** Ви можете встановити це, щоб визначити, як обробляти коментарі користувача. **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: SSOUserCommentDeleteMode
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура відповіді при видаленні SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура відповіді на видалення SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Включено у разі помилки. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'user-does-not-exist'
-    /** Включено у разі помилки. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // Ми повертаємо видаленого користувача при успіху.
+    user?: SSOUser; // We return the removed user on success.
 }
 [inline-code-end]

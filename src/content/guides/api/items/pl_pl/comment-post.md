@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ten endpoint API umożliwia tworzenie komentarzy.
+Ten punkt końcowy API umożliwia tworzenie komentarzy.
 
 Typowe przypadki użycia to niestandardowe interfejsy użytkownika, integracje lub importy.
 
 Uwagi:
 
-- Ten interfejs API może zaktualizować widżet komentarzy "na żywo", jeśli jest taka potrzeba (zwiększa to `creditsCost` z `1` do `2`).
-- Ten interfejs API automatycznie utworzy obiekty użytkowników w naszym systemie, jeśli podany zostanie adres e-mail.
-- Próba zapisania dwóch komentarzy z różnymi adresami e-mail, ale taką samą nazwą użytkownika, spowoduje błąd dla drugiego komentarza. 
-- Jeśli określasz `parentId`, a komentarz potomny ma `notificationSentForParent` ustawione na false, **wyślemy powiadomienia dla komentarza nadrzędnego**. Odbywa się to co godzinę (grupujemy powiadomienia, aby zmniejszyć liczbę wysyłanych e-maili).
+- To API może aktualizować widżet komentarzy "na żywo", jeśli jest to pożądane (zwiększa to `creditsCost` z `1` do `2`).
+- To API automatycznie utworzy obiekty użytkowników w naszym systemie, jeśli podany zostanie adres e-mail.
+- Próba zapisania dwóch komentarzy z różnymi adresami e-mail, ale tą samą nazwą użytkownika, spowoduje błąd dla drugiego komentarza.
+- Jeśli określisz `parentId`, a komentarz podrzędny ma `notificationSentForParent` ustawione na false, **wyślemy powiadomienia dla komentarza nadrzędnego**. Odbywa się to co godzinę (grupujemy powiadomienia, aby zmniejszyć liczbę wysyłanych e-maili).
 - Jeśli chcesz wysyłać e-maile powitalne podczas tworzenia użytkowników lub e-maile weryfikacyjne komentarzy, ustaw `sendEmails` na `true` w parametrach zapytania.
-- Komentarze utworzone za pomocą tego interfejsu API będą widoczne na stronach Analityka i Moderacja w aplikacji administracyjnej.
-- „wulgaryzmy” nadal są maskowane w nazwach komentujących i tekście komentarza, jeśli ustawienie jest włączone.
-- Komentarze utworzone przez ten interfejs API nadal mogą być sprawdzane pod kątem spamu, jeśli zajdzie taka potrzeba.
-- Konfiguracje, takie jak maksymalna długość komentarza, jeśli są skonfigurowane za pomocą strony administracyjnej Customization Rule, będą miały tu zastosowanie.
+- Komentarze utworzone za pomocą tego API pojawią się na stronach Analytics i Moderation w aplikacji administracyjnej.
+- "brzydkie słowa" nadal są maskowane w nazwach komentujących i treści komentarzy, jeśli to ustawienie jest włączone.
+- Komentarze utworzone za pomocą tego API mogą być nadal sprawdzane pod kątem spamu, jeśli jest to pożądane.
+- Konfiguracja, taka jak maksymalna długość komentarza, jeśli skonfigurowana na stronie administracyjnej Customization Rule, będzie miała tutaj zastosowanie.
 
-Minimalne dane wymagane do przesłania, które będą wyświetlane w widżecie komentarzy, są następujące:
+Minimalne dane wymagane do przesłania, które pojawią się w widżecie komentarzy, są następujące:
 
-[inline-code-attrs-start title = 'Minimalny przykład POST komentarza cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład minimalnego żądania POST komentarza cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-Bardziej realistyczne żądanie może wyglądać następująco:
+Bardziej realistyczne żądanie może wyglądać tak:
 
-[inline-code-attrs-start title = 'Przykład POST komentarza cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład żądania POST komentarza cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -69,7 +69,7 @@ interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Czy komentarz powinien pojawić się "na żywo" dla użytkowników przeglądających instancje widżetu komentarzy o tym samym urlId. Uwaga: Podwaja koszt kredytów z 1 do 2. **/
+	/** Whether the comment should appear "live" to users viewing instances of the comment widget with the same urlId. NOTE: Doubles credit cost from 1 to 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
@@ -81,13 +81,13 @@ interface CommentPostQueryParams {
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
-    /** Utworzony komentarz. **/
+    /** The created comment. **/
     comment?: Comment
-    /** Powiązany użytkownik, który mógł już istnieć lub nie. **/
+    /** The associated user, which may or may not have already existed. **/
     user?: User
 }
 [inline-code-end]

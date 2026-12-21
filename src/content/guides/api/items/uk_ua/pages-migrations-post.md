@@ -1,19 +1,19 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Цей маршрут переміщує коментарі та сторінки з одного `urlId` або домену до іншого, так само, як інструмент [Domain Migration tool](/guide-migrations.html#migrating-domains) у панелі управління. За один запит можна надіслати до 100 міграцій. Вони виконуються у вказаному порядку, тому `a` до `b`, а потім `b` до `c` працює.
+Цей маршрут переміщує коментарі та сторінки з одного `urlId` або домену на інший, так само як [інструмент міграції доменів](/guide-migrations.html#migrating-domains) у панелі керування. За один запит можна надіслати до 100 міграцій. Вони виконуються у вказаному порядку, тому `a` → `b`, а потім `b` → `c` працює.
 
 Кожна міграція має `type`:
 
-- `urlId` переміщує сторінку, у якої `urlId` точно дорівнює `from`. `post-1` не збігається з `post-10`.
-- `domain` знаходить/замінює `from` у кожному `urlId` та `url`, і оновлює `domain` кожного коментаря. Обидва значення мають бути доменом, наприклад `old.example.com`.
+- `urlId` переміщує сторінку, чий `urlId` точно збігається з `from`. `post-1` не збігається з `post-10`.
+- `domain` виконує пошук і заміну `from` у кожному `urlId` та `url`, а також оновлює `domain` кожного коментаря. Обидва значення мають бути доменами, наприклад `old.example.com`.
 
-Коментарі, сторінка, реакції на сторінку, голоси, сповіщення та підписки також переміщуються. Якщо сторінка вже існує за `to`, дві сторінки об’єднуються.
+Коментарі, сторінка, реакції сторінки, голоси, сповіщення та підписки — все переміщується. Якщо сторінка вже існує за адресою `to`, дві сторінки об'єднуються.
 
-Міграція виконується як пакетна задача. Відповідь містить `batchJobId`. Виконуйте опитування [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id), щоб стежити за її прогресом. Після завершення задачі вона має результат для кожної міграції та `undoId`, який можна передати до [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) протягом 90 днів.
+Міграція виконується як пакетне завдання. Відповідь містить `batchJobId`. Опитуйте [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id), щоб стежити за прогресом. Після завершення завдання воно містить результат для кожної міграції та `undoId`, який можна передати в [`POST /api/v1/pages/migrations/:undoId/undo`](#pages-migrations-undo-post) протягом 90 днів.
 
-Запит валідовано перед тим, як його поставити в чергу. Якщо будь‑яка міграція недійсна, весь запит завершується помилкою `422` і нічого не виконується.
+Запит перевіряється перед тим, як щось потрапить у чергу. Якщо будь-яка міграція недійсна, весь запит завершується помилкою `422`, і нічого не виконується.
 
-Постановка міграції в чергу не коштує нічого. Після завершення задачі вартість становить `1` кредит за `1000` переміщених коментарів, мінімум `1`.
+Постановка міграції в чергу нічого не коштує. Після завершення завдання вартість становить `1` кредит за кожні `1000` перенесених коментарів, з мінімумом `1`.
 
 [inline-code-attrs-start title = 'Приклад cURL для міграції сторінок'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -36,16 +36,16 @@ interface PageMigrationsQueryParams {
 }
 
 interface PageMigrationsBody {
-    /** Run in the order given. At most 100. **/
+    /** Виконуються у вказаному порядку. Максимум 100. **/
     migrations: PageMigration[]
 }
 
 interface PageMigration {
-    /** At most 1000 characters. Leading and trailing whitespace is removed. **/
+    /** Максимум 1000 символів. Пробіли на початку та в кінці видаляються. **/
     from: string
-    /** Must be different from "from". At most 1000 characters. **/
+    /** Має відрізнятися від "from". Максимум 1000 символів. **/
     to: string
-    /** "urlId" only matches the exact urlId. "domain" find/replaces the value inside every urlId and url. **/
+    /** "urlId" збігається лише з точним urlId. "domain" виконує пошук і заміну значення в кожному urlId та url. **/
     type: 'urlId' | 'domain'
 }
 [inline-code-end]
@@ -54,16 +54,16 @@ interface PageMigration {
 [inline-code-start]
 interface PageMigrationsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Включається у разі помилки. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-migrations' | 'too-many-migrations' | 'invalid-migration' | 'internal'
-    /** Included on failure. For invalid-migration, this names the index of the first invalid migration. **/
+    /** Включається у разі помилки. Для invalid-migration вказує індекс першої недійсної міграції. **/
     reason?: string
-    /** Pass to GET /api/v1/batch-jobs/:id for progress and the result. **/
+    /** Передайте в GET /api/v1/batch-jobs/:id для прогресу та результату. **/
     batchJobId?: string
 }
 [inline-code-end]
 
 #### Примітки
 
-- Завдання для одного орендаря виконуються по одному, спочатку найстаріші. Друга міграція чекає, доки перша завершиться.
+- Завдання для одного орендаря виконуються по одному, найстаріші першими. Друга міграція чекає завершення першої.
 - `PATCH /api/v1/pages/:id` з новим `urlId` змінює лише сторінку, а не її коментарі. Використовуйте цей маршрут, щоб перемістити коментарі сторінки.

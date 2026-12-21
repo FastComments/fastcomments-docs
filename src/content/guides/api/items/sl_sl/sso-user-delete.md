@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Ta pot omogoča odstranitev posameznega uporabnika SSO po njegovem id.
 
-Upoštevajte, da bo ponovno nalaganje pripomočka za komentarje s podatki za tega uporabnika preprosto brezhibno ponovno ustvarilo uporabnika.
+Upoštevajte, da bo ponovno nalaganje pripomočka za komentarje z uporabniškimi podatki tega uporabnika preprosto brezhibno ponovno ustvarilo uporabnika.
 
-Brisanje komentarjev uporabnika je mogoče prek parametra poizvedbe `deleteComments`. Upoštevajte, da je ta `true`:
+Brisanje uporabnikovih komentarjev je mogoče prek parametra poizvedbe `deleteComments`. Upoštevajte, da če je ta `true`:
 
-1. Vsi komentarji uporabnika bodo izbrisani v živo.
-2. Vsi __podrejeni__ (zdaj osiroteli) komentarji bodo izbrisani ali anonimizirani glede na konfiguracijo strani, povezano s posameznim komentarjem. Na primer, če je način brisanja niti "anonymize", bodo odgovori ostali, komentarji uporabnika pa bodo anonimizirani. To velja samo, ko je `commentDeleteMode` nastavljen na `Remove` (privzeta vrednost).
+1. Vsi uporabnikovi komentarji bodo izbrisani v živo.
+2. Vsi __podrejeni__ (zdaj osiroteli) komentarji bodo izbrisani ali anonimizirani glede na konfiguracijo strani, povezane s posameznim komentarjem. Na primer, če je način brisanja niti "anonymize", bodo odgovori ostali, uporabnikovi komentarji pa bodo anonimizirani. To velja samo, ko je `commentDeleteMode` nastavljen na `Remove` (privzeta vrednost).
 3. `creditsCost` postane `2`.
 
 ### Anonimizirani komentarji
 
-Komentarje uporabnika lahko ohranite, vendar jih preprosto anonimizirate, tako da nastavite `commentDeleteMode=1`.
+Uporabnikove komentarje lahko ohranite, a jih preprosto anonimizirate, tako da nastavite `commentDeleteMode=1`.
 
-Če so komentarji uporabnika anonimizirani, so naslednje vrednosti nastavljene na null:
+Če so uporabnikovi komentarji anonimizirani, so naslednje vrednosti nastavljene na null:
 
     - commenterName
     - commenterEmail
@@ -26,11 +26,11 @@ Komentarje uporabnika lahko ohranite, vendar jih preprosto anonimizirate, tako d
 
 `isDeleted` in `isDeletedUser` sta nastavljena na `true`.
 
-Pri prikazu bo pripomoček za komentarje uporabil `DELETED_USER_PLACEHOLDER` (privzeto: "[deleted]") za ime uporabnika in `DELETED_CONTENT_PLACEHOLDER` za komentar. Te vrednosti je mogoče prilagoditi prek uporabniškega vmesnika za prilagoditve pripomočka.
+Pri prikazu bo pripomoček za komentarje uporabil `DELETED_USER_PLACEHOLDER` (privzeto: "[deleted]") za ime uporabnika in `DELETED_CONTENT_PLACEHOLDER` za komentar. Te vrednosti je mogoče prilagoditi prek uporabniškega vmesnika za prilagoditev pripomočka.
 
 ### Primeri
 
-[inline-code-attrs-start title = 'Primer cURL zahteve za odstranitev SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za odstranitev SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'

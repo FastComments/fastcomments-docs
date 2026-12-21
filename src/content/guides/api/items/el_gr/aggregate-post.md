@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτό το API συγκεντρώνει έγγραφα ομαδοποιώντας τα (αν παρέχεται groupBy) και εφαρμόζοντας πολλαπλές λειτουργίες.
+Αυτό το API συγκεντρώνει έγγραφα ομαδοποιώντας τα (αν δοθεί groupBy) και εφαρμόζοντας πολλαπλές λειτουργίες.
 Υποστηρίζονται διαφορετικές λειτουργίες (π.χ. sum, countDistinct, avg, κ.λπ.).
 
-Το κόστος είναι **μεταβλητό**. Κάθε 500 αντικείμενα που σαρώνονται κοστίζουν 1 API credit.
+Το κόστος είναι **μεταβλητό**. Κάθε 500 σαρωμένα αντικείμενα κοστίζουν 1 API credit.
 
-Η μέγιστη χρήση μνήμης που επιτρέπεται ανά κλήση API από προεπιλογή είναι 64MB, και από προεπιλογή μπορείτε να έχετε μόνο μία συγκέντρωση να εκτελείται τη φορά. Αν υποβάλετε πολλαπλές
-συγκεντρώσεις ταυτόχρονα, θα μπουν σε ουρά και θα εκτελεστούν με τη σειρά που υποβλήθηκαν. Οι εκκρεμείς συγκεντρώσεις θα περιμένουν το πολύ 60 δευτερόλεπτα, μετά από αυτό
-το αίτημα θα λήξει. Οι μεμονωμένες συγκεντρώσεις μπορούν να εκτελούνται για έως 5 λεπτά.
+Η μέγιστη επιτρεπόμενη χρήση μνήμης ανά κλήση API από προεπιλογή είναι 64MB, και από προεπιλογή μπορείτε να έχετε μόνο ένα aggregation σε εκτέλεση κάθε φορά. Αν υποβάλετε πολλαπλά
+aggregations ταυτόχρονα, θα μπουν σε ουρά και θα εκτελεστούν με τη σειρά υποβολής. Τα εκκρεμή aggregations θα περιμένουν το πολύ 60 δευτερόλεπτα, μετά από τα οποία
+το αίτημα θα λήξει (timeout). Μεμονωμένα aggregations μπορεί να εκτελούνται έως και 5 λεπτά.
 
-Αν έχετε διαχειριζόμενους tenants, μπορείτε να συγκεντρώσετε όλους τους πόρους των θυγατρικών tenants σε μία κλήση περνώντας την παράμετρο query `parentTenantId`.
+Αν έχετε managed tenants, μπορείτε να συγκεντρώσετε όλους τους πόρους των child tenants σε μία κλήση περνώντας την παράμετρο query `parentTenantId`.
 
 ## Παραδείγματα
 
-### Παράδειγμα: Μέτρηση Μοναδικών
+### Παράδειγμα: Μέτρηση Μοναδικών Τιμών
 
-[inline-code-attrs-start title = 'Μέτρηση Μοναδικών Τιμών cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Μέτρησης Μοναδικών Τιμών'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Μέτρηση Μοναδικών Τιμών Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Μέτρησης Μοναδικών Τιμών'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Παράδειγμα: Μέτρηση Διακριτών
+### Παράδειγμα: Μέτρηση Διακριτών Τιμών
 
-[inline-code-attrs-start title = 'Μέτρηση Διακριτών Τιμών cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Μέτρησης Διακριτών Τιμών'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -66,7 +66,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Μέτρηση Διακριτών Τιμών Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Μέτρησης Διακριτών Τιμών'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -80,9 +80,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Παράδειγμα: Άθροισμα Τιμών Πολλαπλών Πεδίων
+### Παράδειγμα: Άθροιση Τιμών Πολλαπλών Πεδίων
 
-[inline-code-attrs-start title = 'Άθροισμα Τιμών cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Άθροισης Τιμών'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -95,7 +95,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Άθροισμα Τιμών Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Άθροισης Τιμών'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -111,7 +111,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Παράδειγμα: Μέσος Όρος Τιμών Πολλαπλών Πεδίων
 
-[inline-code-attrs-start title = 'Μέσος Όρος Τιμών cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Μέσου Όρου Τιμών'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -124,7 +124,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Μέσος Όρος Τιμών Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Μέσου Όρου Τιμών'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -138,9 +138,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Παράδειγμα: Ελάχιστο/Μέγιστο Τιμών Πολλαπλών Πεδίων
+### Παράδειγμα: Ελάχιστες/Μέγιστες Τιμές Πολλαπλών Πεδίων
 
-[inline-code-attrs-start title = 'Ελάχιστο/Μέγιστο Τιμών cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Ελάχιστων/Μέγιστων Τιμών'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -155,7 +155,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Ελάχιστο/Μέγιστο Τιμών Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Ελάχιστων/Μέγιστων Τιμών'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -173,7 +173,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Παράδειγμα: Μέτρηση Μοναδικών Τιμών Πολλαπλών Πεδίων
 
-[inline-code-attrs-start title = 'Μέτρηση Μοναδικών Τιμών cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Μέτρησης Μοναδικών Τιμών'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -186,7 +186,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Μέτρηση Μοναδικών Τιμών Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Μέτρησης Μοναδικών Τιμών'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -209,9 +209,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Παράδειγμα: Δημιουργία Ερωτήματος
+### Παράδειγμα: Δημιουργία Query
 
-[inline-code-attrs-start title = 'Δημιουργία Ερωτήματος cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Δημιουργίας Query'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -228,7 +228,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Δημιουργία Ερωτήματος Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Δημιουργίας Query'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -242,9 +242,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Παράδειγμα: Μέτρηση Σχολίων σε Αναμονή Ελέγχου
+### Παράδειγμα: Μέτρηση Σχολίων σε Εκκρεμή Αναθεώρηση
 
-[inline-code-attrs-start title = 'Μέτρηση Σχολίων σε Αναμονή Ελέγχου cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Μέτρησης Σχολίων σε Εκκρεμή Αναθεώρηση'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -259,7 +259,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Μέτρηση Σχολίων σε Αναμονή Ελέγχου Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Μέτρησης Σχολίων σε Εκκρεμή Αναθεώρηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -270,9 +270,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Παράδειγμα: Ανάλυση Εγκεκριμένων, Ελεγμένων και Spam Σχολίων
+### Παράδειγμα: Ανάλυση Εγκεκριμένων, Αναθεωρημένων και Spam Σχολίων
 
-[inline-code-attrs-start title = 'Ανάλυση Σχολίων cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Ανάλυσης Σχολίων'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -286,7 +286,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Απάντηση:
 
-[inline-code-attrs-start title = 'Ανάλυση Σχολίων Απάντηση'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Απάντηση Ανάλυσης Σχολίων'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,17 +303,17 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Δομές
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Συγκέντρωσης'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Αιτήματος Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** An operation that will be applied on a field */
+/** Μια λειτουργία που θα εφαρμοστεί σε ένα πεδίο */
 export interface AggregationOperation {
-    /** The field to operate on */
+    /** Το πεδίο στο οποίο θα γίνει η λειτουργία */
     field: string;
-    /** The type of operation */
+    /** Ο τύπος της λειτουργίας */
     op: AggregationOpType;
-    /** Optional alias for the output; if not provided, a default alias is computed */
+    /** Προαιρετικό alias για την έξοδο· αν δεν δοθεί, υπολογίζεται ένα προεπιλεγμένο alias */
     alias?: string;
     expandArray?: boolean;
 }
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Συγκέντρωσης'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Απάντησης Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

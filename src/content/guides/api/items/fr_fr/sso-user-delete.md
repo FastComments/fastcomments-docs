@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Cette route permet la suppression d'un seul utilisateur SSO par son id.
+Cette route permet la suppression d'un utilisateur SSO unique par son identifiant.
 
-Notez que charger à nouveau le widget de commentaires avec un payload pour cet utilisateur recréera simplement l'utilisateur de manière transparente.
+Notez que le rechargement du widget de commentaires avec un payload pour cet utilisateur recréera simplement l'utilisateur de manière transparente.
 
-La suppression des commentaires de l'utilisateur est possible via le paramètre de requête `deleteComments`. Notez que si cela est vrai :
+La suppression des commentaires de l'utilisateur est possible via le paramètre de requête `deleteComments`. Notez que si celui-ci est vrai :
 
 1. Tous les commentaires de l'utilisateur seront supprimés en direct.
-2. Tous les commentaires __enfants__ (maintenant orphelins) seront supprimés ou anonymisés selon la configuration de page associée à chaque commentaire. Par exemple, si le mode de suppression de fil est "anonymiser", alors les réponses resteront, et les commentaires de l'utilisateur seront anonymisés. Cela s'applique uniquement lorsque `commentDeleteMode` est `Remove` (la valeur par défaut).
+2. Tous les commentaires __enfants__ (désormais orphelins) seront supprimés ou anonymisés en fonction de la configuration de la page associée à chaque commentaire. Par exemple, si le mode de suppression de fil est « anonymize », les réponses resteront et les commentaires de l'utilisateur seront anonymisés. Ceci ne s'applique que lorsque `commentDeleteMode` est `Remove` (la valeur par défaut).
 3. Le `creditsCost` devient `2`.
 
-### Commentaires Anonymisés
+### Commentaires anonymisés
 
 Vous pouvez conserver les commentaires de l'utilisateur mais simplement les anonymiser en définissant `commentDeleteMode=1`.
 
-Si les commentaires de l'utilisateur sont anonymisés, les valeurs suivantes sont définies à null :
+Si les commentaires de l'utilisateur sont anonymisés, les valeurs suivantes sont définies sur null :
 
     - commenterName
     - commenterEmail
@@ -24,19 +24,19 @@ Si les commentaires de l'utilisateur sont anonymisés, les valeurs suivantes son
     - mentions
     - badges
 
-`isDeleted` et `isDeletedUser` sont définis à `true`.
+`isDeleted` et `isDeletedUser` sont définis sur `true`.
 
-Lors du rendu, le widget de commentaires utilisera `DELETED_USER_PLACEHOLDER` (par défaut : "[deleted]") pour le nom de l'utilisateur et `DELETED_CONTENT_PLACEHOLDER` pour le commentaire. Ceux-ci peuvent être personnalisés via l'interface de personnalisation du widget.
+Lors du rendu, le widget de commentaires utilisera `DELETED_USER_PLACEHOLDER` (par défaut : « [deleted] ») pour le nom de l'utilisateur et `DELETED_CONTENT_PLACEHOLDER` pour le commentaire. Ceux-ci peuvent être personnalisés via l'interface de personnalisation du widget.
 
 ### Exemples
 
-[inline-code-attrs-start title = 'Exemple cURL de Suppression de SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple cURL de suppression d\'un SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Requête de Suppression de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la requête de suppression d\'un SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
     Remove = 0, // default
@@ -53,7 +53,7 @@ interface SSOUsersDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Réponse de Suppression de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la réponse de suppression d\'un SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'

@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta trasa umożliwia wyszukiwanie użycia tenantów według roku, miesiąca i dnia. Może zostać zwróconych do 365 obiektów, a koszt to 1 kredyt API za każde 10 obiektów.
+Ta trasa umożliwia wyszukiwanie użycia dzierżawy według roku, miesiąca i dnia. Można zwrócić do 365 obiektów, a koszt wynosi 1 kredyt API za każde 10 obiektów.
 
-Obiekty odpowiedzi są sortowane według daty ich utworzenia (najpierw najstarsze).
+Obiekty odpowiedzi są sortowane według daty ich utworzenia (od najstarszych).
 
-[inline-code-attrs-start title = 'Przykład żądania cURL wyszukiwania TenantDailyUsage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład cURL wyszukiwania TenantDailyUsage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-daily-usage?tenantId=demo&API_KEY=DEMO_API_SECRET&yearNumber=2022&monthNumber=2&dayNumber=10'
@@ -15,11 +15,11 @@ curl --request GET \
 interface TenantDailyUsageQueryParams {
     tenantId: string
     API_KEY: string
-    /** Oparte na UTC. **/
+    /** Based on UTC. **/
     yearNumber?: number
-    /** Indeksowane od zera. Oparte na UTC. **/
+    /** Zero-based. Based on UTC. **/
     monthNumber?: number
-    /** Indeksowane od jednego. Oparte na UTC. **/
+    /** One-based. Based on UTC. **/
     dayNumber?: number
 }
 [inline-code-end]
@@ -28,9 +28,9 @@ interface TenantDailyUsageQueryParams {
 [inline-code-start]
 interface TenantDailyUsageResponse {
     status: 'success' | 'failed'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
     tenantDailyUsages: TenantDailyUsage[]
 }

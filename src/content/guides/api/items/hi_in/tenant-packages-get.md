@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 यह API पेजिनेशन का उपयोग करती है, जो `skip` क्वेरी पैरामीटर द्वारा प्रदान की जाती है। TenantPackages `100` के पृष्ठों में लौटाए जाते हैं, `createdAt` और `id` के अनुसार क्रमबद्ध।
 
-लागत लौटाए गए टेनेंट पैकेजों की संख्या पर आधारित है, जिसमें प्रत्येक `10` टेनेंट पैकेजों पर `1 क्रेडिट` लगता है।
+लागत लौटाए गए टेनेंट पैकेजों की संख्या पर आधारित है, जो `1 credit per 10` लौटाए गए टेनेंट पैकेजों के अनुसार है।
 
 [inline-code-attrs-start title = 'TenantPackage cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

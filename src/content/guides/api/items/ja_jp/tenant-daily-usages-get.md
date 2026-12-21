@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートでは、年・月・日ごとにテナントの使用状況を検索できます。最大365件のオブジェクトが返され、コストは10件ごとに1 APIクレジットです。
+このルートは、テナントの利用状況を年、月、日で検索できます。最大365件のオブジェクトを返すことができ、コストは10オブジェクトあたり1 APIクレジットです。
 
-レスポンスオブジェクトは作成日の順（古いものが先）でソートされます。
+レスポンスオブジェクトは作成日順（古いものが先）にソートされます。
 
-[inline-code-attrs-start title = 'TenantDailyUsage 検索 cURL の例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantDailyUsage 検索 cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-daily-usage?tenantId=demo&API_KEY=DEMO_API_SECRET&yearNumber=2022&monthNumber=2&dayNumber=10'
@@ -15,11 +15,11 @@ curl --request GET \
 interface TenantDailyUsageQueryParams {
     tenantId: string
     API_KEY: string
-    /** UTC に基づく。 **/
+    /** UTCに基づきます。 **/
     yearNumber?: number
-    /** 0 ベース。UTC に基づく。 **/
+    /** ゼロ始まり。UTCに基づきます。 **/
     monthNumber?: number
-    /** 1 ベース。UTC に基づく。 **/
+    /** 1始まり。UTCに基づきます。 **/
     dayNumber?: number
 }
 [inline-code-end]
@@ -28,9 +28,9 @@ interface TenantDailyUsageQueryParams {
 [inline-code-start]
 interface TenantDailyUsageResponse {
     status: 'success' | 'failed'
-    /** Failure の場合に含まれる。 **/
+    /** 失敗時に含まれます。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found'
-    /** Failure の場合に含まれる。 **/
+    /** 失敗時に含まれます。 **/
     reason?: string
     tenantDailyUsages: TenantDailyUsage[]
 }

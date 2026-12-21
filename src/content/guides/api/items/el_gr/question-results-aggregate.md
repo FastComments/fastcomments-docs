@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Εδώ γίνεται η συγκέντρωση των αποτελεσμάτων.
+Εδώ πραγματοποιείται η συγκέντρωση (aggregation) των αποτελεσμάτων.
 
-Η δομή απάντησης συγκέντρωσης είναι η ακόλουθη:
+Η δομή της απάντησης συγκέντρωσης έχει ως εξής:
 
 [inline-code-attrs-start title = 'Δομή QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -26,7 +26,7 @@ interface QuestionResultsAggregationResult {
 }
 [inline-code-end]
 
-Εδώ είναι οι διαθέσιμες παράμετροι ερωτήματος για συγκέντρωση:
+Ακολουθούν οι παράμετροι query που είναι διαθέσιμες για τη συγκέντρωση:
 
 [inline-code-attrs-start title = 'Δομή Αιτήματος QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -46,7 +46,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Εδώ είναι ένα παράδειγμα αιτήματος:
+Ακολουθεί ένα παράδειγμα αιτήματος:
 
 [inline-code-attrs-start title = 'Παράδειγμα QuestionResultsAggregation'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Σημειώσεις Απόδοσης
 
-- Για αστοχία προσωρινής μνήμης, οι συγκεντρώσεις γενικά χρειάζονται πέντε δευτερόλεπτα ανά εκατομμύριο αποτελέσματα.
-- Διαφορετικά, τα αιτήματα είναι σταθερού χρόνου.
+- Σε περίπτωση αστοχίας cache, οι συγκεντρώσεις διαρκούν γενικά πέντε δευτερόλεπτα ανά εκατομμύριο αποτελέσματα.
+- Διαφορετικά, τα αιτήματα εκτελούνται σε σταθερό χρόνο.
 
-### Σημειώσεις Προσωρινής Αποθήκευσης και Κόστους
+### Σημειώσεις Cache και Κόστους
 
-- Όταν καθορίζεται το `forceRecalculate`, το κόστος είναι πάντα `10`, αντί του κανονικού `2`.
-- Αν η προσωρινή μνήμη λήξει και τα δεδομένα επανυπολογιστούν, το κόστος παραμένει σταθερό `2` αν δεν καθοριστεί το `forceRecalculate`. Η προσωρινή μνήμη λήγει με βάση το μέγεθος του συνόλου δεδομένων που συγκεντρώνεται (μπορεί να κυμαίνεται μεταξύ 30 δευτερολέπτων και 5 λεπτών).
-- Αυτό γίνεται για να ενθαρρύνει τη χρήση της προσωρινής μνήμης.
+- Όταν ορίζεται το `forceRecalculate`, το κόστος είναι πάντα `10`, αντί για το κανονικό `2`.
+- Εάν η cache λήξει και τα δεδομένα επανυπολογιστούν, το κόστος παραμένει σταθερό `2` εφόσον δεν ορίζεται το `forceRecalculate`. Η cache λήγει βάσει του μεγέθους του συγκεντρωμένου συνόλου δεδομένων (μπορεί να κυμαίνεται από 30 δευτερόλεπτα έως 5 λεπτά).
+- Αυτό γίνεται για να ενθαρρύνεται η χρήση της cache.

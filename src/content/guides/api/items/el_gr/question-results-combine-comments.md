@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Εδώ γίνεται ο συνδυασμός αποτελεσμάτων με σχόλια. Χρήσιμο για τη δημιουργία ενός γραφήματος "πρόσφατα θετικά και αρνητικά σχόλια" για ένα προϊόν, για παράδειγμα.
+Εδώ πραγματοποιείται ο συνδυασμός αποτελεσμάτων με σχόλια. Χρήσιμο για τη δημιουργία ενός γραφήματος «πρόσφατων θετικών και αρνητικών σχολίων» για ένα προϊόν, για παράδειγμα.
 
-Μπορείτε να αναζητήσετε μέσω ενός εύρους τιμών (συμπεριλαμβανόμενων), μιας ή περισσότερων ερωτήσεων, και με αρχική ημερομηνία (συμπεριλαμβανόμενη).
+Μπορείτε να αναζητήσετε μέσω ενός εύρους τιμών (συμπεριληπτικά), μία ή περισσότερων ερωτήσεων, και μέσω ημερομηνίας έναρξης (συμπεριληπτικά).
 
-Η δομή απάντησης είναι η ακόλουθη:
+Η δομή της απάντησης έχει ως εξής:
 
 [inline-code-attrs-start title = 'Δομή QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,20 +27,20 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** A date string representing when this data was calculated, since it might come from cache. **/
+    /** Μια συμβολοσειρά ημερομηνίας που αντιπροσωπεύει πότε υπολογίστηκαν αυτά τα δεδομένα, καθώς ενδέχεται να προέρχονται από την cache. **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-Εδώ είναι οι διαθέσιμες παράμετροι ερωτήματος για συγκέντρωση:
+Ακολουθούν οι διαθέσιμες παράμετροι ερωτήματος για τη συγκέντρωση:
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή αιτήματος QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** You can aggregate results for one or more questions. **/
+    /** Μπορείτε να συγκεντρώσετε αποτελέσματα για μία ή περισσότερες ερωτήσεις. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -51,7 +51,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Εδώ είναι ένα παράδειγμα αιτήματος:
+Ακολουθεί ένα παράδειγμα αιτήματος:
 
 [inline-code-attrs-start title = 'Παράδειγμα QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -61,7 +61,7 @@ curl --request GET \
 
 Παράδειγμα απάντησης:
 
-[inline-code-attrs-start title = 'Παράδειγμα Απάντησης QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα απάντησης QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "createdAt": "2023-08-30T00:00:00.000Z",
@@ -96,20 +96,20 @@ curl --request GET \
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απάντησης QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
 [inline-code-end]
 
-### Σημειώσεις Προσωρινής Αποθήκευσης και Κόστους
+### Σημειώσεις για την Cache και το Κόστος
 
-- Όταν καθορίζεται το `forceRecalculate`, το κόστος είναι πάντα `10`, αντί του κανονικού `2`.
-- Αν η προσωρινή μνήμη λήξει και τα δεδομένα επανυπολογιστούν, το κόστος παραμένει σταθερό `2` αν δεν καθοριστεί το `forceRecalculate`.
-- Αυτό γίνεται για να ενθαρρύνει τη χρήση της προσωρινής μνήμης.
+- Όταν ορίζεται το `forceRecalculate`, το κόστος είναι πάντα `10`, αντί για το κανονικό `2`.
+- Εάν η cache λήξει και τα δεδομένα επανυπολογιστούν, το κόστος παραμένει σταθερό `2` εφόσον δεν ορίζεται το `forceRecalculate`.
+- Αυτό γίνεται για να ενθαρρύνεται η χρήση της cache.

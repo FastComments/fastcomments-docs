@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-피드의 게시물을 최신순으로 가져옵니다. 페이지네이션은 커서 기반입니다: 받은 마지막 게시물의 `id`를 `afterId`로 전달하면 다음 페이지를 가져올 수 있습니다.
+피드의 게시물을 최신순으로 가져옵니다. 페이지네이션은 커서 기반입니다: 마지막으로 받은 게시물의 `id`를 `afterId`로 전달하여 다음 페이지를 가져옵니다.
 
-반환되는 게시물 10개당 크레딧 1개가 소요되며, 최소 1크레딧입니다.
+반환된 게시물 10개당 크레딧 1개가 소요되며, 최소 1크레딧입니다.
 
 [inline-code-attrs-start title = 'FeedPost cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,11 +15,11 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 이 게시물 id 이후의 게시물을 반환합니다. 첫 페이지에서는 생략하세요. 해당 게시물이 없으면 pagination-id-not-found 오류가 발생합니다. **/
+    /** 이 게시물 id 이후의 게시물을 반환합니다. 첫 페이지에서는 생략합니다. 해당 게시물이 없으면 pagination-id-not-found 오류가 발생합니다. **/
     afterId?: string
     /** 기본값은 10입니다. 최대 1000. **/
     limit?: number
-    /** 이 태그가 있는 게시물만 반환합니다. 태그가 여러 개인 경우 파라미터를 반복하세요. **/
+    /** 이 태그가 있는 게시물만 반환합니다. 태그가 여러 개인 경우 파라미터를 반복합니다. **/
     tags?: string[]
 }
 [inline-code-end]

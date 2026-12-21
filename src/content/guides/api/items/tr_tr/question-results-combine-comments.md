@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Bu, sonuçların yorumlarla birleştirildiği yerdir. Örneğin bir ürün için "son olumlu ve olumsuz yorumlar" grafiği oluşturmak için faydalıdır.
+Sonuçların yorumlarla birleştirildiği yer burasıdır. Örneğin, bir ürün için "son pozitif ve negatif yorumlar" grafiği oluşturmak için kullanışlıdır.
 
-Değer aralığı (dahil), bir veya daha fazla soru ve bir başlangıç tarihi (dahil) ile arama yapabilirsiniz.
+Bir değer aralığı (dahil), bir veya daha fazla soru ve bir başlangıç tarihi (dahil) ile arama yapabilirsiniz.
 
-Yanıt yapısı şu şekildedir:
+Yanıt yapısı aşağıdaki gibidir:
 
 [inline-code-attrs-start title = 'QuestionResultsCombinedWithCommentsResponse Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,7 +27,7 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** Bu verinin hesaplandığı zamanı temsil eden bir tarih dizesi; önbellekten gelmiş olabilir. **/
+    /** Bu verinin ne zaman hesaplandığını temsil eden bir tarih dizesi, çünkü önbellekten gelmiş olabilir. **/
     createdAt: string
     results: CommentAndResult[]
 }
@@ -40,7 +40,7 @@ Toplama için kullanılabilen sorgu parametreleri şunlardır:
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Bir veya daha fazla soru için sonuçları birleştirebilirsiniz. **/
+    /** Bir veya daha fazla soru için sonuçları toplayabilirsiniz. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -51,7 +51,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-İşte bir örnek istek:
+Örnek bir istek:
 
 [inline-code-attrs-start title = 'QuestionResultsCombineComments Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -110,6 +110,6 @@ interface QuestionResultsCombineCommentsResponse {
 
 ### Önbellekleme ve Maliyet Notları
 
-- `forceRecalculate` belirtildiğinde maliyet normal `2` yerine her zaman `10` olur.
-- Önbellek süresi dolup veriler yeniden hesaplanırsa, `forceRecalculate` belirtilmemişse maliyet yine sabit `2` olur.
+- `forceRecalculate` belirtildiğinde maliyet, normal `2` yerine her zaman `10` olur.
+- Önbellek süresi dolarsa ve veriler yeniden hesaplanırsa, `forceRecalculate` belirtilmediği sürece maliyet yine sabit `2` olur.
 - Bu, önbelleğin kullanılmasını teşvik etmek içindir.

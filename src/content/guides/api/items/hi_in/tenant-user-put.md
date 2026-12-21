@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह रूट एकल `TenantUser` को बदलने की क्षमता प्रदान करता है।
+यह रूट एक सिंगल `TenantUser` को बदलने (replace) की क्षमता प्रदान करता है।
 
-एक `TenantUser` को बदलने की निम्नलिखित सीमाएँ हैं:
+एक `TenantUser` को बदलने के लिए निम्नलिखित प्रतिबंध हैं:
 
 - `signUpDate` भविष्य में नहीं हो सकता।
-- `locale` [समर्थित लोकेल](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1) की सूची में होना चाहिए।
-- `username` पूरे FastComments.com में अद्वितीय होना चाहिए। यदि यह समस्या है, तो हम SSO का उपयोग करने का सुझाव देते हैं।
-- `email` पूरे FastComments.com में अद्वितीय होना चाहिए। यदि यह समस्या है, तो हम SSO का उपयोग करने का सुझाव देते हैं।
-- आप किसी उपयोगकर्ता का `tenantId` अपडेट नहीं कर सकते।
+- `locale` [समर्थित लोकेल (Supported Locales)](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1) की सूची में होना चाहिए।
+- `username` पूरे FastComments.com पर अद्वितीय होना चाहिए। यदि यह समस्या है, तो हम SSO का उपयोग करने का सुझाव देते हैं।
+- `email` पूरे FastComments.com पर अद्वितीय होना चाहिए। यदि यह समस्या है, तो हम SSO का उपयोग करने का सुझाव देते हैं।
+- आप किसी यूज़र का `tenantId` अपडेट नहीं कर सकते।
 
-हम एक `TenantUser` इस प्रकार बना सकते हैं
+हम एक `TenantUser` इस प्रकार बना (replace) सकते हैं:
 
-[inline-code-attrs-start title = 'TenantUser बदलने का cURL उदाहरण'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser Replace cURL उदाहरण'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -23,17 +23,17 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'TenantUser बदलने का अनुरोध संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser Replace रिक्वेस्ट संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** जब email या username बदला जाता है, तो आप इसे true सेट करके उपयोगकर्ता की टिप्पणियों को भी अपडेट कर सकते हैं। इससे क्रेडिट लागत दोगुनी हो जाएगी। **/
+    /** जब email या username बदला जाता है, तो यूज़र की कमेंट्स को भी अपडेट करने के लिए आप इसे true सेट कर सकते हैं। इससे क्रेडिट लागत दोगुनी हो जाएगी। **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'TenantUser बदलने की प्रतिक्रिया संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser Replace रिस्पॉन्स संरचना'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'

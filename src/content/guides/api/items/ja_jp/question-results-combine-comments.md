@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-これは結果とコメントを結合するエンドポイントです。たとえば、製品の「最近の肯定的および否定的なコメント」チャートを作成するのに便利です。
+ここでは、結果とコメントの組み合わせ処理が行われます。例えば、製品の「最近の肯定的および否定的なコメント」チャートを作成する際に便利です。
 
-値の範囲（両端含む）、1つ以上の質問、開始日（含む）で検索できます。
+値の範囲(両端を含む)、1つ以上の質問、および開始日(含む)による検索が可能です。
 
-レスポンス構造は次のとおりです:
+レスポンスの構造は以下の通りです:
 
 [inline-code-attrs-start title = 'QuestionResultsCombinedWithCommentsResponse 構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,13 +27,13 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** キャッシュから返されることがあるため、このデータが計算された日時を示す日付文字列。 **/
+    /** このデータがいつ計算されたかを表す日付文字列。キャッシュから取得される可能性があるため。 **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-集計で使用できるクエリパラメータは次のとおりです:
+集計に使用できるクエリパラメータは以下の通りです:
 
 [inline-code-attrs-start title = 'QuestionResultsCombineComments リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -51,7 +51,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-リクエストの例はこちら:
+リクエストの例:
 
 [inline-code-attrs-start title = 'QuestionResultsCombineComments の例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -110,6 +110,6 @@ interface QuestionResultsCombineCommentsResponse {
 
 ### キャッシュとコストに関する注意事項
 
-- `forceRecalculate` が指定されている場合、通常の `2` ではなくコストは常に `10` になります。
-- キャッシュが期限切れになりデータが再計算される場合でも、`forceRecalculate` が指定されていなければコストは依然として一定の `2` です。
-- これはキャッシュの利用を奨励するためです。
+- `forceRecalculate` を指定した場合、通常の `2` ではなく、コストは常に `10` になります。
+- キャッシュが失効してデータが再計算された場合でも、`forceRecalculate` を指定しなければ、コストは一定の `2` のままです。
+- これは、キャッシュの利用を促進するためです。

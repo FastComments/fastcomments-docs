@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 यह API पेजिनेशन का उपयोग करता है, जो `page` क्वेरी पैरामीटर द्वारा प्रदान की जाती है। EmailTemplates `100` के पेजों में लौटाए जाते हैं, `createdAt` और फिर `id` के अनुसार क्रमबद्ध।
+
+लागत लौटाए गए ईमेल टेम्पलेट्स की संख्या पर आधारित है, जो प्रति `10` लौटाए गए ईमेल टेम्पलेट्स पर `1 क्रेडिट` की होती है, न्यूनतम `1`।
 
 [inline-code-attrs-start title = 'EmailTemplate cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

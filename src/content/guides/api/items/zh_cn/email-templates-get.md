@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此 API 使用分页，由 `page` 查询参数提供。EmailTemplates 以每页 `100` 项返回，按 `createdAt` 然后 `id` 排序。
+此 API 使用分页，由 `page` 查询参数提供。EmailTemplates 以每页 `100` 条的形式返回，按 `createdAt` 然后按 `id` 排序。
+
+费用基于返回的邮件模板数量，每返回 `10` 个邮件模板收取 `1 credit`，最低收费为 `1`。
 
 [inline-code-attrs-start title = 'EmailTemplate cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

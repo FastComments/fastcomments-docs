@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή επιστρέφει έως 1000 αντικείμενα `QuestionResults` τη φορά, με σελιδοποίηση. Το κόστος είναι 1 ανά κάθε 100 αντικείμενα. Είναι
-ταξινομημένα κατά `createdAt`, αύξουσα. Μπορείτε να φιλτράρετε με διάφορες παραμέτρους.
+Αυτή η διαδρομή επιστρέφει έως 1000 αντικείμενα `QuestionResults` κάθε φορά, με σελιδοποίηση. Το κόστος είναι 1 ανά κάθε 100 αντικείμενα. Ταξινομούνται κατά `createdAt`, αύξουσα σειρά. Μπορείτε να φιλτράρετε με διάφορες παραμέτρους.
 
 [inline-code-attrs-start title = 'Παράδειγμα QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,13 +13,13 @@ curl --request GET \
 interface QuestionResultsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** For pagination. Starts at 0. **/
+    /** Για σελιδοποίηση. Ξεκινά από το 0. **/
     skip?: number
-    /** For pagination. **/
+    /** Για σελιδοποίηση. **/
     limit?: number
-    /** Get the results from a specific page. **/
+    /** Λήψη των αποτελεσμάτων από συγκεκριμένη σελίδα. **/
     urlId?: string
-    /** Get the results from a specific user. **/
+    /** Λήψη των αποτελεσμάτων από συγκεκριμένο χρήστη. **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]
@@ -31,9 +30,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     reason?: string
     questionResults: QuestionResults[]
 }

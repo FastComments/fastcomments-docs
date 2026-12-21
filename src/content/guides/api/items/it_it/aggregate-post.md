@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Questa API aggrega documenti raggruppandoli (se viene fornito groupBy) e applicando più operazioni.
+Questa API aggrega i documenti raggruppandoli (se viene fornito groupBy) e applicando più operazioni.
 Sono supportate diverse operazioni (ad es. sum, countDistinct, avg, ecc.).
 
 Il costo è **variabile**. Ogni 500 oggetti scansionati costa 1 credito API.
 
-La memoria massima consentita per chiamata API di default è 64MB, e per impostazione predefinita puoi avere una sola aggregazione in esecuzione alla volta. Se invii più
-aggregazioni simultaneamente, verranno messe in coda ed eseguite nell'ordine di invio. Le aggregazioni in attesa rimarranno in coda per un massimo di 60 secondi, dopodiché
-la richiesta scadrà. Le singole aggregazioni possono essere eseguite per un massimo di 5 minuti.
+L'utilizzo massimo di memoria consentito per chiamata API è di 64MB per impostazione predefinita, e per impostazione predefinita è possibile avere una sola aggregazione in esecuzione alla volta. Se si inviano più
+aggregazioni contemporaneamente, verranno messe in coda ed eseguite nell'ordine di invio. Le aggregazioni in attesa aspettano al massimo 60 secondi, dopo di che
+la richiesta andrà in timeout. Le singole aggregazioni possono durare fino a 5 minuti.
 
-Se hai tenant gestiti, puoi aggregare tutte le risorse dei tenant figli in una singola chiamata passando il parametro di query `parentTenantId`.
+Se hai tenant gestiti, puoi aggregare tutte le risorse dei tenant figli in una sola chiamata passando il parametro di query `parentTenantId`.
 
 ## Esempi
 
-### Esempio: Conteggio valori unici
+### Esempio: Conteggio Valori Unici
 
-[inline-code-attrs-start title = 'Esempio cURL: Conteggio valori unici'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Conteggio Valori Unici'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Risposta: Conteggio valori unici'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Conteggio Valori Unici'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Esempio: Conteggio valori distinti
+### Esempio: Conteggio Distinto
 
-[inline-code-attrs-start title = 'Esempio cURL: Conteggio valori distinti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Conteggio Valori Distinti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -66,7 +66,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Conteggio valori distinti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Conteggio Valori Distinti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -80,9 +80,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Somma dei valori di più campi
+### Esempio: Somma dei Valori di Più Campi
 
-[inline-code-attrs-start title = 'Esempio cURL: Somma dei valori'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Somma Valori'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -95,7 +95,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Somma dei valori'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Somma Valori'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -109,9 +109,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Media dei valori di più campi
+### Esempio: Media dei Valori di Più Campi
 
-[inline-code-attrs-start title = 'Esempio cURL: Media dei valori'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Media Valori'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -124,7 +124,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Media dei valori'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Media Valori'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -138,9 +138,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Valori min/max di più campi
+### Esempio: Valori Min/Max di Più Campi
 
-[inline-code-attrs-start title = 'Esempio cURL: Valori min/max'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Valori Min/Max'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -155,7 +155,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Valori min/max'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Valori Min/Max'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -171,9 +171,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Conteggio valori unici di più campi
+### Esempio: Conteggio Valori Unici di Più Campi
 
-[inline-code-attrs-start title = 'Esempio cURL: Conteggio valori unici'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Conteggio Valori Unici'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -186,7 +186,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Conteggio valori unici'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Conteggio Valori Unici'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -209,9 +209,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Creazione di query
+### Esempio: Esempio di Creazione Query
 
-[inline-code-attrs-start title = 'Esempio cURL: Creazione di query'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Creazione Query'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -228,7 +228,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Creazione di query'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Creazione Query'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -242,9 +242,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Conteggio dei commenti in attesa di revisione
+### Esempio: Conteggio Commenti in Attesa di Revisione
 
-[inline-code-attrs-start title = 'Esempio cURL: Conteggio commenti in attesa di revisione'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Conteggio Commenti in Attesa di Revisione'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -259,7 +259,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Conteggio commenti in attesa di revisione'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Conteggio Commenti in Attesa di Revisione'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -270,9 +270,9 @@ Risposta:
 }
 [inline-code-end]
 
-### Esempio: Ripartizione dei commenti approvati, revisionati e spam
+### Esempio: Ripartizione dei Commenti Approvati, Revisionati e Spam
 
-[inline-code-attrs-start title = 'Esempio cURL: Ripartizione dei commenti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Esempio cURL Ripartizione Commenti'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -286,7 +286,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Risposta:
 
-[inline-code-attrs-start title = 'Risposta: Ripartizione dei commenti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Risposta Ripartizione Commenti'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,11 +303,11 @@ Risposta:
 
 ### Strutture
 
-[inline-code-attrs-start title = 'Struttura della richiesta Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura Richiesta Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** Un'operazione che verrà applicata a un campo */
+/** Un'operazione che verrà applicata su un campo */
 export interface AggregationOperation {
     /** Il campo su cui operare */
     field: string;
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della risposta Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura Risposta Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

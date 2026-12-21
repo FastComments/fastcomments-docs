@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Ta ruta omogoča posodobitev posameznega SSO uporabnika.
 
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** Ko se spremeni e-pošta ali uporabniško ime, lahko to nastavite na true, da se posodobijo tudi uporabnikovi komentarji. To podvoji strošek kreditov. **/
+    /** Ko se spremeni e-pošta ali uporabniško ime, lahko to nastavite na true, da se posodobijo tudi uporabnikovi komentarji. To podvoji stroške kreditov. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]

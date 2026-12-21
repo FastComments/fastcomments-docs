@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Cette route fournit la capacité de remplacer un seul `TenantUser`.
+Cette route permet de remplacer un seul `TenantUser`.
 
-Le remplacement d'un `TenantUser` a les restrictions suivantes :
+Le remplacement d'un `TenantUser` est soumis aux restrictions suivantes :
 
-- Le `signUpDate` ne peut pas être dans le futur.
-- Le `locale` doit être dans la liste des [Locales Supportées](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- Le `username` doit être unique parmi tous les FastComments.com. Si c'est un problème, nous suggérons d'utiliser SSO à la place.
-- L'`email` doit être unique parmi tous les FastComments.com. Si c'est un problème, nous suggérons d'utiliser SSO à la place.
+- La `signUpDate` ne peut pas être dans le futur.
+- La `locale` doit faire partie de la liste des [Locales supportées](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- Le `username` doit être unique sur l'ensemble de FastComments.com. Si cela pose problème, nous suggérons d'utiliser SSO à la place.
+- L'`email` doit être unique sur l'ensemble de FastComments.com. Si cela pose problème, nous suggérons d'utiliser SSO à la place.
 - Vous ne pouvez pas mettre à jour le `tenantId` d'un utilisateur.
 
-Nous pouvons créer un `TenantUser` comme suit
+Nous pouvons remplacer un `TenantUser` comme suit :
 
-[inline-code-attrs-start title = 'Exemple cURL de Remplacement de TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple cURL de remplacement d\'un TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PUT \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -23,7 +23,7 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Requête de Remplacement de TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la requête de remplacement d\'un TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutQueryParams {
     tenantId: string
@@ -33,7 +33,7 @@ interface TenantUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Réponse de Remplacement de TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la réponse de remplacement d\'un TenantUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'

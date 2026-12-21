@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta končna točka API omogoča ustvarjanje komentarjev.
+Ta API endpoint omogoča ustvarjanje komentarjev.
 
-Pogoste uporabe so prilagojeni uporabniški vmesniki, integracije ali uvozi.
+Pogosti primeri uporabe so prilagojeni uporabniški vmesniki, integracije ali uvozi.
 
 Opombe:
 
-- Ta API lahko po želji posodobi prikazovalnik komentarjev "v živo" (to poveča `creditsCost` z `1` na `2`).
-- Ta API bo samodejno ustvaril objekte uporabnikov v našem sistemu, če je podan e-poštni naslov.
-- Poskus shranjevanja dveh komentarjev z različnimi e-poštnimi naslovi, vendar istim uporabniškim imenom, bo pri drugem komentarju povzročil napako.
-- Če določite `parentId`, in ima otroški komentar `notificationSentForParent` nastavljen na false, **bomo poslali obvestila za starševski komentar**. To se izvaja vsako uro (obvestila zbiramo skupaj, da zmanjšamo število poslanih e-poštnih sporočil).
-- Če želite poslati dobrodošla e-poštna sporočila ob ustvarjanju uporabnikov ali e-poštna sporočila za preverjanje komentarjev, v poizvedbenih parametrih nastavite `sendEmails` na `true`.
-- Komentarji ustvarjeni preko tega API se bodo prikazali na straneh Analitike in Moderacije v administrativni aplikaciji.
-- "bad words" so še vedno zastrti v imenih komentatorjev in besedilu komentarjev, če je nastavitev vklopljena.
-- Komentarje ustvarjene preko tega API-ja je mogoče še vedno preveriti za neželeno pošto, če želite.
-- Konfiguracija, kot je največja dolžina komentarja, če je nastavljena preko strani pravil za prilagoditev (Customization Rule) v administraciji, se uporabi tukaj.
+- Ta API lahko po želji posodobi komentarje v pripomočku "v živo" (to poveča `creditsCost` iz `1` na `2`).
+- Ta API bo samodejno ustvaril uporabniške objekte v našem sistemu, če je podan e-poštni naslov.
+- Poskus shranjevanja dveh komentarjev z različnimi e-poštnimi naslovi, a istim uporabniškim imenom, bo povzročil napako pri drugem komentarju.
+- Če podate `parentId` in ima podrejeni komentar `notificationSentForParent` nastavljeno na false, **bomo poslali obvestila za nadrejeni komentar**. To se izvede vsako uro (obvestila združimo v pakete, da zmanjšamo število poslanih e-poštnih sporočil).
+- Če želite pri ustvarjanju uporabnikov poslati dobrodošlice ali e-poštna sporočila za potrditev komentarjev, nastavite `sendEmails` na `true` v parametrih poizvedbe.
+- Komentarji, ustvarjeni prek tega API-ja, se bodo prikazali na straneh Analytics in Moderation v administracijski aplikaciji.
+- "slabe besede" so še vedno maskirane v imenih komentatorjev in besedilu komentarjev, če je ta nastavitev vklopljena.
+- Komentarji, ustvarjeni prek tega API-ja, se lahko po želji še vedno preverijo za vsiljeno pošto.
+- Konfiguracija, kot je največja dolžina komentarja, če je nastavljena prek administracijske strani Customization Rule, se bo uporabila tudi tukaj.
 
-Najmanjši podatki, potrebni za oddajo in prikaz v pripomočku za komentarje, so naslednji:
+Najmanjši podatki, potrebni za oddajo, ki se bodo prikazali v pripomočku za komentarje, so naslednji:
 
-[inline-code-attrs-start title = 'Minimalni primer POST cURL za komentar'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer minimalne POST zahteve za komentar s cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -34,9 +34,9 @@ curl --request POST \
 }'
 [inline-code-end]
 
-Bolj realističen primer zahteve je:
+Bolj realistična zahteva je lahko videti takole:
 
-[inline-code-attrs-start title = 'Primer POST cURL za komentar'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer POST zahteve za komentar s cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -63,20 +63,20 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura POST zahtevka za komentar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura POST zahteve za komentar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Ali naj se komentar prikaže "v živo" uporabnikom, ki si ogledajo primere pripomočka za komentarje z istim urlId. OPOZORILO: Podvoji strošek kreditov s 1 na 2. **/
+	/** Ali naj se komentar prikaže "v živo" uporabnikom, ki si ogledujejo primerke pripomočka za komentarje z istim urlId. OPOMBA: Podvoji stroške kreditov iz 1 na 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora POST za komentar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora na POST zahtevo za komentar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
@@ -87,7 +87,7 @@ interface CommentPostResponse {
     reason?: string
     /** Ustvarjeni komentar. **/
     comment?: Comment
-    /** Povezani uporabnik, ki je morda že obstajal ali pa še ne. **/
+    /** Povezani uporabnik, ki je morda že obstajal ali ne. **/
     user?: User
 }
 [inline-code-end]

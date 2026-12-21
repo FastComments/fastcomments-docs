@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此路由允许按年、月和日搜索租户的使用情况。最多可返回 365 个对象，费用为每 10 个对象 1 个 API 积分。
+此路由允许按年、月、日搜索租户的使用情况。最多可返回 365 个对象，每 10 个对象消耗 1 个 API 积分。
 
-响应对象按创建日期排序（最旧的在前）。
+响应对象按创建日期排序（最早的在前）。
 
 [inline-code-attrs-start title = 'TenantDailyUsage 搜索 cURL 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,9 +17,9 @@ interface TenantDailyUsageQueryParams {
     API_KEY: string
     /** 基于 UTC。 **/
     yearNumber?: number
-    /** 从 0 开始。基于 UTC。 **/
+    /** 从零开始。基于 UTC。 **/
     monthNumber?: number
-    /** 从 1 开始。基于 UTC。 **/
+    /** 从一开始。基于 UTC。 **/
     dayNumber?: number
 }
 [inline-code-end]

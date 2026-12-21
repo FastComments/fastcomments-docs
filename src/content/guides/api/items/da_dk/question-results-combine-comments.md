@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Her sker kombination af resultater med kommentarer. Nyttigt til at oprette et "nylige positive og negative kommentarer" diagram for et produkt, for eksempel.
+Det er her, kombinationen af resultater med kommentarer foregår. Nyttigt til f.eks. at oprette et diagram over "seneste positive og negative kommentarer" for et produkt.
 
-Du kan søge via et interval af værdier (inklusiv), et eller flere spørgsmål og efter en startdato (inklusiv).
+Du kan søge via et interval af værdier (inklusive), et eller flere spørgsmål og efter en startdato (inklusive).
 
 Svarstrukturen er som følger:
 
@@ -33,9 +33,9 @@ interface QuestionResultsCombinedWithCommentsResponse {
 }
 [inline-code-end]
 
-Her er query-parametrene tilgængelige for aggregering:
+Her er de forespørgselsparametre, der er tilgængelige for aggregering:
 
-[inline-code-attrs-start title = 'QuestionResultsCombineComments Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsCombineComments Request Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -51,7 +51,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Her er et eksempel på en anmodning:
+Her er et eksempel på en forespørgsel:
 
 [inline-code-attrs-start title = 'QuestionResultsCombineComments Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -96,7 +96,7 @@ Eksempel på svar:
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'QuestionResultsCombineComments Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsCombineComments Svar Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
@@ -108,8 +108,8 @@ interface QuestionResultsCombineCommentsResponse {
 }
 [inline-code-end]
 
-### Caching og Omkostningsbemærkninger
+### Noter om caching og omkostninger
 
 - Når `forceRecalculate` er angivet, er omkostningen altid `10` i stedet for de normale `2`.
-- Hvis cachen udløber og data genberegnes, er omkostningen stadig en konstant `2`, hvis `forceRecalculate` ikke er angivet.
-- Dette er for at tilskynde brug af cachen.
+- Hvis cachen udløber, og data genberegnes, er omkostningen stadig en konstant `2`, hvis `forceRecalculate` ikke er angivet.
+- Dette er for at incitamentere brugen af cachen.

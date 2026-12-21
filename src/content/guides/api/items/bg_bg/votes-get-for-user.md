@@ -1,27 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Позволява извличане на гласове, оставени от потребител за даден `urlId`. Приема `userId`, който може да бъде всеки потребител на FastComments.com или `SSO User`.
+Позволява извличане на гласовете, оставени от потребител на даден `urlId`. Приема `userId`, който може да бъде всеки FastComments.com или `SSO User`.
 
-Това е полезно, ако искате да покажете дали потребител е гласувал за коментар. Когато извличате коментари, просто извикайте този API едновременно за потребителя със
-същия `urlId`.
+Цената се базира на броя върнати гласове — `1 кредит на 1000` върнати гласа, с минимум `1`.
 
-Ако използвате анонимно гласуване, ще искате да подадете `anonUserId` вместо това.
+Това е полезно, ако искате да покажете дали потребител е гласувал за коментар. При извличане на коментари просто извикайте този API едновременно за потребителя със същия `urlId`.
 
-[inline-code-attrs-start title = 'Пример за Votes за потребител с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Ако използвате анонимно гласуване, вместо това трябва да подадете `anonUserId`.
+
+[inline-code-attrs-start title = 'Пример с cURL за гласове на потребител'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Пример за Votes за анонимен потребител с cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример с cURL за гласове на анонимен потребител'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Обърнете внимание, че анонимните гласове ще се появят в списъка `appliedAuthorizedVotes`. Те се считат за оторизирани, тъй като са създадени чрез API с API ключ.
+Имайте предвид, че анонимните гласове ще се появят в списъка `appliedAuthorizedVotes`. Те се считат за упълномощени, тъй като са създадени чрез API с API ключ.
 
-[inline-code-attrs-start title = 'Структура на заявката за Votes за потребител'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на заявката за гласове на потребител'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -32,7 +33,7 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура на отговора за Votes за потребител'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура на отговора за гласове на потребител'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'

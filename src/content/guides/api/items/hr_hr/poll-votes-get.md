@@ -1,20 +1,22 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Izlistava pojedinačne glasove koji stoje iza brojeva jednog ankete, najstariji prvi. Jedan kredit po 100 vraćenih glasova.
+Navodi pojedinačne glasove iza brojača jedne ankete, od najstarijih prema najnovijima. Jedan kredit po 100 vraćenih glasova.
 
-Anketa pripada komentaru, pa se glasovi čitaju po jednoj anketi odjednom i `commentId` je obavezan. Dodatno suzite s `voterId` da provjerite kako je jedna osoba glasala, ili s `optionId` da izlistate sve koji su odabrali određenu opciju.
+Anketa pripada komentaru, pa se glasovi čitaju jednu anketu istovremeno i `commentId` je obavezan. Sužite rezultate
+pomoću `voterId` da provjerite kako je jedna osoba glasala, ili pomoću `optionId` da izlistate sve koji su odabrali zadanu opciju.
 
-Maksimalno 1000 glasova se vraća po pozivu. Koristite `skip` za paginaciju.
+Najviše 1000 glasova vraća se po pozivu. Koristite `skip` za listanje dalje.
 
-Poštuje se postavka `privacy` ankete: glasovi na anonimnoj anketi ne mogu se čitati, a zahtjev ne uspijeva s `poll-anonymous`. Pogledajte strukturu `PollVote` za detalje.
+Postavka ankete `privacy` se poštuje: glasovi na anonimnoj anketi ne mogu se pročitati, a zahtjev ne uspijeva
+s `poll-anonymous`. Pogledajte strukturu `PollVote` za detalje.
 
-[inline-code-attrs-start title = 'PollVotes Get cURL primjer'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primjer cURL zahtjeva za PollVotes Get'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/poll-votes?tenantId=demo&API_KEY=DEMO_API_SECRET&commentId=comment-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'PollVotes Get struktura zahtjeva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahtjeva PollVotes Get'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetQueryParams {
     tenantId: string
@@ -26,7 +28,7 @@ interface PollVotesGetQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'PollVotes Get struktura odgovora'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora PollVotes Get'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PollVotesGetResponse {
     status: 'success' | 'failed'
@@ -40,8 +42,11 @@ interface PollVotesGetResponse {
 
 ### Brojanje glasova po opciji
 
-Ne morate ih zbrajati da biste dobili rezultate - anketa već sadrži svoje brojeve. Umjesto toga pročitajte anketu s `GET /api/v1/polls/:commentId`, i koristite ovaj API kada trebate znati tko je glasao.
+Ne morate ove brojeve zbrajati da biste dobili rezultate - anketa nosi vlastite brojače. Pročitajte anketu pomoću
+`GET /api/v1/polls/:commentId` umjesto toga, a ovaj API koristite kada trebate znati tko je glasao.
 
-### Svaka anketa na stranici
+### Sve ankete na stranici
 
-Ne postoji popis glasova za cijelu stranicu. Za izvještavanje o cijeloj stranici, dohvatite njene komentare s `GET /api/v1/comments`, što vraća anketu svakog komentara i njegove brojeve, a zatim pročitajte glasove za ankete koje vas zanimaju.
+Ne postoji listanje glasova za cijelu stranicu. Za izvještaj o cijeloj stranici, dohvatite njezine komentare pomoću
+`GET /api/v1/comments`, koji vraća anketu svakog komentara i njezine brojače, a zatim pročitajte glasove za
+ankete koje vas zanimaju.

@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Bu rota, bir `TenantUser` kaydının kimliğe (id) göre silinmesini sağlar.
+Bu rota, bir `TenantUser` kaydını id ile silme işlevi sağlar.
 
-Kullanıcının yorumlarının silinmesi, `deleteComments` sorgu parametresi ile mümkündür. Bu parametre true ise şunlara dikkat edin:
+Kullanıcının yorumlarını silmek, `deleteComments` sorgu parametresi ile mümkündür. Bu parametre true ise şunlara dikkat edin:
 
-1. Kullanıcının tüm yorumları canlı olarak silinecektir.
-2. Tüm __alt__ (artık yetim kalmış) yorumlar, her yorumun ilişkili olduğu sayfa yapılandırmasına göre silinecek veya anonimleştirilecektir. Örneğin, iş parçacığı (thread) silme modu "anonymize" ise, yanıtlar kalır ve kullanıcının yorumları anonimleştirilir. Bu yalnızca `commentDeleteMode` değeri `Remove` (varsayılan değer) olduğunda geçerlidir.
-3. `creditsCost` değeri `2` olur.
+1. Kullanıcının tüm yorumları canlı olarak silinir.
+2. Tüm __alt__ (artık yetim kalan) yorumlar, her yorumun ilişkili olduğu sayfa yapılandırmasına göre silinir veya anonimleştirilir. Örneğin, thread silme modu "anonymize" ise yanıtlar kalır ve kullanıcının yorumları anonimleştirilir. Bu yalnızca `commentDeleteMode` değeri `Remove` (varsayılan değer) olduğunda geçerlidir.
+3. `creditsCost` değeri `10` olur.
 
 ### Anonimleştirilmiş Yorumlar
 
-Kullanıcının yorumlarını koruyabilir ve yalnızca `commentDeleteMode=1` ayarlayarak anonimleştirebilirsiniz.
+Kullanıcının yorumlarını koruyabilir, ancak `commentDeleteMode=1` ayarlayarak bunları yalnızca anonimleştirebilirsiniz.
 
 Kullanıcının yorumları anonimleştirilirse aşağıdaki değerler null olarak ayarlanır:
 
@@ -24,7 +24,7 @@ Kullanıcının yorumları anonimleştirilirse aşağıdaki değerler null olara
 
 `isDeleted` ve `isDeletedUser` değeri `true` olarak ayarlanır.
 
-Görüntüleme sırasında, yorum bileşeni (widget) kullanıcı adı için `DELETED_USER_PLACEHOLDER` (varsayılan: "[deleted]") ve yorum için `DELETED_CONTENT_PLACEHOLDER` değerini kullanır. Bunlar Widget Özelleştirme arayüzü üzerinden özelleştirilebilir.
+Görüntüleme sırasında, yorum widget'ı kullanıcı adı için `DELETED_USER_PLACEHOLDER` (varsayılan: "[deleted]") ve yorum için `DELETED_CONTENT_PLACEHOLDER` değerini kullanır. Bunlar Widget Özelleştirme arayüzü üzerinden özelleştirilebilir.
 
 ### Örnekler
 

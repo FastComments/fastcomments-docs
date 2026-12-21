@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PATCH /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Цей маршрут надає можливість оновити один `TenantUser`.
 
 Оновлення `TenantUser` має такі обмеження:
 
 - `signUpDate` не може бути в майбутньому.
-- `locale` має бути в списку [підтримуваних локалей](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- `locale` має бути зі списку [підтримуваних локалей](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
 - `username` має бути унікальним на всьому FastComments.com. Якщо це проблема, ми рекомендуємо використовувати SSO.
 - `email` має бути унікальним на всьому FastComments.com. Якщо це проблема, ми рекомендуємо використовувати SSO.
 - Ви не можете оновити `tenantId` користувача.
 
 Ми можемо оновити `TenantUser` наступним чином
 
-[inline-code-attrs-start title = 'Приклад cURL-запиту оновлення TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад cURL-запиту для оновлення TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PATCH \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \

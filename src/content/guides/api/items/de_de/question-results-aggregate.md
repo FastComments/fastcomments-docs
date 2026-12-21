@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Hier findet die Aggregation von Ergebnissen statt.
+Hier findet die Aggregation der Ergebnisse statt.
 
-Die Aggregations-Antwortstruktur ist wie folgt:
+Die Struktur der Aggregationsantwort ist wie folgt:
 
 [inline-code-attrs-start title = 'QuestionResultsAggregationResult Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,7 +28,7 @@ interface QuestionResultsAggregationResult {
 
 Hier sind die für die Aggregation verfügbaren Abfrageparameter:
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation Anfragestruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Request Struktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -46,7 +46,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Hier ist ein Beispiel für eine Anfrage:
+Hier ist eine Beispielanfrage:
 
 [inline-code-attrs-start title = 'QuestionResultsAggregation Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -56,7 +56,7 @@ curl --request GET \
 
 Beispielantwort:
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation Antwort Beispiel'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Antwortbeispiel'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -90,13 +90,13 @@ interface QuestionResultsAggregationResponse {
 }
 [inline-code-end]
 
-### Leistungshinweise
+### Hinweise zur Performance
 
-- Bei einem Cache-Miss dauern Aggregationen in der Regel fünf Sekunden pro Million Ergebnisse.
-- Ansonsten sind Anfragen in konstanter Zeit.
+- Bei einem Cache-Miss dauert die Aggregation im Allgemeinen fünf Sekunden pro Million Ergebnisse.
+- Andernfalls haben die Anfragen eine konstante Laufzeit.
 
-### Caching- und Kostenhinweise
+### Hinweise zu Caching und Kosten
 
-- Wenn `forceRecalculate` angegeben wird, betragen die Kosten immer `10` anstelle der normalen `2`.
-- Wenn der Cache abläuft und Daten neu berechnet werden, betragen die Kosten immer noch konstant `2`, wenn `forceRecalculate` nicht angegeben ist. Der Cache läuft basierend auf der aggregierten Datensatzgröße ab (kann zwischen 30 Sekunden und 5 Minuten variieren).
-- Dies soll die Nutzung des Caches fördern.
+- Wenn `forceRecalculate` angegeben wird, betragen die Kosten immer `10` statt der üblichen `2`.
+- Wenn der Cache abläuft und die Daten neu berechnet werden, bleiben die Kosten konstant bei `2`, sofern `forceRecalculate` nicht angegeben ist. Der Cache läuft abhängig von der Größe des aggregierten Datensatzes ab (zwischen 30 Sekunden und 5 Minuten).
+- Dies dient als Anreiz, den Cache zu verwenden.

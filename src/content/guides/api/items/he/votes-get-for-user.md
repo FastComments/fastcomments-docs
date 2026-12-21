@@ -1,27 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-מאפשר אחזור הצבעות שהושארו על ידי משתמש ב-`urlId` נתון. מקבל `userId` שיכול להיות כל משתמש FastComments.com או `SSO User`.
+מאפשר לאחזר הצבעות שהשאיר משתמש עבור `urlId` מסוים. מקבל `userId` שיכול להיות כל משתמש של FastComments.com או `SSO User`.
 
-זה שימושי אם אתה רוצה להראות אם משתמש הצביע על תגובה. בעת אחזור תגובות, פשוט קרא ל-API זה באותו זמן עבור המשתמש עם
-אותו `urlId`.
+העלות מבוססת על מספר ההצבעות שהוחזרו, בתעריף של `1 credit per 1000` הצבעות שהוחזרו, עם מינימום של `1`.
 
-אם אתה משתמש בהצבעה אנונימית אז תרצה להעביר `anonUserId` במקום.
+זה שימושי אם ברצונך להציג אם משתמש הצביע על תגובה. בעת אחזור תגובות, פשוט קראו ל-API זה במקביל עבור המשתמש עם אותו `urlId`.
 
-[inline-code-attrs-start title = 'דוגמת cURL להצבעות עבור משתמש'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+אם אתם משתמשים בהצבעה אנונימית, תרצו להעביר `anonUserId` במקום זאת.
+
+[inline-code-attrs-start title = 'דוגמת cURL להצבעות לפי משתמש'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'דוגמת cURL להצבעות עבור משתמש אנונימי'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'דוגמת cURL להצבעות לפי משתמש אנונימי'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-שים לב שהצבעות אנונימיות יופיעו ברשימת `appliedAuthorizedVotes`. הן נחשבות מורשות מכיוון שנוצרו דרך ה-API עם מפתח API.
+שימו לב שהצבעות אנונימיות יופיעו ברשימת `appliedAuthorizedVotes`. הן נחשבות מורשות מכיוון שנוצרו דרך ה-API עם מפתח API.
 
-[inline-code-attrs-start title = 'מבנה בקשת הצבעות עבור משתמש'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה הבקשה של Votes For User'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -32,7 +33,7 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת הצבעות עבור משתמש'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה התגובה של Votes For User'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'

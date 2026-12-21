@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantDailyUsage'; route = 'GET /api/v1/tenant-daily-usage'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此路由允許按年份、月份和日期搜尋租戶的使用情況。最多可回傳 365 個物件，費用為每 10 個物件 1 個 API 點數。
+此路由允許按年、月、日搜尋租戶的使用量。最多可回傳 365 個物件，費用為每 10 個物件 1 個 API 點數。
 
-回應物件依建立日期排序（最舊的在前）。
+回應物件按建立日期排序（最舊的在前）。
 
 [inline-code-attrs-start title = 'TenantDailyUsage 搜尋 cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -19,7 +19,7 @@ interface TenantDailyUsageQueryParams {
     yearNumber?: number
     /** 從零開始。基於 UTC。 **/
     monthNumber?: number
-    /** 從 1 開始。基於 UTC。 **/
+    /** 從一開始。基於 UTC。 **/
     dayNumber?: number
 }
 [inline-code-end]
@@ -28,9 +28,9 @@ interface TenantDailyUsageQueryParams {
 [inline-code-start]
 interface TenantDailyUsageResponse {
     status: 'success' | 'failed'
-    /** 失敗時會包含。 **/
+    /** 失敗時包含。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found'
-    /** 失敗時會包含。 **/
+    /** 失敗時包含。 **/
     reason?: string
     tenantDailyUsages: TenantDailyUsage[]
 }

@@ -1,24 +1,24 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Овај API крајњи пут омогућава креирање коментара.
+Овај API крајњи тачак омогућава креирање коментара.
 
-Уобичајене примене су прилагођени кориснички интерфејси, интеграције или увози.
+Уобичајени случајеви употребе су прилагођени кориснички интерфејси, интеграције или увози.
 
 Напомене:
 
-- Овај API може ажурирати видгет за коментаре "уживо" ако је потребно (ово повећава `creditsCost` са `1` на `2`).
-- Овај API ће аутоматски креирати објекте корисника у нашем систему ако је е-пошта наведена.
-- Покушај да се сачувају два коментара са различитим е-поштама, али истим корисничким именом, довешће до грешке за други коментар.
-- Ако наведете `parentId`, и ако дечји коментар има `notificationSentForParent` као false, **послаћемо обавештења за родитељски коментар**. Ово се ради сваки сат (групишемо обавештења како бисмо смањили број послатих е-порука).
-- Ако желите да пошаљете поздравне е-поруке при креирању корисника, или е-поруке за верификацију коментара, поставите `sendEmails` на `true` у параметрима упита.
-- Коментари креирани преко овог API-ја ће се појавити на страницама Аналитике и Модерације у админ апликацији.
-- „лоше речи“ се и даље замагљују у именима коментатора и тексту коментара ако је подешавање укључено.
-- Коментари креирани путем овог API-ја и даље се могу проверити на спам ако је то потребно.
-- Конфигурација као што је максимална дужина коментара, ако је подешена преко странице правила прилагођавања у админ интерфејсу, примењиваће се и овде.
+- Овај API може ажурирати виџет за коментаре „уживо" ако је то жељено (ово повећава `creditsCost` са `1` на `2`).
+- Овај API ће аутоматски креирати корисничке објекте у нашем систему ако је адреса е-поште наведена.
+- Покушај чувања два коментара са различитим адресама е-поште, али истим корисничким именом, резултоваће грешком за други коментар.
+- Ако наводите `parentId`, а подређени коментар има `notificationSentForParent` постављено на false, **послаћемо обавештења за надређени коментар**. Ово се ради сваког сата (групишемо обавештења како бисмо смањили број послатих е-порука).
+- Ако желите да шаљете добродошлице е-поруке приликом креирања корисника, или е-поруке за верификацију коментара, поставите `sendEmails` на `true` у параметрима упита.
+- Коментари креирани преко овог API-ја ће се појавити на страницама Аналитика и Модерација у админ апликацији.
+- „лоше речи" се и даље маскирају у именима коментатора и тексту коментара ако је то подешавање укључено.
+- Коментари креирани преко овог API-ја се и даље могу проверавати на спам ако је то жељено.
+- Конфигурација као што је максимална дужина коментара, ако је конфигурисана преко админ странице Customization Rule, примењује се и овде.
 
-Минимални подаци потребни за слање који ће се приказати у видгету за коментаре су следећи:
+Минимални подаци потребни за слање који ће се приказати у виџету за коментаре су следећи:
 
-[inline-code-attrs-start title = 'Минималан пример cURL POST захтева за коментар'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример минималног POST cURL захтева за коментар'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true' \
@@ -36,7 +36,7 @@ curl --request POST \
 
 Реалнији захтев може изгледати овако:
 
-[inline-code-attrs-start title = 'Реалнији пример cURL POST захтева за коментар'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример POST cURL захтева за коментар'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&isLive=true&doSpamCheck=true' \
@@ -69,14 +69,14 @@ interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Да ли коментар треба да се приказује "уживо" корисницима који гледају инстанце видгета за коментаре са истим urlId-ом. НАПОМЕНА: Удваја трошак кредита са 1 на 2. **/
+	/** Да ли коментар треба да се појави „уживо" корисницима који гледају инстанце виџета за коментаре са истим urlId. НАПОМЕНА: Удвостручује цену кредита са 1 на 2. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора POST захтева за коментар'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура POST одговора за коментар'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentPostResponse {
@@ -87,7 +87,7 @@ interface CommentPostResponse {
     reason?: string
     /** Креирани коментар. **/
     comment?: Comment
-    /** Повезани корисник, који можда већ постоји или можда није постојао. **/
+    /** Повезани корисник, који је или није већ постојао. **/
     user?: User
 }
 [inline-code-end]

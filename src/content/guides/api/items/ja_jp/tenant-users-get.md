@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このAPIはページネーションを使用しており、`skip` クエリパラメータで指定します。TenantUsers は `100` 件ずつのページで返され、`signUpDate`、`username`、`id` の順に並べられます。
+このAPIは、`skip` クエリパラメータによるページネーションを使用します。TenantUserは `100` 件ずつページ単位で、`signUpDate`、`username`、`id` の順にソートされて返されます。
 
-コストは返されるテナントユーザーの数に基づき、返されるテナントユーザー10件ごとに `1 credit per 10` の費用がかかります。
+コストは返されたテナントユーザーの数に基づき、返されたテナントユーザー `10 件ごとに 1 クレジット` がかかります。
 
-[inline-code-attrs-start title = 'TenantUser の cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-users?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantUsersRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** ページネーションでスキップするテナントユーザーの数。 **/
+    /** ページネーションのためにスキップするテナントユーザーの数。 **/
     skip?: number
 }
 [inline-code-end]

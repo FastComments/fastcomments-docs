@@ -1,21 +1,21 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Этот API агрегирует документы, группируя их (если задан groupBy) и применяя несколько операций.
+Этот API агрегирует документы, группируя их (если указан groupBy) и применяя несколько операций.
 Поддерживаются различные операции (например, sum, countDistinct, avg и т.д.).
 
-Стоимость является **переменной**. За каждые 500 просканированных объектов взимается 1 кредит API.
+Стоимость является **переменной**. Каждые 500 просканированных объектов стоят 1 API-кредит.
 
-По умолчанию максимальный объем памяти, разрешенный для одного вызова API, составляет 64МБ, и по умолчанию у вас может выполняться только одна агрегация одновременно. Если вы отправите несколько
-агрегаций одновременно, они будут поставлены в очередь и выполнятся в порядке отправки. Ожидающие агрегации будут ждать максимум 60 секунд, после чего
-запрос завершится по таймауту. Отдельные агрегации могут выполняться до 5 минут.
+Максимальное использование памяти по умолчанию для одного вызова API составляет 64 МБ, и по умолчанию одновременно может выполняться только одна агрегация. Если вы отправляете несколько
+агрегаций одновременно, они будут поставлены в очередь и выполнены в порядке отправки. Ожидающие агрегации ждут максимум 60 секунд, после чего
+запрос прервётся по таймауту. Отдельная агрегация может выполняться до 5 минут.
 
-Если у вас есть управляемые tenants, вы можете агрегировать все ресурсы дочерних tenants в одном вызове, передав параметр запроса `parentTenantId`.
+Если у вас есть управляемые тенанты, вы можете агрегировать ресурсы всех дочерних тенантов одним вызовом, передав параметр запроса `parentTenantId`.
 
 ## Примеры
 
-### Пример: подсчет уникальных значений
+### Пример: подсчёт уникальных значений
 
-[inline-code-attrs-start title = 'Пример cURL: подсчет уникальных значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL подсчёта уникальных значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -26,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Пример ответа: подсчет уникальных значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ подсчёта уникальных значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -51,9 +51,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: подсчет количества различных значений
+### Пример: подсчёт различающихся значений
 
-[inline-code-attrs-start title = 'Пример cURL: подсчет количества различных значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL подсчёта различающихся значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -66,7 +66,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: подсчет количества различных значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ подсчёта различающихся значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -82,7 +82,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Пример: суммирование значений нескольких полей
 
-[inline-code-attrs-start title = 'Пример cURL: суммирование значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL суммирования значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -95,7 +95,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: суммирование значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ суммирования значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -109,9 +109,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: вычисление среднего значения нескольких полей
+### Пример: средние значения нескольких полей
 
-[inline-code-attrs-start title = 'Пример cURL: вычисление среднего значения'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL средних значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -124,7 +124,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: вычисление среднего значения'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ средних значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -140,7 +140,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Пример: минимальные/максимальные значения нескольких полей
 
-[inline-code-attrs-start title = 'Пример cURL: минимальные/максимальные значения'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL минимальных/максимальных значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -155,7 +155,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: минимальные/максимальные значения'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ минимальных/максимальных значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -171,9 +171,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: подсчет уникальных значений нескольких полей
+### Пример: подсчёт уникальных значений нескольких полей
 
-[inline-code-attrs-start title = 'Пример cURL: подсчет уникальных значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL подсчёта уникальных значений'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -186,7 +186,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: подсчет уникальных значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ подсчёта уникальных значений'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -211,7 +211,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Пример: создание запроса
 
-[inline-code-attrs-start title = 'Пример cURL: создание запроса'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL создания запроса'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -228,7 +228,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: создание запроса'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ создания запроса'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -242,9 +242,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: подсчет комментариев в ожидании проверки
+### Пример: подсчёт комментариев, ожидающих проверки
 
-[inline-code-attrs-start title = 'Пример cURL: подсчет комментариев в ожидании проверки'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL подсчёта комментариев, ожидающих проверки'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -259,7 +259,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: подсчет комментариев в ожидании проверки'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ подсчёта комментариев, ожидающих проверки'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -270,9 +270,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: распределение одобренных, проверенных и спам-комментариев
+### Пример: разбивка одобренных, проверенных и спам-комментариев
 
-[inline-code-attrs-start title = 'Пример cURL: распределение комментариев'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL разбивки комментариев'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -286,7 +286,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Ответ:
 
-[inline-code-attrs-start title = 'Пример ответа: распределение комментариев'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Ответ разбивки комментариев'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -303,17 +303,17 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Структуры
 
-[inline-code-attrs-start title = 'Структура запроса Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура запроса агрегации'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
 /** Операция, которая будет применена к полю */
 export interface AggregationOperation {
-    /** Поле, над которым будет выполняться операция */
+    /** Поле, над которым выполняется операция */
     field: string;
     /** Тип операции */
     op: AggregationOpType;
-    /** Необязательный псевдоним для результата; если не указан, вычисляется псевдоним по умолчанию */
+    /** Необязательный псевдоним для вывода; если не указан, вычисляется псевдоним по умолчанию */
     alias?: string;
     expandArray?: boolean;
 }
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа Aggregate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура ответа агрегации'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 
@@ -361,7 +361,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-Следующие ресурсы можно агрегировать:
+Следующие ресурсы могут быть агрегированы:
 
 - AffiliateEvent
 - AnonymousVote

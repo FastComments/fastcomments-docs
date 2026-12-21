@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Tutaj odbywa się łączenie wyników z komentarzami. Przydatne np. do tworzenia wykresu „ostatnie pozytywne i negatywne komentarze” dla produktu.
+Tutaj odbywa się łączenie wyników z komentarzami. Przydatne na przykład do tworzenia wykresu "ostatnie pozytywne i negatywne komentarze" dla produktu.
 
-Możesz wyszukiwać w zakresie wartości (włącznie), dla jednego lub kilku pytań oraz według daty początkowej (włącznie).
+Możesz wyszukiwać według zakresu wartości (włącznie), jednego lub wielu pytań oraz według daty początkowej (włącznie).
 
-Struktura odpowiedzi jest następująca:
+Struktura odpowiedzi wygląda następująco:
 
 [inline-code-attrs-start title = 'Struktura QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,20 +27,20 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** Ciąg daty wskazujący, kiedy dane zostały obliczone — może pochodzić z pamięci podręcznej. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-Oto parametry zapytania dostępne do agregacji:
+Oto parametry zapytania dostępne dla agregacji:
 
 [inline-code-attrs-start title = 'Struktura żądania QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Możesz agregować wyniki dla jednego lub większej liczby pytań. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     urlId?: string
@@ -53,7 +53,7 @@ interface QuestionResultsAggregateRequestQueryParams {
 
 Oto przykład żądania:
 
-[inline-code-attrs-start title = 'Przykład żądania QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Przykład QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation/combine/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id&minValue=5&maxValue=10'
@@ -100,16 +100,16 @@ Przykładowa odpowiedź:
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
 [inline-code-end]
 
-### Pamięć podręczna i uwagi dotyczące kosztów
+### Uwagi dotyczące cache'owania i kosztów
 
-- Gdy podano `forceRecalculate`, koszt zawsze wynosi `10`, zamiast normalnego `2`.
-- Jeśli pamięć podręczna wygaśnie i dane zostaną przeliczone, koszt nadal wynosi `2`, jeśli nie podano `forceRecalculate`.
-- Ma to na celu zachęcenie do korzystania z pamięci podręcznej.
+- Gdy określono `forceRecalculate`, koszt wynosi zawsze `10`, zamiast normalnych `2`.
+- Jeśli cache wygasa i dane są przeliczane ponownie, koszt wynosi nadal stałe `2`, jeśli nie określono `forceRecalculate`.
+- Ma to zachęcać do korzystania z cache.

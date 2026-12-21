@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Diese Route ermöglicht das Entfernen eines `TenantUser` nach ID.
+Diese Route ermöglicht das Entfernen eines `TenantUser` anhand der ID.
 
-Das Löschen der Kommentare des Benutzers ist über den `deleteComments`-Abfrageparameter möglich. Beachten Sie, dass wenn dieser true ist:
+Das Löschen der Kommentare des Benutzers ist über den Query-Parameter `deleteComments` möglich. Beachten Sie, dass wenn dieser auf true gesetzt ist:
 
 1. Alle Kommentare des Benutzers werden live gelöscht.
-2. Alle __Kind__-Kommentare (jetzt verwaist) werden basierend auf der zugehörigen Seitenkonfiguration jedes Kommentars gelöscht oder anonymisiert. Wenn beispielsweise der Thread-Löschmodus "anonymisieren" ist, bleiben Antworten erhalten, und die Kommentare des Benutzers werden anonymisiert. Dies gilt nur, wenn `commentDeleteMode` `Remove` ist (der Standardwert).
-3. Die `creditsCost` wird `2`.
+2. Alle __untergeordneten__ (nun verwaisten) Kommentare werden je nach Seitenkonfiguration des jeweiligen Kommentars gelöscht oder anonymisiert. Wenn der Thread-Löschmodus beispielsweise "anonymize" ist, bleiben die Antworten erhalten und die Kommentare des Benutzers werden anonymisiert. Dies gilt nur, wenn `commentDeleteMode` auf `Remove` steht (der Standardwert).
+3. Die `creditsCost` wird zu `10`.
 
 ### Anonymisierte Kommentare
 
-Sie können die Kommentare des Benutzers behalten, aber einfach anonymisieren, indem Sie `commentDeleteMode=1` setzen.
+Sie können die Kommentare des Benutzers beibehalten und einfach anonymisieren, indem Sie `commentDeleteMode=1` setzen.
 
 Wenn die Kommentare des Benutzers anonymisiert werden, werden die folgenden Werte auf null gesetzt:
 
@@ -28,16 +28,16 @@ Beim Rendern verwendet das Kommentar-Widget `DELETED_USER_PLACEHOLDER` (Standard
 
 ### Beispiele
 
-[inline-code-attrs-start title = 'TenantUser Entfernen cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser Entfernung cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'TenantUser Entfernen Anfragestruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser Entfernung Anfragestruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum TenantUserCommentDeleteMode {
-    Remove = 0, // default
+    Remove = 0, // Standard
     Anonymize = 1
 }
 
@@ -51,7 +51,7 @@ interface TenantUserDeleteQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'TenantUser Entfernen Antwortstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantUser Entfernung Antwortstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantUserDeleteResponse {
     status: 'success' | 'failed'

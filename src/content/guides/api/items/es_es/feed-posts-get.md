@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Obtiene las publicaciones de un feed, las más recientes primero. La paginación se basa en cursores: pasa el `id` de la última publicación recibida como
 `afterId` para obtener la siguiente página.
@@ -16,7 +16,7 @@ curl --request GET \
 interface FeedPostsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Devuelve las publicaciones posteriores a este id de publicación. Omitir para la primera página. Falla con pagination-id-not-found cuando no existe dicha publicación. **/
+    /** Devuelve las publicaciones posteriores a este id de publicación. Omítelo para la primera página. Falla con pagination-id-not-found cuando no existe tal publicación. **/
     afterId?: string
     /** Por defecto 10. Máximo 1000. **/
     limit?: number

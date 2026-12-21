@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Atualmente, você só pode buscar todas as páginas (ou uma única página via `/by-url-id`) associadas à sua conta. Se você deseja uma busca mais refinada, [entre em contato conosco](https://fastcomments.com/auth/my-account/help).
+
+O custo é baseado no número de páginas retornadas, custando `1 crédito por 1000` páginas retornadas, com um mínimo de `1`.
 
 Este endpoint retorna todas as páginas em uma única resposta, sem paginação. Se você precisa das contagens de comentários para muitas páginas, por exemplo para exibi-las em uma lista de artigos, use o
 [endpoint de contagem de comentários em massa](/guide-comment-count-widgets.html#comment-count-apis) em vez disso: ele retorna as contagens para até 2.000 valores de `urlId` em uma única chamada e não usa créditos de API.

@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Цей маршрут надає можливість замінити окремий `TenantUser`.
+Цей маршрут надає можливість замінити один `TenantUser`.
 
 Заміна `TenantUser` має такі обмеження:
 
 - `signUpDate` не може бути в майбутньому.
-- `locale` має бути зі списку [Підтримуваних локалей](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
-- `username` має бути унікальним на всій платформі FastComments.com. Якщо це проблема, ми рекомендуємо натомість використовувати SSO.
-- `email` має бути унікальним на всій платформі FastComments.com. Якщо це проблема, ми рекомендуємо натомість використовувати SSO.
+- `locale` має бути зі списку [підтримуваних локалей](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1).
+- `username` має бути унікальним на всьому FastComments.com. Якщо це проблема, ми радимо натомість використовувати SSO.
+- `email` має бути унікальним на всьому FastComments.com. Якщо це проблема, ми радимо натомість використовувати SSO.
 - Ви не можете оновити `tenantId` користувача.
 
-Ми можемо створити `TenantUser` наступним чином
+Ми можемо замінити `TenantUser` наступним чином
 
 [inline-code-attrs-start title = 'Приклад cURL-запиту на заміну TenantUser'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

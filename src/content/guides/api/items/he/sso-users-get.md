@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מחזיר משתמשי SSO בעמודים של `100`. עימוד מסופק על ידי פרמטר `skip`. משתמשים ממוינים לפי `signUpDate` ו-`id` שלהם.
+מסלול זה מחזיר משתמשי SSO בדפים של `100`. מיספור עמודים מסופק באמצעות הפרמטר `skip`. המשתמשים ממוינים לפי `signUpDate` ו-`id` שלהם.
+
+העלות מבוססת על מספר משתמשי ה-SSO שהוחזרו, בתעריף של `1 קרדיט לכל 30` משתמשי SSO שהוחזרו, עם מינימום של `1`.
 
 [inline-code-attrs-start title = 'דוגמת cURL ל-SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,13 +19,13 @@ interface SSOUsersRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת SSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובה של SSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     reason?: string
     users: SSOUser[]
 }

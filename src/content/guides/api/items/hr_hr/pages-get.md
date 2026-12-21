@@ -1,17 +1,19 @@
-[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Trenutno možete dohvatiti samo sve stranice (ili jednu stranicu putem `/by-url-id`) povezane s vašim računom. Ako želite detaljnije pretraživanje, [kontaktirajte nas](https://fastcomments.com/auth/my-account/help).
+Trenutno možete dohvatiti samo sve stranice (ili jednu stranicu putem `/by-url-id`) povezane s vašim računom. Ako želite detaljniju pretragu, [kontaktirajte nas](https://fastcomments.com/auth/my-account/help).
 
-Ovaj endpoint vraća sve stranice u jednom odgovoru, bez paginacije. Ako trebate broj komentara za mnoge stranice, na primjer za prikaz na popisu članaka, koristite
-[endpoint za masovno brojanje komentara](/guide-comment-count-widgets.html#comment-count-apis) umjesto toga: on vraća brojeve za do 2,000 `urlId` vrijednosti u jednom pozivu i ne koristi API kredite.
+Trošak se temelji na broju vraćenih stranica, košta `1 kredit na 1000` vraćenih stranica, s minimumom od `1`.
 
-[inline-code-attrs-start title = 'Primjer cURL zahtjeva za Pages'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Ovaj endpoint vraća sve stranice u jednom odgovoru, bez paginacije. Ako trebate broj komentara za mnoge stranice, na primjer za prikaz na popisu članaka, umjesto toga koristite
+[endpoint za masovno brojanje komentara](/guide-comment-count-widgets.html#comment-count-apis): on vraća brojeve za do 2,000 `urlId` vrijednosti u jednom pozivu i ne koristi API kredite.
+
+[inline-code-attrs-start title = 'Primjer cURL zahtjeva za stranice'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/pages?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura Pages zahtjeva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura zahtjeva za stranice'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesRequestQueryParams {
     tenantId: string
@@ -19,7 +21,7 @@ interface PagesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura Pages odgovora'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora za stranice'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface PagesResponse {
     status: 'success' | 'failed'
@@ -31,6 +33,6 @@ interface PagesResponse {
 }
 [inline-code-end]
 
-#### Koristan savjet
+#### Korisni savjet
 
-`Comment` API zahtijeva `urlId`. Prvo možete pozvati `Pages` API da vidite kako izgledaju `urlId` vrijednosti dostupne vama.
+API `Comment` zahtijeva `urlId`. Prvo možete pozvati API `Pages`, da vidite kako izgledaju `urlId` vrijednosti dostupne vama.

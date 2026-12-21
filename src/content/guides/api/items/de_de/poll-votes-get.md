@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Listet die einzelnen Stimmen hinter den Zählungen einer Umfrage auf, älteste zuerst. Ein Credit pro 100 zurückgegebenen Stimmen.
 
@@ -7,7 +7,7 @@ mit `voterId`, um zu prüfen, wie eine bestimmte Person abgestimmt hat, oder mit
 
 Es werden höchstens 1000 Stimmen pro Aufruf zurückgegeben. Verwenden Sie `skip`, um durch weitere Ergebnisse zu blättern.
 
-Die `privacy`-Einstellung der Umfrage wird respektiert: Die Stimmen einer anonymen Umfrage können nicht gelesen werden, und die Anfrage schlägt
+Die Einstellung `privacy` der Umfrage wird respektiert: Die Stimmen einer anonymen Umfrage können nicht gelesen werden, und die Anfrage schlägt
 mit `poll-anonymous` fehl. Details finden Sie in der `PollVote`-Struktur.
 
 [inline-code-attrs-start title = 'PollVotes Get cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
@@ -42,11 +42,11 @@ interface PollVotesGetResponse {
 
 ### Stimmen pro Option zählen
 
-Sie müssen diese nicht zusammenrechnen, um die Ergebnisse zu erhalten - die Umfrage führt ihre eigenen Zählungen. Lesen Sie die Umfrage stattdessen mit
-`GET /api/v1/polls/:commentId` und verwenden Sie diese API, wenn Sie wissen möchten, wer abgestimmt hat.
+Sie müssen diese nicht zusammenzählen, um die Ergebnisse zu erhalten - die Umfrage führt ihre eigenen Zählungen. Lesen Sie die Umfrage stattdessen mit
+`GET /api/v1/polls/:commentId` und verwenden Sie diese API, wenn Sie wissen müssen, wer abgestimmt hat.
 
 ### Jede Umfrage auf einer Seite
 
 Es gibt keine seitenweite Auflistung der Stimmen. Um einen Bericht über eine ganze Seite zu erstellen, rufen Sie deren Kommentare mit
-`GET /api/v1/comments` ab, was die Umfrage jedes Kommentars und dessen Zählungen zurückgibt, und lesen Sie dann die Stimmen für die
+`GET /api/v1/comments` ab, wodurch die Umfrage jedes Kommentars und dessen Zählungen zurückgegeben werden, und lesen Sie dann die Stimmen für die
 Umfragen, die Sie interessieren.

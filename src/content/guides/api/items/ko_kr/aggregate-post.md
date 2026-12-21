@@ -1,18 +1,19 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-이 API는 문서를 그룹화(groupBy가 제공된 경우)하고 여러 연산을 적용하여 집계합니다. 다양한 연산(예: sum, countDistinct, avg 등)을 지원합니다.
+이 API는 문서를 그룹화하고(groupBy가 제공된 경우) 여러 연산을 적용하여 집계합니다.
+다양한 연산(예: sum, countDistinct, avg 등)이 지원됩니다.
 
-비용은 **가변적**입니다. 스캔된 객체 500개마다 API 크레딧 1개가 소모됩니다.
+비용은 **가변적**입니다. 스캔된 500개 객체마다 API 크레딧 1개가 소모됩니다.
 
-기본적으로 각 API 호출에 허용되는 최대 메모리 사용량은 64MB이며, 기본적으로 동시에 하나의 집계만 실행할 수 있습니다. 여러 집계를 동시에 제출하면 제출된 순서대로 큐에 들어가 실행됩니다. 대기 중인 집계는 최대 60초 동안 대기하며, 그 이후에는 요청이 타임아웃됩니다. 개별 집계는 최대 5분 동안 실행될 수 있습니다.
+기본적으로 API 호출당 허용되는 최대 메모리 사용량은 64MB이며, 기본적으로 한 번에 하나의 집계만 실행할 수 있습니다. 여러 집계를 동시에 제출하면 대기열에 추가되어 제출된 순서대로 실행됩니다. 대기 중인 집계는 최대 60초까지 기다리며, 그 이후에는 요청이 시간 초과됩니다. 개별 집계는 최대 5분까지 실행될 수 있습니다.
 
 관리되는 테넌트가 있는 경우 `parentTenantId` 쿼리 파라미터를 전달하여 한 번의 호출로 모든 하위 테넌트 리소스를 집계할 수 있습니다.
 
 ## 예제
 
-### 예제: 고유 값 세기
+### 예제: 고유 값 개수 세기
 
-[inline-code-attrs-start title = '고유 값 세기 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '고유 값 개수 세기 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -23,7 +24,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = '고유 값 세기 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '고유 값 개수 세기 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -48,7 +49,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 예제: 고유 값 개수 세기
+### 예제: 고유 값 개수 세기 (Count Distinct)
 
 [inline-code-attrs-start title = '고유 값 개수 세기 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -77,7 +78,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 예제: 여러 필드 값 합계
+### 예제: 여러 필드의 값 합계
 
 [inline-code-attrs-start title = '값 합계 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -106,7 +107,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 예제: 여러 필드 값 평균
+### 예제: 여러 필드의 평균 값
 
 [inline-code-attrs-start title = '평균 값 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -168,9 +169,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 예제: 여러 필드의 고유 값 세기
+### 예제: 여러 필드의 고유 값 개수 세기
 
-[inline-code-attrs-start title = '고유 값 세기 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '고유 값 개수 세기 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -183,7 +184,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 응답:
 
-[inline-code-attrs-start title = '고유 값 세기 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '고유 값 개수 세기 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -239,9 +240,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 예제: 검토 대기 댓글 수 세기
+### 예제: 검토 대기 중인 댓글 개수 세기
 
-[inline-code-attrs-start title = '검토 대기 댓글 수 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '검토 대기 댓글 개수 세기 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -256,7 +257,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 응답:
 
-[inline-code-attrs-start title = '검토 대기 댓글 수 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '검토 대기 댓글 개수 세기 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -267,9 +268,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### 예제: 승인, 검토 및 스팸 댓글 분류
+### 예제: 승인, 검토, 스팸 댓글 분석
 
-[inline-code-attrs-start title = '댓글 분류 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '댓글 분석 cURL 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -283,7 +284,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 응답:
 
-[inline-code-attrs-start title = '댓글 분류 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '댓글 분석 응답'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -300,17 +301,17 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### 구조
 
-[inline-code-attrs-start title = 'Aggregate 요청 구조'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '집계 요청 구조'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
 /** 필드에 적용될 연산 */
 export interface AggregationOperation {
-    /** 연산을 적용할 필드 */
+    /** 연산을 수행할 필드 */
     field: string;
-    /** 연산의 종류 */
+    /** 연산 유형 */
     op: AggregationOpType;
-    /** 출력에 대한 선택적 별칭; 제공되지 않으면 기본 별칭이 계산됩니다 */
+    /** 출력에 대한 선택적 별칭; 제공되지 않으면 기본 별칭이 계산됨 */
     alias?: string;
     expandArray?: boolean;
 }
@@ -344,7 +345,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Aggregate 응답 구조'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = '집계 응답 구조'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 

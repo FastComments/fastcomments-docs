@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह रूट एकल SSO यूज़र को अपडेट करने की क्षमता प्रदान करता है।
+यह रूट एकल SSO यूज़र को अपडेट करने की सुविधा प्रदान करता है।
 
 [inline-code-attrs-start title = 'SSOUser अपडेट cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -30,6 +30,6 @@ interface SSOUserPatchResponse {
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
     /** विफलता पर शामिल। **/
     reason?: string
-    user?: SSOUser; // सफलता पर हम पूरा अपडेट किया गया यूज़र लौटाते हैं।
+    user?: SSOUser; // सफलता पर हम पूरा अपडेट किया हुआ यूज़र लौटाते हैं।
 }
 [inline-code-end]

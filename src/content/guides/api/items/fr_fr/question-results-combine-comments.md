@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-C'est ici que la combinaison des résultats avec les commentaires se produit. Utile pour créer un graphique de "commentaires positifs et négatifs récents" pour un produit, par exemple.
+C'est ici que la combinaison des résultats avec les commentaires a lieu. Utile pour créer un graphique « commentaires positifs et négatifs récents » pour un produit, par exemple.
 
-Vous pouvez rechercher via une plage de valeurs (inclusive), une ou plusieurs questions, et par une date de début (inclusive).
+Vous pouvez effectuer une recherche via une plage de valeurs (inclusive), une ou plusieurs questions, et par une date de début (inclusive).
 
-La structure de réponse est la suivante:
+La structure de la réponse est la suivante :
 
 [inline-code-attrs-start title = 'Structure de QuestionResultsCombinedWithCommentsResponse'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -33,9 +33,9 @@ interface QuestionResultsCombinedWithCommentsResponse {
 }
 [inline-code-end]
 
-Voici les paramètres de requête disponibles pour l'agrégation:
+Voici les paramètres de requête disponibles pour l'agrégation :
 
-[inline-code-attrs-start title = 'Structure de Requête de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la requête QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -51,17 +51,17 @@ interface QuestionResultsAggregateRequestQueryParams {
 }
 [inline-code-end]
 
-Voici un exemple de requête:
+Voici un exemple de requête :
 
-[inline-code-attrs-start title = 'Exemple de QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple QuestionResultsCombineComments'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation/combine/comments?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id&minValue=5&maxValue=10'
 [inline-code-end]
 
-Exemple de réponse:
+Exemple de réponse :
 
-[inline-code-attrs-start title = 'Exemple de Réponse de QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemple de réponse QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "createdAt": "2023-08-30T00:00:00.000Z",
@@ -96,7 +96,7 @@ Exemple de réponse:
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structure de Réponse de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Structure de la réponse QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
@@ -108,8 +108,8 @@ interface QuestionResultsCombineCommentsResponse {
 }
 [inline-code-end]
 
-### Notes sur le Cache et les Coûts
+### Notes sur le cache et le coût
 
-- Lorsque `forceRecalculate` est spécifié, le coût est toujours `10`, au lieu du `2` normal.
-- Si le cache expire et que les données sont recalculées, le coût reste un constant `2` si `forceRecalculate` n'est pas spécifié.
-- Ceci est pour encourager l'utilisation du cache.
+- Lorsque `forceRecalculate` est spécifié, le coût est toujours de `10`, au lieu du coût normal de `2`.
+- Si le cache expire et que les données sont recalculées, le coût reste constant à `2` si `forceRecalculate` n'est pas spécifié.
+- Cela vise à encourager l'utilisation du cache.

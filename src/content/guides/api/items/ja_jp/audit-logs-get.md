@@ -1,70 +1,70 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-この API は、`skip`、`limit`、`before`、`after` パラメータによるページネーションを使用します。AuditLogs はデフォルトで `1000` 件ずつのページで返され、最大 `limit` は `10000` です。`when` と `id` の順序で並びます。このエンドポイントは通常、履歴を一括取得するために使用され、対話的にページングするためではないため、ページは大きくなります。
+このAPIは、`skip`、`limit`、`before`、`after` パラメータによるページネーションを使用します。AuditLogはデフォルトで `1000` 件ずつページ単位で返され、`limit` の最大値は `10000` です。結果は `when` と `id` で並べ替えられます。このエンドポイントは通常、対話的にページをめくるのではなく履歴を一括取得するために使用されるため、ページサイズは大きくなっています。
 
-返される `100` 件のログごとにクレジットコストは `1` です。
+返されるログ `100` 件ごとにクレジットコスト `1` がかかります。
 
-デフォルトでは、**最新の項目が最初** のリストが返されます。この方法では、`skip=0` からポーリングを開始し、取得した最後のレコードが見つかるまでページングできます。
+デフォルトでは、**新しい項目が先頭**のリストが返されます。このため、`skip=0` からポーリングを開始し、最後に消費したレコードが見つかるまでページ送りすることができます。
 
-あるいは、古い順にソートし、レコードがなくなるまでページングできます。
+あるいは、古いものから新しいもの順に並べ替えて、レコードがなくなるまでページ送りすることもできます。
 
-`order` を `ASC` または `DESC` に設定することでソートできます。デフォルトは `DESC` です。
+並べ替えは、`order` を `ASC` または `DESC` のいずれかに設定することで行えます。デフォルトは `DESC` です。
 
-`before` と `after` をミリ秒単位のタイムスタンプとして使用することで日付でのクエリが可能です。`before` と `after` は**含まれません**（排他的）で、どちらか単独でも使用できます。
+日付による絞り込みは、ミリ秒単位のタイムスタンプを `before` と `after` に指定することで可能です。`before` と `after` は境界値を含まない(排他的)であり、どちらか一方だけを使用することもできます。
 
-## 人に何が起きたかを確認する
+## 特定の人物に何が起きたかを調べる
 
-すべてのイベントは、実行者（`username`、`userId`、`ip`）と、実行対象を別々に記録します。`targetLabel` はそのオブジェクトの人間が読めるラベルで、例として `jsmith (jsmith@example.com)` のようになります。`targetId` はその ID です。ID が分からなくても人物の名前やメールアドレスが分かる場合は、`target` を使用してラベルの大文字小文字を区別しない部分文字列検索を行います。
+すべてのイベントには、実行者(`username`、`userId`、`ip`)と、別途、対象となったオブジェクトの情報が記録されます。`targetLabel` はそのオブジェクトの人間が読めるラベル(例: `jsmith (jsmith@example.com)`)で、`targetId` はそのIDです。人物の名前やメールアドレスは分かっているがIDは分からない場合は、`target` を使用してラベルの大文字小文字を区別しない部分一致検索を行えます。
 
-削除イベントはその時点のラベルを記録するため、基になるレコードが削除された後でも、削除されたユーザーやモデレーターを特定できます。
+削除イベントではイベント発生時点のラベルが記録されるため、元のレコードが削除された後でも、削除されたユーザーやモデレーターを特定できます。
 
-## 管理テナント
+## 管理対象テナント
 
-テナントが他のテナントを管理している場合、`includeManagedTenants=true` を設定すると、あなたのテナントと管理下のすべてのテナントからのイベントを1つのレスポンスで返します。返される各ログの `tenantId` が、どのテナントからのものかを示します。
+お使いのテナントが他のテナントを管理している場合、`includeManagedTenants=true` を設定すると、自分のテナントと管理下にあるすべてのテナントのイベントを1つのレスポンスで取得できます。返される各ログの `tenantId` により、どのテナントからのイベントかを判別できます。
 
-[inline-code-attrs-start title = 'AuditLog cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'AuditLog cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/audit-logs?tenantId=demo&API_KEY=DEMO_API_SECRET&skip=0&order=ASC&before=123&after=456'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'AuditLog リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'AuditLogリクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsRequestQueryParams {
     tenantId: string
     API_KEY: string
     order?: 'ASC' | 'DESC'
-    /** 最大 10000。デフォルトは 1000。 **/
+    /** 最大10000。デフォルトは1000。 **/
     limit?: number
     skip?: number
     before?: number
     after?: number
-    /** このユーザー名で実行されたイベントのみ。 **/
+    /** このユーザー名によって実行されたイベントのみ。 **/
     username?: string
-    /** この IP アドレスからのイベントのみ。 **/
+    /** このIPアドレスからのイベントのみ。 **/
     ip?: string
     /** このタイプのイベントのみ。 **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** このリソース（例: User または Moderator）に対するイベントのみ。 **/
+    /** このリソース(例: User、Moderator)のイベントのみ。 **/
     resourceName?: string
-    /** 対象オブジェクトがこの ID を持つイベントのみ。 **/
+    /** 影響を受けたオブジェクトがこのIDを持つイベントのみ。 **/
     targetId?: string
-    /** 対象オブジェクトのラベルに対する大文字小文字を区別しない部分文字列マッチ。 **/
+    /** 影響を受けたオブジェクトのラベルに対する大文字小文字を区別しない部分一致。 **/
     target?: string
-    /** このテナントが管理するテナントからのイベントも返す。 **/
+    /** このテナントが管理するテナントのイベントも返す。 **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'AuditLog 応答構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'AuditLogレスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsResponse {
     status: 'success' | 'failed'
-    /** 失敗時に含まれます。 **/
+    /** 失敗時に含まれる。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
-    /** 失敗時に含まれます。 **/
+    /** 失敗時に含まれる。 **/
     reason?: string
-    /** ログです！ **/
+    /** ログ本体。 **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

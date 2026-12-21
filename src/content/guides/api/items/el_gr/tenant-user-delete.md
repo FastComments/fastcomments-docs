@@ -1,18 +1,18 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή παρέχει την αφαίρεση ενός `TenantUser` με βάση το id.
+Αυτή η διαδρομή παρέχει την αφαίρεση ενός `TenantUser` μέσω id.
 
-Η διαγραφή των σχολίων του χρήστη είναι δυνατή μέσω της παραμέτρου ερωτήματος `deleteComments`. Σημειώστε ότι αν αυτό είναι true:
+Η διαγραφή των σχολίων του χρήστη είναι δυνατή μέσω της παραμέτρου query `deleteComments`. Σημειώστε ότι αν αυτό είναι true:
 
-1. Όλα τα σχόλια του χρήστη θα διαγραφούν ζωντανά.
-2. Όλα τα __θυγατρικά__ (τώρα ορφανά) σχόλια θα διαγραφούν ή θα ανωνυμοποιηθούν με βάση τη ρύθμιση της συσχετισμένης σελίδας κάθε σχολίου. Για παράδειγμα αν η λειτουργία διαγραφής νήματος είναι "anonymize", τότε οι απαντήσεις θα παραμείνουν, και τα σχόλια του χρήστη θα ανωνυμοποιηθούν. Αυτό ισχύει μόνο όταν το `commentDeleteMode` είναι `Remove` (η προεπιλεγμένη τιμή).
-3. Το `creditsCost` γίνεται `2`.
+1. Όλα τα σχόλια του χρήστη θα διαγραφούν live.
+2. Όλα τα __child__ (πλέον ορφανά) σχόλια θα διαγραφούν ή θα ανωνυμοποιηθούν με βάση τη διαμόρφωση της σελίδας που σχετίζεται με κάθε σχόλιο. Για παράδειγμα, αν η λειτουργία διαγραφής νήματος είναι "anonymize", τότε οι απαντήσεις θα παραμείνουν και τα σχόλια του χρήστη θα ανωνυμοποιηθούν. Αυτό ισχύει μόνο όταν το `commentDeleteMode` είναι `Remove` (η προεπιλεγμένη τιμή).
+3. Το `creditsCost` γίνεται `10`.
 
 ### Ανωνυμοποιημένα Σχόλια
 
-Μπορείτε να διατηρήσετε τα σχόλια του χρήστη αλλά απλά να τα ανωνυμοποιήσετε ορίζοντας `commentDeleteMode=1`.
+Μπορείτε να διατηρήσετε τα σχόλια του χρήστη αλλά απλώς να τα ανωνυμοποιήσετε ορίζοντας `commentDeleteMode=1`.
 
-Αν τα σχόλια του χρήστη ανωνυμοποιηθούν τότε οι ακόλουθες τιμές ορίζονται σε null:
+Αν τα σχόλια του χρήστη ανωνυμοποιηθούν, τότε οι ακόλουθες τιμές ορίζονται σε null:
 
     - commenterName
     - commenterEmail
@@ -22,13 +22,13 @@
     - mentions
     - badges
 
-Τα `isDeleted` και `isDeletedUser` ορίζονται σε `true`.
+Το `isDeleted` και το `isDeletedUser` ορίζονται σε `true`.
 
-Κατά την απόδοση, το widget σχολίων θα χρησιμοποιεί `DELETED_USER_PLACEHOLDER` (προεπιλογή: "[deleted]") για το όνομα του χρήστη και `DELETED_CONTENT_PLACEHOLDER` για το σχόλιο. Αυτά μπορούν να προσαρμοστούν μέσω του UI Προσαρμογής Widget.
+Κατά την απεικόνιση, το widget σχολίων θα χρησιμοποιήσει το `DELETED_USER_PLACEHOLDER` (προεπιλογή: "[deleted]") για το όνομα του χρήστη και το `DELETED_CONTENT_PLACEHOLDER` για το σχόλιο. Αυτά μπορούν να προσαρμοστούν μέσω του Widget Customization UI.
 
 ### Παραδείγματα
 
-[inline-code-attrs-start title = 'Αφαίρεση TenantUser cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL Αφαίρεσης TenantUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/tenant-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'

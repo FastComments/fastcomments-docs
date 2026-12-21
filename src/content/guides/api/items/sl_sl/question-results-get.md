@@ -1,8 +1,9 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta ruta vrne do 1000 `QuestionResults` objektov naenkrat, paginirano. Strošek je 1 za vsakih 100 objektov. Razvrščeni so po `createdAt`, naraščajoče. Lahko filtrirate po različnih parametrih.
+Ta pot vrne do 1000 objektov `QuestionResults` hkrati, paginirano. Strošek je 1 na vsakih 100 objektov. Rezultati so
+razvrščeni po `createdAt`, naraščajoče. Filtriranje je mogoče po različnih parametrih.
 
-[inline-code-attrs-start title = 'Primer QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer za QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results?tenantId=demo&API_KEY=DEMO_API_SECRET'
@@ -13,13 +14,13 @@ curl --request GET \
 interface QuestionResultsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Za straničenje. Začne se pri 0. **/
+    /** For pagination. Starts at 0. **/
     skip?: number
-    /** Za straničenje. **/
+    /** For pagination. **/
     limit?: number
-    /** Pridobi rezultate s določene strani. **/
+    /** Get the results from a specific page. **/
     urlId?: string
-    /** Pridobi rezultate določenega uporabnika. **/
+    /** Get the results from a specific user. **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]
@@ -30,9 +31,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** Vključen ob napaki. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Vključen ob napaki. **/
+    /** Included on failure. **/
     reason?: string
     questionResults: QuestionResults[]
 }

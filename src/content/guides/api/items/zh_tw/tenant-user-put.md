@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此路由提供替換單一個 `TenantUser` 的功能。
+此路由提供替換單一 `TenantUser` 的功能。
 
 替換 `TenantUser` 有以下限制：
 
-- `signUpDate` 不能是未來的日期。
-- `locale` 必須位於 [支援的區域設定](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1) 列表中。
-- `username` 必須在整個 FastComments.com 中唯一。如果這成為問題，我們建議改用 SSO。
-- `email` 必須在整個 FastComments.com 中唯一。如果這成為問題，我們建議改用 SSO。
-- 不能更新使用者的 `tenantId`。
+- `signUpDate` 不得為未來的日期。
+- `locale` 必須在[支援的語系](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1)清單中。
+- `username` 必須在整個 FastComments.com 中是唯一的。如果這造成問題，我們建議改用 SSO。
+- `email` 必須在整個 FastComments.com 中是唯一的。如果這造成問題，我們建議改用 SSO。
+- 您無法更新使用者的 `tenantId`。
 
-我們可以按如下方式建立 `TenantUser`
+我們可以依照以下方式替換 `TenantUser`：
 
 [inline-code-attrs-start title = 'TenantUser 替換 cURL 範例'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,7 +28,7 @@ curl --request PUT \
 interface TenantUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** 當更改 email 或 username 時，您可以將此設為 true 以同時更新使用者的留言。這會使點數成本加倍。 **/
+    /** 當 email 或 username 被更改時，您可以將此設為 true 以同時更新該使用者的留言。這會使點數成本加倍。 **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -37,9 +37,9 @@ interface TenantUserPutQueryParams {
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'
-    /** 失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'sign-up-date-in-future' | 'unsupported-locale' | 'unauthorized' | 'username-taken' | 'email-taken' | 'unauthorized' | 'no-package' | 'invalid-package' | 'tenant-user-limit-reached' | 'user-does-not-exist'
-    /** 失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
 }
 [inline-code-end]

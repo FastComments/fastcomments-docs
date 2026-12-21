@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Denne rute giver mulighed for at opdatere en enkelt SSO-bruger.
 
@@ -15,9 +15,9 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-I dette eksempel angiver vi `groupIds` til adgangskontrol, men dette er valgfrit.
+I dette eksempel specificerer vi `groupIds` til adgangskontrol, men dette er valgfrit.
 
-[inline-code-attrs-start title = 'SSOUser Opdatering Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Opdateringsforespørgelsesstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
@@ -27,7 +27,7 @@ interface SSOUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'SSOUser Opdatering Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser Opdateringssvarsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'

@@ -1,27 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Giver mulighed for at hente stemmer afgivet af en bruger på et givent `urlId`. Tager et `userId`, som kan være enhver FastComments.com eller `SSO User`.
+Gør det muligt at hente de stemmer, en bruger har afgivet på en given `urlId`. Tager en `userId`, som kan være enhver FastComments.com- eller `SSO User`.
 
-Dette er nyttigt, hvis du vil vise, om en bruger har stemt på en kommentar. Når du henter kommentarer, skal du blot kalde dette API på samme tid for brugeren med det
-samme `urlId`.
+Omkostningerne er baseret på antallet af returnerede stemmer og koster `1 credit per 1000` returnerede stemmer med et minimum på `1`.
 
-Hvis du bruger anonym stemmeafgivelse, skal du i stedet sende `anonUserId`.
+Dette er nyttigt, hvis du vil vise, om en bruger har stemt på en kommentar. Når du henter kommentarer, skal du blot kalde denne API samtidig for brugeren med det samme `urlId`.
 
-[inline-code-attrs-start title = 'Votes For Bruger cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Hvis du bruger anonym afstemning, skal du i stedet sende `anonUserId`.
+
+[inline-code-attrs-start title = 'Votes For User cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Votes For Anon Bruger cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Votes For Anon User cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Bemærk at anonyme stemmer vil fremgå i `appliedAuthorizedVotes`-listen. De betragtes som autoriserede, da de blev oprettet via API'et med en API-nøgle.
+Bemærk, at anonyme stemmer vil blive vist i `appliedAuthorizedVotes`-listen. De betragtes som autoriserede, da de blev oprettet via API\'et med en API-nøgle.
 
-[inline-code-attrs-start title = 'Votes For Bruger Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Votes For User Forespørgselsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -32,7 +33,7 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Votes For Bruger Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Votes For User Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'

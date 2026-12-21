@@ -1,47 +1,47 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 ここでは結果の集計が行われます。
 
-集計のレスポンス構造は以下の通りです:
+集計レスポンスの構造は以下の通りです:
 
-[inline-code-attrs-start title = 'QuestionResultsAggregationResult の構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregationResult 構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** 現在のデータポイント（日時バケットまたはページ）における値ごとの出現回数を示すマップ。 **/
+    /** 現在のデータポイント(日付バケットまたはページ)における値ごとの出現回数のマップ。 **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** 注：timeBucket が指定されていない場合は null になります。 **/
+    /** 注意 - timeBucket が指定されていない場合は null になります。 **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
     /** 集計された結果の総数。 **/
     total: number
-    /** 結果として得られる加重平均。小数で、通常は小数点以下2桁以内です。 **/
+    /** 結果の加重平均。浮動小数点数で、通常は小数点以下2桁以下です。 **/
     average: number
-    /** このデータが計算された日時を表す日付文字列（キャッシュから取得される可能性があるため）。 **/
+    /** このデータがいつ計算されたかを表す日付文字列。キャッシュから取得される可能性があるためです。 **/
     createdAt: string
 }
 [inline-code-end]
 
-集計で利用できるクエリパラメータは以下の通りです:
+集計に使用できるクエリパラメータは以下の通りです:
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation のリクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation リクエスト構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 結果は1つまたは複数の質問で集計できます。 **/
+    /** 1つまたは複数の質問の結果を集計できます。 **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** 特定のページで集計します。 **/
+    /** 特定のページの集計。 **/
     urlId?: string
-    /** 特定のユーザーで集計します。 **/
+    /** 特定のユーザーの集計。 **/
     userId?: string
-    /** 今すぐ再計算してキャッシュを更新します。 **/
+    /** 今すぐ強制的に再計算し、キャッシュを更新します。 **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -54,9 +54,9 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
 [inline-code-end]
 
-レスポンス例:
+レスポンスの例:
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation のレスポンス例'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation レスポンス例'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,7 +78,7 @@ curl --request GET \
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'QuestionResultsAggregation のレスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation レスポンス構造'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### パフォーマンスに関する注意
 
-- キャッシュミスの場合、集計は通常100万件の結果あたり約5秒かかります。
-- それ以外では、リクエストは定数時間で処理されます。
+- キャッシュミスの場合、集計には通常100万件の結果あたり約5秒かかります。
+- それ以外の場合、リクエストは一定時間で処理されます。
 
 ### キャッシュとコストに関する注意
 
-- `forceRecalculate` が指定されている場合、通常の `2` の代わりにコストは常に `10` になります。
-- キャッシュが期限切れになりデータが再計算されても、`forceRecalculate` が指定されていなければコストは依然として定数の `2` です。キャッシュの有効期限は集計されるデータセットのサイズに応じて決まり（30秒〜5分の間で変動します）。
-- これはキャッシュの利用を促すための仕組みです。
+- `forceRecalculate` を指定した場合、コストは通常の `2` ではなく常に `10` になります。
+- キャッシュが失効してデータが再計算された場合でも、`forceRecalculate` を指定していなければコストは一定の `2` のままです。キャッシュは集計されたデータセットのサイズに基づいて失効します(30秒から5分の間で変動します)。
+- これはキャッシュの利用を促進するためのものです。

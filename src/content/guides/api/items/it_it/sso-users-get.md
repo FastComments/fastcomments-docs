@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Questa route restituisce gli utenti SSO in pagine da `100`. La paginazione è fornita dal parametro `skip`. Gli utenti sono ordinati per il loro `signUpDate` e `id`.
+Questa route restituisce gli SSO Users in pagine di `100`. La paginazione è fornita dal parametro `skip`. Gli utenti sono ordinati per `signUpDate` e `id`.
 
-[inline-code-attrs-start title = 'Esempio cURL SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Il costo è basato sul numero di SSO users restituiti, con un costo di `1 credito ogni 30` SSO users restituiti, con un minimo di `1`.
+
+[inline-code-attrs-start title = 'Esempio cURL di SSOUsers'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della richiesta SSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della Richiesta SSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersRequestQueryParams {
     tenantId: string
@@ -17,13 +19,13 @@ interface SSOUsersRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struttura della risposta SSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struttura della Risposta SSOUsers'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Incluso in caso di fallimento. **/
+    /** Incluso in caso di errore. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Incluso in caso di fallimento. **/
+    /** Incluso in caso di errore. **/
     reason?: string
     users: SSOUser[]
 }

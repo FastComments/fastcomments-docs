@@ -1,8 +1,10 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Diese Route gibt SSO-Benutzer in Seiten von `100` zurück. Die Paginierung wird durch den `skip`-Parameter bereitgestellt. Benutzer sind nach ihrem `signUpDate` und `id` sortiert.
+Diese Route gibt SSO-Benutzer in Seiten von `100` zurück. Die Paginierung wird über den Parameter `skip` bereitgestellt. Benutzer werden nach ihrem `signUpDate` und ihrer `id` sortiert.
 
-[inline-code-attrs-start title = 'SSOUsers cURL Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Die Kosten basieren auf der Anzahl der zurückgegebenen SSO-Benutzer und betragen `1 Credit pro 30` zurückgegebene SSO-Benutzer, mit einem Minimum von `1`.
+
+[inline-code-attrs-start title = 'SSOUsers cURL-Beispiel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/sso-users?tenantId=demo&API_KEY=DEMO_API_SECRET'

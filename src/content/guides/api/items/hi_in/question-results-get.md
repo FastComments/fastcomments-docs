@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह रूट एक बार में 1000 तक `QuestionResults` ऑब्जेक्ट लौटाता है, पृष्ठांकित (paginated) रूप में। प्रत्येक 100 ऑब्जेक्ट पर लागत 1 है। इन्हें `createdAt` के अनुसार आरोही क्रम में सॉर्ट किया जाता है। आप विभिन्न पैरामीटर के आधार पर फ़िल्टर कर सकते हैं।
+यह रूट एक बार में 1000 तक `QuestionResults` ऑब्जेक्ट लौटाता है, पृष्ठांकित (paginated) रूप में। लागत प्रत्येक 100 ऑब्जेक्ट पर 1 क्रेडिट है। इन्हें `createdAt` के अनुसार आरोही क्रम में सॉर्ट किया जाता है। आप विभिन्न पैरामीटर के आधार पर फ़िल्टर कर सकते हैं।
 
 [inline-code-attrs-start title = 'QuestionResults उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -30,9 +30,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** विफलता की स्थिति में शामिल। **/
+    /** विफलता पर शामिल। **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** विफलता की स्थिति में शामिल। **/
+    /** विफलता पर शामिल। **/
     reason?: string
     questionResults: QuestionResults[]
 }

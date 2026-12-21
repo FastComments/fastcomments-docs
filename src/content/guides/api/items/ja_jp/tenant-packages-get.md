@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-この API はページネーションを使用しており、`skip` クエリパラメータで指定します。TenantPackages は `100` 件ごとのページで返され、`createdAt` と `id` の順でソートされます。
+このAPIは、`skip` クエリパラメータによるページネーションを使用します。TenantPackageは `100` 件ずつのページで返され、`createdAt` と `id` の順に並べられます。
 
-コストは返される tenant packages の数に基づき、10 件ごとに `1 credit` がかかります。
+コストは返されたテナントパッケージの数に基づき、返されたテナントパッケージ `10 件につき 1 クレジット` かかります。
 
-[inline-code-attrs-start title = 'TenantPackage の cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'TenantPackage cURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-packages?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** ページネーションでスキップするテナントパッケージの数。 **/
+    /** ページネーションのためにスキップするテナントパッケージの数。 **/
     skip?: number
 }
 [inline-code-end]

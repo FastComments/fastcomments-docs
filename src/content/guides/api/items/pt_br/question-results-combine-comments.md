@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsCombinedWithComments'; route = 'GET /api/v1/question-results-aggregate/combine/comments'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Este é o ponto onde ocorre a combinação de resultados com comentários. Útil para criar um gráfico de "comentários positivos e negativos recentes" para um produto, por exemplo.
+É aqui que acontece a combinação de resultados com comentários. Útil para criar um gráfico de "comentários positivos e negativos recentes" para um produto, por exemplo.
 
-Você pode buscar por um intervalo de valores (inclusivo), por uma ou mais perguntas, e por uma data inicial (inclusiva).
+Você pode pesquisar por um intervalo de valores (inclusivo), uma ou mais perguntas, e por uma data inicial (inclusiva).
 
 A estrutura da resposta é a seguinte:
 
@@ -27,15 +27,15 @@ interface CommentAndResult {
 }
 
 interface QuestionResultsCombinedWithCommentsResponse {
-    /** Uma string de data representando quando esses dados foram calculados, já que podem vir do cache. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
     results: CommentAndResult[]
 }
 [inline-code-end]
 
-Aqui estão os parâmetros de query disponíveis para agregação:
+Aqui estão os parâmetros de consulta disponíveis para agregação:
 
-[inline-code-attrs-start title = 'Estrutura de Requisição QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura de Requisição de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
@@ -61,7 +61,7 @@ curl --request GET \
 
 Exemplo de resposta:
 
-[inline-code-attrs-start title = 'Exemplo de Resposta QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de Resposta de QuestionResultsCombineComments'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "createdAt": "2023-08-30T00:00:00.000Z",
@@ -96,13 +96,13 @@ Exemplo de resposta:
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura de Resposta QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura de Resposta de QuestionResultsCombineComments'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsCombineCommentsResponse {
     status: 'success' | 'failed'
-    /** Incluído em caso de falha. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Incluído em caso de falha. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsCombinedWithCommentsResponse
 }
@@ -111,5 +111,5 @@ interface QuestionResultsCombineCommentsResponse {
 ### Notas sobre Cache e Custo
 
 - Quando `forceRecalculate` é especificado, o custo é sempre `10`, em vez do normal `2`.
-- Se o cache expirar e os dados forem recalculados, o custo ainda é constante `2` se `forceRecalculate` não for especificado.
-- Isso é para incentivar o uso do cache.
+- Se o cache expira e os dados são recalculados, o custo ainda é um valor constante de `2` se `forceRecalculate` não for especificado.
+- Isso serve para incentivar o uso do cache.

@@ -1,28 +1,28 @@
-[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'AuditLog'; route = 'GET /api/v1/audit-logs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτό το API χρησιμοποιεί σελιδοποίηση, που παρέχεται από τις παραμέτρους `skip`, `limit`, `before` και `after`. Τα AuditLogs επιστρέφονται σε σελίδες των `1000` εξ ορισμού, έως ένα μέγιστο `limit` των `10000`, ταξινομημένα κατά `when` και `id`. Οι σελίδες είναι μεγάλες επειδή αυτό το endpoint συνήθως χρησιμοποιείται για την εξαγωγή ιστορικού αντί για διαδραστική περιήγηση.
+Αυτό το API χρησιμοποιεί σελιδοποίηση, που παρέχεται από τις παραμέτρους `skip`, `limit`, `before` και `after`. Τα AuditLogs επιστρέφονται σε σελίδες των `1000` από προεπιλογή, με μέγιστο `limit` τα `10000`, ταξινομημένα κατά `when` και `id`. Οι σελίδες είναι μεγάλες επειδή αυτό το endpoint συνήθως χρησιμοποιείται για εξαγωγή ιστορικού και όχι για διαδραστική περιήγηση σε αυτό.
 
-Κάθε `100` logs που επιστρέφονται έχουν κόστος πίστωσης `1`.
+Κάθε `100` καταγραφές που επιστρέφονται κοστίζουν `1` credit.
 
-Από προεπιλογή, θα λάβετε μια λίστα με **τα πιο πρόσφατα στοιχεία πρώτα**. Με αυτόν τον τρόπο, μπορείτε να κάνετε polling ξεκινώντας με `skip=0`, σελιδοποιώντας μέχρι να βρείτε την τελευταία εγγραφή που έχετε καταναλώσει.
+Από προεπιλογή, θα λάβετε μια λίστα με **τα νεότερα στοιχεία πρώτα**. Έτσι, μπορείτε να ξεκινήσετε την polling με `skip=0` και να σελιδοποιείτε μέχρι να βρείτε την τελευταία εγγραφή που έχετε ήδη καταναλώσει.
 
-Εναλλακτικά, μπορείτε να ταξινομήσετε από το παλαιότερο προς το νεότερο και να σελιδοποιήσετε μέχρι να μην υπάρχουν άλλες εγγραφές.
+Εναλλακτικά, μπορείτε να ταξινομήσετε με τα παλαιότερα πρώτα και να σελιδοποιείτε μέχρι να μην υπάρχουν άλλες εγγραφές.
 
-Η ταξινόμηση μπορεί να γίνει ορίζοντας το `order` είτε σε `ASC` είτε σε `DESC`. Η προεπιλογή είναι `DESC`.
+Η ταξινόμηση γίνεται ορίζοντας το `order` σε `ASC` ή `DESC`. Η προεπιλογή είναι `DESC`.
 
-Η ερώτηση κατά ημερομηνία είναι δυνατή μέσω των `before` και `after` ως χρονικές σφραγίδες με χιλιοστά του δευτερολέπτου. Τα `before` και `after` ΔΕΝ είναι περιληπτικά, και το καθένα μπορεί να χρησιμοποιηθεί μόνο του.
+Η αναζήτηση κατά ημερομηνία είναι δυνατή μέσω των `before` και `after` ως χρονικές σημάνσεις με χιλιοστά του δευτερολέπτου. Τα `before` και `after` ΔΕΝ είναι inclusive, και το καθένα μπορεί να χρησιμοποιηθεί και από μόνο του.
 
-## Εύρεση τι συνέβη σε ένα άτομο
+## Εύρεση του τι συνέβη σε ένα άτομο
 
-Κάθε γεγονός καταγράφει ποιος το εκτέλεσε (`username`, `userId`, `ip`) και, ξεχωριστά, σε τι εκτελέστηκε. Το `targetLabel` είναι μια ετικέτα αναγνώσιμη από άνθρωπο για το αντικείμενο, για παράδειγμα `jsmith (jsmith@example.com)`, και το `targetId` είναι το αναγνωριστικό του. Χρησιμοποιήστε το `target` για αναζήτηση υποσυμβολοσειράς χωρίς διάκριση πεζών-κεφαλαίων στην ετικέτα όταν γνωρίζετε το όνομα ή το email ενός ατόμου αλλά όχι το αναγνωριστικό του.
+Κάθε γεγονός καταγράφει ποιος το εκτέλεσε (`username`, `userId`, `ip`) και, ξεχωριστά, σε τι εκτελέστηκε. Το `targetLabel` είναι μια αναγνώσιμη από τον άνθρωπο ετικέτα για αυτό το αντικείμενο, για παράδειγμα `jsmith (jsmith@example.com)`, και το `targetId` είναι το id του. Χρησιμοποιήστε το `target` για αναζήτηση με substring χωρίς διάκριση πεζών/κεφαλαίων στην ετικέτα, όταν γνωρίζετε το όνομα ή το email ενός ατόμου αλλά όχι το id του.
 
-Οι διαγραφές καταγράφουν την ετικέτα τη στιγμή του γεγονότος, ώστε ένας διαγραμμένος χρήστης ή συντονιστής να μπορεί ακόμη να ταυτοποιηθεί μετά την κατάργηση της υποκείμενης εγγραφής.
+Οι διαγραφές καταγράφουν την ετικέτα τη στιγμή του γεγονότος, οπότε ένας αφαιρεμένος χρήστης ή moderator μπορεί να ταυτοποιηθεί ακόμα και αφού η υποκείμενη εγγραφή έχει εξαφανιστεί.
 
-## Διαχειριζόμενοι ενοικιαστές
+## Διαχειριζόμενοι tenants
 
-Εάν ο ενοικιαστής σας διαχειρίζεται άλλους ενοικιαστές, ορίστε `includeManagedTenants=true` για να επιστρέψετε γεγονότα από τον ενοικιαστή σας και κάθε ενοικιαστή που διαχειρίζεται σε μία απάντηση. Το `tenantId` κάθε επιστρεφόμενου log σας λέει από ποιον ενοικιαστή προέρχεται.
+Αν ο tenant σας διαχειρίζεται άλλους tenants, ορίστε `includeManagedTenants=true` για να επιστραφούν γεγονότα από τον tenant σας και από κάθε tenant που διαχειρίζεται σε μία απάντηση. Το `tenantId` κάθε επιστρεφόμενης καταγραφής σας λέει από ποιον tenant προήλθε.
 
-[inline-code-attrs-start title = 'Παράδειγμα cURL AuditLog'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL για AuditLog'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/audit-logs?tenantId=demo&API_KEY=DEMO_API_SECRET&skip=0&order=ASC&before=123&after=456'
@@ -34,37 +34,37 @@ interface AuditLogsRequestQueryParams {
     tenantId: string
     API_KEY: string
     order?: 'ASC' | 'DESC'
-    /** Max 10000. Defaults to 1000. **/
+    /** Έως 10000. Προεπιλογή 1000. **/
     limit?: number
     skip?: number
     before?: number
     after?: number
-    /** Only events performed by this username. **/
+    /** Μόνο γεγονότα που εκτέλεσε αυτό το username. **/
     username?: string
-    /** Only events from this IP address. **/
+    /** Μόνο γεγονότα από αυτή τη διεύθυνση IP. **/
     ip?: string
-    /** Only events of this type. **/
+    /** Μόνο γεγονότα αυτού του τύπου. **/
     crudType?: 'c' | 'r' | 'u' | 'd' | 'login'
-    /** Only events for this resource, e.g. User or Moderator. **/
+    /** Μόνο γεγονότα για αυτόν τον πόρο, π.χ. User ή Moderator. **/
     resourceName?: string
-    /** Only events whose affected object has this id. **/
+    /** Μόνο γεγονότα των οποίων το επηρεασμένο αντικείμενο έχει αυτό το id. **/
     targetId?: string
-    /** Case-insensitive substring match on the affected object's label. **/
+    /** Αναζήτηση substring χωρίς διάκριση πεζών/κεφαλαίων στην ετικέτα του επηρεασμένου αντικειμένου. **/
     target?: string
-    /** Also return events from tenants this tenant manages. **/
+    /** Επιστρέφει επίσης γεγονότα από tenants που διαχειρίζεται αυτός ο tenant. **/
     includeManagedTenants?: boolean
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απόκρισης AuditLog'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή Απάντησης AuditLog'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface AuditLogsResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε αποτυχία. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'invalid-limit' | 'invalid-skip'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε αποτυχία. **/
     reason?: string
-    /** The logs! **/
+    /** Οι καταγραφές! **/
     auditLogs: AuditLog[]
 }
 [inline-code-end]

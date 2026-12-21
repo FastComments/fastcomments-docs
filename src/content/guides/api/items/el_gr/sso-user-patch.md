@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Αυτή η διαδρομή παρέχει τη δυνατότητα ενημέρωσης ενός μόνο χρήστη SSO.
+Αυτή η διαδρομή παρέχει τη δυνατότητα ενημέρωσης ενός μεμονωμένου χρήστη SSO.
 
-[inline-code-attrs-start title = 'Ενημέρωση SSOUser cURL Παράδειγμα'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Παράδειγμα cURL ενημέρωσης SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PATCH \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -12,24 +12,24 @@ curl --request PATCH \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Αιτήματος Ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή αιτήματος ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
+    /** Όταν αλλάζει το email ή το username, μπορείτε να ορίσετε αυτό σε true για να ενημερωθούν και τα σχόλια του χρήστη. Αυτό διπλασιάζει το κόστος σε credits. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Δομή Απάντησης Ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή απάντησης ενημέρωσης SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
-    /** Included on failure. **/
+    /** Συμπεριλαμβάνεται σε περίπτωση αποτυχίας. **/
     reason?: string
-    user?: SSOUser; // We return the complete updated user on success.
+    user?: SSOUser; // Επιστρέφουμε τον πλήρη ενημερωμένο χρήστη σε περίπτωση επιτυχίας.
 }
 [inline-code-end]

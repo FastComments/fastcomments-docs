@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-이 경로는 한 번에 페이징된 최대 100개의 `QuestionConfig` 객체를 반환합니다. 비용은 100개당 1입니다. 그들은
-질문 텍스트 오름차순(`question` 필드)으로 정렬됩니다.
+이 경로는 한 번에 최대 1000개의 `QuestionConfig` 객체를 페이지네이션 형태로 반환합니다. 비용은 100개 객체당 1크레딧입니다. 질문 텍스트 오름차순(`question` 필드)으로 정렬됩니다.
 
 [inline-code-attrs-start title = 'QuestionConfig 예제'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,7 +13,7 @@ curl --request GET \
 interface QuestionConfigRequestByIdQueryParams {
     tenantId: string
     API_KEY: string
-    /** 페이징을 위해 사용합니다. 0부터 시작합니다. **/
+    /** 페이지네이션용. 0부터 시작합니다. **/
     skip?: number
 }
 [inline-code-end]

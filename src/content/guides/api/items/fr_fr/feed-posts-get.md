@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Récupère les publications d'un flux, de la plus récente à la plus ancienne. La pagination est basée sur un curseur : passez l'`id` de la dernière publication reçue comme
+Récupère les publications d'un fil, les plus récentes en premier. La pagination est basée sur un curseur : passez l'`id` de la dernière publication reçue comme
 `afterId` pour obtenir la page suivante.
 
 Coûte un crédit pour dix publications renvoyées, avec un minimum d'un crédit.

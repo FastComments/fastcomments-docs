@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מספק את היכולת לעדכן משתמש SSO יחיד.
+מסלול זה מאפשר עדכון של משתמש SSO בודד.
 
 [inline-code-attrs-start title = 'דוגמת cURL לעדכון SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,7 +15,7 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-בדוגמה זו אנו מציינים `groupIds` לבקרת גישה, אך זה אופציונלי.
+בדוגמה זו אנו מציינים `groupIds` לצורך בקרת גישה, אך זה אופציונלי.
 
 [inline-code-attrs-start title = 'מבנה בקשת עדכון SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -27,7 +27,7 @@ interface SSOUserPutQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת עדכון SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת עדכון SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'
@@ -38,4 +38,3 @@ interface SSOUserPutResponse {
     user?: SSOUser; // We return the update user on success.
 }
 [inline-code-end]
-

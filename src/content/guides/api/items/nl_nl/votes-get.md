@@ -1,24 +1,26 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Stemmen moeten worden opgehaald via `urlId`.
+
+De kosten zijn gebaseerd op het aantal geretourneerde stemmen, met een prijs van `1 credit per 1000` geretourneerde stemmen, met een minimum van `1`.
 
 ### Soorten stemmen
 
 Er zijn drie soorten stemmen:
 
 - Geauthenticeerde stemmen, die worden toegepast op de bijbehorende opmerking. Je kunt deze via deze API aanmaken.
-- Geauthenticeerde stemmen, die **in afwachting** zijn van verificatie, en dus nog niet op de opmerking worden toegepast. Deze worden aangemaakt wanneer een gebruiker het FastComments.com *inloggen om te stemmen*-mechanisme gebruikt.
+- Geauthenticeerde stemmen die **in behandeling** zijn voor verificatie en dus nog niet zijn toegepast op de opmerking. Deze worden aangemaakt wanneer een gebruiker het *login to vote*-mechanisme van FastComments.com gebruikt.
 - Anonieme stemmen, die worden toegepast op de bijbehorende opmerking. Deze worden aangemaakt samen met anoniem reageren.
 
-Deze worden in afzonderlijke lijsten in de API teruggegeven om verwarring te verminderen.
+Deze worden in afzonderlijke lijsten in de API geretourneerd om verwarring te voorkomen.
 
-[inline-code-attrs-start title = 'Voorbeeld cURL-aanvraag'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Stemmen cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van de Votes-aanvraag'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Stemmen Request Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesRequestQueryParams {
     tenantId: string
@@ -27,25 +29,25 @@ interface VotesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van de Votes-respons'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Stemmen Response Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij falen. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id'
-    /** Opgenomen bij falen. **/
+    /** Included on failure. **/
     reason?: string
-    /** Geautoriseerde, geverifieerde stemmen, toegepast op hun bijbehorende opmerkingen. **/
+    /** Authorized, verified votes, applied to their corresponding comments. **/
     appliedAuthorizedVotes: Vote[]
-    /** Anonieme stemmen, toegepast op hun bijbehorende opmerkingen. **/
+    /** Anonymous votes, applied to their corresponding comments. **/
     appliedAnonymousVotes: Vote[]
-    /** Stemmen in afwachting van verificatie, nog niet toegepast op hun bijbehorende opmerkingen. **/
+    /** Votes pending verification, not yet applied to their corresponding comments. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]
 
 #### Opmerkingen over anonieme stemmen
 
-Let op dat anonieme stemmen die via deze API zijn aangemaakt, verschijnen in de lijst `appliedAuthorizedVotes`. Ze worden als geautoriseerd beschouwd omdat ze via de API met een API key zijn aangemaakt.
+Let op: anonieme stemmen die via deze API worden aangemaakt, verschijnen in de lijst `appliedAuthorizedVotes`. Ze worden als geautoriseerd beschouwd omdat ze via de API met een API-sleutel zijn aangemaakt.
 
-De structuur `appliedAnonymousVotes` is voor stemmen die zijn aangemaakt zonder e-mail, API key, enz.
+De structuur `appliedAnonymousVotes` is bedoeld voor stemmen die zijn aangemaakt zonder e-mailadres, API-sleutel, enz.

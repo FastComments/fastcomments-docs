@@ -1,14 +1,16 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Esta API usa paginação, fornecida pelo parâmetro de consulta `page`. EmailTemplates são retornados em páginas de `100`, ordenados por `createdAt` e depois por `id`.
+Esta API usa paginação, fornecida pelo parâmetro de consulta `page`. Os EmailTemplates são retornados em páginas de `100`, ordenados por `createdAt` e depois por `id`.
 
-[inline-code-attrs-start title = 'Exemplo cURL de EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+O custo é baseado no número de templates de e-mail retornados, custando `1 crédito por 10` templates de e-mail retornados, com um mínimo de `1`.
+
+[inline-code-attrs-start title = 'Exemplo de cURL para EmailTemplate'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/email-templates?tenantId=demo&page=0&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura de Requisição de EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da Requisição de EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface EmailTemplatesRequestQueryParams {
     tenantId: string
@@ -18,7 +20,7 @@ interface EmailTemplatesRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura de Resposta de EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da Resposta de EmailTemplate'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface EmailTemplatesResponse {
     status: 'success' | 'failed'

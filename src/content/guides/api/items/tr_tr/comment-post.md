@@ -1,22 +1,22 @@
-[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'POST /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API uç noktası yorum oluşturma yeteneği sağlar.
+Bu API uç noktası, yorum oluşturma yeteneği sağlar.
 
-Yaygın kullanım durumları özel kullanıcı arayüzleri, entegrasyonlar veya içe aktarımlardır.
+Yaygın kullanım senaryoları özel arayüzler, entegrasyonlar veya içe aktarmalardır.
 
 Notlar:
 
-- Bu API, istenirse yorum widget'ını "canlı" olarak güncelleyebilir (bu, `creditsCost`'u `1`'den `2`'ye çıkarır).
-- E-posta sağlanırsa bu API sistemimizde otomatik olarak kullanıcı nesneleri oluşturur.
-- Farklı e-postalara sahip iki yorumu, fakat aynı kullanıcı adıyla kaydetmeye çalışmak, ikinci yorum için bir hata ile sonuçlanır.
-- Eğer `parentId` belirtiyorsanız ve bir alt yorumun `notificationSentForParent` değeri false ise, **ebeveyn yorum için bildirimler göndereceğiz**. Bu her saat yapılır (gönderilen e-posta sayısını azaltmak için bildirimleri toplu olarak gönderiyoruz).
-- Kullanıcı oluşturulurken karşılama e-postaları veya yorum doğrulama e-postaları göndermek istiyorsanız, sorgu parametrelerinde `sendEmails` değerini `true` olarak ayarlayın.
-- Bu API aracılığıyla oluşturulan yorumlar yönetici uygulamasının Analytics ve Moderation sayfalarında görünecektir.
-- Ayar açık ise, "bad words" yorumcu isimlerinde ve yorum metninde hâlâ maskelenir.
-- Bu API ile oluşturulan yorumlar istenirse yine de spam için kontrol edilebilir.
-- Özelleştirme Kuralı yönetici sayfası aracılığıyla yapılandırıldıysa, maksimum yorum uzunluğu gibi yapılandırmalar burada uygulanır.
+- Bu API, istenirse yorum widget'ını "canlı" olarak güncelleyebilir (bu, `creditsCost` değerini `1`'den `2`'ye çıkarır).
+- Bu API, e-posta sağlanmışsa sistemimizde otomatik olarak kullanıcı nesneleri oluşturur.
+- Farklı e-postalara ancak aynı kullanıcı adına sahip iki yorum kaydetmeye çalışmak, ikinci yorum için bir hatayla sonuçlanır.
+- `parentId` belirtiyorsanız ve bir alt yorumun `notificationSentForParent` değeri false ise, **üst yorum için bildirimleri göndereceğiz**. Bu her saat yapılır (gönderilen e-posta sayısını azaltmak için bildirimleri toplu hale getiriyoruz).
+- Kullanıcı oluştururken karşılama e-postaları veya yorum doğrulama e-postaları göndermek istiyorsanız, sorgu parametrelerinde `sendEmails` değerini `true` olarak ayarlayın.
+- Bu API aracılığıyla oluşturulan yorumlar, yönetici uygulamasının Analitik ve Moderasyon sayfalarında görünür.
+- Ayar açıksa, "kötü kelimeler" yorumcu adlarında ve yorum metinlerinde yine de maskelenir.
+- Bu API aracılığıyla oluşturulan yorumlar, istenirse yine de spam açısından kontrol edilebilir.
+- Özel Yönetim Kuralı (Customization Rule) yönetici sayfası aracılığıyla yapılandırılmışsa, maksimum yorum uzunluğu gibi yapılandırmalar burada da geçerli olacaktır.
 
-Yorum widget'ında görüntülenecek şekilde göndermek için gereken minimum veriler aşağıdaki gibidir:
+Yorum widget'ında görüntülenecek gönderim için gereken minimum veri aşağıdaki gibidir:
 
 [inline-code-attrs-start title = 'Minimum Yorum POST cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -69,7 +69,7 @@ interface CommentPostQueryParams {
     tenantId: string
     API_KEY: string
     doSpamCheck?: 'true' | 'false'
-	/** Yorumun aynı urlId'ye sahip yorum widget örneklerini görüntüleyen kullanıcılara "canlı" olarak görünmesi gerekip gerekmediği. NOT: Kredi maliyetini 1'den 2'ye çıkarır. **/
+	/** Aynı urlId'ye sahip yorum widget'ı örneklerini görüntüleyen kullanıcılara yorumun "canlı" olarak görünmesi gerekip gerekmediği. NOT: Kredi maliyetini 1'den 2'ye çıkarır. **/
     isLive?: 'true' | 'false'
     sendEmails?: 'true' | 'false'
     populateNotifications?: 'true' | 'false'
@@ -81,13 +81,13 @@ interface CommentPostQueryParams {
 
 interface CommentPostResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık durumunda eklenir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'empty-comment' | 'comment-too-big' | 'hash-tags-readonly' | 'mentions-readonly' | 'invalid-user' | 'unauthorized' | 'invalid-date' | 'invalid-name' | 'invalid-name-is-email' | 'banned' | 'invalid-email';
-    /** Başarısızlık durumunda eklenir. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     /** Oluşturulan yorum. **/
     comment?: Comment
-    /** İlişkili kullanıcı; önceden var olup olmadığı değişebilir. **/
+    /** İlişkili kullanıcı; daha önce var olmuş da olmayabilir. **/
     user?: User
 }
 [inline-code-end]

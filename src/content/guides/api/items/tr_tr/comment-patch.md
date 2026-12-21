@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'Comment'; route = 'PATCH /api/v1/comments/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'PATCH /api/v1/comments/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API uç noktası tek bir yorumu güncelleme olanağı sağlar.
+Bu API endpoint'i tek bir yorumu güncelleme yeteneği sağlar.
 
 Notlar:
 
-- İstenirse bu API, yorum widget'ını "live" olarak güncelleyebilir (bu, temel `creditsCost`u `1`'den `2`'ye yükseltir).
-  - Bu, sayfalar arasında yorumları "live" olarak taşımayı sağlayabilir (`urlId` değiştirerek).
-  - Sayfalar önceden hesaplandığı ve bunun CPU açısından maliyetli olduğu için taşımalar ek `2` kredi ücreti gerektirir.
-- Oluşturma API'sinin aksine, bu API e-posta sağlansa bile sistemimizde otomatik olarak kullanıcı nesneleri oluşturmaz.
-- Bu API ile güncellenen yorumlar istenirse hala spam için kontrol edilebilir.
-- Maksimum yorum uzunluğu gibi yapılandırmalar, eğer Customization Rule yönetim sayfası üzerinden yapılandırıldıysa burada uygulanır.
-- Kullanıcıların yorum metinlerini güncellemelerine izin vermek için istek gövdesinde yalnızca `comment`'i belirtebilirsiniz. Oluşan `commentHTML`'i biz oluşturacağız.
-  - Hem `comment` hem de `commentHTML` tanımlarsanız HTML otomatik olarak oluşturulmaz.
-  - Kullanıcı yeni metnine mentions veya hashtags eklerse, bu yine `POST` API'si gibi işlenecektir.
-- Bir yorumda `commenterEmail`'i güncellerken, ayrıca `userId`'yi belirtmek en iyisidir. Aksi takdirde, bu e-postaya sahip kullanıcının kiracınıza ait olduğundan emin olmalısınız; aksi halde istek başarısız olur.  
-- Hedef yorum kilitliyse (`isLocked: true`), istek `code: 'locked'` ile reddedilir. Önce yorumu kilidini açın, güncelleyin, ardından isterseniz tekrar kilitleyin.
+- Bu API, istenirse yorum widget'ını "canlı" olarak güncelleyebilir (bu, temel `creditsCost` değerini `1`'den `2`'ye çıkarır).
+  - Bu, yorumların sayfalar arasında "canlı" olarak taşınmasını sağlayabilir (`urlId` değiştirilerek).
+  - Taşımalar ek `2` kredi maliyetine tabidir çünkü sayfalar önceden hesaplanır ve bu CPU yoğun bir işlemdir.
+- Oluşturma API'sinin aksine, bu API e-posta sağlanırsa sistemimizde otomatik olarak kullanıcı nesneleri OLUŞTURMAZ.
+- Bu API aracılığıyla güncellenen yorumlar, istenirse yine de spam kontrolünden geçirilebilir.
+- Özelştirme Kuralı (Customization Rule) yönetici sayfası üzerinden yapılandırılmışsa, maksimum yorum uzunluğu gibi yapılandırmalar burada da geçerli olacaktır.
+- Kullanıcıların yorum metinlerini güncellemesine izin vermek için, istek gövdesinde yalnızca `comment` belirtebilirsiniz. Elde edilen `commentHTML` değerini biz oluştururuz.
+  - Hem `comment` hem de `commentHTML` tanımlarsanız, HTML'i otomatik olarak oluşturmayız.
+  - Kullanıcı yeni metninde bahsetmeler (mentions) veya hashtag'ler eklerse, bunlar yine de `POST` API'sindeki gibi işlenir.
+- Bir yorumdaki `commenterEmail` değerini güncellerken, `userId` değerini de belirtmek en iyisidir. Aksi takdirde, bu e-postaya sahip kullanıcının tenant'ınıza ait olduğundan emin olmanız gerekir, aksi halde istek başarısız olur.
+- Hedef yorum kilitliyse (`isLocked: true`), istek `code: 'locked'` ile reddedilir. Önce yorumun kilidini açın, güncelleyin, ardından isterseniz tekrar kilitleyin.
 
 
 [inline-code-attrs-start title = 'Minimum Yorum PATCH cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
@@ -32,11 +32,11 @@ curl --request PATCH \
 interface CommentPatchQueryParams {
     tenantId: string
     API_KEY: string
-	/** Güncelleme yapan kullanıcı. İstenirse yorumı düzenleme yetkisini kontrol etmek için kullanılabilir.  **/
+	/** Güncellemeyi yapan kullanıcı. İstenirse, yorumu düzenleyip düzenleyemeyeceğini kontrol etmek için kullanılabilir.  **/
     contextUserId?: string
-	/** Yeni yorumun spam gibi görünüp görünmediğini kontrol etmeli miyiz?  **/
+	/** Yeni yorumun spam gibi görünüp görünmediğini kontrol edelim mi?  **/
     doSpamCheck?: 'true' | 'false'
-	/** Aynı urlId'ye sahip yorum widget örneklerini görüntüleyen kullanıcılara yorumun "live" olarak görünüp görünmeyeceği. NOT: Kredi maliyetini 1'den 2'ye iki katına çıkarır. **/
+	/** Yorum, aynı urlId'ye sahip yorum widget'ı örneklerini görüntüleyen kullanıcılara "canlı" olarak görünmeli mi? NOT: Kredi maliyetini 1'den 2'ye çıkarır. **/
     isLive?: 'true' | 'false'
 }
 [inline-code-end]

@@ -1,16 +1,16 @@
-[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'PUT /api/v1/tenant-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu rota tek bir `TenantUser`'ı değiştirme yeteneği sağlar.
+Bu rota, tek bir `TenantUser` kaydını değiştirme yeteneği sağlar.
 
-Bir `TenantUser`'ı değiştirme işleminin aşağıdaki kısıtlamaları vardır:
+Bir `TenantUser` kaydını değiştirmek aşağıdaki kısıtlamalara sahiptir:
 
-- `signUpDate` gelecekte olamaz.
-- `locale`, [Desteklenen Yereller](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1) listesinden biri olmalıdır.
-- `username`, FastComments.com genelinde benzersiz olmalıdır. Bu bir sorun ise, yerine SSO kullanmanızı öneririz.
-- `email`, FastComments.com genelinde benzersiz olmalıdır. Bu bir sorun ise, yerine SSO kullanmanızı öneririz.
-- Bir kullanıcının `tenantId`'sini güncelleyemezsiniz.
+- `signUpDate` gelecekte bir tarih olamaz.
+- `locale`, [Desteklenen Yerel Ayarlar](https://github.com/FastComments/fastcomments-typescript/blob/main/src/constants.ts#L1) listesinde yer almalıdır.
+- `username`, FastComments.com genelinde benzersiz olmalıdır. Bu bir sorunsa, bunun yerine SSO kullanmanızı öneririz.
+- `email`, FastComments.com genelinde benzersiz olmalıdır. Bu bir sorunsa, bunun yerine SSO kullanmanızı öneririz.
+- Bir kullanıcının `tenantId` değerini güncelleyemezsiniz.
 
-Bir `TenantUser` aşağıdaki şekilde oluşturabiliriz
+Bir `TenantUser` kaydını şu şekilde oluşturabiliriz
 
 [inline-code-attrs-start title = 'TenantUser Değiştirme cURL Örneği'; type = 'bash'; useDemoTenantUser = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -28,7 +28,7 @@ curl --request PUT \
 interface TenantUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** E-posta veya kullanıcı adı değiştirildiğinde, kullanıcının yorumlarını da güncellemek için bunu true olarak ayarlayabilirsiniz. Bu kredi maliyetini iki katına çıkarır. **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -37,9 +37,9 @@ interface TenantUserPutQueryParams {
 [inline-code-start]
 interface TenantUserPutResponse {
     status: 'success' | 'failed'
-    /** Başarısızlık durumunda dahil edilir. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'sign-up-date-in-future' | 'unsupported-locale' | 'unauthorized' | 'username-taken' | 'email-taken' | 'unauthorized' | 'no-package' | 'invalid-package' | 'tenant-user-limit-reached' | 'user-does-not-exist'
-    /** Başarısızlık durumunda dahil edilir. **/
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

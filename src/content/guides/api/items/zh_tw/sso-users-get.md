@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此路由會以每頁 `100` 名的分頁方式回傳 SSO 使用者。分頁由 `skip` 參數提供。使用者依其 `signUpDate` 與 `id` 排序。
+此路由以每頁 `100` 筆的方式回傳 SSO 使用者。分頁由 `skip` 參數提供。使用者依其 `signUpDate` 與 `id` 排序。
+
+費用依回傳的 SSO 使用者數量計算，每回傳 `30` 位 SSO 使用者收取 `1 credit`，最低收費為 `1`。
 
 [inline-code-attrs-start title = 'SSOUsers cURL 範例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -21,9 +23,9 @@ interface SSOUsersRequestQueryParams {
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** 僅在失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 僅在失敗時包含。 **/
+    /** 失敗時包含此欄位。 **/
     reason?: string
     users: SSOUser[]
 }

@@ -1,20 +1,20 @@
-[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'DELETE /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Deze route verzorgt het verwijderen van een enkele SSO-gebruiker op basis van hun id.
+Deze route biedt het verwijderen van een enkele SSO-gebruiker op basis van diens id.
 
-Let op: het opnieuw laden van de commentaarwidget met een payload voor deze gebruiker zal de gebruiker eenvoudig en naadloos opnieuw aanmaken.
+Merk op dat het opnieuw laden van de comment-widget met een payload voor deze gebruiker de gebruiker naadloos opnieuw zal aanmaken.
 
-Het verwijderen van de opmerkingen van de gebruiker is mogelijk via de queryparameter `deleteComments`. Let op: als dit true is:
+Het verwijderen van de reacties van de gebruiker is mogelijk via de queryparameter `deleteComments`. Merk op dat als dit `true` is:
 
-1. Alle opmerkingen van de gebruiker worden live verwijderd.
-2. Alle __child__ (nu verweesde) opmerkingen worden verwijderd of geanonimiseerd op basis van de paginaconfiguratie die aan elke opmerking is gekoppeld. Bijvoorbeeld, als de thread deletion mode "anonymize" is, blijven de antwoorden staan en worden de opmerkingen van de gebruiker geanonimiseerd. Dit geldt alleen wanneer `commentDeleteMode` `Remove` is (de standaardwaarde).
+1. Alle reacties van de gebruiker worden live verwijderd.
+2. Alle __child__-reacties (nu weesreacties) worden verwijderd of geanonimiseerd op basis van de paginaconfiguratie die aan elke reactie is gekoppeld. Als de thread-verwijdermodus bijvoorbeeld "anonymize" is, blijven de antwoorden bestaan en worden de reacties van de gebruiker geanonimiseerd. Dit geldt alleen wanneer `commentDeleteMode` `Remove` is (de standaardwaarde).
 3. De `creditsCost` wordt `2`.
 
-### Geanonimiseerde opmerkingen
+### Geanonimiseerde reacties
 
-U kunt de opmerkingen van de gebruiker behouden maar eenvoudigweg anonimiseren door `commentDeleteMode=1` in te stellen.
+Je kunt de reacties van de gebruiker behouden maar eenvoudig anonimiseren door `commentDeleteMode=1` in te stellen.
 
-Als de opmerkingen van de gebruiker geanonimiseerd worden, worden de volgende waarden op null gezet:
+Als de reacties van de gebruiker geanonimiseerd zijn, worden de volgende waarden op null gezet:
 
     - commenterName
     - commenterEmail
@@ -26,41 +26,41 @@ Als de opmerkingen van de gebruiker geanonimiseerd worden, worden de volgende wa
 
 `isDeleted` en `isDeletedUser` worden op `true` gezet.
 
-Bij het renderen gebruikt de commentaarwidget `DELETED_USER_PLACEHOLDER` (standaard: "[deleted]") voor de naam van de gebruiker en `DELETED_CONTENT_PLACEHOLDER` voor de opmerking. Deze kunnen aangepast worden via de UI voor widgetaanpassing.
+Bij het renderen gebruikt de comment-widget `DELETED_USER_PLACEHOLDER` (standaard: "[deleted]") voor de naam van de gebruiker en `DELETED_CONTENT_PLACEHOLDER` voor de reactie. Deze kunnen worden aangepast via de Widget Customization UI.
 
 ### Voorbeelden
 
-[inline-code-attrs-start title = 'SSOUser Verwijdering cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'cURL-voorbeeld SSOUser-verwijdering'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request DELETE \
   --url 'https://fastcomments.com/api/v1/sso-users/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van SSOUser Verwijderingsaanvraag'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Verzoekstructuur SSOUser-verwijdering'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 enum SSOUserCommentDeleteMode {
-    Remove = 0, // standaard
+    Remove = 0, // default
     Anonymize = 1
 }
 
 interface SSOUsersDeleteQueryParams {
     tenantId: string
     API_KEY: string
-    /** U kunt dit op true zetten om ook de opmerkingen van de gebruiker te verwijderen. Dit verdubbelt de creditkosten. **/
+    /** You can set this to true to also delete the user's comments. This will double the credit cost. **/
     deleteComments?: 'true' | 'false'
-    /** U kunt dit instellen om te bepalen hoe met de opmerkingen van de gebruiker wordt omgegaan. **/
+    /** You can set this as desired to determine how to handle the user's comments. **/
     commentDeleteMode?: SSOUserCommentDeleteMode
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van SSOUser Verwijderingsantwoord'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Responsstructuur SSOUser-verwijdering'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUsersResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij een fout. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'user-does-not-exist'
-    /** Opgenomen bij een fout. **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // We geven de verwijderde gebruiker terug bij succes.
+    user?: SSOUser; // We return the removed user on success.
 }
 [inline-code-end]

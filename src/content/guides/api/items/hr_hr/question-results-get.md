@@ -1,6 +1,7 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ova ruta vraća do 1000 `QuestionResults` objekata odjednom, paginirano. Trošak je 1 za svaka 100 objekata. Oni su sortirani po `createdAt`, uzlazno. Možete filtrirati prema različitim parametrima.
+Ova ruta vraća do 1000 `QuestionResults` objekata odjednom, paginirano. Cijena je 1 na svakih 100 objekata. Rezultati su
+sortirani po `createdAt`, uzlazno. Možete filtrirati prema raznim parametrima.
 
 [inline-code-attrs-start title = 'Primjer QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -8,7 +9,7 @@ curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results?tenantId=demo&API_KEY=DEMO_API_SECRET'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura zahtjeva QuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionResults zahtjeva'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsRequestQueryParams {
     tenantId: string
@@ -19,14 +20,14 @@ interface QuestionResultsRequestQueryParams {
     limit?: number
     /** Dohvati rezultate s određene stranice. **/
     urlId?: string
-    /** Dohvati rezultate od određenog korisnika. **/
+    /** Dohvati rezultate određenog korisnika. **/
     userId?: string
     startDate?: string | number
     questionId?: string | string[]
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora QuestionResults'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura QuestionResults odgovora'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'

@@ -1,47 +1,47 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 Тут відбувається агрегація результатів.
 
-Структура відповіді агрегації така:
+Структура відповіді агрегації виглядає так:
 
 [inline-code-attrs-start title = 'Структура QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** Мапа значення до кількості появ цього значення для поточної точки даних (датовий бакет або сторінка). **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Примітка — null, коли timeBucket не вказано. **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** Загальна кількість агрегованих результатів. **/
+    /** The total number of results aggregated. **/
     total: number
-    /** Результуюче зважене середнє. Це число з плаваючою комою, зазвичай з двома або менше знаками після коми. **/
+    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
     average: number
-    /** Рядок дати, що позначає, коли ці дані були обчислені, оскільки вони могли бути взяті з кешу. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
 }
 [inline-code-end]
 
-Нижче наведено параметри запиту, доступні для агрегації:
+Ось параметри запиту, доступні для агрегації:
 
 [inline-code-attrs-start title = 'Структура запиту QuestionResultsAggregation'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Можна агрегувати результати для одного або кількох питань. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Агрегувати для певної сторінки. **/
+    /** Aggregate for a specific page. **/
     urlId?: string
-    /** Агрегувати для конкретного користувача. **/
+    /** Aggregate for a specific user. **/
     userId?: string
-    /** Примусово перерахувати зараз і оновити кеш. **/
+    /** Force recalculate now and update the cache. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
@@ -82,9 +82,9 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Включається у разі помилки. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Включається у разі помилки. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Примітки щодо продуктивності
 
-- У разі промаху кеша (cache miss) агрегація зазвичай займає п'ять секунд на мільйон результатів.
-- В іншому випадку запити виконуються за константний час.
+- У разі промаху кешу агрегація зазвичай займає близько п'яти секунд на мільйон результатів.
+- В іншому випадку запити виконуються за постійний час.
 
 ### Примітки щодо кешування та вартості
 
-- Коли зазначено `forceRecalculate`, вартість завжди `10` замість звичайних `2`.
-- Якщо кеш минув термін дії і дані перераховуються, вартість все одно залишається константою `2`, якщо `forceRecalculate` не вказано. Термін дії кешу залежить від розміру агрегованого набору даних (може варіюватися від 30 секунд до 5 хвилин).
-- Це зроблено для заохочення використання кешу.
+- Якщо вказано `forceRecalculate`, вартість завжди становить `10` замість звичайних `2`.
+- Якщо кеш закінчився і дані було перераховано, вартість залишається постійною — `2`, якщо `forceRecalculate` не вказано. Кеш закінчується залежно від розміру агрегованого набору даних (від 30 секунд до 5 хвилин).
+- Це зроблено для того, щоб заохочувати використання кешу.

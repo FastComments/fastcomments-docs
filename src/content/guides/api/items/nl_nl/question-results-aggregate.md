@@ -1,54 +1,54 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
-Hier vindt de aggregatie van resultaten plaats.
+Dit is waar de aggregatie van resultaten plaatsvindt.
 
-De structuur van het aggregatieantwoord is als volgt:
+De structuur van het aggregatie-antwoord is als volgt:
 
-[inline-code-attrs-start title = 'Structuur van QuestionResultsAggregationResult'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregationResult Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** Een map van waarde naar het aantal keer dat die waarde voorkomt voor het huidige datapunt (datumsegment of pagina). **/
+    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Opmerking - is null wanneer timeBucket niet is opgegeven. **/
+    /** Note - is null when timeBucket not specified. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** Het totale aantal geaggregeerde resultaten. **/
+    /** The total number of results aggregated. **/
     total: number
-    /** Het resulterende gewogen gemiddelde. Het is een float, gewoonlijk twee decimalen of minder. **/
+    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
     average: number
-    /** Een datumstring die aangeeft wanneer deze gegevens zijn berekend, omdat ze uit de cache kunnen komen. **/
+    /** A date string representing when this data was calculated, since it might come from cache. **/
     createdAt: string
 }
 [inline-code-end]
 
 Hier zijn de queryparameters die beschikbaar zijn voor aggregatie:
 
-[inline-code-attrs-start title = 'Structuur van het QuestionResultsAggregation-verzoek'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Request Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** U kunt resultaten aggregeren voor één of meer vragen. **/
+    /** You can aggregate results for one or more questions. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Aggregeren voor een specifieke pagina. **/
+    /** Aggregate for a specific page. **/
     urlId?: string
-    /** Aggregeren voor een specifieke gebruiker. **/
+    /** Aggregate for a specific user. **/
     userId?: string
-    /** Forceer direct opnieuw berekenen en werk de cache bij. **/
+    /** Force recalculate now and update the cache. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
 
 Hier is een voorbeeldverzoek:
 
-[inline-code-attrs-start title = 'Voorbeeld van QuestionResultsAggregation'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/question-results-aggregation?tenantId=demo&API_KEY=DEMO_API_SECRET&questionId=some-question-id'
@@ -56,7 +56,7 @@ curl --request GET \
 
 Voorbeeldantwoord:
 
-[inline-code-attrs-start title = 'Voorbeeldantwoord van QuestionResultsAggregation'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Antwoordvoorbeeld'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
     {
         "average": 8.33,
@@ -78,13 +78,13 @@ Voorbeeldantwoord:
     }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van het QuestionResultsAggregation-antwoord'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'QuestionResultsAggregation Antwoordstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij mislukking. **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Opgenomen bij mislukking. **/
+    /** Included on failure. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Prestatieopmerkingen
 
-- Bij een cache-miss duren aggregaties doorgaans vijf seconden per miljoen resultaten.
-- In andere gevallen zijn verzoeken constant qua tijd.
+- Bij een cache-miss duurt een aggregatie over het algemeen vijf seconden per miljoen resultaten.
+- Anders zijn verzoeken constant in tijd.
 
 ### Cache- en kostenopmerkingen
 
 - Wanneer `forceRecalculate` is opgegeven, zijn de kosten altijd `10`, in plaats van de normale `2`.
-- Als de cache verloopt en de gegevens opnieuw worden berekend, blijven de kosten een constante `2` als `forceRecalculate` niet is opgegeven. De cache verloopt afhankelijk van de grootte van de geaggregeerde dataset (kan variëren tussen 30 seconden en 5 minuten).
+- Als de cache verloopt en de data opnieuw wordt berekend, zijn de kosten nog steeds een constante `2` als `forceRecalculate` niet is opgegeven. De cache verloopt op basis van de grootte van de geaggregeerde dataset (kan variëren tussen 30 seconden en 5 minuten).
 - Dit is om het gebruik van de cache te stimuleren.

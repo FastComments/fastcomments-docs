@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-यह रूट SSO यूज़र्स को `100` के पेजों में लौटाता है। पेजिनेशन `skip` पैरामीटर द्वारा प्रदान की जाती है। यूज़र्स को उनके `signUpDate` और `id` के अनुसार सॉर्ट किया जाता है।
+यह रूट SSO यूज़र्स को `100` के पेजों में लौटाता है। पेजिनेशन `skip` पैरामीटर द्वारा प्रदान की जाती है। यूज़र्स को उनके `signUpDate` और `id` के आधार पर सॉर्ट किया जाता है।
+
+लागत लौटाए गए SSO यूज़र्स की संख्या पर आधारित है, जिसमें `प्रति 30 SSO यूज़र्स पर 1 क्रेडिट` लगता है, न्यूनतम `1`।
 
 [inline-code-attrs-start title = 'SSOUsers cURL उदाहरण'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

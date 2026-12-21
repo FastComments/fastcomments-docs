@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResultsAggregate'; route = 'GET /api/v1/question-results-aggregate'; creditsCost = 2; creditsVary = true; api-resource-header-end]
 
 Sonuçların toplandığı (agregasyon) yer burasıdır.
 
@@ -7,46 +7,46 @@ Agregasyon yanıt yapısı aşağıdaki gibidir:
 [inline-code-attrs-start title = 'QuestionResultsAggregationResult Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultDataPoint {
-    /** A map of value to count of occurrences of that value for the current data point (date bucket or page). **/
+    /** Geçerli veri noktası (tarih kovası veya sayfa) için o değerin gerçekleşme sayısının değere karşılık gelen haritası. **/
     v: Map<ValueAsString, number>
     total: number
 }
 
 interface QuestionResultsAggregationResult {
-    /** Note - is null when timeBucket not specified. **/
+    /** Not - timeBucket belirtilmediğinde null olur. **/
     dataByDateBucket?: Map<DateString, QuestionResultDataPoint>
     dataByUrlId?: Map<URLIdString, QuestionResultDataPoint>
     countsByValue?: Map<ValueAsString, number>
-    /** The total number of results aggregated. **/
+    /** Agregasyonu yapılan toplam sonuç sayısı. **/
     total: number
-    /** The resulting weighted average. It is a float, usually two decimals or fewer. **/
+    /** Elde edilen ağırlıklı ortalama. Float tipindedir, genellikle iki ondalık basamak veya daha az. **/
     average: number
-    /** A date string representing when this data was calculated, since it might come from cache. **/
+    /** Bu verinin ne zaman hesaplandığını gösteren tarih dizgesi, çünkü önbellekten gelmiş olabilir. **/
     createdAt: string
 }
 [inline-code-end]
 
-Agregasyon için kullanılabilen sorgu parametreleri şunlardır:
+Agregasyon için kullanılabilir sorgu parametreleri şunlardır:
 
 [inline-code-attrs-start title = 'QuestionResultsAggregation İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionResultsAggregateRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** You can aggregate results for one or more questions. **/
+    /** Bir veya daha fazla soru için sonuçları agregasyon yapabilirsiniz. **/
     questionId: string | string[]
     startDate?: string | number
     timeBucket?: 'day' | 'month' | 'year'
-    /** Aggregate for a specific page. **/
+    /** Belirli bir sayfa için agregasyon yapar. **/
     urlId?: string
-    /** Aggregate for a specific user. **/
+    /** Belirli bir kullanıcı için agregasyon yapar. **/
     userId?: string
-    /** Force recalculate now and update the cache. **/
+    /** Şimdi yeniden hesaplamaya zorlar ve önbelleği günceller. **/
     forceRecalculate?: boolean
 }
 [inline-code-end]
 
-Örnek bir istek:
+İşte örnek bir istek:
 
 [inline-code-attrs-start title = 'QuestionResultsAggregation Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -82,9 +82,9 @@ curl --request GET \
 [inline-code-start]
 interface QuestionResultsAggregationResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** Başarısızlık durumunda dahil edilir. **/
     reason?: string
     data: QuestionResultsAggregationResult
 }
@@ -92,11 +92,11 @@ interface QuestionResultsAggregationResponse {
 
 ### Performans Notları
 
-- Önbellek isabeti olmadığında agregasyonlar genellikle milyon sonuç başına beş saniye sürer.
-- Aksi takdirde, istekler sabit zamanda tamamlanır.
+- Önbellek ıska durumunda agregasyonlar genellikle milyon sonuç başına beş saniye sürer.
+- Aksi takdirde, istekler sabit zamanlıdır.
 
 ### Önbellekleme ve Maliyet Notları
 
-- `forceRecalculate` belirtildiğinde maliyet normal `2` yerine her zaman `10` olur.
-- Önbellek süresi dolarsa ve veriler yeniden hesaplanırsa, `forceRecalculate` belirtilmediği takdirde maliyet yine sabit `2` olur. Önbellek, agregasyon yapılan veri kümesinin boyutuna göre sona erer (30 saniye ile 5 dakika arasında değişebilir).
-- Bu, önbelleğin kullanılmasını teşvik etmek içindir.
+- `forceRecalculate` belirtildiğinde maliyet her zaman normal `2` yerine `10` olur.
+- Önbellek süresi dolarsa ve veri yeniden hesaplanırsa, `forceRecalculate` belirtilmediği takdirde maliyet yine sabit `2` olur. Önbellek, agregasyonu yapılan veri seti boyutuna göre süresi dolabilir (30 saniye ile 5 dakika arasında değişebilir).
+- Bu, önbelleğin kullanımını teşvik etmek içindir.

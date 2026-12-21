@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PUT /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Esta rota permite atualizar um único usuário SSO.
+Esta rota fornece a capacidade de atualizar um único usuário SSO.
 
 [inline-code-attrs-start title = 'Exemplo de cURL para atualização de SSOUser'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -15,19 +15,19 @@ curl --request PUT \
 }'
 [inline-code-end]
 
-Neste exemplo especificamos `groupIds` para controle de acesso, mas isso é opcional.
+Neste exemplo, especificamos `groupIds` para controle de acesso, mas isso é opcional.
 
-[inline-code-attrs-start title = 'Estrutura de Requisição de Atualização de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da requisição de atualização de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutQueryParams {
     tenantId: string
     API_KEY: string
-    /** Quando o email ou username for alterado, você pode definir isto como true para também atualizar os comentários do usuário. Isto dobrará o custo em créditos. **/
+    /** Quando o email ou o username são alterados, você pode definir isso como true para também atualizar os comentários do usuário. Isso dobrará o custo em créditos. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura de Resposta de Atualização de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da resposta de atualização de SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPutResponse {
     status: 'success' | 'failed'

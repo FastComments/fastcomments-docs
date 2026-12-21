@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API, `page` sorgu parametresiyle sağlanan sayfalandırma kullanır. EmailTemplate'ler, `createdAt` sonra `id` sırasına göre, her sayfada `100` öğe olacak şekilde döndürülür.
+Bu API, `page` sorgu parametresi tarafından sağlanan sayfalandırmayı kullanır. EmailTemplates, `createdAt` ve ardından `id` sırasına göre `100`'lük sayfalar halinde döndürülür.
+
+Maliyet, döndürülen e-posta şablonu sayısına bağlıdır; döndürülen her `10 e-posta şablonu` için `1 kredi` olmak üzere, minimum `1` kredi ücretlendirilir.
 
 [inline-code-attrs-start title = 'EmailTemplate cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -13,7 +15,7 @@ curl --request GET \
 interface EmailTemplatesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Alınacak sayfa, 0'dan başlar. **/
+    /** Fetch edilecek sayfa, 0 ile başlar. **/
     page: number
 }
 [inline-code-end]

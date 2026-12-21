@@ -1,10 +1,10 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta API uporablja paginacijo, ki jo zagotavlja poizvedni parameter `skip`. TenantPackages se vrnejo po `100` na stran, razvrščene po `createdAt` in `id`.
+Ta API uporablja paginacijo, ki jo zagotavlja parameter `skip` v poizvedbi. TenantPackages se vračajo po straneh po `100`, razvrščene po `createdAt` in `id`.
 
-Stroški so odvisni od števila vrnjenih tenant packages; znaša `1 credit per 10` vrnjenih tenant packages.
+Stroški temeljijo na številu vrnjenih paketov najemnikov, in sicer `1 kredit na 10` vrnjenih paketov najemnikov.
 
-[inline-code-attrs-start title = 'Primer cURL zahteve za TenantPackage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL za TenantPackage'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/tenant-packages?tenantId=demo&skip=0&API_KEY=DEMO_API_SECRET'
@@ -15,7 +15,7 @@ curl --request GET \
 interface TenantPackagesRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Število tenant packages, ki jih je treba preskočiti pri paginaciji. **/
+    /** Število paketov najemnikov, ki jih je treba preskočiti za paginacijo. **/
     skip?: number
 }
 [inline-code-end]
@@ -24,9 +24,9 @@ interface TenantPackagesRequestQueryParams {
 [inline-code-start]
 interface TenantPackagesResponse {
     status: 'success' | 'failed'
-    /** Vključeno v primeru napake. **/
+    /** Vključeno ob napaki. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Vključeno v primeru napake. **/
+    /** Vključeno ob napaki. **/
     reason?: string
     tenantPackages?: TenantPackage[]
 }

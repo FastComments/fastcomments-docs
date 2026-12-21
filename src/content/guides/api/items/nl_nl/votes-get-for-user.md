@@ -1,26 +1,28 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Maakt het mogelijk om stemmen op te halen die een gebruiker heeft achtergelaten voor een bepaalde `urlId`. Vereist een `userId` dat een FastComments.com- of een `SSO User`-account kan zijn.
+Maakt het mogelijk om stemmen op te halen die een gebruiker heeft achtergelaten op een bepaalde `urlId`. Neemt een `userId` die elke FastComments.com- of `SSO User` kan zijn.
 
-Dit is handig als je wilt laten zien of een gebruiker op een reactie heeft gestemd. Wanneer je reacties ophaalt, roep je simpelweg deze API tegelijkertijd aan voor de gebruiker met dezelfde `urlId`.
+De kosten zijn gebaseerd op het aantal geretourneerde stemmen, met een prijs van `1 credit per 1000` geretourneerde stemmen, met een minimum van `1`.
 
-Als je anoniem stemmen gebruikt, geef je in plaats daarvan `anonUserId` mee.
+Dit is handig als je wilt tonen of een gebruiker op een reactie heeft gestemd. Bij het ophalen van reacties kun je deze API tegelijkertijd aanroepen voor de gebruiker met dezelfde `urlId`.
 
-[inline-code-attrs-start title = 'Stemmen voor gebruiker cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Als je anoniem stemmen gebruikt, moet je in plaats daarvan `anonUserId` doorgeven.
+
+[inline-code-attrs-start title = 'Votes For User cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Stemmen voor anonieme gebruiker cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Votes For Anon User cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Let op dat anonieme stemmen zullen verschijnen in de `appliedAuthorizedVotes` lijst. Ze worden als geautoriseerd beschouwd omdat ze via de API met een API key zijn aangemaakt.
+Merk op dat anonieme stemmen verschijnen in de `appliedAuthorizedVotes`-lijst. Ze worden als geautoriseerd beschouwd omdat ze via de API zijn aangemaakt met een API-sleutel.
 
-[inline-code-attrs-start title = 'Verzoekstructuur: Stemmen voor gebruiker'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Votes For User Request Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -31,17 +33,17 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Antwoordstructuur: Stemmen voor gebruiker'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Votes For User Response Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij mislukking. **/
+    /** Inbegrepen bij fout. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-url-id' | 'invalid-user-id'
-    /** Opgenomen bij mislukking. **/
+    /** Inbegrepen bij fout. **/
     reason?: string
-    /** Geautoriseerde, geverifieerde stemmen, toegepast op hun overeenkomstige reacties. **/
+    /** Geautoriseerde, geverifieerde stemmen, toegepast op de bijbehorende reacties. **/
     appliedAuthorizedVotes: Vote[]
-    /** Stemmen in afwachting van verificatie, nog niet toegepast op hun overeenkomstige reacties. **/
+    /** Stemmen die wachten op verificatie, nog niet toegepast op de bijbehorende reacties. **/
     pendingVotes: Vote[]
 }
 [inline-code-end]

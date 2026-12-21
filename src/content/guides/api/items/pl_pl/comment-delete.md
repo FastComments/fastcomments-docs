@@ -1,12 +1,12 @@
-[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ten endpoint API umożliwia usunięcie komentarza.
+Ten punkt końcowy API umożliwia usunięcie komentarza.
 
 Uwagi:
 
-- To API może zaktualizować widżet komentarzy "na żywo", jeśli zajdzie taka potrzeba (zwiększa to `creditsCost` z `1` do `2`).
+- To API może aktualizować widżet komentarzy "na żywo", jeśli jest to pożądane (zwiększa to `creditsCost` z `1` do `2`).
 - To API usunie wszystkie komentarze podrzędne.
-- Jeśli docelowy komentarz jest zablokowany (`isLocked: true`), żądanie zostaje odrzucone z `code: 'locked'`. Najpierw odblokuj komentarz, a następnie usuń.
+- Jeśli komentarz docelowy jest zablokowany (`isLocked: true`), żądanie zostanie odrzucone z `code: 'locked'`. Najpierw odblokuj komentarz, a następnie go usuń.
 
 [inline-code-attrs-start title = 'Przykład cURL usuwania komentarza'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -21,9 +21,9 @@ curl --request DELETE \
 interface CommentDeleteQueryParams {
     tenantId: string
     API_KEY: string
-	/** Użytkownik wykonujący aktualizację. W razie potrzeby może być użyty do sprawdzenia, czy może usunąć komentarz.  **/
+	/** Użytkownik wykonujący aktualizację. W razie potrzeby można go użyć do sprawdzenia, czy może usunąć komentarz.  **/
     contextUserId?: string
-	/** Czy komentarz powinien zostać usunięty "na żywo" dla użytkowników przeglądających instancje widżetu komentarzy z tym samym urlId. UWAGA: Podwaja koszt kredytów z 1 do 2. **/
+	/** Czy komentarz ma zostać usunięty "na żywo" dla użytkowników przeglądających instancje widżetu komentarzy z tym samym urlId. UWAGA: Podwaja koszt punktów z 1 do 2. **/
     isLive?: 'true' | 'false'
 }
 [inline-code-end]
@@ -33,9 +33,9 @@ interface CommentDeleteQueryParams {
 
 interface CommentDeleteResponse {
     status: 'success' | 'failed'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku niepowodzenia. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found' | 'locked'
-    /** Dołączone w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku niepowodzenia. **/
     reason?: string
 }
 [inline-code-end]

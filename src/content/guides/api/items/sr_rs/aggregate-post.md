@@ -1,17 +1,19 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Овај API агрегира документе груписањем (ако је наведен groupBy) и примењивањем више операција.
+Ова API метода агрегира документе груписањем (ако је наведен groupBy) и применом више операција.
 Подржане су различите операције (нпр. sum, countDistinct, avg, итд.).
 
-Трошак је **променљив**. Сваких 500 скенираних објеката кошта 1 API кредит.
+Цена је **променљива**. Сваких 500 скенираних објеката кошта 1 API кредит.
 
-Максимална употреба меморије дозвољена по API позиву подразумевано је 64MB, а подразумевано можете имати само једно агрегирање у исто време. Ако пошаљете више агрегирања истовремено, они ће бити стављени у ред и извршавани редом у којем су послати. Чекајућа агрегирања ће чекати највише 60 секунди, након чега ће захтев истећи. Појединачна агрегирања могу трајати до 5 минута.
+Максимална дозвољена потрошња меморије по API позиву подразумевано је 64MB, и подразумевано можете имати само једну агрегацију у току истовремено. Ако пошаљете више
+агрегација истовремено, оне ће бити стављене у ред и извршене редоследом слања. Агрегације које чекају ће чекати највише 60 секунди, након чега
+ће захтев истећи. Појединачне агрегације могу трајати до 5 минута.
 
-Ако имате управљане закупце, можете агрегирати све ресурсе под‑закупца у једном позиву прослеђивањем query параметра `parentTenantId`.
+Ако имате управљане закупце (tenants), можете агрегирати све ресурсе подређених закупаца у једном позиву прослеђивањем query параметра `parentTenantId`.
 
 ## Примери
 
-### Пример: Бројање јединствених
+### Пример: Бројање јединствених вредности
 
 [inline-code-attrs-start title = 'Пример cURL захтева за бројање јединствених вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -24,7 +26,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Одговор за бројање јединствених вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на бројање јединствених вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -49,7 +51,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: Бројање различитих
+### Пример: Бројање различитих вредности
 
 [inline-code-attrs-start title = 'Пример cURL захтева за бројање различитих вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -64,7 +66,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за бројање различитих вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на бројање различитих вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -78,9 +80,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: Збир вредности више поља
+### Пример: Сабирање вредности више поља
 
-[inline-code-attrs-start title = 'Пример cURL захтева за збир вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за сабирање вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -93,7 +95,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за збир вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на сабирање вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -107,9 +109,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: Просек вредности више поља
+### Пример: Просечне вредности више поља
 
-[inline-code-attrs-start title = 'Пример cURL захтева за просек вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за просечне вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -122,7 +124,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за просек вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на просечне вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -136,9 +138,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: Минимум/Максимум вредности више поља
+### Пример: Минималне/максималне вредности више поља
 
-[inline-code-attrs-start title = 'Пример cURL захтева за минимум/максимум вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за минималне/максималне вредности'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -153,7 +155,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за минимум/максимум вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на минималне/максималне вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -184,7 +186,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за бројање јединствених вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на бројање јединствених вредности'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -226,7 +228,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за креирање упита'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на креирање упита'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -240,9 +242,9 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: Бројање коментара на чекању за преглед
+### Пример: Бројање коментара који чекају преглед
 
-[inline-code-attrs-start title = 'Пример cURL захтева за бројање коментара на чекању за преглед'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за бројање коментара који чекају преглед'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
@@ -250,14 +252,14 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
         { "key": "reviewed", "value": true, "operator": "not_eq" }
     ],
     "operations": [
-        { "op": "count", "field": "id", "alias": "count"}
+        { "op": "count", "field": "id", "alias": "count" }
     ]
 }'
 [inline-code-end]
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за бројање коментара на чекању за преглед'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на бројање коментара који чекају преглед'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -268,13 +270,12 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 }
 [inline-code-end]
 
-### Пример: Расподела одобрених, прегледаних и спам коментара
+### Пример: Преглед одобрених, прегледаних и спам коментара
 
-[inline-code-attrs-start title = 'Пример cURL захтева за расподелу коментара'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Пример cURL захтева за преглед коментара'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=demo&API_KEY=DEMO_API_SECRET&includeStats=true' --header 'Content-Type: application/json' --data '{
     "resourceName": "Comment",
-    ",
     "operations": [
         { "op": "distinct", "field": "approved", "alias": "approved" },
         { "op": "distinct", "field": "reviewed", "alias": "reviewed" },
@@ -285,7 +286,7 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 Одговор:
 
-[inline-code-attrs-start title = 'Одговор за расподелу коментара'; type = 'json'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Одговор на преглед коментара'; type = 'json'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 {
     "status": "success",
@@ -302,17 +303,17 @@ curl --request POST --url 'https://fastcomments.com/api/v1/aggregate?tenantId=de
 
 ### Структуре
 
-[inline-code-attrs-start title = 'Структура захтева за агрегирање'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура захтева за агрегацију'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
-/** An operation that will be applied on a field */
+/** Операција која ће бити примењена на поље */
 export interface AggregationOperation {
-    /** The field to operate on */
+    /** Поље на којем се операција примењује */
     field: string;
-    /** The type of operation */
+    /** Тип операције */
     op: AggregationOpType;
-    /** Optional alias for the output; if not provided, a default alias is computed */
+    /** Опциони алијас за излаз; ако није наведен, рачуна се подразумевани алијас */
     alias?: string;
     expandArray?: boolean;
 }
@@ -346,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура одговора за агрегирање'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура одговора агрегације'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 
@@ -360,7 +361,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-Следећи ресурси се могу агрегирати:
+Следећи ресурси могу бити агрегирани:
 
 - AffiliateEvent
 - AnonymousVote

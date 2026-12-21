@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-此路由一次返回最多 1000 个 `QuestionResults` 对象，已分页。费用为每 100 个对象计 1。它们按 `createdAt` 升序排序。你可以按各种参数进行过滤。
+此路由每次最多返回 1000 个 `QuestionResults` 对象，并支持分页。每 100 个对象消耗 1 个积分。结果按 `createdAt` 升序排序。您可以通过各种参数进行筛选。
 
 [inline-code-attrs-start title = 'QuestionResults 示例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -13,11 +13,11 @@ curl --request GET \
 interface QuestionResultsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** 用于分页。开始于 0。 **/
+    /** 用于分页。从 0 开始。 **/
     skip?: number
     /** 用于分页。 **/
     limit?: number
-    /** 获取来自特定页面的结果。 **/
+    /** 获取特定页面的结果。 **/
     urlId?: string
     /** 获取特定用户的结果。 **/
     userId?: string
@@ -30,9 +30,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** 失败时包含。 **/
+    /** 失败时返回。 **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** 失败时包含。 **/
+    /** 失败时返回。 **/
     reason?: string
     questionResults: QuestionResults[]
 }

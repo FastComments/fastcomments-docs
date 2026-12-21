@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-To API używa paginacji, realizowanej przez parametr zapytania `skip`. Moderatorzy są zwracani stronami po `100`, posortowani według `createdAt` i `id`.
+To API wykorzystuje paginację, zapewnianą przez parametr zapytania `skip`. Moderatorzy są zwracani w stronach po `100`, posortowani według `createdAt` i `id`.
 
-Koszt zależy od liczby zwróconych moderatorów — `1 credit per 10` zwróconych moderatorów.
+Koszt zależy od liczby zwróconych moderatorów i wynosi `1 kredyt za 10` zwróconych moderatorów.
 
 [inline-code-attrs-start title = 'Przykład cURL dla Moderatora'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -24,9 +24,9 @@ interface ModeratorsRequestQueryParams {
 [inline-code-start]
 interface ModeratorsResponse {
     status: 'success' | 'failed'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Zawarte w przypadku niepowodzenia. **/
+    /** Dołączane w przypadku błędu. **/
     reason?: string
     moderators?: Moderator[]
 }

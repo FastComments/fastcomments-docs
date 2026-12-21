@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Этот маршрут позволяет обновить одного SSO-пользователя.
 
@@ -17,12 +17,12 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** При изменении email или username вы можете установить это в true, чтобы также обновить комментарии пользователя. Это удвоит стоимость в кредитах. **/
+    /** При изменении email или username можно установить это значение в true, чтобы также обновить комментарии пользователя. Это удвоит стоимость в кредитах. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура ответа обновления SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура ответа на обновление SSOUser'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
@@ -30,6 +30,6 @@ interface SSOUserPatchResponse {
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
     /** Включается при ошибке. **/
     reason?: string
-    user?: SSOUser; // В случае успеха возвращаем полностью обновлённого пользователя.
+    user?: SSOUser; // При успехе мы возвращаем полностью обновлённого пользователя.
 }
 [inline-code-end]

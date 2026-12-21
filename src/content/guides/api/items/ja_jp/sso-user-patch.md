@@ -1,8 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'PATCH /api/v1/sso-users/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-このルートは単一の SSO ユーザーを更新する機能を提供します。
+このルートは、単一のSSOユーザーを更新する機能を提供します。
 
-[inline-code-attrs-start title = 'SSOUser 更新の cURL 例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'SSOUser 更新のcURL例'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PATCH \
   --url 'https://fastcomments.com/api/v1/sso-users/my-user-id?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -17,7 +17,7 @@ curl --request PATCH \
 interface SSOUserPatchQueryParams {
     tenantId: string
     API_KEY: string
-    /** メールまたはユーザー名が変更された場合に、これを 'true' に設定するとユーザーのコメントも更新できます。これによりクレジットのコストが2倍になります。 **/
+    /** When email or username is changed, you can set this to true to also update the user's comments. This will double the credit cost. **/
     updateComments: 'true' | 'false'
 }
 [inline-code-end]
@@ -26,10 +26,10 @@ interface SSOUserPatchQueryParams {
 [inline-code-start]
 interface SSOUserPatchResponse {
     status: 'success' | 'failed'
-    /** 失敗時に含まれます。 **/
+    /** Included on failure. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'empty-request' | 'invalid-input' | 'missing-id' | 'user-does-not-exist'
-    /** 失敗時に含まれます。 **/
+    /** Included on failure. **/
     reason?: string
-    user?: SSOUser; // 成功時には更新された完全なユーザーを返します。
+    user?: SSOUser; // We return the complete updated user on success.
 }
 [inline-code-end]

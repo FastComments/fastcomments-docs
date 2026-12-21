@@ -1,7 +1,7 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Ta trasa zwraca maksymalnie 1000 obiektów `QuestionResults` jednocześnie, stronicowanych. Koszt to 1 za każde 100 obiektów. Są
-posortowane według `createdAt`, rosnąco. Możesz filtrować według różnych parametrów.
+Ta trasa zwraca do 1000 obiektów `QuestionResults` jednocześnie, ze stronicowaniem. Koszt wynosi 1 za każde 100 obiektów. Są one
+sortowane według `createdAt`, rosnąco. Możesz filtrować według różnych parametrów.
 
 [inline-code-attrs-start title = 'Przykład QuestionResults'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,9 +14,9 @@ curl --request GET \
 interface QuestionResultsRequestQueryParams {
     tenantId: string
     API_KEY: string
-    /** Do paginacji. Zaczyna się od 0. **/
+    /** Do stronicowania. Zaczyna się od 0. **/
     skip?: number
-    /** Do paginacji. **/
+    /** Do stronicowania. **/
     limit?: number
     /** Pobierz wyniki z konkretnej strony. **/
     urlId?: string
@@ -31,9 +31,9 @@ interface QuestionResultsRequestQueryParams {
 [inline-code-start]
 interface QuestionResultsResponse {
     status: 'success' | 'failed'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Dołączone w przypadku błędu. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Dołączane w przypadku niepowodzenia. **/
+    /** Dołączone w przypadku błędu. **/
     reason?: string
     questionResults: QuestionResults[]
 }

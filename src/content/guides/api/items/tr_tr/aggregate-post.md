@@ -1,19 +1,19 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Bu API, belgeleri (groupBy sağlanmışsa) gruplayarak ve birden fazla işlem uygulayarak toplar (aggregate eder).
-Farklı işlemler (ör. sum, countDistinct, avg, vb.) desteklenir.
+Bu API, belgeleri gruplandırarak (groupBy sağlanmışsa) ve birden fazla işlem uygulayarak toplar.
+Farklı işlemler (ör. sum, countDistinct, avg vb.) desteklenir.
 
-Maliyet **değişkendir**. Taranan her 500 nesne 1 API kredisi tutar.
+Maliyet **değişkendir**. Taranan her 500 nesne 1 API kredisine mal olur.
 
-Varsayılan olarak her API çağrısı için izin verilen maksimum bellek kullanımı 64MB'dir ve varsayılan olarak aynı anda yalnızca bir toplama işlemi çalıştırabilirsiniz. Eğer birden fazla
-toplama işlemini aynı anda gönderirseniz, bunlar sıraya alınır ve gönderildikleri sırayla çalıştırılır. Beklemede olan toplama işlemleri en fazla 60 saniye bekler; bundan sonra
-istek zaman aşımına uğrar. Bireysel toplama işlemleri en fazla 5 dakika çalışabilir.
+API çağrısı başına varsayılan olarak izin verilen maksimum bellek kullanımı 64MB'dir ve varsayılan olarak aynı anda yalnızca bir toplama işlemi çalıştırabilirsiniz. Birden fazla
+toplama işlemini aynı anda gönderirseniz, bunlar kuyruğa alınır ve gönderim sırasına göre çalıştırılır. Bekleyen toplama işlemleri en fazla 60 saniye bekler, sonrasında
+istek zaman aşımına uğrar. Tek tek toplama işlemleri 5 dakikaya kadar çalışabilir.
 
-Yönetilen kiracılarınız varsa, `parentTenantId` sorgu parametresini geçirerek tüm alt kiracı kaynaklarını tek bir çağrıda toplayabilirsiniz.
+Yönetilen kiracılarınız (managed tenants) varsa, `parentTenantId` sorgu parametresini geçirerek tüm alt kiracı kaynaklarını tek bir çağrıda toplayabilirsiniz.
 
 ## Örnekler
 
-### Örnek: Benzersiz Değerleri Sayma
+### Örnek: Benzersizleri Sayma
 
 [inline-code-attrs-start title = 'Benzersiz Değerleri Sayma cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -109,7 +109,7 @@ Yanıt:
 }
 [inline-code-end]
 
-### Örnek: Birden Fazla Alanın Ortalama Değerleri
+### Örnek: Birden Fazla Alanın Değerlerinin Ortalaması
 
 [inline-code-attrs-start title = 'Ortalama Değerler cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -209,7 +209,7 @@ Yanıt:
 }
 [inline-code-end]
 
-### Örnek: Sorgu Oluşturma
+### Örnek: Sorgu Oluşturma Örneği
 
 [inline-code-attrs-start title = 'Sorgu Oluşturma cURL Örneği'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -303,13 +303,13 @@ Yanıt:
 
 ### Yapılar
 
-[inline-code-attrs-start title = 'Toplama İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate İstek Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationOpType = 'sum' | 'countDistinct' | 'distinct' | 'avg' | 'min' | 'max' | 'count';
 
 /** Bir alana uygulanacak işlem */
 export interface AggregationOperation {
-    /** Üzerinde işlem yapılacak alan */
+    /** İşlem yapılacak alan */
     field: string;
     /** İşlem türü */
     op: AggregationOpType;
@@ -347,7 +347,7 @@ export type AggregationValue = {
 };
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Toplama Yanıt Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Aggregate Yanıt Yapısı'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export type AggregationItem = Record<string, AggregationValue> & { groups?: GroupValues };
 
@@ -361,7 +361,7 @@ export interface AggregationResponse {
 }
 [inline-code-end]
 
-Aşağıdaki kaynaklar üzerinde toplama yapılabilir:
+Aşağıdaki kaynaklar toplanabilir:
 
 - AffiliateEvent
 - AnonymousVote

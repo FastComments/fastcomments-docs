@@ -1,11 +1,11 @@
-[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'DELETE /api/v1/comments/:id'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-Dit API-eindpunt biedt de mogelijkheid om een reactie te verwijderen.
+Dit API-endpoint biedt de mogelijkheid om een reactie te verwijderen.
 
 Opmerkingen:
 
-- Deze API kan de reactie-widget "live" bijwerken indien gewenst (dit verhoogt `creditsCost` van `1` naar `2`).
-- Deze API zal alle onderliggende reacties verwijderen.
+- Deze API kan de reactie-widget desgewenst "live" bijwerken (dit verhoogt `creditsCost` van `1` naar `2`).
+- Deze API verwijdert alle onderliggende reacties.
 - Als de doelreactie is vergrendeld (`isLocked: true`), wordt het verzoek afgewezen met `code: 'locked'`. Ontgrendel eerst de reactie en verwijder deze daarna.
 
 [inline-code-attrs-start title = 'Comment DELETE cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
@@ -21,21 +21,21 @@ curl --request DELETE \
 interface CommentDeleteQueryParams {
     tenantId: string
     API_KEY: string
-	/** De gebruiker die de update uitvoert. Kan, indien gewenst, worden gebruikt om te controleren of deze de reactie kan verwijderen.  **/
+	/** De gebruiker die de update uitvoert. Kan desgewenst worden gebruikt om te controleren of deze de reactie mag verwijderen.  **/
     contextUserId?: string
-	/** Of de reactie "live" moet worden verwijderd voor gebruikers die instanties van de reactie-widget met dezelfde urlId bekijken. OPMERKING: Verdubbelt de credits-kost van 1 naar 2. **/
+	/** Of de reactie "live" moet worden verwijderd voor gebruikers die instanties van de reactie-widget met dezelfde urlId bekijken. LET OP: Verdubbelt de creditkosten van 1 naar 2. **/
     isLive?: 'true' | 'false'
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Comment DELETE Responsstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Comment DELETE Antwoordstructuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface CommentDeleteResponse {
     status: 'success' | 'failed'
-    /** Opgenomen bij mislukking. **/
+    /** Inbegrepen bij fout. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'missing-id' | 'not-found' | 'locked'
-    /** Opgenomen bij mislukking. **/
+    /** Inbegrepen bij fout. **/
     reason?: string
 }
 [inline-code-end]

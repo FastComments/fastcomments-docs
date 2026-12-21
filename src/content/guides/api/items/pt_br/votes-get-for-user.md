@@ -1,26 +1,29 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Permite buscar votos deixados por um usuário em um determinado `urlId`. Recebe um `userId` que pode ser qualquer usuário do FastComments.com ou `SSO User`.
 
-Isto é útil se você quiser mostrar se um usuário votou em um comentário. Ao buscar comentários, simplesmente chame esta API ao mesmo tempo para o usuário com o mesmo `urlId`.
+O custo é baseado no número de votos retornados, custando `1 crédito por 1000` votos retornados, com um mínimo de `1`.
 
-Se você estiver usando votação anônima, então deverá passar `anonUserId` em vez disso.
+Isso é útil se você quiser mostrar se um usuário votou em um comentário. Ao buscar comentários, basta chamar esta API ao mesmo tempo para o usuário com o
+mesmo `urlId`.
 
-[inline-code-attrs-start title = 'Exemplo cURL: Votos para Usuário'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+Se você estiver usando votação anônima, deverá passar `anonUserId` em vez disso.
+
+[inline-code-attrs-start title = 'Exemplo de cURL de Votos Por Usuário'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&userId=some-user-id'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Exemplo cURL: Votos para Usuário Anônimo'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Exemplo de cURL de Votos Por Usuário Anônimo'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request GET \
   --url 'https://fastcomments.com/api/v1/votes/for-user?tenantId=demo&API_KEY=DEMO_API_SECRET&urlId=test&anonUserId=some-user-id'
 [inline-code-end]
 
-Observe que votos anônimos aparecerão na lista `appliedAuthorizedVotes`. Eles são considerados autorizados pois foram criados via a API com uma API key.
+Observe que votos anônimos aparecerão na lista `appliedAuthorizedVotes`. Eles são considerados autorizados, pois foram criados via API com uma chave de API.
 
-[inline-code-attrs-start title = 'Estrutura da Requisição: Votos para Usuário'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da Requisição de Votos Por Usuário'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserRequestQueryParams {
     tenantId: string
@@ -31,7 +34,7 @@ interface VotesForUserRequestQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Estrutura da Resposta: Votos para Usuário'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Estrutura da Resposta de Votos Por Usuário'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface VotesForUserResponse {
     status: 'success' | 'failed'

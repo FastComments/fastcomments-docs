@@ -1,7 +1,6 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-נתיב זה מחזיר עד 100 אובייקטי `QuestionConfig` בכל פעם, מעומדים. העלות היא 1 לכל 100 אובייקטים. הם
-ממוינים לפי טקסט השאלה בסדר עולה (שדה `question`).
+מסלול זה מחזיר עד 1000 אובייקטי `QuestionConfig` בכל פעם, בעימוד (pagination). העלות היא 1 עבור כל 100 אובייקטים. הם ממוינים לפי טקסט השאלה בסדר עולה (שדה `question`).
 
 [inline-code-attrs-start title = 'דוגמת QuestionConfig'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -14,18 +13,18 @@ curl --request GET \
 interface QuestionConfigRequestByIdQueryParams {
     tenantId: string
     API_KEY: string
-    /** For pagination. Starts at 0. **/
+    /** לצורך עימוד. מתחיל מ-0. **/
     skip?: number
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'מבנה תגובת QuestionConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה תשובת QuestionConfig'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface QuestionConfigByIdResponse {
     status: 'success' | 'failed'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key'
-    /** Included on failure. **/
+    /** נכלל במקרה של כישלון. **/
     reason?: string
     questionConfigs: QuestionConfig[]
 }
