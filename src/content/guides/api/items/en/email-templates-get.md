@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'EmailTemplate'; route = 'GET /api/v1/email-templates'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This API uses pagination, provided by the `page` query parameter. EmailTemplates are returned in pages of `100`, ordered by `createdAt` and then `id`.
+
+The cost is based on the number of email templates returned, costing `1 credit per 10` email templates returned, with a minimum of `1`.
 
 [inline-code-attrs-start title = 'EmailTemplate cURL Example'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

@@ -1,7 +1,11 @@
-[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/comments'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Comment'; route = 'GET /api/v1/comments'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This API is used to get comments for displaying to a user. For example, it automatically filters
 out unapproved or spam comments.
+
+The cost is based on the number of comments returned, costing `1 credit per 30` comments returned, with a minimum of `1`.
+Requests without a `urlId`, `userId`, or `hashTag` search your entire tenant and cost `10x` as much. For example, fetching 150 comments
+costs `5` credits with a `urlId`, and `50` credits with only a `fromDate`.
 
 ### Pagination
 
@@ -129,6 +133,10 @@ interface CommentsRequestQueryParams {
     userId?: string
     /** Use this to search by hashtag. To drill down to the intersection of multiple hashtags, do &hashTag=a&hashTag=b. **/
     hashTag?: string
+    /** Only return comments with a date at or after this time, in milliseconds since epoch. Without urlId, userId, or hashTag the credit cost is 10x. **/
+    fromDate?: number
+    /** Only return comments with a date at or before this time, in milliseconds since epoch. Without urlId, userId, or hashTag the credit cost is 10x. **/
+    toDate?: number
     /** The sort direction. Default is MR (Most Relevant). Other options are OF (Oldest First) and NF (Newest First). **/
     direction?: 'MR' | 'OF' | 'NF'
     /** Precalculated Pagination: The page to fetch, starting with 0. Pass -1 for all comments (up to 250). **/

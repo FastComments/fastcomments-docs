@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'FeedPost'; route = 'GET /api/v1/feed-posts'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Fetches posts in a feed, newest first. Pagination is cursor based: pass the `id` of the last post you received as
 `afterId` to get the next page.

@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'SSOUser'; route = 'GET /api/v1/sso-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This route returns SSO Users in pages of `100`. Pagination is provided by the `skip` parameter. Users are sorted by their `signUpDate` and `id`.
+
+The cost is based on the number of SSO users returned, costing `1 credit per 30` SSO users returned, with a minimum of `1`.
 
 [inline-code-attrs-start title = 'SSOUsers cURL Example'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]

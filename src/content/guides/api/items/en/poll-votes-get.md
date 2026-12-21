@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'PollVote'; route = 'GET /api/v1/poll-votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Lists the individual votes behind one poll's counts, oldest first. One credit per 100 votes returned.
 

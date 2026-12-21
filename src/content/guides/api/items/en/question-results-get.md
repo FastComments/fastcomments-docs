@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionResults'; route = 'GET /api/v1/question-results'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This route returns up to 1000 `QuestionResults` objects at a time, paginated. The cost is 1 per every 100 objects. They are
 sorted by `createdAt`, ascending. You can filter by various parameters.

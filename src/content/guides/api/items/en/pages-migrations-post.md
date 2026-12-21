@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This route moves comments and pages from one `urlId` or domain to another, the same as the [Domain Migration tool](/guide-migrations.html#migrating-domains) in the dashboard. Up to 100 migrations can be sent per request. They run in the order given, so `a` to `b` followed by `b` to `c` works.
 

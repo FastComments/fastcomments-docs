@@ -1,6 +1,6 @@
-[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'QuestionConfig'; route = 'GET /api/v1/question-configs'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
-This route returns up to 100 `QuestionConfig` objects at a time, paginated. The cost is 1 per every 100 objects. They are
+This route returns up to 1000 `QuestionConfig` objects at a time, paginated. The cost is 1 per every 100 objects. They are
 sorted by question text ascending (`question` field).
 
 [inline-code-attrs-start title = 'QuestionConfig Example'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]

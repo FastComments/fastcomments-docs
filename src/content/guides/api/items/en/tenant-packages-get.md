@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantPackage'; route = 'GET /api/v1/tenant-packages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This API uses pagination, provided by the `skip` query parameter. TenantPackages are returned in pages of `100`, ordered by `createdAt` and `id`.
 

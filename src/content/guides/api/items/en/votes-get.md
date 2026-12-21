@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Votes must be fetched by `urlId`.
+
+The cost is based on the number of votes returned, costing `1 credit per 1000` votes returned, with a minimum of `1`.
 
 ### Types of Votes
 

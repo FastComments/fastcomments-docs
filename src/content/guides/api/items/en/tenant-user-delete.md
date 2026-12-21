@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'DELETE /api/v1/tenant-users/:id'; creditsCost = 5; creditsVary = true; api-resource-header-end]
 
 This route provides the removal of a `TenantUser` by id.
 
@@ -6,7 +6,7 @@ Deleting the user's comments is possible via the `deleteComments` query paramete
 
 1. All the user's comments will be deleted live.
 2. All __child__ (now orphan) comments will be deleted or anonymized based on each comment's associated page configuration. For example if thread deletion mode is "anonymize", then replies will remain, and the user's comments will be anonymized. This only applies when `commentDeleteMode` is `Remove` (the default value).
-3. The `creditsCost` becomes `2`.
+3. The `creditsCost` becomes `10`.
 
 ### Anonymized Comments
 

@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Aggregate'; route = 'GET /api/v1/aggregate'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This API Aggregates documents by grouping them (if groupBy is provided) and applying multiple operations.
 Different operations (e.g. sum, countDistinct, avg, etc.) are supported.

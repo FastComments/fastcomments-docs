@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Moderator'; route = 'GET /api/v1/moderators'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This API uses pagination, provided by the `skip` query parameter. Moderators are returned in pages of `100`, ordered by `createdAt` and `id`.
 

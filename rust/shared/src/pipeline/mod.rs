@@ -65,6 +65,31 @@ pub(crate) fn render_related_parameter(config_source: &str) -> anyhow::Result<St
     ))
 }
 
+/// Emit the `<div class="api-resource-header">…</div>` HTML shown above
+/// every API endpoint. Both pipelines call through here so the search
+/// index and the site can't disagree on what an endpoint costs.
+pub(crate) fn render_api_resource_header(config_source: &str) -> anyhow::Result<String> {
+    use crate::markers::qjs;
+    use crate::sidecar::MarkerKind;
+    let parsed = qjs::eval_marker_sync(MarkerKind::ApiResourceHeader, config_source)
+        .map_err(|e| anyhow::anyhow!("eval api-resource-header config: {e}"))?;
+    let name = parsed.get("name").and_then(|v| v.as_str()).unwrap_or("");
+    let route = parsed.get("route").and_then(|v| v.as_str()).unwrap_or("");
+    let credits = parsed.get("creditsCost").and_then(|v| v.as_i64()).unwrap_or(0);
+    // `creditsVary = true` marks creditsCost as a starting price, for endpoints
+    // whose cost depends on the options passed or the number of results.
+    let credits_vary = parsed.get("creditsVary").and_then(|v| v.as_bool()).unwrap_or(false);
+    let mut credits_str = format_with_commas(credits);
+    if credits_vary {
+        credits_str.push_str("+ (varies)");
+    }
+    Ok(format!(
+        "<div class=\"api-resource-header\">Resource: <span>{name}</span> <span class=\"as\">as</span> <span>{route}</span> Credit Cost: <span>{credits_str}</span></div>",
+        name = html_escape::encode_text(name),
+        route = html_escape::encode_text(route),
+    ))
+}
+
 /// Format an integer with thousands separators (`10000 -> "10,000"`).
 /// Used by the code-example marker for `[creditsThisMonth]` text
 /// substitution — both pipelines need it because the marker
@@ -179,6 +204,29 @@ where
     }
     out.push_str(&input[cursor..]);
     Ok(out)
+}
+
+#[cfg(test)]
+mod api_resource_header_tests {
+    use super::*;
+
+    #[test]
+    fn fixed_cost_is_a_plain_number() {
+        let html = render_api_resource_header("name = 'X'; route = 'GET /a'; creditsCost = 1000;").unwrap();
+        assert!(html.ends_with("Credit Cost: <span>1,000</span></div>"), "{html}");
+    }
+
+    #[test]
+    fn varying_cost_is_labelled() {
+        let html = render_api_resource_header("name = 'X'; route = 'GET /a'; creditsCost = 1; creditsVary = true;").unwrap();
+        assert!(html.ends_with("Credit Cost: <span>1+ (varies)</span></div>"), "{html}");
+    }
+
+    #[test]
+    fn credits_vary_false_is_a_fixed_cost() {
+        let html = render_api_resource_header("name = 'X'; route = 'GET /a'; creditsCost = 2; creditsVary = false;").unwrap();
+        assert!(html.ends_with("Credit Cost: <span>2</span></div>"), "{html}");
+    }
 }
 
 #[cfg(test)]

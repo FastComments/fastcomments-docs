@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Vote'; route = 'GET /api/v1/votes/for-user'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 Allows fetching votes left by a user on a given `urlId`. Takes a `userId` which can be any FastComments.com or `SSO User`.
+
+The cost is based on the number of votes returned, costing `1 credit per 1000` votes returned, with a minimum of `1`.
 
 This is useful if you want to show if a user has voted on a comment. When fetching comments, simply call this API at the same time for the user with the
 same `urlId`.

@@ -1,6 +1,8 @@
-[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 10; api-resource-header-end]
+[api-resource-header-start name = 'Page'; route = 'GET /api/v1/pages'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 You can currently only fetch all pages (or a single page via `/by-url-id`) associated with your account. If you'd like more fine-grained searching, [reach out to us](https://fastcomments.com/auth/my-account/help). 
+
+The cost is based on the number of pages returned, costing `1 credit per 1000` pages returned, with a minimum of `1`.
 
 This endpoint returns every page in one response, with no pagination. If you need comment counts for many pages, for example to show them on an article list, use the
 [bulk comment count endpoint](/guide-comment-count-widgets.html#comment-count-apis) instead: it returns the counts for up to 2,000 `urlId` values in one call and uses no API credits.

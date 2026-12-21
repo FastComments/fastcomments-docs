@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'Page Migrations'; route = 'POST /api/v1/pages/migrations/:undoId/undo'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This route reverses every migration from one [`POST /api/v1/pages/migrations`](#pages-migrations-post) job. Get the `undoId` from the finished migration job with [`GET /api/v1/batch-jobs/:id`](#batch-job-get-by-id). An `undoId` can be used for 90 days, and only once.
 

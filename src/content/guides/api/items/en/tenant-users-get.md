@@ -1,4 +1,4 @@
-[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; api-resource-header-end]
+[api-resource-header-start name = 'TenantUser'; route = 'GET /api/v1/tenant-users'; creditsCost = 1; creditsVary = true; api-resource-header-end]
 
 This API uses pagination, provided by the `skip` query parameter. TenantUsers are returned in pages of `100`, ordered by `signUpDate`, `username` and `id`.
 

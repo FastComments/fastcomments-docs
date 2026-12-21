@@ -568,23 +568,7 @@ use super::marker_names::{API_RES_END, API_RES_START, RELATED_PARAM_END, RELATED
 
 async fn expand_api_resource_header(input: &str) -> Result<String> {
     super::rewrite_blocks_sync(input, API_RES_START, API_RES_END, |config_source| {
-        let parsed = qjs::eval_marker_sync(MarkerKind::ApiResourceHeader, config_source)
-            .context("eval api-resource-header config")?;
-        let name = parsed.get("name").and_then(|v| v.as_str()).unwrap_or("");
-        let route = parsed.get("route").and_then(|v| v.as_str()).unwrap_or("");
-        let credits = parsed
-            .get("creditsCost")
-            .and_then(|v| v.as_i64())
-            .unwrap_or(0);
-        // Number(x).toLocaleString() with en-US default produces "10,000".
-        let credits_str = format_with_commas(credits);
-        // Mirrors src/api-resource-header-generator.js:7.
-        Ok(format!(
-            "<div class=\"api-resource-header\">Resource: <span>{name}</span> <span class=\"as\">as</span> <span>{route}</span> Credit Cost: <span>{credits_str}</span></div>",
-            name = html_escape::encode_text(name),
-            route = html_escape::encode_text(route),
-            credits_str = credits_str,
-        ))
+        super::render_api_resource_header(config_source)
     })
 }
 
@@ -594,6 +578,7 @@ async fn expand_related_parameter(input: &str) -> Result<String> {
     })
 }
 
+#[cfg(test)]
 use super::format_with_commas;
 
 // ------------------------------------------------------------------
