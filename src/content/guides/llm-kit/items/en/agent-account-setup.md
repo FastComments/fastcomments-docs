@@ -6,7 +6,7 @@ A coding agent such as Claude Code, Cursor, or an MCP-based assistant can set up
 2. The agent gives you the claim link. Open it in your browser, log in or create a login, and confirm the claim. The account is then yours: you manage it, its billing, and its API keys from the dashboard. The page lists the API key the agent holds so you can revoke it if you no longer want the agent, or whoever runs it, to have access.
 3. If nobody opens the claim link within 72 hours, the account and its key are deleted. Ask the agent to create a new one.
 
-Until it is claimed, the account has the same limits as a normal free trial.
+Until it is claimed, the account has the same limits as a normal free trial, except for API credits: it gets 5,000 a month.
 
 ### If you already have an account
 

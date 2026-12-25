@@ -2,7 +2,7 @@ Every new account starts with a 30 day free trial. No card is needed to start, a
 
 ### Trial Limits
 
-While your account has no valid billing info, trial limits apply regardless of which plan you have picked. They are lower than any paid plan, for example a few hundred comments and a handful of team members, moderators, and sites. You can see the exact numbers, and how close you are to them, on the [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing) page. If you hit a limit the widget shows `This FastComments.com account has exceeded its limits.`
+While your account has no valid billing info, trial limits apply regardless of which plan you have picked, for example a few hundred comments a month. API credits are the exception: you get the monthly API credits of the plan you picked, up to 50,000. You can see the exact numbers, and how close you are to them, on the [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing) page. If you hit a limit the widget shows `This FastComments.com account has exceeded its limits.`
 
 Saving a payment method on the [Billing Info](https://fastcomments.com/auth/my-account/billing-info) page removes the trial limits right away and applies the limits of the plan you chose. If you need the trial limits lifted before you decide, [contact support](https://fastcomments.com/auth/my-account/help).
 
@@ -18,8 +18,8 @@ About halfway through the trial, users with the `Billing Admin` permission get a
 
 Nothing is charged automatically at the end of the trial, because there is no card on file. Instead:
 
-- For the first thirty days after the trial, the widget keeps working. Site administrators see a notice in the widget that billing info is out of date and comments will be hidden after sixty days. Visitors do not see it.
-- After that, comments are hidden and visitors see `This FastComments account's billing information is more than sixty days out of date.`
+- For the first thirty days after the trial, the widget keeps working and your API credits stay the same. Site administrators see a notice in the widget that billing info is out of date and comments will be hidden after sixty days. Visitors do not see it.
+- After that, comments are hidden and visitors see `This FastComments account's billing information is more than sixty days out of date.` API credits drop to 500 a month.
 
 Adding a payment method on the [Billing Info](https://fastcomments.com/auth/my-account/billing-info) page fixes both immediately. Your data is kept, so nothing is lost by waiting.
 
