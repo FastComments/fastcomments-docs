@@ -1,3 +1,1 @@
-FastComments obsługuje uwierzytelnianie SAML 2.0 dla klientów korzystających z planów Flex i Pro. SAML umożliwia bezpieczne logowanie jednokrotne (SSO) 
-za pośrednictwem dostawcy tożsamości Twojej organizacji, pozwalając użytkownikom uzyskać dostęp do FastComments przy użyciu ich istniejących służbowych poświadczeń. 
-Ten przewodnik obejmuje konfigurację, ustawienia i rozwiązywanie problemów związanych z uwierzytelnianiem SAML.
+FastComments obsługuje uwierzytelnianie SAML 2.0 dla klientów w planach Flex, Pro i Unlimited. SAML umożliwia bezpieczne uwierzytelnianie z pojedynczym logowaniem (SSO) za pośrednictwem dostawcy tożsamości Twojej organizacji, pozwalając użytkownikom na dostęp do FastComments przy użyciu ich istniejących firmowych poświadczeń. Ten przewodnik obejmuje konfigurację, ustawienia i rozwiązywanie problemów z uwierzytelnianiem SAML.

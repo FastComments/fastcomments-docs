@@ -1,29 +1,31 @@
-Du ændrer abonnement fra siden [Billing Info](https://fastcomments.com/auth/my-account/billing-info). Du behøver aldrig at oprette en ny konto for at skifte abonnement, og dine kommentarer, brugere og konfiguration forbliver præcis som de er.
+Du ændrer planer fra siden [Billing Info](https://fastcomments.com/auth/my-account/billing-info). Du behøver aldrig at oprette en ny konto for at skifte plan, og dine kommentarer, brugere og konfiguration forbliver præcis, som de er.
 
-### Mellem faste abonnementer, eller fra månedlig til årlig betaling
+### Mellem faste planer, eller fra månedlig til årlig
 
-På et fast abonnement viser siden Billing Info abonnementsvælgeren. Vælg `Pay Monthly` eller `Pay Annually`, vælg det abonnement, du ønsker, indtast dine kortoplysninger igen, og bekræft.
+På en fast plan viser Billing Info-siden planvælgeren. Vælg `Pay Monthly` eller `Pay Annually`, vælg den plan, du ønsker, indtast dine kortoplysninger igen, og send.
 
-Ændringen fordeles pro rata af Stripe og anvendes med det samme: du krediteres for den ubrugte del af din nuværende periode, opkræves for resten af perioden på det nye abonnement, og den resulterende faktura trækkes straks fra dit kort. Hvis din bank beder dig bekræfte betalingen, ændres dit abonnement først, når bekræftelsen er gennemført. En mislykket betaling efterlader dit abonnement uændret.
+Hvis din konto blev oprettet, før `FastComments Unlimited` blev tilbudt, er den ikke i planvælgeren. [Kontakt supporten](https://fastcomments.com/auth/my-account/help), så skifter vi den for dig.
 
-Et abonnement vises som `Unavailable`, når dit forbrug i denne måned allerede overstiger en af dets grænser. Klik på spørgsmålstegnet ved siden af for at se, hvilken grænse det gælder.
+Ændringen fordeles pro rata af Stripe og anvendes straks: du krediteres for den ubrugte del af din nuværende periode, opkræves for resten af perioden på den nye plan, og den resulterende faktura trækkes straks fra dit kort. Hvis din bank beder dig bekræfte betalingen, ændres din plan først, når bekræftelsen er gennemført. En mislykket betaling efterlader din plan, som den var.
+
+En plan vises som `Unavailable`, når dit forbrug i denne måned allerede overstiger en af dens grænser. Klik på spørgsmålstegnet ved siden af for at se, hvilken grænse det drejer sig om.
 
 ### Skift til Flex
 
-Vælg `Flex` i abonnementsvælgeren og gem dine faktureringsoplysninger. Der opkræves intet på dette tidspunkt. Dit faste abonnement ophører straks, og forbrug faktureres herefter ved månedens udgang, som beskrevet i [When You Are Charged](#when-you-are-charged).
+Vælg `Flex` i planvælgeren og gem dine faktureringsoplysninger. Der trækkes intet på det tidspunkt. Dit faste abonnement ophører straks, og forbruget faktureres herefter ved månedens udgang, som beskrevet i [When You Are Charged](#when-you-are-charged).
 
-Eventuel resterende tid på et fast abonnement, du allerede har betalt for, refunderes ikke automatisk. Hvis du har forudbetalt et år og ønsker at skifte til Flex, så [kontakt support](https://fastcomments.com/auth/my-account/help) først, så restbeløbet kan blive afklaret.
+Eventuel resterende tid på en fast plan, du allerede har betalt for, refunderes ikke automatisk. Hvis du har forudbetalt et år og ønsker at skifte til Flex, så [kontakt supporten](https://fastcomments.com/auth/my-account/help) først, så restbeløbet kan blive ordnet.
 
-### Skift fra Flex til et fast abonnement
+### Skift fra Flex til en fast plan
 
-Flex-konti kan ikke se abonnementsvælgeren. Sammenlign de [faste prisabonnementer](https://fastcomments.com/traffic-pricing?show-all=true), og [kontakt derefter support](https://fastcomments.com/auth/my-account/help), så skifter vi det for dig.
+Flex-konti kan ikke se planvælgeren. Sammenlign de [faste prisplaner](https://fastcomments.com/traffic-pricing?show-all=true), og [kontakt derefter supporten](https://fastcomments.com/auth/my-account/help), så skifter vi den for dig.
 
-### Grænser for faste abonnementer
+### Grænser for faste planer
 
-Faste abonnementer inkluderer en månedlig kvote for sideindlæsninger, kommentarer, API-kreditter og så videre, samt grænser for antal websteder, teammedlemmer og moderatorer. De månedlige kvoter nulstilles ved starten af hver kalendermåned (UTC). Kommentarer tælles, når de indsendes, så en kommentar, du senere sletter, tæller stadig med i den pågældende måned.
+Faste planer inkluderer en månedlig kvote for sideindlæsninger, kommentarer, API-credits osv. samt grænser for antal websteder, teammedlemmer og moderatorer. De månedlige kvoter nulstilles ved starten af hver kalendermåned (UTC). Kommentarer tælles, når de indsendes, så en kommentar, du senere sletter, tælles stadig med i den pågældende måned.
 
-Når en kvote er brugt op, viser widgetten `This FastComments.com account has exceeded its limits.` indtil måneden skifter. For at fortsætte kan du skifte til et større abonnement eller til Flex, som ikke har faste grænser. Siden [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing) viser, hvor meget af hver kvote du har brugt.
+Når en kvote er brugt op, viser widgetten `This FastComments.com account has exceeded its limits.` indtil måneden skifter. For at fortsætte kan du skifte til en større plan eller til Flex, som ikke har faste grænser. Siden [Billing Analytics](https://fastcomments.com/auth/my-account/analytics/billing) viser, hvor meget af hver kvote du har brugt.
 
 ### Skræddersyet prissætning
 
-Større fællesskaber, bureauer og konti med usædvanlige forbrugsmønstre (f.eks. mange SSO-brugere, der sjældent kommenterer) kan anmode om en skræddersyet pakke eller en aftale med fast pris. [Kontakt support](https://fastcomments.com/auth/my-account/help) med dit forventede forbrug.
+Større communities, bureauer og konti med usædvanlige forbrugsmønstre (f.eks. mange SSO-brugere, der sjældent kommenterer) kan anmode om en skræddersyet pakke eller en aftale med fast pris. [Kontakt supporten](https://fastcomments.com/auth/my-account/help) med dit forventede forbrug.

@@ -1,1 +1,1 @@
-FastCommentsのLTI 1.3統合は、FlexプランとProプラン、およびPlusプランとBusinessプランに追加料金なしで含まれています。Dynamic Registrationを含む、IMS LTI 1.3 Advantage仕様をサポートするすべてのLMSで動作します。
+FastCommentsのLTI 1.3統合は、Flex、Pro、Unlimitedプラン、およびPlus、Businessプランに追加料金なしで含まれています。Dynamic Registrationを含む、IMS LTI 1.3 Advantage仕様をサポートするすべてのLMSで動作します。

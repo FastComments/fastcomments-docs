@@ -4,7 +4,7 @@ La configurazione dell'autenticazione SAML in FastComments richiede sia la confi
 
 Prima di configurare SAML, assicurati di avere:
 
-- Un piano FastComments Flex o Pro (SAML non è disponibile sul piano Creators)
+- Un piano FastComments Flex, Pro o Unlimited (SAML non è disponibile sul piano Creators)
 - Accesso amministrativo al tuo account FastComments
 - Accesso amministrativo al tuo identity provider
 - I metadati SAML o le informazioni sul certificato del tuo IdP
@@ -16,7 +16,7 @@ Prima di configurare SAML, assicurati di avere:
 3. Fai clic sul pulsante **SAML Config**
 
 Se non vedi il pulsante SAML Config, verifica che:
-- Il tuo account abbia il pacchetto richiesto (Flex o Pro)
+- Il tuo account abbia il pacchetto richiesto (Flex, Pro o Unlimited)
 - Tu abbia permessi amministrativi
 - Il tuo utente abbia i ruoli API Admin o Admin Admin
 
@@ -24,7 +24,7 @@ Se non vedi il pulsante SAML Config, verifica che:
 
 #### Abilitare l'autenticazione SAML
 
-1. Spunta la casella **Enable SAML Authentication**
+1. Spunta la casella di controllo **Enable SAML Authentication**
 2. Questo attiva SAML per il tuo tenant e rende disponibili i campi di configurazione
 
 #### Campi obbligatori
@@ -57,18 +57,18 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 #### Impostazioni di sicurezza
 
 **Signature Algorithm**
-- Predefinito: SHA-256 (consigliato)
+- Impostato di default su SHA-256 (consigliato)
 - Opzioni: SHA-1, SHA-256, SHA-512
 - Deve corrispondere alla configurazione del tuo IdP
 
 **Digest Algorithm**
-- Predefinito: SHA-256 (consigliato)
+- Impostato di default su SHA-256 (consigliato)
 - Utilizzato per il calcolo del digest nelle risposte SAML
 - Deve corrispondere alla configurazione del tuo IdP
 
 **Name ID Format**
-- Predefinito: formato Email Address
-- Determina come vengono formattati gli identificatori utente
+- Impostato di default sul formato Email Address
+- Determina come vengono formattati gli identificatori degli utenti
 - Opzioni comuni: Email Address, Persistent, Transient
 
 #### Crittografia (opzionale)
@@ -80,10 +80,10 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 ### Salvataggio della configurazione
 
-1. Controlla tutte le impostazioni per verificarne l'accuratezza
+1. Verifica che tutte le impostazioni siano corrette
 2. Fai clic su **Save SAML Configuration**
 3. Il sistema validerà la tua configurazione
-4. Se l'operazione riesce, vedrai un messaggio di conferma
+4. In caso di successo, vedrai un messaggio di conferma
 
 ### Prossimi passi
 
@@ -91,6 +91,6 @@ Dopo aver salvato la configurazione SAML di FastComments:
 
 1. Configura il tuo identity provider utilizzando le informazioni del Service Provider
 2. Testa il flusso di autenticazione
-3. Configura ruoli e permessi utente in base alle necessità
+3. Imposta ruoli e permessi degli utenti secondo necessità
 
 Le informazioni del Service Provider necessarie per la configurazione del tuo IdP verranno visualizzate una volta abilitato SAML.

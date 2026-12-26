@@ -1,45 +1,45 @@
-有時 FastComments 必須向您的使用者發送電子郵件，尤其是當您未使用安全單一登入 (SSO) 時。
+有時 FastComments 必須寄送電子郵件給您的使用者，尤其是在您沒有使用 Secure SSO 的情況下。
 
-例如，當使用者首次發表評論時，需要驗證其帳號或活動。FastComments 也會在有人回覆他們的評論時發送通知。
+例如，當使用者首次留言時驗證其帳號或活動。FastComments 也會在他們的留言收到回覆時發送通知。
 
-當 FastComments 向您的使用者發送電子郵件時，我們會使用預設的寄件者名稱與電子郵件，分別為 `FastComments Robot` 與 `noreply@fastcomments.com`。
+當 FastComments 寄送電子郵件給您的使用者時，我們會使用預設的寄件者名稱與電子郵件:`FastComments Robot` 和 `noreply@fastcomments.com`。
 
-我們也會在這些電子郵件的頁腳使用我們自己的標誌。
+我們也會在這些電子郵件的頁尾使用我們自己的標誌。
 
-如果您使用 FastComments Flex 或 Pro，所有這些設定都可以透過「我的網域」頁面以每個網域為單位進行自訂：
+如果您使用 FastComments Flex、Pro 或 Unlimited 版本，這些都可以透過「My Domains 頁面」針對每個網域進行自訂：
 
-[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='每個網域的電子郵件設定表單，包含寄件者名稱、寄件者電子郵件與上傳標誌欄位'; title='自訂寄件者名稱、電子郵件與標誌' app-screenshot-end]
+[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='可自訂寄件者名稱、寄件者電子郵件與標誌上傳欄位的每網域電子郵件設定表單'; title='自訂寄件者名稱、電子郵件與標誌' app-screenshot-end]
 
-在自訂電子郵件中顯示的標誌時，請確保您上傳的尺寸與您希望在電子郵件頁腳顯示的尺寸相同。
+自訂電子郵件中顯示的標誌時，請確保您上傳的尺寸與您希望在電子郵件頁尾顯示的尺寸相同。
 
 ### 自訂 `From Domain` 時
 
-如果您自訂 `From Domain`，電子郵件服務提供者與客戶端需要知道 FastComments 已獲授權代表您發送電子郵件。否則，僅定義 `From Domain` 而未遵循以下步驟，可能會導致電子郵件被歸類為垃圾郵件。
+如果您自訂了 `From Domain`,電子郵件供應商與用戶端需要知道 FastComments 已獲授權代表您寄送電子郵件。否則，設定了 `From Domain` 卻未遵循以下步驟，很可能會導致電子郵件進入垃圾郵件資料夾。
 
 #### 1. 設定 SPF
 
-為了讓 FastComments 能以您的網域安全地發送電子郵件，請確保您新增允許我們發送的 SPF 記錄。
+若要允許 FastComments 以您的網域安全地寄送電子郵件，請確保您新增了一條允許我們這樣做的 SPF 記錄。
 
-確保有 SPF 記錄允許 `mail.fastcomments.com` 與 `sib.fastcomments.com` 以您的網域發送郵件。
+請確保有 SPF 記錄允許 `mail.fastcomments.com` 和 `sib.fastcomments.com` 以您的網域寄送郵件。
 
-更多關於如何執行此操作的資訊請參考此處：https://mailtrap.io/blog/multiple-spf-records/
+關於如何執行此操作的更多資訊，請參閱：https://mailtrap.io/blog/multiple-spf-records/
 
 #### 2. 設定 DKIM
 
-除了 SPF，您還應該設定 DKIM。當您的 DNS 設定完成後，您可以在網域設定頁面點擊「Show Advanced」以顯示每個網域的 DKIM 設定。
+除了 SPF 之外，您還應該設定 DKIM。當您的 DNS 設定完成後，您可以在網域設定頁面點擊「Show Advanced」以顯示每個網域的 DKIM 設定。
 
-您也可以[呼叫 API](/guide-api.html#domain-config-structure) 來設定 DKIM 配置。
+您也可以[呼叫 API](/guide-api.html#domain-config-structure) 來設定 DKIM 設定。
 
 ### 取消訂閱連結
 
-使用 SSO 時，電子郵件與通知中的取消訂閱功能可透過[DomainConfigs API](/guide-api.html#domain-config-structure) 進行自訂。
+使用 SSO 時，電子郵件與通知中使用的取消訂閱功能可以[透過 DomainConfigs API](/guide-api.html#domain-config-structure) 進行自訂。
 
 ### 電子郵件連結混淆
 
-如果您網站的網域聲譽導致通知電子郵件被歸類為垃圾郵件，您可以將「檢視評論」按鈕導向 `fastcomments.com`，而非直接連結至您的頁面。郵箱服務提供者會根據目的地的聲譽對電子郵件正文中的每個連結進行評分，因此當您的網域被標記時，裸露的連結會提升垃圾郵件分數，無論您的發送設定多麼乾淨。
+如果您網站的網域信譽導致通知郵件落入垃圾郵件資料夾，您可以將「查看留言」按鈕改為透過 `fastcomments.com` 轉送，而不是直接連結到您的頁面。信箱供應商會根據目的地信譽對電子郵件內文中的每個連結進行評分，因此當您的網域被標記時，即使您的寄送設定再乾淨，裸連結仍會增加垃圾郵件分數。
 
-在「我的網域」頁面的「Show Advanced」下的「Email Link Obfuscation」區段中啟用此功能。此設定以每個網域為單位。
+您可以在 My Domains 頁面的「Show Advanced」下、「Email Link Obfuscation」區段中啟用此功能。此設定為每個網域獨立設定。
 
-啟用後，提及、回覆、新評論、已訂閱頁面、個人檔案評論與摘要電子郵件中的連結會被重新寫成短代碼，點擊後會重新導向至原始頁面。目的地綁定至您的租戶：重新導向僅會轉發至主機符合您已設定網域之一的 URL，且代碼會在 30 天後自動過期。
+啟用後，提及、回覆、新留言、訂閱頁面、個人資料留言以及摘要電子郵件中的連結會被改寫為短代碼，點擊後重新導向至原始頁面。目的地與您的租戶綁定：重新導向只會轉送至主機符合您已設定網域之一的 URL,且代碼會在 30 天後自動過期。
 
-點擊後的體驗不會改變。讀者仍會在您的頁面上看到已捲動至評論的位置。
+點擊後的體驗不變。讀者仍會到達您的頁面，並自動捲動至該留言的位置。

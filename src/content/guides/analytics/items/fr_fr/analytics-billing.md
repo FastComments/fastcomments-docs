@@ -12,11 +12,10 @@ Quelques exemples de métriques suivies :
 - Modérateurs
 - Domaines
 
-Pour les forfaits fixes (`Creators` et `Pro`, ainsi que `Mini`, `Plus` et `Business` pour les comptes qui les ont), ces métriques servent simplement de repère pour savoir si vous êtes proche des limites de votre compte ou si vous les avez atteintes.
+Pour les forfaits fixes (`Creators` et `Pro`, ainsi que `Mini`, `Plus` et `Business` pour les comptes qui en disposent), ces métriques servent simplement de repère pour savoir si vous êtes proche des limites de votre compte ou si vous les avez atteintes. Le forfait `Unlimited` n'a aucune limite, elles indiquent donc uniquement votre utilisation.
 
-Pour le forfait `Flex`, cette page affiche une répartition des coûts de l'utilisation actuelle pour la **prochaine** facture. Cela permet de comprendre facilement comment vous
-serez facturé avant que cela n'arrive. Vous pouvez consulter les factures passées dans [Historique de facturation](https://fastcomments.com/auth/my-account/billing-history). La façon dont chaque ligne est comptabilisée, et le moment où la facture est débitée, sont expliqués dans le [Guide de facturation](/guide-billing.html#how-flex-usage-is-measured).
+Pour le forfait `Flex`, cette page affichera une répartition des coûts de l'utilisation actuelle pour la **prochaine** facture. Cela permet de comprendre facilement comment vous serez facturé avant que cela n'arrive. Vous pouvez consulter les factures passées dans [Historique de facturation](https://fastcomments.com/auth/my-account/billing-history). La façon dont chaque ligne est comptabilisée, et le moment où la facture est débitée, sont expliqués dans le [Guide de facturation](/guide-billing.html#how-flex-usage-is-measured).
 
 Les métriques `Page Loads`, `API Credits` et `New Comments Stored` peuvent avoir jusqu'à une minute de retard. Les autres métriques sont en temps réel.
 
-Ces informations sont stockées sur une base mensuelle pendant un an, ou jusqu'à ce que vous supprimiez votre tenant, à des fins historiques, mais l'interface n'affichera que la période en cours.
+Ces informations sont stockées sur une base mensuelle pendant un an, ou jusqu'à ce que vous supprimiez votre tenant, à des fins d'historique, mais l'interface n'affichera que la période en cours.

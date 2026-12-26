@@ -8,7 +8,7 @@ Los plugins de spam que filtran el formulario nativo de comentarios de WordPress
 
 #### Comentarios importados desde WordPress
 
-La importación durante la configuración conserva el estado que tenía cada comentario en WordPress:
+La importación durante la configuración conserva el estado que cada comentario tenía en WordPress:
 
 - Los comentarios marcados como spam en WordPress se importan como spam y permanecen ocultos.
 - Los comentarios pendientes de moderación se importan como no aprobados y permanecen ocultos.
@@ -21,22 +21,22 @@ La detección de spam está habilitada por defecto y se ejecuta cuando se public
 El detector aprende de la moderación. Marcar un comentario como `Spam`, o marcar un comentario detectado como `Not Spam`, lo entrena. La configuración `Spam Filter` selecciona qué detector se utiliza:
 
 - `Naïve Bayes (Shared)`: un clasificador entrenado por todas las cuentas de FastComments.
-- `Naïve Bayes (Isolated)`: un clasificador entrenado únicamente por las acciones de moderación de tu cuenta.
-- `LLM`: un modelo de lenguaje grande. Esta opción está disponible en la facturación Flex y se factura por los tokens utilizados.
+- `Naïve Bayes (Isolated)`: un clasificador entrenado solo por las acciones de moderación de tu cuenta.
+- `LLM`: un modelo de lenguaje de gran tamaño. Esta opción está disponible en Flex, donde se factura por los tokens utilizados, y en Unlimited, donde está incluida.
 
-FastComments también mantiene un factor de confianza para cada comentarista del sitio, basado en factores como cuánto tiempo llevan comentando, cuántos comentarios tienen y si sus comentarios han sido fijados. El filtro de spam es menos estricto con los comentaristas que tienen un factor de confianza alto.
+FastComments también mantiene un factor de confianza para cada comentarista del sitio, basado en factores como cuánto tiempo llevan comentando, cuántos comentarios tienen y si sus comentarios han sido fijados. El filtro de spam es menos estricto con los comentaristas con un factor de confianza alto.
 
 Los detectores y el factor de confianza se describen en [Detección de spam](/guide-moderation.html#spam-detection).
 
 #### Configuración para alto volumen de spam
 
-Las siguientes configuraciones se encuentran en la página de [Configuración de moderación de comentarios](https://fastcomments.com/auth/my-account/moderate-comments/settings):
+Las siguientes configuraciones se encuentran en la página [Comment Moderation Settings](https://fastcomments.com/auth/my-account/moderate-comments/settings):
 
 - `Block Spam` rechaza un comentario que parece spam y pide al comentarista que lo modifique. El comentario no se guarda y no entra en la cola de moderación.
-- `How to Handle Repeat Comments` permite comentarios repetidos, los bloquea o los marca como spam y los retiene para moderación.
+- `How to Handle Repeat Comments` permite los comentarios repetidos, los bloquea o los marca como spam y los retiene para moderación.
 - `Only Auto Approve Verified Comments` oculta los comentarios de comentaristas que no han verificado su dirección de correo electrónico hasta que un moderador los apruebe.
-- `Automatically Remove Unverified Comments` elimina los comentarios que siguen sin verificar después de un período que elijas. Los comentarios sin verificar que un moderador aprobó se conservan.
-- `Automatically Send Profane Comments to Spam` oculta los comentarios que coinciden con la lista negra de palabras y los marca como spam, en lugar de ocultar las palabras coincidentes.
+- `Automatically Remove Unverified Comments` elimina los comentarios que siguen sin verificar después de un período que tú eliges. Los comentarios sin verificar que un moderador aprobó se conservan.
+- `Automatically Send Profane Comments to Spam` oculta los comentarios que coinciden con la lista negra de palabras y los marca como spam, en lugar de enmascarar las palabras coincidentes.
 
 #### Spam y la caché de página
 

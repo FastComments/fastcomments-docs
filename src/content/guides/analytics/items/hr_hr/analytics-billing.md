@@ -12,11 +12,11 @@ Neki primjeri metrika koje se prate:
 - Moderatori
 - Domene
 
-Za fiksne planove (`Creators` i `Pro`, te `Mini`, `Plus` i `Business` za račune koji ih imaju), ove metrike služe samo kao vodič da biste znali jeste li blizu ili ste dostigli ograničenja svog računa.
+Za fiksne planove (`Creators` i `Pro`, te `Mini`, `Plus` i `Business` za račune koji ih imaju), ove metrike služe samo kao vodič da biste znali jeste li blizu ili ste dostigli ograničenja svog računa. Plan `Unlimited` nema ograničenja, pa oni samo prikazuju vašu upotrebu.
 
-Za plan `Flex`, ova stranica prikazuje raščlambu troškova trenutne potrošnje za **sljedeću** fakturu. To olakšava razumijevanje kako ćete
+Za plan `Flex`, ova stranica prikazuje raščlambu troškova trenutne upotrebe za **sljedeću** fakturu. To olakšava razumijevanje kako ćete
 biti naplaćeni prije nego što se to dogodi. Prošle fakture možete vidjeti u [Povijesti naplate](https://fastcomments.com/auth/my-account/billing-history). Kako se svaki redak računa i kada se faktura naplaćuje, objašnjeno je u [Vodiču za naplatu](/guide-billing.html#how-flex-usage-is-measured).
 
 Metrike `Page Loads`, `API Credits` i `New Comments Stored` mogu biti zastarjele do jedne minute. Ostale metrike su u stvarnom vremenu.
 
-Ove informacije pohranjuju se mjesečno tijekom jedne godine, ili dok ne izbrišete svoj tenant, u povijesne svrhe, ali korisničko sučelje prikazuje samo tekuće razdoblje.
+Ove informacije pohranjuju se mjesečno tijekom jedne godine, ili dok ne izbrišete svoj tenant, u svrhu povijesnih podataka, ali korisničko sučelje prikazuje samo tekuće razdoblje.

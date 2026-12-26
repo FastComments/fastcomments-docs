@@ -1,48 +1,48 @@
-Soms moet FastComments e‑mails naar uw gebruikers sturen, vooral als u geen Secure SSO gebruikt.
+Soms moet FastComments e-mails sturen naar je gebruikers, vooral als je geen Secure SSO gebruikt.
 
-Voorbeelden hiervan zijn het verifiëren van hun account of activiteit wanneer ze voor de eerste keer een reactie plaatsen. FastComments
-stuurt hen ook meldingen voor antwoorden op hun reacties.
+Voorbeelden hiervan zijn het verifiëren van hun account of activiteit bij het plaatsen van een reactie voor de eerste keer. FastComments
+stuurt ze ook meldingen voor antwoorden op hun reacties.
 
-Wanneer FastComments e‑mails naar uw gebruikers stuurt, gebruiken we een standaard **From Name** en **From Email** van `FastComments Robot` en `noreply@fastcomments.com`.
+Wanneer FastComments e-mails stuurt naar je gebruikers, gebruiken we een standaard Afzendernaam en E-mailadres van `FastComments Robot` en `noreply@fastcomments.com`.
 
-We gebruiken ook ons eigen logo in de voettekst van deze e‑mails.
+We gebruiken ook ons eigen logo in de voettekst van deze e-mails.
 
-Als u FastComments Flex of Pro heeft, kan dit allemaal per domein worden aangepast via de **My Domains**‑pagina:
+Als je FastComments Flex, Pro of Unlimited hebt, kan dit allemaal aangepast worden per domein via de "My Domains pagina":
 
-[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='Per-domein e-mailinstellingen formulier met de velden Van Naam, Van E-mail en logo uploadvelden'; title='Aanpassen van Van Naam, E-mail en Logo' app-screenshot-end]
+[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='Formulier voor e-mailinstellingen per domein met de velden Afzendernaam, Afzender-e-mailadres en logo-upload'; title='Afzendernaam, e-mailadres en logo aanpassen' app-screenshot-end]
 
-Wanneer u het logo dat in e‑mails wordt weergegeven aanpast, zorg er dan voor dat de grootte die u uploadt dezelfde is als de grootte die u in de voettekst van de e‑mail wilt tonen.
+Bij het aanpassen van het logo dat in e-mails wordt getoond, zorg er dan voor dat de grootte die je uploadt dezelfde grootte is als die je wilt tonen in de voettekst van de e-mail.
 
 ### Bij het aanpassen van het `From Domain`
 
-Als u het `From Domain` aanpast, moeten e‑mailproviders en -clients weten dat FastComments gemachtigd is om e‑mails namens u te verzenden. Anders
-zal het definiëren van het `From Domain` zonder de onderstaande stappen waarschijnlijk resulteren in e‑mails die in spam terechtkomen.
+Als je het `From Domain` aanpast, moeten e-mailproviders en e-mailclients weten dat FastComments gemachtigd is om e-mails namens jou te versturen. Anders,
+kan het definiëren van het `From Domain` zonder de onderstaande stappen te volgen er waarschijnlijk toe leiden dat e-mails in de spam terechtkomen.
 
-#### 1. Instellen van SPF
+#### 1. SPF instellen
 
-Om FastComments veilig e‑mail te laten verzenden als uw domein, moet u een SPF‑record toevoegen dat ons dit toestaat.
+Om FastComments in staat te stellen veilig e-mail te versturen als jouw domein, zorg ervoor dat je een SPF-record toevoegt dat ons dit toestaat.
 
-Zorg ervoor dat er SPF‑records zijn die `mail.fastcomments.com` en `sib.fastcomments.com` toestaan e‑mail te verzenden als uw domein.
+Zorg ervoor dat er SPF-records zijn die `mail.fastcomments.com` en `sib.fastcomments.com` toestaan om e-mail te versturen als jouw domein.
 
-Meer informatie over hoe u dit doet vindt u hier: https://mailtrap.io/blog/multiple-spf-records/
+Meer informatie over hoe je dit doet vind je hier: https://mailtrap.io/blog/multiple-spf-records/
 
-#### 2. Instellen van DKIM
+#### 2. DKIM instellen
 
-Naast SPF moet u DKIM instellen. Zodra uw DNS‑configuratie klaar is, kunt u op **Show Advanced** klikken op de pagina met domeinconfiguraties
-om de DKIM‑instellingen per domein te bekijken.
+Naast SPF zou je DKIM moeten instellen. Zodra je DNS-configuratie gereed is, kun je op "Show Advanced" klikken op de domeinconfiguratiepagina
+om de DKIM-instellingen per domein te tonen.
 
-U kunt ook de [API aanroepen](/guide-api.html#domain-config-structure) om de DKIM‑configuratie in te stellen.
+Je kunt ook [de API aanroepen](/guide-api.html#domain-config-structure) om de DKIM-configuratie in te stellen.
 
-### Afmeldlinks
+### Uitschrijflinks
 
-Wanneer u SSO gebruikt, kunnen de afmeldfuncties die in e‑mails en meldingen worden gebruikt, worden aangepast [via de DomainConfigs API](/guide-api.html#domain-config-structure).
+Bij het gebruik van SSO kunnen de uitschrijffuncties die in e-mails en meldingen worden gebruikt aangepast worden [via de DomainConfigs API](/guide-api.html#domain-config-structure).
 
-### E‑mail linkobfuscatie
+### E-mail Link Obfuscation
 
-Als de reputatie van het domein van uw site ervoor zorgt dat meldings‑e‑mails in spam terechtkomen, kunt u de “view comment”‑knoppen via `fastcomments.com` laten verlopen in plaats van direct naar uw pagina te linken. Mailbox‑providers scoren elke link in de e‑mailtekst op basis van de reputatie van de bestemming, dus wanneer uw domein wordt gemarkeerd, dragen de directe links bij aan de spamscore, ongeacht hoe schoon uw verzendconfiguratie is.
+Als de domeinreputatie van je site ervoor zorgt dat meldingse-mails in de spam terechtkomen, kun je de "reactie bekijken"-knopen routeren via `fastcomments.com` in plaats van direct te linken naar je pagina. Mailboxproviders beoordelen elke link in de e-mailtekst op basis van de reputatie van de bestemming, dus wanneer jouw domein wordt gemarkeerd, dragen de kale links bij aan de spamscore, ongeacht hoe schoon je verzendconfiguratie is.
 
-Schakel dit in onder **Show Advanced** op de My Domains‑pagina, in de sectie **Email Link Obfuscation**. Deze instelling is per domein.
+Schakel dit in onder "Show Advanced" op de My Domains pagina, in de sectie "Email Link Obfuscation". De instelling is per domein.
 
-Wanneer ingeschakeld, worden links in vermeldingen, antwoorden, nieuwe reacties, abonnementspagina’s, profielreacties en digest‑e‑mails herschreven naar korte tokens die bij klikken naar de oorspronkelijke pagina omleiden. De bestemming is gebonden aan uw tenant: de omleiding werkt alleen naar URL’s waarvan de host overeenkomt met een van uw geconfigureerde domeinen, en tokens verlopen automatisch na 30 dagen.
+Wanneer ingeschakeld, worden links in vermeldings-, antwoord-, nieuwe-reactie-, subscribed-page-, profile-comment- en digest-e-mails herschreven naar korte tokens die bij klikken doorverwijzen naar de oorspronkelijke pagina. De bestemming is gekoppeld aan je tenant: de redirect stuurt alleen door naar URL's waarvan de host overeenkomt met een van je geconfigureerde domeinen, en tokens verlopen automatisch na 30 dagen.
 
-De door‑geklikte ervaring blijft ongewijzigd. Lezers komen nog steeds op uw pagina terecht met de reactie in beeld gescrold.
+De ervaring na het klikken is ongewijzigd. Lezers komen nog steeds op je pagina terecht met de reactie in beeld.

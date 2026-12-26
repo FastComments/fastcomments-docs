@@ -7,18 +7,18 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 **Symptomen**:
 - Foutmelding "Certificaatvalidatie mislukt"
 - Gebruikers kunnen SAML-authenticatie niet voltooien
-- SAML-responses worden geweigerd
+- SAML-responses worden afgewezen
 
 **Veelvoorkomende Oorzaken**:
 - Certificaatformaat is onjuist
 - Certificaat is verlopen
 - Verkeerd certificaat is verstrekt
-- Extra tekens of witruimte in certificaat
+- Extra tekens of spaties in certificaat
 
 **Oplossingen**:
 1. **Controleer Certificaatformaat**:
-   - Zorg ervoor dat het certificaat de `-----BEGIN CERTIFICATE-----` en `-----END CERTIFICATE-----` markers bevat
-   - Verwijder eventuele extra witruimte of regeleinden
+   - Zorg ervoor dat het certificaat de `-----BEGIN CERTIFICATE-----` en `-----END CERTIFICATE-----` markeringen bevat
+   - Verwijder eventuele extra spaties of regeleinden
    - Kopieer het certificaat rechtstreeks vanuit de IdP-metadata of configuratie
 
 2. **Controleer Certificaatgeldigheid**:
@@ -34,7 +34,7 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 #### Handtekeningverificatie Mislukt
 
 **Symptomen**:
-- Validatiefouten bij SAML-assertion-handtekeningen
+- Validatiefouten bij SAML-assertion-handtekening
 - Authenticatie mislukt na IdP-login
 - Foutmeldingen "Ongeldige handtekening"
 
@@ -55,7 +55,7 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 
 **Symptomen**:
 - IdP meldt "Onbekende Service Provider"
-- SAML-responses gaan naar het verkeerde endpoint
+- SAML-responses gaan naar verkeerd endpoint
 - Authenticatie wordt niet voltooid
 
 **Oplossingen**:
@@ -82,14 +82,14 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
    - Controleer de attribuutnaamtoewijzing (email, emailAddress, enz.)
    - Controleer of de e-mailwaarde een geldig e-mailadres is
 
-2. **Rollenattributen**:
+2. **Rolattributen**:
    - Bevestig dat de IdP rol/groep-informatie verstuurt
    - Controleer of de rolattribuutnamen overeenkomen met wat FastComments verwacht
-   - Controleer of de rolwaarden exact overeenkomen met de FastComments-rolnamen
+   - Controleer of de rolwaarden exact overeenkomen met de FastComments rolnamen
 
 3. **Attribuutformaat**:
    - Test zowel array- als komma-gescheiden rolformaten
-   - Zorg ervoor dat attribuutwaarden geen extra witruimte bevatten
+   - Zorg ervoor dat attribuutwaarden geen extra spaties bevatten
    - Controleer op hoofdlettergevoeligheid in rolnamen
 
 ### Authenticatiestroomproblemen
@@ -108,29 +108,29 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
    - Controleer op afsluitende slashes in URL's
 
 2. **Sessieproblemen**:
-   - Wis browsercookies en probeer opnieuw
-   - Test in een incognito/privé-browservenster
-   - Controleer op instellingen voor sessietimeout
+   - Verwijder browsercookies en probeer opnieuw
+   - Test in een incognito/privé browservenster
+   - Controleer op sessie-timeout-instellingen
 
 #### Toegang Geweigerd na Authenticatie
 
 **Symptomen**:
 - SAML-authenticatie slaagt
 - Gebruiker wordt doorgestuurd naar FastComments
-- "Toegang geweigerd" of machtigingsfout wordt weergegeven
+- "Toegang geweigerd" of permissiefout wordt weergegeven
 
 **Oplossingen**:
 1. **Roltoewijzing**:
    - Controleer of de gebruiker de juiste rollen heeft in de IdP
    - Controleer of het rolattribuut wordt verstuurd in de SAML-response
-   - Bevestig dat de rolnamen exact overeenkomen met de FastComments-vereisten
+   - Bevestig dat de rolnamen exact overeenkomen met de vereisten van FastComments
 
 2. **Pakketbeperkingen**:
-   - Controleer of het account een Flex- of Pro-pakket heeft
+   - Controleer of het account een Flex-, Pro- of Unlimited-abonnement heeft
    - Controleer of de SAML-functie is ingeschakeld voor het pakket
    - Neem contact op met support als het pakket SAML bevat maar de functie niet beschikbaar is
 
-### Identiteitsproviderspecifieke Problemen
+### Identiteitsprovider-specifieke Problemen
 
 #### Microsoft Azure AD
 
@@ -170,11 +170,11 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 
 ### Netwerk- en Verbindingsproblemen
 
-#### Time-outfouten
+#### Timeout-fouten
 
 **Symptomen**:
 - Authenticatieproces verloopt op time-out
-- Foutmeldingen "Request timeout" of vergelijkbaar
+- "Request timeout" of vergelijkbare fouten
 - Trage authenticatiestroom
 
 **Oplossingen**:
@@ -202,7 +202,7 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 
 ### Debuggen en Loggen
 
-#### Debuginformatie Inschakelen
+#### Foutopsporingsinformatie Inschakelen
 
 1. **Browserontwikkelaarstools**:
    - Monitor het Netwerk-tabblad tijdens de SAML-stroom
@@ -211,7 +211,7 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 
 2. **IdP-logboeken**:
    - Schakel SAML-debugging in uw IdP in
-   - Bekijk de IdP-logboeken voor SAML-request/response-details
+   - Bekijk de IdP-logboeken voor SAML request/response-details
    - Controleer op problemen met attribuuttoewijzing
 
 #### Veelvoorkomende Logboekberichten
@@ -275,7 +275,7 @@ Voor IdP-specifieke problemen:
 
 1. **Certificaatbeheer**:
    - Monitor de vervaldatums van certificaten
-   - Plan certificaatrotatieprocedures
+   - Plan procedures voor certificaatrotatie
    - Test certificaatupdates vóór de vervaldatum
 
 2. **Configuratiebeoordelingen**:

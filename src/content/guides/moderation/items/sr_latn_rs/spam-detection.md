@@ -1,39 +1,41 @@
-Po defaultu, FastComments dolazi sa mogućnošću treniranja detekcije neželjene pošte.
+Podrazumevano, FastComments dolazi sa obučivom detekcijom spama.
 
-Kako moderirate komentare i označavate ih kao **Neželjena pošta**, ili označavate komentare koje sistem automatski pronađe kao **Neželjena pošta** kao **Nije neželjena pošta**, sistem za detekciju neželjene pošte će učiti iz ovih akcija kako bi preciznije odredio šta želite da bude neželjena pošta.
+Kako moderišete komentare i označavate ih kao **Spam**, ili označavate komentare automatski pronađene kao **Spam** kao **Not Spam**, sistem za detekciju spama će učiti iz ovih radnji kako bi preciznije odredio šta želite da bude spam.
 
-Komentari označeni kao **Neželjena pošta** neće biti automatski odobreni, tako da se neće prikazivati dok ih izričito ne označite kao **Nije neželjena pošta**.
+Komentari označeni kao **Spam** neće biti automatski odobreni, tako da se neće prikazivati dok eksplicitno ne budu označeni kao **Not Spam**.
 
-Detekcija neželjene pošte može se onemogućiti preko stranice Podešavanja moderacije komentara.
+Detekcija spama se može onemogućiti preko stranice Comment Moderation Settings.
 
-### Različiti detektori neželjene pošte
+### Različiti detektori spama
 
-FastComments podržava tri načina otkrivanja neželjene pošte:
+FastComments podržava tri načina detekcije spama:
 
-1. Tradicionalni Naivni-Bayes klasifikator koji se kontinuirano trenira, a koji je deljen između svih FastComments.com tenant-a.
-2. Tradicionalni Naivni-Bayes klasifikator koji se kontinuirano trenira, koji je **izolovan** na vaš tenant.
-3. Korišćenje LLM-a (velikog jezičkog modela).
+1. Tradicionalni Naïve-Bayes klasifikator koji se kontinuirano obučava, i koji je deljen među svim FastComments.com tenantima.
+2. Tradicionalni Naïve-Bayes klasifikator koji se kontinuirano obučava, i koji je **izolovan** na vaš tenant.
+3. Korišćenje LLM-a (model velikog jezika).
 
-Svi imaju pristup deljenim i izolovanim Naivni-Bayes klasifikatorima.
+Svi imaju pristup deljenim i izolovanim Naïve-Bayes klasifikatorima.
 
-Opcija LLM može se izabrati na stranici Podešavanja moderacije komentara ako ste na Flex naplati, pošto se naplaćuje na osnovu iskorišćenih tokena.
+LLM opcija se može izabrati na stranici Comment Moderation Settings ako ste na Flex planu, koji se naplaćuje na osnovu potrošenih tokena, ili na Unlimited planu, koji je uključuje.
 
 ### Faktor poverenja
 
-FastComments prilagođava filter neželjene pošte za korisnika na osnovu toga koliko je korisnik pouzdan za dati sajt.
+FastComments prilagođava spam filter za korisnika na osnovu toga koliko je pouzdan za dati sajt.
 
-Na primer, ako su administratori prikačili mnogo njihovih komentara, verovatno je da je u pitanju veoma pouzdan korisnik. Ili, ako je korisnik dugo član sajta i ima mnogo komentara, njegov faktor poverenja takođe može biti visok.
+Na primer, ako su administratori zakačili mnogo njihovih komentara, onda je verovatno veoma pouzdan korisnik. Ili, ako je dugo član sajta i ima mnogo komentara, njegov faktor poverenja takođe može biti visok.
 
 ### SSO
 
-Komentari koje postave SSO korisnici mogu se smatrati neželjenom poštom i biće proveravani kao takvi. Izuzetak je ako SSO korisnik ima isti email kao korisnik tenanta koji ima jednu ili više od sledećih dozvola:
+Komentari objavljeni od strane SSO korisnika mogu se smatrati spamom i biće provereni kao takvi. Izuzetak je ako SSO korisnik
+ima istu imejl adresu kao tenant korisnik koji ima jednu ili više sledećih dozvola:
 
 - Account Owner
 - Super Admin
 - Comment Moderator Admin
 
-SSO korisnici sa ovim dozvolama neće imati svoje komentare proveravane na neželjenu poštu.
+SSO korisnici sa ovim dozvolama neće imati komentare proveravane za spam.
 
-### Ponavljanje poruka
+### Ponovljene poruke
 
-FastComments će detektovati i sprečiti ponavljane poruke. Takođe će detektovati ponavljene poruke koje su veoma slične kako bi pomogao u sprečavanju neželjene pošte. Ovo se ne može onemogućiti jer sprečava zloupotrebu naše platforme. Ako imate visok faktor poverenja, to se uzima u obzir prilikom sprečavanja ponavljanja poruka.
+FastComments će detektovati i sprečiti ponovljene poruke. Takođe će detektovati ponovljene poruke koje su vrlo slične, kako bi pomogao u sprečavanju spama. Ovo se ne može
+onemogućiti jer sprečava zloupotrebu naše platforme. Ako imate visok faktor poverenja, to se uzima u obzir prilikom sprečavanja ponovljenih poruka.

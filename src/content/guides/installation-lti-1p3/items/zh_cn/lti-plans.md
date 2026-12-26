@@ -1,1 +1,1 @@
-FastComments LTI 1.3 集成已包含在 Flex 和 Pro 套餐中，以及 Plus 和 Business 套餐中，无需额外费用。它适用于任何支持 IMS LTI 1.3 Advantage 规范（包括动态注册）的 LMS。
+FastComments 的 LTI 1.3 集成包含在 Flex、Pro 和 Unlimited 套餐中，以及 Plus 和 Business 套餐中，无需额外费用。它适用于任何支持 IMS LTI 1.3 Advantage 规范（包括动态注册）的 LMS。

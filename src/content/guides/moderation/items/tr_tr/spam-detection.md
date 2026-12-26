@@ -1,39 +1,39 @@
-Varsayılan olarak, FastComments eğitilebilir bir spam algılama ile birlikte gelir.
+Varsayılan olarak, FastComments eğitilebilir spam tespiti ile birlikte gelir.
 
-Yorumları denetlerken yorumları **Spam** olarak işaretledikçe veya otomatik olarak **Spam** olarak bulunan yorumları **Not Spam** olarak işaretledikçe, spam algılama sistemi bu eylemlerden öğrenerek hangi yorumların spam olmasını istediğinizi daha doğru belirleyecektir.
+Yorumları moderasyon yaparken **Spam** olarak işaretledikçe veya otomatik olarak **Spam** bulunan yorumları **Not Spam** olarak işaretledikçe, spam tespit sistemi bu eylemlerden öğrenerek neyin spam olmasını istediğinizi daha doğru belirleyecektir.
 
-**Spam** olarak işaretlenen yorumlar otomatik olarak onaylanmaz; bu yüzden açıkça **Not Spam** olarak işaretlenene kadar görünmezler.
+**Spam** olarak işaretlenen yorumlar otomatik olarak onaylanmayacaktır, bu nedenle açıkça **Not Spam** olarak işaretlenene kadar gösterilmeyeceklerdir.
 
-Spam Algılama, Yorum Moderasyon Ayarları sayfasından devre dışı bırakılabilir.
+Spam Tespiti, Yorum Moderasyon Ayarları sayfasından devre dışı bırakılabilir.
 
-### Farklı Spam Algılayıcılar
+### Farklı Spam Dedektörleri
 
-FastComments, spam tespit etmek için üç yöntemi destekler:
+FastComments spam tespiti için üç yöntemi destekler:
 
 1. Sürekli eğitilen ve tüm FastComments.com kiracıları arasında paylaşılan geleneksel bir Naïve-Bayes sınıflandırıcısı.
-2. Sürekli eğitilen ve kiracınıza **izole** edilmiş geleneksel bir Naïve-Bayes sınıflandırıcısı.
-3. Bir LLM'in (büyük dil modeli) kullanılması.
+2. Sürekli eğitilen ve kiracınıza **özel (izole)** geleneksel bir Naïve-Bayes sınıflandırıcısı.
+3. Bir LLM (büyük dil modeli) kullanımı.
 
 Herkes paylaşılan ve izole Naïve-Bayes sınıflandırıcılarına erişebilir.
 
-LLM seçeneği, Flex billing üzerindeyseniz Yorum Moderasyon Ayarları sayfasında seçilebilir; çünkü kullanılan token'lara göre faturalandırılır.
+LLM seçeneği, kullanılan tokenlara göre faturalandırılan Flex planındaysanız veya bunu içeren Unlimited planındaysanız Yorum Moderasyon Ayarları sayfasından seçilebilir.
 
 ### Güven Faktörü
 
-FastComments, belirli bir site için kullanıcının ne kadar güvenilir olduğuna bağlı olarak spam filtresini ayarlar.
+FastComments, bir kullanıcı için spam filtresini, verilen sitede ne kadar güvenilir olduklarına göre ayarlar.
 
-Örneğin, yöneticiler kullanıcının birçok yorumunu sabitlediyse, muhtemelen çok güvenilir bir kullanıcıdır. Veya kullanıcı siteye uzun süredir üye olup çok sayıda yoruma sahipse, güven faktörü de yüksek olabilir.
+Örneğin, yöneticiler kullanıcının birçok yorumunu sabitlediyse, muhtemelen çok güvenilir bir kullanıcıdır. Ya da siteye uzun süredir üyeyse ve çok fazla yorumu varsa, güven faktörü de yüksek olabilir.
 
 ### SSO
 
-SSO kullanıcıları tarafından gönderilen yorumlar spam olarak değerlendirilebilir ve buna göre kontrol edilir. İstisna, SSO kullanıcısının e‑postası aşağıdaki izinlerden birine veya birkaçına sahip bir tenant kullanıcısıyla aynıysa geçerlidir:
+SSO kullanıcıları tarafından gönderilen yorumlar spam olarak değerlendirilebilir ve buna göre kontrol edilecektir. İstisna, SSO kullanıcısının aşağıdaki izinlerden birine veya daha fazlasına sahip bir kiracı kullanıcısıyla aynı e-postaya sahip olması durumudur:
 
 - Account Owner
 - Super Admin
 - Comment Moderator Admin
 
-Bu izinlere sahip SSO kullanıcılarının yorumları spam için kontrol edilmeyecektir.
+Bu izinlere sahip SSO kullanıcılarının yorumları spam kontrolünden geçirilmeyecektir.
 
 ### Tekrarlanan Mesajlar
 
-FastComments tekrarlanan mesajları tespit eder ve engeller. Ayrıca spamı önlemeye yardımcı olmak için çok benzer olan tekrarlanan mesajları da tespit eder. Bu, platformumuzun suistimal amacıyla kullanılmasını önlediği için devre dışı bırakılamaz. Yüksek bir güven faktörünüz varsa, bu durum tekrarlanan mesajların engellenmesinde dikkate alınır.
+FastComments tekrarlanan mesajları tespit edecek ve önleyecektir. Spam'i önlemeye yardımcı olmak için birbirine çok benzeyen tekrarlanan mesajları da tespit eder. Bu, platformumuzun kötüye kullanılmasını engellediği için devre dışı bırakılamaz. Yüksek bir güven faktörünüz varsa, bu tekrarlanan mesaj önlemesi uygulanırken dikkate alınır.

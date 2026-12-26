@@ -1,4 +1,4 @@
-Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsar.
+Bu kılavuz, yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsar.
 
 ### Sertifika ve Güvenlik Sorunları
 
@@ -6,47 +6,47 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 
 **Belirtiler**:
 - "Certificate validation failed" hatası
-- Kullanıcılar SAML kimlik doğrulamayı tamamlayamıyor
+- Kullanıcılar SAML kimlik doğrulamasını tamamlayamıyor
 - SAML yanıtları reddediliyor
 
 **Yaygın Nedenler**:
-- Sertifika formatı yanlış
-- Sertifika süresi dolmuş
+- Sertifika biçimi hatalı
+- Sertifikanın süresi dolmuş
 - Yanlış sertifika sağlanmış
-- Sertifikada ekstra karakterler veya boşluk var
+- Sertifikada fazladan karakterler veya boşluklar var
 
 **Çözümler**:
-1. **Sertifika Formatını Doğrulayın**:
+1. **Sertifika Biçimini Doğrulayın**:
    - Sertifikanın `-----BEGIN CERTIFICATE-----` ve `-----END CERTIFICATE-----` işaretlerini içerdiğinden emin olun
-   - Herhangi bir ekstra boşluk veya satır sonunu kaldırın
-   - Sertifikayı IdP meta verilerinden veya yapılandırmasından doğrudan kopyalayın
+   - Fazladan boşlukları veya satır sonlarını kaldırın
+   - Sertifikayı doğrudan IdP meta verilerinden veya yapılandırmasından kopyalayın
 
 2. **Sertifika Geçerliliğini Kontrol Edin**:
    - Sertifikanın süresinin dolmadığını doğrulayın
-   - Sertifikanın doğru IdP için olduğunu onaylayın
-   - Formatı kontrol etmek için çevrimiçi sertifika doğrulaycıları kullanın
+   - Sertifikanın doğru IdP'ye ait olduğunu onaylayın
+   - Biçimi kontrol etmek için çevrimiçi sertifika doğrulayıcıları kullanın
 
 3. **Sertifikayı Yeniden İndirin**:
-   - IdP'den taze sertifika indirin
-   - Mümkünse IdP meta veri URL'sini kullanın
-   - Sertifikanın mevcut IdP yapılandırmasıyla eşleştiğini doğrulayın
+   - IdP'den yeni bir sertifika indirin
+   - Varsa IdP meta veri URL'sini kullanın
+   - Sertifikanın güncel IdP yapılandırmasıyla eşleştiğini onaylayın
 
 #### İmza Doğrulama Başarısız
 
 **Belirtiler**:
-- SAML bildirisinin (assertion) imza doğrulama hataları
+- SAML assertion imza doğrulama hataları
 - IdP girişinden sonra kimlik doğrulama başarısız oluyor
 - "Invalid signature" hata mesajları
 
 **Çözümler**:
-1. **Algoritma Uyumsuzluğu**:
-   - FastComments'daki imza algoritmasının IdP ile eşleştiğini kontrol edin
+1. **Algoritma Uyuşmazlığı**:
+   - FastComments'teki imza algoritmasının IdP ile eşleştiğini kontrol edin
    - Farklı imza algoritmalarını deneyin (SHA-256, SHA-1, SHA-512)
-   - Özümleme (digest) algoritmasının IdP yapılandırmasıyla eşleştiğini doğrulayın
+   - Digest algoritmasının IdP yapılandırmasıyla eşleştiğini doğrulayın
 
 2. **Sertifika Sorunları**:
    - Doğru imzalama sertifikasının yapılandırıldığından emin olun
-   - Sertifikanın IdP tarafından kullanılan özel anahtarla (private key) ilişkili olduğunu doğrulayın
+   - Sertifikanın IdP tarafından kullanılan özel anahtara karşılık geldiğini doğrulayın
    - IdP'de sertifika rotasyonu olup olmadığını kontrol edin
 
 ### Yapılandırma Sorunları
@@ -60,20 +60,20 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 
 **Çözümler**:
 1. **SP Bilgilerini Doğrulayın**:
-   - FastComments yapılandırmasından tam Entity ID'yi kopyalayın
-   - ACS URL'sinin şu formatla eşleştiğini doğrulayın: `https://fastcomments.com/saml/callback/{tenant-id}`
-   - tenant ID içinde yazım hatası olup olmadığını kontrol edin
+   - Entity ID'yi FastComments yapılandırmasından birebir kopyalayın
+   - ACS URL'nin şu biçimle eşleştiğinden emin olun: `https://fastcomments.com/saml/callback/{tenant-id}`
+   - Tenant ID'de yazım hatası olup olmadığını kontrol edin
 
 2. **IdP Yapılandırması**:
    - IdP'yi doğru SP Entity ID ile güncelleyin
-   - Doğru ACS/Reply URL'yi yapılandırın
+   - Doğru ACS/Reply URL'sini yapılandırın
    - IdP binding ayarlarını doğrulayın (HTTP-POST tercih edilir)
 
-#### Eksik veya Yanlış Öznitelikler
+#### Eksik veya Hatalı Öznitelikler
 
 **Belirtiler**:
-- Kullanıcılar uygun rollere sahip olmadan oluşturuluyor
-- Kullanıcı profil bilgileri eksik
+- Kullanıcılar uygun roller olmadan oluşturuluyor
+- Kullanıcı profili bilgileri eksik
 - "Email required" hataları
 
 **Çözümler**:
@@ -83,13 +83,13 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
    - E-posta değerinin geçerli bir e-posta adresi olduğunu doğrulayın
 
 2. **Rol Öznitelikleri**:
-   - IdP'nin rol/grup bilgisini gönderdiğini doğrulayın
-   - Rol özniteliği adlarının FastComments beklentileriyle eşleştiğini kontrol edin
-   - Rol değerlerinin FastComments rol adlarıyla tam olarak eşleştiğini onaylayın
+   - IdP'nin rol/grup bilgisini gönderdiğini onaylayın
+   - Rol öznitelik adlarının FastComments beklentileriyle eşleştiğini kontrol edin
+   - Rol değerlerinin FastComments rol adlarıyla birebir eşleştiğini doğrulayın
 
-3. **Öznitelik Formatı**:
-   - Rol formatlarını dizi (array) ve virgülle ayrılmış olarak test edin
-   - Öznitelik değerlerinde ekstra boşluk olmadığından emin olun
+3. **Öznitelik Biçimi**:
+   - Hem dizi hem de virgülle ayrılmış rol biçimlerini test edin
+   - Öznitelik değerlerinde fazladan boşluk olmadığından emin olun
    - Rol adlarında büyük/küçük harf duyarlılığını kontrol edin
 
 ### Kimlik Doğrulama Akışı Sorunları
@@ -97,18 +97,18 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 #### Yönlendirme Döngüsü
 
 **Belirtiler**:
-- Tarayıcı FastComments ve IdP arasında sonsuz yönlendirme yapıyor
-- Kimlik doğrulama hiçbir zaman tamamlanmıyor
-- Tarayıcı geliştirici araçlarında birden fazla yönlendirme gösteriliyor
+- Tarayıcı, FastComments ile IdP arasında sonsuza kadar yönlendirme yapıyor
+- Kimlik doğrulama hiç tamamlanmıyor
+- Tarayıcı geliştirici araçlarında birden fazla yönlendirme görünüyor
 
 **Çözümler**:
 1. **SP Yapılandırmasını Kontrol Edin**:
-   - Entity ID'nin IdP yapılandırmasıyla tam olarak eşleştiğini doğrulayın
-   - ACS URL'sinin IdP'de doğru yapılandırıldığından emin olun
-   - URL'lerde sonundaki eğik çizgilere (trailing slashes) dikkat edin
+   - Entity ID'nin IdP yapılandırmasıyla birebir eşleştiğini doğrulayın
+   - ACS URL'nin IdP'de doğru yapılandırıldığından emin olun
+   - URL'lerdeki sondaki eğik çizgileri kontrol edin
 
-2. **Oturum (Session) Sorunları**:
-   - Tarayıcı çerezlerini temizleyip tekrar deneyin
+2. **Oturum Sorunları**:
+   - Tarayıcı çerezlerini temizleyin ve tekrar deneyin
    - Gizli/özel tarayıcı penceresinde test edin
    - Oturum zaman aşımı ayarlarını kontrol edin
 
@@ -123,12 +123,12 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 1. **Rol Ataması**:
    - Kullanıcının IdP'de uygun rollere sahip olduğunu doğrulayın
    - Rol özniteliğinin SAML yanıtında gönderildiğini kontrol edin
-   - Rol adlarının FastComments gereksinimleriyle tam olarak eşleştiğini onaylayın
+   - Rol adlarının FastComments gereksinimleriyle birebir eşleştiğini onaylayın
 
 2. **Paket Sınırlamaları**:
-   - Hesabın Flex veya Pro planında olduğunu doğrulayın
-   - SAML özelliğinin pakette etkin olup olmadığını kontrol edin
-   - Paket SAML içeriyorsa ancak özellik kullanılamıyorsa destek ile iletişime geçin
+   - Hesabın Flex, Pro veya Unlimited planına sahip olduğunu doğrulayın
+   - SAML özelliğinin paket için etkinleştirildiğini kontrol edin
+   - Paket SAML içeriyorsa ancak özellik kullanılamıyorsa destekle iletişime geçin
 
 ### Kimlik Sağlayıcıya Özgü Sorunlar
 
@@ -136,36 +136,36 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 
 **Yaygın Sorunlar**:
 - Uygulama rol atamaları token'larda yansımıyor
-- Talepler (claims) düzgün gönderilmiyor
+- Claim'ler düzgün gönderilmiyor
 - Kullanıcı atama gereksinimleri
 
 **Çözümler**:
 - FastComments uygulamasına kullanıcı atamasını kontrol edin
-- Uygulama rollerinin doğru yapılandırıldığını doğrulayın
-- Gerekli özniteliklerin dahil edildiğinden emin olmak için claims eşlemesini kontrol edin
+- Uygulama rollerinin düzgün yapılandırıldığını doğrulayın
+- Claim eşlemesinin gerekli öznitelikleri içerdiğinden emin olun
 
 #### Okta
 
 **Yaygın Sorunlar**:
-- Grup filtreleri düzgün çalışmıyor
-- Öznitelik ifadeleri yanlış yapılandırılmış
-- Uygulama atama problemleri
+- Grup filtreleri doğru çalışmıyor
+- Öznitelik ifadeleri (attribute statements) hatalı yapılandırılmış
+- Uygulama atama sorunları
 
 **Çözümler**:
-- Öznitelik ifadesi (attribute statement) yapılandırmasını gözden geçirin
-- Grup atama ve filtreleme kurallarını kontrol edin
-- Uygulamanın uygun kullanıcı/gruplara atandığından emin olun
+- Öznitelik ifadesi yapılandırmasını gözden geçirin
+- Grup atamasını ve filtreleme kurallarını kontrol edin
+- Uygulamanın uygun kullanıcılara/gruplara atandığını doğrulayın
 
 #### Google Workspace
 
 **Yaygın Sorunlar**:
 - Özel öznitelikler doğru eşlenmiyor
 - Grup üyeliği gönderilmiyor
-- SAML uygulama yapılandırma hataları
+- SAML uygulaması yapılandırma hataları
 
 **Çözümler**:
 - Rol öznitelikleri için özel şema yapılandırın
-- Grup üyeliği aktarımını kontrol edin
+- Grup üyeliği yayılımını kontrol edin
 - SAML uygulaması öznitelik eşlemesini doğrulayın
 
 ### Ağ ve Bağlantı Sorunları
@@ -179,20 +179,20 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 
 **Çözümler**:
 1. **Ağ Bağlantısı**:
-   - Güvenlik duvarı kurallarının FastComments ile iletişime izin verdiğini kontrol edin
+   - Güvenlik duvarı kurallarının FastComments iletişimine izin verdiğini kontrol edin
    - fastcomments.com için DNS çözümlemesini doğrulayın
    - IdP'den FastComments'e ağ bağlantısını test edin
 
 2. **Performans Sorunları**:
    - IdP yanıt sürelerini kontrol edin
-   - Sertifika zinciri doğrulamasının yavaş olup olmadığını doğrulayın
-   - IdP ile kullanıcılar arasındaki ağ gecikmesini (latency) göz önünde bulundurun
+   - Sertifika zinciri doğrulamasının yavaş olmadığını doğrulayın
+   - IdP ile kullanıcılar arasındaki ağ gecikmesini göz önünde bulundurun
 
 #### SSL/TLS Sorunları
 
 **Belirtiler**:
 - Kimlik doğrulama sırasında sertifika uyarıları
-- SSL el sıkışma (handshake) hataları
+- SSL el sıkışma hataları
 - "Secure connection failed" hataları
 
 **Çözümler**:
@@ -200,85 +200,85 @@ Bu kılavuz yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kapsa
 - İlgili tüm alan adları için sertifika geçerliliğini kontrol edin
 - TLS sürümü uyumluluğunu doğrulayın
 
-### Hata Ayıklama ve Kayıtlar (Logging)
+### Hata Ayıklama ve Günlükleme
 
 #### Hata Ayıklama Bilgilerini Etkinleştirme
 
 1. **Tarayıcı Geliştirici Araçları**:
    - SAML akışı sırasında Ağ (Network) sekmesini izleyin
-   - JavaScript hataları için Konsol'u (Console) kontrol edin
+   - JavaScript hataları için Konsolu (Console) kontrol edin
    - SAML POST isteklerini inceleyin (görünürse)
 
-2. **IdP Kayıtları**:
-   - IdP'de SAML hata ayıklamayı etkinleştirin
-   - SAML istek/yanıt ayrıntıları için IdP günlüklerini inceleyin
+2. **IdP Günlükleme**:
+   - IdP'nizde SAML hata ayıklamayı etkinleştirin
+   - SAML istek/yanıt detayları için IdP günlüklerini gözden geçirin
    - Öznitelik eşleme sorunlarını kontrol edin
 
 #### Yaygın Günlük Mesajları
 
 **FastComments Günlükleri**:
-- "SAML config not found" - SAML etkin değil veya yanlış yapılandırılmış
-- "Invalid certificate" - Sertifika doğrulaması başarısız
-- "Missing email attribute" - Gerekli e-posta SAML yanıtında sağlanmamış
+- "SAML config not found" - SAML etkin değil veya hatalı yapılandırılmış
+- "Invalid certificate" - Sertifika doğrulaması başarısız oldu
+- "Missing email attribute" - SAML yanıtında gerekli e-posta sağlanmadı
 
 **IdP Günlükleri**:
 - "Unknown service provider" - Entity ID uyuşmazlığı
-- "Invalid ACS URL" - Assertion Consumer Service URL yanlış
+- "Invalid ACS URL" - Assertion Consumer Service URL'si hatalı
 - "User not assigned" - Kullanıcının SAML uygulamasına erişimi yok
 
 ### Yardım Alma
 
-#### Toplamanız Gereken Bilgiler
+#### Toplanması Gereken Bilgiler
 
-Destek ile iletişime geçerken sağlayın:
-- Kesin hata mesajları ve zaman damgaları
-- SAML yapılandırma ayrıntıları (gizli veriler olmadan)
+Destekle iletişime geçerken şunları sağlayın:
+- Tam hata mesajları ve zaman damgaları
+- SAML yapılandırma detayları (hassas veriler olmadan)
 - IdP türü ve sürümü
-- Sorunu yeniden üretme adımları
+- Sorunu yeniden oluşturma adımları
 - Tarayıcı ve ağ bilgileri
 
 #### FastComments Desteği
 
 SAML ile ilgili sorunlar için:
-1. [support portalını](https://fastcomments.com/auth/my-account/help) kullanın
-2. tenant ID ve etkilenen kullanıcı e-posta adreslerini ekleyin
-3. Hata mesajlarını ve yapılandırma ayrıntılarını sağlayın
+1. [destek portalını](https://fastcomments.com/auth/my-account/help) kullanın
+2. Tenant ID ve etkilenen kullanıcı e-postalarını ekleyin
+3. Hata mesajlarını ve yapılandırma detaylarını sağlayın
 4. IdP türünü ve yapılandırma yaklaşımını belirtin
 
 #### IdP Desteği
 
 IdP'ye özgü sorunlar için:
-- SAML hata ayıklama için IdP belgelerine başvurun
-- Yapılandırma problemleri için IdP destek kanallarını kullanın
+- SAML sorun giderme için IdP dokümantasyonuna başvurun
+- Yapılandırma sorunları için IdP destek kanallarını kullanın
 - Yaygın sorunlar için IdP topluluk forumlarından yararlanın
 
-### Önleme İpuçları
+### Önleyici İpuçları
 
 #### En İyi Uygulamalar
 
-1. **Kapsamlı Test Yapın**:
+1. **Kapsamlı Test Edin**:
    - Yapılandırma değişikliklerini üretim dışı ortamda test edin
    - Birden fazla test kullanıcısıyla doğrulayın
-   - Çalışan yapılandırmaları belgelendirin
+   - Çalışan yapılandırmaları belgeleyin
 
-2. **Düzenli İzleme**:
+2. **Düzenli İzleyin**:
    - SAML kimlik doğrulama hataları için izleme kurun
    - Sertifika son kullanma tarihlerini gözden geçirin
    - IdP yapılandırma değişikliklerini izleyin
 
 3. **Dokümantasyon**:
-   - SAML yapılandırmasını belgeleyin
-   - Herhangi bir özel yapılandırmayı veya geçici çözümü kaydedin
+   - SAML yapılandırmasının dokümantasyonunu sürdürün
+   - Özel yapılandırmaları veya geçici çözümleri belgeleyin
    - IdP yöneticilerinin iletişim bilgilerini güncel tutun
 
 #### Proaktif Bakım
 
 1. **Sertifika Yönetimi**:
    - Sertifika son kullanma tarihlerini izleyin
-   - Sertifika döndürme (rotation) prosedürlerini planlayın
-   - Sertifika güncellemelerini süresi dolmadan önce test edin
+   - Sertifika rotasyon prosedürleri planlayın
+   - Sertifika güncellemelerini son kullanma tarihinden önce test edin
 
 2. **Yapılandırma İncelemeleri**:
-   - Düzenli olarak SAML yapılandırmasını gözden geçirin
+   - SAML yapılandırmasını düzenli olarak gözden geçirin
    - IdP yapılandırmasının güncel kaldığını doğrulayın
-   - Yapılan değişiklikler doğrultusunda dokümantasyonu güncelleyin
+   - Değişiklikler yapıldıkça dokümantasyonu güncelleyin

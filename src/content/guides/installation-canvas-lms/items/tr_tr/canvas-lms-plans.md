@@ -1,1 +1,1 @@
-FastComments LTI 1.3 entegrasyonu, Flex ve Pro planlarında ve Plus ile Business planlarında ek ücret olmadan dahildir.
+FastComments LTI 1.3 entegrasyonu, Flex, Pro ve Unlimited planlarına ve Plus ile Business planlarına ek ücret olmadan dahildir.

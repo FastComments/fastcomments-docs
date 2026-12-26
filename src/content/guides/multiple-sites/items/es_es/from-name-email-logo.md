@@ -1,45 +1,48 @@
-A veces FastComments tiene que enviar correos electrónicos a sus usuarios, especialmente si no está utilizando Secure SSO.
+A veces FastComments tiene que enviar correos electrónicos a tus usuarios, especialmente si no estás usando Secure SSO.
 
-Ejemplos de esto incluyen verificar su cuenta o actividad al comentar por primera vez. FastComments también les enviará notificaciones de respuestas a sus comentarios.
+Ejemplos de esto incluyen la verificación de su cuenta o actividad al comentar por primera vez. FastComments
+también les enviará notificaciones por las respuestas a sus comentarios.
 
-Cuando FastComments envía correos electrónicos a sus usuarios, utilizaremos un Nombre y Correo Electrónico predeterminados de `FastComments Robot` y `noreply@fastcomments.com`.
+Cuando FastComments envía correos electrónicos a tus usuarios, usaremos un Nombre de Remitente y Correo predeterminados de `FastComments Robot` y `noreply@fastcomments.com`.
 
-También utilizaremos nuestro propio logotipo en el pie de estos correos.
+También usaremos nuestro propio logo en el pie de página de estos correos electrónicos.
 
-Si tiene FastComments Flex o Pro, todo esto se puede personalizar por dominio a través de la página "My Domains":
+Si tienes FastComments Flex, Pro o Unlimited, todo esto puede personalizarse por dominio a través de la "Página Mis Dominios":
 
-[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='Formulario de configuración de correo electrónico por dominio con los campos Nombre del Remitente, Correo del Remitente y carga de logotipo'; title='Personalizando Nombre del Remitente, Correo y Logotipo' app-screenshot-end]
+[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='Formulario de configuración de correo electrónico por dominio con los campos de Nombre de Remitente, Correo de Remitente y carga de logo'; title='Personalizando Nombre de Remitente, Correo y Logo' app-screenshot-end]
 
-Al personalizar el logotipo que se muestra en los correos electrónicos, asegúrese de que el tamaño que está cargando sea el mismo que desea mostrar en el pie del correo.
+Al personalizar el logo que se muestra en los correos electrónicos, asegúrate de que el tamaño que estás subiendo sea el mismo tamaño que deseas mostrar en el pie de página del correo electrónico.
 
 ### Al Personalizar el `From Domain`
 
-Si personaliza el `From Domain`, los proveedores de correo electrónico y los clientes deben saber que FastComments está autorizado a enviar correos en su nombre. De lo contrario, definir el `From Domain` y no seguir los pasos a continuación probablemente hará que los correos terminen en spam.
+Si personalizas el `From Domain`, los proveedores y clientes de correo electrónico necesitan saber que FastComments está autorizado a enviar correos en tu nombre. De lo contrario,
+definir el `From Domain` y no seguir los pasos siguientes probablemente resultará en que los correos vayan a spam.
 
 #### 1. Configurar SPF
 
-Para permitir que FastComments envíe correos de forma segura como su dominio, asegúrese de agregar un registro SPF que nos lo permita.
+Para permitir que FastComments envíe correos electrónicos de forma segura como tu dominio, asegúrate de agregar un registro SPF que nos lo permita.
 
-Asegúrese de que existan registros SPF que permitan a `mail.fastcomments.com` y `sib.fastcomments.com` enviar correos como su dominio.
+Asegúrate de que existan registros SPF para permitir que `mail.fastcomments.com` y `sib.fastcomments.com` envíen correo como tu dominio.
 
-Más información sobre cómo hacerlo está aquí: https://mailtrap.io/blog/multiple-spf-records/
+Más información sobre cómo hacer esto aquí: https://mailtrap.io/blog/multiple-spf-records/
 
 #### 2. Configurar DKIM
 
-Además de SPF, debe configurar DKIM. Una vez que su configuración DNS esté lista, puede hacer clic en "Show Advanced" en la página de configuraciones de dominio para mostrar la configuración DKIM por dominio.
+Además de SPF, deberías configurar DKIM. Una vez que tu configuración de DNS esté lista, puedes hacer clic en "Show Advanced" en la página de configuración de dominios
+para mostrar la configuración de DKIM por dominio.
 
-También puede [invocar la API](/guide-api.html#domain-config-structure) para establecer la configuración DKIM.
+También puedes [invocar la API](/guide-api.html#domain-config-structure) para establecer la configuración de DKIM.
 
-### Enlaces para Darse de Baja
+### Enlaces de Baja de Suscripción
 
-Al usar SSO, las funciones de darse de baja utilizadas en correos y notificaciones pueden personalizarse [a través de la API DomainConfigs](/guide-api.html#domain-config-structure).
+Al usar SSO, las funciones de baja de suscripción utilizadas en correos electrónicos y notificaciones pueden personalizarse [a través de la API DomainConfigs](/guide-api.html#domain-config-structure).
 
-### Ofuscación de Enlaces de Correo
+### Ofuscación de Enlaces en Correos Electrónicos
 
-Si la reputación del dominio de su sitio está provocando que los correos de notificación terminen en spam, puede enrutar los botones "ver comentario" a través de `fastcomments.com` en lugar de enlazar directamente a su página. Los proveedores de buzones califican cada enlace en el cuerpo del correo según la reputación del destino, por lo que cuando su dominio está marcado, los enlaces directos contribuyen a la puntuación de spam sin importar cuán limpia sea su configuración de envío.
+Si la reputación del dominio de tu sitio está haciendo que los correos de notificación lleguen a spam, puedes enrutar los botones de "ver comentario" a través de `fastcomments.com` en lugar de enlazar directamente a tu página. Los proveedores de buzón puntúan cada enlace en el cuerpo del correo contra la reputación del destino, por lo que cuando tu dominio está siendo marcado, los enlaces directos contribuyen a la puntuación de spam sin importar cuán limpio esté tu entorno de envío.
 
-Active esto bajo "Show Advanced" en la página My Domains, en la sección "Email Link Obfuscation". La configuración es por dominio.
+Habilita esto en "Show Advanced" en la página Mis Dominios, en la sección "Email Link Obfuscation". La configuración es por dominio.
 
-Cuando está habilitado, los enlaces en correos de mención, respuesta, nuevo comentario, página suscrita, comentario de perfil y digest se reescriben a tokens cortos que redirigen a la página original al hacer clic. El destino está vinculado a su inquilino: la redirección solo se envía a URLs cuyo host coincida con uno de sus dominios configurados, y los tokens expiran automáticamente después de 30 días.
+Cuando está habilitado, los enlaces en los correos de mención, respuesta, nuevo comentario, página de suscripción, comentario de perfil y resumen se reescriben a tokens cortos que redirigen a la página original al hacer clic. El destino está vinculado a tu tenant: la redirección solo reenvía a URLs cuyo host coincide con uno de tus dominios configurados, y los tokens expiran automáticamente después de 30 días.
 
-La experiencia al hacer clic no cambia. Los lectores siguen llegando a su página con el comentario desplazado a la vista.
+La experiencia al hacer clic no cambia. Los lectores siguen llegando a tu página con el comentario desplazado a la vista.

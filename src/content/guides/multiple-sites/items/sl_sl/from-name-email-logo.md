@@ -1,45 +1,48 @@
-Včasih FastComments mora poslati e‑pošto vašim uporabnikom, še posebej, če ne uporabljate varnega SSO.
+Včasih mora FastComments poslati e-pošto vašim uporabnikom, še posebej, če ne uporabljate Secure SSO.
 
-Primeri tega vključujejo preverjanje njihovega računa ali dejavnosti, ko komentirajo prvič. FastComments jim bo prav tako poslal obvestila o odgovorih na njihove komentarje.
+Primeri tega vključujejo potrditev njihovega računa ali aktivnosti pri prvem komentiranju. FastComments
+jim bo prav tako pošiljal obvestila o odgovorih na njihove komentarje.
 
-Ko FastComments pošilja e‑pošto vašim uporabnikom, bomo uporabili privzeto ime pošiljatelja in e‑pošto `FastComments Robot` ter `noreply@fastcomments.com`.
+Ko FastComments pošilja e-pošto vašim uporabnikom, bomo uporabili privzeto ime pošiljatelja (From Name) in e-poštni naslov `FastComments Robot` ter `noreply@fastcomments.com`.
 
-V podnožju teh e‑pošt bomo prav tako uporabili naš lastni logotip.
+Uporabili bomo tudi svoj logotip v nogi teh e-poštnih sporočil.
 
-Če imate FastComments Flex ali Pro, je vse to mogoče prilagoditi na podlagi domene prek strani "My Domains page":
+Če imate FastComments Flex, Pro ali Unlimited, je vse to mogoče prilagoditi za vsako domeno posebej prek strani "My Domains":
 
-[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='Obrazec za nastavitve e‑pošte po domenah z polji za ime pošiljatelja, e‑pošto pošiljatelja in nalaganje logotipa'; title='Prilagajanje imena pošiljatelja, e‑pošte in logotipa' app-screenshot-end]
+[app-screenshot-start url='/auth/my-account/configure-domains'; selector = '.content form'; alt='Obrazec nastavitev e-pošte za posamezno domeno s polji za ime pošiljatelja, e-poštni naslov pošiljatelja in nalaganje logotipa'; title='Prilagoditev imena pošiljatelja, e-pošte in logotipa' app-screenshot-end]
 
-Ko prilagajate logotip, prikazan v e‑poštah, zagotovite, da je velikost, ki jo nalagate, enaka velikosti, ki jo želite prikazati v podnožju e‑pošte.
+Pri prilagajanju logotipa, prikazanega v e-poštnih sporočilih, poskrbite, da je velikost, ki jo nalagate, enaka velikosti, ki jo želite prikazati v nogi e-poštnega sporočila.
 
 ### Pri prilagajanju `From Domain`
 
-Če prilagodite `From Domain`, morajo ponudniki e‑pošte in odjemalci vedeti, da je FastComments pooblaščen za pošiljanje e‑pošte v vašem imenu. V nasprotnem primeru bo določitev `From Domain` brez upoštevanja spodnjih korakov verjetno povzročila, da e‑pošta konča v neželeni pošti.
+Če prilagodite `From Domain`, morajo ponudniki e-pošte in e-poštni odjemalci vedeti, da je FastComments pooblaščen za pošiljanje e-pošte v vašem imenu. V nasprotnem primeru
+bo določitev `From Domain` brez upoštevanja spodnjih korakov verjetno povzročila, da bo e-pošta končala v neželeni pošti.
 
 #### 1. Nastavitev SPF
 
-Da FastComments omogočimo varno pošiljanje e‑pošte v vašem imenu, zagotovite, da dodate SPF zapis, ki to omogoča.
+Da FastCommentsu omogočite varno pošiljanje e-pošte v imenu vaše domene, poskrbite, da dodate SPF zapis, ki nam to dovoljuje.
 
-Poskrbite, da obstajajo SPF zapisi, ki omogočajo `mail.fastcomments.com` in `sib.fastcomments.com` pošiljanje pošte v vašem imenu.
+Poskrbite, da obstajajo SPF zapisi, ki dovoljujejo `mail.fastcomments.com` in `sib.fastcomments.com` pošiljanje pošte v imenu vaše domene.
 
-Več informacij o tem, kako to storiti, je na tem naslovu: https://mailtrap.io/blog/multiple-spf-records/
+Več informacij o tem najdete tukaj: https://mailtrap.io/blog/multiple-spf-records/
 
 #### 2. Nastavitev DKIM
 
-Poleg SPF bi morali nastaviti DKIM. Ko je vaša konfiguracija DNS pripravljena, lahko kliknete "Show Advanced" na strani nastavitev domene, da prikažete DKIM nastavitve po domenah.
+Poleg SPF bi morali nastaviti tudi DKIM. Ko je vaša DNS konfiguracija pripravljena, lahko na strani za konfiguracijo domen kliknete "Show Advanced",
+da prikažete DKIM nastavitve za posamezno domeno.
 
-Lahko tudi [pokličete API](/guide-api.html#domain-config-structure), da nastavite DKIM konfiguracijo.
+Za nastavitev DKIM konfiguracije lahko [pokličete tudi API](/guide-api.html#domain-config-structure).
 
 ### Povezave za odjavo
 
-Pri uporabi SSO je mogoče funkcije odjave, uporabljene v e‑poštah in obvestilih, prilagoditi [prek DomainConfigs API](/guide-api.html#domain-config-structure).
+Pri uporabi SSO je mogoče funkcije za odjavo, uporabljene v e-pošti in obvestilih, prilagoditi [prek API-ja DomainConfigs](/guide-api.html#domain-config-structure).
 
-### Zameglitev povezav v e‑pošti
+### Zakrivanje povezav v e-pošti
 
-Če ugled domene vašega spletnega mesta povzroča, da obvestilna e‑pošta pristane v neželeni pošti, lahko gumbe "view comment" preusmerite prek `fastcomments.com` namesto, da bi jih povezali neposredno na vašo stran. Ponudniki poštnih predalov ocenjujejo vsako povezavo v telesu e‑pošte glede na ugled cilja, zato ko je vaša domena označena, surove povezave prispevajo k oceni neželene pošte ne glede na to, kako čista je vaša pošiljalna nastavitev.
+Če ugled domene vašega spletnega mesta povzroča, da obvestila po e-pošti končajo v neželeni pošti, lahko gumbe "view comment" usmerite prek `fastcomments.com` namesto neposrednega povezovanja na vašo stran. Ponudniki poštnih predalov ocenjujejo vsako povezavo v telesu e-poštnega sporočila glede na ugled ciljne strani, zato ko je vaša domena označena, gole povezave prispevajo k oceni neželene pošte ne glede na to, kako čista je vaša nastavitev pošiljanja.
 
-To omogočite pod "Show Advanced" na strani My Domains, v razdelku "Email Link Obfuscation". Nastavitev je po domeni.
+To omogočite pod "Show Advanced" na strani My Domains, v razdelku "Email Link Obfuscation". Nastavitev velja za posamezno domeno.
 
-Ko je omogočeno, se povezave v omenah, odgovorih, novih komentarjih, naročenih straneh, komentarjih profila in povzetkih e‑pošte prepišejo v kratke žetone, ki preusmerijo na izvirno stran ob kliku. Cilj je vezan na vaš najemnik: preusmeritev pošilja le na URL‑je, katerih gostitelj se ujema z enim od vaših konfiguriranih domen, žetoni pa samodejno potečejo po 30 dneh.
+Ko je omogočeno, so povezave v e-poštnih sporočilih o omembah, odgovorih, novih komentarjih, naročenih straneh, komentarjih profila in povzetkih prepisane v kratke žetone, ki ob kliku preusmerijo na izvirno stran. Cilj je vezan na vašega najemnika: preusmeritev naprej usmerja samo na URL-je, katerih gostitelj se ujema z eno od vaših konfiguriranih domen, žetoni pa samodejno potečejo po 30 dneh.
 
-Izkušnja ob kliku ostane nespremenjena. Bralci še vedno pristanejo na vaši strani z komentarjem, ki je že pomaknjen v pogled.
+Izkušnja po kliku se ne spremeni. Bralci še vedno pristanejo na vaši strani s komentarjem, pomaknjenim v vidno polje.

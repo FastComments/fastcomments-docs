@@ -4,7 +4,7 @@ FastCommentsでSAML認証を設定するには、管理ダッシュボードで�
 
 SAMLを設定する前に、以下を確認してください:
 
-- FastCommentsのFlexまたはProプラン(SAMLはCreatorsプランでは利用できません)
+- FastCommentsのFlex、Pro、またはUnlimitedプラン(SAMLはCreatorsプランでは利用できません)
 - FastCommentsアカウントへの管理者アクセス権
 - アイデンティティプロバイダーへの管理者アクセス権
 - IdPのSAMLメタデータまたは証明書情報
@@ -16,11 +16,11 @@ SAMLを設定する前に、以下を確認してください:
 3. **SAML Config** ボタンをクリックします
 
 SAML Configボタンが表示されない場合は、以下を確認してください:
-- アカウントに必要なパッケージ(FlexまたはPro)が含まれていること
-- 管理者権限を持っていること
-- ユーザーにAPI AdminまたはAdmin Adminロールが割り当てられていること
+- アカウントが必要なパッケージ(Flex、Pro、またはUnlimited)を利用しているか
+- 管理者権限を持っているか
+- ユーザーにAPI AdminまたはAdmin Adminロールが割り当てられているか
 
-### SAMLの基本設定
+### 基本的なSAML設定
 
 #### SAML認証の有効化
 
@@ -38,7 +38,7 @@ SAML Configボタンが表示されない場合は、以下を確認してくだ
 - アイデンティティプロバイダーの公開証明書
 - SAMLレスポンスの真正性を検証するために使用されます
 - BEGIN/ENDマーカーを含む完全な証明書を指定する必要があります
-- 形式の例:
+- 書式例:
 ```
 -----BEGIN CERTIFICATE-----
 MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
@@ -57,24 +57,24 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 #### セキュリティ設定
 
 **Signature Algorithm**
-- デフォルトはSHA-256(推奨)
+- デフォルトはSHA-256(推奨)です
 - 選択肢: SHA-1、SHA-256、SHA-512
 - IdPの設定と一致している必要があります
 
 **Digest Algorithm**
-- デフォルトはSHA-256(推奨)
+- デフォルトはSHA-256(推奨)です
 - SAMLレスポンスのダイジェスト計算に使用されます
 - IdPの設定と一致している必要があります
 
 **Name ID Format**
-- デフォルトはメールアドレス形式
+- デフォルトはメールアドレス形式です
 - ユーザー識別子のフォーマット方法を決定します
-- 一般的な選択肢: メールアドレス、Persistent、Transient
+- 一般的な選択肢: Email Address、Persistent、Transient
 
 #### 暗号化(任意)
 
 **Private Key for Decryption**
-- IdPがSAMLアサーションを暗号化する場合にのみ必要です
+- IdPがSAMLアサーションを暗号化している場合にのみ必要です
 - 復号に使用する秘密鍵を貼り付けてください
 - ほとんどの環境ではアサーションの暗号化は必要ありません
 
@@ -93,4 +93,4 @@ FastCommentsのSAML設定を保存した後:
 2. 認証フローをテストします
 3. 必要に応じてユーザーロールと権限を設定します
 
-SAMLを有効にすると、IdPの設定に必要なService Provider情報が表示されます。
+IdPの設定に必要なService Providerの情報は、SAMLを有効にすると表示されます。

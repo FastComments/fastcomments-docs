@@ -1,5 +1,5 @@
-Для клиентов с аккаунтами Pro или Enterprise разрешен white labeling. Просто <a href="https://fastcomments.com/auth/my-account/help" target="_blank">свяжитесь с нами</a>, и мы будем рады помочь.
+Белая маркировка входит в тариф FastComments Unlimited. Для клиентов с тарифами Pro или Enterprise белая маркировка разрешена. Просто <a href="https://fastcomments.com/auth/my-account/help" target="_blank">свяжитесь с нами</a>, и мы с радостью поможем.
 
-Если вы просто хотите убрать наш логотип из виджета комментариев, это автоматически доступно на тарифах Creators, Flex и Pro, а также на тарифах Mini, Plus и Business.
+Если вы просто хотите удалить наш логотип из виджета комментариев, это автоматически доступно на тарифах Creators, Flex, Pro и Unlimited, а также на тарифах Mini, Plus и Business.
 
 Эти тарифы также предоставляют ту же функциональность для писем, отправляемых с нашей платформы.

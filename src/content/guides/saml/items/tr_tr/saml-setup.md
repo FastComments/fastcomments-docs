@@ -4,7 +4,7 @@ FastComments'te SAML kimlik doğrulamasını kurmak hem yönetici panelinizde ya
 
 SAML'yi yapılandırmadan önce şunlara sahip olduğunuzdan emin olun:
 
-- Bir FastComments Flex veya Pro planı (SAML, Creators planında mevcut değildir)
+- Bir FastComments Flex, Pro veya Unlimited planı (SAML, Creators planında mevcut değildir)
 - FastComments hesabınıza yönetici erişimi
 - Kimlik sağlayıcınıza yönetici erişimi
 - IdP'nizin SAML meta verileri veya sertifika bilgileri
@@ -16,8 +16,8 @@ SAML'yi yapılandırmadan önce şunlara sahip olduğunuzdan emin olun:
 3. **SAML Config** düğmesine tıklayın
 
 SAML Config düğmesini görmüyorsanız, şunları doğrulayın:
-- Hesabınızın gerekli pakete (Flex veya Pro) sahip olduğu
-- Yönetici izinlerine sahip olduğunuz
+- Hesabınızın gerekli pakete sahip olduğu (Flex, Pro veya Unlimited)
+- Yönetici izinlerinizin olduğu
 - Kullanıcınızın API Admin veya Admin Admin rollerine sahip olduğu
 
 ### Temel SAML Yapılandırması
@@ -35,10 +35,10 @@ SAML Config düğmesini görmüyorsanız, şunları doğrulayın:
 - Örnek: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
 **IdP X.509 Certificate** *(Zorunlu)*
-- Kimlik sağlayıcınızdan gelen genel sertifika
+- Kimlik sağlayıcınızdan alınan genel sertifika
 - SAML yanıtlarının gerçekliğini doğrulamak için kullanılır
 - BEGIN/END işaretleriyle birlikte tam sertifikayı içermelidir
-- Örnek biçim:
+- Örnek format:
 ```
 -----BEGIN CERTIFICATE-----
 MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
@@ -57,17 +57,17 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 #### Güvenlik Ayarları
 
 **Signature Algorithm**
-- Varsayılan olarak SHA-256 (önerilir)
+- Varsayılan olarak SHA-256'dır (önerilir)
 - Seçenekler: SHA-1, SHA-256, SHA-512
 - IdP'nizin yapılandırmasıyla eşleşmelidir
 
 **Digest Algorithm**
-- Varsayılan olarak SHA-256 (önerilir)
+- Varsayılan olarak SHA-256'dır (önerilir)
 - SAML yanıtlarında özet (digest) hesaplaması için kullanılır
 - IdP'nizin yapılandırmasıyla eşleşmelidir
 
 **Name ID Format**
-- Varsayılan olarak E-posta Adresi biçimindedir
+- Varsayılan olarak E-posta Adresi formatıdır
 - Kullanıcı tanımlayıcılarının nasıl biçimlendirileceğini belirler
 - Yaygın seçenekler: E-posta Adresi, Persistent, Transient
 
@@ -75,7 +75,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 **Private Key for Decryption**
 - Yalnızca IdP'niz SAML assertion'larını şifreliyorsa gereklidir
-- Şifre çözme için kullanılan özel anahtarınızı yapıştırın
+- Şifre çözme için kullandığınız özel anahtarı yapıştırın
 - Çoğu dağıtım assertion şifrelemesi gerektirmez
 
 ### Yapılandırmayı Kaydetme
@@ -89,8 +89,8 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 FastComments SAML yapılandırmanızı kaydettikten sonra:
 
-1. Service Provider bilgilerini kullanarak kimlik sağlayıcınızı yapılandırın
+1. Hizmet Sağlayıcı (Service Provider) bilgilerini kullanarak kimlik sağlayıcınızı yapılandırın
 2. Kimlik doğrulama akışını test edin
-3. Gerektiği şekilde kullanıcı rollerini ve izinlerini ayarlayın
+3. Gerektiği gibi kullanıcı rolleri ve izinleri ayarlayın
 
-IdP yapılandırmanız için gereken Service Provider bilgileri, SAML etkinleştirildikten sonra görüntülenecektir.
+SAML etkinleştirildikten sonra IdP yapılandırmanız için gereken Hizmet Sağlayıcı bilgileri görüntülenecektir.

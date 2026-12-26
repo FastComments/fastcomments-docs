@@ -1,3 +1,1 @@
-FastComments podpira preverjanje pristnosti SAML 2.0 za stranke na načrtih Flex in Pro. SAML omogoča varno enkratno prijavo (SSO) 
-preko ponudnika identitete vaše organizacije, kar uporabnikom omogoča dostop do FastComments z uporabo obstoječih korporativnih poverilnic. 
-Ta vodič zajema nastavitev, konfiguracijo in odpravljanje težav pri preverjanju pristnosti SAML.
+FastComments podpira SAML 2.0 avtentikacijo za stranke na paketih Flex, Pro in Unlimited. SAML omogoča varno avtentikacijo z enotno prijavo (SSO) prek ponudnika identitete vaše organizacije, kar uporabnikom omogoča dostop do FastComments z obstoječimi korporativnimi poverilnicami. Ta vodnik pokriva nastavitev, konfiguracijo in odpravljanje težav s SAML avtentikacijo.

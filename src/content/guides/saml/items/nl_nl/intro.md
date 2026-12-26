@@ -1,3 +1,1 @@
-FastComments ondersteunt SAML 2.0-authenticatie voor klanten op Flex- en Pro-abonnementen. SAML maakt veilige single sign-on (SSO) 
-authenticatie mogelijk via de identiteitsprovider van uw organisatie, waardoor gebruikers toegang krijgen tot FastComments met hun bestaande bedrijfsreferenties. 
-Deze handleiding behandelt de installatie, configuratie en probleemoplossing van SAML-authenticatie.
+FastComments ondersteunt SAML 2.0-authenticatie voor klanten op Flex-, Pro- en Unlimited-abonnementen. SAML maakt veilige single sign-on (SSO)-authenticatie mogelijk via de identity provider van uw organisatie, zodat gebruikers toegang hebben tot FastComments met hun bestaande bedrijfsreferenties. Deze gids behandelt de installatie, configuratie en probleemoplossing van SAML-authenticatie.

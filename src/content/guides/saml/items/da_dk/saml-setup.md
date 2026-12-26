@@ -1,44 +1,44 @@
-Opsætning af SAML-autentificering i FastComments kræver både konfiguration i din administrationskonsol og opsætning i din identitetsudbyder.
+Opsætning af SAML-godkendelse i FastComments kræver både konfiguration i dit admin-dashboard og opsætning i din identitetsudbyder.
 
 ### Forudsætninger
 
-Før du konfigurerer SAML, skal du sikre dig, at du har:
+Inden du konfigurerer SAML, skal du sikre dig, at du har:
 
-- En FastComments Flex- eller Pro-plan (SAML er ikke tilgængelig på Creators-planen)
+- En FastComments Flex, Pro eller Unlimited-plan (SAML er ikke tilgængelig på Creators-planen)
 - Administrativ adgang til din FastComments-konto
 - Administrativ adgang til din identitetsudbyder
 - Din IdP's SAML-metadata eller certifikatinformation
 
 ### Adgang til SAML-konfiguration
 
-1. Log ind på dit [FastComments administrationsdashboard](https://fastcomments.com/auth/my-account)
-2. Gå til **API/SSO-indstillinger** i venstre sidebjælke
-3. Klik på knappen **SAML-konfiguration**
+1. Log ind på dit [FastComments admin-dashboard](https://fastcomments.com/auth/my-account)
+2. Naviger til **API/SSO Settings** i venstre sidebjælke
+3. Klik på knappen **SAML Config**
 
-Hvis du ikke kan se knappen **SAML-konfiguration**, skal du kontrollere, at:
-- Din konto har den nødvendige pakke (Flex eller Pro)
+Hvis du ikke kan se knappen SAML Config, skal du kontrollere, at:
+- Din konto har den påkrævede pakke (Flex, Pro eller Unlimited)
 - Du har administrative rettigheder
 - Din bruger har rollerne API Admin eller Admin Admin
 
 ### Grundlæggende SAML-konfiguration
 
-#### Aktivér SAML-autentificering
+#### Aktivér SAML-godkendelse
 
-1. Markér afkrydsningsfeltet **Aktivér SAML-autentificering**
+1. Sæt kryds i afkrydsningsfeltet **Enable SAML Authentication**
 2. Dette aktiverer SAML for din tenant og gør konfigurationsfelterne tilgængelige
 
-#### Obligatoriske felter
+#### Påkrævede felter
 
 **IdP Single Sign-On URL** *(Påkrævet)*
-- URL'en hvor brugere vil blive omdirigeret for autentificering
-- Normalt leveret af din identitetsudbyder
+- URL'en, hvor brugere bliver omdirigeret til godkendelse
+- Leveres normalt af din identitetsudbyder
 - Eksempel: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
-**IdP X.509-certifikat** *(Påkrævet)*
+**IdP X.509 Certificate** *(Påkrævet)*
 - Det offentlige certifikat fra din identitetsudbyder
 - Bruges til at verificere ægtheden af SAML-svar
-- Skal inkludere det fulde certifikat med BEGIN/END-markører
-- Eksempelformat:
+- Skal indeholde hele certifikatet med BEGIN/END-markører
+- Eksempel på format:
 ```
 -----BEGIN CERTIFICATE-----
 MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
@@ -47,50 +47,50 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 #### Valgfrie felter
 
-**IdP Entity ID / Udsteder**
+**IdP Entity ID / Issuer**
 - Identificerer din identitetsudbyder
-- Hvis den efterlades tom, bruges som standard din FastComments-URL
-- Skal matche den udsteder, der er konfigureret i din IdP
+- Hvis det efterlades tomt, bruges som standard din FastComments-URL
+- Skal svare til issuer konfigureret i din IdP
 
 ### Avanceret konfiguration
 
 #### Sikkerhedsindstillinger
 
-**Signaturalgoritme**
+**Signature Algorithm**
 - Standard er SHA-256 (anbefalet)
 - Muligheder: SHA-1, SHA-256, SHA-512
-- Skal matche din IdP's konfiguration
+- Skal svare til din IdP's konfiguration
 
-**Digest-algoritme**
+**Digest Algorithm**
 - Standard er SHA-256 (anbefalet)
-- Bruges til beregning af digest i SAML-svar
-- Skal matche din IdP's konfiguration
+- Bruges til digest-beregning i SAML-svar
+- Skal svare til din IdP's konfiguration
 
-**Name ID-format**
-- Standard er e-mailadresseformat
+**Name ID Format**
+- Standard er Email Address-formatet
 - Bestemmer, hvordan brugeridentifikatorer formateres
 - Almindelige muligheder: Email Address, Persistent, Transient
 
 #### Kryptering (valgfrit)
 
-**Privat nøgle til dekryptering**
-- Kun nødvendigt, hvis din IdP krypterer SAML-assertioner
+**Private Key for Decryption**
+- Kræves kun, hvis din IdP krypterer SAML-assertions
 - Indsæt din private nøgle, der bruges til dekryptering
-- De fleste installationer kræver ikke kryptering af assertioner
+- De fleste installationer kræver ikke kryptering af assertions
 
-### Gem konfiguration
+### Gem konfigurationen
 
-1. Gennemgå alle indstillinger for korrekthed
-2. Klik på **Gem SAML-konfiguration**
+1. Gennemgå alle indstillinger for nøjagtighed
+2. Klik på **Save SAML Configuration**
 3. Systemet vil validere din konfiguration
-4. Hvis det lykkes, vil du se en bekræftelsesmeddelelse
+4. Hvis det lykkes, vil du se en bekræftelsesbesked
 
-### Næste skridt
+### Næste trin
 
-Efter at have gemt din FastComments SAML-konfiguration:
+Efter du har gemt din FastComments SAML-konfiguration:
 
 1. Konfigurer din identitetsudbyder ved hjælp af Service Provider-oplysningerne
-2. Test autentificeringsflowet
+2. Test godkendelsesflowet
 3. Opsæt brugerroller og tilladelser efter behov
 
-Service Provider-oplysningerne, der er nødvendige til din IdP-konfiguration, vises, når SAML er aktiveret.
+Service Provider-oplysningerne, der er nødvendige for din IdP-konfiguration, vises, når SAML er aktiveret.

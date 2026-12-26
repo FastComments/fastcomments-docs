@@ -1,43 +1,43 @@
-Nastavitev SAML overjanja v FastComments zahteva tako konfiguracijo v vašem upravljalskem vmesniku kot nastavitve pri vašem ponudniku identitete.
+Nastavitev SAML avtentikacije v FastComments zahteva konfiguracijo tako v vaši admin nadzorni plošči kot pri vašem ponudniku identitete.
 
 ### Predpogoji
 
-Pred konfiguracijo SAML zagotovite, da imate:
+Preden konfigurirate SAML, poskrbite, da imate:
 
-- Načrt FastComments Flex ali Pro (SAML ni na voljo v načrtu Creators)
-- Administrativni dostop do vašega FastComments računa
-- Administrativni dostop do vašega ponudnika identitete
-- SAML metapodatke ali informacije o certifikatu vašega IdP
+- Paket FastComments Flex, Pro ali Unlimited (SAML ni na voljo v paketu Creators)
+- Administratorski dostop do vašega FastComments računa
+- Administratorski dostop do vašega ponudnika identitete
+- SAML metapodatke ali podatke o certifikatu vašega IdP
 
-### Dostop do konfiguracije SAML
+### Dostop do SAML konfiguracije
 
-1. Prijavite se v vaš [FastComments admin dashboard](https://fastcomments.com/auth/my-account)
-2. Navigirajte do **API/SSO Settings** v levem stranskem meniju
+1. Prijavite se v svojo [FastComments admin nadzorno ploščo](https://fastcomments.com/auth/my-account)
+2. Pomaknite se do **API/SSO Settings** v levi stranski vrstici
 3. Kliknite gumb **SAML Config**
 
-Če ne vidite gumba **SAML Config**, preverite, da:
-- Vaš račun ima zahtevan paket (Flex ali Pro)
-- Imate administratorske pravice
-- Vaš uporabnik ima vloge API Admin ali Admin Admin
+Če gumba SAML Config ne vidite, preverite, da:
+- ima vaš račun zahtevani paket (Flex, Pro ali Unlimited)
+- imate administratorska dovoljenja
+- ima vaš uporabnik vloge API Admin ali Admin Admin
 
-### Osnovna konfiguracija SAML
+### Osnovna SAML konfiguracija
 
-#### Omogočanje SAML overjanja
+#### Omogočanje SAML avtentikacije
 
 1. Označite potrditveno polje **Enable SAML Authentication**
-2. To aktivira SAML za vašega najemnika in omogoči polja konfiguracije
+2. To aktivira SAML za vašega najemnika in omogoči dostop do konfiguracijskih polj
 
 #### Obvezna polja
 
-**IdP Single Sign-On URL** *(Obvezno)*
-- URL, na katerega bodo uporabniki preusmerjeni za overjanje
+**IdP Single Sign-On URL** *(obvezno)*
+- URL, kamor bodo uporabniki preusmerjeni za avtentikacijo
 - Običajno ga zagotovi vaš ponudnik identitete
 - Primer: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
-**IdP X.509 Certificate** *(Obvezno)*
+**IdP X.509 Certificate** *(obvezno)*
 - Javni certifikat vašega ponudnika identitete
 - Uporablja se za preverjanje pristnosti SAML odgovorov
-- Mora vsebovati celoten certifikat z oznakami BEGIN/END
+- Vključiti morate celoten certifikat z oznakama BEGIN/END
 - Primer formata:
 ```
 -----BEGIN CERTIFICATE-----
@@ -49,8 +49,8 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 **IdP Entity ID / Issuer**
 - Identificira vašega ponudnika identitete
-- Če je prazno, privzeto uporabi vaš FastComments URL
-- Mora se ujemati z izdajateljem, nastavljenim v vašem IdP
+- Če je prazno, se privzeto uporabi vaš FastComments URL
+- Morala bi se ujemati z issuer vrednostjo, konfigurirano v vašem IdP
 
 ### Napredna konfiguracija
 
@@ -59,38 +59,38 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 **Signature Algorithm**
 - Privzeto SHA-256 (priporočeno)
 - Možnosti: SHA-1, SHA-256, SHA-512
-- Mora ustrezati konfiguraciji vašega IdP
+- Morala bi se ujemati s konfiguracijo vašega IdP
 
 **Digest Algorithm**
 - Privzeto SHA-256 (priporočeno)
-- Uporablja se za izračun zgoščevanja v SAML odgovorih
-- Mora ustrezati konfiguraciji vašega IdP
+- Uporablja se za izračun povzetka (digest) v SAML odgovorih
+- Morala bi se ujemati s konfiguracijo vašega IdP
 
 **Name ID Format**
-- Privzeto: oblika e-poštnega naslova
-- Določa, kako so oblikovani identifikatorji uporabnikov
+- Privzeto format e-poštnega naslova
+- Določa, kako so formatirani identifikatorji uporabnikov
 - Pogoste možnosti: Email Address, Persistent, Transient
 
 #### Šifriranje (neobvezno)
 
 **Private Key for Decryption**
-- Potreben samo, če vaš IdP šifrira SAML trditve
-- Prilepite vaš zasebni ključ, uporabljen za dešifriranje
+- Potrebno le, če vaš IdP šifrira SAML trditve (assertions)
+- Prilepite svoj zasebni ključ, uporabljen za dešifriranje
 - Večina namestitev ne zahteva šifriranja trditev
 
 ### Shranjevanje konfiguracije
 
-1. Preglejte vse nastavitve za točnost
+1. Preverite vse nastavitve za natančnost
 2. Kliknite **Save SAML Configuration**
-3. Sistem bo preveril vašo konfiguracijo
-4. Če je uspešno, boste videli potrdilno sporočilo
+3. Sistem bo validiral vašo konfiguracijo
+4. Če je uspešno, boste videli potrditveno sporočilo
 
 ### Naslednji koraki
 
-Po shranitvi vaše FastComments SAML konfiguracije:
+Po shranjevanju vaše FastComments SAML konfiguracije:
 
-1. Konfigurirajte vašega ponudnika identitete z uporabo informacij o ponudniku storitev
-2. Preizkusite postopek overjanja
-3. Nastavite uporabniške vloge in dovoljenja po potrebi
+1. Konfigurirajte svojega ponudnika identitete z informacijami Service Provider
+2. Preizkusite potek avtentikacije
+3. Po potrebi nastavite vloge in dovoljenja uporabnikov
 
-Informacije o ponudniku storitev, potrebne za konfiguracijo vašega IdP, bodo prikazane, ko bo SAML omogočen.
+Informacije Service Provider, potrebne za konfiguracijo vašega IdP, bodo prikazane, ko bo SAML omogočen.

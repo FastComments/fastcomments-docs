@@ -1,8 +1,8 @@
-Una volta completata la configurazione di FastComments, i commenti non vengono più inviati a WordPress. Il widget invia ogni commento dal browser del visitatore a FastComments, dove viene verificato per lo spam prima di essere mostrato.
+Una volta completata la configurazione di FastComments, i commenti non vengono più inviati a WordPress. Il widget invia ogni commento dal browser del visitatore a FastComments, dove viene verificato per lo spam prima di essere visualizzato.
 
 #### Endpoint nativi dei commenti di WordPress
 
-Il plugin blocca i due modi nativi di inviare un commento a WordPress. Le richieste a `wp-comments-post.php` e la creazione di commenti tramite la WordPress REST API vengono rifiutate con una risposta `403`. I bot che pubblicano direttamente su questi endpoint non aggiungono più righe alla tabella `wp_comments`.
+Il plugin blocca i due metodi nativi di invio di un commento a WordPress. Le richieste a `wp-comments-post.php` e la creazione di commenti tramite la REST API di WordPress vengono rifiutate con una risposta `403`. I bot che pubblicano direttamente su questi endpoint non aggiungono più righe alla tabella `wp_comments`.
 
 I plugin anti-spam che filtrano il modulo nativo dei commenti di WordPress, come Akismet, non verificano i commenti pubblicati tramite FastComments. Il filtraggio dello spam viene effettuato da FastComments.
 
@@ -22,13 +22,13 @@ Il rilevatore apprende dalla moderazione. Contrassegnare un commento come `Spam`
 
 - `Naïve Bayes (Shared)`: un classificatore addestrato da tutti gli account FastComments.
 - `Naïve Bayes (Isolated)`: un classificatore addestrato solo dalle azioni di moderazione nel tuo account.
-- `LLM`: un modello linguistico di grandi dimensioni. Questa opzione è disponibile con la fatturazione Flex e viene fatturata in base ai token utilizzati.
+- `LLM`: un modello linguistico di grandi dimensioni. Questa opzione è disponibile su Flex, dove viene fatturata in base ai token utilizzati, e su Unlimited, dove è inclusa.
 
-FastComments mantiene anche un fattore di affidabilità per ogni commentatore sul sito, basato su fattori come da quanto tempo commenta, quanti commenti ha pubblicato e se i suoi commenti sono stati fissati in evidenza. Il filtro anti-spam è meno severo per i commentatori con un fattore di affidabilità elevato.
+FastComments mantiene anche un fattore di affidabilità per ogni commentatore del sito, basato su fattori come da quanto tempo commenta, quanti commenti ha pubblicato e se i suoi commenti sono stati fissati in evidenza. Il filtro anti-spam è meno severo per i commentatori con un fattore di affidabilità elevato.
 
 I rilevatori e il fattore di affidabilità sono descritti in [Spam Detection](/guide-moderation.html#spam-detection).
 
-#### Impostazioni per un alto volume di spam
+#### Impostazioni per un volume elevato di spam
 
 Le seguenti impostazioni si trovano nella pagina [Comment Moderation Settings](https://fastcomments.com/auth/my-account/moderate-comments/settings):
 
@@ -40,4 +40,4 @@ Le seguenti impostazioni si trovano nella pagina [Comment Moderation Settings](h
 
 #### Spam e cache della pagina
 
-I commenti vengono caricati dal widget nel browser e non fanno parte dell'HTML che Pagely memorizza nella cache. Un commento contrassegnato come spam o rimosso scompare dalla pagina senza che sia necessario svuotare la cache.
+I commenti vengono caricati dal widget nel browser e non fanno parte dell'HTML che Pagely memorizza nella cache. Un commento contrassegnato come spam o rimosso scompare dalla pagina senza necessità di svuotare la cache.

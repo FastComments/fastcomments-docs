@@ -84,13 +84,13 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 
 2. **Attributs de rôle** :
    - Confirmez que l'IdP envoie les informations de rôle/groupe
-   - Vérifiez que les noms d'attributs de rôle correspondent aux attentes de FastComments
-   - Vérifiez que les valeurs de rôle correspondent exactement aux noms de rôles FastComments
+   - Vérifiez que les noms des attributs de rôle correspondent aux attentes de FastComments
+   - Vérifiez que les valeurs des rôles correspondent exactement aux noms de rôles FastComments
 
 3. **Format des attributs** :
-   - Testez à la fois les formats de rôle en tableau et séparés par des virgules
-   - Assurez-vous que les valeurs d'attributs ne contiennent pas d'espaces superflus
-   - Vérifiez la sensibilité à la casse dans les noms de rôles
+   - Testez les formats de rôles en tableau et séparés par des virgules
+   - Assurez-vous que les valeurs des attributs ne contiennent pas d'espaces superflus
+   - Vérifiez la sensibilité à la casse des noms de rôles
 
 ### Problèmes de flux d'authentification
 
@@ -99,20 +99,20 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 **Symptômes** :
 - Le navigateur redirige sans fin entre FastComments et l'IdP
 - L'authentification ne se termine jamais
-- Redirections multiples visibles dans les outils de développement du navigateur
+- Plusieurs redirections visibles dans les outils de développement du navigateur
 
 **Solutions** :
 1. **Vérifier la configuration du SP** :
    - Vérifiez que l'Entity ID correspond exactement à la configuration de l'IdP
    - Assurez-vous que l'ACS URL est correctement configurée dans l'IdP
-   - Vérifiez l'absence de barres obliques finales dans les URLs
+   - Vérifiez l'absence de barres obliques finales dans les URL
 
 2. **Problèmes de session** :
    - Effacez les cookies du navigateur et réessayez
    - Testez dans une fenêtre de navigation privée
    - Vérifiez les paramètres d'expiration de session
 
-#### Accès refusé après authentification
+#### Accès refusé après l'authentification
 
 **Symptômes** :
 - L'authentification SAML réussit
@@ -126,7 +126,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
    - Confirmez que les noms de rôles correspondent exactement aux exigences de FastComments
 
 2. **Limitations du forfait** :
-   - Vérifiez que le compte dispose du forfait Flex ou Pro
+   - Vérifiez que le compte dispose du forfait Flex, Pro ou Unlimited
    - Vérifiez que la fonctionnalité SAML est activée pour le forfait
    - Contactez le support si le forfait inclut SAML mais que la fonctionnalité n'est pas disponible
 
@@ -148,7 +148,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 
 **Problèmes courants** :
 - Les filtres de groupes ne fonctionnent pas correctement
-- Déclarations d'attributs mal configurées
+- Les déclarations d'attributs sont mal configurées
 - Problèmes d'attribution d'application
 
 **Solutions** :
@@ -168,7 +168,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 - Vérifiez la propagation de l'appartenance aux groupes
 - Vérifiez le mappage des attributs de l'application SAML
 
-### Problèmes de réseau et de connectivité
+### Problèmes réseau et de connectivité
 
 #### Erreurs de délai d'attente
 
@@ -181,7 +181,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 1. **Connectivité réseau** :
    - Vérifiez que les règles de pare-feu autorisent la communication avec FastComments
    - Vérifiez la résolution DNS de fastcomments.com
-   - Testez la connectivité réseau depuis l'IdP vers FastComments
+   - Testez la connectivité réseau de l'IdP vers FastComments
 
 2. **Problèmes de performance** :
    - Vérifiez les temps de réponse de l'IdP
@@ -232,7 +232,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 
 Lors du contact avec le support, fournissez :
 - Les messages d'erreur exacts et les horodatages
-- Les détails de configuration SAML (sans données sensibles)
+- Les détails de la configuration SAML (sans données sensibles)
 - Le type et la version de l'IdP
 - Les étapes pour reproduire le problème
 - Les informations sur le navigateur et le réseau
@@ -257,7 +257,7 @@ Pour les problèmes spécifiques à l'IdP :
 #### Bonnes pratiques
 
 1. **Tester minutieusement** :
-   - Testez les modifications de configuration dans un environnement de non-production
+   - Testez les modifications de configuration dans un environnement hors production
    - Vérifiez avec plusieurs utilisateurs de test
    - Documentez les configurations fonctionnelles
 
@@ -276,9 +276,9 @@ Pour les problèmes spécifiques à l'IdP :
 1. **Gestion des certificats** :
    - Surveillez les dates d'expiration des certificats
    - Planifiez les procédures de rotation des certificats
-   - Testez les mises à jour de certificats avant l'expiration
+   - Testez les mises à jour des certificats avant l'expiration
 
 2. **Revues de configuration** :
    - Revoyez régulièrement la configuration SAML
    - Vérifiez que la configuration de l'IdP reste à jour
-   - Mettez à jour la documentation au fur et à mesure des changements
+   - Mettez à jour la documentation au fur et à mesure des modifications

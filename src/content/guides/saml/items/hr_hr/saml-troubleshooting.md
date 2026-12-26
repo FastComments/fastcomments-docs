@@ -6,7 +6,7 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 
 **Simptomi**:
 - Pogreška "Certificate validation failed"
-- Korisnici ne mogu završiti SAML autentifikaciju
+- Korisnici ne mogu dovršiti SAML autentifikaciju
 - SAML odgovori su odbijeni
 
 **Uobičajeni uzroci**:
@@ -39,7 +39,7 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 - Poruke o pogrešci "Invalid signature"
 
 **Rješenja**:
-1. **Neslaganje algoritma**:
+1. **Nesukladnost algoritma**:
    - Provjerite da algoritam potpisa u FastComments odgovara IdP-u
    - Isprobajte različite algoritme potpisa (SHA-256, SHA-1, SHA-512)
    - Provjerite da algoritam sažetka odgovara IdP konfiguraciji
@@ -56,18 +56,18 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 **Simptomi**:
 - IdP prijavljuje "Unknown Service Provider"
 - SAML odgovori idu na pogrešnu krajnju točku
-- Autentifikacija se ne završava
+- Autentifikacija se ne dovršava
 
 **Rješenja**:
 1. **Provjerite SP informacije**:
    - Kopirajte točan Entity ID iz FastComments konfiguracije
    - Osigurajte da ACS URL odgovara formatu: `https://fastcomments.com/saml/callback/{tenant-id}`
-   - Provjerite ima li pogrešaka u tenant ID-u
+   - Provjerite ima li pogrešaka u ID-u stanara (tenant ID)
 
 2. **IdP konfiguracija**:
    - Ažurirajte IdP s ispravnim SP Entity ID-om
    - Konfigurirajte odgovarajući ACS/Reply URL
-   - Provjerite postavke IdP bindinga (poželjan HTTP-POST)
+   - Provjerite postavke IdP vezivanja (poželjno HTTP-POST)
 
 #### Nedostajući ili neispravni atributi
 
@@ -88,7 +88,7 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
    - Provjerite da vrijednosti uloga točno odgovaraju nazivima uloga FastComments
 
 3. **Format atributa**:
-   - Testirajte i format uloga kao niza i kao vrijednosti odvojene zarezima
+   - Testirajte i format uloga kao niz i kao vrijednosti odvojene zarezom
    - Osigurajte da vrijednosti atributa nemaju dodatne razmake
    - Provjerite osjetljivost na velika i mala slova u nazivima uloga
 
@@ -97,8 +97,8 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 #### Petlja preusmjeravanja
 
 **Simptomi**:
-- Preglednik beskonačno preusmjerava između FastComments i IdP-a
-- Autentifikacija se nikada ne završava
+- Preglednik beskrajno preusmjerava između FastComments i IdP-a
+- Autentifikacija se nikada ne dovršava
 - Višestruka preusmjeravanja prikazana u razvojnim alatima preglednika
 
 **Rješenja**:
@@ -109,7 +109,7 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 
 2. **Problemi sa sesijom**:
    - Očistite kolačiće preglednika i pokušajte ponovno
-   - Testirajte u anonimnom/privatnom prozoru preglednika
+   - Testirajte u anonimnom/private prozoru preglednika
    - Provjerite postavke isteka sesije
 
 #### Odbijen pristup nakon autentifikacije
@@ -126,9 +126,9 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
    - Potvrdite da nazivi uloga točno odgovaraju zahtjevima FastComments
 
 2. **Ograničenja paketa**:
-   - Provjerite ima li račun Flex ili Pro plan
+   - Provjerite ima li račun Flex, Pro ili Unlimited plan
    - Provjerite je li SAML značajka omogućena za paket
-   - Kontaktirajte podršku ako paket uključuje SAML, ali značajka nije dostupna
+   - Obratite se podršci ako paket uključuje SAML, ali značajka nije dostupna
 
 ### Problemi specifični za davatelja identiteta
 
@@ -180,8 +180,8 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 **Rješenja**:
 1. **Mrežna povezanost**:
    - Provjerite pravila vatrozida koja dopuštaju komunikaciju s FastComments
-   - Provjerite DNS razrješavanje za fastcomments.com
-   - Testirajte mrežnu povezanost od IdP-a do FastComments
+   - Provjerite DNS razrješenje za fastcomments.com
+   - Testirajte mrežnu povezanost s IdP-a do FastComments
 
 2. **Problemi s performansama**:
    - Provjerite vrijeme odgovora IdP-a
@@ -191,7 +191,7 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 #### SSL/TLS problemi
 
 **Simptomi**:
-- Upozorenja o certifikatima tijekom autentifikacije
+- Upozorenja o certifikatu tijekom autentifikacije
 - Neuspjeli SSL handshake
 - Pogreške "Secure connection failed"
 
@@ -207,12 +207,12 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 1. **Razvojni alati preglednika**:
    - Pratite karticu Network tijekom SAML toka
    - Provjerite konzolu za JavaScript pogreške
-   - Istražite SAML POST zahtjeve (ako su vidljivi)
+   - Ispitajte SAML POST zahtjeve (ako su vidljivi)
 
 2. **IdP zapisivanje**:
    - Omogućite SAML otklanjanje pogrešaka u vašem IdP-u
    - Pregledajte IdP zapise za detalje SAML zahtjeva/odgovora
-   - Provjerite postoje li problemi s mapiranjem atributa
+   - Provjerite probleme s mapiranjem atributa
 
 #### Uobičajene poruke zapisa
 
@@ -223,10 +223,10 @@ Ovaj vodič pokriva uobičajene probleme s SAML autentifikacijom i njihova rješ
 
 **IdP zapisi**:
 - "Unknown service provider" - Nepodudaranje Entity ID-a
-- "Invalid ACS URL" - URL Assertion Consumer Service-a je neispravan
+- "Invalid ACS URL" - URL Assertion Consumer Service je neispravan
 - "User not assigned" - Korisnik nema pristup SAML aplikaciji
 
-### Traženje pomoći
+### Kako zatražiti pomoć
 
 #### Informacije koje treba prikupiti
 
@@ -241,7 +241,7 @@ Kada kontaktirate podršku, pružite:
 
 Za probleme vezane uz SAML:
 1. Koristite [portal za podršku](https://fastcomments.com/auth/my-account/help)
-2. Uključite tenant ID i e-poštu pogođenih korisnika
+2. Uključite ID stanara (tenant ID) i e-poštu pogođenih korisnika
 3. Pružite poruke o pogreškama i detalje konfiguracije
 4. Navedite vrstu IdP-a i pristup konfiguraciji
 
@@ -250,7 +250,7 @@ Za probleme vezane uz SAML:
 Za probleme specifične za IdP:
 - Posavjetujte se s IdP dokumentacijom za rješavanje SAML problema
 - Koristite IdP kanale podrške za probleme s konfiguracijom
-- Iskoristite IdP forumne zajednice za uobičajene probleme
+- Iskoristite IdP forum zajednice za uobičajene probleme
 
 ### Savjeti za prevenciju
 
@@ -281,4 +281,4 @@ Za probleme specifične za IdP:
 2. **Pregledi konfiguracije**:
    - Redovito pregledavajte SAML konfiguraciju
    - Provjerite je li IdP konfiguracija i dalje aktualna
-   - Ažurirajte dokumentaciju kako se mijene prave
+   - Ažurirajte dokumentaciju kako se mijene

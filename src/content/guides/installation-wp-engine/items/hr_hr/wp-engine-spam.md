@@ -1,10 +1,10 @@
-Nakon što je FastComments postavljanje dovršeno, komentari se više ne šalju u WordPress. Widget šalje svaki komentar iz preglednika posjetitelja u FastComments, gdje se provjerava na spam prije nego što se prikaže.
+Nakon što je FastComments postavljanje završeno, komentari se više ne šalju u WordPress. Widget šalje svaki komentar iz preglednika posjetitelja u FastComments, gdje se provjerava na spam prije nego što se prikaže.
 
-#### Izvorne WordPress krajnje točke za komentare
+#### Izvorni WordPress krajnje točke za komentare
 
-Dodatak blokira dva izvorna načina slanja komentara u WordPress. Zahtjevi na `wp-comments-post.php` i stvaranje komentara putem WordPress REST API-ja odbijaju se s `403` odgovorom. Botovi koji objavljuju izravno na te krajnje točke više ne dodaju retke u tablicu `wp_comments`.
+Dodatak blokira dva izvorna načina slanja komentara u WordPress. Zahtjevi na `wp-comments-post.php` i stvaranje komentara putem WordPress REST API-ja odbijaju se s `403` odgovorom. Botovi koji objavljuju izravno na te krajnje točke više ne dodaju redove u tablicu `wp_comments`.
 
-Spam dodaci koji filtriraju izvorni WordPress obrazac za komentare, poput Akismeta, ne provjeravaju komentare objavljene putem FastComments. Spam filtriranje umjesto toga obavlja FastComments.
+Spam dodaci koji filtriraju izvorni WordPress obrazac za komentare, poput Akismet, ne provjeravaju komentare objavljene putem FastComments. Filtriranje spama umjesto toga obavlja FastComments.
 
 #### Komentari uvezeni iz WordPressa
 
@@ -12,25 +12,25 @@ Uvoz tijekom postavljanja zadržava status koji je svaki komentar imao u WordPre
 
 - Komentari označeni kao spam u WordPressu uvoze se kao spam i ostaju skriveni.
 - Komentari koji čekaju moderaciju uvoze se kao neodobreni i ostaju skriveni.
-- Komentari u smeću se ne uvoze.
+- Komentari u košu se ne uvoze.
 
 #### Otkrivanje spama
 
-Otkrivanje spama omogućeno je prema zadanim postavkama i pokreće se kada se komentar objavi. Komentar otkriven kao spam ostaje skriven dok ga moderator ne označi kao `Not Spam`. Komentari administratora i moderatora se ne provjeravaju.
+Otkrivanje spama omogućeno je prema zadanim postavkama i pokreće se kada se objavi komentar. Komentar otkriven kao spam ostaje skriven dok ga moderator ne označi kao `Not Spam`. Komentari administratora i moderatora se ne provjeravaju.
 
-Detektor uči iz moderacije. Označavanje komentara kao `Spam`, ili označavanje otkrivenog komentara kao `Not Spam`, trenira ga. Postavka `Spam Filter` odabire koji se detektor koristi:
+Detektor uči iz moderacije. Označavanje komentara kao `Spam` ili označavanje otkrivenog komentara kao `Not Spam` trenira ga. Postavka `Spam Filter` odabire koji se detektor koristi:
 
 - `Naïve Bayes (Shared)`: klasifikator kojeg treniraju svi FastComments računi.
 - `Naïve Bayes (Isolated)`: klasifikator kojeg treniraju samo akcije moderacije u vašem računu.
-- `LLM`: veliki jezični model. Ova je opcija dostupna na Flex naplati i naplaćuje se po iskorištenim tokenima.
+- `LLM`: veliki jezični model. Ova je opcija dostupna na Flex planu, gdje se naplaćuje po korištenim tokenima, i na Unlimited planu, gdje je uključena.
 
-FastComments također vodi faktor povjerenja za svakog komentatora na stranici, na temelju čimbenika poput trajanja komentiranja, broja komentara i toga jesu li njihovi komentari bili prikvačeni. Spam filter je manje strog prema komentatorima s visokim faktorom povjerenja.
+FastComments također čini faktor povjerenja za svakog komentatora na stranici, na temelju čimbenika poput koliko dugo komentiraju, koliko komentara imaju i jesu li njihovi komentari bili prikvačeni. Spam filter je manje strog za komentatore s visokim faktorom povjerenja.
 
-Detektori i faktor povjerenja opisani su u [Spam Detection](/guide-moderation.html#spam-detection).
+Detektori i faktor povjerenja opisani su u [Otkrivanje spama](/guide-moderation.html#spam-detection).
 
-#### Postavke za veliku količinu spama
+#### Postavke za velik volumen spama
 
-Sljedeće postavke nalaze se na stranici [Comment Moderation Settings](https://fastcomments.com/auth/my-account/moderate-comments/settings):
+Sljedeće postavke nalaze se na stranici [Postavke moderacije komentara](https://fastcomments.com/auth/my-account/moderate-comments/settings):
 
 - `Block Spam` odbija komentar koji izgleda kao spam i traži od komentatora da ga promijeni. Komentar se ne sprema i ne ulazi u red za moderaciju.
 - `How to Handle Repeat Comments` dopušta ponovljene komentare, blokira ih ili ih označava kao spam i drži ih za moderaciju.
@@ -40,4 +40,4 @@ Sljedeće postavke nalaze se na stranici [Comment Moderation Settings](https://f
 
 #### Spam i predmemorija stranice
 
-Komentare učitava widget u pregledniku i nisu dio HTML-a koji WP Engine predmemorira. Komentar označen kao spam ili uklonjen nestaje sa stranice bez čišćenja predmemorije.
+Komentare učitava widget u pregledniku i nisu dio HTML-a koji WP Engine predmemorira. Komentar koji je označen kao spam ili uklonjen nestaje sa stranice bez čišćenja predmemorije.

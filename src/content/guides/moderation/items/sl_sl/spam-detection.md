@@ -1,39 +1,39 @@
-Privzeto FastComments vključuje učljiv sistem za zaznavanje neželene pošte.
+FastComments ima privzeto vključeno usposobljivo zaznavanje neželene pošte (spam).
 
-Ko moderirate komentarje in jih označite kot **Neželeno**, ali označite komentarje, ki so bili samodejno zaznani kot **Neželeno**, kot **Ni neželeno**, se bo sistem za zaznavanje neželene pošte iz teh dejanj učil, da natančneje ugotovi, kaj želite označiti kot neželeno pošto.
+Ko moderirate komentarje in jih označite kot **Spam**, ali pa komentarje, ki jih je sistem samodejno zaznal kot **Spam**, označite kot **Not Spam**, se sistem za zaznavanje neželene pošte uči iz teh dejanj, da bolj natančno določi, kaj želite, da se šteje za spam.
 
-Komentarji, označeni kot **Neželeno**, ne bodo samodejno odobreni, zato se ne bodo prikazali, dokler jih izrecno ne označite kot **Ni neželeno**.
+Komentarji, označeni kot **Spam**, ne bodo samodejno odobreni, zato se ne bodo prikazali, dokler jih izrecno ne označite kot **Not Spam**.
 
-Zaznavanje neželene pošte lahko onemogočite na strani Nastavitve moderiranja komentarjev.
+Zaznavanje neželene pošte lahko onemogočite na strani Comment Moderation Settings.
 
 ### Različni detektorji neželene pošte
 
 FastComments podpira tri načine zaznavanja neželene pošte:
 
-1. Tradicionalni Naïve-Bayes klasifikator, ki se neprestano uči in je deljen med vsemi najemniki FastComments.com.
-2. Tradicionalni Naïve-Bayes klasifikator, ki se neprestano uči in je **izoliran** za vašega najemnika.
-3. Uporaba LLM-ja (velikega jezikovnega modela).
+1. Tradicionalni Naïve-Bayes klasifikator, ki se nenehno usposablja in je v skupni rabi med vsemi najemniki FastComments.com.
+2. Tradicionalni Naïve-Bayes klasifikator, ki se nenehno usposablja in je **izoliran** na vašega najemnika.
+3. Uporaba LLM (velikega jezikovnega modela).
 
-Vsi imajo dostop do deljenega in izoliranega Naïve-Bayes klasifikatorja.
+Do skupnega in izoliranega Naïve-Bayes klasifikatorja imajo dostop vsi.
 
-Možnost LLM je izbirna na strani Nastavitve moderiranja komentarjev, če ste na Flex obračunavanju, saj se zaračunava glede na uporabljene tokene.
+Možnost LLM je mogoče izbrati na strani Comment Moderation Settings, če ste na paketu Flex, ki se obračunava na podlagi porabljenih žetonov, ali na paketu Unlimited, ki jo vključuje.
 
-### Faktor zaupanja
+### Dejavnik zaupanja
 
-FastComments prilagodi filter neželene pošte za uporabnika glede na to, koliko mu je na določeni strani zaupano.
+FastComments prilagodi filter neželene pošte za uporabnika glede na to, koliko je zaupanja vreden za dano spletno stran.
 
-Na primer, če so skrbniki pripeli veliko njihovih komentarjev, potem so verjetno zelo zaupanja vredni uporabniki. Ali pa, če so bili član spletnega mesta dolgo časa in imajo veliko komentarjev, je lahko njihov faktor zaupanja visok.
+Na primer, če so administratorji pripeli veliko njegovih komentarjev, je verjetno zelo zaupanja vreden uporabnik. Ali pa, če je že dolgo član spletnega strani in ima veliko komentarjev, je lahko tudi njegov dejavnik zaupanja visok.
 
 ### SSO
 
-Komentarji, objavljeni s strani SSO uporabnikov, so lahko obravnavani kot neželena pošta in bodo tako tudi preverjeni. Izjema je, če ima SSO uporabnik enak e-poštni naslov kot uporabnik najemnika, ki ima eno ali več naslednjih dovoljenj:
+Komentarje, objavljene s strani SSO uporabnikov, je mogoče šteti za neželeno pošto in bodo ustrezno preverjeni. Izjema je, če ima SSO uporabnik isti e-poštni naslov kot najemniški uporabnik z enim ali več naslednjimi dovoljenji:
 
 - Account Owner
 - Super Admin
 - Comment Moderator Admin
 
-SSO uporabniki s temi dovoljenji ne bodo imeli svojih komentarjev preverjenih za neželeno pošto.
+Komentarji SSO uporabnikov s temi dovoljenji ne bodo preverjeni za neželeno pošto.
 
-### Ponovljena sporočila
+### Ponavljajoča se sporočila
 
-FastComments bo zaznal in preprečil ponovljena sporočila. Prav tako bo zaznal ponovljena sporočila, ki so zelo podobna, da bi pomagal preprečiti neželeno pošto. To ni mogoče onemogočiti, saj preprečuje zlorabo naše platforme. Če imate visok faktor zaupanja, se to upošteva pri preprečevanju ponovljenih sporočil.
+FastComments bo zaznal in preprečil ponavljajoča se sporočila. Zaznal bo tudi ponavljajoča se sporočila, ki so si zelo podobna, da pomaga preprečiti neželeno pošto. Tega ni mogoče onemogočiti, saj preprečuje zlorabo naše platforme. Če imate visok dejavnik zaupanja, se to upošteva pri preprečevanju ponavljajočih se sporočil.

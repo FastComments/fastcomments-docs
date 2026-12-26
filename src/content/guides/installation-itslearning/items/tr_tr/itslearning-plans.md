@@ -1,3 +1,3 @@
-FastComments LTI 1.3 entegrasyonu Flex ve Pro planlarında, ayrıca Plus ve Business planlarında ek ücret olmadan dahildir.
+FastComments LTI 1.3 entegrasyonu, Flex, Pro ve Unlimited planlarında ve Plus ile Business planlarında ek ücret olmadan dahildir.
 
-itslearning'in Manage apps dokümantasyonu, bir uzantının başlatılmasının kişisel verileri üçüncü tarafa gönderebileceğini ve bunun bir veri işleme sözleşmesi gibi yasal bir düzenleme gerektirdiğini belirtir. FastComments veri işleme sözleşmesine <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a> adresinden ulaşılabilir.
+itslearning'in Manage apps dokümantasyonu, bir uzantının başlatılmasının kişisel verileri üçüncü tarafa gönderebileceğini ve bunun veri işleme sözleşmesi gibi yasal bir düzenleme gerektirdiğini belirtir. FastComments veri işleme sözleşmesine <a href="https://fastcomments.com/dpa" target="_blank">fastcomments.com/dpa</a> adresinden ulaşılabilir.

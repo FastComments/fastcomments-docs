@@ -31,7 +31,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
    - Use la URL de metadatos del IdP si está disponible
    - Confirme que el certificado coincida con la configuración actual del IdP
 
-#### Fallo en la Verificación de Firma
+#### Falló la Verificación de Firma
 
 **Síntomas**:
 - Errores de validación de la firma de la aserción SAML
@@ -39,7 +39,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 - Mensajes de error "Invalid signature" (firma inválida)
 
 **Soluciones**:
-1. **Discrepancia de Algoritmo**:
+1. **Desajuste de Algoritmo**:
    - Compruebe que el algoritmo de firma en FastComments coincida con el del IdP
    - Pruebe diferentes algoritmos de firma (SHA-256, SHA-1, SHA-512)
    - Verifique que el algoritmo de digest coincida con la configuración del IdP
@@ -55,17 +55,17 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 
 **Síntomas**:
 - El IdP informa "Unknown Service Provider" (proveedor de servicios desconocido)
-- Las respuestas SAML van a un endpoint incorrecto
+- Las respuestas SAML van al endpoint incorrecto
 - La autenticación no se completa
 
 **Soluciones**:
 1. **Verificar la Información del SP**:
    - Copie el Entity ID exacto de la configuración de FastComments
    - Asegúrese de que la ACS URL coincida con el formato: `https://fastcomments.com/saml/callback/{tenant-id}`
-   - Compruebe si hay errores tipográficos en el ID del tenant
+   - Compruebe que no haya errores tipográficos en el ID del tenant
 
 2. **Configuración del IdP**:
-   - Actualice el IdP con el SP Entity ID correcto
+   - Actualice el IdP con el Entity ID del SP correcto
    - Configure la ACS/Reply URL adecuada
    - Verifique la configuración de binding del IdP (se prefiere HTTP-POST)
 
@@ -88,18 +88,18 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
    - Verifique que los valores de los roles coincidan exactamente con los nombres de roles de FastComments
 
 3. **Formato de los Atributos**:
-   - Pruebe tanto el formato de array como el separado por comas para los roles
+   - Pruebe tanto el formato de array como el de roles separados por comas
    - Asegúrese de que los valores de los atributos no tengan espacios en blanco adicionales
    - Compruebe la sensibilidad a mayúsculas y minúsculas en los nombres de los roles
 
-### Problemas en el Flujo de Autenticación
+### Problemas del Flujo de Autenticación
 
 #### Bucle de Redirección
 
 **Síntomas**:
 - El navegador se redirige sin fin entre FastComments y el IdP
 - La autenticación nunca se completa
-- Se muestran múltiples redirecciones en las herramientas de desarrollo del navegador
+- Se muestran múltiples redirecciones en las herramientas de desarrollador del navegador
 
 **Soluciones**:
 1. **Comprobar la Configuración del SP**:
@@ -110,7 +110,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 2. **Problemas de Sesión**:
    - Borre las cookies del navegador e inténtelo de nuevo
    - Pruebe en una ventana de navegación de incógnito/privada
-   - Compruebe la configuración de tiempo de espera de la sesión
+   - Compruebe la configuración de tiempo de espera de sesión
 
 #### Acceso Denegado Después de la Autenticación
 
@@ -126,11 +126,11 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
    - Confirme que los nombres de los roles coincidan exactamente con los requisitos de FastComments
 
 2. **Limitaciones del Plan**:
-   - Verifique que la cuenta tenga el plan Flex o Pro
+   - Verifique que la cuenta tenga un plan Flex, Pro o Unlimited
    - Compruebe que la función SAML esté habilitada para el plan
    - Contacte con soporte si el plan incluye SAML pero la función no está disponible
 
-### Problemas Específicos de Proveedores de Identidad
+### Problemas Específicos del Proveedor de Identidad
 
 #### Microsoft Azure AD
 
@@ -140,7 +140,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 - Requisitos de asignación de usuarios
 
 **Soluciones**:
-- Compruebe la asignación del usuario a la aplicación de FastComments
+- Compruebe la asignación del usuario a la aplicación FastComments
 - Verifique que los roles de la aplicación estén correctamente configurados
 - Asegúrese de que el mapeo de claims incluya los atributos requeridos
 
@@ -174,7 +174,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 
 **Síntomas**:
 - El proceso de autenticación agota el tiempo de espera
-- Errores "Request timeout" (tiempo de espera de la solicitud) o similares
+- Errores de "Request timeout" (tiempo de espera de la solicitud) o similares
 - Flujo de autenticación lento
 
 **Soluciones**:
@@ -193,7 +193,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 **Síntomas**:
 - Advertencias de certificado durante la autenticación
 - Fallos en el handshake SSL
-- Errores "Secure connection failed" (falló la conexión segura)
+- Errores de "Secure connection failed" (falló la conexión segura)
 
 **Soluciones**:
 - Asegúrese de que todos los endpoints SAML usen HTTPS
@@ -204,9 +204,9 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 
 #### Habilitar Información de Depuración
 
-1. **Herramientas de Desarrollo del Navegador**:
+1. **Herramientas de Desarrollador del Navegador**:
    - Supervise la pestaña Network durante el flujo SAML
-   - Compruebe la Console en busca de errores de JavaScript
+   - Compruebe la Consola en busca de errores de JavaScript
    - Examine las solicitudes POST de SAML (si son visibles)
 
 2. **Registros del IdP**:
@@ -222,7 +222,7 @@ Esta guía cubre problemas comunes de autenticación SAML y sus soluciones.
 - "Missing email attribute" - No se proporcionó el correo electrónico requerido en la respuesta SAML
 
 **Registros del IdP**:
-- "Unknown service provider" - Discrepancia en el Entity ID
+- "Unknown service provider" - Desajuste del Entity ID
 - "Invalid ACS URL" - La URL del Assertion Consumer Service es incorrecta
 - "User not assigned" - El usuario no tiene acceso a la aplicación SAML
 
@@ -257,7 +257,7 @@ Para problemas específicos del IdP:
 #### Mejores Prácticas
 
 1. **Probar a Fondo**:
-   - Pruebe los cambios de configuración en un entorno que no sea de producción
+   - Pruebe los cambios de configuración en un entorno de no producción
    - Verifique con varios usuarios de prueba
    - Documente las configuraciones que funcionan
 
@@ -267,7 +267,7 @@ Para problemas específicos del IdP:
    - Supervise los cambios de configuración del IdP
 
 3. **Documentación**:
-   - Mantenga documentación de la configuración SAML
+   - Mantenga la documentación de la configuración SAML
    - Documente cualquier configuración personalizada o solución alternativa
    - Guarde la información de contacto de los administradores del IdP
 

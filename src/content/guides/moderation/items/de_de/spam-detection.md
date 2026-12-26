@@ -1,39 +1,39 @@
 Standardmäßig verfügt FastComments über eine trainierbare Spam-Erkennung.
 
-Wenn Sie Kommentare moderieren und sie als **Spam** markieren, oder automatisch als **Spam** erkannte Kommentare als **Nicht Spam** markieren, lernt das Spam-Erkennungssystem aus diesen Aktionen, um genauer zu bestimmen, was Sie als Spam betrachten.
+Wenn Sie Kommentare moderieren und sie als **Spam** markieren oder Kommentare, die automatisch als **Spam** erkannt wurden, als **Not Spam** markieren, lernt das Spam-Erkennungssystem aus diesen Aktionen, um genauer zu bestimmen, was Sie als Spam betrachten.
 
-Als **Spam** markierte Kommentare werden nicht automatisch genehmigt und erscheinen daher nicht, bis sie ausdrücklich als **Nicht Spam** markiert werden.
+Kommentare, die als **Spam** markiert wurden, werden nicht automatisch freigegeben, d. h. sie werden erst angezeigt, wenn sie explizit als **Not Spam** markiert wurden.
 
-Die Spam-Erkennung kann über die Seite mit den Einstellungen zur Kommentar-Moderation deaktiviert werden.
+Die Spam-Erkennung kann über die Seite mit den Kommentar-Moderationseinstellungen deaktiviert werden.
 
-### Verschiedene Spam-Detektoren
+### Verschiedene Spam-Erkennungsmethoden
 
-FastComments unterstützt drei Möglichkeiten zur Spam-Erkennung:
+FastComments unterstützt drei Möglichkeiten zur Erkennung von Spam:
 
-1. Ein traditioneller Naïve-Bayes-Klassifikator, der kontinuierlich trainiert wird und der über alle FastComments.com tenants hinweg gemeinsam genutzt wird.
-2. Ein traditioneller Naïve-Bayes-Klassifikator, der kontinuierlich trainiert wird und für Ihren tenant **isoliert** ist.
-3. Verwendung eines LLM (großes Sprachmodell).
+1. Ein klassischer Naïve-Bayes-Klassifikator, der kontinuierlich trainiert wird und von allen FastComments.com-Tenants gemeinsam genutzt wird.
+2. Ein klassischer Naïve-Bayes-Klassifikator, der kontinuierlich trainiert wird und auf Ihren Tenant **isoliert** ist.
+3. Die Verwendung eines LLM (Large Language Model).
 
 Jeder hat Zugriff auf die gemeinsam genutzten und isolierten Naïve-Bayes-Klassifikatoren.
 
-Die LLM-Option kann auf der Seite mit den Einstellungen zur Kommentar-Moderation ausgewählt werden, wenn Sie auf Flex billing sind, da sie nach verwendeten Tokens abgerechnet wird.
+Die LLM-Option kann auf der Seite mit den Kommentar-Moderationseinstellungen ausgewählt werden, wenn Sie den Flex-Tarif nutzen, der auf Basis der verwendeten Tokens abrechnet, oder den Unlimited-Tarif, der diese Funktion beinhaltet.
 
 ### Vertrauensfaktor
 
-FastComments passt den Spam-Filter für einen Benutzer daran an, wie vertrauenswürdig er für die jeweilige Site ist.
+FastComments passt den Spam-Filter für einen Benutzer basierend darauf an, wie vertrauenswürdig er für die jeweilige Website ist.
 
-Wenn Administratoren beispielsweise viele ihrer Kommentare angepinnt haben, ist der Nutzer wahrscheinlich sehr vertrauenswürdig. Oder wenn er schon lange Mitglied der Site ist und viele Kommentare hat, kann auch sein Vertrauensfaktor hoch sein.
+Wenn Administratoren beispielsweise viele seiner Kommentare angepinnt haben, ist er wahrscheinlich ein sehr vertrauenswürdiger Benutzer. Oder wenn er seit langer Zeit Mitglied der Website ist und viele Kommentare verfasst hat, kann auch sein Vertrauensfaktor hoch sein.
 
 ### SSO
 
-Von SSO-Nutzern verfasste Kommentare können als Spam betrachtet und entsprechend überprüft werden. Die Ausnahme ist, wenn der SSO-Nutzer dieselbe E-Mail-Adresse hat wie ein Tenant-Benutzer, der eine oder mehrere der folgenden Berechtigungen besitzt:
+Kommentare, die von SSO-Benutzern gepostet werden, können als Spam eingestuft werden und werden entsprechend überprüft. Eine Ausnahme gilt, wenn der SSO-Benutzer dieselbe E-Mail-Adresse wie ein Tenant-Benutzer hat, der über eine oder mehrere der folgenden Berechtigungen verfügt:
 
 - Account Owner
 - Super Admin
 - Comment Moderator Admin
 
-SSO-Nutzer mit diesen Berechtigungen werden nicht auf Spam überprüft.
+Kommentare von SSO-Benutzern mit diesen Berechtigungen werden nicht auf Spam überprüft.
 
 ### Wiederholte Nachrichten
 
-FastComments erkennt und verhindert wiederholte Nachrichten. Es erkennt außerdem wiederholte Nachrichten, die sehr ähnlich sind, um Spam zu verhindern. Dies kann nicht deaktiviert werden, da es verhindert, dass unsere Plattform für Missbrauch verwendet wird. Wenn Sie einen hohen Vertrauensfaktor haben, wird dies bei der Verhinderung wiederholter Nachrichten berücksichtigt.
+FastComments erkennt und verhindert wiederholte Nachrichten. Es erkennt auch wiederholte Nachrichten, die sehr ähnlich sind, um Spam zu verhindern. Dies kann nicht deaktiviert werden, da es verhindert, dass unsere Plattform für Missbrauch genutzt wird. Wenn Sie einen hohen Vertrauensfaktor haben, wird dieser bei der Verhinderung wiederholter Nachrichten berücksichtigt.

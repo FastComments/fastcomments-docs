@@ -1,4 +1,4 @@
-Assim que a configuração do FastComments é concluída, os comentários não são mais enviados ao WordPress. O widget envia cada comentário do navegador do visitante para o FastComments, onde ele é verificado contra spam antes de ser exibido.
+Depois que a configuração do FastComments é concluída, os comentários não são mais enviados ao WordPress. O widget envia cada comentário do navegador do visitante para o FastComments, onde ele é verificado contra spam antes de ser exibido.
 
 #### Endpoints Nativos de Comentários do WordPress
 
@@ -22,17 +22,17 @@ O detector aprende com a moderação. Marcar um comentário como `Spam`, ou marc
 
 - `Naïve Bayes (Shared)`: um classificador treinado por todas as contas do FastComments.
 - `Naïve Bayes (Isolated)`: um classificador treinado apenas pelas ações de moderação da sua conta.
-- `LLM`: um modelo de linguagem de grande escala. Esta opção está disponível no plano Flex e é cobrada pelos tokens utilizados.
+- `LLM`: um modelo de linguagem de grande escala. Esta opção está disponível no Flex, onde é cobrada pelos tokens utilizados, e no Unlimited, onde está incluída.
 
 O FastComments também mantém um fator de confiança para cada comentarista no site, baseado em fatores como há quanto tempo ele comenta, quantos comentários ele tem e se seus comentários foram fixados. O filtro de spam é menos rigoroso para comentaristas com um fator de confiança alto.
 
-Os detectores e o fator de confiança são descritos em [Detecção de Spam](/guide-moderation.html#spam-detection).
+Os detectores e o fator de confiança são descritos em [Spam Detection](/guide-moderation.html#spam-detection).
 
 #### Configurações para Alto Volume de Spam
 
 As seguintes configurações estão na página [Comment Moderation Settings](https://fastcomments.com/auth/my-account/moderate-comments/settings):
 
-- `Block Spam` rejeita um comentário que parece spam e pede ao comentarista para alterá-lo. O comentário não é salvo e não entra na fila de moderação.
+- `Block Spam` rejeita um comentário que parece ser spam e pede ao comentarista para alterá-lo. O comentário não é salvo e não entra na fila de moderação.
 - `How to Handle Repeat Comments` permite comentários repetidos, bloqueia-os ou marca-os como spam e os mantém para moderação.
 - `Only Auto Approve Verified Comments` oculta comentários de comentaristas que não verificaram seu endereço de e-mail até que um moderador os aprove.
 - `Automatically Remove Unverified Comments` exclui comentários que permanecem não verificados após um período que você escolhe. Comentários não verificados que um moderador aprovou são mantidos.

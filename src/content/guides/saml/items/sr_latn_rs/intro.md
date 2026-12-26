@@ -1,3 +1,1 @@
-FastComments podržava SAML 2.0 autentifikaciju za korisnike na Flex i Pro planovima. SAML omogućava bezbednu jedinstvenu prijavu (SSO) 
-autentifikaciju preko provajdera identiteta vaše organizacije, omogućavajući korisnicima da pristupe FastComments koristeći postojeće korporativne podatke za prijavu. 
-Ovaj vodič pokriva podešavanje, konfiguraciju i rešavanje problema SAML autentifikacije.
+FastComments podržava SAML 2.0 autentifikaciju za korisnike na Flex, Pro i Unlimited planovima. SAML omogućava sigurnu single sign-on (SSO) autentifikaciju putem identity provider-a vaše organizacije, čime korisnici mogu pristupiti FastComments koristeći svoje postojeće korporativne akreditive. Ovaj vodič pokriva podešavanje, konfiguraciju i rešavanje problema sa SAML autentifikacijom.

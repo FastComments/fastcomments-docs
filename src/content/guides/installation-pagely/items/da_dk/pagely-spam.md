@@ -1,6 +1,6 @@
 Når FastComments-opsætningen er fuldført, sendes kommentarer ikke længere til WordPress. Widgetten sender hver kommentar fra besøgendes browser til FastComments, hvor den tjekkes for spam, før den vises.
 
-#### Native WordPress-kommentarendpoints
+#### Native WordPress-kommentar-endpoints
 
 Pluginet blokerer de to native måder at indsende en kommentar til WordPress på. Anmodninger til `wp-comments-post.php` og oprettelse af kommentarer via WordPress REST API afvises med et `403`-svar. Bots, der poster direkte til disse endpoints, tilføjer ikke længere rækker til `wp_comments`-tabellen.
 
@@ -10,19 +10,19 @@ Spam-plugins, der filtrerer den native WordPress-kommentarformular, såsom Akism
 
 Importen under opsætningen bevarer den status, hver kommentar havde i WordPress:
 
-- Kommentarer markeret som spam i WordPress importeres som spam og forbliver skjulte.
+- Kommentarer, der er markeret som spam i WordPress, importeres som spam og forbliver skjulte.
 - Kommentarer, der afventer moderation, importeres som ikke-godkendte og forbliver skjulte.
 - Kommentarer i papirkurven importeres ikke.
 
 #### Spamdetektion
 
-Spamdetektion er aktiveret som standard og kører, når en kommentar postes. En kommentar, der opdages som spam, skjules, indtil en moderator markerer den som `Not Spam`. Kommentarer fra administratorer og moderatorer tjekkes ikke.
+Spamdetektion er aktiveret som standard og kører, når en kommentar postes. En kommentar, der detekteres som spam, er skjult, indtil en moderator markerer den som `Not Spam`. Kommentarer fra administratorer og moderatorer tjekkes ikke.
 
-Detektoren lærer af moderation. At markere en kommentar som `Spam` eller markere en opdaget kommentar som `Not Spam` træner den. Indstillingen `Spam Filter` vælger, hvilken detektor der bruges:
+Detektoren lærer af moderation. At markere en kommentar som `Spam` eller markere en detekteret kommentar som `Not Spam` træner den. Indstillingen `Spam Filter` vælger, hvilken detektor der bruges:
 
 - `Naïve Bayes (Shared)`: en klassifikator trænet af alle FastComments-konti.
 - `Naïve Bayes (Isolated)`: en klassifikator, der kun trænes af moderationshandlingerne i din konto.
-- `LLM`: en stor sprogmodel. Denne indstilling er tilgængelig på Flex-fakturering og faktureres efter antallet af brugte tokens.
+- `LLM`: en stor sprogmodel. Denne mulighed er tilgængelig på Flex, hvor den faktureres efter antal brugte tokens, og på Unlimited, hvor den er inkluderet.
 
 FastComments holder også en tillidsfaktor for hver kommentator på siden, baseret på faktorer som hvor længe de har kommenteret, hvor mange kommentarer de har, og om deres kommentarer er blevet fastgjort. Spamfilteret er mindre strengt for kommentatorer med en høj tillidsfaktor.
 
