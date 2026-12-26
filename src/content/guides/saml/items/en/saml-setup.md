@@ -4,7 +4,7 @@ Setting up SAML authentication in FastComments requires both configuration in yo
 
 Before configuring SAML, ensure you have:
 
-- A FastComments Flex, Pro or Unlimited plan (SAML is not available on the Creators plan)
+- The FastComments Unlimited plan or a custom enterprise plan. Creators, Flex and Pro do not include SAML, except for some older Flex and Pro accounts that already have it.
 - Administrative access to your FastComments account
 - Administrative access to your identity provider
 - Your IdP's SAML metadata or certificate information
@@ -16,7 +16,7 @@ Before configuring SAML, ensure you have:
 3. Click the **SAML Config** button
 
 If you don't see the SAML Config button, verify that:
-- Your account has the required package (Flex, Pro or Unlimited)
+- Your account's package includes SAML (Unlimited or a custom enterprise plan)
 - You have administrative permissions
 - Your user has API Admin or Admin Admin roles
 
