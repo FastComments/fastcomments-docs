@@ -10,6 +10,8 @@ The pricing varies based on package:
    - First site is included. Each additional site is $10/mo.
 3. FastComments Pro
    - Included in package pricing. Limit of ten sites.
+4. FastComments Unlimited
+   - Included in package pricing. No limit on sites.
 
 Accounts on the FastComments Mini, Plus or Business plans, which were offered for a short time in December 2026, keep the number of sites their plan included: one site on Mini (three for subscriptions started before December 10, 2026), three on Plus (five for subscriptions started before December 10, 2026) and ten on Business.
 

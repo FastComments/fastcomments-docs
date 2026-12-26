@@ -4,6 +4,8 @@ You change plans from the [Billing Info](https://fastcomments.com/auth/my-accoun
 
 On a fixed plan the Billing Info page shows the plan picker. Choose `Pay Monthly` or `Pay Annually`, select the plan you want, re-enter your card details, and submit.
 
+If your account was created before `FastComments Unlimited` was offered, it is not in the plan picker. [Contact support](https://fastcomments.com/auth/my-account/help) and we will switch you.
+
 The change is prorated by Stripe and applied immediately: you are credited for the unused part of your current period, charged for the rest of the period on the new plan, and the resulting invoice is charged to your card right away. If your bank asks you to confirm the payment, your plan only changes once the confirmation completes. A failed payment leaves your plan as it was.
 
 A plan is shown as `Unavailable` when your usage this month already exceeds one of its limits. Click the question mark next to it to see which limit.

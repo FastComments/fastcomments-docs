@@ -17,8 +17,8 @@ FastComments supports three ways of detecting spam:
 
 Everyone has access to the shared and isolated Naïve-Bayes classifiers.
 
-The LLM option is selectable in the Comment Moderation Settings page if you are on Flex billing, since it bills based
-on tokens used.
+The LLM option is selectable in the Comment Moderation Settings page if you are on Flex, which bills based
+on tokens used, or on Unlimited, which includes it.
 
 ### Trust Factor
 

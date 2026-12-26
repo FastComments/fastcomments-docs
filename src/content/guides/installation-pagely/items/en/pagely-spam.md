@@ -22,7 +22,7 @@ The detector learns from moderation. Marking a comment `Spam`, or marking a dete
 
 - `Naïve Bayes (Shared)`: a classifier trained by all FastComments accounts.
 - `Naïve Bayes (Isolated)`: a classifier trained only by the moderation actions in your account.
-- `LLM`: a large language model. This option is available on Flex billing and is billed by tokens used.
+- `LLM`: a large language model. This option is available on Flex, where it is billed by tokens used, and on Unlimited, where it is included.
 
 FastComments also keeps a trust factor for each commenter on the site, based on factors such as how long they have been commenting, how many comments they have, and whether their comments have been pinned. The spam filter is less strict for commenters with a high trust factor.
 

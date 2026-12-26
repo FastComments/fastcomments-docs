@@ -126,7 +126,7 @@ This guide covers common SAML authentication issues and their solutions.
    - Confirm role names match FastComments requirements exactly
 
 2. **Package Limitations**:
-   - Verify account has Flex or Pro plan
+   - Verify account has Flex, Pro or Unlimited plan
    - Check SAML feature is enabled for the package
    - Contact support if package includes SAML but feature unavailable
 
