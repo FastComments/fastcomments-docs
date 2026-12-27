@@ -31,7 +31,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
    - Utilisez l'URL des métadonnées de l'IdP si disponible
    - Confirmez que le certificat correspond à la configuration actuelle de l'IdP
 
-#### Échec de la vérification de la signature
+#### Échec de la vérification de signature
 
 **Symptômes** :
 - Erreurs de validation de la signature de l'assertion SAML
@@ -42,12 +42,12 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 1. **Incompatibilité d'algorithme** :
    - Vérifiez que l'algorithme de signature dans FastComments correspond à celui de l'IdP
    - Essayez différents algorithmes de signature (SHA-256, SHA-1, SHA-512)
-   - Vérifiez que l'algorithme de digest correspond à la configuration de l'IdP
+   - Vérifiez que l'algorithme de hachage correspond à la configuration de l'IdP
 
 2. **Problèmes de certificat** :
    - Assurez-vous que le bon certificat de signature est configuré
    - Vérifiez que le certificat correspond à la clé privée utilisée par l'IdP
-   - Vérifiez s'il y a eu une rotation de certificat dans l'IdP
+   - Vérifiez s'il y a eu une rotation de certificats dans l'IdP
 
 ### Problèmes de configuration
 
@@ -88,7 +88,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
    - Vérifiez que les valeurs des rôles correspondent exactement aux noms de rôles FastComments
 
 3. **Format des attributs** :
-   - Testez les formats de rôles en tableau et séparés par des virgules
+   - Testez les formats de rôles sous forme de tableau et séparés par des virgules
    - Assurez-vous que les valeurs des attributs ne contiennent pas d'espaces superflus
    - Vérifiez la sensibilité à la casse des noms de rôles
 
@@ -112,7 +112,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
    - Testez dans une fenêtre de navigation privée
    - Vérifiez les paramètres d'expiration de session
 
-#### Accès refusé après l'authentification
+#### Accès refusé après authentification
 
 **Symptômes** :
 - L'authentification SAML réussit
@@ -126,7 +126,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
    - Confirmez que les noms de rôles correspondent exactement aux exigences de FastComments
 
 2. **Limitations du forfait** :
-   - Vérifiez que le compte dispose du forfait Flex, Pro ou Unlimited
+   - Vérifiez que le compte dispose du forfait Unlimited ou d'un forfait entreprise personnalisé
    - Vérifiez que la fonctionnalité SAML est activée pour le forfait
    - Contactez le support si le forfait inclut SAML mais que la fonctionnalité n'est pas disponible
 
@@ -148,12 +148,12 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 
 **Problèmes courants** :
 - Les filtres de groupes ne fonctionnent pas correctement
-- Les déclarations d'attributs sont mal configurées
+- Les instructions d'attributs sont mal configurées
 - Problèmes d'attribution d'application
 
 **Solutions** :
-- Revoyez la configuration des déclarations d'attributs
-- Vérifiez l'attribution des groupes et les règles de filtrage
+- Revoyez la configuration des instructions d'attributs
+- Vérifiez les règles d'attribution et de filtrage des groupes
 - Vérifiez que l'application est attribuée aux utilisateurs/groupes appropriés
 
 #### Google Workspace
@@ -174,14 +174,14 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 
 **Symptômes** :
 - Le processus d'authentification expire
-- Erreurs « Délai de la requête dépassé » ou similaires
+- Erreurs « Délai d'attente de la requête dépassé » ou similaires
 - Flux d'authentification lent
 
 **Solutions** :
 1. **Connectivité réseau** :
    - Vérifiez que les règles de pare-feu autorisent la communication avec FastComments
    - Vérifiez la résolution DNS de fastcomments.com
-   - Testez la connectivité réseau de l'IdP vers FastComments
+   - Testez la connectivité réseau depuis l'IdP vers FastComments
 
 2. **Problèmes de performance** :
    - Vérifiez les temps de réponse de l'IdP
@@ -192,7 +192,7 @@ Ce guide couvre les problèmes courants d'authentification SAML et leurs solutio
 
 **Symptômes** :
 - Avertissements de certificat pendant l'authentification
-- Échecs de handshake SSL
+- Échecs de la poignée de main SSL
 - Erreurs « Échec de la connexion sécurisée »
 
 **Solutions** :
@@ -276,7 +276,7 @@ Pour les problèmes spécifiques à l'IdP :
 1. **Gestion des certificats** :
    - Surveillez les dates d'expiration des certificats
    - Planifiez les procédures de rotation des certificats
-   - Testez les mises à jour des certificats avant l'expiration
+   - Testez les mises à jour de certificats avant l'expiration
 
 2. **Revues de configuration** :
    - Revoyez régulièrement la configuration SAML

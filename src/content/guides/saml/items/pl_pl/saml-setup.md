@@ -4,19 +4,19 @@ Konfiguracja uwierzytelniania SAML w FastComments wymaga zarówno konfiguracji w
 
 Przed skonfigurowaniem SAML upewnij się, że masz:
 
-- Plan FastComments Flex, Pro lub Unlimited (SAML nie jest dostępny w planie Creators)
+- Plan FastComments Unlimited lub niestandardowy plan enterprise. Plany Creators, Flex i Pro nie zawierają SAML, z wyjątkiem niektórych starszych kont Flex i Pro, które już go posiadają.
 - Dostęp administracyjny do swojego konta FastComments
 - Dostęp administracyjny do swojego dostawcy tożsamości
 - Metadane SAML lub informacje o certyfikacie swojego IdP
 
 ### Dostęp do konfiguracji SAML
 
-1. Zaloguj się do swojego [panelu administracyjnego FastComments](https://fastcomments.com/auth/my-account)
-2. Przejdź do sekcji **API/SSO Settings** na lewym pasku bocznym
+1. Zaloguj się do [panelu administracyjnego FastComments](https://fastcomments.com/auth/my-account)
+2. Przejdź do **API/SSO Settings** na lewym pasku bocznym
 3. Kliknij przycisk **SAML Config**
 
 Jeśli nie widzisz przycisku SAML Config, sprawdź, czy:
-- Twoje konto ma wymagany pakiet (Flex, Pro lub Unlimited)
+- Pakiet Twojego konta zawiera SAML (Unlimited lub niestandardowy plan enterprise)
 - Masz uprawnienia administracyjne
 - Twój użytkownik ma role API Admin lub Admin Admin
 
@@ -25,13 +25,13 @@ Jeśli nie widzisz przycisku SAML Config, sprawdź, czy:
 #### Włączanie uwierzytelniania SAML
 
 1. Zaznacz pole wyboru **Enable SAML Authentication**
-2. To aktywuje SAML dla Twojej dzierżawy i udostępni pola konfiguracyjne
+2. To aktywuje SAML dla Twojej tenanta i udostępni pola konfiguracyjne
 
 #### Pola wymagane
 
 **IdP Single Sign-On URL** *(Wymagane)*
-- Adres URL, pod którym użytkownicy będą przekierowywani w celu uwierzytelnienia
-- Zwykle dostarczany przez Twojego dostawcę tożsamości
+- Adres URL, na którym użytkownicy będą przekierowywani w celu uwierzytelnienia
+- Zwykle dostarczany przez dostawcę tożsamości
 - Przykład: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
 **IdP X.509 Certificate** *(Wymagane)*
@@ -74,7 +74,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 #### Szyfrowanie (opcjonalne)
 
 **Private Key for Decryption**
-- Potrzebne tylko wtedy, gdy Twój IdP szyfruje asercje SAML
+- Wymagane tylko wtedy, gdy Twój IdP szyfruje asercje SAML
 - Wklej swój klucz prywatny używany do odszyfrowania
 - Większość wdrożeń nie wymaga szyfrowania asercji
 
@@ -87,10 +87,10 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 ### Kolejne kroki
 
-Po zapisaniu konfiguracji SAML w FastComments:
+Po zapisaniu konfiguracji SAML FastComments:
 
-1. Skonfiguruj swojego dostawcę tożsamości, korzystając z informacji o dostawcy usług (Service Provider)
+1. Skonfiguruj dostawcę tożsamości, korzystając z informacji Service Provider
 2. Przetestuj przepływ uwierzytelniania
 3. W razie potrzeby skonfiguruj role i uprawnienia użytkowników
 
-Informacje o dostawcy usług (Service Provider) potrzebne do konfiguracji Twojego IdP zostaną wyświetlone po włączeniu SAML.
+Informacje Service Provider potrzebne do konfiguracji Twojego IdP zostaną wyświetlone po włączeniu SAML.

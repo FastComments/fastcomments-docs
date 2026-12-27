@@ -1,12 +1,12 @@
-Die Einrichtung der SAML-Authentifizierung in FastComments erfordert sowohl eine Konfiguration in Ihrem Admin-Dashboard als auch eine Einrichtung bei Ihrem Identity Provider.
+Die Einrichtung der SAML-Authentifizierung in FastComments erfordert sowohl eine Konfiguration in Ihrem Admin-Dashboard als auch eine Einrichtung bei Ihrem Identitätsanbieter.
 
 ### Voraussetzungen
 
 Bevor Sie SAML konfigurieren, stellen Sie sicher, dass Sie Folgendes haben:
 
-- Einen FastComments Flex-, Pro- oder Unlimited-Plan (SAML ist im Creators-Plan nicht verfügbar)
+- Den FastComments Unlimited-Plan oder einen individuellen Enterprise-Plan. Creators, Flex und Pro enthalten kein SAML, mit Ausnahme einiger älterer Flex- und Pro-Konten, die es bereits haben.
 - Administrativen Zugriff auf Ihr FastComments-Konto
-- Administrativen Zugriff auf Ihren Identity Provider
+- Administrativen Zugriff auf Ihren Identitätsanbieter
 - Die SAML-Metadaten oder Zertifikatsinformationen Ihres IdP
 
 ### Zugriff auf die SAML-Konfiguration
@@ -15,9 +15,9 @@ Bevor Sie SAML konfigurieren, stellen Sie sicher, dass Sie Folgendes haben:
 2. Navigieren Sie zu **API/SSO Settings** in der linken Seitenleiste
 3. Klicken Sie auf die Schaltfläche **SAML Config**
 
-Wenn Sie die Schaltfläche SAML Config nicht sehen, prüfen Sie Folgendes:
-- Ihr Konto verfügt über das erforderliche Paket (Flex, Pro oder Unlimited)
-- Sie haben Administratorrechte
+Wenn Sie die Schaltfläche SAML Config nicht sehen, überprüfen Sie Folgendes:
+- Das Paket Ihres Kontos enthält SAML (Unlimited oder ein individueller Enterprise-Plan)
+- Sie haben administrative Berechtigungen
 - Ihr Benutzer hat die Rollen API Admin oder Admin Admin
 
 ### Grundlegende SAML-Konfiguration
@@ -25,17 +25,17 @@ Wenn Sie die Schaltfläche SAML Config nicht sehen, prüfen Sie Folgendes:
 #### SAML-Authentifizierung aktivieren
 
 1. Aktivieren Sie das Kontrollkästchen **Enable SAML Authentication**
-2. Dadurch wird SAML für Ihren Tenant aktiviert und die Konfigurationsfelder werden verfügbar
+2. Dies aktiviert SAML für Ihren Tenant und macht die Konfigurationsfelder verfügbar
 
-#### Erforderliche Felder
+#### Pflichtfelder
 
 **IdP Single Sign-On URL** *(Erforderlich)*
 - Die URL, zu der Benutzer zur Authentifizierung weitergeleitet werden
-- Wird normalerweise von Ihrem Identity Provider bereitgestellt
+- Wird normalerweise von Ihrem Identitätsanbieter bereitgestellt
 - Beispiel: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
 **IdP X.509-Zertifikat** *(Erforderlich)*
-- Das öffentliche Zertifikat Ihres Identity Providers
+- Das öffentliche Zertifikat Ihres Identitätsanbieters
 - Wird verwendet, um die Authentizität von SAML-Antworten zu überprüfen
 - Muss das vollständige Zertifikat mit BEGIN/END-Markern enthalten
 - Beispielformat:
@@ -48,7 +48,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 #### Optionale Felder
 
 **IdP Entity ID / Issuer**
-- Identifiziert Ihren Identity Provider
+- Identifiziert Ihren Identitätsanbieter
 - Wenn leer gelassen, wird standardmäßig Ihre FastComments-URL verwendet
 - Sollte mit dem in Ihrem IdP konfigurierten Issuer übereinstimmen
 
@@ -67,7 +67,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 - Sollte mit der Konfiguration Ihres IdP übereinstimmen
 
 **Name ID Format**
-- Standardmäßig E-Mail-Adressformat
+- Standardmäßig das E-Mail-Adressformat
 - Bestimmt, wie Benutzerkennungen formatiert werden
 - Gängige Optionen: Email Address, Persistent, Transient
 
@@ -89,8 +89,8 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 Nach dem Speichern Ihrer FastComments SAML-Konfiguration:
 
-1. Konfigurieren Sie Ihren Identity Provider mit den Service-Provider-Informationen
+1. Konfigurieren Sie Ihren Identitätsanbieter mit den Service-Provider-Informationen
 2. Testen Sie den Authentifizierungsablauf
 3. Richten Sie Benutzerrollen und Berechtigungen nach Bedarf ein
 
-Die für die Konfiguration Ihres IdP benötigten Service-Provider-Informationen werden angezeigt, sobald SAML aktiviert ist.
+Die Service-Provider-Informationen, die Sie für die Konfiguration Ihres IdP benötigen, werden angezeigt, sobald SAML aktiviert ist.

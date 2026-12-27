@@ -2,21 +2,21 @@ La configuration de l'authentification SAML dans FastComments nécessite à la f
 
 ### Prérequis
 
-Avant de configurer SAML, assurez-vous de disposer de :
+Avant de configurer SAML, assurez-vous d'avoir :
 
-- Un plan FastComments Flex, Pro ou Unlimited (SAML n'est pas disponible sur le plan Creators)
+- Le plan FastComments Unlimited ou un plan entreprise personnalisé. Les plans Creators, Flex et Pro n'incluent pas SAML, à l'exception de certains anciens comptes Flex et Pro qui l'ont déjà.
 - Un accès administrateur à votre compte FastComments
 - Un accès administrateur à votre fournisseur d'identité
 - Les métadonnées SAML ou les informations de certificat de votre IdP
 
-### Accéder à la configuration SAML
+### Accès à la configuration SAML
 
 1. Connectez-vous à votre [tableau de bord d'administration FastComments](https://fastcomments.com/auth/my-account)
 2. Accédez à **API/SSO Settings** dans la barre latérale gauche
 3. Cliquez sur le bouton **SAML Config**
 
 Si vous ne voyez pas le bouton SAML Config, vérifiez que :
-- Votre compte dispose du forfait requis (Flex, Pro ou Unlimited)
+- Le forfait de votre compte inclut SAML (Unlimited ou un plan entreprise personnalisé)
 - Vous disposez des permissions administrateur
 - Votre utilisateur possède les rôles API Admin ou Admin Admin
 
@@ -29,12 +29,12 @@ Si vous ne voyez pas le bouton SAML Config, vérifiez que :
 
 #### Champs obligatoires
 
-**IdP Single Sign-On URL** *(Requis)*
+**IdP Single Sign-On URL** *(Obligatoire)*
 - L'URL vers laquelle les utilisateurs seront redirigés pour l'authentification
 - Généralement fournie par votre fournisseur d'identité
 - Exemple : `https://your-company.okta.com/app/fastcomments/sso/saml`
 
-**IdP X.509 Certificate** *(Requis)*
+**IdP X.509 Certificate** *(Obligatoire)*
 - Le certificat public de votre fournisseur d'identité
 - Utilisé pour vérifier l'authenticité des réponses SAML
 - Doit inclure le certificat complet avec les marqueurs BEGIN/END
@@ -78,12 +78,12 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 - Collez votre clé privée utilisée pour le déchiffrement
 - La plupart des déploiements ne nécessitent pas le chiffrement des assertions
 
-### Enregistrer la configuration
+### Enregistrement de la configuration
 
 1. Vérifiez l'exactitude de tous les paramètres
 2. Cliquez sur **Save SAML Configuration**
 3. Le système validera votre configuration
-4. En cas de succès, un message de confirmation s'affichera
+4. En cas de succès, vous verrez un message de confirmation
 
 ### Prochaines étapes
 

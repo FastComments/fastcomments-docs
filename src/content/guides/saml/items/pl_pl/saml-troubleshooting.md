@@ -12,7 +12,7 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 **Typowe Przyczyny**:
 - Format certyfikatu jest nieprawidłowy
 - Certyfikat wygasł
-- Został podany niewłaściwy certyfikat
+- Podano niewłaściwy certyfikat
 - Dodatkowe znaki lub białe znaki w certyfikacie
 
 **Rozwiązania**:
@@ -28,7 +28,7 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 
 3. **Pobierz Certyfikat Ponownie**:
    - Pobierz świeży certyfikat z IdP
-   - Użyj URL metadanych IdP, jeśli jest dostępny
+   - Użyj adresu URL metadanych IdP, jeśli jest dostępny
    - Potwierdź, że certyfikat odpowiada aktualnej konfiguracji IdP
 
 #### Weryfikacja Podpisu Nie Powiodła Się
@@ -42,7 +42,7 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 1. **Niezgodność Algorytmu**:
    - Sprawdź, czy algorytm podpisu w FastComments odpowiada IdP
    - Wypróbuj różne algorytmy podpisu (SHA-256, SHA-1, SHA-512)
-   - Zweryfikuj, czy algorytm skrótu odpowiada konfiguracji IdP
+   - Zweryfikuj, czy algorytm digest odpowiada konfiguracji IdP
 
 2. **Problemy z Certyfikatem**:
    - Upewnij się, że skonfigurowano właściwy certyfikat podpisujący
@@ -56,13 +56,13 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 **Objawy**:
 - IdP zgłasza "Unknown Service Provider" (nieznany dostawca usług)
 - Odpowiedzi SAML trafiają do niewłaściwego punktu końcowego
-- Uwierzytelnianie się nie kończy
+- Uwierzytelnianie nie zostaje ukończone
 
 **Rozwiązania**:
 1. **Zweryfikuj Informacje SP**:
    - Skopiuj dokładny Entity ID z konfiguracji FastComments
    - Upewnij się, że ACS URL ma format: `https://fastcomments.com/saml/callback/{tenant-id}`
-   - Sprawdź, czy w tenant ID nie ma literówek
+   - Sprawdź, czy w identyfikatorze tenant nie ma literówek
 
 2. **Konfiguracja IdP**:
    - Zaktualizuj IdP o poprawny SP Entity ID
@@ -74,13 +74,13 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 **Objawy**:
 - Użytkownicy tworzeni bez właściwych ról
 - Brakujące informacje o profilu użytkownika
-- Błędy "Email required" (wymagany email)
+- Błędy "Email required" (wymagany e-mail)
 
 **Rozwiązania**:
 1. **Atrybut Email**:
    - Upewnij się, że IdP wysyła atrybut email
    - Sprawdź mapowanie nazw atrybutów (email, emailAddress itp.)
-   - Zweryfikuj, czy wartość email jest prawidłowym adresem email
+   - Zweryfikuj, czy wartość email jest prawidłowym adresem e-mail
 
 2. **Atrybuty Ról**:
    - Potwierdź, że IdP wysyła informacje o rolach/grupach
@@ -98,18 +98,18 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 
 **Objawy**:
 - Przeglądarka przekierowuje w nieskończoność między FastComments a IdP
-- Uwierzytelnianie nigdy się nie kończy
+- Uwierzytelnianie nigdy nie zostaje ukończone
 - Wiele przekierowań widocznych w narzędziach deweloperskich przeglądarki
 
 **Rozwiązania**:
 1. **Sprawdź Konfigurację SP**:
    - Zweryfikuj, czy Entity ID dokładnie odpowiada konfiguracji IdP
    - Upewnij się, że ACS URL jest poprawnie skonfigurowany w IdP
-   - Sprawdź, czy w URL-ach nie ma końcowych ukośników
+   - Sprawdź, czy w adresach URL nie ma końcowych ukośników
 
 2. **Problemy z Sesją**:
    - Wyczyść pliki cookie przeglądarki i spróbuj ponownie
-   - Przetestuj w oknie incognito/prywatnym
+   - Przetestuj w oknie incognito/prywatnym przeglądarki
    - Sprawdź ustawienia limitu czasu sesji
 
 #### Odmowa Dostępu Po Uwierzytelnieniu
@@ -126,29 +126,29 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
    - Potwierdź, że nazwy ról dokładnie odpowiadają wymaganiom FastComments
 
 2. **Ograniczenia Pakietu**:
-   - Zweryfikuj, czy konto ma plan Flex, Pro lub Unlimited
+   - Zweryfikuj, czy konto ma plan Unlimited lub niestandardowy plan enterprise
    - Sprawdź, czy funkcja SAML jest włączona dla pakietu
    - Skontaktuj się z pomocą techniczną, jeśli pakiet zawiera SAML, ale funkcja jest niedostępna
 
-### Problemy Specyficzne dla Dostawcy Tożsamości
+### Problemy Specyficzne dla Dostawców Tożsamości
 
 #### Microsoft Azure AD
 
 **Typowe Problemy**:
 - Przypisania ról aplikacji nie są odzwierciedlane w tokenach
-- Oświadczenia (claims) nie są wysyłane poprawnie
+- Claims nie są prawidłowo wysyłane
 - Wymagania dotyczące przypisania użytkowników
 
 **Rozwiązania**:
 - Sprawdź przypisanie użytkownika do aplikacji FastComments
 - Zweryfikuj, czy role aplikacji są poprawnie skonfigurowane
-- Upewnij się, że mapowanie oświadczeń obejmuje wymagane atrybuty
+- Upewnij się, że mapowanie claims obejmuje wymagane atrybuty
 
 #### Okta
 
 **Typowe Problemy**:
 - Filtry grup nie działają poprawnie
-- Błędnie skonfigurowane instrukcje atrybutów
+- Nieprawidłowo skonfigurowane instrukcje atrybutów
 - Problemy z przypisaniem aplikacji
 
 **Rozwiązania**:
@@ -186,7 +186,7 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 2. **Problemy z Wydajnością**:
    - Sprawdź czasy odpowiedzi IdP
    - Zweryfikuj, czy walidacja łańcucha certyfikatów nie jest powolna
-   - Weź pod uwagę opóźnienia sieciowe między IdP a użytkownikami
+   - Rozważ opóźnienia sieciowe między IdP a użytkownikami
 
 #### Problemy SSL/TLS
 
@@ -223,7 +223,7 @@ Ten przewodnik obejmuje typowe problemy z uwierzytelnianiem SAML i ich rozwiąza
 
 **Logi IdP**:
 - "Unknown service provider" - Niezgodność Entity ID
-- "Invalid ACS URL" - Nieprawidłowy URL Assertion Consumer Service
+- "Invalid ACS URL" - Nieprawidłowy Assertion Consumer Service URL
 - "User not assigned" - Użytkownik nie ma dostępu do aplikacji SAML
 
 ### Uzyskiwanie Pomocy
@@ -241,7 +241,7 @@ Kontaktując się z pomocą techniczną, podaj:
 
 W przypadku problemów związanych z SAML:
 1. Skorzystaj z [portalu wsparcia](https://fastcomments.com/auth/my-account/help)
-2. Dołącz tenant ID i adresy email dotkniętych użytkowników
+2. Dołącz identyfikator tenant i adresy e-mail dotkniętych użytkowników
 3. Podaj komunikaty o błędach i szczegóły konfiguracji
 4. Określ typ IdP i podejście do konfiguracji
 
@@ -262,7 +262,7 @@ W przypadku problemów specyficznych dla IdP:
    - Dokumentuj działające konfiguracje
 
 2. **Regularny Monitoring**:
-   - Skonfiguruj monitoring niepowodzeń uwierzytelniania SAML
+   - Skonfiguruj monitorowanie niepowodzeń uwierzytelniania SAML
    - Przeglądaj daty wygaśnięcia certyfikatów
    - Monitoruj zmiany w konfiguracji IdP
 
@@ -271,7 +271,7 @@ W przypadku problemów specyficznych dla IdP:
    - Dokumentuj wszelkie niestandardowe konfiguracje lub obejścia
    - Przechowuj dane kontaktowe administratorów IdP
 
-#### Konserwacja Proaktywna
+#### Proaktywna Konserwacja
 
 1. **Zarządzanie Certyfikatami**:
    - Monitoruj daty wygaśnięcia certyfikatów

@@ -1,3 +1,1 @@
-FastComments, Flex, Pro ve Unlimited planlarındaki müşteriler için SAML 2.0 kimlik doğrulamasını destekler. SAML, kuruluşunuzun kimlik sağlayıcısı üzerinden güvenli tek oturum açma (SSO) 
-kimlik doğrulaması sağlar ve kullanıcıların mevcut kurumsal kimlik bilgilerini kullanarak FastComments'e erişmesine olanak tanır. 
-Bu kılavuz, SAML kimlik doğrulamasının kurulumunu, yapılandırmasını ve sorun gidermesini kapsar.
+FastComments, Unlimited planındaki müşteriler ve özel kurumsal planlar için SAML 2.0 kimlik doğrulamasını destekler. SAML, kuruluşunuzun kimlik sağlayıcısı üzerinden güvenli tek oturum açma (SSO) kimlik doğrulaması sağlar ve kullanıcıların FastComments'e mevcut kurumsal kimlik bilgileriyle erişmesine olanak tanır. Bu kılavuz, SAML kimlik doğrulamasının kurulumunu, yapılandırmasını ve sorun gidermesini kapsar.

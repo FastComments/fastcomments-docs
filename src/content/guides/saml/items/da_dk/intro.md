@@ -1,1 +1,2 @@
-FastComments understøtter SAML 2.0-godkendelse for kunder på Flex-, Pro- og Unlimited-abonnementer. SAML muliggør sikker single sign-on (SSO)-godkendelse gennem din organisations identitetsudbyder, så brugere kan tilgå FastComments med deres eksisterende virksomhedslogin. Denne guide dækker opsætning, konfiguration og fejlfinding af SAML-godkendelse.
+FastComments understøtter SAML 2.0-godkendelse for kunder på Unlimited-planen og på tilpassede enterprise-planer. SAML muliggør sikker single sign-on (SSO)-godkendelse gennem din organisations identitetsudbyder, hvilket giver brugerne adgang til FastComments med deres eksisterende virksomhedslegitimationsoplysninger.
+Denne guide dækker opsætning, konfiguration og fejlfinding af SAML-godkendelse.

@@ -2,21 +2,21 @@ Het instellen van SAML-authenticatie in FastComments vereist zowel configuratie 
 
 ### Vereisten
 
-Voordat je SAML configureert, zorg ervoor dat je hebt:
+Voordat je SAML configureert, zorg dat je het volgende hebt:
 
-- Een FastComments Flex, Pro of Unlimited abonnement (SAML is niet beschikbaar op het Creators abonnement)
-- Administratieve toegang tot je FastComments account
+- Het FastComments Unlimited-abonnement of een aangepast enterprise-abonnement. Creators, Flex en Pro bevatten geen SAML, behalve enkele oudere Flex- en Pro-accounts die het al hebben.
+- Administratieve toegang tot je FastComments-account
 - Administratieve toegang tot je identity provider
 - De SAML-metadata of certificaatinformatie van je IdP
 
 ### Toegang tot de SAML-configuratie
 
 1. Log in op je [FastComments admin-dashboard](https://fastcomments.com/auth/my-account)
-2. Navigeer naar **API/SSO Settings** in de linkerbalk
+2. Ga naar **API/SSO Settings** in de linkerzijbalk
 3. Klik op de knop **SAML Config**
 
 Als je de knop SAML Config niet ziet, controleer dan of:
-- Je account het vereiste abonnement heeft (Flex, Pro of Unlimited)
+- Het pakket van je account SAML bevat (Unlimited of een aangepast enterprise-abonnement)
 - Je administratieve rechten hebt
 - Je gebruiker de rollen API Admin of Admin Admin heeft
 
@@ -30,14 +30,14 @@ Als je de knop SAML Config niet ziet, controleer dan of:
 #### Verplichte velden
 
 **IdP Single Sign-On URL** *(Verplicht)*
-- De URL waar gebruikers naartoe worden gestuurd voor authenticatie
+- De URL waar gebruikers naartoe worden doorgestuurd voor authenticatie
 - Wordt meestal geleverd door je identity provider
 - Voorbeeld: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
 **IdP X.509 Certificate** *(Verplicht)*
-- Het publieke certificaat van je identity provider
+- Het openbare certificaat van je identity provider
 - Wordt gebruikt om de authenticiteit van SAML-responses te verifiëren
-- Moet het volledige certificaat bevatten met BEGIN/END-markeringen
+- Moet het volledige certificaat bevatten met BEGIN/END-markers
 - Voorbeeldformaat:
 ```
 -----BEGIN CERTIFICATE-----
@@ -49,7 +49,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 **IdP Entity ID / Issuer**
 - Identificeert je identity provider
-- Indien leeg gelaten, wordt standaard je FastComments URL gebruikt
+- Indien leeg gelaten, wordt standaard je FastComments-URL gebruikt
 - Moet overeenkomen met de issuer die in je IdP is geconfigureerd
 
 ### Geavanceerde configuratie
@@ -63,20 +63,20 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 **Digest Algorithm**
 - Standaard SHA-256 (aanbevolen)
-- Wordt gebruikt voor digest-berekening in SAML-responses
+- Wordt gebruikt voor de digest-berekening in SAML-responses
 - Moet overeenkomen met de configuratie van je IdP
 
 **Name ID Format**
-- Standaard het formaat Email Address
-- Bepaalt hoe gebruikersidentificaties worden opgemaakt
+- Standaard het formaat E-mailadres
+- Bepaalt hoe gebruikersidentificatoren worden opgemaakt
 - Veelvoorkomende opties: Email Address, Persistent, Transient
 
 #### Encryptie (optioneel)
 
 **Private Key for Decryption**
 - Alleen nodig als je IdP SAML-asserties versleutelt
-- Plak je privésleutel die wordt gebruikt voor ontsleuteling
-- De meeste implementaties vereisen geen versleuteling van asserties
+- Plak hier je privésleutel die wordt gebruikt voor ontsleuteling
+- De meeste implementaties vereisen geen assertie-encryptie
 
 ### Configuratie opslaan
 
@@ -91,6 +91,6 @@ Na het opslaan van je FastComments SAML-configuratie:
 
 1. Configureer je identity provider met behulp van de Service Provider-informatie
 2. Test de authenticatiestroom
-3. Stel indien nodig gebruikersrollen en rechten in
+3. Stel waar nodig gebruikersrollen en machtigingen in
 
 De Service Provider-informatie die je nodig hebt voor je IdP-configuratie wordt weergegeven zodra SAML is ingeschakeld.

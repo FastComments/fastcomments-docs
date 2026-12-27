@@ -5,7 +5,7 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 #### Erro de Certificado Inválido
 
 **Sintomas**:
-- Erro "Certificate validation failed" (Falha na validação do certificado)
+- Erro "Certificate validation failed" (falha na validação do certificado)
 - Usuários não conseguem concluir a autenticação SAML
 - Respostas SAML são rejeitadas
 
@@ -18,25 +18,25 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 **Soluções**:
 1. **Verifique o Formato do Certificado**:
    - Certifique-se de que o certificado inclui os marcadores `-----BEGIN CERTIFICATE-----` e `-----END CERTIFICATE-----`
-   - Remova qualquer espaço em branco ou quebra de linha extra
+   - Remova quaisquer espaços em branco ou quebras de linha extras
    - Copie o certificado diretamente dos metadados ou da configuração do IdP
 
 2. **Verifique a Validade do Certificado**:
    - Verifique se o certificado não expirou
-   - Confirme que o certificado é do IdP correto
+   - Confirme se o certificado é do IdP correto
    - Use validadores de certificado online para verificar o formato
 
 3. **Baixe o Certificado Novamente**:
-   - Baixe um certificado atualizado do IdP
+   - Baixe um certificado novo do IdP
    - Use a URL de metadados do IdP, se disponível
-   - Confirme que o certificado corresponde à configuração atual do IdP
+   - Confirme se o certificado corresponde à configuração atual do IdP
 
 #### Falha na Verificação de Assinatura
 
 **Sintomas**:
 - Erros de validação da assinatura da asserção SAML
 - A autenticação falha após o login no IdP
-- Mensagens de erro "Invalid signature" (Assinatura inválida)
+- Mensagens de erro "Invalid signature" (assinatura inválida)
 
 **Soluções**:
 1. **Incompatibilidade de Algoritmo**:
@@ -47,14 +47,14 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 2. **Problemas de Certificado**:
    - Certifique-se de que o certificado de assinatura correto está configurado
    - Verifique se o certificado corresponde à chave privada usada pelo IdP
-   - Verifique se houve rotação de certificado no IdP
+   - Verifique se há rotação de certificado no IdP
 
 ### Problemas de Configuração
 
 #### Entity ID ou ACS URL Incorretos
 
 **Sintomas**:
-- O IdP reporta "Unknown Service Provider" (Provedor de Serviço Desconhecido)
+- O IdP reporta "Unknown Service Provider" (provedor de serviço desconhecido)
 - As respostas SAML vão para o endpoint errado
 - A autenticação não é concluída
 
@@ -74,20 +74,20 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 **Sintomas**:
 - Usuários criados sem as funções adequadas
 - Informações do perfil do usuário ausentes
-- Erros "Email required" (Email obrigatório)
+- Erros "Email required" (e-mail obrigatório)
 
 **Soluções**:
-1. **Atributo de Email**:
-   - Certifique-se de que o IdP envia o atributo de email
+1. **Atributo de E-mail**:
+   - Certifique-se de que o IdP envia o atributo de e-mail
    - Verifique o mapeamento do nome do atributo (email, emailAddress, etc.)
-   - Verifique se o valor do email é um endereço de email válido
+   - Verifique se o valor do e-mail é um endereço de e-mail válido
 
-2. **Atributos de Função (Role)**:
-   - Confirme que o IdP envia informações de função/grupo
+2. **Atributos de Função**:
+   - Confirme se o IdP envia informações de função/grupo
    - Verifique se os nomes dos atributos de função correspondem às expectativas do FastComments
    - Verifique se os valores das funções correspondem exatamente aos nomes de funções do FastComments
 
-3. **Formato dos Atributos**:
+3. **Formato do Atributo**:
    - Teste os formatos de função em array e separados por vírgula
    - Certifique-se de que os valores dos atributos não tenham espaços em branco extras
    - Verifique a sensibilidade a maiúsculas e minúsculas nos nomes das funções
@@ -110,23 +110,23 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 2. **Problemas de Sessão**:
    - Limpe os cookies do navegador e tente novamente
    - Teste em uma janela anônima/privada do navegador
-   - Verifique as configurações de tempo limite da sessão
+   - Verifique as configurações de tempo limite de sessão
 
 #### Acesso Negado Após a Autenticação
 
 **Sintomas**:
 - A autenticação SAML é bem-sucedida
 - O usuário é redirecionado para o FastComments
-- Erro de "Access denied" (Acesso negado) ou de permissões exibido
+- Mensagem "Access denied" (acesso negado) ou erro de permissões exibida
 
 **Soluções**:
 1. **Atribuição de Funções**:
    - Verifique se o usuário possui as funções adequadas no IdP
    - Verifique se o atributo de função está sendo enviado na resposta SAML
-   - Confirme que os nomes das funções correspondem exatamente aos requisitos do FastComments
+   - Confirme se os nomes das funções correspondem exatamente aos requisitos do FastComments
 
 2. **Limitações do Pacote**:
-   - Verifique se a conta possui o plano Flex, Pro ou Unlimited
+   - Verifique se a conta possui o plano Unlimited ou um plano empresarial personalizado
    - Verifique se o recurso SAML está habilitado para o pacote
    - Entre em contato com o suporte se o pacote incluir SAML, mas o recurso estiver indisponível
 
@@ -135,26 +135,26 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 #### Microsoft Azure AD
 
 **Problemas Comuns**:
-- Atribuições de função do aplicativo não refletidas nos tokens
+- Atribuições de funções do aplicativo não refletidas nos tokens
 - Claims não sendo enviados corretamente
 - Requisitos de atribuição de usuário
 
 **Soluções**:
 - Verifique a atribuição do usuário ao aplicativo FastComments
-- Verifique se as funções do aplicativo estão corretamente configuradas
+- Verifique se as funções do aplicativo estão configuradas corretamente
 - Certifique-se de que o mapeamento de claims inclui os atributos necessários
 
 #### Okta
 
 **Problemas Comuns**:
 - Filtros de grupo não funcionando corretamente
-- Attribute statements mal configurados
+- Instruções de atributo mal configuradas
 - Problemas de atribuição de aplicativo
 
 **Soluções**:
-- Revise a configuração dos attribute statements
+- Revise a configuração das instruções de atributo
 - Verifique as regras de atribuição e filtragem de grupos
-- Verifique se o aplicativo está atribuído aos usuários/grupos adequados
+- Verifique se o aplicativo está atribuído aos usuários/grupos apropriados
 
 #### Google Workspace
 
@@ -164,7 +164,7 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 - Erros de configuração do aplicativo SAML
 
 **Soluções**:
-- Configure um schema personalizado para os atributos de função
+- Configure um esquema personalizado para os atributos de função
 - Verifique a propagação da associação a grupos
 - Verifique o mapeamento de atributos do aplicativo SAML
 
@@ -174,7 +174,7 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 
 **Sintomas**:
 - O processo de autenticação excede o tempo limite
-- Erros "Request timeout" (Tempo limite da requisição) ou similares
+- Erros "Request timeout" (tempo limite da requisição) ou similares
 - Fluxo de autenticação lento
 
 **Soluções**:
@@ -193,7 +193,7 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 **Sintomas**:
 - Avisos de certificado durante a autenticação
 - Falhas no handshake SSL
-- Erros "Secure connection failed" (Falha na conexão segura)
+- Erros "Secure connection failed" (falha na conexão segura)
 
 **Soluções**:
 - Certifique-se de que todos os endpoints SAML usam HTTPS
@@ -205,13 +205,13 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 #### Habilitando Informações de Depuração
 
 1. **Ferramentas de Desenvolvedor do Navegador**:
-   - Monitore a aba Network (Rede) durante o fluxo SAML
+   - Monitore a aba Network durante o fluxo SAML
    - Verifique o Console em busca de erros de JavaScript
    - Examine as requisições POST SAML (se visíveis)
 
 2. **Logs do IdP**:
    - Habilite a depuração SAML no seu IdP
-   - Revise os logs do IdP para obter detalhes das requisições/respostas SAML
+   - Revise os logs do IdP para obter detalhes de requisições/respostas SAML
    - Verifique se há problemas de mapeamento de atributos
 
 #### Mensagens de Log Comuns
@@ -219,19 +219,19 @@ Este guia aborda problemas comuns de autenticação SAML e suas soluções.
 **Logs do FastComments**:
 - "SAML config not found" - SAML não habilitado ou mal configurado
 - "Invalid certificate" - Falha na validação do certificado
-- "Missing email attribute" - Email obrigatório não fornecido na resposta SAML
+- "Missing email attribute" - E-mail obrigatório não fornecido na resposta SAML
 
 **Logs do IdP**:
 - "Unknown service provider" - Incompatibilidade de Entity ID
 - "Invalid ACS URL" - URL do Assertion Consumer Service incorreta
 - "User not assigned" - Usuário sem acesso ao aplicativo SAML
 
-### Como Obter Ajuda
+### Obtendo Ajuda
 
 #### Informações a Reunir
 
-Ao contatar o suporte, forneça:
-- Mensagens de erro exatas e marcações de tempo
+Ao entrar em contato com o suporte, forneça:
+- Mensagens de erro exatas e carimbos de data/hora
 - Detalhes da configuração SAML (sem dados sensíveis)
 - Tipo e versão do IdP
 - Passos para reproduzir o problema
@@ -241,7 +241,7 @@ Ao contatar o suporte, forneça:
 
 Para problemas relacionados ao SAML:
 1. Use o [portal de suporte](https://fastcomments.com/auth/my-account/help)
-2. Inclua o tenant ID e os emails dos usuários afetados
+2. Inclua o tenant ID e os e-mails dos usuários afetados
 3. Forneça mensagens de erro e detalhes da configuração
 4. Especifique o tipo de IdP e a abordagem de configuração
 
@@ -256,7 +256,7 @@ Para problemas específicos do IdP:
 
 #### Melhores Práticas
 
-1. **Teste Detalhadamente**:
+1. **Teste Cuidadosamente**:
    - Teste as alterações de configuração em um ambiente de não produção
    - Verifique com vários usuários de teste
    - Documente as configurações que funcionam
@@ -275,7 +275,7 @@ Para problemas específicos do IdP:
 
 1. **Gerenciamento de Certificados**:
    - Monitore as datas de expiração dos certificados
-   - Planeje os procedimentos de rotação de certificados
+   - Planeje procedimentos de rotação de certificados
    - Teste as atualizações de certificado antes da expiração
 
 2. **Revisões de Configuração**:

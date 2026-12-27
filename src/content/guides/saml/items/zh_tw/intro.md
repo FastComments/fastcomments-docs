@@ -1,1 +1,1 @@
-FastComments 為 Flex、Pro 與 Unlimited 方案的客戶支援 SAML 2.0 驗證。SAML 可透過您組織的身分識別提供者實現安全的單一登入（SSO）驗證，讓使用者能使用現有的企業憑證存取 FastComments。本指南涵蓋 SAML 驗證的設定、配置與疑難排解。
+FastComments 為 Unlimited 方案及自訂企業方案的客戶支援 SAML 2.0 驗證。SAML 可透過您組織的身分識別提供者實現安全的單一登入（SSO）驗證，讓使用者能夠使用其現有的企業憑證存取 FastComments。本指南涵蓋 SAML 驗證的設定、配置與疑難排解。

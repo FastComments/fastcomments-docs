@@ -39,7 +39,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 - Messaggi di errore "Invalid signature"
 
 **Soluzioni**:
-1. **Mancata Corrispondenza dell'Algoritmo**:
+1. **Mancanza di Corrispondenza dell'Algoritmo**:
    - Controlla che l'algoritmo di firma in FastComments corrisponda a quello dell'IdP
    - Prova diversi algoritmi di firma (SHA-256, SHA-1, SHA-512)
    - Verifica che l'algoritmo di digest corrisponda alla configurazione dell'IdP
@@ -47,7 +47,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 2. **Problemi di Certificato**:
    - Assicurati che sia configurato il certificato di firma corretto
    - Verifica che il certificato corrisponda alla chiave privata usata dall'IdP
-   - Controlla se ci sono state rotazioni di certificati nell'IdP
+   - Controlla eventuali rotazioni di certificato nell'IdP
 
 ### Problemi di Configurazione
 
@@ -62,12 +62,12 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 1. **Verifica le Informazioni SP**:
    - Copia l'Entity ID esatto dalla configurazione di FastComments
    - Assicurati che l'ACS URL corrisponda al formato: `https://fastcomments.com/saml/callback/{tenant-id}`
-   - Controlla che non ci siano errori di battitura nel tenant ID
+   - Controlla eventuali errori di battitura nel tenant ID
 
 2. **Configurazione IdP**:
-   - Aggiorna l'IdP con lo SP Entity ID corretto
+   - Aggiorna l'IdP con l'Entity ID SP corretto
    - Configura l'ACS/Reply URL appropriato
-   - Verifica le impostazioni di binding dell'IdP (preferibile HTTP-POST)
+   - Verifica le impostazioni di binding dell'IdP (HTTP-POST preferito)
 
 #### Attributi Mancanti o Errati
 
@@ -84,7 +84,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 
 2. **Attributi di Ruolo**:
    - Conferma che l'IdP invii le informazioni di ruolo/gruppo
-   - Controlla che i nomi degli attributi di ruolo corrispondano a quelli attesi da FastComments
+   - Controlla che i nomi degli attributi di ruolo corrispondano alle aspettative di FastComments
    - Verifica che i valori dei ruoli corrispondano esattamente ai nomi dei ruoli di FastComments
 
 3. **Formato degli Attributi**:
@@ -97,15 +97,15 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 #### Loop di Reindirizzamento
 
 **Sintomi**:
-- Il browser reindirizza all'infinito tra FastComments e l'IdP
+- Il browser si reindirizza all'infinito tra FastComments e l'IdP
 - L'autenticazione non si completa mai
-- Più reindirizzamenti visibili negli strumenti di sviluppo del browser
+- Più reindirizzamenti mostrati negli strumenti per sviluppatori del browser
 
 **Soluzioni**:
 1. **Controlla la Configurazione SP**:
    - Verifica che l'Entity ID corrisponda esattamente alla configurazione dell'IdP
    - Assicurati che l'ACS URL sia configurato correttamente nell'IdP
-   - Controlla la presenza di barre finali negli URL
+   - Controlla eventuali barre finali negli URL
 
 2. **Problemi di Sessione**:
    - Cancella i cookie del browser e riprova
@@ -126,7 +126,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
    - Conferma che i nomi dei ruoli corrispondano esattamente ai requisiti di FastComments
 
 2. **Limitazioni del Pacchetto**:
-   - Verifica che l'account abbia un piano Flex, Pro o Unlimited
+   - Verifica che l'account abbia il piano Unlimited o un piano enterprise personalizzato
    - Controlla che la funzionalità SAML sia abilitata per il pacchetto
    - Contatta il supporto se il pacchetto include SAML ma la funzionalità non è disponibile
 
@@ -191,7 +191,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 #### Problemi SSL/TLS
 
 **Sintomi**:
-- Avvisi sui certificati durante l'autenticazione
+- Avvisi di certificato durante l'autenticazione
 - Fallimenti dell'handshake SSL
 - Errori "Secure connection failed"
 
@@ -204,7 +204,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 
 #### Abilitazione delle Informazioni di Debug
 
-1. **Strumenti di Sviluppo del Browser**:
+1. **Strumenti per Sviluppatori del Browser**:
    - Monitora la scheda Network durante il flusso SAML
    - Controlla la Console per errori JavaScript
    - Esamina le richieste POST SAML (se visibili)
@@ -222,7 +222,7 @@ Questa guida copre i problemi comuni di autenticazione SAML e le relative soluzi
 - "Missing email attribute" - Email richiesta non fornita nella risposta SAML
 
 **Log dell'IdP**:
-- "Unknown service provider" - Mancata corrispondenza dell'Entity ID
+- "Unknown service provider" - Mancanza di corrispondenza dell'Entity ID
 - "Invalid ACS URL" - URL dell'Assertion Consumer Service errato
 - "User not assigned" - L'utente non ha accesso all'applicazione SAML
 
@@ -234,7 +234,7 @@ Quando contatti il supporto, fornisci:
 - Messaggi di errore esatti e timestamp
 - Dettagli della configurazione SAML (senza dati sensibili)
 - Tipo e versione dell'IdP
-- Passi per riprodurre il problema
+- Passaggi per riprodurre il problema
 - Informazioni su browser e rete
 
 #### Supporto FastComments
@@ -262,7 +262,7 @@ Per problemi specifici dell'IdP:
    - Documenta le configurazioni funzionanti
 
 2. **Monitora Regolarmente**:
-   - Configura il monitoraggio dei fallimenti di autenticazione SAML
+   - Imposta il monitoraggio per i fallimenti di autenticazione SAML
    - Rivedi le date di scadenza dei certificati
    - Monitora le modifiche alla configurazione dell'IdP
 

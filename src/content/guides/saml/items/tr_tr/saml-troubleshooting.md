@@ -79,7 +79,7 @@ Bu kılavuz, yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kaps
 **Çözümler**:
 1. **E-posta Özniteliği**:
    - IdP'nin e-posta özniteliğini gönderdiğinden emin olun
-   - Öznitelik adı eşlemesini kontrol edin (email, emailAddress, vb.)
+   - Öznitelik adı eşlemesini kontrol edin (email, emailAddress vb.)
    - E-posta değerinin geçerli bir e-posta adresi olduğunu doğrulayın
 
 2. **Rol Öznitelikleri**:
@@ -126,11 +126,11 @@ Bu kılavuz, yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kaps
    - Rol adlarının FastComments gereksinimleriyle birebir eşleştiğini onaylayın
 
 2. **Paket Sınırlamaları**:
-   - Hesabın Flex, Pro veya Unlimited planına sahip olduğunu doğrulayın
+   - Hesabın Unlimited planına veya özel bir kurumsal plana sahip olduğunu doğrulayın
    - SAML özelliğinin paket için etkinleştirildiğini kontrol edin
    - Paket SAML içeriyorsa ancak özellik kullanılamıyorsa destekle iletişime geçin
 
-### Kimlik Sağlayıcıya Özgü Sorunlar
+### Kimlik Sağlayıcıya Özel Sorunlar
 
 #### Microsoft Azure AD
 
@@ -147,12 +147,12 @@ Bu kılavuz, yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kaps
 #### Okta
 
 **Yaygın Sorunlar**:
-- Grup filtreleri doğru çalışmıyor
-- Öznitelik ifadeleri (attribute statements) hatalı yapılandırılmış
+- Grup filtreleri düzgün çalışmıyor
+- Attribute statement'lar hatalı yapılandırılmış
 - Uygulama atama sorunları
 
 **Çözümler**:
-- Öznitelik ifadesi yapılandırmasını gözden geçirin
+- Attribute statement yapılandırmasını gözden geçirin
 - Grup atamasını ve filtreleme kurallarını kontrol edin
 - Uygulamanın uygun kullanıcılara/gruplara atandığını doğrulayın
 
@@ -197,29 +197,29 @@ Bu kılavuz, yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kaps
 
 **Çözümler**:
 - Tüm SAML uç noktalarının HTTPS kullandığından emin olun
-- İlgili tüm alan adları için sertifika geçerliliğini kontrol edin
-- TLS sürümü uyumluluğunu doğrulayın
+- Dahil olan tüm alan adları için sertifika geçerliliğini kontrol edin
+- TLS sürüm uyumluluğunu doğrulayın
 
 ### Hata Ayıklama ve Günlükleme
 
 #### Hata Ayıklama Bilgilerini Etkinleştirme
 
 1. **Tarayıcı Geliştirici Araçları**:
-   - SAML akışı sırasında Ağ (Network) sekmesini izleyin
-   - JavaScript hataları için Konsolu (Console) kontrol edin
+   - SAML akışı sırasında Network sekmesini izleyin
+   - JavaScript hataları için Console'u kontrol edin
    - SAML POST isteklerini inceleyin (görünürse)
 
-2. **IdP Günlükleme**:
+2. **IdP Günlükleri**:
    - IdP'nizde SAML hata ayıklamayı etkinleştirin
-   - SAML istek/yanıt detayları için IdP günlüklerini gözden geçirin
+   - SAML istek/yanıt detayları için IdP günlüklerini inceleyin
    - Öznitelik eşleme sorunlarını kontrol edin
 
 #### Yaygın Günlük Mesajları
 
 **FastComments Günlükleri**:
 - "SAML config not found" - SAML etkin değil veya hatalı yapılandırılmış
-- "Invalid certificate" - Sertifika doğrulaması başarısız oldu
-- "Missing email attribute" - SAML yanıtında gerekli e-posta sağlanmadı
+- "Invalid certificate" - Sertifika doğrulaması başarısız
+- "Missing email attribute" - Gerekli e-posta SAML yanıtında sağlanmamış
 
 **IdP Günlükleri**:
 - "Unknown service provider" - Entity ID uyuşmazlığı
@@ -228,7 +228,7 @@ Bu kılavuz, yaygın SAML kimlik doğrulama sorunlarını ve çözümlerini kaps
 
 ### Yardım Alma
 
-#### Toplanması Gereken Bilgiler
+#### Toplanacak Bilgiler
 
 Destekle iletişime geçerken şunları sağlayın:
 - Tam hata mesajları ve zaman damgaları
@@ -247,12 +247,12 @@ SAML ile ilgili sorunlar için:
 
 #### IdP Desteği
 
-IdP'ye özgü sorunlar için:
+IdP'ye özel sorunlar için:
 - SAML sorun giderme için IdP dokümantasyonuna başvurun
 - Yapılandırma sorunları için IdP destek kanallarını kullanın
 - Yaygın sorunlar için IdP topluluk forumlarından yararlanın
 
-### Önleyici İpuçları
+### Önleme İpuçları
 
 #### En İyi Uygulamalar
 

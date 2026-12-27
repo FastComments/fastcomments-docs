@@ -17,7 +17,7 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 
 **Løsninger**:
 1. **Verificér certifikatformat**:
-   - Sørg for, at certifikatet indeholder `-----BEGIN CERTIFICATE-----` og `-----END CERTIFICATE-----`-markører
+   - Sørg for, at certifikatet indeholder `-----BEGIN CERTIFICATE-----` og `-----END CERTIFICATE-----`-markørerne
    - Fjern eventuelt ekstra mellemrum eller linjeskift
    - Kopiér certifikatet direkte fra IdP-metadata eller -konfiguration
 
@@ -36,10 +36,10 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 **Symptomer**:
 - Fejl ved validering af SAML-assertion-signatur
 - Godkendelse mislykkes efter IdP-login
-- "Invalid signature"-fejlbeskeder
+- "Invalid signature"-fejlmeddelelser
 
 **Løsninger**:
-1. **Algoritmemismatch**:
+1. **Algoritme-mismatch**:
    - Tjek, at signaturalgoritmen i FastComments matcher IdP'en
    - Prøv forskellige signaturalgoritmer (SHA-256, SHA-1, SHA-512)
    - Verificér, at digest-algoritmen matcher IdP-konfigurationen
@@ -55,18 +55,18 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 
 **Symptomer**:
 - IdP'en rapporterer "Unknown Service Provider"
-- SAML-svar sendes til det forkerte endpoint
+- SAML-svar sendes til forkert endpoint
 - Godkendelsen gennemføres ikke
 
 **Løsninger**:
 1. **Verificér SP-oplysninger**:
    - Kopiér den nøjagtige Entity ID fra FastComments-konfigurationen
    - Sørg for, at ACS URL matcher formatet: `https://fastcomments.com/saml/callback/{tenant-id}`
-   - Tjek for stavefejl i tenant-ID
+   - Tjek for stavefejl i tenant ID
 
 2. **IdP-konfiguration**:
    - Opdater IdP'en med den korrekte SP Entity ID
-   - Konfigurer den korrekte ACS/Reply URL
+   - Konfigurer korrekt ACS/Reply URL
    - Verificér IdP-bindingindstillinger (HTTP-POST foretrækkes)
 
 #### Manglende eller forkerte attributter
@@ -85,16 +85,16 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 2. **Rolleattributter**:
    - Bekræft, at IdP'en sender rolle/gruppe-oplysninger
    - Tjek, at rolleattributnavnene matcher FastComments' forventninger
-   - Verificér, at rolleværdierne matcher FastComments' rollenavne præcist
+   - Verificér, at rolleværdierne matcher FastComments' rollenavne nøjagtigt
 
 3. **Attributformat**:
    - Test både array- og kommasepareret rolleformat
    - Sørg for, at attributværdier ikke har ekstra mellemrum
    - Tjek for versalfølsomhed i rollenavne
 
-### Godkendelsesflow-problemer
+### Problemer med godkendelsesflow
 
-#### Redirect-løkke
+#### Omdirigeringsloop
 
 **Symptomer**:
 - Browseren omdirigerer endeløst mellem FastComments og IdP'en
@@ -103,7 +103,7 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 
 **Løsninger**:
 1. **Tjek SP-konfiguration**:
-   - Verificér, at Entity ID matcher IdP-konfigurationen præcist
+   - Verificér, at Entity ID matcher IdP-konfigurationen nøjagtigt
    - Sørg for, at ACS URL er korrekt konfigureret i IdP'en
    - Tjek for afsluttende skråstreger i URL'er
 
@@ -123,10 +123,10 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 1. **Rolletildeling**:
    - Verificér, at brugeren har passende roller i IdP'en
    - Tjek, at rolleattributten sendes i SAML-svaret
-   - Bekræft, at rollenavnene matcher FastComments' krav præcist
+   - Bekræft, at rollenavnene matcher FastComments' krav nøjagtigt
 
 2. **Pakkebegrænsninger**:
-   - Verificér, at kontoen har Flex-, Pro- eller Unlimited-planen
+   - Verificér, at kontoen har Unlimited-planen eller en tilpasset enterprise-plan
    - Tjek, at SAML-funktionen er aktiveret for pakken
    - Kontakt support, hvis pakken inkluderer SAML, men funktionen ikke er tilgængelig
 
@@ -140,20 +140,20 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 - Krav om brugertildeling
 
 **Løsninger**:
-- Tjek brugertildelingen til FastComments-applikationen
-- Verificér, at app-rollerne er korrekt konfigureret
+- Tjek brugertildeling til FastComments-applikationen
+- Verificér, at app-roller er korrekt konfigureret
 - Sørg for, at claims-mapping inkluderer de påkrævede attributter
 
 #### Okta
 
 **Almindelige problemer**:
 - Gruppefiltre fungerer ikke korrekt
-- Attributsætninger er fejlkonfigureret
+- Attributsætninger er forkert konfigureret
 - Problemer med applikationstildeling
 
 **Løsninger**:
 - Gennemgå konfigurationen af attributsætninger
-- Tjek gruppetildelings- og filtreringsregler
+- Tjek gruppetildeling og filtreringsregler
 - Verificér, at applikationen er tildelt de relevante brugere/grupper
 
 #### Google Workspace
@@ -161,11 +161,11 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 **Almindelige problemer**:
 - Brugerdefinerede attributter mappes ikke korrekt
 - Gruppemedlemskab sendes ikke
-- Fejl i SAML-applikationskonfiguration
+- Konfigurationsfejl i SAML-applikationen
 
 **Løsninger**:
-- Konfigurer et brugerdefineret schema til rolleattributter
-- Tjek udbredelsen af gruppemedlemskab
+- Konfigurer brugerdefineret skema for rolleattributter
+- Tjek udbredelse af gruppemedlemskab
 - Verificér attribut-mapping i SAML-applikationen
 
 ### Netværks- og forbindelsesproblemer
@@ -173,13 +173,13 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 #### Timeout-fejl
 
 **Symptomer**:
-- Godkendelsesprocessen udløber (timeout)
+- Godkendelsesprocessen får timeout
 - "Request timeout" eller lignende fejl
 - Langsomt godkendelsesflow
 
 **Løsninger**:
 1. **Netværksforbindelse**:
-   - Tjek, at firewallregler tillader FastComments-kommunikation
+   - Tjek, at firewall-regler tillader FastComments-kommunikation
    - Verificér DNS-opslag for fastcomments.com
    - Test netværksforbindelsen fra IdP'en til FastComments
 
@@ -202,7 +202,7 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 
 ### Fejlfinding og logning
 
-#### Aktivering af fejlfindingsoplysninger
+#### Aktivér fejlfindingsoplysninger
 
 1. **Browserens udviklerværktøjer**:
    - Overvåg Network-fanen under SAML-flowet
@@ -211,27 +211,27 @@ Denne guide gennemgår almindelige SAML-godkendelsesproblemer og deres løsninge
 
 2. **IdP-logning**:
    - Aktivér SAML-fejlfinding i din IdP
-   - Gennemgå IdP-logs for detaljer om SAML-requests/svar
+   - Gennemgå IdP-loggene for detaljer om SAML-request/response
    - Tjek for problemer med attribut-mapping
 
-#### Almindelige logbeskeder
+#### Almindelige logmeddelelser
 
-**FastComments-logs**:
-- "SAML config not found" - SAML er ikke aktiveret eller er fejlkonfigureret
+**FastComments-logge**:
+- "SAML config not found" - SAML er ikke aktiveret eller er forkert konfigureret
 - "Invalid certificate" - Certifikatvalidering mislykkedes
 - "Missing email attribute" - Påkrævet e-mail blev ikke angivet i SAML-svaret
 
-**IdP-logs**:
-- "Unknown service provider" - Entity ID mismatch
+**IdP-logge**:
+- "Unknown service provider" - Entity ID matcher ikke
 - "Invalid ACS URL" - Assertion Consumer Service URL er forkert
 - "User not assigned" - Brugeren mangler adgang til SAML-applikationen
 
-### Sådan får du hjælp
+### Få hjælp
 
 #### Oplysninger at indsamle
 
 Når du kontakter support, så angiv:
-- Nøjagtige fejlbeskeder og tidsstempler
+- Nøjagtige fejlmeddelelser og tidsstempler
 - Detaljer om SAML-konfiguration (uden følsomme data)
 - IdP-type og -version
 - Trin til at genskabe problemet
@@ -241,8 +241,8 @@ Når du kontakter support, så angiv:
 
 For SAML-relaterede problemer:
 1. Brug [supportportalen](https://fastcomments.com/auth/my-account/help)
-2. Inkluder tenant-ID og e-mails for berørte brugere
-3. Angiv fejlbeskeder og konfigurationsdetaljer
+2. Inkluder tenant ID og berørte brugeres e-mails
+3. Angiv fejlmeddelelser og konfigurationsdetaljer
 4. Specificér IdP-type og konfigurationstilgang
 
 #### IdP-support
@@ -252,7 +252,7 @@ For IdP-specifikke problemer:
 - Brug IdP'ens supportkanaler til konfigurationsproblemer
 - Udnyt IdP'ens community-fora til almindelige problemer
 
-### Forebyggelsestips
+### Forebyggende tips
 
 #### Bedste praksis
 
@@ -273,7 +273,7 @@ For IdP-specifikke problemer:
 
 #### Proaktivt vedligehold
 
-1. **Certifikathåndtering**:
+1. **Certifikatstyring**:
    - Overvåg certifikaters udløbsdatoer
    - Planlæg procedurer for certifikatrotation
    - Test certifikatopdateringer før udløb
@@ -281,4 +281,4 @@ For IdP-specifikke problemer:
 2. **Konfigurationsgennemgange**:
    - Gennemgå regelmæssigt SAML-konfigurationen
    - Verificér, at IdP-konfigurationen forbliver aktuel
-   - Opdater dokumentationen, efterhånden som ændringer foretages
+   - Opdater dokumentationen, når ændringer foretages

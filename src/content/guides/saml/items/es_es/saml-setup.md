@@ -4,19 +4,19 @@ Configurar la autenticación SAML en FastComments requiere tanto la configuraci�
 
 Antes de configurar SAML, asegúrate de tener:
 
-- Un plan FastComments Flex, Pro o Unlimited (SAML no está disponible en el plan Creators)
+- El plan Unlimited de FastComments o un plan empresarial personalizado. Los planes Creators, Flex y Pro no incluyen SAML, excepto algunas cuentas antiguas de Flex y Pro que ya lo tienen.
 - Acceso administrativo a tu cuenta de FastComments
 - Acceso administrativo a tu proveedor de identidad
 - Los metadatos SAML de tu IdP o la información del certificado
 
-### Acceder a la configuración SAML
+### Acceso a la configuración SAML
 
 1. Inicia sesión en tu [panel de administración de FastComments](https://fastcomments.com/auth/my-account)
 2. Navega a **API/SSO Settings** en la barra lateral izquierda
 3. Haz clic en el botón **SAML Config**
 
 Si no ves el botón SAML Config, verifica que:
-- Tu cuenta tenga el paquete requerido (Flex, Pro o Unlimited)
+- El paquete de tu cuenta incluya SAML (Unlimited o un plan empresarial personalizado)
 - Tengas permisos administrativos
 - Tu usuario tenga los roles API Admin o Admin Admin
 
@@ -67,14 +67,14 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 - Debe coincidir con la configuración de tu IdP
 
 **Name ID Format**
-- Por defecto es el formato de dirección de correo electrónico
+- Por defecto es el formato Email Address
 - Determina cómo se formatean los identificadores de usuario
 - Opciones comunes: Email Address, Persistent, Transient
 
-#### Cifrado (opcional)
+#### Cifrado (Opcional)
 
 **Private Key for Decryption**
-- Solo es necesario si tu IdP cifra las aserciones SAML
+- Solo es necesaria si tu IdP cifra las aserciones SAML
 - Pega tu clave privada utilizada para el descifrado
 - La mayoría de las implementaciones no requieren el cifrado de aserciones
 
@@ -83,7 +83,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 1. Revisa todos los ajustes para verificar su exactitud
 2. Haz clic en **Save SAML Configuration**
 3. El sistema validará tu configuración
-4. Si es exitoso, verás un mensaje de confirmación
+4. Si tiene éxito, verás un mensaje de confirmación
 
 ### Próximos pasos
 

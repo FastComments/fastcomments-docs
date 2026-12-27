@@ -4,10 +4,10 @@ Configurar a autenticação SAML no FastComments requer tanto a configuração n
 
 Antes de configurar o SAML, certifique-se de ter:
 
-- Um plano FastComments Flex, Pro ou Unlimited (o SAML não está disponível no plano Creators)
+- O plano Unlimited do FastComments ou um plano empresarial personalizado. Os planos Creators, Flex e Pro não incluem SAML, exceto algumas contas antigas Flex e Pro que já o possuem.
 - Acesso administrativo à sua conta FastComments
 - Acesso administrativo ao seu provedor de identidade
-- Os metadados SAML ou informações de certificado do seu IdP
+- Os metadados SAML ou as informações de certificado do seu IdP
 
 ### Acessando a Configuração SAML
 
@@ -16,16 +16,16 @@ Antes de configurar o SAML, certifique-se de ter:
 3. Clique no botão **SAML Config**
 
 Se você não vir o botão SAML Config, verifique se:
-- Sua conta possui o pacote necessário (Flex, Pro ou Unlimited)
+- O pacote da sua conta inclui SAML (Unlimited ou um plano empresarial personalizado)
 - Você tem permissões administrativas
 - Seu usuário possui as funções API Admin ou Admin Admin
 
 ### Configuração Básica do SAML
 
-#### Habilitar Autenticação SAML
+#### Ativar a Autenticação SAML
 
 1. Marque a caixa de seleção **Enable SAML Authentication**
-2. Isso ativa o SAML para seu tenant e disponibiliza os campos de configuração
+2. Isso ativa o SAML para o seu tenant e disponibiliza os campos de configuração
 
 #### Campos Obrigatórios
 
@@ -48,7 +48,7 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 #### Campos Opcionais
 
 **IdP Entity ID / Issuer**
-- Identifica seu provedor de identidade
+- Identifica o seu provedor de identidade
 - Se deixado em branco, o padrão é a sua URL do FastComments
 - Deve corresponder ao emissor configurado no seu IdP
 
@@ -75,22 +75,22 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 **Private Key for Decryption**
 - Necessária apenas se o seu IdP criptografar as asserções SAML
-- Cole sua chave privada usada para descriptografia
-- A maioria das implantações não requer criptografia de asserções
+- Cole a sua chave privada usada para descriptografia
+- A maioria das implantações não exige criptografia de asserções
 
 ### Salvando a Configuração
 
-1. Revise todas as configurações para garantir precisão
+1. Revise todas as configurações para garantir a precisão
 2. Clique em **Save SAML Configuration**
-3. O sistema validará sua configuração
+3. O sistema validará a sua configuração
 4. Se for bem-sucedido, você verá uma mensagem de confirmação
 
 ### Próximos Passos
 
-Depois de salvar sua configuração SAML do FastComments:
+Depois de salvar a sua configuração SAML do FastComments:
 
-1. Configure seu provedor de identidade usando as informações do Service Provider
+1. Configure o seu provedor de identidade usando as informações do Service Provider
 2. Teste o fluxo de autenticação
-3. Configure as funções e permissões de usuário conforme necessário
+3. Configure as funções e permissões dos usuários conforme necessário
 
-As informações do Service Provider necessárias para a configuração do seu IdP serão exibidas assim que o SAML estiver habilitado.
+As informações do Service Provider necessárias para a configuração do seu IdP serão exibidas assim que o SAML estiver ativado.

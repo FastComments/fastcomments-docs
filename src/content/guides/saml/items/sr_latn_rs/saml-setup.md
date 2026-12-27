@@ -1,22 +1,22 @@
-Podešavanje SAML autentifikacije u FastComments zahteva i konfiguraciju u vašem admin kontrolnom panelu i podešavanje kod vašeg identity provider-a.
+Podešavanje SAML autentifikacije u FastComments zahteva i konfiguraciju u vašem admin kontrolnom tabli i podešavanje kod vašeg identity provider-a.
 
 ### Preduslovi
 
-Pre konfigurisanja SAML-a, uverite se da imate:
+Pre konfigurisanja SAML-a, proverite da imate:
 
-- FastComments Flex, Pro ili Unlimited plan (SAML nije dostupan na Creators planu)
+- FastComments Unlimited plan ili custom enterprise plan. Creators, Flex i Pro planovi ne uključuju SAML, osim nekih starijih Flex i Pro naloga koji ga već imaju.
 - Administratorski pristup vašem FastComments nalogu
 - Administratorski pristup vašem identity provider-u
 - SAML metapodatke ili informacije o sertifikatu vašeg IdP-a
 
 ### Pristup SAML konfiguraciji
 
-1. Prijavite se na svoj [FastComments admin kontrolni panel](https://fastcomments.com/auth/my-account)
+1. Prijavite se na svoj [FastComments admin kontrolni tabli](https://fastcomments.com/auth/my-account)
 2. Idite na **API/SSO Settings** u levoj bočnoj traci
 3. Kliknite na dugme **SAML Config**
 
 Ako ne vidite dugme SAML Config, proverite da li:
-- Vaš nalog ima potreban paket (Flex, Pro ili Unlimited)
+- Paket vašeg naloga uključuje SAML (Unlimited ili custom enterprise plan)
 - Imate administratorske dozvole
 - Vaš korisnik ima uloge API Admin ili Admin Admin
 
@@ -34,8 +34,8 @@ Ako ne vidite dugme SAML Config, proverite da li:
 - Obično ga obezbeđuje vaš identity provider
 - Primer: `https://your-company.okta.com/app/fastcomments/sso/saml`
 
-**IdP X.509 Sertifikat** *(Obavezno)*
-- Javni sertifikat od vašeg identity provider-a
+**IdP X.509 Certificate** *(Obavezno)*
+- Javni sertifikat vašeg identity provider-a
 - Koristi se za proveru autentičnosti SAML odgovora
 - Mora sadržati ceo sertifikat sa BEGIN/END markerima
 - Primer formata:
@@ -89,8 +89,8 @@ MIICXjCCAcegAwIBAgIBADANBgkqhkiG9w0BAQsFADA...
 
 Nakon čuvanja vaše FastComments SAML konfiguracije:
 
-1. Konfigurišite svoj identity provider koristeći informacije o Service Provider-u
-2. Testirajte tok autentifikacije
+1. Konfigurišite svoj identity provider koristeći Service Provider informacije
+2. Testirajte proces autentifikacije
 3. Podesite uloge i dozvole korisnika po potrebi
 
-Informacije o Service Provider-u potrebne za konfiguraciju vašeg IdP-a biće prikazane kada se SAML omogući.
+Service Provider informacije potrebne za konfiguraciju vašeg IdP-a biće prikazane kada se SAML omogući.

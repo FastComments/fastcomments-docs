@@ -2,41 +2,41 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 
 ### Certificaat- en Beveiligingsproblemen
 
-#### Ongeldige Certificaatfout
+#### Ongeldig Certificaat Fout
 
 **Symptomen**:
-- Foutmelding "Certificaatvalidatie mislukt"
+- "Certificate validation failed" fout
 - Gebruikers kunnen SAML-authenticatie niet voltooien
-- SAML-responses worden afgewezen
+- SAML-responses worden geweigerd
 
 **Veelvoorkomende Oorzaken**:
 - Certificaatformaat is onjuist
 - Certificaat is verlopen
 - Verkeerd certificaat is verstrekt
-- Extra tekens of spaties in certificaat
+- Extra tekens of witruimte in certificaat
 
 **Oplossingen**:
 1. **Controleer Certificaatformaat**:
    - Zorg ervoor dat het certificaat de `-----BEGIN CERTIFICATE-----` en `-----END CERTIFICATE-----` markeringen bevat
-   - Verwijder eventuele extra spaties of regeleinden
-   - Kopieer het certificaat rechtstreeks vanuit de IdP-metadata of configuratie
+   - Verwijder eventuele extra witruimte of regeleinden
+   - Kopieer het certificaat rechtstreeks vanuit IdP-metadata of configuratie
 
 2. **Controleer Certificaatgeldigheid**:
-   - Controleer of het certificaat niet is verlopen
+   - Controleer of het certificaat niet verlopen is
    - Bevestig dat het certificaat voor de juiste IdP is
    - Gebruik online certificaatvalidatoren om het formaat te controleren
 
 3. **Download Certificaat Opnieuw**:
    - Download een vers certificaat van de IdP
-   - Gebruik de IdP-metadata-URL indien beschikbaar
+   - Gebruik de IdP-metadata URL indien beschikbaar
    - Bevestig dat het certificaat overeenkomt met de huidige IdP-configuratie
 
 #### Handtekeningverificatie Mislukt
 
 **Symptomen**:
-- Validatiefouten bij SAML-assertion-handtekening
+- Fouten bij validatie van SAML-assertion handtekening
 - Authenticatie mislukt na IdP-login
-- Foutmeldingen "Ongeldige handtekening"
+- "Invalid signature" foutmeldingen
 
 **Oplossingen**:
 1. **Algoritme-mismatch**:
@@ -45,7 +45,7 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
    - Controleer of het digest-algoritme overeenkomt met de IdP-configuratie
 
 2. **Certificaatproblemen**:
-   - Zorg ervoor dat het juiste ondertekeningcertificaat is geconfigureerd
+   - Zorg ervoor dat het juiste ondertekeningscertificaat is geconfigureerd
    - Controleer of het certificaat overeenkomt met de privésleutel die door de IdP wordt gebruikt
    - Controleer op certificaatrotatie in de IdP
 
@@ -54,7 +54,7 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 #### Verkeerde Entity ID of ACS URL
 
 **Symptomen**:
-- IdP meldt "Onbekende Service Provider"
+- IdP meldt "Unknown Service Provider"
 - SAML-responses gaan naar verkeerd endpoint
 - Authenticatie wordt niet voltooid
 
@@ -72,14 +72,14 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 #### Ontbrekende of Onjuiste Attributen
 
 **Symptomen**:
-- Gebruikers worden aangemaakt zonder juiste rollen
+- Gebruikers aangemaakt zonder juiste rollen
 - Ontbrekende gebruikersprofielinformatie
-- Foutmeldingen "E-mail vereist"
+- "Email required" fouten
 
 **Oplossingen**:
 1. **E-mailattribuut**:
    - Zorg ervoor dat de IdP het e-mailattribuut verstuurt
-   - Controleer de attribuutnaamtoewijzing (email, emailAddress, enz.)
+   - Controleer de attribuutnaamtoewijzing (email, emailAddress, etc.)
    - Controleer of de e-mailwaarde een geldig e-mailadres is
 
 2. **Rolattributen**:
@@ -89,17 +89,17 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 
 3. **Attribuutformaat**:
    - Test zowel array- als komma-gescheiden rolformaten
-   - Zorg ervoor dat attribuutwaarden geen extra spaties bevatten
+   - Zorg ervoor dat attribuutwaarden geen extra witruimte bevatten
    - Controleer op hoofdlettergevoeligheid in rolnamen
 
-### Authenticatiestroomproblemen
+### Authenticatiestroom Problemen
 
-#### Redirect-lus
+#### Redirect Loop
 
 **Symptomen**:
-- Browser redirectt eindeloos tussen FastComments en de IdP
+- Browser redirect eindeloos tussen FastComments en IdP
 - Authenticatie wordt nooit voltooid
-- Meerdere redirects zichtbaar in de ontwikkelaarstools van de browser
+- Meerdere redirects zichtbaar in de developer tools van de browser
 
 **Oplossingen**:
 1. **Controleer SP-configuratie**:
@@ -110,14 +110,14 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 2. **Sessieproblemen**:
    - Verwijder browsercookies en probeer opnieuw
    - Test in een incognito/privé browservenster
-   - Controleer op sessie-timeout-instellingen
+   - Controleer op instellingen voor sessietimeout
 
-#### Toegang Geweigerd na Authenticatie
+#### Toegang Geweigerd Na Authenticatie
 
 **Symptomen**:
 - SAML-authenticatie slaagt
 - Gebruiker wordt doorgestuurd naar FastComments
-- "Toegang geweigerd" of permissiefout wordt weergegeven
+- "Access denied" of permissiefout wordt weergegeven
 
 **Oplossingen**:
 1. **Roltoewijzing**:
@@ -126,16 +126,16 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
    - Bevestig dat de rolnamen exact overeenkomen met de vereisten van FastComments
 
 2. **Pakketbeperkingen**:
-   - Controleer of het account een Flex-, Pro- of Unlimited-abonnement heeft
+   - Controleer of het account het Unlimited plan of een custom enterprise plan heeft
    - Controleer of de SAML-functie is ingeschakeld voor het pakket
    - Neem contact op met support als het pakket SAML bevat maar de functie niet beschikbaar is
 
-### Identiteitsprovider-specifieke Problemen
+### Identiteitsprovider Specifieke Problemen
 
 #### Microsoft Azure AD
 
 **Veelvoorkomende Problemen**:
-- App-rotoewijzingen worden niet weerspiegeld in tokens
+- App-roltoewijzingen worden niet weerspiegeld in tokens
 - Claims worden niet correct verstuurd
 - Vereisten voor gebruikerstoewijzing
 
@@ -152,25 +152,25 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 - Problemen met applicatietoewijzing
 
 **Oplossingen**:
-- Controleer de configuratie van attribuutstatements
+- Controleer de attribuutstatement-configuratie
 - Controleer groepstoewijzing en filterregels
 - Controleer of de applicatie is toegewezen aan de juiste gebruikers/groepen
 
 #### Google Workspace
 
 **Veelvoorkomende Problemen**:
-- Aangepaste attributen worden niet correct toegewezen
+- Custom attributen worden niet correct toegewezen
 - Groepslidmaatschap wordt niet verstuurd
 - Configuratiefouten in de SAML-applicatie
 
 **Oplossingen**:
-- Configureer een aangepast schema voor rolattributen
+- Configureer een custom schema voor rolattributen
 - Controleer de propagatie van groepslidmaatschap
 - Controleer de attribuuttoewijzing van de SAML-applicatie
 
 ### Netwerk- en Verbindingsproblemen
 
-#### Timeout-fouten
+#### Timeout Fouten
 
 **Symptomen**:
 - Authenticatieproces verloopt op time-out
@@ -181,48 +181,48 @@ Deze gids behandelt veelvoorkomende SAML-authenticatieproblemen en hun oplossing
 1. **Netwerkconnectiviteit**:
    - Controleer of firewallregels communicatie met FastComments toestaan
    - Controleer de DNS-resolutie voor fastcomments.com
-   - Test de netwerkconnectiviteit van de IdP naar FastComments
+   - Test de netwerkconnectiviteit van IdP naar FastComments
 
 2. **Prestatieproblemen**:
    - Controleer de responstijden van de IdP
    - Controleer of de validatie van de certificaatketen niet traag is
-   - Houd rekening met netwerklatentie tussen de IdP en gebruikers
+   - Houd rekening met netwerklatentie tussen IdP en gebruikers
 
-#### SSL/TLS-problemen
+#### SSL/TLS Problemen
 
 **Symptomen**:
 - Certificaatwaarschuwingen tijdens authenticatie
 - SSL-handshake-fouten
-- Foutmeldingen "Beveiligde verbinding mislukt"
+- "Secure connection failed" fouten
 
 **Oplossingen**:
 - Zorg ervoor dat alle SAML-endpoints HTTPS gebruiken
 - Controleer de certificaatgeldigheid voor alle betrokken domeinen
 - Controleer de TLS-versiecompatibiliteit
 
-### Debuggen en Loggen
+### Debuggen en Logging
 
-#### Foutopsporingsinformatie Inschakelen
+#### Inschakelen van Debug-informatie
 
-1. **Browserontwikkelaarstools**:
-   - Monitor het Netwerk-tabblad tijdens de SAML-stroom
+1. **Browser Developer Tools**:
+   - Monitor het Network-tabblad tijdens de SAML-stroom
    - Controleer de Console op JavaScript-fouten
    - Onderzoek SAML POST-requests (indien zichtbaar)
 
-2. **IdP-logboeken**:
+2. **IdP-logging**:
    - Schakel SAML-debugging in uw IdP in
-   - Bekijk de IdP-logboeken voor SAML request/response-details
+   - Bekijk IdP-logs voor details over SAML-requests/responses
    - Controleer op problemen met attribuuttoewijzing
 
-#### Veelvoorkomende Logboekberichten
+#### Veelvoorkomende Logmeldingen
 
-**FastComments-logboeken**:
+**FastComments Logs**:
 - "SAML config not found" - SAML niet ingeschakeld of verkeerd geconfigureerd
 - "Invalid certificate" - Certificaatvalidatie mislukt
 - "Missing email attribute" - Vereiste e-mail niet verstrekt in de SAML-response
 
-**IdP-logboeken**:
-- "Unknown service provider" - Entity ID-mismatch
+**IdP Logs**:
+- "Unknown service provider" - Entity ID mismatch
 - "Invalid ACS URL" - Assertion Consumer Service URL onjuist
 - "User not assigned" - Gebruiker heeft geen toegang tot de SAML-applicatie
 
@@ -268,17 +268,17 @@ Voor IdP-specifieke problemen:
 
 3. **Documentatie**:
    - Onderhoud documentatie van de SAML-configuratie
-   - Documenteer eventuele aangepaste configuraties of workarounds
-   - Bewaar contactgegevens van IdP-beheerders
+   - Documenteer eventuele custom configuraties of workarounds
+   - Houd contactinformatie bij van IdP-beheerders
 
 #### Proactief Onderhoud
 
 1. **Certificaatbeheer**:
    - Monitor de vervaldatums van certificaten
    - Plan procedures voor certificaatrotatie
-   - Test certificaatupdates vóór de vervaldatum
+   - Test certificaatupdates vóór het verstrijken
 
 2. **Configuratiebeoordelingen**:
-   - Beoordeel regelmatig de SAML-configuratie
+   - Beoordeel de SAML-configuratie regelmatig
    - Controleer of de IdP-configuratie actueel blijft
    - Werk de documentatie bij wanneer wijzigingen worden doorgevoerd
