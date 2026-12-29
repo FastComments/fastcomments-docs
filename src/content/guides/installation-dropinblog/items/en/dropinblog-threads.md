@@ -1,0 +1,5 @@
+The snippet is the same on every post, and FastComments keeps a separate thread for each post. By default, the widget identifies a thread by the address of the page it is on. A DropInBlog post has its own address, for example `https://example.com/blog/?p=my-first-post` on a site that uses the JS embed, so each post shows its own comments.
+
+Changing the slug of a post, moving the blog to a different address, or turning on DropInBlog's SEO Supercharger, which gives posts clean URLs without `?p=`, changes that address. The post then shows a new, empty thread, and the existing comments stay attached to the old address. To move existing comments to the new address, see [Migrating Pages](/guide-migrations.html#migrating-pages), or [Migrating Domains](/guide-migrations.html#migrating-domains) when the whole blog moves to a new domain.
+
+For more about how threads are identified, and for setting a fixed `urlId`, see [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

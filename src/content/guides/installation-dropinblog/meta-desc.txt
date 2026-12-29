@@ -1,0 +1,1 @@
+Add FastComments live comments to every DropInBlog post with a Smart Snippet. Step-by-step setup with screenshots, plus a JS embed option.
