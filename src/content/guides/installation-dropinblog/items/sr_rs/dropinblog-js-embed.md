@@ -1,12 +1,12 @@
-Smart Snippet radi na sajtovima koji dodaju DropInBlog putem njegovog JS ugrađivanja (embed), odnosno `Blog Script` i `Blog Container` iz `Code & Layout` sekcije u DropInBlog-u. Ovo je preporučeni metod, jer DropInBlog postavlja sekciju za komentare direktno nakon sadržaja objave.
+Паметни исечак (Smart Snippet) ради на сајтовима који додају DropInBlog преко његовог JS уграђивања, односно `Blog Script` и `Blog Container` из `Code & Layout` у DropInBlog-у. То је препоручени метод, јер DropInBlog поставља секцију за коментаре директно након садржаја чланка.
 
-Sajt koji koristi JS ugrađivanje umesto toga može da doda FastComments kod na svoju stranicu, pored DropInBlog koda. Koristite ovo kada sekcija za komentare treba da bude smeštena van blog kontejnera, na primer u delu rasporeda stranice koji DropInBlog ne renderuje. Ne koristite oba metoda, inače će sekcija za komentare biti dodata dva puta.
+Сајт који користи JS уграђивање може уместо тога да дода FastComments код на своју страницу, поред DropInBlog кода. Користите ово када секција за коментаре треба да буде постављена ван блога контејнера, на пример у делу распореда странице који DropInBlog не приказује. Не користите оба метода, јер ће се секција за коментаре додати два пута.
 
-DropInBlog prikazuje listu objava i svaku objavu na istoj stranici, a objavu otvara dodavanjem `?p=` i slug-a objave u adresu. Sledeći kod učitava sekciju za komentare samo kada adresa sadrži `?p=`, tako da lista objava i stranice kategorija ne prikazuju jednu. Ako blog koristi DropInBlog-ov SEO Supercharger za čiste URL-ove objava, adrese ne sadrže `?p=`, pa umesto toga koristite Smart Snippet.
+DropInBlog приказује листу чланака и сваки чланак на истој страници, а отвара чланак тако што дода `?p=` и слаџ чланка у адресу. Следећи код учитава секцију за коментаре само када адреса садржи `?p=`, тако да листа чланака и странице категорија не приказују ниједну. Ако блог користи DropInBlog SEO Supercharger за чисте URL адресе чланака, адресе не садрже `?p=`, па уместо тога користите Паметни исечак.
 
-Nalepite kod u HTML stranice bloga, direktno nakon `Blog Container`-a:
+Налепите код у HTML странице блога, директно након `Blog Container`:
 
-[inline-code-attrs-start title = 'DropInBlog JS Embed Sa FastComments'; type = 'html'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'DropInBlog JS уграђивање са FastComments'; type = 'html'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 <div id="dib-posts"></div>
 <div id="fastcomments-widget"></div>
@@ -21,6 +21,6 @@ Nalepite kod u HTML stranice bloga, direktno nakon `Blog Container`-a:
 </script>
 [inline-code-end]
 
-Prvi red je `Blog Container` koji se već nalazi na stranici. Zadržite `Blog Script` iz DropInBlog-a tamo gde jeste.
+Прва линија је `Blog Container` који се већ налази на страници. Оставите `Blog Script` из DropInBlog-а тамо где јесте.
 
-Ovim metodom sekcija za komentare pojavljuje se ispod svega što DropInBlog renderuje za objavu, uključujući link `Back to Blog` i srodne objave. Da biste je prikazali direktno nakon sadržaja objave, koristite Smart Snippet.
+Овим методом секција за коментаре појављује се испод свега што DropInBlog приказује за чланак, укључујући линк `Back to Blog` и сродне чланке. Да бисте је приказали директно након садржаја чланка, користите Паметни исечак.
