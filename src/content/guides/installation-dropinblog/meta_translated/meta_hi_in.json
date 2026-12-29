@@ -1,0 +1,47 @@
+{
+  "name": "DropInBlog इंस्टॉलेशन",
+  "pageHeader": "DropInBlog पोस्ट में टिप्पणियाँ जोड़ें",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: Smart Snippets खोलें",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Smart Snippet इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: FastComments कोड जोड़ें",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Smart Snippet इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: हर पोस्ट के बाद स्निपेट रखें",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Smart Snippet इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 4: एक पोस्ट देखें",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Smart Snippet इंस्टॉलेशन"
+    },
+    {
+      "name": "टिप्पणियाँ पोस्ट से कैसे जुड़ी होती हैं",
+      "file": "dropinblog-threads.md",
+      "subCat": "Smart Snippet इंस्टॉलेशन"
+    },
+    {
+      "name": "अपने पेज पर कोड जोड़ने का वैकल्पिक तरीका",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS एम्बेड साइटें"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "समस्या निवारण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "dropinblog-customize.md",
+      "subCat": "कॉन्फ़िगरेशन"
+    }
+  ]
+}

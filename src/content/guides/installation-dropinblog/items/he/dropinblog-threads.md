@@ -1,0 +1,5 @@
+קטע הקוד זהה בכל פוסט, ו-FastComments שומר על שרשור נפרד לכל פוסט. כברירת מחדל, הווידג\'ט מזהה שרשור לפי הכתובת של הדף שבו הוא מוצב. לפוסט ב-DropInBlog יש כתובת משלו, למשל `https://example.com/blog/?p=my-first-post` באתר שמשתמש בהטמעת JS, ולכן כל פוסט מציג את התגובות שלו.
+
+שינוי ה-slug של פוסט, העברת הבלוג לכתובת אחרת, או הפעלת SEO Supercharger של DropInBlog, שמעניק לפוסטים כתובות נקיות ללא `?p=`, משנים את הכתובת הזו. הפוסט יציג אז שרשור חדש וריק, והתגובות הקיימות יישארו מקושרות לכתובת הישנה. כדי להעביר תגובות קיימות לכתובת החדשה, ראו [Migrating Pages](/guide-migrations.html#migrating-pages), או [Migrating Domains](/guide-migrations.html#migrating-domains) כאשר הבלוג כולו עובר לדומיין חדש.
+
+למידע נוסף על אופן זיהוי השרשורים, ועל הגדרת `urlId` קבוע, ראו [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

@@ -1,0 +1,47 @@
+{
+  "name": "Εγκατάσταση DropInBlog",
+  "pageHeader": "Προσθήκη Σχολίων στις Αναρτήσεις του DropInBlog",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Άνοιγμα Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Εγκατάσταση Smart Snippet"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του Κώδικα FastComments",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Εγκατάσταση Smart Snippet"
+    },
+    {
+      "name": "Βήμα 3: Τοποθέτηση του Snippet Μετά από Κάθε Ανάρτηση",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Εγκατάσταση Smart Snippet"
+    },
+    {
+      "name": "Βήμα 4: Προβολή Μιας Ανάρτησης",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Εγκατάσταση Smart Snippet"
+    },
+    {
+      "name": "Πώς Συνδέονται τα Σχόλια με τις Αναρτήσεις",
+      "file": "dropinblog-threads.md",
+      "subCat": "Εγκατάσταση Smart Snippet"
+    },
+    {
+      "name": "Προσθήκη του Κώδικα στη Δική σας Σελίδα Αντ' Αυτού",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "Ιστοσελίδες με JS Embed"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "Αντιμετώπιση Προβλημάτων"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "dropinblog-customize.md",
+      "subCat": "Διαμόρφωση"
+    }
+  ]
+}

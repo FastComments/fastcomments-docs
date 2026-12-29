@@ -1,0 +1,5 @@
+Lo snippet è lo stesso in ogni post, e FastComments mantiene un thread separato per ogni post. Per impostazione predefinita, il widget identifica un thread in base all'indirizzo della pagina in cui si trova. Un post di DropInBlog ha il proprio indirizzo, ad esempio `https://example.com/blog/?p=my-first-post` su un sito che utilizza l'embed JS, quindi ogni post mostra i propri commenti.
+
+Modificare lo slug di un post, spostare il blog su un indirizzo diverso, o attivare la SEO Supercharger di DropInBlog, che assegna ai post URL puliti senza `?p=`, cambia quell'indirizzo. Il post mostrerà quindi un nuovo thread vuoto, e i commenti esistenti rimarranno collegati al vecchio indirizzo. Per spostare i commenti esistenti al nuovo indirizzo, consulta [Migrating Pages](/guide-migrations.html#migrating-pages), oppure [Migrating Domains](/guide-migrations.html#migrating-domains) quando l'intero blog si sposta su un nuovo dominio.
+
+Per ulteriori informazioni su come vengono identificati i thread e per impostare un `urlId` fisso, consulta [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

@@ -1,0 +1,5 @@
+Het fragment is op elke post hetzelfde, en FastComments houdt voor elke post een aparte thread bij. Standaard identificeert de widget een thread aan de hand van het adres van de pagina waarop deze zich bevindt. Een DropInBlog-post heeft zijn eigen adres, bijvoorbeeld `https://example.com/blog/?p=my-first-post` op een site die de JS-embed gebruikt, dus elke post toont zijn eigen reacties.
+
+Het wijzigen van de slug van een post, het verplaatsen van de blog naar een ander adres, of het inschakelen van DropInBlog's SEO Supercharger, die posts schone URL's zonder `?p=` geeft, verandert dat adres. De post toont dan een nieuwe, lege thread, en de bestaande reacties blijven gekoppeld aan het oude adres. Om bestaande reacties naar het nieuwe adres te verplaatsen, zie [Migrating Pages](/guide-migrations.html#migrating-pages), of [Migrating Domains](/guide-migrations.html#migrating-domains) wanneer de hele blog naar een nieuw domein verhuist.
+
+Voor meer informatie over hoe threads worden geïdentificeerd, en voor het instellen van een vaste `urlId`, zie [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

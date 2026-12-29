@@ -1,0 +1,5 @@
+Delček je na vsaki objavi enak, FastComments pa vzdržuje ločeno nit za vsako objavo. Privzeto widget identificira nit glede na naslov strani, na kateri se nahaja. Objava DropInBlog ima svoj naslov, na primer `https://example.com/blog/?p=my-first-post` na spletnem mestu, ki uporablja JS vdelavo, zato vsaka objava prikazuje svoje komentarje.
+
+Sprememba sluga objave, premik bloga na drug naslov ali vklop DropInBlogove funkcije SEO Supercharger, ki objavam daje čiste URL-je brez `?p=`, spremeni ta naslov. Objava nato prikaže novo, prazno nit, obstoječi komentarji pa ostanejo povezani s starim naslovom. Za prenos obstoječih komentarjev na nov naslov glejte [Migracija strani](/guide-migrations.html#migrating-pages) ali [Migracija domen](/guide-migrations.html#migrating-domains), ko se celoten blog preseli na novo domeno.
+
+Za več o tem, kako se niti identificirajo, ter za nastavitev fiksnega `urlId` glejte [Kako so komentarji povezani s stranmi in članki](/guide-customizations-and-configuration.html#url-id).

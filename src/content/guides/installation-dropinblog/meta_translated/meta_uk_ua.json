@@ -1,0 +1,47 @@
+{
+  "name": "Встановлення DropInBlog",
+  "pageHeader": "Додавання коментарів до публікацій DropInBlog",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Відкрийте Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Встановлення Smart Snippet"
+    },
+    {
+      "name": "Крок 2: Додайте код FastComments",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Встановлення Smart Snippet"
+    },
+    {
+      "name": "Крок 3: Розмістіть сніпет після кожної публікації",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Встановлення Smart Snippet"
+    },
+    {
+      "name": "Крок 4: Перегляньте публікацію",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Встановлення Smart Snippet"
+    },
+    {
+      "name": "Як коментарі прив'язуються до публікацій",
+      "file": "dropinblog-threads.md",
+      "subCat": "Встановлення Smart Snippet"
+    },
+    {
+      "name": "Додавання коду на власну сторінку замість цього",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "Сайти з JS-вбудовуванням"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "Усунення несправностей"
+    },
+    {
+      "name": "Налаштування",
+      "file": "dropinblog-customize.md",
+      "subCat": "Конфігурація"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Parça her yazıda aynıdır ve FastComments her yazı için ayrı bir iş parçacığı tutar. Varsayılan olarak, widget bir iş parçacığını bulunduğu sayfanın adresine göre tanımlar. Bir DropInBlog yazısının kendi adresi vardır; örneğin JS gömülmesini kullanan bir sitede `https://example.com/blog/?p=my-first-post` gibi, böylece her yazı kendi yorumlarını gösterir.
+
+Bir yazının slug'ını değiştirmek, blogu farklı bir adrese taşımak veya yazılara `?p=` olmadan temiz URL'ler veren DropInBlog'un SEO Supercharger özelliğini açmak, bu adresi değiştirir. Yazı daha sonra yeni ve boş bir iş parçacığı gösterir ve mevcut yorumlar eski adrese bağlı kalır. Mevcut yorumları yeni adrese taşımak için [Migrating Pages](/guide-migrations.html#migrating-pages) sayfasına, tüm blog yeni bir alana taşındığında ise [Migrating Domains](/guide-migrations.html#migrating-domains) sayfasına bakın.
+
+İş parçacıklarının nasıl tanımlandığı hakkında daha fazla bilgi ve sabit bir `urlId` ayarlamak için [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id) sayfasına bakın.

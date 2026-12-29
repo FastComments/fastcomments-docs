@@ -1,0 +1,47 @@
+{
+  "name": "התקנת DropInBlog",
+  "pageHeader": "הוספת תגובות לפוסטים ב-DropInBlog",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: פתיחת Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "התקנת Smart Snippet"
+    },
+    {
+      "name": "שלב 2: הוספת קוד FastComments",
+      "file": "dropinblog-step-2.md",
+      "subCat": "התקנת Smart Snippet"
+    },
+    {
+      "name": "שלב 3: מיקום ה-Snippet אחרי כל פוסט",
+      "file": "dropinblog-step-3.md",
+      "subCat": "התקנת Smart Snippet"
+    },
+    {
+      "name": "שלב 4: צפייה בפוסט",
+      "file": "dropinblog-step-4.md",
+      "subCat": "התקנת Smart Snippet"
+    },
+    {
+      "name": "כיצד תגובות מקושרות לפוסטים",
+      "file": "dropinblog-threads.md",
+      "subCat": "התקנת Smart Snippet"
+    },
+    {
+      "name": "הוספת הקוד לדף משלך במקום זאת",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "אתרי הטמעת JS"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "פתרון בעיות"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "dropinblog-customize.md",
+      "subCat": "הגדרה"
+    }
+  ]
+}

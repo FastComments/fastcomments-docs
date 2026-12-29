@@ -1,0 +1,47 @@
+{
+  "name": "DropInBlog-installatie",
+  "pageHeader": "Reacties toevoegen aan DropInBlog-berichten",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Open Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Smart Snippet-installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de FastComments-code toe",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Smart Snippet-installatie"
+    },
+    {
+      "name": "Stap 3: Plaats de snippet na elk bericht",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Smart Snippet-installatie"
+    },
+    {
+      "name": "Stap 4: Bekijk een bericht",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Smart Snippet-installatie"
+    },
+    {
+      "name": "Hoe reacties aan berichten zijn gekoppeld",
+      "file": "dropinblog-threads.md",
+      "subCat": "Smart Snippet-installatie"
+    },
+    {
+      "name": "In plaats daarvan de code aan je eigen pagina toevoegen",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS-embedsites"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "Problemen oplossen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "dropinblog-customize.md",
+      "subCat": "Configuratie"
+    }
+  ]
+}

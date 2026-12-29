@@ -1,0 +1,5 @@
+El fragmento es el mismo en cada publicación, y FastComments mantiene un hilo separado para cada publicación. Por defecto, el widget identifica un hilo por la dirección de la página en la que se encuentra. Una publicación de DropInBlog tiene su propia dirección, por ejemplo `https://example.com/blog/?p=my-first-post` en un sitio que usa el embed de JS, por lo que cada publicación muestra sus propios comentarios.
+
+Cambiar el slug de una publicación, mover el blog a una dirección diferente, o activar el SEO Supercharger de DropInBlog, que proporciona URLs limpias sin `?p=`, cambia esa dirección. La publicación entonces muestra un hilo nuevo y vacío, y los comentarios existentes permanecen adjuntos a la dirección antigua. Para mover los comentarios existentes a la nueva dirección, consulte [Migrating Pages](/guide-migrations.html#migrating-pages), o [Migrating Domains](/guide-migrations.html#migrating-domains) cuando todo el blog se traslada a un nuevo dominio.
+
+Para más información sobre cómo se identifican los hilos, y para establecer un `urlId` fijo, consulte [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

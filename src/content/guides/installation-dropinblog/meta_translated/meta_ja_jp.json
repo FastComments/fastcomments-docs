@@ -1,0 +1,47 @@
+{
+  "name": "DropInBlogのインストール",
+  "pageHeader": "DropInBlogの投稿にコメントを追加する",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: スマートスニペットを開く",
+      "file": "dropinblog-step-1.md",
+      "subCat": "スマートスニペットのインストール"
+    },
+    {
+      "name": "ステップ2: FastCommentsのコードを追加する",
+      "file": "dropinblog-step-2.md",
+      "subCat": "スマートスニペットのインストール"
+    },
+    {
+      "name": "ステップ3: 各投稿の後にスニペットを配置する",
+      "file": "dropinblog-step-3.md",
+      "subCat": "スマートスニペットのインストール"
+    },
+    {
+      "name": "ステップ4: 投稿を表示する",
+      "file": "dropinblog-step-4.md",
+      "subCat": "スマートスニペットのインストール"
+    },
+    {
+      "name": "コメントが投稿に紐付けられる仕組み",
+      "file": "dropinblog-threads.md",
+      "subCat": "スマートスニペットのインストール"
+    },
+    {
+      "name": "代わりに自分のページにコードを追加する",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS埋め込みサイト"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "トラブルシューティング"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "dropinblog-customize.md",
+      "subCat": "設定"
+    }
+  ]
+}

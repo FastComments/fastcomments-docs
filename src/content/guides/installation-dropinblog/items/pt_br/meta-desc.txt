@@ -1,0 +1,1 @@
+Adicione comentários ao vivo do FastComments a cada post do DropInBlog com um Smart Snippet. Configuração passo a passo com capturas de tela, além de uma opção de incorporação via JS.
