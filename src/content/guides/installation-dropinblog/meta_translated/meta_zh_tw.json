@@ -1,0 +1,47 @@
+{
+  "name": "DropInBlog 安裝指南",
+  "pageHeader": "為 DropInBlog 文章新增留言",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:開啟 Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Smart Snippet 安裝"
+    },
+    {
+      "name": "步驟 2:新增 FastComments 程式碼",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Smart Snippet 安裝"
+    },
+    {
+      "name": "步驟 3:將程式碼片段放置於每篇文章之後",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Smart Snippet 安裝"
+    },
+    {
+      "name": "步驟 4:檢視一篇文章",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Smart Snippet 安裝"
+    },
+    {
+      "name": "留言如何與文章綁定",
+      "file": "dropinblog-threads.md",
+      "subCat": "Smart Snippet 安裝"
+    },
+    {
+      "name": "改為將程式碼新增至您自己的頁面",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS 嵌入網站"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "疑難排解"
+    },
+    {
+      "name": "自訂設定",
+      "file": "dropinblog-customize.md",
+      "subCat": "設定"
+    }
+  ]
+}

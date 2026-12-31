@@ -1,0 +1,7 @@
+このガイドでは、Smart Snippetを使用して、DropInBlogブログの投稿にFastCommentsライブコメントウィジェットを追加する方法を説明します。
+
+DropInBlogは、埋め込みコードを提供する任意のコメントシステムをサポートしています。FastCommentsのコードをSmart Snippetに入れると、DropInBlogがすべての投稿のコンテンツの後にそのスニペットを表示します。各投稿はそれぞれ独自のコメントスレッドを持ちます。
+
+このガイドでは、DropInBlogのJS埋め込みを使用しているサイトで、Smart Snippetの代わりに自分のページにコードを配置したい場合についても説明します。
+
+このガイドにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

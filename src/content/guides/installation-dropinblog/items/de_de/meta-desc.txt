@@ -1,0 +1,1 @@
+Fügen Sie FastComments Live-Kommentare mit einem Smart Snippet zu jedem DropInBlog-Beitrag hinzu. Schritt-für-Schritt-Anleitung mit Screenshots, plus einer JS-Embed-Option.

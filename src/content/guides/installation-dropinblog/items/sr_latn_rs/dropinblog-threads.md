@@ -1,0 +1,5 @@
+Snippet je isti na svakom postu, a FastComments održava posebnu nit za svaki post. Podrazumevano, vidžet identifikuje nit prema adresi stranice na kojoj se nalazi. DropInBlog post ima svoju adresu, na primer `https://example.com/blog/?p=my-first-post` na sajtu koji koristi JS embed, tako da svaki post prikazuje svoje komentare.
+
+Promena slug-a posta, premeštanje bloga na drugu adresu ili uključivanje DropInBlog-ove SEO Supercharger opcije, koja postovima daje čiste URL-ove bez `?p=`, menja tu adresu. Post tada prikazuje novu, praznu nit, a postojeći komentari ostaju vezani za staru adresu. Da biste premestili postojeće komentare na novu adresu, pogledajte [Migrating Pages](/guide-migrations.html#migrating-pages), ili [Migrating Domains](/guide-migrations.html#migrating-domains) kada se ceo blog premešta na novi domen.
+
+Za više informacija o tome kako se niti identifikuju, kao i za podešavanje fiksnog `urlId`, pogledajte [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

@@ -1,0 +1,1 @@
+透過 Smart Snippet 為每篇 DropInBlog 文章加入 FastComments 即時留言。包含截圖的逐步設定說明，以及 JS 嵌入選項。

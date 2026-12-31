@@ -1,0 +1,47 @@
+{
+  "name": "DropInBlog instalacija",
+  "pageHeader": "Dodavanje komentara na DropInBlog objave",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Otvorite Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Instalacija Smart Snippet-a"
+    },
+    {
+      "name": "Korak 2: Dodajte FastComments kod",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Instalacija Smart Snippet-a"
+    },
+    {
+      "name": "Korak 3: Postavite snippet nakon svake objave",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Instalacija Smart Snippet-a"
+    },
+    {
+      "name": "Korak 4: Pogledajte objavu",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Instalacija Smart Snippet-a"
+    },
+    {
+      "name": "Kako se komentari vezuju za objave",
+      "file": "dropinblog-threads.md",
+      "subCat": "Instalacija Smart Snippet-a"
+    },
+    {
+      "name": "Dodavanje koda na sopstvenu stranicu umesto toga",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS embed sajtovi"
+    },
+    {
+      "name": "Greške sa domenom",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "Rešavanje problema"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "dropinblog-customize.md",
+      "subCat": "Konfiguracija"
+    }
+  ]
+}

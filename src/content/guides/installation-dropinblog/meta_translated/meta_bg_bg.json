@@ -1,0 +1,47 @@
+{
+  "name": "Инсталиране на DropInBlog",
+  "pageHeader": "Добавяне на коментари към публикации в DropInBlog",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Отворете Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Инсталиране на Smart Snippet"
+    },
+    {
+      "name": "Стъпка 2: Добавете кода на FastComments",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Инсталиране на Smart Snippet"
+    },
+    {
+      "name": "Стъпка 3: Поставете снипета след всяка публикация",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Инсталиране на Smart Snippet"
+    },
+    {
+      "name": "Стъпка 4: Прегледайте публикация",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Инсталиране на Smart Snippet"
+    },
+    {
+      "name": "Как коментарите се свързват с публикациите",
+      "file": "dropinblog-threads.md",
+      "subCat": "Инсталиране на Smart Snippet"
+    },
+    {
+      "name": "Добавяне на кода към собствена страница вместо това",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS Embed сайтове"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "Отстраняване на проблеми"
+    },
+    {
+      "name": "Персонализация",
+      "file": "dropinblog-customize.md",
+      "subCat": "Конфигурация"
+    }
+  ]
+}

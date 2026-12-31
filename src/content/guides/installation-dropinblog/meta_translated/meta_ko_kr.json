@@ -1,0 +1,47 @@
+{
+  "name": "DropInBlog 설치",
+  "pageHeader": "DropInBlog 게시물에 댓글 추가",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 스마트 스니펫 열기",
+      "file": "dropinblog-step-1.md",
+      "subCat": "스마트 스니펫 설치"
+    },
+    {
+      "name": "2단계: FastComments 코드 추가",
+      "file": "dropinblog-step-2.md",
+      "subCat": "스마트 스니펫 설치"
+    },
+    {
+      "name": "3단계: 각 게시물 뒤에 스니펫 배치",
+      "file": "dropinblog-step-3.md",
+      "subCat": "스마트 스니펫 설치"
+    },
+    {
+      "name": "4단계: 게시물 확인",
+      "file": "dropinblog-step-4.md",
+      "subCat": "스마트 스니펫 설치"
+    },
+    {
+      "name": "댓글이 게시물에 연결되는 방식",
+      "file": "dropinblog-threads.md",
+      "subCat": "스마트 스니펫 설치"
+    },
+    {
+      "name": "대신 직접 만든 페이지에 코드 추가하기",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "JS 임베드 사이트"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "문제 해결"
+    },
+    {
+      "name": "사용자 정의",
+      "file": "dropinblog-customize.md",
+      "subCat": "구성"
+    }
+  ]
+}

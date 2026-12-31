@@ -1,0 +1,1 @@
+Smart Snippet으로 모든 DropInBlog 게시물에 FastComments 실시간 댓글을 추가하세요. 스크린샷이 포함된 단계별 설정 방법과 JS 임베드 옵션도 제공됩니다.

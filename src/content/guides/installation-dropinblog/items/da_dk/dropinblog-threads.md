@@ -1,0 +1,5 @@
+Snippeten er den samme på hvert indlæg, og FastComments holder en separat tråd for hvert indlæg. Som standard identificerer widget'en en tråd ud fra adressen på den side, den befinder sig på. Et DropInBlog-indlæg har sin egen adresse, for eksempel `https://example.com/blog/?p=my-first-post` på et websted, der bruger JS-embed, så hvert indlæg viser sine egne kommentarer.
+
+Ændring af en posts slug, flytning af bloggen til en anden adresse eller aktivering af DropInBlogs SEO Supercharger, som giver indlæg rene URL'er uden `?p=`, ændrer den adresse. Indlægget viser derefter en ny, tom tråd, og de eksisterende kommentarer forbliver knyttet til den gamle adresse. For at flytte eksisterende kommentarer til den nye adresse, se [Migrating Pages](/guide-migrations.html#migrating-pages), eller [Migrating Domains](/guide-migrations.html#migrating-domains), når hele bloggen flytter til et nyt domæne.
+
+For mere om, hvordan tråde identificeres, og for at angive en fast `urlId`, se [How Comments are Tied to Pages and Articles](/guide-customizations-and-configuration.html#url-id).

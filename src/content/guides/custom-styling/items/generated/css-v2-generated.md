@@ -17,6 +17,8 @@ body { margin: 0; padding: 0; }
     .hidden { display: none }
     /* user-written text takes its direction from its own content, while margins and padding keep following the widget's direction */
     .comment-text, .commenter-name .username, [name="fastcomments-comment"], .comment-text-edit { unicode-bidi: plaintext; }
+    /* an empty box has no content to take a direction from, and Firefox falls back to LTR, misplacing the caret and the placeholder in RTL widgets */
+    [name="fastcomments-comment"]:placeholder-shown { unicode-bidi: normal; }
     /* unicode-bidi is not inherited, so blocks inside user text need it too; pre is left alone so code stays LTR */
     .comment-text :is(p, div, blockquote, li, h1, h2, h3, h4, h5, h6), [name="fastcomments-comment"] :is(p, div, blockquote, li) { unicode-bidi: plaintext; }
     .comment-text :is(pre, code), [name="fastcomments-comment"] :is(pre, code) { direction: ltr; unicode-bidi: isolate; }

@@ -1,0 +1,47 @@
+{
+  "name": "Instalación de DropInBlog",
+  "pageHeader": "Añadir comentarios a las publicaciones de DropInBlog",
+  "icon": "3rd-party-products/dropinblog.png",
+  "itemsOrdered": [
+    {
+      "name": "Paso 1: Abrir Smart Snippets",
+      "file": "dropinblog-step-1.md",
+      "subCat": "Instalación de Smart Snippet"
+    },
+    {
+      "name": "Paso 2: Añadir el código de FastComments",
+      "file": "dropinblog-step-2.md",
+      "subCat": "Instalación de Smart Snippet"
+    },
+    {
+      "name": "Paso 3: Colocar el fragmento después de cada publicación",
+      "file": "dropinblog-step-3.md",
+      "subCat": "Instalación de Smart Snippet"
+    },
+    {
+      "name": "Paso 4: Ver una publicación",
+      "file": "dropinblog-step-4.md",
+      "subCat": "Instalación de Smart Snippet"
+    },
+    {
+      "name": "Cómo se vinculan los comentarios a las publicaciones",
+      "file": "dropinblog-threads.md",
+      "subCat": "Instalación de Smart Snippet"
+    },
+    {
+      "name": "Añadir el código a tu propia página en su lugar",
+      "file": "dropinblog-js-embed.md",
+      "subCat": "Sitios con incrustación JS"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "dropinblog-domain-errors.md",
+      "subCat": "Solución de problemas"
+    },
+    {
+      "name": "Personalización",
+      "file": "dropinblog-customize.md",
+      "subCat": "Configuración"
+    }
+  ]
+}
