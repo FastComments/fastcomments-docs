@@ -29,11 +29,6 @@
       "subCat": "Smart Snippet Installation"
     },
     {
-      "name": "Adding the Code to Your Own Page Instead",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "JS Embed Sites"
-    },
-    {
       "name": "Domain Errors",
       "file": "dropinblog-domain-errors.md",
       "subCat": "Troubleshooting"
