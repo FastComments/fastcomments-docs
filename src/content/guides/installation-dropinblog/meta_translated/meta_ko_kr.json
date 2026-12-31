@@ -24,14 +24,9 @@
       "subCat": "스마트 스니펫 설치"
     },
     {
-      "name": "댓글이 게시물에 연결되는 방식",
+      "name": "댓글이 게시물과 연결되는 방식",
       "file": "dropinblog-threads.md",
       "subCat": "스마트 스니펫 설치"
-    },
-    {
-      "name": "대신 직접 만든 페이지에 코드 추가하기",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "JS 임베드 사이트"
     },
     {
       "name": "도메인 오류",
@@ -39,7 +34,7 @@
       "subCat": "문제 해결"
     },
     {
-      "name": "사용자 정의",
+      "name": "사용자 지정",
       "file": "dropinblog-customize.md",
       "subCat": "구성"
     }

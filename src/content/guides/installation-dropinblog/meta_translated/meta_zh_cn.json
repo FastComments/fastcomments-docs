@@ -29,11 +29,6 @@
       "subCat": "智能代码片段安装"
     },
     {
-      "name": "改为将代码添加到您自己的页面",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "JS 嵌入网站"
-    },
-    {
       "name": "域名错误",
       "file": "dropinblog-domain-errors.md",
       "subCat": "故障排除"

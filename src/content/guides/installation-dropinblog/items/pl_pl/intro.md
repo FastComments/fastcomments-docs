@@ -1,7 +1,7 @@
-Ten przewodnik opisuje, jak dodać widżet komentarzy na żywo FastComments do wpisów blogu DropInBlog za pomocą Smart Snippet.
+Ten przewodnik dodaje widżet komentarzy na żywo FastComments do postów bloga DropInBlog za pomocą Smart Snippet.
 
-DropInBlog obsługuje każdy system komentarzy, który udostępnia kod do osadzenia. Kod FastComments umieszcza się w Smart Snippet, a DropInBlog wyświetla ten fragment po treści każdego wpisu. Każdy wpis otrzymuje własny wątek komentarzy.
+DropInBlog obsługuje każdy system komentarzy, który udostępnia kod do osadzenia. Kod FastComments trafia do Smart Snippet, a DropInBlog wyświetla ten snippet po treści każdego posta. Każdy post otrzymuje własny wątek komentarzy.
 
-Przewodnik obejmuje również strony korzystające z osadzenia JS DropInBlog, które chcą umieścić kod na własnej stronie zamiast w Smart Snippet.
+Te same kroki działają dla każdej integracji DropInBlog, w tym osadzenia JS oraz aplikacji Shopify. DropInBlog dokumentuje również tę konfigurację we <a href="https://docs.dropinblog.com/en/article/enabling-comments-on-your-blog-via-fastcomments-18d636y/" target="_blank">własnym artykule pomocy</a>.
 
-Ten przewodnik wymaga konta FastComments. [Konto możesz utworzyć tutaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)
+Ten przewodnik wymaga konta FastComments. [Możesz utworzyć konto tutaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

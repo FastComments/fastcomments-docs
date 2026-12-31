@@ -29,11 +29,6 @@
       "subCat": "Installazione Smart Snippet"
     },
     {
-      "name": "Aggiungere il codice alla tua pagina invece",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "Siti con incorporamento JS"
-    },
-    {
       "name": "Errori di dominio",
       "file": "dropinblog-domain-errors.md",
       "subCat": "Risoluzione dei problemi"

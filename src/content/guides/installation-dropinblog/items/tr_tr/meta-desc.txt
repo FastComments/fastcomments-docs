@@ -1,1 +1,1 @@
-Smart Snippet ile her DropInBlog yazısına FastComments canlı yorumlarını ekleyin. Ekran görüntüleriyle adım adım kurulum, ayrıca JS gömme seçeneği.
+Smart Snippet ile her DropInBlog yazısına FastComments canlı yorumlarını ekleyin. Ekran görüntüleriyle adım adım kurulum.

@@ -1,5 +1,5 @@
 {
-  "name": "DropInBlog instalacija",
+  "name": "Instalacija DropInBlog",
   "pageHeader": "Dodavanje komentara na DropInBlog objave",
   "icon": "3rd-party-products/dropinblog.png",
   "itemsOrdered": [
@@ -27,11 +27,6 @@
       "name": "Kako su komentari povezani s objavama",
       "file": "dropinblog-threads.md",
       "subCat": "Instalacija Smart Snippeta"
-    },
-    {
-      "name": "Dodavanje koda na vlastitu stranicu umjesto toga",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "JS ugrađene stranice"
     },
     {
       "name": "Pogreške domene",

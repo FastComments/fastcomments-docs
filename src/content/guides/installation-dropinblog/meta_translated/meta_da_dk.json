@@ -1,42 +1,37 @@
 {
   "name": "DropInBlog Installation",
-  "pageHeader": "Tilføj kommentarer til DropInBlog-opslag",
+  "pageHeader": "Tilføj kommentarer til DropInBlog-indlæg",
   "icon": "3rd-party-products/dropinblog.png",
   "itemsOrdered": [
     {
       "name": "Trin 1: Åbn Smart Snippets",
       "file": "dropinblog-step-1.md",
-      "subCat": "Installation af Smart Snippet"
+      "subCat": "Smart Snippet Installation"
     },
     {
       "name": "Trin 2: Tilføj FastComments-koden",
       "file": "dropinblog-step-2.md",
-      "subCat": "Installation af Smart Snippet"
+      "subCat": "Smart Snippet Installation"
     },
     {
-      "name": "Trin 3: Placer snippet efter hvert opslag",
+      "name": "Trin 3: Placér snippet efter hvert indlæg",
       "file": "dropinblog-step-3.md",
-      "subCat": "Installation af Smart Snippet"
+      "subCat": "Smart Snippet Installation"
     },
     {
-      "name": "Trin 4: Se et opslag",
+      "name": "Trin 4: Se et indlæg",
       "file": "dropinblog-step-4.md",
-      "subCat": "Installation af Smart Snippet"
+      "subCat": "Smart Snippet Installation"
     },
     {
-      "name": "Hvordan kommentarer knyttes til opslag",
+      "name": "Hvordan kommentarer knyttes til indlæg",
       "file": "dropinblog-threads.md",
-      "subCat": "Installation af Smart Snippet"
-    },
-    {
-      "name": "Tilføj koden til din egen side i stedet",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "JS Embed-websteder"
+      "subCat": "Smart Snippet Installation"
     },
     {
       "name": "Domænefejl",
       "file": "dropinblog-domain-errors.md",
-      "subCat": "Fejlfinding"
+      "subCat": "Problemløsning"
     },
     {
       "name": "Tilpasning",

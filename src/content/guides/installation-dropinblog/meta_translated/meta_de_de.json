@@ -1,37 +1,32 @@
 {
-  "name": "DropInBlog-Installation",
+  "name": "DropInBlog Installation",
   "pageHeader": "Kommentare zu DropInBlog-Beiträgen hinzufügen",
   "icon": "3rd-party-products/dropinblog.png",
   "itemsOrdered": [
     {
       "name": "Schritt 1: Smart Snippets öffnen",
       "file": "dropinblog-step-1.md",
-      "subCat": "Smart-Snippet-Installation"
+      "subCat": "Smart Snippet Installation"
     },
     {
       "name": "Schritt 2: FastComments-Code hinzufügen",
       "file": "dropinblog-step-2.md",
-      "subCat": "Smart-Snippet-Installation"
+      "subCat": "Smart Snippet Installation"
     },
     {
       "name": "Schritt 3: Snippet nach jedem Beitrag platzieren",
       "file": "dropinblog-step-3.md",
-      "subCat": "Smart-Snippet-Installation"
+      "subCat": "Smart Snippet Installation"
     },
     {
-      "name": "Schritt 4: Beitrag anzeigen",
+      "name": "Schritt 4: Beitrag ansehen",
       "file": "dropinblog-step-4.md",
-      "subCat": "Smart-Snippet-Installation"
+      "subCat": "Smart Snippet Installation"
     },
     {
       "name": "Wie Kommentare mit Beiträgen verknüpft sind",
       "file": "dropinblog-threads.md",
-      "subCat": "Smart-Snippet-Installation"
-    },
-    {
-      "name": "Code stattdessen zu Ihrer eigenen Seite hinzufügen",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "JS-Einbettungsseiten"
+      "subCat": "Smart Snippet Installation"
     },
     {
       "name": "Domain-Fehler",

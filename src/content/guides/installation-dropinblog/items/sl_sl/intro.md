@@ -1,7 +1,7 @@
-Ta vodnik doda pripomoček FastComments za komentarje v živo objavam bloga DropInBlog s pomočjo Smart Snippet.
+Ta vodnik doda živ komentarje FastComments pripomoček objavam bloga DropInBlog s pomočjo Smart Snippet.
 
-DropInBlog podpira vsak sistem za komentarje, ki zagotavlja vdelano kodo. Koda FastComments gre v Smart Snippet, DropInBlog pa prikaže ta izsek po vsebini vsake objave. Vsaka objava dobi svojo nit komentarjev.
+DropInBlog podpira vsak sistem komentarjev, ki ponuja kodo za vdelavo. Koda FastComments gre v Smart Snippet, DropInBlog pa prikaže ta izsek po vsebini vsake objave. Vsaka objava dobi svojo nit komentarjev.
 
-Vodnik zajema tudi spletna mesta, ki uporabljajo JS vdelavo DropInBlog in želijo kodo umestiti v lastno stran namesto v Smart Snippet.
+Isti koraki delujejo za vsako integracijo DropInBlog, vključno z JS vdelavo in Shopify aplikacijo. DropInBlog to nastavitev dokumentira tudi v <a href="https://docs.dropinblog.com/en/article/enabling-comments-on-your-blog-via-fastcomments-18d636y/" target="_blank">svojem članku za podporo</a>.
 
 Ta vodnik zahteva račun FastComments. [Račun lahko ustvarite tukaj.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

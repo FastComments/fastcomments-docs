@@ -29,11 +29,6 @@
       "subCat": "Εγκατάσταση Smart Snippet"
     },
     {
-      "name": "Προσθήκη του Κώδικα στη Δική σας Σελίδα Αντ' Αυτού",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "Ιστοσελίδες με JS Embed"
-    },
-    {
       "name": "Σφάλματα Τομέα",
       "file": "dropinblog-domain-errors.md",
       "subCat": "Αντιμετώπιση Προβλημάτων"

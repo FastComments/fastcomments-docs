@@ -1,1 +1,1 @@
-Smart SnippetですべてのDropInBlog投稿にFastCommentsライブコメントを追加できます。スクリーンショット付きのステップバイステップの設定ガイドに加えて、JS埋め込みオプションもご紹介します。
+Smart Snippetを使用して、すべてのDropInBlog投稿にFastCommentsライブコメントを追加します。スクリーンショット付きのステップバイステップガイド。

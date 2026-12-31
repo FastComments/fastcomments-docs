@@ -1,6 +1,6 @@
 {
   "name": "התקנת DropInBlog",
-  "pageHeader": "הוספת תגובות לפוסטים ב-DropInBlog",
+  "pageHeader": "הוספת תגובות לפוסטים של DropInBlog",
   "icon": "3rd-party-products/dropinblog.png",
   "itemsOrdered": [
     {
@@ -29,11 +29,6 @@
       "subCat": "התקנת Smart Snippet"
     },
     {
-      "name": "הוספת הקוד לדף משלך במקום זאת",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "אתרי הטמעת JS"
-    },
-    {
       "name": "שגיאות דומיין",
       "file": "dropinblog-domain-errors.md",
       "subCat": "פתרון בעיות"
@@ -41,7 +36,7 @@
     {
       "name": "התאמה אישית",
       "file": "dropinblog-customize.md",
-      "subCat": "הגדרה"
+      "subCat": "הגדרות"
     }
   ]
 }

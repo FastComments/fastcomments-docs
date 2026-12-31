@@ -6,35 +6,30 @@
     {
       "name": "Korak 1: Odprite Smart Snippets",
       "file": "dropinblog-step-1.md",
-      "subCat": "Namestitev Smart Snippet"
+      "subCat": "Namestitev pametnih odrezkov"
     },
     {
       "name": "Korak 2: Dodajte kodo FastComments",
       "file": "dropinblog-step-2.md",
-      "subCat": "Namestitev Smart Snippet"
+      "subCat": "Namestitev pametnih odrezkov"
     },
     {
-      "name": "Korak 3: Postavite izrezek za vsako objavo",
+      "name": "Korak 3: Postavite odrezek za vsako objavo",
       "file": "dropinblog-step-3.md",
-      "subCat": "Namestitev Smart Snippet"
+      "subCat": "Namestitev pametnih odrezkov"
     },
     {
       "name": "Korak 4: Oglejte si objavo",
       "file": "dropinblog-step-4.md",
-      "subCat": "Namestitev Smart Snippet"
+      "subCat": "Namestitev pametnih odrezkov"
     },
     {
       "name": "Kako so komentarji povezani z objavami",
       "file": "dropinblog-threads.md",
-      "subCat": "Namestitev Smart Snippet"
+      "subCat": "Namestitev pametnih odrezkov"
     },
     {
-      "name": "Dodajanje kode na lastno stran namesto tega",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "Spletna mesta z JS vdelavo"
-    },
-    {
-      "name": "Napake domene",
+      "name": "Napake domen",
       "file": "dropinblog-domain-errors.md",
       "subCat": "Odpravljanje težav"
     },

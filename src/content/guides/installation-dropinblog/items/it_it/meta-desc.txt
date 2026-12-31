@@ -1,1 +1,1 @@
-Aggiungi i commenti live di FastComments a ogni post di DropInBlog con uno Smart Snippet. Configurazione passo-passo con screenshot, più un'opzione di embed JS.
+Aggiungi i commenti live di FastComments a ogni post di DropInBlog con uno Smart Snippet. Configurazione passo-passo con screenshot.

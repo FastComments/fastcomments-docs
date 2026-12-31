@@ -1,1 +1,1 @@
-הוסיפו תגובות חיות של FastComments לכל פוסט ב-DropInBlog עם Smart Snippet. הגדרה שלב אחר שלב עם צילומי מסך, וכן אפשרות הטמעה ב-JS.
+הוסיפו תגובות חיות של FastComments לכל פוסט ב-DropInBlog עם Smart Snippet. הגדרה שלב אחר שלב עם צילומי מסך.

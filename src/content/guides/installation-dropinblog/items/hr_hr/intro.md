@@ -1,7 +1,7 @@
-Ovaj vodič dodaje FastComments live widget za komentare na objave DropInBlog bloga pomoću Smart Snippeta.
+Ovaj vodič dodaje FastComments widget za komentare u stvarnom vremenu objavama DropInBlog bloga putem Smart Snippeta.
 
-DropInBlog podržava bilo koji sustav komentara koji pruža embed kod. FastComments kod se stavlja u Smart Snippet, a DropInBlog prikazuje taj snippet nakon sadržaja svake objave. Svaka objava dobiva svoju nit komentara.
+DropInBlog podržava bilo koji sustav za komentare koji pruža kod za ugradnju. FastComments kod ide u Smart Snippet, a DropInBlog prikazuje taj snippet nakon sadržaja svake objave. Svaka objava dobiva vlastitu nit komentara.
 
-Vodič također pokriva stranice koje koriste DropInBlog JS embed i žele smjestiti kod na vlastitu stranicu umjesto u Smart Snippet.
+Isti koraci vrijede za svaku DropInBlog integraciju, uključujući JS embed i Shopify aplikaciju. DropInBlog također dokumentira ovo postavljanje u <a href="https://docs.dropinblog.com/en/article/enabling-comments-on-your-blog-via-fastcomments-18d636y/" target="_blank">svom članku podrške</a>.
 
-Ovaj vodič zahtijeva FastComments račun. [Račun možete stvoriti ovdje.](https://fastcomments.com/auth/tenant-signup?packageId=flex)
+Ovaj vodič zahtijeva FastComments račun. [Ovdje možete stvoriti račun.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

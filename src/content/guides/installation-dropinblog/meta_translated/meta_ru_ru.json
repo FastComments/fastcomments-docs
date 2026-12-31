@@ -19,7 +19,7 @@
       "subCat": "Установка Smart Snippet"
     },
     {
-      "name": "Шаг 4: Просмотрите пост",
+      "name": "Шаг 4: Откройте пост",
       "file": "dropinblog-step-4.md",
       "subCat": "Установка Smart Snippet"
     },
@@ -27,11 +27,6 @@
       "name": "Как комментарии привязываются к постам",
       "file": "dropinblog-threads.md",
       "subCat": "Установка Smart Snippet"
-    },
-    {
-      "name": "Добавление кода на свою страницу вместо этого",
-      "file": "dropinblog-js-embed.md",
-      "subCat": "Сайты с JS-встраиванием"
     },
     {
       "name": "Ошибки домена",

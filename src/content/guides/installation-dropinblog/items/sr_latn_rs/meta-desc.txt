@@ -1,1 +1,1 @@
-Dodajte FastComments live komentare na svaki DropInBlog post pomoću Smart Snippet-a. Postavka korak po korak sa snimcima ekrana, plus opcija za JS ugrađivanje.
+Dodajte FastComments live komentare na svaki DropInBlog post pomoću Smart Snippet-a. Vodič korak po korak sa snimcima ekrana.

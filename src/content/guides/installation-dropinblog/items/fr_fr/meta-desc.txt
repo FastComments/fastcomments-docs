@@ -1,1 +1,1 @@
-Ajoutez les commentaires en direct FastComments à chaque article DropInBlog avec un Smart Snippet. Configuration étape par étape avec captures d'écran, plus une option d'intégration JS.
+Ajoutez les commentaires en direct FastComments à chaque article DropInBlog avec un Smart Snippet. Configuration étape par étape avec captures d'écran.

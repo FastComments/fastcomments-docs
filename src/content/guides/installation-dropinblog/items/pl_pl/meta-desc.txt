@@ -1,1 +1,1 @@
-Dodaj komentarze na żywo FastComments do każdego wpisu DropInBlog za pomocą Smart Snippet. Konfiguracja krok po kroku ze zrzutami ekranu, a także opcja osadzenia JS.
+Dodaj komentarze na żywo FastComments do każdego wpisu DropInBlog za pomocą Smart Snippet. Konfiguracja krok po kroku ze zrzutami ekranu.
