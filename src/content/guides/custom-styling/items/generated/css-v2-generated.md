@@ -17,8 +17,10 @@ body { margin: 0; padding: 0; }
     .hidden { display: none }
     /* user-written text takes its direction from its own content, while margins and padding keep following the widget's direction */
     .comment-text, .commenter-name .username, [name="fastcomments-comment"], .comment-text-edit { unicode-bidi: plaintext; }
-    /* an empty box has no content to take a direction from, and Firefox falls back to LTR, misplacing the caret and the placeholder in RTL widgets */
-    [name="fastcomments-comment"]:placeholder-shown { unicode-bidi: normal; }
+    /* an empty box has no content to take a direction from, and dir="auto" falls back to LTR, misplacing the caret and the placeholder in RTL widgets */
+    [name="fastcomments-comment"]:placeholder-shown { direction: inherit; unicode-bidi: normal; }
+    /* dir="auto" is there because Chrome extends a Shift+Arrow selection the wrong way when the box and its text have different directions. Firefox does not, and it drops the undo history when the direction changes, so there the box keeps the widget's direction. */
+    @supports (-moz-appearance: none) { [name="fastcomments-comment"] { direction: inherit; } }
     /* unicode-bidi is not inherited, so blocks inside user text need it too; pre is left alone so code stays LTR */
     .comment-text :is(p, div, blockquote, li, h1, h2, h3, h4, h5, h6), [name="fastcomments-comment"] :is(p, div, blockquote, li) { unicode-bidi: plaintext; }
     .comment-text :is(pre, code), [name="fastcomments-comment"] :is(pre, code) { direction: ltr; unicode-bidi: isolate; }
@@ -174,6 +176,11 @@ body { margin: 0; padding: 0; }
     .comment-input textarea { display: block; width: 100%; height: 130px; padding-block: 15px; padding-inline: 15px 25px; resize: none; font-size: 16px; border-bottom: none; border-radius: 0; border-start-start-radius: var(--fc-input-border-start-start-radius, 0); border-start-end-radius: var(--fc-input-border-radius, 11px); }
     .comment-input textarea::placeholder { font-size: 16px; font-weight: 400; }
     .comment-input input { display: block; width: 100%; font-size: 14px; }
+    /* The box is dir="auto", so text that runs against the widget flips its start and end. The frame does not flip, so swap the sides back. :where() keeps these as easy to override as the rules above. */
+    @supports not (-moz-appearance: none) {
+        .comment-input:where(:dir(rtl)) > textarea:where(:dir(ltr):not(:placeholder-shown)), .comment-input:where(:dir(ltr)) > textarea:where(:dir(rtl)) { padding-inline: 25px 15px; }
+        .comment-input:where(:dir(rtl)) > .comment-input:where(textarea, input):where(:dir(ltr):not(:placeholder-shown)), .comment-input:where(:dir(ltr)) > .comment-input:where(textarea, input):where(:dir(rtl)) { border-start-start-radius: var(--fc-input-border-radius, 11px); border-start-end-radius: var(--fc-input-border-start-start-radius, 0); }
+    }
     .comment-input .fastcomments-message-wrapper { border: 1px solid var(--fc-input-border-color, #bfbfbf); border-bottom: none; border-radius: 0; border-start-start-radius: var(--fc-input-border-start-start-radius, 0); border-start-end-radius: var(--fc-input-border-radius, 11px); }
     .comment-input input[name=fastcomments-link] { display: block; width: 100%; margin: 10px 0; }
     /*
