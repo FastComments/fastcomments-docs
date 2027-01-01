@@ -1,0 +1,1 @@
+Lovable uygulamasına FastComments React paketi ile canlı yorumlar ekleyin: kullanılacak istem (prompt), kontrol edilecek bileşen ve izin verilecek alan adları.

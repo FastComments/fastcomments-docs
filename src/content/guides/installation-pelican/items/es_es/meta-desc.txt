@@ -1,0 +1,1 @@
+Añade comentarios en vivo a los artículos de Pelican con una anulación de plantilla que deja el tema instalado sin cambios y da a cada artículo su propio hilo.

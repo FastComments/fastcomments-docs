@@ -1,0 +1,47 @@
+{
+  "name": "Εγκατάσταση Softr",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Εφαρμογές Softr",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Προσθήκη Σχολίων σε Στατική Σελίδα",
+      "file": "softr-static-page.md",
+      "subCat": "Προσθήκη Σχολίων σε Κλασική Εφαρμογή Softr"
+    },
+    {
+      "name": "Προσθήκη Σχολίων σε Σελίδα Λεπτομερειών Στοιχείου",
+      "file": "softr-item-details.md",
+      "subCat": "Προσθήκη Σχολίων σε Κλασική Εφαρμογή Softr"
+    },
+    {
+      "name": "Μπλοκ Σχολίων Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "Επόμενα Βήματα Softr"
+    },
+    {
+      "name": "Προεπισκόπηση, Δοκιμαστική και Ζωντανή Έκδοση",
+      "file": "softr-publish.md",
+      "subCat": "Επόμενα Βήματα Softr"
+    },
+    {
+      "name": "Λειτουργία Εφαρμογής Μίας Σελίδας",
+      "file": "softr-spa-mode.md",
+      "subCat": "Επόμενα Βήματα Softr"
+    },
+    {
+      "name": "Συνδεδεμένοι Χρήστες Softr",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Επόμενα Βήματα Softr"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "softr-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Softr"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "softr-customize.md",
+      "subCat": "Επόμενα Βήματα Softr"
+    }
+  ]
+}

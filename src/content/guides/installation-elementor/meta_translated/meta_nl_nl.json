@@ -1,0 +1,47 @@
+{
+  "name": "Elementor-installatie",
+  "pageHeader": "Voeg live reacties toe aan Elementor-sites",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Snelle start",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installeer de plugin",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Reacties op berichten"
+    },
+    {
+      "name": "Berichten die de sjabloon van het thema gebruiken",
+      "file": "elementor-theme-template.md",
+      "subCat": "Reacties op berichten"
+    },
+    {
+      "name": "Berichten die een Elementor enkel bericht-sjabloon gebruiken",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Reacties op berichten"
+    },
+    {
+      "name": "Sta reacties op berichten toe",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Reacties op berichten"
+    },
+    {
+      "name": "Voeg reacties toe aan een pagina met de HTML-widget",
+      "file": "elementor-html-widget.md",
+      "subCat": "Reacties zonder de plugin"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor vervolgstappen"
+    }
+  ]
+}

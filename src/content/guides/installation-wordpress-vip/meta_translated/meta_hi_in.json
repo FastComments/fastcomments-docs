@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP इंस्टॉलेशन",
+  "pageHeader": "WordPress VIP पर WordPress साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "रिपॉज़िटरी में प्लगइन जोड़ें",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP इंस्टॉलेशन"
+    },
+    {
+      "name": "प्लगइन सक्रिय करें",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP इंस्टॉलेशन"
+    },
+    {
+      "name": "सेटअप चलाएँ",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP इंस्टॉलेशन"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP इंस्टॉलेशन"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP इंस्टॉलेशन"
+    },
+    {
+      "name": "परिवेश और डेटा सिंक",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP प्लेटफ़ॉर्म"
+    },
+    {
+      "name": "पेज कैश",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP प्लेटफ़ॉर्म"
+    },
+    {
+      "name": "क्रॉन कंट्रोल और कमेंट सिंक",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP प्लेटफ़ॉर्म"
+    },
+    {
+      "name": "प्लगइन अपडेट करना और हटाना",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP प्लेटफ़ॉर्म"
+    }
+  ]
+}

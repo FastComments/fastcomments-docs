@@ -1,0 +1,52 @@
+{
+  "name": "Document360 Installation",
+  "pageHeader": "Tilføj live-kommentarer til Document360 vidensbaser",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Slå Disqus eller Commento fra",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 Installation"
+    },
+    {
+      "name": "Trin 2: Tilføj JavaScript-koden",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 Installation"
+    },
+    {
+      "name": "Trin 3: Tjek det publicerede websted",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 Installation"
+    },
+    {
+      "name": "Vælg hvilke artikler der skal have kommentarer",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 Næste trin"
+    },
+    {
+      "name": "Kommentartråd-ID'er",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 Næste trin"
+    },
+    {
+      "name": "Private vidensbaser",
+      "file": "document360-private.md",
+      "subCat": "Document360 Næste trin"
+    },
+    {
+      "name": "Content Security Policy",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 Næste trin"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 Næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "document360-customize.md",
+      "subCat": "Document360 Næste trin"
+    }
+  ]
+}

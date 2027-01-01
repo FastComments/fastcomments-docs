@@ -1,0 +1,42 @@
+{
+  "name": "Lovable 安装指南",
+  "pageHeader": "为 Lovable 应用添加实时评论功能",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "从项目聊天中添加 FastComments",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable 安装"
+    },
+    {
+      "name": "检查评论组件",
+      "file": "lovable-component.md",
+      "subCat": "Lovable 安装"
+    },
+    {
+      "name": "将组件添加到页面",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable 安装"
+    },
+    {
+      "name": "发布应用",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable 安装"
+    },
+    {
+      "name": "带用户账户的应用",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable 后续步骤"
+    }
+  ]
+}

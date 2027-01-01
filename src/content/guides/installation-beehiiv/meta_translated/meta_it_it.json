@@ -1,0 +1,42 @@
+{
+  "name": "Installazione di beehiiv",
+  "pageHeader": "Aggiungi i commenti in tempo reale ai siti web beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Trova il tuo Builder",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "Installazione di beehiiv"
+    },
+    {
+      "name": "Passo 2: Copia il codice di FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "Installazione di beehiiv"
+    },
+    {
+      "name": "Passo 3: Aggiungi il codice nel Website Builder",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "Installazione di beehiiv"
+    },
+    {
+      "name": "Passo 3: Aggiungi il codice nel Website Builder avanzato",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "Installazione di beehiiv"
+    },
+    {
+      "name": "Commenti beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "Prossimi passi con beehiiv"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "Prossimi passi con beehiiv"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "beehiiv-customize.md",
+      "subCat": "Prossimi passi con beehiiv"
+    }
+  ]
+}

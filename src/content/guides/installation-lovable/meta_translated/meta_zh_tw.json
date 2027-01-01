@@ -1,0 +1,42 @@
+{
+  "name": "Lovable 安裝指南",
+  "pageHeader": "為 Lovable 應用程式新增即時留言功能",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "從專案聊天中新增 FastComments",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable 安裝"
+    },
+    {
+      "name": "檢查留言元件",
+      "file": "lovable-component.md",
+      "subCat": "Lovable 安裝"
+    },
+    {
+      "name": "將元件新增至頁面",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable 安裝"
+    },
+    {
+      "name": "發佈應用程式",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable 安裝"
+    },
+    {
+      "name": "含使用者帳戶的應用程式",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable 後續步驟"
+    }
+  ]
+}

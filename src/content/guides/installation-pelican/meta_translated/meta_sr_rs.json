@@ -1,0 +1,52 @@
+{
+  "name": "Pelican инсталација",
+  "pageHeader": "Додајте коментаре уживо на Pelican сајтове",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Направите фасциклу за прегазу шаблона",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican инсталација"
+    },
+    {
+      "name": "Корак 2: Додајте виџет у чланке",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican инсталација"
+    },
+    {
+      "name": "Корак 3: Прегледајте и објавите",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican инсталација"
+    },
+    {
+      "name": "Уклоните Disqus коментаре",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican инсталација"
+    },
+    {
+      "name": "Искључите коментаре за чланак",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican опције"
+    },
+    {
+      "name": "Слагови и преводи",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican опције"
+    },
+    {
+      "name": "Додајте коментаре на странице",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican опције"
+    },
+    {
+      "name": "Грешке у домену",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican следећи кораци"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican следећи кораци"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Instalação do WordPress VIP",
+  "pageHeader": "Adicione Comentários ao Vivo a Sites WordPress no WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Início Rápido",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Adicionar o Plugin ao Repositório",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "Instalação do WordPress VIP"
+    },
+    {
+      "name": "Ativar o Plugin",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "Instalação do WordPress VIP"
+    },
+    {
+      "name": "Executar a Configuração",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "Instalação do WordPress VIP"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "Instalação do WordPress VIP"
+    },
+    {
+      "name": "Personalização",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "Instalação do WordPress VIP"
+    },
+    {
+      "name": "Ambientes e Sincronização de Dados",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "Plataforma WordPress VIP"
+    },
+    {
+      "name": "Cache de Página",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "Plataforma WordPress VIP"
+    },
+    {
+      "name": "Cron Control e Sincronização de Comentários",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "Plataforma WordPress VIP"
+    },
+    {
+      "name": "Atualizando e Removendo o Plugin",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "Plataforma WordPress VIP"
+    }
+  ]
+}

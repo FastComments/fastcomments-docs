@@ -1,0 +1,1 @@
+Dodajte komentare u realnom vremenu Softr Classic aplikaciji pomoću Custom Code bloka, na statičkoj stranici ili na stranici sa detaljima stavke, sa jednom niti po zapisu.

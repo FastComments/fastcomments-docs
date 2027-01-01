@@ -1,0 +1,42 @@
+{
+  "name": "Installation de Lovable",
+  "pageHeader": "Ajouter les commentaires en direct aux applications Lovable",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Ajouter FastComments depuis le chat du projet",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Installation de Lovable"
+    },
+    {
+      "name": "Vérifier le composant de commentaires",
+      "file": "lovable-component.md",
+      "subCat": "Installation de Lovable"
+    },
+    {
+      "name": "Ajouter le composant à une page",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Installation de Lovable"
+    },
+    {
+      "name": "Publier l'application",
+      "file": "lovable-publish.md",
+      "subCat": "Installation de Lovable"
+    },
+    {
+      "name": "Applications avec comptes utilisateurs",
+      "file": "lovable-sso.md",
+      "subCat": "Prochaines étapes avec Lovable"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Prochaines étapes avec Lovable"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "lovable-customize.md",
+      "subCat": "Prochaines étapes avec Lovable"
+    }
+  ]
+}

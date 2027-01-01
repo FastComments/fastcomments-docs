@@ -1,0 +1,57 @@
+{
+  "name": "Namestitev WordPress VIP",
+  "pageHeader": "Dodajanje komentarjev v živo spletnim mestom WordPress na WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hitri začetek",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Dodajanje vtičnika v repozitorij",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "Namestitev WordPress VIP"
+    },
+    {
+      "name": "Aktivacija vtičnika",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "Namestitev WordPress VIP"
+    },
+    {
+      "name": "Zagon nastavitve",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "Namestitev WordPress VIP"
+    },
+    {
+      "name": "Napake domen",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "Namestitev WordPress VIP"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "Namestitev WordPress VIP"
+    },
+    {
+      "name": "Okolja in sinhronizacija podatkov",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "Platforma WordPress VIP"
+    },
+    {
+      "name": "Predpomnilnik strani",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "Platforma WordPress VIP"
+    },
+    {
+      "name": "Cron Control in sinhronizacija komentarjev",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "Platforma WordPress VIP"
+    },
+    {
+      "name": "Posodabljanje in odstranjevanje vtičnika",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "Platforma WordPress VIP"
+    }
+  ]
+}

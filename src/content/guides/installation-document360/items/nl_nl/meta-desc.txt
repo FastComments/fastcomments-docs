@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Document360-artikelen met aangepaste JavaScript. Elk artikel krijgt zijn eigen thread, ook wanneer lezers navigeren zonder een paginalading.

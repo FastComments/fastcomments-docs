@@ -1,0 +1,52 @@
+{
+  "name": "Инсталиране на Pelican",
+  "pageHeader": "Добавете коментари на живо към сайтове с Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Създайте папка за замяна на шаблони",
+      "file": "pelican-step-1.md",
+      "subCat": "Инсталиране на Pelican"
+    },
+    {
+      "name": "Стъпка 2: Добавете уиджета към статиите",
+      "file": "pelican-step-2.md",
+      "subCat": "Инсталиране на Pelican"
+    },
+    {
+      "name": "Стъпка 3: Преглед и публикуване",
+      "file": "pelican-step-3.md",
+      "subCat": "Инсталиране на Pelican"
+    },
+    {
+      "name": "Премахване на коментарите на Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Инсталиране на Pelican"
+    },
+    {
+      "name": "Изключване на коментарите за дадена статия",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Опции на Pelican"
+    },
+    {
+      "name": "Идентификатори (slugs) и преводи",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Опции на Pelican"
+    },
+    {
+      "name": "Добавяне на коментари към страници",
+      "file": "pelican-pages.md",
+      "subCat": "Опции на Pelican"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Следващи стъпки с Pelican"
+    },
+    {
+      "name": "Персонализация",
+      "file": "pelican-customize.md",
+      "subCat": "Следващи стъпки с Pelican"
+    }
+  ]
+}

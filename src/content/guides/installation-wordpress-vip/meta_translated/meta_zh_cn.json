@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP 安装指南",
+  "pageHeader": "为 WordPress VIP 上的 WordPress 网站添加实时评论功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "快速开始",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "简明摘要"
+    },
+    {
+      "name": "将插件添加到代码仓库",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP 安装"
+    },
+    {
+      "name": "激活插件",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP 安装"
+    },
+    {
+      "name": "运行设置",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP 安装"
+    },
+    {
+      "name": "域名错误",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP 安装"
+    },
+    {
+      "name": "自定义设置",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP 安装"
+    },
+    {
+      "name": "环境与数据同步",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP 平台"
+    },
+    {
+      "name": "页面缓存",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP 平台"
+    },
+    {
+      "name": "Cron 控制与评论同步",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP 平台"
+    },
+    {
+      "name": "更新与移除插件",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP 平台"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs 安装",
+  "pageHeader": "为 MkDocs 网站添加实时评论功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：配置 Overrides 文件夹",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "步骤 2：覆盖评论部分模板",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "步骤 3：添加 FastComments 脚本",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "步骤 4：在页面上启用评论",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "为 mkdocs 和 readthedocs 主题添加评论",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "内置主题"
+    },
+    {
+      "name": "移动或重命名页面",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs 后续步骤"
+    }
+  ]
+}

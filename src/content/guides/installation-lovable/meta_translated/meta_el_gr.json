@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση Lovable",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Εφαρμογές Lovable",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Προσθέστε το FastComments από τη Συνομιλία του Έργου",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Εγκατάσταση Lovable"
+    },
+    {
+      "name": "Ελέγξτε το Στοιχείο Σχολίων",
+      "file": "lovable-component.md",
+      "subCat": "Εγκατάσταση Lovable"
+    },
+    {
+      "name": "Προσθέστε το Στοιχείο σε μια Σελίδα",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Εγκατάσταση Lovable"
+    },
+    {
+      "name": "Δημοσιεύστε την Εφαρμογή",
+      "file": "lovable-publish.md",
+      "subCat": "Εγκατάσταση Lovable"
+    },
+    {
+      "name": "Εφαρμογές με Λογαριασμούς Χρηστών",
+      "file": "lovable-sso.md",
+      "subCat": "Επόμενα Βήματα Lovable"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Lovable"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "lovable-customize.md",
+      "subCat": "Επόμενα Βήματα Lovable"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Instalacija MkDocs-a",
+  "pageHeader": "Dodajte komentare uživo na MkDocs sajtove",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Konfigurišite folder Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Korak 2: Zamenite comments partial",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Korak 3: Dodajte FastComments skriptu",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Korak 4: Omogućite komentare na stranicama",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Dodavanje komentara na mkdocs i readthedocs teme",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Ugrađene teme"
+    },
+    {
+      "name": "Premeštanje ili preimenovanje stranica",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Sledeći koraci u MkDocs-u"
+    },
+    {
+      "name": "Greške domena",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Sledeći koraci u MkDocs-u"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "mkdocs-customize.md",
+      "subCat": "Sledeći koraci u MkDocs-u"
+    }
+  ]
+}

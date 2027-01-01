@@ -1,0 +1,47 @@
+{
+  "name": "Softr 安装指南",
+  "pageHeader": "为 Softr 应用添加实时评论功能",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "为静态页面添加评论",
+      "file": "softr-static-page.md",
+      "subCat": "为 Softr 经典版应用添加评论"
+    },
+    {
+      "name": "为条目详情页添加评论",
+      "file": "softr-item-details.md",
+      "subCat": "为 Softr 经典版应用添加评论"
+    },
+    {
+      "name": "Softr 评论区块",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr 后续步骤"
+    },
+    {
+      "name": "预览、测试与上线",
+      "file": "softr-publish.md",
+      "subCat": "Softr 后续步骤"
+    },
+    {
+      "name": "单页应用模式",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr 后续步骤"
+    },
+    {
+      "name": "已登录的 Softr 用户",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "softr-customize.md",
+      "subCat": "Softr 后续步骤"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Elementorのインストール",
+  "pageHeader": "Elementorサイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "クイックスタート",
+      "file": "elementor-quick-start.md",
+      "subCat": "要約"
+    },
+    {
+      "name": "プラグインのインストール",
+      "file": "elementor-install-plugin.md",
+      "subCat": "投稿へのコメント"
+    },
+    {
+      "name": "テーマのテンプレートを使用する投稿",
+      "file": "elementor-theme-template.md",
+      "subCat": "投稿へのコメント"
+    },
+    {
+      "name": "Elementorの単一投稿テンプレートを使用する投稿",
+      "file": "elementor-single-post-template.md",
+      "subCat": "投稿へのコメント"
+    },
+    {
+      "name": "投稿へのコメントを許可する",
+      "file": "elementor-allow-comments.md",
+      "subCat": "投稿へのコメント"
+    },
+    {
+      "name": "HTMLウィジェットでページにコメントを追加する",
+      "file": "elementor-html-widget.md",
+      "subCat": "プラグインを使わないコメント"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementorの次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "elementor-customize.md",
+      "subCat": "Elementorの次のステップ"
+    }
+  ]
+}

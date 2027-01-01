@@ -1,0 +1,1 @@
+Añade comentarios en vivo a páginas individuales de un sitio web de beehiiv con una sección HTML personalizada o un bloque HTML. Requiere un plan beehiiv Pro o Enterprise.

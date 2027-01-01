@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail Kurulumu",
+  "pageHeader": "Wagtail Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Yorumlar Şablonunu Oluşturma",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail Kurulumu"
+    },
+    {
+      "name": "Sayfa Şablonuna Yorum Ekleme",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail Kurulumu"
+    },
+    {
+      "name": "Sayfa Başına Yorumları Açma veya Kapatma",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail Kurulumu"
+    },
+    {
+      "name": "Taşınan, Kopyalanan ve Çevrilen Sayfalar",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail Yorum Konuları"
+    },
+    {
+      "name": "Şablon Parçası Önbelleğe Alma",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail Yorum Konuları"
+    },
+    {
+      "name": "Wagtail Yönetim Yorumları",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail Sonraki Adımlar"
+    },
+    {
+      "name": "Django Kullanıcılarıyla Tek Oturum Açma",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail Sonraki Adımlar"
+    }
+  ]
+}

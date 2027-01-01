@@ -1,0 +1,47 @@
+{
+  "name": "Instalação do Elementor",
+  "pageHeader": "Adicione Comentários ao Vivo em Sites Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Início Rápido",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instale o Plugin",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Comentários em Posts"
+    },
+    {
+      "name": "Posts Que Usam o Template do Tema",
+      "file": "elementor-theme-template.md",
+      "subCat": "Comentários em Posts"
+    },
+    {
+      "name": "Posts Que Usam um Template de Post Único do Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Comentários em Posts"
+    },
+    {
+      "name": "Permitir Comentários em Posts",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Comentários em Posts"
+    },
+    {
+      "name": "Adicionar Comentários a uma Página com o Widget HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Comentários Sem o Plugin"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Próximos Passos no Elementor"
+    },
+    {
+      "name": "Personalização",
+      "file": "elementor-customize.md",
+      "subCat": "Próximos Passos no Elementor"
+    }
+  ]
+}

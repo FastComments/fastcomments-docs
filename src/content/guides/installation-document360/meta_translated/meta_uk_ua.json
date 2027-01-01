@@ -1,0 +1,52 @@
+{
+  "name": "Встановлення Document360",
+  "pageHeader": "Додайте коментування в реальному часі до баз знань Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Вимкніть Disqus або Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Встановлення Document360"
+    },
+    {
+      "name": "Крок 2: Додайте JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Встановлення Document360"
+    },
+    {
+      "name": "Крок 3: Перевірте опублікований сайт",
+      "file": "document360-check-site.md",
+      "subCat": "Встановлення Document360"
+    },
+    {
+      "name": "Виберіть статті з коментарями",
+      "file": "document360-choose-articles.md",
+      "subCat": "Наступні кроки Document360"
+    },
+    {
+      "name": "Ідентифікатори гілок коментарів",
+      "file": "document360-thread-ids.md",
+      "subCat": "Наступні кроки Document360"
+    },
+    {
+      "name": "Приватні бази знань",
+      "file": "document360-private.md",
+      "subCat": "Наступні кроки Document360"
+    },
+    {
+      "name": "Політика безпеки вмісту",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Наступні кроки Document360"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "document360-domain-errors.md",
+      "subCat": "Наступні кроки Document360"
+    },
+    {
+      "name": "Налаштування",
+      "file": "document360-customize.md",
+      "subCat": "Наступні кроки Document360"
+    }
+  ]
+}

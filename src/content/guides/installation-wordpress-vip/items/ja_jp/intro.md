@@ -1,0 +1,7 @@
+本ガイドでは、WordPress VIPでホストされているサイトにFastComments WordPressプラグインをインストールする方法を説明します。具体的には、アプリケーションのGitHubリポジトリへのプラグインの追加、有効化、およびサイトとFastCommentsの接続について扱います。最後のセクションでは、プラグインに影響を与えるWordPress VIPプラットフォームの側面である、非本番環境とデータ同期、ページキャッシュ、およびCron Controlについて説明します。
+
+WordPress VIPサイト上のコメントは、WordPressのコメントシステムまたはインストールされたコメントプラグインによって処理されます。FastCommentsプラグインは、テーマのコメントセクションをFastCommentsウィジェットに置き換えます。モデレーション、通知、およびSSOは、他のWordPressサイトと同じように機能し、[WordPressガイド](/guide-installation-wordpress.html)に記載されています。
+
+WordPress VIPは、事前承認済みのサードパーティプラグインのリストを管理していません。そのドキュメントでは、アプリケーションに追加する前にプラグインを評価する方法が説明されています([サードパーティプラグイン](https://docs.wpvip.com/plugins/third-party-plugins/))。
+
+本ガイドにはFastCommentsアカウントが必要です。[こちらからアカウントを作成できます。](https://fastcomments.com/auth/tenant-signup?packageId=flex)

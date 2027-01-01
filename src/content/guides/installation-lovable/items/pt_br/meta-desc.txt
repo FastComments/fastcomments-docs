@@ -1,0 +1,1 @@
+Adicione comentários ao vivo a um app Lovable com o pacote React do FastComments: o prompt a ser usado, o componente a verificar e os domínios a permitir.

@@ -1,0 +1,47 @@
+{
+  "name": "Instalación de Elementor",
+  "pageHeader": "Añade comentarios en vivo a sitios de Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Inicio rápido",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instalar el plugin",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Comentarios en entradas"
+    },
+    {
+      "name": "Entradas que usan la plantilla del tema",
+      "file": "elementor-theme-template.md",
+      "subCat": "Comentarios en entradas"
+    },
+    {
+      "name": "Entradas que usan una plantilla de entrada individual de Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Comentarios en entradas"
+    },
+    {
+      "name": "Permitir comentarios en las entradas",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Comentarios en entradas"
+    },
+    {
+      "name": "Añadir comentarios a una página con el widget HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Comentarios sin el plugin"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Siguientes pasos con Elementor"
+    },
+    {
+      "name": "Personalización",
+      "file": "elementor-customize.md",
+      "subCat": "Siguientes pasos con Elementor"
+    }
+  ]
+}

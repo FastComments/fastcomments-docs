@@ -1,0 +1,42 @@
+{
+  "name": "Podpage Installation",
+  "pageHeader": "Tilføj live-kommentarer til Podpage brugerdefinerede sider",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Tilføj kommentarer til en brugerdefineret side",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage Installation"
+    },
+    {
+      "name": "Brug kodeeditoren",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage Installation"
+    },
+    {
+      "name": "Kommentartråd-ID'er",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage Installation"
+    },
+    {
+      "name": "Episode sider og blogindlæg",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage Næste trin"
+    },
+    {
+      "name": "Indbyggede Disqus- og Hyvor Talk-kommentarer",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage Næste trin"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage Næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage Næste trin"
+    }
+  ]
+}

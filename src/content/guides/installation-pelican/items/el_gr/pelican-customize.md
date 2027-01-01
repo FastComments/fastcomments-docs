@@ -1,0 +1,3 @@
+Οι επιλογές στυλ και ρυθμίσεων για το widget περιγράφονται στην [Τεκμηρίωση Προσαρμογής](/guide-customizations-and-configuration.html).
+
+Οι επιλογές ρυθμίσεων προστίθενται στο αντικείμενο που περνά στο `window.FastCommentsUI` στο `theme_overrides/article.html`, και στο `theme_overrides/page.html` αν προσθέσατε σχόλια σε σελίδες. Δημιουργήστε και αναπτύξτε ξανά τον ιστότοπο μετά την αλλαγή ενός template.

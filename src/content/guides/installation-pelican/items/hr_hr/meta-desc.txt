@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Pelican članke pomoću nadjačavanja predloška koje ne mijenja instaliranu temu i daje svakom članku vlastitu nit.

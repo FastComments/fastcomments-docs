@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Document360-artikler med brugerdefineret JavaScript. Hver artikel får sin egen tråd, også når læsere navigerer uden en sideindlæsning.

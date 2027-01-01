@@ -1,0 +1,1 @@
+为 MkDocs 网站添加实时评论，支持 Material for MkDocs 或内置主题，并支持即时加载和深色模式切换。

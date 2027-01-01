@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення Podpage",
+  "pageHeader": "Додайте коментування в прямому ефірі до користувацьких сторінок Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Додайте коментарі до користувацької сторінки",
+      "file": "podpage-custom-page.md",
+      "subCat": "Встановлення Podpage"
+    },
+    {
+      "name": "Використання редактора коду",
+      "file": "podpage-code-editor.md",
+      "subCat": "Встановлення Podpage"
+    },
+    {
+      "name": "Ідентифікатори гілок коментарів",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Встановлення Podpage"
+    },
+    {
+      "name": "Сторінки епізодів і публікації в блозі",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Наступні кроки Podpage"
+    },
+    {
+      "name": "Вбудовані коментарі Disqus і Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Наступні кроки Podpage"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Наступні кроки Podpage"
+    },
+    {
+      "name": "Налаштування",
+      "file": "podpage-customize.md",
+      "subCat": "Наступні кроки Podpage"
+    }
+  ]
+}

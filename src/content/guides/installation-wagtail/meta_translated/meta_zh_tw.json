@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail 安裝",
+  "pageHeader": "為 Wagtail 網站新增即時留言功能",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "建立留言範本",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail 安裝"
+    },
+    {
+      "name": "在頁面範本中新增留言",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail 安裝"
+    },
+    {
+      "name": "依頁面開啟或關閉留言",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail 安裝"
+    },
+    {
+      "name": "移動、複製與翻譯的頁面",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail 留言討論串"
+    },
+    {
+      "name": "範本片段快取",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail 留言討論串"
+    },
+    {
+      "name": "Wagtail 管理後台留言",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail 後續步驟"
+    },
+    {
+      "name": "使用 Django 使用者的單一登入",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail 後續步驟"
+    }
+  ]
+}

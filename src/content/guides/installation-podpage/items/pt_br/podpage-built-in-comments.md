@@ -1,0 +1,5 @@
+Os comentários integrados do Podpage são ativados ao salvar um shortname do Disqus ou um Website ID do Hyvor em `Engage Listeners` > `Collect Comments`. Eles aparecem nas páginas de episódios e nas postagens do blog. Se ambos os valores forem inseridos, o Podpage usa o Disqus.
+
+A documentação do Podpage também descreve os comentários como uma opção que pode ser ativada para uma página personalizada. Deixe essa opção desativada em uma página que contenha o widget do FastComments, para que os visitantes vejam apenas uma seção de comentários.
+
+Os comentários integrados e o widget do FastComments são separados. Comentários deixados no Disqus ou no Hyvor Talk não aparecem no FastComments. Os comentários integrados podem permanecer ativados nas páginas de episódios e postagens do blog, enquanto o FastComments é usado em páginas personalizadas.

@@ -1,0 +1,1 @@
+Voeg live reacties toe aan een MkDocs-site, met Material for MkDocs of een ingebouwd thema, met ondersteuning voor instant loading en de dark mode-schakelaar.

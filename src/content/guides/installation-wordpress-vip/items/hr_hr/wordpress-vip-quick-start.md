@@ -1,0 +1,7 @@
+1. Dodajte FastComments dodatak u direktorij `/plugins` wpcomvip GitHub repozitorija aplikacije, kako je opisano u [Add the Plugin to the Repository](#wordpress-vip-add-plugin).
+2. Aktivirajte ga dodavanjem `wpcom_vip_load_plugin( 'fastcomments/fastcomments-wordpress-plugin.php' );` u `/client-mu-plugins/plugin-loader.php`.
+3. Kako bi se spriječilo da kopije produkcijske baze podataka objavljuju u produkcijske niti komentara, definirajte `FASTCOMMENTS_SAFE_MODE` za neprodukcijska okruženja u `/vip-config/vip-config.php`, kako je opisano u [Environments and Data Sync](#wordpress-vip-environments).
+4. Spojite promjene u granu koja se implementira u neprodukcijsko okruženje, testirajte ih, a zatim ih spojite u granu koja se implementira u produkcijsko okruženje.
+5. U WordPress administraciji produkcijskog okruženja kliknite `FastComments` u izborniku i dovršite postavljanje.
+6. Dodajte domene stranice na [stranici za konfiguraciju domena](https://fastcomments.com/auth/my-account/configure-domains).
+7. Očistite predmemoriju stranice (page cache) za objave koje bi trebale odmah prikazati novi odjeljak komentara. Ostale stranice ažuriraju se kada istekne njihov unos u predmemoriji, prema zadanim postavkama nakon 30 minuta.

@@ -1,0 +1,1 @@
+FastComments eklentisini WordPress VIP üzerinde kurun: eklentiyi git ile commit edin, kod üzerinden etkinleştirin ve ortamları, sayfa önbelleğini ve cron senkronizasyonunu yapılandırın.

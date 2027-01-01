@@ -1,0 +1,1 @@
+在 WordPress VIP 上安裝 FastComments 外掛：使用 git 提交、在程式碼中啟用它，並設定環境、頁面快取與 cron 同步。

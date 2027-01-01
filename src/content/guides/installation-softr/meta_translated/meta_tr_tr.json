@@ -1,0 +1,47 @@
+{
+  "name": "Softr Kurulumu",
+  "pageHeader": "Softr Uygulamalarına Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Statik Bir Sayfaya Yorum Ekleme",
+      "file": "softr-static-page.md",
+      "subCat": "Softr Classic Uygulamasına Yorum Ekleme"
+    },
+    {
+      "name": "Öğe Detay Sayfasına Yorum Ekleme",
+      "file": "softr-item-details.md",
+      "subCat": "Softr Classic Uygulamasına Yorum Ekleme"
+    },
+    {
+      "name": "Softr Yorumlar Bloğu",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr Sonraki Adımlar"
+    },
+    {
+      "name": "Önizleme, Staging ve Canlı",
+      "file": "softr-publish.md",
+      "subCat": "Softr Sonraki Adımlar"
+    },
+    {
+      "name": "Tek Sayfa Uygulama Modu",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr Sonraki Adımlar"
+    },
+    {
+      "name": "Oturum Açmış Softr Kullanıcıları",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "softr-customize.md",
+      "subCat": "Softr Sonraki Adımlar"
+    }
+  ]
+}

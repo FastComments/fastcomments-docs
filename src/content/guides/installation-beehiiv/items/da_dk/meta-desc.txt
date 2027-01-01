@@ -1,0 +1,1 @@
+Tilføj live kommentarer til individuelle sider på et beehiiv-websted med en brugerdefineret HTML-sektion eller HTML-blok. Kræver en beehiiv Pro- eller Enterprise-plan.

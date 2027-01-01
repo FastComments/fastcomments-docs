@@ -1,0 +1,42 @@
+{
+  "name": "התקנת Lovable",
+  "pageHeader": "הוספת תגובות בזמן אמת לאפליקציות Lovable",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "הוספת FastComments מצ'אט הפרויקט",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "התקנת Lovable"
+    },
+    {
+      "name": "בדיקת רכיב התגובות",
+      "file": "lovable-component.md",
+      "subCat": "התקנת Lovable"
+    },
+    {
+      "name": "הוספת הרכיב לעמוד",
+      "file": "lovable-add-to-page.md",
+      "subCat": "התקנת Lovable"
+    },
+    {
+      "name": "פרסום האפליקציה",
+      "file": "lovable-publish.md",
+      "subCat": "התקנת Lovable"
+    },
+    {
+      "name": "אפליקציות עם חשבונות משתמשים",
+      "file": "lovable-sso.md",
+      "subCat": "השלבים הבאים ב-Lovable"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "lovable-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Lovable"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "lovable-customize.md",
+      "subCat": "השלבים הבאים ב-Lovable"
+    }
+  ]
+}

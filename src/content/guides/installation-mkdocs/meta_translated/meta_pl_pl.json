@@ -1,0 +1,47 @@
+{
+  "name": "Instalacja MkDocs",
+  "pageHeader": "Dodaj komentarze na żywo do witryn MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Skonfiguruj folder Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Krok 2: Nadpisz fragment komentarzy",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Krok 3: Dodaj skrypt FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Krok 4: Włącz komentarze na stronach",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Dodaj komentarze do motywów mkdocs i readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Wbudowane motywy"
+    },
+    {
+      "name": "Przenoszenie lub zmiana nazwy stron",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Kolejne kroki MkDocs"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Kolejne kroki MkDocs"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "mkdocs-customize.md",
+      "subCat": "Kolejne kroki MkDocs"
+    }
+  ]
+}

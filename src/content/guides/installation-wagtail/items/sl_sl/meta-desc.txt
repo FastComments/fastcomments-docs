@@ -1,0 +1,1 @@
+Dodajte komentarje v živo na straneh Wagtail s ponovno uporabno Django predlogo, eno nitjo na stran in neobvezno nastavitvijo za izklop komentarjev na posamezni strani.

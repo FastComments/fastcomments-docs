@@ -1,0 +1,47 @@
+{
+  "name": "Softr instalacija",
+  "pageHeader": "Dodavanje komentara uživo u Softr aplikacije",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dodavanje komentara na statičku stranicu",
+      "file": "softr-static-page.md",
+      "subCat": "Dodavanje komentara u Softr Classic aplikaciju"
+    },
+    {
+      "name": "Dodavanje komentara na stranicu detalja stavke",
+      "file": "softr-item-details.md",
+      "subCat": "Dodavanje komentara u Softr Classic aplikaciju"
+    },
+    {
+      "name": "Softr blok komentara",
+      "file": "softr-native-comments.md",
+      "subCat": "Sledeći koraci u Softr-u"
+    },
+    {
+      "name": "Pregled, staging i live",
+      "file": "softr-publish.md",
+      "subCat": "Sledeći koraci u Softr-u"
+    },
+    {
+      "name": "Režim jednostranične aplikacije",
+      "file": "softr-spa-mode.md",
+      "subCat": "Sledeći koraci u Softr-u"
+    },
+    {
+      "name": "Prijavljeni Softr korisnici",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Sledeći koraci u Softr-u"
+    },
+    {
+      "name": "Greške domena",
+      "file": "softr-domain-errors.md",
+      "subCat": "Sledeći koraci u Softr-u"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "softr-customize.md",
+      "subCat": "Sledeći koraci u Softr-u"
+    }
+  ]
+}

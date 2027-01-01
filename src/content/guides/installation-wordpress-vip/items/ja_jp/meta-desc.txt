@@ -1,0 +1,1 @@
+WordPress VIPにFastCommentsプラグインをインストールします:gitでコミットし、コード内で有効化し、環境、ページキャッシュ、cron同期を設定します。

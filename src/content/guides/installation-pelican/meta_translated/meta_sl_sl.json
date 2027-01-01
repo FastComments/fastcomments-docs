@@ -1,0 +1,52 @@
+{
+  "name": "Namestitev Pelican",
+  "pageHeader": "Dodajanje komentarjev v živo na spletna mesta Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "1. korak: Ustvarite mapo za preglasitev predlog",
+      "file": "pelican-step-1.md",
+      "subCat": "Namestitev Pelican"
+    },
+    {
+      "name": "2. korak: Dodajte pripomoček k člankom",
+      "file": "pelican-step-2.md",
+      "subCat": "Namestitev Pelican"
+    },
+    {
+      "name": "3. korak: Predogled in objava",
+      "file": "pelican-step-3.md",
+      "subCat": "Namestitev Pelican"
+    },
+    {
+      "name": "Odstranitev komentarjev Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Namestitev Pelican"
+    },
+    {
+      "name": "Izklop komentarjev za članek",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Možnosti Pelican"
+    },
+    {
+      "name": "Polži in prevodi",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Možnosti Pelican"
+    },
+    {
+      "name": "Dodajanje komentarjev strani",
+      "file": "pelican-pages.md",
+      "subCat": "Možnosti Pelican"
+    },
+    {
+      "name": "Napake domene",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Nadaljnji koraki Pelican"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "pelican-customize.md",
+      "subCat": "Nadaljnji koraki Pelican"
+    }
+  ]
+}

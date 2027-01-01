@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Pelican članke pomoću template override-a koji ne menja instaliranu temu i daje svakom članku sopstvenu nit.

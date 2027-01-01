@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu einzelnen Seiten einer beehiiv-Website mit einem benutzerdefinierten HTML-Abschnitt oder HTML-Block hinzu. Erfordert einen beehiiv Pro- oder Enterprise-Plan.

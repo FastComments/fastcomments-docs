@@ -1,0 +1,47 @@
+{
+  "name": "Elementor इंस्टॉलेशन",
+  "pageHeader": "Elementor साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "क्विक स्टार्ट",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "प्लगइन इंस्टॉल करें",
+      "file": "elementor-install-plugin.md",
+      "subCat": "पोस्ट पर कमेंट्स"
+    },
+    {
+      "name": "थीम के टेम्पलेट का उपयोग करने वाली पोस्ट",
+      "file": "elementor-theme-template.md",
+      "subCat": "पोस्ट पर कमेंट्स"
+    },
+    {
+      "name": "Elementor सिंगल पोस्ट टेम्पलेट का उपयोग करने वाली पोस्ट",
+      "file": "elementor-single-post-template.md",
+      "subCat": "पोस्ट पर कमेंट्स"
+    },
+    {
+      "name": "पोस्ट पर कमेंट्स की अनुमति दें",
+      "file": "elementor-allow-comments.md",
+      "subCat": "पोस्ट पर कमेंट्स"
+    },
+    {
+      "name": "HTML विजेट से पेज पर कमेंट्स जोड़ें",
+      "file": "elementor-html-widget.md",
+      "subCat": "प्लगइन के बिना कमेंट्स"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor अगले कदम"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor अगले कदम"
+    }
+  ]
+}

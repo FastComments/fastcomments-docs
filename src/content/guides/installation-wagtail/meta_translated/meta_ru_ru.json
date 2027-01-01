@@ -1,0 +1,52 @@
+{
+  "name": "Установка Wagtail",
+  "pageHeader": "Добавьте живые комментарии на сайты Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Создайте шаблон комментариев",
+      "file": "wagtail-create-include.md",
+      "subCat": "Установка Wagtail"
+    },
+    {
+      "name": "Добавьте комментарии в шаблон страницы",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Установка Wagtail"
+    },
+    {
+      "name": "Включение и отключение комментариев для отдельных страниц",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Установка Wagtail"
+    },
+    {
+      "name": "Перемещённые, скопированные и переведённые страницы",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Ветки комментариев Wagtail"
+    },
+    {
+      "name": "Кэширование фрагментов шаблона",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Ветки комментариев Wagtail"
+    },
+    {
+      "name": "Комментарии в админ-панели Wagtail",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Дальнейшие шаги Wagtail"
+    },
+    {
+      "name": "Единый вход с пользователями Django",
+      "file": "wagtail-sso.md",
+      "subCat": "Дальнейшие шаги Wagtail"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Дальнейшие шаги Wagtail"
+    },
+    {
+      "name": "Настройка",
+      "file": "wagtail-customize.md",
+      "subCat": "Дальнейшие шаги Wagtail"
+    }
+  ]
+}

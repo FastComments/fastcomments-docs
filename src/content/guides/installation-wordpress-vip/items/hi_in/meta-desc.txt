@@ -1,0 +1,1 @@
+WordPress VIP पर FastComments प्लगइन इंस्टॉल करें: इसे git के साथ कमिट करें, कोड में इसे सक्रिय करें, और environments, page cache, तथा cron sync कॉन्फ़िगर करें।

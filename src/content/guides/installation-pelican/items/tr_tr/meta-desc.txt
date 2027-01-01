@@ -1,0 +1,1 @@
+Yüklü temayı değiştirmeden kalan bir şablon geçersiz kılma (template override) ile Pelican makalelerine canlı yorumlar ekleyin ve her makaleye kendi yorum dizisini verin.

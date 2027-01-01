@@ -1,0 +1,42 @@
+{
+  "name": "Installation de Podpage",
+  "pageHeader": "Ajouter les commentaires en direct aux pages personnalisées Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Ajouter des commentaires à une page personnalisée",
+      "file": "podpage-custom-page.md",
+      "subCat": "Installation de Podpage"
+    },
+    {
+      "name": "Utiliser l'éditeur de code",
+      "file": "podpage-code-editor.md",
+      "subCat": "Installation de Podpage"
+    },
+    {
+      "name": "Identifiants de fils de commentaires",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Installation de Podpage"
+    },
+    {
+      "name": "Pages d'épisodes et articles de blog",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage : prochaines étapes"
+    },
+    {
+      "name": "Commentaires Disqus et Hyvor Talk intégrés",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage : prochaines étapes"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage : prochaines étapes"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage : prochaines étapes"
+    }
+  ]
+}

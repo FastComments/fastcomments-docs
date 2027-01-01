@@ -1,0 +1,52 @@
+{
+  "name": "Document360 Kurulumu",
+  "pageHeader": "Document360 Bilgi Tabanlarına Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Disqus veya Commento'yu Kapatın",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 Kurulumu"
+    },
+    {
+      "name": "Adım 2: JavaScript'i Ekleyin",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 Kurulumu"
+    },
+    {
+      "name": "Adım 3: Yayınlanan Siteyi Kontrol Edin",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 Kurulumu"
+    },
+    {
+      "name": "Hangi Makalelerin Yorumlu Olacağını Seçin",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 Sonraki Adımlar"
+    },
+    {
+      "name": "Yorum İş Parçacığı Kimlikleri",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 Sonraki Adımlar"
+    },
+    {
+      "name": "Özel Bilgi Tabanları",
+      "file": "document360-private.md",
+      "subCat": "Document360 Sonraki Adımlar"
+    },
+    {
+      "name": "İçerik Güvenlik Politikası",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "document360-customize.md",
+      "subCat": "Document360 Sonraki Adımlar"
+    }
+  ]
+}

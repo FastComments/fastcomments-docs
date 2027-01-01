@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP Installation",
+  "pageHeader": "Tilføj Live Kommentering til WordPress-sider på WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig Start",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Tilføj Pluginet til Repository",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Aktivér Pluginet",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Kør Opsætningen",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Miljøer og Datasynkronisering",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP Platform"
+    },
+    {
+      "name": "Sidecache",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP Platform"
+    },
+    {
+      "name": "Cron Control og Kommentarsynkronisering",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP Platform"
+    },
+    {
+      "name": "Opdatering og Fjernelse af Pluginet",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP Platform"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail इंस्टॉलेशन",
+  "pageHeader": "Wagtail साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "कमेंट्स टेम्पलेट बनाएं",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail इंस्टॉलेशन"
+    },
+    {
+      "name": "पेज टेम्पलेट में कमेंट्स जोड़ें",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail इंस्टॉलेशन"
+    },
+    {
+      "name": "प्रति पेज कमेंट्स चालू या बंद करें",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail इंस्टॉलेशन"
+    },
+    {
+      "name": "मूव, कॉपी और ट्रांसलेट किए गए पेज",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail कमेंट थ्रेड्स"
+    },
+    {
+      "name": "टेम्पलेट फ्रैगमेंट कैशिंग",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail कमेंट थ्रेड्स"
+    },
+    {
+      "name": "Wagtail एडमिन कमेंट्स",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail अगले चरण"
+    },
+    {
+      "name": "Django यूज़र्स के साथ सिंगल साइन-ऑन",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail अगले चरण"
+    },
+    {
+      "name": "डोमेन एरर",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail अगले चरण"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail अगले चरण"
+    }
+  ]
+}

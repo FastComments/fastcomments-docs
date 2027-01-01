@@ -1,0 +1,5 @@
+Im WordPress-Adminbereich gehen Sie zu `Plugins > Add Plugin`, suchen Sie nach `FastComments`, klicken Sie auf `Install Now` und dann auf `Activate`. Klicken Sie im Admin-Menü auf `FastComments` und schließen Sie die Einrichtung ab, die die Website mit Ihrem FastComments-Konto verbindet und die vorhandenen WordPress-Kommentare der Website hochladen kann. Die Einrichtung, Moderation, Benachrichtigungen und SSO werden im [WordPress-Leitfaden](/guide-installation-wordpress.html) beschrieben.
+
+Nach Abschluss der Einrichtung ersetzt das Plugin die Ausgabe der WordPress-Kommentarvorlage durch das FastComments-Widget. Dies gilt für jede Stelle, die die Kommentarvorlage ausgibt, einschließlich der Beitragsvorlage des Themes und des Elementor-Widgets „Post Comments". In Elementor wird kein FastComments-Code hinzugefügt.
+
+Jeder Beitrag hat seinen eigenen Kommentar-Thread, der durch die WordPress-Beitrags-ID identifiziert wird. Der Wechsel zwischen der Theme-Vorlage und einer Elementor-Vorlage oder eine Änderung der Beitrags-URL ändert den Thread nicht.

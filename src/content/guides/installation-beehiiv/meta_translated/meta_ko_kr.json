@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv 설치",
+  "pageHeader": "beehiiv 웹사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 빌더 찾기",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv 설치"
+    },
+    {
+      "name": "2단계: FastComments 코드 복사",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv 설치"
+    },
+    {
+      "name": "3단계: 웹사이트 빌더에 코드 추가",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv 설치"
+    },
+    {
+      "name": "3단계: 고급 웹사이트 빌더에 코드 추가",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv 설치"
+    },
+    {
+      "name": "beehiiv 댓글",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv 다음 단계"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail instalacija",
+  "pageHeader": "Dodajte komentare uživo na Wagtail sajtove",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Kreirajte šablon za komentare",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail instalacija"
+    },
+    {
+      "name": "Dodajte komentare u šablon stranice",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail instalacija"
+    },
+    {
+      "name": "Uključite ili isključite komentare po stranici",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail instalacija"
+    },
+    {
+      "name": "Premštene, kopirane i prevedene stranice",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail niti komentara"
+    },
+    {
+      "name": "Keširanje delova šablona",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail niti komentara"
+    },
+    {
+      "name": "Komentari u Wagtail administraciji",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail sledeći koraci"
+    },
+    {
+      "name": "Jedinstvena prijava sa Django korisnicima",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail sledeći koraci"
+    },
+    {
+      "name": "Greške domena",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail sledeći koraci"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail sledeći koraci"
+    }
+  ]
+}

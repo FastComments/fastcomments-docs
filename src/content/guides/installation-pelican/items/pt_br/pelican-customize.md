@@ -1,0 +1,3 @@
+As opções de estilo e configuração do widget estão descritas na [Documentação de Personalização](/guide-customizations-and-configuration.html).
+
+As opções de configuração são adicionadas ao objeto passado para `window.FastCommentsUI` em `theme_overrides/article.html`, e em `theme_overrides/page.html` se você adicionou comentários às páginas. Gere e publique o site novamente após alterar um template.

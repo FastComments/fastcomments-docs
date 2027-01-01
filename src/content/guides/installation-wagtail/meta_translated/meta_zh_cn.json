@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail 安装",
+  "pageHeader": "为 Wagtail 网站添加实时评论功能",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "创建评论模板",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail 安装"
+    },
+    {
+      "name": "在页面模板中添加评论",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail 安装"
+    },
+    {
+      "name": "按页面开启或关闭评论",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail 安装"
+    },
+    {
+      "name": "移动、复制和翻译的页面",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail 评论线程"
+    },
+    {
+      "name": "模板片段缓存",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail 评论线程"
+    },
+    {
+      "name": "Wagtail 管理后台评论",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail 后续步骤"
+    },
+    {
+      "name": "使用 Django 用户的单点登录",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail 后续步骤"
+    }
+  ]
+}

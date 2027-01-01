@@ -1,0 +1,1 @@
+Fügen Sie FastComments zu einer benutzerdefinierten Podpage-Seite über die HTML-Quelltextansicht hinzu. Behandelt die Voraussetzung des Pro-Plans, den Code-Editor und Kommentar-Thread-IDs.

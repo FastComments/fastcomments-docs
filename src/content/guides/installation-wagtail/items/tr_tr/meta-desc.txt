@@ -1,0 +1,1 @@
+Yeniden kullanılabilir bir Django şablonu ile Wagtail sayfalarına canlı yorumlar ekleyin, sayfa başına bir yorum dizisi (thread) ve bir sayfadaki yorumları kapatmak için isteğe bağlı bir ayar sunun.

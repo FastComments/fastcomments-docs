@@ -1,0 +1,42 @@
+{
+  "name": "Podpage-Installation",
+  "pageHeader": "Live-Kommentierung zu benutzerdefinierten Podpage-Seiten hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Kommentare zu einer benutzerdefinierten Seite hinzufügen",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage-Installation"
+    },
+    {
+      "name": "Den Code-Editor verwenden",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage-Installation"
+    },
+    {
+      "name": "Kommentarpfad-IDs",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage-Installation"
+    },
+    {
+      "name": "Episodenseiten und Blogbeiträge",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage – Nächste Schritte"
+    },
+    {
+      "name": "Integrierte Disqus- und Hyvor-Talk-Kommentare",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage – Nächste Schritte"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage – Nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage – Nächste Schritte"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Elementor-Installation",
+  "pageHeader": "Live-Kommentare zu Elementor-Websites hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Schnellstart",
+      "file": "elementor-quick-start.md",
+      "subCat": "Kurzfassung"
+    },
+    {
+      "name": "Plugin installieren",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Kommentare zu Beiträgen"
+    },
+    {
+      "name": "Beiträge mit dem Theme-Template",
+      "file": "elementor-theme-template.md",
+      "subCat": "Kommentare zu Beiträgen"
+    },
+    {
+      "name": "Beiträge mit einem Elementor-Einzelbeitrags-Template",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Kommentare zu Beiträgen"
+    },
+    {
+      "name": "Kommentare zu Beiträgen zulassen",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Kommentare zu Beiträgen"
+    },
+    {
+      "name": "Kommentare mit dem HTML-Widget zu einer Seite hinzufügen",
+      "file": "elementor-html-widget.md",
+      "subCat": "Kommentare ohne das Plugin"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Nächste Schritte mit Elementor"
+    },
+    {
+      "name": "Anpassung",
+      "file": "elementor-customize.md",
+      "subCat": "Nächste Schritte mit Elementor"
+    }
+  ]
+}

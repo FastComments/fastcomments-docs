@@ -1,0 +1,57 @@
+{
+  "name": "Инсталиране на WordPress VIP",
+  "pageHeader": "Добавяне на коментари на живо към WordPress сайтове на WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Добавяне на плъгина към хранилището",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "Инсталиране на WordPress VIP"
+    },
+    {
+      "name": "Активиране на плъгина",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "Инсталиране на WordPress VIP"
+    },
+    {
+      "name": "Изпълнение на настройката",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "Инсталиране на WordPress VIP"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "Инсталиране на WordPress VIP"
+    },
+    {
+      "name": "Персонализация",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "Инсталиране на WordPress VIP"
+    },
+    {
+      "name": "Среда и синхронизация на данни",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "Платформа WordPress VIP"
+    },
+    {
+      "name": "Кеш на страниците",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "Платформа WordPress VIP"
+    },
+    {
+      "name": "Cron Control и синхронизация на коментари",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "Платформа WordPress VIP"
+    },
+    {
+      "name": "Актуализиране и премахване на плъгина",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "Платформа WordPress VIP"
+    }
+  ]
+}

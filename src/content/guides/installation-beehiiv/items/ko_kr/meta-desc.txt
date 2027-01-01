@@ -1,0 +1,1 @@
+커스텀 HTML 섹션 또는 HTML 블록을 사용하여 beehiiv 웹사이트의 개별 페이지에 실시간 댓글을 추가하세요. beehiiv Pro 또는 Enterprise 플랜이 필요합니다.

@@ -1,0 +1,47 @@
+{
+  "name": "Softr 安裝指南",
+  "pageHeader": "為 Softr 應用程式加入即時留言功能",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "為靜態頁面加入留言",
+      "file": "softr-static-page.md",
+      "subCat": "為 Softr Classic 應用程式加入留言"
+    },
+    {
+      "name": "為項目詳情頁加入留言",
+      "file": "softr-item-details.md",
+      "subCat": "為 Softr Classic 應用程式加入留言"
+    },
+    {
+      "name": "Softr 留言區塊",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr 後續步驟"
+    },
+    {
+      "name": "預覽、測試與正式環境",
+      "file": "softr-publish.md",
+      "subCat": "Softr 後續步驟"
+    },
+    {
+      "name": "單頁應用程式模式",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr 後續步驟"
+    },
+    {
+      "name": "已登入的 Softr 使用者",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "softr-customize.md",
+      "subCat": "Softr 後續步驟"
+    }
+  ]
+}

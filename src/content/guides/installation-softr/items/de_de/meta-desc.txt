@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu einer Softr Classic App mit dem Custom Code Block hinzu, auf einer statischen Seite oder auf einer Element-Detailseite mit einem Thread pro Datensatz.

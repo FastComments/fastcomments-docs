@@ -1,0 +1,47 @@
+{
+  "name": "Instalação do Softr",
+  "pageHeader": "Adicione Comentários ao Vivo aos Apps Softr",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adicionar Comentários a uma Página Estática",
+      "file": "softr-static-page.md",
+      "subCat": "Adicionar Comentários a um App Softr Classic"
+    },
+    {
+      "name": "Adicionar Comentários a uma Página de Detalhes do Item",
+      "file": "softr-item-details.md",
+      "subCat": "Adicionar Comentários a um App Softr Classic"
+    },
+    {
+      "name": "Bloco de Comentários do Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "Próximos Passos no Softr"
+    },
+    {
+      "name": "Visualização, Staging e Ao Vivo",
+      "file": "softr-publish.md",
+      "subCat": "Próximos Passos no Softr"
+    },
+    {
+      "name": "Modo de Aplicativo de Página Única",
+      "file": "softr-spa-mode.md",
+      "subCat": "Próximos Passos no Softr"
+    },
+    {
+      "name": "Usuários Softr Conectados",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Próximos Passos no Softr"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "softr-domain-errors.md",
+      "subCat": "Próximos Passos no Softr"
+    },
+    {
+      "name": "Personalização",
+      "file": "softr-customize.md",
+      "subCat": "Próximos Passos no Softr"
+    }
+  ]
+}

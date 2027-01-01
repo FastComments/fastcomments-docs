@@ -1,0 +1,5 @@
+WordPress yönetim panelinde `Plugins > Add Plugin` bölümüne gidin, `FastComments` araması yapın, `Install Now` düğmesine tıklayın ve ardından `Activate` düğmesine tıklayın. Yönetim menüsünde `FastComments` seçeneğine tıklayın ve kurulumu tamamlayın; bu kurulum siteyi FastComments hesabınıza bağlar ve sitenin mevcut WordPress yorumlarını yükleyebilir. Kurulum, moderasyon, bildirimler ve SSO, [WordPress kılavuzunda](/guide-installation-wordpress.html) açıklanmıştır.
+
+Kurulum tamamlandıktan sonra, eklenti WordPress yorum şablonunun çıktısını FastComments widget'ı ile değiştirir. Bu, temanın yazı şablonu ve Elementor'un Post Comments widget'ı dahil olmak üzere yorum şablonunu çıktı veren her yer için geçerlidir. Elementor'a herhangi bir FastComments kodu eklenmez.
+
+Her yazının, WordPress yazı kimliği (post ID) ile tanımlanan kendi yorum dizisi vardır. Temanın şablonu ile bir Elementor şablonu arasında geçiş yapmak veya yazının URL'sini değiştirmek, diziyi değiştirmez.

@@ -1,0 +1,47 @@
+{
+  "name": "Installation d'Elementor",
+  "pageHeader": "Ajouter les commentaires en direct aux sites Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Démarrage rapide",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installer l'extension",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Commentaires sur les articles"
+    },
+    {
+      "name": "Articles utilisant le modèle du thème",
+      "file": "elementor-theme-template.md",
+      "subCat": "Commentaires sur les articles"
+    },
+    {
+      "name": "Articles utilisant un modèle d'article unique Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Commentaires sur les articles"
+    },
+    {
+      "name": "Autoriser les commentaires sur les articles",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Commentaires sur les articles"
+    },
+    {
+      "name": "Ajouter des commentaires à une page avec le widget HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Commentaires sans l'extension"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Prochaines étapes avec Elementor"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "elementor-customize.md",
+      "subCat": "Prochaines étapes avec Elementor"
+    }
+  ]
+}

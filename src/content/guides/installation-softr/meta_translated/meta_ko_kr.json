@@ -1,0 +1,47 @@
+{
+  "name": "Softr 설치",
+  "pageHeader": "Softr 앱에 실시간 댓글 추가",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "정적 페이지에 댓글 추가",
+      "file": "softr-static-page.md",
+      "subCat": "Softr 클래식 앱에 댓글 추가"
+    },
+    {
+      "name": "항목 상세 페이지에 댓글 추가",
+      "file": "softr-item-details.md",
+      "subCat": "Softr 클래식 앱에 댓글 추가"
+    },
+    {
+      "name": "Softr 댓글 블록",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr 다음 단계"
+    },
+    {
+      "name": "미리보기, 스테이징 및 라이브",
+      "file": "softr-publish.md",
+      "subCat": "Softr 다음 단계"
+    },
+    {
+      "name": "싱글 페이지 애플리케이션 모드",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr 다음 단계"
+    },
+    {
+      "name": "로그인한 Softr 사용자",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "softr-customize.md",
+      "subCat": "Softr 다음 단계"
+    }
+  ]
+}

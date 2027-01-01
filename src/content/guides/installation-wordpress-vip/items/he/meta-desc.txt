@@ -1,0 +1,1 @@
+התקנת תוסף FastComments ב-WordPress VIP: בצעו commit שלו עם git, הפעילו אותו בקוד, והגדירו סביבות, מטמון עמודים וסנכרון cron.

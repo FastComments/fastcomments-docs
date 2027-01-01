@@ -1,0 +1,52 @@
+{
+  "name": "Встановлення Pelican",
+  "pageHeader": "Додайте коментування в реальному часі на сайти Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Створіть папку для перевизначення шаблонів",
+      "file": "pelican-step-1.md",
+      "subCat": "Встановлення Pelican"
+    },
+    {
+      "name": "Крок 2: Додайте віджет до статей",
+      "file": "pelican-step-2.md",
+      "subCat": "Встановлення Pelican"
+    },
+    {
+      "name": "Крок 3: Перегляд і публікація",
+      "file": "pelican-step-3.md",
+      "subCat": "Встановлення Pelican"
+    },
+    {
+      "name": "Видалення коментарів Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Встановлення Pelican"
+    },
+    {
+      "name": "Вимкнення коментарів для статті",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Параметри Pelican"
+    },
+    {
+      "name": "Слаги та переклади",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Параметри Pelican"
+    },
+    {
+      "name": "Додавання коментарів до сторінок",
+      "file": "pelican-pages.md",
+      "subCat": "Параметри Pelican"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Наступні кроки Pelican"
+    },
+    {
+      "name": "Кастомізація",
+      "file": "pelican-customize.md",
+      "subCat": "Наступні кроки Pelican"
+    }
+  ]
+}

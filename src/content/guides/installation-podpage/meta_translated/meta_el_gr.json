@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση Podpage",
+  "pageHeader": "Προσθήκη ζωντανού σχολιασμού σε προσαρμοσμένες σελίδες Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Προσθήκη σχολίων σε προσαρμοσμένη σελίδα",
+      "file": "podpage-custom-page.md",
+      "subCat": "Εγκατάσταση Podpage"
+    },
+    {
+      "name": "Χρήση του επεξεργαστή κώδικα",
+      "file": "podpage-code-editor.md",
+      "subCat": "Εγκατάσταση Podpage"
+    },
+    {
+      "name": "Αναγνωριστικά νημάτων σχολίων",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Εγκατάσταση Podpage"
+    },
+    {
+      "name": "Σελίδες επεισοδίων και αναρτήσεις ιστολογίου",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Επόμενα βήματα Podpage"
+    },
+    {
+      "name": "Ενσωματωμένα σχόλια Disqus και Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Επόμενα βήματα Podpage"
+    },
+    {
+      "name": "Σφάλματα τομέα",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Επόμενα βήματα Podpage"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "podpage-customize.md",
+      "subCat": "Επόμενα βήματα Podpage"
+    }
+  ]
+}

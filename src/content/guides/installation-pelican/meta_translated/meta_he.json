@@ -1,0 +1,52 @@
+{
+  "name": "התקנת Pelican",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: יצירת תיקיית עקיפת תבניות",
+      "file": "pelican-step-1.md",
+      "subCat": "התקנת Pelican"
+    },
+    {
+      "name": "שלב 2: הוספת הווידג'ט למאמרים",
+      "file": "pelican-step-2.md",
+      "subCat": "התקנת Pelican"
+    },
+    {
+      "name": "שלב 3: תצוגה מקדימה ופרסום",
+      "file": "pelican-step-3.md",
+      "subCat": "התקנת Pelican"
+    },
+    {
+      "name": "הסרת תגובות Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "התקנת Pelican"
+    },
+    {
+      "name": "כיבוי תגובות עבור מאמר",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "אפשרויות Pelican"
+    },
+    {
+      "name": "מזהי Slug ותרגומים",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "אפשרויות Pelican"
+    },
+    {
+      "name": "הוספת תגובות לדפים",
+      "file": "pelican-pages.md",
+      "subCat": "אפשרויות Pelican"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "pelican-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Pelican"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "pelican-customize.md",
+      "subCat": "השלבים הבאים ב-Pelican"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Softr इंस्टॉलेशन",
+  "pageHeader": "Softr ऐप्स में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "स्टैटिक पेज पर कमेंट जोड़ें",
+      "file": "softr-static-page.md",
+      "subCat": "Softr क्लासिक ऐप पर कमेंट जोड़ें"
+    },
+    {
+      "name": "आइटम डिटेल्स पेज पर कमेंट जोड़ें",
+      "file": "softr-item-details.md",
+      "subCat": "Softr क्लासिक ऐप पर कमेंट जोड़ें"
+    },
+    {
+      "name": "Softr कमेंट्स ब्लॉक",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr अगले चरण"
+    },
+    {
+      "name": "प्रीव्यू, स्टेजिंग और लाइव",
+      "file": "softr-publish.md",
+      "subCat": "Softr अगले चरण"
+    },
+    {
+      "name": "सिंगल-पेज एप्लिकेशन मोड",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr अगले चरण"
+    },
+    {
+      "name": "लॉग-इन Softr उपयोगकर्ता",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr अगले चरण"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr अगले चरण"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "softr-customize.md",
+      "subCat": "Softr अगले चरण"
+    }
+  ]
+}

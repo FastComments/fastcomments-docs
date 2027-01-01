@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à un site MkDocs, avec Material for MkDocs ou un thème intégré, avec prise en charge du chargement instantané et du bouton de bascule du mode sombre.

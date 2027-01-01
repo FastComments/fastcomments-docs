@@ -1,0 +1,52 @@
+{
+  "name": "Εγκατάσταση Document360",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων στα Knowledge Bases του Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Απενεργοποίηση του Disqus ή Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Εγκατάσταση Document360"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Εγκατάσταση Document360"
+    },
+    {
+      "name": "Βήμα 3: Έλεγχος του Δημοσιευμένου Ιστότοπου",
+      "file": "document360-check-site.md",
+      "subCat": "Εγκατάσταση Document360"
+    },
+    {
+      "name": "Επιλογή Άρθρων με Σχόλια",
+      "file": "document360-choose-articles.md",
+      "subCat": "Επόμενα Βήματα Document360"
+    },
+    {
+      "name": "Αναγνωριστικά Νημάτων Σχολίων",
+      "file": "document360-thread-ids.md",
+      "subCat": "Επόμενα Βήματα Document360"
+    },
+    {
+      "name": "Ιδιωτικά Knowledge Bases",
+      "file": "document360-private.md",
+      "subCat": "Επόμενα Βήματα Document360"
+    },
+    {
+      "name": "Πολιτική Ασφαλείας Περιεχομένου",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Επόμενα Βήματα Document360"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "document360-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Document360"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "document360-customize.md",
+      "subCat": "Επόμενα Βήματα Document360"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail-installation",
+  "pageHeader": "Tilføj live-kommentarer til Wagtail-sider",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Opret kommentarskabelonen",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail-installation"
+    },
+    {
+      "name": "Tilføj kommentarer til en sideskabelon",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail-installation"
+    },
+    {
+      "name": "Slå kommentarer til eller fra pr. side",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail-installation"
+    },
+    {
+      "name": "Flyttede, kopierede og oversatte sider",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail-kommentarkolonner"
+    },
+    {
+      "name": "Caching af skabelonfragmenter",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail-kommentarkolonner"
+    },
+    {
+      "name": "Kommentarer i Wagtail-admin",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail-næste trin"
+    },
+    {
+      "name": "Single sign-on med Django-brugere",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail-næste trin"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail-næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail-næste trin"
+    }
+  ]
+}

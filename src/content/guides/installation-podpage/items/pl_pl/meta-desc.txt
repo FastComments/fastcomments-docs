@@ -1,0 +1,1 @@
+Dodaj FastComments do niestandardowej strony Podpage z widokiem źródła HTML. Obejmuje wymóg planu Pro, edytor kodu oraz identyfikatory wątków komentarzy.

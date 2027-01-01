@@ -1,0 +1,47 @@
+{
+  "name": "Elementor Installation",
+  "pageHeader": "Tilføj Live Kommentering til Elementor Sites",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hurtig Start",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installer Pluginet",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Kommentarer på Indlæg"
+    },
+    {
+      "name": "Indlæg Der Bruger Temaets Skabelon",
+      "file": "elementor-theme-template.md",
+      "subCat": "Kommentarer på Indlæg"
+    },
+    {
+      "name": "Indlæg Der Bruger en Elementor Enkelt Indlæg Skabelon",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Kommentarer på Indlæg"
+    },
+    {
+      "name": "Tillad Kommentarer på Indlæg",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Kommentarer på Indlæg"
+    },
+    {
+      "name": "Tilføj Kommentarer til en Side med HTML Widgetten",
+      "file": "elementor-html-widget.md",
+      "subCat": "Kommentarer Uden Pluginet"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor Næste Skridt"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor Næste Skridt"
+    }
+  ]
+}

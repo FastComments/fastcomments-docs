@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP инсталација",
+  "pageHeader": "Додајте коментарисање уживо на WordPress сајтове на WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Брзи почетак",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Додајте додатак у репозиторијум",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP инсталација"
+    },
+    {
+      "name": "Активирајте додатак",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP инсталација"
+    },
+    {
+      "name": "Покрените подешавање",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP инсталација"
+    },
+    {
+      "name": "Грешке са доменима",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP инсталација"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP инсталација"
+    },
+    {
+      "name": "Окружења и синхронизација података",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP платформа"
+    },
+    {
+      "name": "Кеш страница",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP платформа"
+    },
+    {
+      "name": "Cron контрола и синхронизација коментара",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP платформа"
+    },
+    {
+      "name": "Ажурирање и уклањање додатка",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP платформа"
+    }
+  ]
+}

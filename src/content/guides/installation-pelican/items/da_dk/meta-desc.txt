@@ -1,0 +1,1 @@
+Tilføj live-kommentarer til Pelican-artikler med en template-override, der efterlader det installerede tema uændret og giver hver artikel sin egen tråd.

@@ -1,0 +1,1 @@
+Dodajte FastComments na prilagojeno stran Podpage prek pogleda vira HTML. Pokrito je zahtevano Pro paketa, urejevalnik kode in ID-ji niti komentarjev.

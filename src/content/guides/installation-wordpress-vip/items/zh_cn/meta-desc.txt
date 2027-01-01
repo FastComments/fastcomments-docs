@@ -1,0 +1,1 @@
+在 WordPress VIP 上安装 FastComments 插件：使用 git 提交它，在代码中激活它，并配置环境、页面缓存和 cron 同步。

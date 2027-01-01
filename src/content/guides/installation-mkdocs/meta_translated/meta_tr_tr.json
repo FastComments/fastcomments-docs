@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs Kurulumu",
+  "pageHeader": "MkDocs Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Overrides Klasörünü Yapılandırma",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Adım 2: Yorumlar Partial'ını Geçersiz Kılma",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Adım 3: FastComments Betiğini Ekleme",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Adım 4: Sayfalarda Yorumları Etkinleştirme",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "mkdocs ve readthedocs Temalarına Yorum Ekleme",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Yerleşik Temalar"
+    },
+    {
+      "name": "Sayfaları Taşıma veya Yeniden Adlandırma",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs Sonraki Adımlar"
+    }
+  ]
+}

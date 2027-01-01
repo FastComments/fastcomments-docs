@@ -1,0 +1,52 @@
+{
+  "name": "Pelican-installation",
+  "pageHeader": "Tilføj live-kommentarer til Pelican-sider",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Opret en mappe til skabelonoverskrivelser",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican-installation"
+    },
+    {
+      "name": "Trin 2: Tilføj widgetten til artikler",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican-installation"
+    },
+    {
+      "name": "Trin 3: Forhåndsvis og udgiv",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican-installation"
+    },
+    {
+      "name": "Fjern Disqus-kommentarer",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican-installation"
+    },
+    {
+      "name": "Slå kommentarer fra for en artikel",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican-muligheder"
+    },
+    {
+      "name": "Slugs og oversættelser",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican-muligheder"
+    },
+    {
+      "name": "Tilføj kommentarer til sider",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican-muligheder"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican-næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican-næste trin"
+    }
+  ]
+}

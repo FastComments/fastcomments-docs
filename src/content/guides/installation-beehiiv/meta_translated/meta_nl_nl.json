@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv Installatie",
+  "pageHeader": "Voeg Live Reacties toe aan beehiiv Websites",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Vind je Builder",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv Installatie"
+    },
+    {
+      "name": "Stap 2: Kopieer de FastComments Code",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv Installatie"
+    },
+    {
+      "name": "Stap 3: Voeg de Code toe in de Website Builder",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv Installatie"
+    },
+    {
+      "name": "Stap 3: Voeg de Code toe in de Geavanceerde Website Builder",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv Installatie"
+    },
+    {
+      "name": "beehiiv Reacties",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv Volgende Stappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv Volgende Stappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv Volgende Stappen"
+    }
+  ]
+}

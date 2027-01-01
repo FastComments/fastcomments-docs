@@ -1,0 +1,52 @@
+{
+  "name": "Document360 インストール",
+  "pageHeader": "Document360 ナレッジベースへのライブコメント機能の追加",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ 1: Disqus または Commento を無効にする",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 インストール"
+    },
+    {
+      "name": "ステップ 2: JavaScript を追加する",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 インストール"
+    },
+    {
+      "name": "ステップ 3: 公開サイトを確認する",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 インストール"
+    },
+    {
+      "name": "コメントを有効にする記事を選択する",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 次のステップ"
+    },
+    {
+      "name": "コメントスレッド ID",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 次のステップ"
+    },
+    {
+      "name": "プライベートナレッジベース",
+      "file": "document360-private.md",
+      "subCat": "Document360 次のステップ"
+    },
+    {
+      "name": "コンテンツセキュリティポリシー",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "document360-customize.md",
+      "subCat": "Document360 次のステップ"
+    }
+  ]
+}

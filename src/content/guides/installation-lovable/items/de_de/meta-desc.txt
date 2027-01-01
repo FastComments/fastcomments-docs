@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu einer Lovable-App mit dem FastComments React-Paket hinzu: der zu verwendende Prompt, die zu prüfende Komponente und die Domains, die zugelassen werden müssen.

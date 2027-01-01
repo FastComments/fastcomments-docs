@@ -1,0 +1,7 @@
+1. Προσθέστε το πρόσθετο FastComments στον κατάλογο `/plugins` του wpcomvip GitHub repository της εφαρμογής, όπως περιγράφεται στο [Add the Plugin to the Repository](#wordpress-vip-add-plugin).
+2. Ενεργοποιήστε το προσθέτοντας `wpcom_vip_load_plugin( 'fastcomments/fastcomments-wordpress-plugin.php' );` στο `/client-mu-plugins/plugin-loader.php`.
+3. Για να αποφύγετε την αποστολή αντιγράφων της βάσης δεδομένων παραγωγής σε νήματα σχολίων παραγωγής, ορίστε το `FASTCOMMENTS_SAFE_MODE` για περιβάλλοντα εκτός παραγωγής στο `/vip-config/vip-config.php`, όπως περιγράφεται στο [Environments and Data Sync](#wordpress-vip-environments).
+4. Συγχωνεύστε τις αλλαγές στο branch που αναπτύσσει σε περιβάλλον εκτός παραγωγής, δοκιμάστε τις και στη συνέχεια συγχωνεύστε τις στο branch που αναπτύσσει στην παραγωγή.
+5. Στο WordPress admin του περιβάλλοντος παραγωγής, κάντε κλικ στο `FastComments` στο μενού και ολοκληρώστε τη ρύθμιση.
+6. Προσθέστε τα domains του ιστότοπου στη [σελίδα ρύθμισης domains](https://fastcomments.com/auth/my-account/configure-domains).
+7. Καθαρίστε τη σελίδα cache των άρθρων που πρέπει να εμφανίσουν αμέσως το νέο τμήμα σχολίων. Οι υπόλοιπες σελίδες ενημερώνονται όταν λήξει η καταχώρηση cache τους, μετά από 30 λεπτά από προεπιλογή.

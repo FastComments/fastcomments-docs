@@ -1,0 +1,42 @@
+{
+  "name": "Инсталиране на Lovable",
+  "pageHeader": "Добавете коментиране на живо към приложенията Lovable",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Добавяне на FastComments от чата на проекта",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Инсталиране на Lovable"
+    },
+    {
+      "name": "Проверка на компонента за коментари",
+      "file": "lovable-component.md",
+      "subCat": "Инсталиране на Lovable"
+    },
+    {
+      "name": "Добавяне на компонента към страница",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Инсталиране на Lovable"
+    },
+    {
+      "name": "Публикуване на приложението",
+      "file": "lovable-publish.md",
+      "subCat": "Инсталиране на Lovable"
+    },
+    {
+      "name": "Приложения с потребителски акаунти",
+      "file": "lovable-sso.md",
+      "subCat": "Следващи стъпки с Lovable"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Следващи стъпки с Lovable"
+    },
+    {
+      "name": "Персонализация",
+      "file": "lovable-customize.md",
+      "subCat": "Следващи стъпки с Lovable"
+    }
+  ]
+}

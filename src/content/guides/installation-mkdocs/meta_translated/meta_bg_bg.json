@@ -1,0 +1,47 @@
+{
+  "name": "Инсталиране на MkDocs",
+  "pageHeader": "Добавяне на коментари на живо към сайтове с MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Конфигуриране на папката Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Стъпка 2: Замяна на партиалния шаблон за коментари",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Стъпка 3: Добавяне на скрипта FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Стъпка 4: Активиране на коментари на страниците",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Добавяне на коментари към темите mkdocs и readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Вградени теми"
+    },
+    {
+      "name": "Преместване или преименуване на страници",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Следващи стъпки с MkDocs"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Следващи стъпки с MkDocs"
+    },
+    {
+      "name": "Персонализация",
+      "file": "mkdocs-customize.md",
+      "subCat": "Следващи стъпки с MkDocs"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs 安裝指南",
+  "pageHeader": "為 MkDocs 網站新增即時留言功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:設定 Overrides 資料夾",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "步驟 2:覆寫留言 Partial 檔案",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "步驟 3:新增 FastComments 腳本",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "步驟 4:在頁面上啟用留言功能",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "為 mkdocs 與 readthedocs 主題新增留言功能",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "內建主題"
+    },
+    {
+      "name": "移動或重新命名頁面",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs 後續步驟"
+    }
+  ]
+}

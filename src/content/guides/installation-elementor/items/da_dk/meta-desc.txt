@@ -1,0 +1,1 @@
+Tilføj live kommentarer til et Elementor-site med FastComments WordPress-plugin, Post Comments-widgetten i Elementor Pro, eller den gratis HTML-widget.

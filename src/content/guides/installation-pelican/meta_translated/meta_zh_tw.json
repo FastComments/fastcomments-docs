@@ -1,0 +1,52 @@
+{
+  "name": "Pelican 安裝指南",
+  "pageHeader": "為 Pelican 網站新增即時留言功能",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:建立範本覆寫資料夾",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican 安裝"
+    },
+    {
+      "name": "步驟 2:將小工具新增至文章",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican 安裝"
+    },
+    {
+      "name": "步驟 3:預覽與發佈",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican 安裝"
+    },
+    {
+      "name": "移除 Disqus 留言",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican 安裝"
+    },
+    {
+      "name": "關閉單篇文章的留言功能",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican 選項"
+    },
+    {
+      "name": "Slug 與翻譯",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican 選項"
+    },
+    {
+      "name": "為頁面新增留言",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican 選項"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican 後續步驟"
+    }
+  ]
+}

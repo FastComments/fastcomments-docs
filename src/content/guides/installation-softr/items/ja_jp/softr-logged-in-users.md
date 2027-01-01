@@ -1,0 +1,7 @@
+このガイドのスニペットは、FastCommentsをSoftrのユーザーアカウントに接続するものではありません。Softrアプリにログインしている訪問者が、自動的にFastCommentsにログインされることはありません。
+
+Softrは、カスタムコード用に `window.logged_in_user` オブジェクトをドキュメント化しており、`softr_user_email` と `softr_user_full_name` のプロパティを持ちます。これらの値はブラウザ上で読み取られるものであり、訪問者の身元の証明にはなりません。
+
+ユーザーアカウントを安全に接続するには、サーバー上で署名されたペイロードを使用したシングルサインオン(SSO)が必要です。詳細は[SSOドキュメント](/guide-customizations-and-configuration.html#sso)を参照してください。
+
+FastCommentsのAPIシークレットをカスタムコードブロックに記述しないでください。ブロック内のコードは、ページを訪れるすべての訪問者のブラウザに送信されます。

@@ -1,0 +1,57 @@
+{
+  "name": "Установка WordPress VIP",
+  "pageHeader": "Добавление живых комментариев на сайты WordPress на платформе WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Быстрый старт",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Добавление плагина в репозиторий",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "Установка WordPress VIP"
+    },
+    {
+      "name": "Активация плагина",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "Установка WordPress VIP"
+    },
+    {
+      "name": "Запуск настройки",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "Установка WordPress VIP"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "Установка WordPress VIP"
+    },
+    {
+      "name": "Настройка",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "Установка WordPress VIP"
+    },
+    {
+      "name": "Окружения и синхронизация данных",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "Платформа WordPress VIP"
+    },
+    {
+      "name": "Кэш страниц",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "Платформа WordPress VIP"
+    },
+    {
+      "name": "Cron Control и синхронизация комментариев",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "Платформа WordPress VIP"
+    },
+    {
+      "name": "Обновление и удаление плагина",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "Платформа WordPress VIP"
+    }
+  ]
+}

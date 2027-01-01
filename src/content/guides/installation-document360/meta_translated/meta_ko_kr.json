@@ -1,0 +1,52 @@
+{
+  "name": "Document360 설치",
+  "pageHeader": "Document360 지식 베이스에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: Disqus 또는 Commento 끄기",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 설치"
+    },
+    {
+      "name": "2단계: JavaScript 추가",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 설치"
+    },
+    {
+      "name": "3단계: 게시된 사이트 확인",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 설치"
+    },
+    {
+      "name": "댓글이 활성화될 문서 선택",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 다음 단계"
+    },
+    {
+      "name": "댓글 스레드 ID",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 다음 단계"
+    },
+    {
+      "name": "비공개 지식 베이스",
+      "file": "document360-private.md",
+      "subCat": "Document360 다음 단계"
+    },
+    {
+      "name": "콘텐츠 보안 정책",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "document360-customize.md",
+      "subCat": "Document360 다음 단계"
+    }
+  ]
+}

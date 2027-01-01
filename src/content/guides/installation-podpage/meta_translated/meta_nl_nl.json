@@ -1,0 +1,42 @@
+{
+  "name": "Podpage-installatie",
+  "pageHeader": "Live reacties toevoegen aan aangepaste Podpage-pagina's",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Reacties toevoegen aan een aangepaste pagina",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage-installatie"
+    },
+    {
+      "name": "De code-editor gebruiken",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage-installatie"
+    },
+    {
+      "name": "Reactiethread-ID's",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage-installatie"
+    },
+    {
+      "name": "Afleveringspagina's en blogberichten",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage vervolgstappen"
+    },
+    {
+      "name": "Ingebouwde Disqus- en Hyvor Talk-reacties",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage vervolgstappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage vervolgstappen"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv 安裝",
+  "pageHeader": "為 beehiiv 網站新增即時留言功能",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "步驟 1:找到您的建置工具",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv 安裝"
+    },
+    {
+      "name": "步驟 2:複製 FastComments 程式碼",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv 安裝"
+    },
+    {
+      "name": "步驟 3:在網站建置工具中新增程式碼",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv 安裝"
+    },
+    {
+      "name": "步驟 3:在進階網站建置工具中新增程式碼",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv 安裝"
+    },
+    {
+      "name": "beehiiv 留言",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv 後續步驟"
+    }
+  ]
+}

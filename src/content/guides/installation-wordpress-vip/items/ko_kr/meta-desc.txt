@@ -1,0 +1,1 @@
+WordPress VIP에 FastComments 플러그인을 설치하세요: git으로 커밋하고, 코드에서 활성화한 후, 환경, 페이지 캐시, cron 동기화를 구성합니다.

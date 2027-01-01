@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja beehiiv",
+  "pageHeader": "Dodaj komentarze na żywo do stron beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Znajdź swojego kreatora",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "Instalacja beehiiv"
+    },
+    {
+      "name": "Krok 2: Skopiuj kod FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "Instalacja beehiiv"
+    },
+    {
+      "name": "Krok 3: Dodaj kod w kreatorze stron",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "Instalacja beehiiv"
+    },
+    {
+      "name": "Krok 3: Dodaj kod w zaawansowanym kreatorze stron",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "Instalacja beehiiv"
+    },
+    {
+      "name": "Komentarze beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "Kolejne kroki beehiiv"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "Kolejne kroki beehiiv"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "beehiiv-customize.md",
+      "subCat": "Kolejne kroki beehiiv"
+    }
+  ]
+}

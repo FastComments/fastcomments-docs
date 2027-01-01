@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do stron Wagtail za pomocą wielokrotnego użytku szablonu Django, jednego wątku na stronę oraz opcjonalnego ustawienia pozwalającego wyłączyć komentarze na danej stronie.

@@ -1,0 +1,47 @@
+{
+  "name": "Встановлення Elementor",
+  "pageHeader": "Додайте коментування в реальному часі на сайти Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Швидкий старт",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Встановіть плагін",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Коментарі до публікацій"
+    },
+    {
+      "name": "Публікації, що використовують шаблон теми",
+      "file": "elementor-theme-template.md",
+      "subCat": "Коментарі до публікацій"
+    },
+    {
+      "name": "Публікації, що використовують шаблон окремої публікації Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Коментарі до публікацій"
+    },
+    {
+      "name": "Дозвольте коментарі до публікацій",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Коментарі до публікацій"
+    },
+    {
+      "name": "Додайте коментарі на сторінку за допомогою віджета HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Коментарі без плагіна"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Наступні кроки Elementor"
+    },
+    {
+      "name": "Налаштування",
+      "file": "elementor-customize.md",
+      "subCat": "Наступні кроки Elementor"
+    }
+  ]
+}

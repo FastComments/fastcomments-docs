@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv Kurulumu",
+  "pageHeader": "beehiiv Web Sitelerine Canlı Yorumlama Ekleyin",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Oluşturucunuzu Bulun",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv Kurulumu"
+    },
+    {
+      "name": "Adım 2: FastComments Kodunu Kopyalayın",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv Kurulumu"
+    },
+    {
+      "name": "Adım 3: Kodu Web Sitesi Oluşturucuya Ekleyin",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv Kurulumu"
+    },
+    {
+      "name": "Adım 3: Kodu Gelişmiş Web Sitesi Oluşturucuya Ekleyin",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv Kurulumu"
+    },
+    {
+      "name": "beehiiv Yorumları",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv Sonraki Adımlar"
+    }
+  ]
+}

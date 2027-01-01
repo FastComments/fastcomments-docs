@@ -1,0 +1,52 @@
+{
+  "name": "התקנת Wagtail",
+  "pageHeader": "הוספת תגובות חיות לאתרי Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "יצירת תבנית התגובות",
+      "file": "wagtail-create-include.md",
+      "subCat": "התקנת Wagtail"
+    },
+    {
+      "name": "הוספת תגובות לתבנית עמוד",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "התקנת Wagtail"
+    },
+    {
+      "name": "הפעלה או כיבוי של תגובות לכל עמוד",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "התקנת Wagtail"
+    },
+    {
+      "name": "עמודים שהועברו, הועתקו ותורגמו",
+      "file": "wagtail-page-ids.md",
+      "subCat": "שרשורי תגובות ב-Wagtail"
+    },
+    {
+      "name": "שמירת מקטעי תבנית במטמון",
+      "file": "wagtail-template-caching.md",
+      "subCat": "שרשורי תגובות ב-Wagtail"
+    },
+    {
+      "name": "תגובות בניהול Wagtail",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "הצעדים הבאים ב-Wagtail"
+    },
+    {
+      "name": "כניסה יחידה עם משתמשי Django",
+      "file": "wagtail-sso.md",
+      "subCat": "הצעדים הבאים ב-Wagtail"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "הצעדים הבאים ב-Wagtail"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "wagtail-customize.md",
+      "subCat": "הצעדים הבאים ב-Wagtail"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "पेलिकन इंस्टॉलेशन",
+  "pageHeader": "पेलिकन साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: टेम्पलेट ओवरराइड फ़ोल्डर बनाएं",
+      "file": "pelican-step-1.md",
+      "subCat": "पेलिकन इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: लेखों में विजेट जोड़ें",
+      "file": "pelican-step-2.md",
+      "subCat": "पेलिकन इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: पूर्वावलोकन और प्रकाशन",
+      "file": "pelican-step-3.md",
+      "subCat": "पेलिकन इंस्टॉलेशन"
+    },
+    {
+      "name": "Disqus कमेंट हटाएं",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "पेलिकन इंस्टॉलेशन"
+    },
+    {
+      "name": "किसी लेख के लिए कमेंट बंद करें",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "पेलिकन विकल्प"
+    },
+    {
+      "name": "स्लग और अनुवाद",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "पेलिकन विकल्प"
+    },
+    {
+      "name": "पेजों में कमेंट जोड़ें",
+      "file": "pelican-pages.md",
+      "subCat": "पेलिकन विकल्प"
+    },
+    {
+      "name": "डोमेन त्रुटियां",
+      "file": "pelican-domain-errors.md",
+      "subCat": "पेलिकन अगले चरण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "pelican-customize.md",
+      "subCat": "पेलिकन अगले चरण"
+    }
+  ]
+}

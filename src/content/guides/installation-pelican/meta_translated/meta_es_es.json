@@ -1,0 +1,52 @@
+{
+  "name": "Instalación de Pelican",
+  "pageHeader": "Añade comentarios en vivo a los sitios de Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Paso 1: Crear una carpeta de plantillas personalizadas",
+      "file": "pelican-step-1.md",
+      "subCat": "Instalación de Pelican"
+    },
+    {
+      "name": "Paso 2: Añadir el widget a los artículos",
+      "file": "pelican-step-2.md",
+      "subCat": "Instalación de Pelican"
+    },
+    {
+      "name": "Paso 3: Vista previa y publicación",
+      "file": "pelican-step-3.md",
+      "subCat": "Instalación de Pelican"
+    },
+    {
+      "name": "Eliminar los comentarios de Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Instalación de Pelican"
+    },
+    {
+      "name": "Desactivar los comentarios en un artículo",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Opciones de Pelican"
+    },
+    {
+      "name": "Slugs y traducciones",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Opciones de Pelican"
+    },
+    {
+      "name": "Añadir comentarios a las páginas",
+      "file": "pelican-pages.md",
+      "subCat": "Opciones de Pelican"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Siguientes pasos con Pelican"
+    },
+    {
+      "name": "Personalización",
+      "file": "pelican-customize.md",
+      "subCat": "Siguientes pasos con Pelican"
+    }
+  ]
+}

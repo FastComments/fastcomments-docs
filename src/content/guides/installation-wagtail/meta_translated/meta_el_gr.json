@@ -1,0 +1,52 @@
+{
+  "name": "Εγκατάσταση Wagtail",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Ιστότοπους Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Δημιουργία του Προτύπου Σχολίων",
+      "file": "wagtail-create-include.md",
+      "subCat": "Εγκατάσταση Wagtail"
+    },
+    {
+      "name": "Προσθήκη Σχολίων σε Πρότυπο Σελίδας",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Εγκατάσταση Wagtail"
+    },
+    {
+      "name": "Ενεργοποίηση ή Απενεργοποίηση Σχολίων ανά Σελίδα",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Εγκατάσταση Wagtail"
+    },
+    {
+      "name": "Μετακινημένες, Αντιγραμμένες και Μεταφρασμένες Σελίδες",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Νήματα Σχολίων Wagtail"
+    },
+    {
+      "name": "Προσωρινή Αποθήκευση Τμημάτων Προτύπου",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Νήματα Σχολίων Wagtail"
+    },
+    {
+      "name": "Σχόλια στο Wagtail Admin",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Επόμενα Βήματα Wagtail"
+    },
+    {
+      "name": "Ενιαία Σύνδεση με Χρήστες Django",
+      "file": "wagtail-sso.md",
+      "subCat": "Επόμενα Βήματα Wagtail"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Wagtail"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "wagtail-customize.md",
+      "subCat": "Επόμενα Βήματα Wagtail"
+    }
+  ]
+}

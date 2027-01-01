@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP インストール",
+  "pageHeader": "WordPress VIP 上の WordPress サイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "クイックスタート",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "リポジトリにプラグインを追加する",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP インストール"
+    },
+    {
+      "name": "プラグインを有効化する",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP インストール"
+    },
+    {
+      "name": "セットアップを実行する",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP インストール"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP インストール"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP インストール"
+    },
+    {
+      "name": "環境とデータ同期",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP プラットフォーム"
+    },
+    {
+      "name": "ページキャッシュ",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP プラットフォーム"
+    },
+    {
+      "name": "Cron Control とコメント同期",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP プラットフォーム"
+    },
+    {
+      "name": "プラグインの更新と削除",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP プラットフォーム"
+    }
+  ]
+}

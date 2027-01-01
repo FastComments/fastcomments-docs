@@ -1,0 +1,1 @@
+通过自定义 HTML 部分或 HTML 区块，为 beehiiv 网站的各个页面添加实时评论。需要 beehiiv Pro 或 Enterprise 套餐。

@@ -1,0 +1,47 @@
+{
+  "name": "Softr Installation",
+  "pageHeader": "Tilføj live-kommentering til Softr-apps",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Tilføj kommentarer til en statisk side",
+      "file": "softr-static-page.md",
+      "subCat": "Tilføj kommentarer til en Softr Classic-app"
+    },
+    {
+      "name": "Tilføj kommentarer til en side med elementdetaljer",
+      "file": "softr-item-details.md",
+      "subCat": "Tilføj kommentarer til en Softr Classic-app"
+    },
+    {
+      "name": "Softr-kommentarblok",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr næste trin"
+    },
+    {
+      "name": "Preview, staging og live",
+      "file": "softr-publish.md",
+      "subCat": "Softr næste trin"
+    },
+    {
+      "name": "Single-page application-tilstand",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr næste trin"
+    },
+    {
+      "name": "Indloggede Softr-brugere",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr næste trin"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr næste trin"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "softr-customize.md",
+      "subCat": "Softr næste trin"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev Lovable",
+  "pageHeader": "Dodajanje komentarjev v živo aplikacijam Lovable",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dodajte FastComments iz klepeta projekta",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Namestitev Lovable"
+    },
+    {
+      "name": "Preverite komponento komentarjev",
+      "file": "lovable-component.md",
+      "subCat": "Namestitev Lovable"
+    },
+    {
+      "name": "Dodajte komponento na stran",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Namestitev Lovable"
+    },
+    {
+      "name": "Objavite aplikacijo",
+      "file": "lovable-publish.md",
+      "subCat": "Namestitev Lovable"
+    },
+    {
+      "name": "Aplikacije z uporabniškimi računi",
+      "file": "lovable-sso.md",
+      "subCat": "Nadaljnji koraki za Lovable"
+    },
+    {
+      "name": "Napake domene",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Nadaljnji koraki za Lovable"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "lovable-customize.md",
+      "subCat": "Nadaljnji koraki za Lovable"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Tilføj live kommentarer til Wagtail-sider med en genanvendelig Django-skabelon, én tråd pr. side, og en valgfri indstilling til at slå kommentarer fra på en side.

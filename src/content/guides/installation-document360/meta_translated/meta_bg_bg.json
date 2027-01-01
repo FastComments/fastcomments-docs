@@ -1,0 +1,52 @@
+{
+  "name": "Инсталация на Document360",
+  "pageHeader": "Добавете коментиране в реално време към бази знания Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Изключете Disqus или Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Инсталация на Document360"
+    },
+    {
+      "name": "Стъпка 2: Добавете JavaScript кода",
+      "file": "document360-add-javascript.md",
+      "subCat": "Инсталация на Document360"
+    },
+    {
+      "name": "Стъпка 3: Проверете публикувания сайт",
+      "file": "document360-check-site.md",
+      "subCat": "Инсталация на Document360"
+    },
+    {
+      "name": "Изберете кои статии да имат коментари",
+      "file": "document360-choose-articles.md",
+      "subCat": "Следващи стъпки за Document360"
+    },
+    {
+      "name": "Идентификатори на нишки с коментари",
+      "file": "document360-thread-ids.md",
+      "subCat": "Следващи стъпки за Document360"
+    },
+    {
+      "name": "Частни бази знания",
+      "file": "document360-private.md",
+      "subCat": "Следващи стъпки за Document360"
+    },
+    {
+      "name": "Политика за сигурност на съдържанието",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Следващи стъпки за Document360"
+    },
+    {
+      "name": "Грешки с домейни",
+      "file": "document360-domain-errors.md",
+      "subCat": "Следващи стъпки за Document360"
+    },
+    {
+      "name": "Персонализация",
+      "file": "document360-customize.md",
+      "subCat": "Следващи стъпки за Document360"
+    }
+  ]
+}

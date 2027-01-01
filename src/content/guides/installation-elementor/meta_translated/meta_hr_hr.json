@@ -1,0 +1,47 @@
+{
+  "name": "Instalacija Elementora",
+  "pageHeader": "Dodajte komentare uživo na Elementor stranice",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Brzi početak",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Instalirajte dodatak",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Komentari na objavama"
+    },
+    {
+      "name": "Objave koje koriste predložak teme",
+      "file": "elementor-theme-template.md",
+      "subCat": "Komentari na objavama"
+    },
+    {
+      "name": "Objave koje koriste Elementor predložak pojedinačne objave",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Komentari na objavama"
+    },
+    {
+      "name": "Omogućite komentare na objavama",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Komentari na objavama"
+    },
+    {
+      "name": "Dodajte komentare na stranicu HTML widgetom",
+      "file": "elementor-html-widget.md",
+      "subCat": "Komentari bez dodatka"
+    },
+    {
+      "name": "Pogreške domene",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Sljedeći koraci u Elementoru"
+    },
+    {
+      "name": "Prilagodba",
+      "file": "elementor-customize.md",
+      "subCat": "Sljedeći koraci u Elementoru"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Инсталиране на beehiiv",
+  "pageHeader": "Добавете коментари на живо към сайтовете на beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Стъпка 1: Намерете своя конструктор",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "Инсталиране на beehiiv"
+    },
+    {
+      "name": "Стъпка 2: Копирайте кода на FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "Инсталиране на beehiiv"
+    },
+    {
+      "name": "Стъпка 3: Добавете кода в конструктора на уебсайтове",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "Инсталиране на beehiiv"
+    },
+    {
+      "name": "Стъпка 3: Добавете кода в разширения конструктор на уебсайтове",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "Инсталиране на beehiiv"
+    },
+    {
+      "name": "Коментари в beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "Следващи стъпки за beehiiv"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "Следващи стъпки за beehiiv"
+    },
+    {
+      "name": "Персонализация",
+      "file": "beehiiv-customize.md",
+      "subCat": "Следващи стъпки за beehiiv"
+    }
+  ]
+}

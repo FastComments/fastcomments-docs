@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv Installation",
+  "pageHeader": "Tilføj Live Kommentarer til beehiiv Websites",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Trin 1: Find Din Builder",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Trin 2: Kopiér FastComments-koden",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Trin 3: Tilføj Koden i Website Builder",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Trin 3: Tilføj Koden i den Avancerede Website Builder",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "beehiiv Kommentarer",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv Næste Skridt"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv Næste Skridt"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv Næste Skridt"
+    }
+  ]
+}

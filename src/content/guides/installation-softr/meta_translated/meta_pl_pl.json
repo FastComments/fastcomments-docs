@@ -1,0 +1,47 @@
+{
+  "name": "Instalacja Softr",
+  "pageHeader": "Dodaj komentarze na żywo do aplikacji Softr",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dodaj komentarze do strony statycznej",
+      "file": "softr-static-page.md",
+      "subCat": "Dodaj komentarze do aplikacji Softr Classic"
+    },
+    {
+      "name": "Dodaj komentarze do strony szczegółów elementu",
+      "file": "softr-item-details.md",
+      "subCat": "Dodaj komentarze do aplikacji Softr Classic"
+    },
+    {
+      "name": "Blok komentarzy Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "Kolejne kroki w Softr"
+    },
+    {
+      "name": "Podgląd, staging i wersja na żywo",
+      "file": "softr-publish.md",
+      "subCat": "Kolejne kroki w Softr"
+    },
+    {
+      "name": "Tryb aplikacji jednostronicowej (SPA)",
+      "file": "softr-spa-mode.md",
+      "subCat": "Kolejne kroki w Softr"
+    },
+    {
+      "name": "Zalogowani użytkownicy Softr",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Kolejne kroki w Softr"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "softr-domain-errors.md",
+      "subCat": "Kolejne kroki w Softr"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "softr-customize.md",
+      "subCat": "Kolejne kroki w Softr"
+    }
+  ]
+}

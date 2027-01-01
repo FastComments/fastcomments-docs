@@ -1,0 +1,52 @@
+{
+  "name": "Installazione di Pelican",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Crea una cartella di override dei template",
+      "file": "pelican-step-1.md",
+      "subCat": "Installazione di Pelican"
+    },
+    {
+      "name": "Passo 2: Aggiungi il widget agli articoli",
+      "file": "pelican-step-2.md",
+      "subCat": "Installazione di Pelican"
+    },
+    {
+      "name": "Passo 3: Anteprima e pubblicazione",
+      "file": "pelican-step-3.md",
+      "subCat": "Installazione di Pelican"
+    },
+    {
+      "name": "Rimuovi i commenti Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Installazione di Pelican"
+    },
+    {
+      "name": "Disattiva i commenti per un articolo",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Opzioni di Pelican"
+    },
+    {
+      "name": "Slug e traduzioni",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Opzioni di Pelican"
+    },
+    {
+      "name": "Aggiungi commenti alle pagine",
+      "file": "pelican-pages.md",
+      "subCat": "Opzioni di Pelican"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Prossimi passi con Pelican"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "pelican-customize.md",
+      "subCat": "Prossimi passi con Pelican"
+    }
+  ]
+}

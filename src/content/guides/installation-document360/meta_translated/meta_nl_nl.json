@@ -1,0 +1,52 @@
+{
+  "name": "Document360 Installatie",
+  "pageHeader": "Live reacties toevoegen aan Document360 Knowledge Bases",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Disqus of Commento uitschakelen",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 Installatie"
+    },
+    {
+      "name": "Stap 2: De JavaScript toevoegen",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 Installatie"
+    },
+    {
+      "name": "Stap 3: De gepubliceerde site controleren",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 Installatie"
+    },
+    {
+      "name": "Kiezen welke artikelen reacties hebben",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 Volgende stappen"
+    },
+    {
+      "name": "Reactiethread-ID's",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 Volgende stappen"
+    },
+    {
+      "name": "Privé Knowledge Bases",
+      "file": "document360-private.md",
+      "subCat": "Document360 Volgende stappen"
+    },
+    {
+      "name": "Content Security Policy",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 Volgende stappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 Volgende stappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "document360-customize.md",
+      "subCat": "Document360 Volgende stappen"
+    }
+  ]
+}

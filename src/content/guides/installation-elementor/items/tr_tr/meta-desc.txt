@@ -1,0 +1,1 @@
+Elementor sitesine canlı yorumlar ekleyin; FastComments WordPress eklentisi, Elementor Pro'daki Post Comments widget'ı veya ücretsiz HTML widget'ı ile.

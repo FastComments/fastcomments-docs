@@ -1,0 +1,42 @@
+{
+  "name": "Installazione Podpage",
+  "pageHeader": "Aggiungi i commenti in tempo reale alle pagine personalizzate di Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Aggiungi commenti a una pagina personalizzata",
+      "file": "podpage-custom-page.md",
+      "subCat": "Installazione Podpage"
+    },
+    {
+      "name": "Usa l'editor di codice",
+      "file": "podpage-code-editor.md",
+      "subCat": "Installazione Podpage"
+    },
+    {
+      "name": "ID dei thread di commento",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Installazione Podpage"
+    },
+    {
+      "name": "Pagine degli episodi e articoli del blog",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage: prossimi passi"
+    },
+    {
+      "name": "Commenti integrati Disqus e Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage: prossimi passi"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage: prossimi passi"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage: prossimi passi"
+    }
+  ]
+}

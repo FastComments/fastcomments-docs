@@ -1,0 +1,52 @@
+{
+  "name": "Pelican Kurulumu",
+  "pageHeader": "Pelican Sitelerine Canlı Yorumlama Ekleyin",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Adım 1: Şablon Geçersiz Kılma Klasörü Oluşturun",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican Kurulumu"
+    },
+    {
+      "name": "Adım 2: Widget'ı Makalelere Ekleyin",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican Kurulumu"
+    },
+    {
+      "name": "Adım 3: Önizleme ve Yayınlama",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican Kurulumu"
+    },
+    {
+      "name": "Disqus Yorumlarını Kaldırma",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican Kurulumu"
+    },
+    {
+      "name": "Bir Makale için Yorumları Kapatma",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican Seçenekleri"
+    },
+    {
+      "name": "Slug'lar ve Çeviriler",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican Seçenekleri"
+    },
+    {
+      "name": "Sayfalara Yorum Ekleme",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican Seçenekleri"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican Sonraki Adımlar"
+    }
+  ]
+}

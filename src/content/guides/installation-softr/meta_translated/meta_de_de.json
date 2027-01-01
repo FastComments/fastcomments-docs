@@ -1,0 +1,47 @@
+{
+  "name": "Softr-Installation",
+  "pageHeader": "Live-Kommentierung zu Softr-Apps hinzufügen",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Kommentare zu einer statischen Seite hinzufügen",
+      "file": "softr-static-page.md",
+      "subCat": "Kommentare zu einer Softr Classic App hinzufügen"
+    },
+    {
+      "name": "Kommentare zu einer Element-Detailseite hinzufügen",
+      "file": "softr-item-details.md",
+      "subCat": "Kommentare zu einer Softr Classic App hinzufügen"
+    },
+    {
+      "name": "Softr-Kommentarblock",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr – nächste Schritte"
+    },
+    {
+      "name": "Vorschau, Staging und Live",
+      "file": "softr-publish.md",
+      "subCat": "Softr – nächste Schritte"
+    },
+    {
+      "name": "Single-Page-Anwendungsmodus",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr – nächste Schritte"
+    },
+    {
+      "name": "Angemeldete Softr-Benutzer",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr – nächste Schritte"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr – nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "softr-customize.md",
+      "subCat": "Softr – nächste Schritte"
+    }
+  ]
+}

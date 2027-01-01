@@ -1,0 +1,3 @@
+Styling- und Konfigurationsoptionen für das Widget sind in der [Customization Documentation](/guide-customizations-and-configuration.html) beschrieben.
+
+Konfigurationsoptionen werden zu dem Objekt hinzugefügt, das an `window.FastCommentsUI` in `theme_overrides/article.html` übergeben wird, und in `theme_overrides/page.html`, falls Sie Kommentare zu Seiten hinzugefügt haben. Generieren und deployen Sie die Website nach dem Ändern eines Templates erneut.

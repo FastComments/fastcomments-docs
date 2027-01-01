@@ -1,0 +1,1 @@
+Añade comentarios en vivo a los artículos de Document360 con JavaScript personalizado. Cada artículo obtiene su propio hilo, incluso cuando los lectores navegan sin recargar la página.

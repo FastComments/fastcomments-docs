@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux articles Document360 avec du JavaScript personnalisé. Chaque article dispose de son propre fil de discussion, y compris lorsque les lecteurs naviguent sans rechargement de page.

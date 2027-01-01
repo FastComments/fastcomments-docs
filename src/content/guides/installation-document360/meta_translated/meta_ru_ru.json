@@ -1,0 +1,52 @@
+{
+  "name": "Установка Document360",
+  "pageHeader": "Добавьте живые комментарии в базы знаний Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Отключите Disqus или Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Установка Document360"
+    },
+    {
+      "name": "Шаг 2: Добавьте JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Установка Document360"
+    },
+    {
+      "name": "Шаг 3: Проверьте опубликованный сайт",
+      "file": "document360-check-site.md",
+      "subCat": "Установка Document360"
+    },
+    {
+      "name": "Выберите статьи с комментариями",
+      "file": "document360-choose-articles.md",
+      "subCat": "Дальнейшие шаги в Document360"
+    },
+    {
+      "name": "Идентификаторы веток комментариев",
+      "file": "document360-thread-ids.md",
+      "subCat": "Дальнейшие шаги в Document360"
+    },
+    {
+      "name": "Приватные базы знаний",
+      "file": "document360-private.md",
+      "subCat": "Дальнейшие шаги в Document360"
+    },
+    {
+      "name": "Политика безопасности контента",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Дальнейшие шаги в Document360"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "document360-domain-errors.md",
+      "subCat": "Дальнейшие шаги в Document360"
+    },
+    {
+      "name": "Настройка",
+      "file": "document360-customize.md",
+      "subCat": "Дальнейшие шаги в Document360"
+    }
+  ]
+}

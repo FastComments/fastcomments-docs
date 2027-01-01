@@ -1,0 +1,47 @@
+{
+  "name": "Softr Installatie",
+  "pageHeader": "Live reacties toevoegen aan Softr-apps",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Reacties toevoegen aan een statische pagina",
+      "file": "softr-static-page.md",
+      "subCat": "Reacties toevoegen aan een Softr Classic-app"
+    },
+    {
+      "name": "Reacties toevoegen aan een itemdetailspagina",
+      "file": "softr-item-details.md",
+      "subCat": "Reacties toevoegen aan een Softr Classic-app"
+    },
+    {
+      "name": "Softr Comments-blok",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr volgende stappen"
+    },
+    {
+      "name": "Preview, staging en live",
+      "file": "softr-publish.md",
+      "subCat": "Softr volgende stappen"
+    },
+    {
+      "name": "Single-page applicatiemodus",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr volgende stappen"
+    },
+    {
+      "name": "Ingelogde Softr-gebruikers",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr volgende stappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr volgende stappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "softr-customize.md",
+      "subCat": "Softr volgende stappen"
+    }
+  ]
+}

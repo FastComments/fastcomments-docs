@@ -1,0 +1,47 @@
+{
+  "name": "Elementor 설치",
+  "pageHeader": "Elementor 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "빠른 시작",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "플러그인 설치",
+      "file": "elementor-install-plugin.md",
+      "subCat": "게시물 댓글"
+    },
+    {
+      "name": "테마 템플릿을 사용하는 게시물",
+      "file": "elementor-theme-template.md",
+      "subCat": "게시물 댓글"
+    },
+    {
+      "name": "Elementor 단일 게시물 템플릿을 사용하는 게시물",
+      "file": "elementor-single-post-template.md",
+      "subCat": "게시물 댓글"
+    },
+    {
+      "name": "게시물에 댓글 허용",
+      "file": "elementor-allow-comments.md",
+      "subCat": "게시물 댓글"
+    },
+    {
+      "name": "HTML 위젯으로 페이지에 댓글 추가",
+      "file": "elementor-html-widget.md",
+      "subCat": "플러그인 없이 댓글 사용"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor 다음 단계"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor 다음 단계"
+    }
+  ]
+}

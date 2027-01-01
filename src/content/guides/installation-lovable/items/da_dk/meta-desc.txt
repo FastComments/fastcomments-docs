@@ -1,0 +1,1 @@
+Tilføj live kommentarer til en Lovable-app med FastComments React-pakken: prompten du skal bruge, komponenten du skal tjekke, og de domæner der skal tillades.

@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv इंस्टॉलेशन",
+  "pageHeader": "beehiiv वेबसाइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: अपना बिल्डर खोजें",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: FastComments कोड कॉपी करें",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: वेबसाइट बिल्डर में कोड जोड़ें",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: एडवांस्ड वेबसाइट बिल्डर में कोड जोड़ें",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv इंस्टॉलेशन"
+    },
+    {
+      "name": "beehiiv कमेंट्स",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv अगले चरण"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv अगले चरण"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv अगले चरण"
+    }
+  ]
+}

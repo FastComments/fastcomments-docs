@@ -1,0 +1,52 @@
+{
+  "name": "Pelican-installatie",
+  "pageHeader": "Live reacties toevoegen aan Pelican-sites",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Maak een map voor sjabloonoverschrijvingen",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican-installatie"
+    },
+    {
+      "name": "Stap 2: Voeg de widget toe aan artikelen",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican-installatie"
+    },
+    {
+      "name": "Stap 3: Bekijk een voorbeeld en publiceer",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican-installatie"
+    },
+    {
+      "name": "Disqus-reacties verwijderen",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican-installatie"
+    },
+    {
+      "name": "Reacties uitschakelen voor een artikel",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican-opties"
+    },
+    {
+      "name": "Slugs en vertalingen",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican-opties"
+    },
+    {
+      "name": "Reacties toevoegen aan pagina's",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican-opties"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican vervolgstappen"
+    }
+  ]
+}

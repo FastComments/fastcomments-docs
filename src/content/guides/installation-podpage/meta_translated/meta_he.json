@@ -1,0 +1,42 @@
+{
+  "name": "התקנת Podpage",
+  "pageHeader": "הוספת תגובות בשידור חי לדפים מותאמים אישית ב-Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "הוספת תגובות לדף מותאם אישית",
+      "file": "podpage-custom-page.md",
+      "subCat": "התקנת Podpage"
+    },
+    {
+      "name": "שימוש בעורך הקוד",
+      "file": "podpage-code-editor.md",
+      "subCat": "התקנת Podpage"
+    },
+    {
+      "name": "מזהי שרשורי תגובות",
+      "file": "podpage-thread-ids.md",
+      "subCat": "התקנת Podpage"
+    },
+    {
+      "name": "דפי פרקים ופוסטים בבלוג",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "השלבים הבאים ב-Podpage"
+    },
+    {
+      "name": "תגובות Disqus ו-Hyvor Talk מובנות",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "השלבים הבאים ב-Podpage"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "podpage-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Podpage"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "podpage-customize.md",
+      "subCat": "השלבים הבאים ב-Podpage"
+    }
+  ]
+}

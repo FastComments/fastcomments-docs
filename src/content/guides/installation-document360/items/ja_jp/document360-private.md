@@ -1,0 +1,7 @@
+Document360の `Private` および `Mixed` リーダーアクセス設定は、誰が記事を開けるかを制御します。しかし、コメントへのアクセスは制御しません。コメントはFastCommentsに保存されており、デフォルトではFastCommentsのコメントデータは公開されています。
+
+このガイドのコードは、サインインしたDocument360のリーダーをFastCommentsに渡しません。そのため、プライベートなナレッジベースのリーダーも、公開されているナレッジベースのリーダーと同じようにコメントします。
+
+FastCommentsはシングルサインオン(SSO)によるコメント投稿者の認証に対応しており、コメントの閲覧と書き込みをSSOユーザーに限定することもできます。セキュアなSSOでは、各ユーザーに対して署名済みペイロードを作成するサーバーが必要です。FastCommentsはDocument360向けのすぐに使えるSSO統合を提供していません。
+
+詳細は[SSOドキュメント](/guide-customizations-and-configuration.html#sso)および[Require SSO To View Comments](/guide-customizations-and-configuration.html#sso-require-to-view-comments)をご覧ください。

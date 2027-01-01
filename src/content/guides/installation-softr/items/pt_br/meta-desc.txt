@@ -1,0 +1,1 @@
+Adicione comentários ao vivo a um app Softr Classic com o bloco Custom Code, em uma página estática ou em uma página de detalhes do item com um thread por registro.

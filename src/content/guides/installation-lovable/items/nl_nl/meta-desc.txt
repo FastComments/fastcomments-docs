@@ -1,0 +1,1 @@
+Voeg live reacties toe aan een Lovable-app met het FastComments React-pakket: de prompt die je gebruikt, het component dat je controleert en de domeinen die je toestaat.

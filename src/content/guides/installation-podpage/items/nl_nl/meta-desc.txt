@@ -1,0 +1,1 @@
+Voeg FastComments toe aan een aangepaste Podpage-pagina via de HTML-bronweergave. Behandelt de vereiste van het Pro-abonnement, de code-editor en commentaardraad-ID's.

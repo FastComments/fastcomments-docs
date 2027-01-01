@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail-installatie",
+  "pageHeader": "Live reacties toevoegen aan Wagtail-sites",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Maak het reactiesjabloon",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail-installatie"
+    },
+    {
+      "name": "Reacties toevoegen aan een paginasjabloon",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail-installatie"
+    },
+    {
+      "name": "Reacties per pagina in- of uitschakelen",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail-installatie"
+    },
+    {
+      "name": "Verplaatste, gekopieerde en vertaalde pagina's",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail-reactiethreads"
+    },
+    {
+      "name": "Caching van sjabloonfragmenten",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail-reactiethreads"
+    },
+    {
+      "name": "Wagtail-beheerreacties",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail vervolgstappen"
+    },
+    {
+      "name": "Single Sign-On met Django-gebruikers",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail vervolgstappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail vervolgstappen"
+    },
+    {
+      "name": "Aanpassing",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail vervolgstappen"
+    }
+  ]
+}

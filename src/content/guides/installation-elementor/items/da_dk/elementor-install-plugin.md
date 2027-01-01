@@ -1,0 +1,5 @@
+I WordPress-administrationspanelen, gå til `Plugins > Add Plugin`, søg efter `FastComments`, klik `Install Now` og derefter `Activate`. Klik `FastComments` i admin-menuen og gennemfør opsætningen, som forbinder sitet til din FastComments-konto og kan uploade sitets eksisterende WordPress-kommentarer. Opsætning, moderation, notifikationer og SSO er beskrevet i [WordPress-guiden](/guide-installation-wordpress.html).
+
+Når opsætningen er fuldført, erstatter pluginet outputtet af WordPress-kommentar-skabelonen med FastComments-widgetten. Dette gælder alle steder, der outputter kommentar-skabelonen, herunder temaets post-skabelon og Elementors Post Comments-widget. Der tilføjes ingen FastComments-kode i Elementor.
+
+Hvert indlæg har sin egen kommentartråd, identificeret ved WordPress post-ID. Skift mellem temaets skabelon og en Elementor-skabelon, eller ændring af indlæggets URL, ændrer ikke tråden.

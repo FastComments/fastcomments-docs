@@ -1,0 +1,1 @@
+Tilføj live kommentarer til en Softr Classic-app med Custom Code-blokken, på en statisk side eller på en side med vare detaljer med én tråd pr. post.

@@ -1,0 +1,5 @@
+V skrbniškem vmesniku WordPress pojdite na `Plugins > Add Plugin`, poiščite `FastComments`, kliknite `Install Now` in nato `Activate`. Kliknite `FastComments` v skrbniškem meniju in dokončajte nastavitev, ki poveže spletno mesto z vašim računom FastComments in lahko naloži obstoječe WordPress komentarje spletnega mesta. Nastavitev, moderiranje, obvestila in SSO so opisani v [vodniku za WordPress](/guide-installation-wordpress.html).
+
+Ko je nastavitev dokončana, vtičnik zamenja izhod predloge za komentarje WordPress z gradnikom FastComments. To velja za vsako mesto, ki prikaže predlogo za komentarje, vključno s predlogo objave teme in gradnikom Post Comments v Elementorju. V Elementorju ni dodana nobena koda FastComments.
+
+Vsaka objava ima svojo nit komentarjev, ki jo določa ID objave WordPress. Preklapljanje med predlogo teme in predlogo Elementor ali sprememba URL-ja objave ne spremeni niti.

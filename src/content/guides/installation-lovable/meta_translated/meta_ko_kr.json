@@ -1,0 +1,42 @@
+{
+  "name": "Lovable 설치",
+  "pageHeader": "Lovable 앱에 실시간 댓글 추가",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "프로젝트 채팅에서 FastComments 추가",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable 설치"
+    },
+    {
+      "name": "댓글 컴포넌트 확인",
+      "file": "lovable-component.md",
+      "subCat": "Lovable 설치"
+    },
+    {
+      "name": "페이지에 컴포넌트 추가",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable 설치"
+    },
+    {
+      "name": "앱 게시",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable 설치"
+    },
+    {
+      "name": "사용자 계정이 있는 앱",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable 다음 단계"
+    },
+    {
+      "name": "커스터마이징",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable 다음 단계"
+    }
+  ]
+}

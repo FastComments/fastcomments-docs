@@ -1,0 +1,42 @@
+{
+  "name": "Instalacja Podpage",
+  "pageHeader": "Dodaj komentarze na żywo do niestandardowych stron Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Dodawanie komentarzy do niestandardowej strony",
+      "file": "podpage-custom-page.md",
+      "subCat": "Instalacja Podpage"
+    },
+    {
+      "name": "Korzystanie z edytora kodu",
+      "file": "podpage-code-editor.md",
+      "subCat": "Instalacja Podpage"
+    },
+    {
+      "name": "Identyfikatory wątków komentarzy",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Instalacja Podpage"
+    },
+    {
+      "name": "Strony odcinków i wpisy na blogu",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Kolejne kroki w Podpage"
+    },
+    {
+      "name": "Wbudowane komentarze Disqus i Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Kolejne kroki w Podpage"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Kolejne kroki w Podpage"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "podpage-customize.md",
+      "subCat": "Kolejne kroki w Podpage"
+    }
+  ]
+}

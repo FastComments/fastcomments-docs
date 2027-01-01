@@ -1,0 +1,5 @@
+W panelu administracyjnym WordPress przejdź do `Plugins > Add Plugin`, wyszukaj `FastComments`, kliknij `Install Now`, a następnie `Activate`. Kliknij `FastComments` w menu administracyjnym i ukończ konfigurację, która łączy witrynę z Twoim kontem FastComments i może przesłać istniejące komentarze WordPress witryny. Konfiguracja, moderacja, powiadomienia i SSO są opisane w [przewodniku WordPress](/guide-installation-wordpress.html).
+
+Po zakończeniu konfiguracji wtyczka zastępuje wynik szablonu komentarzy WordPress widgetem FastComments. Dotyczy to każdego miejsca, które wyświetla szablon komentarzy, w tym szablonu wpisu motywu oraz widgetu Post Comments w Elementorze. Żaden kod FastComments nie jest dodawany w Elementorze.
+
+Każdy wpis ma własny wątek komentarzy, identyfikowany przez ID wpisu WordPress. Przełączanie między szablonem motywu a szablonem Elementora lub zmiana adresu URL wpisu nie zmienia wątku.

@@ -1,0 +1,42 @@
+{
+  "name": "Lovable インストール",
+  "pageHeader": "Lovable アプリにライブコメントを追加する",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "プロジェクトチャットから FastComments を追加する",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable インストール"
+    },
+    {
+      "name": "コメントコンポーネントを確認する",
+      "file": "lovable-component.md",
+      "subCat": "Lovable インストール"
+    },
+    {
+      "name": "ページにコンポーネントを追加する",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable インストール"
+    },
+    {
+      "name": "アプリを公開する",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable インストール"
+    },
+    {
+      "name": "ユーザーアカウントのあるアプリ",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable 次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable 次のステップ"
+    }
+  ]
+}

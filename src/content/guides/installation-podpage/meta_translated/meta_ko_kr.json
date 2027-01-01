@@ -1,0 +1,42 @@
+{
+  "name": "Podpage 설치",
+  "pageHeader": "Podpage 사용자 지정 페이지에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "사용자 지정 페이지에 댓글 추가",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage 설치"
+    },
+    {
+      "name": "코드 편집기 사용",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage 설치"
+    },
+    {
+      "name": "댓글 스레드 ID",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage 설치"
+    },
+    {
+      "name": "에피소드 페이지 및 블로그 게시물",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage 다음 단계"
+    },
+    {
+      "name": "내장 Disqus 및 Hyvor Talk 댓글",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage 다음 단계"
+    }
+  ]
+}

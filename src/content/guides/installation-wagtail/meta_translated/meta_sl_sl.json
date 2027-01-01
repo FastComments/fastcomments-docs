@@ -1,0 +1,52 @@
+{
+  "name": "Namestitev Wagtail",
+  "pageHeader": "Dodajanje komentarjev v živo na spletna mesta Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Ustvarjanje predloge za komentarje",
+      "file": "wagtail-create-include.md",
+      "subCat": "Namestitev Wagtail"
+    },
+    {
+      "name": "Dodajanje komentarjev predlogi strani",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Namestitev Wagtail"
+    },
+    {
+      "name": "Vklop ali izklop komentarjev na strani",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Namestitev Wagtail"
+    },
+    {
+      "name": "Premaknjene, kopirane in prevedene strani",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Niti komentarjev Wagtail"
+    },
+    {
+      "name": "Predpomnjenje delov predlog",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Niti komentarjev Wagtail"
+    },
+    {
+      "name": "Komentarji v skrbniškem vmesniku Wagtail",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Nadaljnji koraki za Wagtail"
+    },
+    {
+      "name": "Enotna prijava z uporabniki Django",
+      "file": "wagtail-sso.md",
+      "subCat": "Nadaljnji koraki za Wagtail"
+    },
+    {
+      "name": "Napake domen",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Nadaljnji koraki za Wagtail"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "wagtail-customize.md",
+      "subCat": "Nadaljnji koraki za Wagtail"
+    }
+  ]
+}

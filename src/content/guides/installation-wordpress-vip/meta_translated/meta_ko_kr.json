@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP 설치",
+  "pageHeader": "WordPress VIP의 WordPress 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "빠른 시작",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "저장소에 플러그인 추가",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP 설치"
+    },
+    {
+      "name": "플러그인 활성화",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP 설치"
+    },
+    {
+      "name": "설정 실행",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP 설치"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP 설치"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP 설치"
+    },
+    {
+      "name": "환경 및 데이터 동기화",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP 플랫폼"
+    },
+    {
+      "name": "페이지 캐시",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP 플랫폼"
+    },
+    {
+      "name": "Cron 제어 및 댓글 동기화",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP 플랫폼"
+    },
+    {
+      "name": "플러그인 업데이트 및 제거",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP 플랫폼"
+    }
+  ]
+}

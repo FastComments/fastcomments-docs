@@ -1,0 +1,47 @@
+{
+  "name": "התקנת Elementor",
+  "pageHeader": "הוספת תגובות בזמן אמת לאתרי Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "התחלה מהירה",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "התקנת התוסף",
+      "file": "elementor-install-plugin.md",
+      "subCat": "תגובות בפוסטים"
+    },
+    {
+      "name": "פוסטים שמשתמשים בתבנית של ערכת העיצוב",
+      "file": "elementor-theme-template.md",
+      "subCat": "תגובות בפוסטים"
+    },
+    {
+      "name": "פוסטים שמשתמשים בתבנית פוסט בודד של Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "תגובות בפוסטים"
+    },
+    {
+      "name": "אפשור תגובות בפוסטים",
+      "file": "elementor-allow-comments.md",
+      "subCat": "תגובות בפוסטים"
+    },
+    {
+      "name": "הוספת תגובות לדף באמצעות וידג'ט HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "תגובות ללא התוסף"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "elementor-domain-errors.md",
+      "subCat": "הצעדים הבאים ב-Elementor"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "elementor-customize.md",
+      "subCat": "הצעדים הבאים ב-Elementor"
+    }
+  ]
+}

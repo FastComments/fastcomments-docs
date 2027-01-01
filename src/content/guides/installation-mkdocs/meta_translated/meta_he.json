@@ -1,0 +1,47 @@
+{
+  "name": "התקנת MkDocs",
+  "pageHeader": "הוספת תגובות חיות לאתרי MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: הגדרת תיקיית ה-Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "שלב 2: דריסת קטע התגובות",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "שלב 3: הוספת הסקריפט של FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "שלב 4: הפעלת תגובות בעמודים",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "הוספת תגובות לערכות הנושא mkdocs ו-readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "ערכות נושא מובנות"
+    },
+    {
+      "name": "העברה או שינוי שם של עמודים",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "הצעדים הבאים ב-MkDocs"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "הצעדים הבאים ב-MkDocs"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "mkdocs-customize.md",
+      "subCat": "הצעדים הבאים ב-MkDocs"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Softr Classic uygulamasına, statik bir sayfada veya kayıt başına bir iş parçacığı ile bir öğe detay sayfasında, Custom Code bloğu ile canlı yorumlar ekleyin.

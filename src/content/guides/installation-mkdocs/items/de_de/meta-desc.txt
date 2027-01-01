@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu einer MkDocs-Website hinzu, mit Material for MkDocs oder einem integrierten Theme, mit Unterstützung für sofortiges Laden und den Dark-Mode-Umschalter.

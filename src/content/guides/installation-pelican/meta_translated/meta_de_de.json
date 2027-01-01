@@ -1,0 +1,52 @@
+{
+  "name": "Pelican-Installation",
+  "pageHeader": "Live-Kommentierung zu Pelican-Websites hinzufügen",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Einen Template-Override-Ordner erstellen",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican-Installation"
+    },
+    {
+      "name": "Schritt 2: Das Widget zu Artikeln hinzufügen",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican-Installation"
+    },
+    {
+      "name": "Schritt 3: Vorschau und Veröffentlichung",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican-Installation"
+    },
+    {
+      "name": "Disqus-Kommentare entfernen",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican-Installation"
+    },
+    {
+      "name": "Kommentare für einen Artikel deaktivieren",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican-Optionen"
+    },
+    {
+      "name": "Slugs und Übersetzungen",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican-Optionen"
+    },
+    {
+      "name": "Kommentare zu Seiten hinzufügen",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican-Optionen"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican-Nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican-Nächste Schritte"
+    }
+  ]
+}

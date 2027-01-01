@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення beehiiv",
+  "pageHeader": "Додайте коментування в реальному часі на сайти beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Крок 1: Знайдіть свій конструктор",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "Встановлення beehiiv"
+    },
+    {
+      "name": "Крок 2: Скопіюйте код FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "Встановлення beehiiv"
+    },
+    {
+      "name": "Крок 3: Додайте код у конструкторі сайтів",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "Встановлення beehiiv"
+    },
+    {
+      "name": "Крок 3: Додайте код у розширеному конструкторі сайтів",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "Встановлення beehiiv"
+    },
+    {
+      "name": "Коментарі beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "Наступні кроки beehiiv"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "Наступні кроки beehiiv"
+    },
+    {
+      "name": "Налаштування",
+      "file": "beehiiv-customize.md",
+      "subCat": "Наступні кроки beehiiv"
+    }
+  ]
+}

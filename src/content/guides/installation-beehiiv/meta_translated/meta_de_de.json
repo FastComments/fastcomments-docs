@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv Installation",
+  "pageHeader": "Live-Kommentierung zu beehiiv-Websites hinzufügen",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Finden Sie Ihren Builder",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Schritt 2: Kopieren Sie den FastComments-Code",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Schritt 3: Fügen Sie den Code im Website-Builder hinzu",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Schritt 3: Fügen Sie den Code im erweiterten Website-Builder hinzu",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "beehiiv-Kommentare",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv Nächste Schritte"
+    },
+    {
+      "name": "Domain-Fehler",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv Nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv Nächste Schritte"
+    }
+  ]
+}

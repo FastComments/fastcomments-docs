@@ -1,0 +1,47 @@
+{
+  "name": "Εγκατάσταση Elementor",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Ιστότοπους Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Γρήγορη Εκκίνηση",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Εγκατάσταση του Πρόσθετου",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Σχόλια σε Άρθρα"
+    },
+    {
+      "name": "Άρθρα που Χρησιμοποιούν το Πρότυπο του Θέματος",
+      "file": "elementor-theme-template.md",
+      "subCat": "Σχόλια σε Άρθρα"
+    },
+    {
+      "name": "Άρθρα που Χρησιμοποιούν Πρότυπο Μεμονωμένου Άρθρου του Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Σχόλια σε Άρθρα"
+    },
+    {
+      "name": "Ενεργοποίηση Σχολίων σε Άρθρα",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Σχόλια σε Άρθρα"
+    },
+    {
+      "name": "Προσθήκη Σχολίων σε Σελίδα με το Widget HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Σχόλια Χωρίς το Πρόσθετο"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Επόμενα Βήματα Elementor"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "elementor-customize.md",
+      "subCat": "Επόμενα Βήματα Elementor"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do aplikacji Softr Classic za pomocą bloku Custom Code, na stronie statycznej lub na stronie szczegółów elementu z jednym wątkiem na rekord.

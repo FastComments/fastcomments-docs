@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux pages individuelles d'un site beehiiv avec une section HTML personnalisée ou un bloc HTML. Nécessite un plan beehiiv Pro ou Enterprise.

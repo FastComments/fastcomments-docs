@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail-Installation",
+  "pageHeader": "Live-Kommentierung zu Wagtail-Seiten hinzufügen",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Kommentarvorlage erstellen",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail-Installation"
+    },
+    {
+      "name": "Kommentare zu einer Seitenvorlage hinzufügen",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail-Installation"
+    },
+    {
+      "name": "Kommentare pro Seite ein- oder ausschalten",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail-Installation"
+    },
+    {
+      "name": "Verschobene, kopierte und übersetzte Seiten",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail-Kommentarthreads"
+    },
+    {
+      "name": "Template-Fragment-Caching",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail-Kommentarthreads"
+    },
+    {
+      "name": "Wagtail-Admin-Kommentare",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Nächste Schritte mit Wagtail"
+    },
+    {
+      "name": "Single Sign-On mit Django-Benutzern",
+      "file": "wagtail-sso.md",
+      "subCat": "Nächste Schritte mit Wagtail"
+    },
+    {
+      "name": "Domänenfehler",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Nächste Schritte mit Wagtail"
+    },
+    {
+      "name": "Anpassung",
+      "file": "wagtail-customize.md",
+      "subCat": "Nächste Schritte mit Wagtail"
+    }
+  ]
+}

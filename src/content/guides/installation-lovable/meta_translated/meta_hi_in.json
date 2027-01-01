@@ -1,0 +1,42 @@
+{
+  "name": "Lovable इंस्टॉलेशन",
+  "pageHeader": "Lovable ऐप्स में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "प्रोजेक्ट चैट से FastComments जोड़ें",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable इंस्टॉलेशन"
+    },
+    {
+      "name": "कमेंट्स कंपोनेंट जांचें",
+      "file": "lovable-component.md",
+      "subCat": "Lovable इंस्टॉलेशन"
+    },
+    {
+      "name": "कंपोनेंट को पेज में जोड़ें",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable इंस्टॉलेशन"
+    },
+    {
+      "name": "ऐप प्रकाशित करें",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable इंस्टॉलेशन"
+    },
+    {
+      "name": "यूज़र अकाउंट वाले ऐप्स",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable अगले कदम"
+    },
+    {
+      "name": "डोमेन त्रुटियां",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable अगले कदम"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable अगले कदम"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Установка MkDocs",
+  "pageHeader": "Добавление живых комментариев на сайты MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Настройка папки Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Шаг 2: Переопределение партиала комментариев",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Шаг 3: Добавление скрипта FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Шаг 4: Включение комментариев на страницах",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Добавление комментариев в темы mkdocs и readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Встроенные темы"
+    },
+    {
+      "name": "Перемещение или переименование страниц",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Следующие шаги в MkDocs"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Следующие шаги в MkDocs"
+    },
+    {
+      "name": "Настройка",
+      "file": "mkdocs-customize.md",
+      "subCat": "Следующие шаги в MkDocs"
+    }
+  ]
+}

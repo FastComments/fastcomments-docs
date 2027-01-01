@@ -1,0 +1,52 @@
+{
+  "name": "Installation de Wagtail",
+  "pageHeader": "Ajouter des commentaires en direct aux sites Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Créer le modèle de commentaires",
+      "file": "wagtail-create-include.md",
+      "subCat": "Installation de Wagtail"
+    },
+    {
+      "name": "Ajouter des commentaires à un modèle de page",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Installation de Wagtail"
+    },
+    {
+      "name": "Activer ou désactiver les commentaires par page",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Installation de Wagtail"
+    },
+    {
+      "name": "Pages déplacées, copiées et traduites",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Fils de commentaires Wagtail"
+    },
+    {
+      "name": "Mise en cache des fragments de modèle",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Fils de commentaires Wagtail"
+    },
+    {
+      "name": "Commentaires dans l'administration Wagtail",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Prochaines étapes avec Wagtail"
+    },
+    {
+      "name": "Authentification unique avec les utilisateurs Django",
+      "file": "wagtail-sso.md",
+      "subCat": "Prochaines étapes avec Wagtail"
+    },
+    {
+      "name": "Erreurs de domaine",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Prochaines étapes avec Wagtail"
+    },
+    {
+      "name": "Personnalisation",
+      "file": "wagtail-customize.md",
+      "subCat": "Prochaines étapes avec Wagtail"
+    }
+  ]
+}

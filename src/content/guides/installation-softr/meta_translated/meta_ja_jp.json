@@ -1,0 +1,47 @@
+{
+  "name": "Softr インストール",
+  "pageHeader": "Softr アプリにライブコメント機能を追加する",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "静的ページにコメントを追加する",
+      "file": "softr-static-page.md",
+      "subCat": "Softr クラシックアプリにコメントを追加する"
+    },
+    {
+      "name": "アイテム詳細ページにコメントを追加する",
+      "file": "softr-item-details.md",
+      "subCat": "Softr クラシックアプリにコメントを追加する"
+    },
+    {
+      "name": "Softr コメントブロック",
+      "file": "softr-native-comments.md",
+      "subCat": "Softr の次のステップ"
+    },
+    {
+      "name": "プレビュー、ステージング、本番環境",
+      "file": "softr-publish.md",
+      "subCat": "Softr の次のステップ"
+    },
+    {
+      "name": "シングルページアプリケーションモード",
+      "file": "softr-spa-mode.md",
+      "subCat": "Softr の次のステップ"
+    },
+    {
+      "name": "ログイン済みの Softr ユーザー",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Softr の次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "softr-domain-errors.md",
+      "subCat": "Softr の次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "softr-customize.md",
+      "subCat": "Softr の次のステップ"
+    }
+  ]
+}

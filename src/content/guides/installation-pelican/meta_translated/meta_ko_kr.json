@@ -1,0 +1,52 @@
+{
+  "name": "Pelican 설치",
+  "pageHeader": "Pelican 사이트에 실시간 댓글 추가하기",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "1단계: 템플릿 재정의 폴더 만들기",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican 설치"
+    },
+    {
+      "name": "2단계: 아티클에 위젯 추가하기",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican 설치"
+    },
+    {
+      "name": "3단계: 미리보기 및 게시",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican 설치"
+    },
+    {
+      "name": "Disqus 댓글 제거",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican 설치"
+    },
+    {
+      "name": "아티클의 댓글 끄기",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican 옵션"
+    },
+    {
+      "name": "슬러그 및 번역",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican 옵션"
+    },
+    {
+      "name": "페이지에 댓글 추가",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican 옵션"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican 다음 단계"
+    }
+  ]
+}

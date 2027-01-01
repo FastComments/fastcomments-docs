@@ -1,0 +1,1 @@
+Adicione comentários ao vivo a um site MkDocs, usando Material for MkDocs ou um tema integrado, com suporte a carregamento instantâneo e alternância de modo escuro.

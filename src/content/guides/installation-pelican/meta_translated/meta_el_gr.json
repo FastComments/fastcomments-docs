@@ -1,0 +1,52 @@
+{
+  "name": "Εγκατάσταση Pelican",
+  "pageHeader": "Προσθέστε ζωντανά σχόλια σε ιστότοπους Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Δημιουργία φακέλου παράκαμψης προτύπου",
+      "file": "pelican-step-1.md",
+      "subCat": "Εγκατάσταση Pelican"
+    },
+    {
+      "name": "Βήμα 2: Προσθήκη του widget στα άρθρα",
+      "file": "pelican-step-2.md",
+      "subCat": "Εγκατάσταση Pelican"
+    },
+    {
+      "name": "Βήμα 3: Προεπισκόπηση και δημοσίευση",
+      "file": "pelican-step-3.md",
+      "subCat": "Εγκατάσταση Pelican"
+    },
+    {
+      "name": "Αφαίρεση σχολίων Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Εγκατάσταση Pelican"
+    },
+    {
+      "name": "Απενεργοποίηση σχολίων για ένα άρθρο",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Επιλογές Pelican"
+    },
+    {
+      "name": "Slugs και μεταφράσεις",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Επιλογές Pelican"
+    },
+    {
+      "name": "Προσθήκη σχολίων σε σελίδες",
+      "file": "pelican-pages.md",
+      "subCat": "Επιλογές Pelican"
+    },
+    {
+      "name": "Σφάλματα τομέα",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Επόμενα βήματα Pelican"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "pelican-customize.md",
+      "subCat": "Επόμενα βήματα Pelican"
+    }
+  ]
+}

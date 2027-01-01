@@ -1,0 +1,42 @@
+{
+  "name": "Εγκατάσταση beehiiv",
+  "pageHeader": "Προσθέστε Ζωντανά Σχόλια σε Ιστότοπους beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Βρείτε το Builder σας",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "Εγκατάσταση beehiiv"
+    },
+    {
+      "name": "Βήμα 2: Αντιγράψτε τον Κώδικα FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "Εγκατάσταση beehiiv"
+    },
+    {
+      "name": "Βήμα 3: Προσθέστε τον Κώδικα στο Website Builder",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "Εγκατάσταση beehiiv"
+    },
+    {
+      "name": "Βήμα 3: Προσθέστε τον Κώδικα στο Προηγμένο Website Builder",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "Εγκατάσταση beehiiv"
+    },
+    {
+      "name": "Σχόλια beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "Επόμενα Βήματα beehiiv"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "Επόμενα Βήματα beehiiv"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "beehiiv-customize.md",
+      "subCat": "Επόμενα Βήματα beehiiv"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Tilføj FastComments til en Podpage-brugerdefineret side via HTML-kildevisningen. Dækker kravet om Pro-planen, kodeeditoren og kommentartråd-ID'er.

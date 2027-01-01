@@ -1,0 +1,42 @@
+{
+  "name": "Инсталиране на Podpage",
+  "pageHeader": "Добавяне на коментари на живо към персонализирани страници на Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Добавяне на коментари към персонализирана страница",
+      "file": "podpage-custom-page.md",
+      "subCat": "Инсталиране на Podpage"
+    },
+    {
+      "name": "Използване на редактора на код",
+      "file": "podpage-code-editor.md",
+      "subCat": "Инсталиране на Podpage"
+    },
+    {
+      "name": "Идентификатори на нишки с коментари",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Инсталиране на Podpage"
+    },
+    {
+      "name": "Страници с епизоди и публикации в блога",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Следващи стъпки с Podpage"
+    },
+    {
+      "name": "Вградени коментари от Disqus и Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Следващи стъпки с Podpage"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Следващи стъпки с Podpage"
+    },
+    {
+      "name": "Персонализация",
+      "file": "podpage-customize.md",
+      "subCat": "Следващи стъпки с Podpage"
+    }
+  ]
+}

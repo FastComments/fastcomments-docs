@@ -1,0 +1,47 @@
+{
+  "name": "Instalação do MkDocs",
+  "pageHeader": "Adicione Comentários ao Vivo aos Sites MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Configurar a Pasta de Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Passo 2: Sobrescrever o Partial de Comentários",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Passo 3: Adicionar o Script do FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Passo 4: Habilitar Comentários nas Páginas",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Adicionar Comentários aos Temas mkdocs e readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Temas Integrados"
+    },
+    {
+      "name": "Movendo ou Renomeando Páginas",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Próximos Passos do MkDocs"
+    },
+    {
+      "name": "Erros de Domínio",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Próximos Passos do MkDocs"
+    },
+    {
+      "name": "Personalização",
+      "file": "mkdocs-customize.md",
+      "subCat": "Próximos Passos do MkDocs"
+    }
+  ]
+}

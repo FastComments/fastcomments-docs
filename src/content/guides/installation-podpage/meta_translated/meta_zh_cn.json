@@ -1,0 +1,42 @@
+{
+  "name": "Podpage 安装",
+  "pageHeader": "为 Podpage 自定义页面添加实时评论功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "为自定义页面添加评论",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage 安装"
+    },
+    {
+      "name": "使用代码编辑器",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage 安装"
+    },
+    {
+      "name": "评论线程 ID",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage 安装"
+    },
+    {
+      "name": "单集页面和博客文章",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage 后续步骤"
+    },
+    {
+      "name": "内置的 Disqus 和 Hyvor Talk 评论",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage 后续步骤"
+    }
+  ]
+}

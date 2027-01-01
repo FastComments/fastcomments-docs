@@ -1,0 +1,42 @@
+{
+  "name": "Podpage इंस्टॉलेशन",
+  "pageHeader": "Podpage कस्टम पेजों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "कस्टम पेज में कमेंट जोड़ें",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage इंस्टॉलेशन"
+    },
+    {
+      "name": "कोड एडिटर का उपयोग करें",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage इंस्टॉलेशन"
+    },
+    {
+      "name": "कमेंट थ्रेड आईडी",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage इंस्टॉलेशन"
+    },
+    {
+      "name": "एपिसोड पेज और ब्लॉग पोस्ट",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage अगले कदम"
+    },
+    {
+      "name": "बिल्ट-इन Disqus और Hyvor Talk कमेंट्स",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage अगले कदम"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage अगले कदम"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage अगले कदम"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Namestitev Elementor",
+  "pageHeader": "Dodajte komentiranje v živo na spletna mesta Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hitri začetek",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Namestite vtičnik",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Komentarji na objavah"
+    },
+    {
+      "name": "Objave, ki uporabljajo predlogo teme",
+      "file": "elementor-theme-template.md",
+      "subCat": "Komentarji na objavah"
+    },
+    {
+      "name": "Objave, ki uporabljajo predlogo posamezne objave Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Komentarji na objavah"
+    },
+    {
+      "name": "Dovolite komentarje na objavah",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Komentarji na objavah"
+    },
+    {
+      "name": "Dodajte komentarje na stran z gradnikom HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Komentarji brez vtičnika"
+    },
+    {
+      "name": "Napake domene",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Nadaljnji koraki Elementor"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "elementor-customize.md",
+      "subCat": "Nadaljnji koraki Elementor"
+    }
+  ]
+}

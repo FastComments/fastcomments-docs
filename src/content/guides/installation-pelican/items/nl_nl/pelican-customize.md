@@ -1,0 +1,3 @@
+De styling- en configuratieopties voor de widget worden beschreven in de [Customization Documentation](/guide-customizations-and-configuration.html).
+
+Configuratieopties worden toegevoegd aan het object dat wordt doorgegeven aan `window.FastCommentsUI` in `theme_overrides/article.html`, en in `theme_overrides/page.html` als je reacties aan pagina's hebt toegevoegd. Genereer en deploy de site opnieuw na het wijzigen van een template.

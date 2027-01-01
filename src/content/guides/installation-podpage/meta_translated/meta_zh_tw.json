@@ -1,0 +1,42 @@
+{
+  "name": "Podpage 安裝",
+  "pageHeader": "為 Podpage 自訂頁面新增即時留言功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "在自訂頁面新增留言",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage 安裝"
+    },
+    {
+      "name": "使用程式碼編輯器",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage 安裝"
+    },
+    {
+      "name": "留言串 ID",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage 安裝"
+    },
+    {
+      "name": "單集頁面與網誌文章",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage 後續步驟"
+    },
+    {
+      "name": "內建 Disqus 與 Hyvor Talk 留言功能",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage 後續步驟"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage 後續步驟"
+    }
+  ]
+}

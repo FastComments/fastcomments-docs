@@ -1,0 +1,52 @@
+{
+  "name": "Document360-Installation",
+  "pageHeader": "Live-Kommentierung zu Document360-Wissensdatenbanken hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Schritt 1: Disqus oder Commento deaktivieren",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360-Installation"
+    },
+    {
+      "name": "Schritt 2: JavaScript hinzufügen",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360-Installation"
+    },
+    {
+      "name": "Schritt 3: Veröffentlichte Website prüfen",
+      "file": "document360-check-site.md",
+      "subCat": "Document360-Installation"
+    },
+    {
+      "name": "Auswählen, welche Artikel Kommentare haben",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 – Nächste Schritte"
+    },
+    {
+      "name": "Kommentarthread-IDs",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 – Nächste Schritte"
+    },
+    {
+      "name": "Private Wissensdatenbanken",
+      "file": "document360-private.md",
+      "subCat": "Document360 – Nächste Schritte"
+    },
+    {
+      "name": "Content-Security-Policy",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 – Nächste Schritte"
+    },
+    {
+      "name": "Domänenfehler",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 – Nächste Schritte"
+    },
+    {
+      "name": "Anpassung",
+      "file": "document360-customize.md",
+      "subCat": "Document360 – Nächste Schritte"
+    }
+  ]
+}

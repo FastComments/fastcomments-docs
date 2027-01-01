@@ -1,0 +1,1 @@
+Dodajte FastComments na prilagođenu stranicu Podpage putem HTML prikaza izvornog koda. Obuhvaća zahtjev Pro plana, uređivač koda i ID-jeve niti komentara.

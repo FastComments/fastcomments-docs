@@ -1,0 +1,42 @@
+{
+  "name": "Lovable Installatie",
+  "pageHeader": "Voeg Live Reacties Toe aan Lovable Apps",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Voeg FastComments Toe via de Projectchat",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable Installatie"
+    },
+    {
+      "name": "Controleer het Reactiecomponent",
+      "file": "lovable-component.md",
+      "subCat": "Lovable Installatie"
+    },
+    {
+      "name": "Voeg het Component Toe aan een Pagina",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable Installatie"
+    },
+    {
+      "name": "Publiceer de App",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable Installatie"
+    },
+    {
+      "name": "Apps met Gebruikersaccounts",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable Volgende Stappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable Volgende Stappen"
+    },
+    {
+      "name": "Aanpassingen",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable Volgende Stappen"
+    }
+  ]
+}

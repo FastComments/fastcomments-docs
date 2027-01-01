@@ -1,0 +1,42 @@
+{
+  "name": "Установка на Podpage",
+  "pageHeader": "Добавьте комментарии в реальном времени на пользовательские страницы Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Добавление комментариев на пользовательскую страницу",
+      "file": "podpage-custom-page.md",
+      "subCat": "Установка на Podpage"
+    },
+    {
+      "name": "Использование редактора кода",
+      "file": "podpage-code-editor.md",
+      "subCat": "Установка на Podpage"
+    },
+    {
+      "name": "Идентификаторы веток комментариев",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Установка на Podpage"
+    },
+    {
+      "name": "Страницы эпизодов и записи блога",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Дальнейшие шаги в Podpage"
+    },
+    {
+      "name": "Встроенные комментарии Disqus и Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Дальнейшие шаги в Podpage"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Дальнейшие шаги в Podpage"
+    },
+    {
+      "name": "Настройка",
+      "file": "podpage-customize.md",
+      "subCat": "Дальнейшие шаги в Podpage"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Wagtail-pagina's met een herbruikbare Django-template, één thread per pagina, en een optionele instelling om reacties op een pagina uit te schakelen.

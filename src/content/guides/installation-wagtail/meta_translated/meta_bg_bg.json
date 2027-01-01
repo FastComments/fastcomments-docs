@@ -1,0 +1,52 @@
+{
+  "name": "Инсталиране на Wagtail",
+  "pageHeader": "Добавяне на коментари на живо към сайтове с Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Създаване на шаблона за коментари",
+      "file": "wagtail-create-include.md",
+      "subCat": "Инсталиране на Wagtail"
+    },
+    {
+      "name": "Добавяне на коментари към шаблон на страница",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Инсталиране на Wagtail"
+    },
+    {
+      "name": "Включване и изключване на коментарите за всяка страница",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Инсталиране на Wagtail"
+    },
+    {
+      "name": "Преместени, копирани и преведени страници",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Нишки с коментари в Wagtail"
+    },
+    {
+      "name": "Кеширане на фрагменти от шаблони",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Нишки с коментари в Wagtail"
+    },
+    {
+      "name": "Коментари в администраторския панел на Wagtail",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Следващи стъпки с Wagtail"
+    },
+    {
+      "name": "Еднократно влизане с потребители на Django",
+      "file": "wagtail-sso.md",
+      "subCat": "Следващи стъпки с Wagtail"
+    },
+    {
+      "name": "Грешки в домейна",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Следващи стъпки с Wagtail"
+    },
+    {
+      "name": "Персонализация",
+      "file": "wagtail-customize.md",
+      "subCat": "Следващи стъпки с Wagtail"
+    }
+  ]
+}

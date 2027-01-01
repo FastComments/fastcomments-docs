@@ -1,0 +1,42 @@
+{
+  "name": "Lovable Installation",
+  "pageHeader": "Tilføj Live Kommentering til Lovable Apps",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Tilføj FastComments Fra Projektchatten",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable Installation"
+    },
+    {
+      "name": "Tjek Kommentar-komponenten",
+      "file": "lovable-component.md",
+      "subCat": "Lovable Installation"
+    },
+    {
+      "name": "Tilføj Komponenten til en Side",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable Installation"
+    },
+    {
+      "name": "Udgiv Appen",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable Installation"
+    },
+    {
+      "name": "Apps med Brugerkonti",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable Næste Skridt"
+    },
+    {
+      "name": "Domænefejl",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable Næste Skridt"
+    },
+    {
+      "name": "Tilpasning",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable Næste Skridt"
+    }
+  ]
+}

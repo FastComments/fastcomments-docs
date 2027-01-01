@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do artykułów w Document360 za pomocą niestandardowego JavaScript. Każdy artykuł ma własny wątek, w tym gdy czytelnicy nawigują bez przeładowania strony.

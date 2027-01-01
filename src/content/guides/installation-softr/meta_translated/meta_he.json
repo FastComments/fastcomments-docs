@@ -1,0 +1,47 @@
+{
+  "name": "התקנת Softr",
+  "pageHeader": "הוספת תגובות בזמן אמת לאפליקציות Softr",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "הוספת תגובות לדף סטטי",
+      "file": "softr-static-page.md",
+      "subCat": "הוספת תגובות לאפליקציית Softr Classic"
+    },
+    {
+      "name": "הוספת תגובות לדף פרטי פריט",
+      "file": "softr-item-details.md",
+      "subCat": "הוספת תגובות לאפליקציית Softr Classic"
+    },
+    {
+      "name": "בלוק תגובות של Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "השלבים הבאים ב-Softr"
+    },
+    {
+      "name": "תצוגה מקדימה, סטייג'ינג ולייב",
+      "file": "softr-publish.md",
+      "subCat": "השלבים הבאים ב-Softr"
+    },
+    {
+      "name": "מצב אפליקציית עמוד יחיד",
+      "file": "softr-spa-mode.md",
+      "subCat": "השלבים הבאים ב-Softr"
+    },
+    {
+      "name": "משתמשי Softr מחוברים",
+      "file": "softr-logged-in-users.md",
+      "subCat": "השלבים הבאים ב-Softr"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "softr-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Softr"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "softr-customize.md",
+      "subCat": "השלבים הבאים ב-Softr"
+    }
+  ]
+}

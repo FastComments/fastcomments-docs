@@ -1,0 +1,47 @@
+{
+  "name": "MkDocsのインストール",
+  "pageHeader": "MkDocsサイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ1: オーバーライドフォルダの設定",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "ステップ2: コメント部分のオーバーライド",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "ステップ3: FastCommentsスクリプトの追加",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "ステップ4: ページでコメントを有効にする",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "mkdocsテーマとreadthedocsテーマにコメントを追加する",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "組み込みテーマ"
+    },
+    {
+      "name": "ページの移動または名前変更",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocsの次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocsの次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocsの次のステップ"
+    }
+  ]
+}

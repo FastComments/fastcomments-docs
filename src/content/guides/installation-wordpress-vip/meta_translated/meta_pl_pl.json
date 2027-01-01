@@ -1,0 +1,57 @@
+{
+  "name": "Instalacja WordPress VIP",
+  "pageHeader": "Dodaj komentarze na żywo do witryn WordPress na WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Dodaj wtyczkę do repozytorium",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "Instalacja WordPress VIP"
+    },
+    {
+      "name": "Aktywuj wtyczkę",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "Instalacja WordPress VIP"
+    },
+    {
+      "name": "Uruchom konfigurację",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "Instalacja WordPress VIP"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "Instalacja WordPress VIP"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "Instalacja WordPress VIP"
+    },
+    {
+      "name": "Środowiska i synchronizacja danych",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "Platforma WordPress VIP"
+    },
+    {
+      "name": "Pamięć podręczna stron",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "Platforma WordPress VIP"
+    },
+    {
+      "name": "Cron Control i synchronizacja komentarzy",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "Platforma WordPress VIP"
+    },
+    {
+      "name": "Aktualizacja i usuwanie wtyczki",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "Platforma WordPress VIP"
+    }
+  ]
+}

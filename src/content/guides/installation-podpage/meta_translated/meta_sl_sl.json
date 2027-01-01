@@ -1,0 +1,42 @@
+{
+  "name": "Namestitev na Podpage",
+  "pageHeader": "Dodajanje komentarjev v živo na straneh po meri Podpage",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Dodajanje komentarjev na stran po meri",
+      "file": "podpage-custom-page.md",
+      "subCat": "Namestitev na Podpage"
+    },
+    {
+      "name": "Uporaba urejevalnika kode",
+      "file": "podpage-code-editor.md",
+      "subCat": "Namestitev na Podpage"
+    },
+    {
+      "name": "ID-ji niti komentarjev",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Namestitev na Podpage"
+    },
+    {
+      "name": "Strani epizod in objave na blogu",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Nadaljnji koraki za Podpage"
+    },
+    {
+      "name": "Vgrajeni komentarji Disqus in Hyvor Talk",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Nadaljnji koraki za Podpage"
+    },
+    {
+      "name": "Napake domene",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Nadaljnji koraki za Podpage"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "podpage-customize.md",
+      "subCat": "Nadaljnji koraki za Podpage"
+    }
+  ]
+}

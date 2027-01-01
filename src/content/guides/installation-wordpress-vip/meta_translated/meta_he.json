@@ -1,0 +1,57 @@
+{
+  "name": "התקנת WordPress VIP",
+  "pageHeader": "הוספת תגובות חיות לאתרי WordPress ב-WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "התחלה מהירה",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "הוספת התוסף למאגר",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "התקנת WordPress VIP"
+    },
+    {
+      "name": "הפעלת התוסף",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "התקנת WordPress VIP"
+    },
+    {
+      "name": "הרצת ההתקנה",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "התקנת WordPress VIP"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "התקנת WordPress VIP"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "התקנת WordPress VIP"
+    },
+    {
+      "name": "סביבות וסנכרון נתונים",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "פלטפורמת WordPress VIP"
+    },
+    {
+      "name": "מטמון עמודים",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "פלטפורמת WordPress VIP"
+    },
+    {
+      "name": "בקרת Cron וסנכרון תגובות",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "פלטפורמת WordPress VIP"
+    },
+    {
+      "name": "עדכון והסרת התוסף",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "פלטפורמת WordPress VIP"
+    }
+  ]
+}

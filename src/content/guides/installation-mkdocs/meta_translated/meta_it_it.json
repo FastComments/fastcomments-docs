@@ -1,0 +1,47 @@
+{
+  "name": "Installazione di MkDocs",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Configura la cartella Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Passo 2: Sovrascrivi il partial dei commenti",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Passo 3: Aggiungi lo script di FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Passo 4: Abilita i commenti sulle pagine",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Aggiungi commenti ai temi mkdocs e readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Temi integrati"
+    },
+    {
+      "name": "Spostare o rinominare le pagine",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Prossimi passi con MkDocs"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Prossimi passi con MkDocs"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "mkdocs-customize.md",
+      "subCat": "Prossimi passi con MkDocs"
+    }
+  ]
+}

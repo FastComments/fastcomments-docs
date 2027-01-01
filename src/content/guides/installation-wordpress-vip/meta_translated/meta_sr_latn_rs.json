@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP instalacija",
+  "pageHeader": "Dodavanje uživo komentara na WordPress sajtove na WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Brzi početak",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Dodavanje dodatka u repozitorijum",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP instalacija"
+    },
+    {
+      "name": "Aktiviranje dodatka",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP instalacija"
+    },
+    {
+      "name": "Pokretanje podešavanja",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP instalacija"
+    },
+    {
+      "name": "Greške sa domenom",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP instalacija"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP instalacija"
+    },
+    {
+      "name": "Okruženja i sinhronizacija podataka",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP platforma"
+    },
+    {
+      "name": "Keš stranica",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP platforma"
+    },
+    {
+      "name": "Cron kontrola i sinhronizacija komentara",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP platforma"
+    },
+    {
+      "name": "Ažuriranje i uklanjanje dodatka",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP platforma"
+    }
+  ]
+}

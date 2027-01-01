@@ -1,0 +1,47 @@
+{
+  "name": "Elementor 安裝",
+  "pageHeader": "為 Elementor 網站新增即時留言功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "快速入門",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "安裝外掛",
+      "file": "elementor-install-plugin.md",
+      "subCat": "文章留言"
+    },
+    {
+      "name": "使用佈景主題範本的文章",
+      "file": "elementor-theme-template.md",
+      "subCat": "文章留言"
+    },
+    {
+      "name": "使用 Elementor 單篇文章範本的文章",
+      "file": "elementor-single-post-template.md",
+      "subCat": "文章留言"
+    },
+    {
+      "name": "允許文章留言",
+      "file": "elementor-allow-comments.md",
+      "subCat": "文章留言"
+    },
+    {
+      "name": "使用 HTML 小工具新增留言至頁面",
+      "file": "elementor-html-widget.md",
+      "subCat": "不使用外掛的留言"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor 後續步驟"
+    },
+    {
+      "name": "自訂設定",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor 後續步驟"
+    }
+  ]
+}

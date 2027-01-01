@@ -1,0 +1,42 @@
+{
+  "name": "Instalación de beehiiv",
+  "pageHeader": "Añade comentarios en vivo a los sitios web de beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Paso 1: Encuentra tu constructor",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "Instalación de beehiiv"
+    },
+    {
+      "name": "Paso 2: Copia el código de FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "Instalación de beehiiv"
+    },
+    {
+      "name": "Paso 3: Añade el código en el constructor de sitios web",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "Instalación de beehiiv"
+    },
+    {
+      "name": "Paso 3: Añade el código en el constructor avanzado de sitios web",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "Instalación de beehiiv"
+    },
+    {
+      "name": "Comentarios de beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "Siguientes pasos de beehiiv"
+    },
+    {
+      "name": "Errores de dominio",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "Siguientes pasos de beehiiv"
+    },
+    {
+      "name": "Personalización",
+      "file": "beehiiv-customize.md",
+      "subCat": "Siguientes pasos de beehiiv"
+    }
+  ]
+}

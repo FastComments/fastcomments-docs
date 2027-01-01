@@ -1,0 +1,5 @@
+U WordPress admin panelu idite na `Plugins > Add Plugin`, pretražite `FastComments`, kliknite `Install Now`, a zatim `Activate`. Kliknite `FastComments` u admin meniju i završite podešavanje, koje povezuje sajt sa vašim FastComments nalogom i može da učita postojeće WordPress komentare sajta. Podešavanje, moderacija, notifikacije i SSO su opisani u [WordPress vodiču](/guide-installation-wordpress.html).
+
+Kada je podešavanje završeno, plugin zamenjuje izlaz WordPress šablona za komente FastComments vidžetom. Ovo važi za svako mesto koje prikazuje šablon za komente, uključujući šablon objava teme i Elementor-ov Post Comments vidžet. FastComments kod se ne dodaje u Elementor.
+
+Svaka objava ima svoju nit komentara, identifikovanu WordPress ID-om objave. Prelazak između šablona teme i Elementor šablona, ili promena URL-a objave, ne menja nit.

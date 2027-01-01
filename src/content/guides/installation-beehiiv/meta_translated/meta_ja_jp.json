@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv インストール",
+  "pageHeader": "beehiiv ウェブサイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "ステップ 1: ビルダーを見つける",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv インストール"
+    },
+    {
+      "name": "ステップ 2: FastComments コードをコピーする",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv インストール"
+    },
+    {
+      "name": "ステップ 3: ウェブサイトビルダーにコードを追加する",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv インストール"
+    },
+    {
+      "name": "ステップ 3: 高度なウェブサイトビルダーにコードを追加する",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv インストール"
+    },
+    {
+      "name": "beehiiv コメント",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv 次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv 次のステップ"
+    }
+  ]
+}

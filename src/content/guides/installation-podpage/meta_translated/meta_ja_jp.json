@@ -1,0 +1,42 @@
+{
+  "name": "Podpageのインストール",
+  "pageHeader": "Podpageカスタムページにライブコメント機能を追加する",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "カスタムページにコメントを追加する",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpageのインストール"
+    },
+    {
+      "name": "コードエディタを使用する",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpageのインストール"
+    },
+    {
+      "name": "コメントスレッドID",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpageのインストール"
+    },
+    {
+      "name": "エピソードページとブログ投稿",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpageの次のステップ"
+    },
+    {
+      "name": "内蔵のDisqusおよびHyvor Talkコメント",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpageの次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpageの次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "podpage-customize.md",
+      "subCat": "Podpageの次のステップ"
+    }
+  ]
+}

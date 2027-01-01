@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP 安裝指南",
+  "pageHeader": "在 WordPress VIP 的 WordPress 網站上新增即時留言功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "快速入門",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "將外掛新增至儲存庫",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP 安裝"
+    },
+    {
+      "name": "啟用外掛",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP 安裝"
+    },
+    {
+      "name": "執行設定",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP 安裝"
+    },
+    {
+      "name": "網域錯誤",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP 安裝"
+    },
+    {
+      "name": "自訂設定",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP 安裝"
+    },
+    {
+      "name": "環境與資料同步",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP 平台"
+    },
+    {
+      "name": "頁面快取",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP 平台"
+    },
+    {
+      "name": "Cron 控制與留言同步",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP 平台"
+    },
+    {
+      "name": "更新與移除外掛",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP 平台"
+    }
+  ]
+}

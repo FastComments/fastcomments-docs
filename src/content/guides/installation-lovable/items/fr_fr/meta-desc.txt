@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à une application Lovable avec le package React FastComments : le prompt à utiliser, le composant à vérifier et les domaines à autoriser.

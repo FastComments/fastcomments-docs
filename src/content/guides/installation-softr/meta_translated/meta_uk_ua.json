@@ -1,0 +1,47 @@
+{
+  "name": "Встановлення Softr",
+  "pageHeader": "Додайте коментування в реальному часі до застосунків Softr",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Додайте коментарі до статичної сторінки",
+      "file": "softr-static-page.md",
+      "subCat": "Додайте коментарі до застосунку Softr Classic"
+    },
+    {
+      "name": "Додайте коментарі до сторінки деталей елемента",
+      "file": "softr-item-details.md",
+      "subCat": "Додайте коментарі до застосунку Softr Classic"
+    },
+    {
+      "name": "Блок коментарів Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "Наступні кроки Softr"
+    },
+    {
+      "name": "Попередній перегляд, тестування та робоча версія",
+      "file": "softr-publish.md",
+      "subCat": "Наступні кроки Softr"
+    },
+    {
+      "name": "Режим односторінкового застосунку",
+      "file": "softr-spa-mode.md",
+      "subCat": "Наступні кроки Softr"
+    },
+    {
+      "name": "Авторизовані користувачі Softr",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Наступні кроки Softr"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "softr-domain-errors.md",
+      "subCat": "Наступні кроки Softr"
+    },
+    {
+      "name": "Налаштування",
+      "file": "softr-customize.md",
+      "subCat": "Наступні кроки Softr"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Aggiungi commenti live agli articoli di Document360 con JavaScript personalizzato. Ogni articolo ha il proprio thread, anche quando i lettori navigano senza un ricaricamento della pagina.

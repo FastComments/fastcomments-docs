@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux pages Wagtail avec un modèle Django réutilisable, un fil de discussion par page, et un paramètre optionnel pour désactiver les commentaires sur une page.

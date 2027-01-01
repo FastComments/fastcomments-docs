@@ -1,0 +1,1 @@
+Dodajte komentare uživo na pojedinačne stranice beehiiv web stranice pomoću prilagođenog HTML odjeljka ili HTML bloka. Zahtijeva beehiiv Pro ili Enterprise plan.

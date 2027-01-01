@@ -1,0 +1,1 @@
+Namestite vtičnik FastComments na WordPress VIP: prenesite ga z git, aktivirajte v kodi in konfigurirajte okolja, predpomnilnik strani ter cron sinhronizacijo.

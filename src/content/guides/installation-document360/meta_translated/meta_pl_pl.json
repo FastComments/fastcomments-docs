@@ -1,0 +1,52 @@
+{
+  "name": "Instalacja Document360",
+  "pageHeader": "Dodaj komentarze na żywo do baz wiedzy Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Wyłącz Disqus lub Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Instalacja Document360"
+    },
+    {
+      "name": "Krok 2: Dodaj kod JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Instalacja Document360"
+    },
+    {
+      "name": "Krok 3: Sprawdź opublikowaną witrynę",
+      "file": "document360-check-site.md",
+      "subCat": "Instalacja Document360"
+    },
+    {
+      "name": "Wybierz, które artykuły mają komentarze",
+      "file": "document360-choose-articles.md",
+      "subCat": "Kolejne kroki Document360"
+    },
+    {
+      "name": "Identyfikatory wątków komentarzy",
+      "file": "document360-thread-ids.md",
+      "subCat": "Kolejne kroki Document360"
+    },
+    {
+      "name": "Prywatne bazy wiedzy",
+      "file": "document360-private.md",
+      "subCat": "Kolejne kroki Document360"
+    },
+    {
+      "name": "Polityka bezpieczeństwa treści",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Kolejne kroki Document360"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "document360-domain-errors.md",
+      "subCat": "Kolejne kroki Document360"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "document360-customize.md",
+      "subCat": "Kolejne kroki Document360"
+    }
+  ]
+}

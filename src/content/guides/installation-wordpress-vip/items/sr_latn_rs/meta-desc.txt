@@ -1,0 +1,1 @@
+Instalirajte FastComments dodatak na WordPress VIP: pošaljite ga preko git-a, aktivirajte ga u kodu i konfigurišite okruženja, keš stranica i cron sinhronizaciju.

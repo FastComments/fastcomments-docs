@@ -1,0 +1,47 @@
+{
+  "name": "Elementor 安装",
+  "pageHeader": "为 Elementor 网站添加实时评论功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "快速入门",
+      "file": "elementor-quick-start.md",
+      "subCat": "简明摘要"
+    },
+    {
+      "name": "安装插件",
+      "file": "elementor-install-plugin.md",
+      "subCat": "文章评论"
+    },
+    {
+      "name": "使用主题模板的文章",
+      "file": "elementor-theme-template.md",
+      "subCat": "文章评论"
+    },
+    {
+      "name": "使用 Elementor 单篇文章模板的文章",
+      "file": "elementor-single-post-template.md",
+      "subCat": "文章评论"
+    },
+    {
+      "name": "允许文章评论",
+      "file": "elementor-allow-comments.md",
+      "subCat": "文章评论"
+    },
+    {
+      "name": "使用 HTML 小部件为页面添加评论",
+      "file": "elementor-html-widget.md",
+      "subCat": "无需插件的评论"
+    },
+    {
+      "name": "域名错误",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor 后续步骤"
+    }
+  ]
+}

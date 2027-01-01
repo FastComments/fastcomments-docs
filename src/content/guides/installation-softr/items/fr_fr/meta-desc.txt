@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct à une application Softr Classic avec le bloc Custom Code, sur une page statique ou sur une page de détails d'élément avec un fil de discussion par enregistrement.

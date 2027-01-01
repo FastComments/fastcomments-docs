@@ -1,0 +1,47 @@
+{
+  "name": "Instalacja Elementor",
+  "pageHeader": "Dodaj komentarze na żywo do witryn Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Szybki start",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Zainstaluj wtyczkę",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Komentarze we wpisach"
+    },
+    {
+      "name": "Wpisy korzystające z szablonu motywu",
+      "file": "elementor-theme-template.md",
+      "subCat": "Komentarze we wpisach"
+    },
+    {
+      "name": "Wpisy korzystające z szablonu pojedynczego wpisu Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Komentarze we wpisach"
+    },
+    {
+      "name": "Zezwól na komentarze we wpisach",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Komentarze we wpisach"
+    },
+    {
+      "name": "Dodaj komentarze do strony za pomocą widżetu HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Komentarze bez wtyczki"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Kolejne kroki w Elementor"
+    },
+    {
+      "name": "Dostosowanie",
+      "file": "elementor-customize.md",
+      "subCat": "Kolejne kroki w Elementor"
+    }
+  ]
+}

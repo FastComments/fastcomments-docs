@@ -1,0 +1,1 @@
+Dodajte live komentare Lovable aplikaciji pomoću FastComments React paketa: prompt koji treba koristiti, komponentu koju treba proveriti i domene koje treba dozvoliti.

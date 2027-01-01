@@ -1,0 +1,47 @@
+{
+  "name": "Εγκατάσταση MkDocs",
+  "pageHeader": "Προσθήκη Ζωντανού Σχολιασμού σε Ιστότοπους MkDocs",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Βήμα 1: Διαμόρφωση του Φακέλου Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Βήμα 2: Παράκαμψη του Comments Partial",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Βήμα 3: Προσθήκη του Σεναρίου FastComments",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Βήμα 4: Ενεργοποίηση Σχολίων στις Σελίδες",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Προσθήκη Σχολίων στα Θέματα mkdocs και readthedocs",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Ενσωματωμένα Θέματα"
+    },
+    {
+      "name": "Μετακίνηση ή Μετονομασία Σελίδων",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "Επόμενα Βήματα MkDocs"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "Επόμενα Βήματα MkDocs"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "mkdocs-customize.md",
+      "subCat": "Επόμενα Βήματα MkDocs"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Pelican インストール",
+  "pageHeader": "Pelican サイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "ステップ 1: テンプレートオーバーライドフォルダを作成する",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican インストール"
+    },
+    {
+      "name": "ステップ 2: 記事にウィジェットを追加する",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican インストール"
+    },
+    {
+      "name": "ステップ 3: プレビューして公開する",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican インストール"
+    },
+    {
+      "name": "Disqus コメントを削除する",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican インストール"
+    },
+    {
+      "name": "記事のコメントをオフにする",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican オプション"
+    },
+    {
+      "name": "スラッグと翻訳",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican オプション"
+    },
+    {
+      "name": "ページにコメントを追加する",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican オプション"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican 次のステップ"
+    }
+  ]
+}

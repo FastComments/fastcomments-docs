@@ -1,0 +1,1 @@
+Dodaj komentarze na żywo do artykułów Pelican za pomocą nadpisania szablonu, które pozostawia zainstalowany motyw bez zmian i daje każdemu artykułowi własny wątek.

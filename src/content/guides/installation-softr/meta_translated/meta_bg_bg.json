@@ -1,0 +1,47 @@
+{
+  "name": "Инсталация на Softr",
+  "pageHeader": "Добавяне на коментари на живо към Softr приложения",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Добавяне на коментари към статична страница",
+      "file": "softr-static-page.md",
+      "subCat": "Добавяне на коментари към Softr Classic приложение"
+    },
+    {
+      "name": "Добавяне на коментари към страница с детайли на елемент",
+      "file": "softr-item-details.md",
+      "subCat": "Добавяне на коментари към Softr Classic приложение"
+    },
+    {
+      "name": "Блок за коментари на Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "Следващи стъпки за Softr"
+    },
+    {
+      "name": "Преглед, тестова и жива версия",
+      "file": "softr-publish.md",
+      "subCat": "Следващи стъпки за Softr"
+    },
+    {
+      "name": "Режим на едностранично приложение",
+      "file": "softr-spa-mode.md",
+      "subCat": "Следващи стъпки за Softr"
+    },
+    {
+      "name": "Влезли Softr потребители",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Следващи стъпки за Softr"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "softr-domain-errors.md",
+      "subCat": "Следващи стъпки за Softr"
+    },
+    {
+      "name": "Персонализация",
+      "file": "softr-customize.md",
+      "subCat": "Следващи стъпки за Softr"
+    }
+  ]
+}

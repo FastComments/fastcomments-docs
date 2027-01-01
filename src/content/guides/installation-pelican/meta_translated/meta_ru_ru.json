@@ -1,0 +1,52 @@
+{
+  "name": "Установка Pelican",
+  "pageHeader": "Добавьте живые комментарии на сайты Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Шаг 1: Создайте папку переопределения шаблонов",
+      "file": "pelican-step-1.md",
+      "subCat": "Установка Pelican"
+    },
+    {
+      "name": "Шаг 2: Добавьте виджет в статьи",
+      "file": "pelican-step-2.md",
+      "subCat": "Установка Pelican"
+    },
+    {
+      "name": "Шаг 3: Предпросмотр и публикация",
+      "file": "pelican-step-3.md",
+      "subCat": "Установка Pelican"
+    },
+    {
+      "name": "Удаление комментариев Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Установка Pelican"
+    },
+    {
+      "name": "Отключение комментариев для статьи",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Настройки Pelican"
+    },
+    {
+      "name": "Слаги и переводы",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Настройки Pelican"
+    },
+    {
+      "name": "Добавление комментариев на страницы",
+      "file": "pelican-pages.md",
+      "subCat": "Настройки Pelican"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Дальнейшие шаги с Pelican"
+    },
+    {
+      "name": "Настройка",
+      "file": "pelican-customize.md",
+      "subCat": "Дальнейшие шаги с Pelican"
+    }
+  ]
+}

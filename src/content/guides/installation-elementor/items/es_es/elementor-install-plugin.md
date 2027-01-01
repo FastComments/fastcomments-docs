@@ -1,0 +1,5 @@
+En el administrador de WordPress, ve a `Plugins > Add Plugin`, busca `FastComments`, haz clic en `Install Now` y luego en `Activate`. Haz clic en `FastComments` en el menú de administración y completa la configuración, que conecta el sitio con tu cuenta de FastComments y puede subir los comentarios existentes de WordPress del sitio. La configuración, la moderación, las notificaciones y el SSO se describen en la [guía de WordPress](/guide-installation-wordpress.html).
+
+Una vez completada la configuración, el plugin reemplaza la salida de la plantilla de comentarios de WordPress con el widget de FastComments. Esto aplica a todos los lugares que muestran la plantilla de comentarios, incluida la plantilla de entradas del tema y el widget Post Comments de Elementor. No se añade código de FastComments en Elementor.
+
+Cada entrada tiene su propio hilo de comentarios, identificado por el ID de la entrada de WordPress. Cambiar entre la plantilla del tema y una plantilla de Elementor, o cambiar la URL de la entrada, no cambia el hilo.

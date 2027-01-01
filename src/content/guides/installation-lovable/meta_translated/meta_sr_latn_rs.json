@@ -1,0 +1,42 @@
+{
+  "name": "Lovable Instalacija",
+  "pageHeader": "Dodajte komentarisanje u realnom vremenu Lovable aplikacijama",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Dodajte FastComments iz razgovora projekta",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable Instalacija"
+    },
+    {
+      "name": "Proverite komponentu komentara",
+      "file": "lovable-component.md",
+      "subCat": "Lovable Instalacija"
+    },
+    {
+      "name": "Dodajte komponentu na stranicu",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable Instalacija"
+    },
+    {
+      "name": "Objavite aplikaciju",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable Instalacija"
+    },
+    {
+      "name": "Aplikacije sa korisničkim nalozima",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable Sledeći koraci"
+    },
+    {
+      "name": "Greške domena",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable Sledeći koraci"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable Sledeći koraci"
+    }
+  ]
+}

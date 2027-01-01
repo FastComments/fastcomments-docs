@@ -1,0 +1,42 @@
+{
+  "name": "Podpage Kurulumu",
+  "pageHeader": "Podpage Özel Sayfalarına Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Özel Bir Sayfaya Yorum Ekleme",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage Kurulumu"
+    },
+    {
+      "name": "Kod Düzenleyicisini Kullanma",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage Kurulumu"
+    },
+    {
+      "name": "Yorum Konusu Kimlikleri",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage Kurulumu"
+    },
+    {
+      "name": "Bölüm Sayfaları ve Blog Yazıları",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage Sonraki Adımlar"
+    },
+    {
+      "name": "Yerleşik Disqus ve Hyvor Talk Yorumları",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage Sonraki Adımlar"
+    }
+  ]
+}

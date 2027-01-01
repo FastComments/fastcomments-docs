@@ -1,0 +1,1 @@
+Voeg live reacties toe aan een Softr Classic app met het Custom Code blok, op een statische pagina of op een item detailspagina met één thread per record.

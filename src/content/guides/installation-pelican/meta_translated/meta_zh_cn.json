@@ -1,0 +1,52 @@
+{
+  "name": "Pelican 安装",
+  "pageHeader": "为 Pelican 网站添加实时评论功能",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "第 1 步：创建模板覆盖文件夹",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican 安装"
+    },
+    {
+      "name": "第 2 步：将组件添加到文章",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican 安装"
+    },
+    {
+      "name": "第 3 步：预览并发布",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican 安装"
+    },
+    {
+      "name": "移除 Disqus 评论",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican 安装"
+    },
+    {
+      "name": "为文章关闭评论",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican 选项"
+    },
+    {
+      "name": "别名（Slug）与翻译",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican 选项"
+    },
+    {
+      "name": "为页面添加评论",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican 选项"
+    },
+    {
+      "name": "域名错误",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican 后续步骤"
+    }
+  ]
+}

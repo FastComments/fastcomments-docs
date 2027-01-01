@@ -1,0 +1,42 @@
+{
+  "name": "Инсталација Podpage странице",
+  "pageHeader": "Додајте коментарисање уживо на прилагођене Podpage странице",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Додавање коментара на прилагођену страницу",
+      "file": "podpage-custom-page.md",
+      "subCat": "Инсталација Podpage странице"
+    },
+    {
+      "name": "Коришћење уређивача кода",
+      "file": "podpage-code-editor.md",
+      "subCat": "Инсталација Podpage странице"
+    },
+    {
+      "name": "ИД-ови нит коментара",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Инсталација Podpage странице"
+    },
+    {
+      "name": "Странице епизода и блог постови",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage следећи кораци"
+    },
+    {
+      "name": "Уграђени Disqus и Hyvor Talk коментари",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage следећи кораци"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage следећи кораци"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage следећи кораци"
+    }
+  ]
+}

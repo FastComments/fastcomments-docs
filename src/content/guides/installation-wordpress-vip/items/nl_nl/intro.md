@@ -1,0 +1,7 @@
+Deze handleiding behandelt het installeren van de FastComments WordPress-plugin op een site gehost op WordPress VIP: het toevoegen van de plugin aan de GitHub-repository van de applicatie, het activeren ervan en het verbinden van de site met FastComments. De laatste secties behandelen de onderdelen van het WordPress VIP-platform die invloed hebben op de plugin: niet-productieomgevingen en datasynchronisatie, de page cache en Cron Control.
+
+Reacties op een WordPress VIP-site worden afgehandeld door het WordPress-commentsysteem of door een geïnstalleerde comment-plugin. De FastComments-plugin vervangt het commentaargedeelte van het thema door de FastComments-widget. Moderatie, notificaties en SSO werken op dezelfde manier als op elke WordPress-site en zijn gedocumenteerd in de [WordPress-handleiding](/guide-installation-wordpress.html).
+
+WordPress VIP onderhoudt geen lijst met vooraf goedgekeurde plugins van derden. De documentatie beschrijft hoe je een plugin kunt evalueren voordat je deze aan een applicatie toevoegt ([Plugins van derden](https://docs.wpvip.com/plugins/third-party-plugins/)).
+
+Voor deze handleiding is een FastComments-account vereist. [Je kunt hier een account aanmaken.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail インストール",
+  "pageHeader": "Wagtail サイトにライブコメント機能を追加する",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "コメントテンプレートの作成",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail インストール"
+    },
+    {
+      "name": "ページテンプレートへのコメント追加",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail インストール"
+    },
+    {
+      "name": "ページごとのコメントの有効化・無効化",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail インストール"
+    },
+    {
+      "name": "移動・コピー・翻訳されたページ",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail コメントスレッド"
+    },
+    {
+      "name": "テンプレートフラグメントキャッシング",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail コメントスレッド"
+    },
+    {
+      "name": "Wagtail 管理画面のコメント",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail 次のステップ"
+    },
+    {
+      "name": "Django ユーザーとのシングルサインオン",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail 次のステップ"
+    },
+    {
+      "name": "ドメインエラー",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail 次のステップ"
+    },
+    {
+      "name": "カスタマイズ",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail 次のステップ"
+    }
+  ]
+}

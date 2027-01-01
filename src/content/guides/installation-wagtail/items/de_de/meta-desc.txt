@@ -1,0 +1,1 @@
+Fügen Sie Wagtail-Seiten Live-Kommentare mit einer wiederverwendbaren Django-Vorlage hinzu, einem Thread pro Seite und einer optionalen Einstellung, um Kommentare auf einer Seite zu deaktivieren.

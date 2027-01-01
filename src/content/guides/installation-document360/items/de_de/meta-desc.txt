@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu Document360-Artikeln mit benutzerdefiniertem JavaScript hinzu. Jeder Artikel erhält seinen eigenen Thread, auch wenn Leser ohne Seitenneuladen navigieren.

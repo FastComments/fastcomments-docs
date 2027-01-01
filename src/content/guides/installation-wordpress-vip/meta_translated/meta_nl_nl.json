@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP-installatie",
+  "pageHeader": "Live reacties toevoegen aan WordPress-sites op WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Snelle start",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Plugin toevoegen aan de repository",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP-installatie"
+    },
+    {
+      "name": "Plugin activeren",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP-installatie"
+    },
+    {
+      "name": "De installatie uitvoeren",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP-installatie"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP-installatie"
+    },
+    {
+      "name": "Aanpassingen",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP-installatie"
+    },
+    {
+      "name": "Omgevingen en datasynchronisatie",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP-platform"
+    },
+    {
+      "name": "Paginacache",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP-platform"
+    },
+    {
+      "name": "Cron Control en reactiesynchronisatie",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP-platform"
+    },
+    {
+      "name": "De plugin bijwerken en verwijderen",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP-platform"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Instalacja Pelican",
+  "pageHeader": "Dodaj komentarze na żywo do witryn Pelican",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Krok 1: Utwórz folder nadpisań szablonów",
+      "file": "pelican-step-1.md",
+      "subCat": "Instalacja Pelican"
+    },
+    {
+      "name": "Krok 2: Dodaj widżet do artykułów",
+      "file": "pelican-step-2.md",
+      "subCat": "Instalacja Pelican"
+    },
+    {
+      "name": "Krok 3: Podgląd i publikacja",
+      "file": "pelican-step-3.md",
+      "subCat": "Instalacja Pelican"
+    },
+    {
+      "name": "Usuwanie komentarzy Disqus",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Instalacja Pelican"
+    },
+    {
+      "name": "Wyłączanie komentarzy dla artykułu",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Opcje Pelican"
+    },
+    {
+      "name": "Slug i tłumaczenia",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Opcje Pelican"
+    },
+    {
+      "name": "Dodawanie komentarzy do stron",
+      "file": "pelican-pages.md",
+      "subCat": "Opcje Pelican"
+    },
+    {
+      "name": "Błędy domeny",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Kolejne kroki Pelican"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "pelican-customize.md",
+      "subCat": "Kolejne kroki Pelican"
+    }
+  ]
+}

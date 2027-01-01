@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP Kurulumu",
+  "pageHeader": "WordPress VIP Üzerindeki WordPress Sitelerine Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hızlı Başlangıç",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Eklentiyi Depoya Ekleme",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP Kurulumu"
+    },
+    {
+      "name": "Eklentiyi Etkinleştirme",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP Kurulumu"
+    },
+    {
+      "name": "Kurulumu Çalıştırma",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP Kurulumu"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP Kurulumu"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP Kurulumu"
+    },
+    {
+      "name": "Ortamlar ve Veri Senkronizasyonu",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP Platformu"
+    },
+    {
+      "name": "Sayfa Önbelleği",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP Platformu"
+    },
+    {
+      "name": "Cron Kontrolü ve Yorum Senkronizasyonu",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP Platformu"
+    },
+    {
+      "name": "Eklentiyi Güncelleme ve Kaldırma",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP Platformu"
+    }
+  ]
+}

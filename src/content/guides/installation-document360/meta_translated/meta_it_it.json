@@ -1,0 +1,52 @@
+{
+  "name": "Installazione di Document360",
+  "pageHeader": "Aggiungi commenti in tempo reale alle Knowledge Base di Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Passo 1: Disattiva Disqus o Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Installazione di Document360"
+    },
+    {
+      "name": "Passo 2: Aggiungi il JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Installazione di Document360"
+    },
+    {
+      "name": "Passo 3: Controlla il sito pubblicato",
+      "file": "document360-check-site.md",
+      "subCat": "Installazione di Document360"
+    },
+    {
+      "name": "Scegli quali articoli hanno i commenti",
+      "file": "document360-choose-articles.md",
+      "subCat": "Prossimi passi con Document360"
+    },
+    {
+      "name": "ID dei thread di commento",
+      "file": "document360-thread-ids.md",
+      "subCat": "Prossimi passi con Document360"
+    },
+    {
+      "name": "Knowledge Base private",
+      "file": "document360-private.md",
+      "subCat": "Prossimi passi con Document360"
+    },
+    {
+      "name": "Content Security Policy",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Prossimi passi con Document360"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "document360-domain-errors.md",
+      "subCat": "Prossimi passi con Document360"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "document360-customize.md",
+      "subCat": "Prossimi passi con Document360"
+    }
+  ]
+}

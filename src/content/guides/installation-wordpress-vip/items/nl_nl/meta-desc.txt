@@ -1,0 +1,1 @@
+Installeer de FastComments plugin op WordPress VIP: commit deze met git, activeer het in code, en configureer omgevingen, page cache en cron sync.

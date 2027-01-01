@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv instalacija",
+  "pageHeader": "Dodajte komentare uživo na beehiiv web stranice",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Pronađite svoj graditelj",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv instalacija"
+    },
+    {
+      "name": "Korak 2: Kopirajte FastComments kod",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv instalacija"
+    },
+    {
+      "name": "Korak 3: Dodajte kod u graditelj web stranica",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv instalacija"
+    },
+    {
+      "name": "Korak 3: Dodajte kod u napredni graditelj web stranica",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv instalacija"
+    },
+    {
+      "name": "beehiiv komentari",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv sljedeći koraci"
+    },
+    {
+      "name": "Pogreške domene",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv sljedeći koraci"
+    },
+    {
+      "name": "Prilagodba",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv sljedeći koraci"
+    }
+  ]
+}

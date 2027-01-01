@@ -1,0 +1,7 @@
+Esta guía cubre la instalación del plugin de FastComments para WordPress en un sitio alojado en WordPress VIP: cómo añadir el plugin al repositorio de GitHub de la aplicación, activarlo y conectar el sitio a FastComments. Las últimas secciones cubren las partes de la plataforma WordPress VIP que afectan al plugin: los entornos de no producción y la sincronización de datos, la caché de páginas y Cron Control.
+
+Los comentarios en un sitio de WordPress VIP son gestionados por el sistema de comentarios de WordPress o por un plugin de comentarios instalado. El plugin de FastComments reemplaza la sección de comentarios del tema con el widget de FastComments. La moderación, las notificaciones y el SSO funcionan de la misma manera que en cualquier sitio de WordPress y están documentados en la [guía de WordPress](/guide-installation-wordpress.html).
+
+WordPress VIP no mantiene una lista de plugins de terceros preaprobados. Su documentación describe cómo evaluar un plugin antes de añadirlo a una aplicación ([Third-party plugins](https://docs.wpvip.com/plugins/third-party-plugins/)).
+
+Esta guía requiere una cuenta de FastComments. [Puedes crear una cuenta aquí.](https://fastcomments.com/auth/tenant-signup?packageId=flex)

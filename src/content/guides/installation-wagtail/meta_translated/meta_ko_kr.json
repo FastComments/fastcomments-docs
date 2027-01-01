@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail 설치",
+  "pageHeader": "Wagtail 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "댓글 템플릿 생성",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail 설치"
+    },
+    {
+      "name": "페이지 템플릿에 댓글 추가",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail 설치"
+    },
+    {
+      "name": "페이지별 댓글 켜기/끄기",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail 설치"
+    },
+    {
+      "name": "이동, 복사 및 번역된 페이지",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail 댓글 스레드"
+    },
+    {
+      "name": "템플릿 조각 캐싱",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail 댓글 스레드"
+    },
+    {
+      "name": "Wagtail 관리자 댓글",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail 다음 단계"
+    },
+    {
+      "name": "Django 사용자와의 싱글 사인온",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail 다음 단계"
+    }
+  ]
+}

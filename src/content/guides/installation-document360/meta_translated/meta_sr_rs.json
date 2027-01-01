@@ -1,0 +1,52 @@
+{
+  "name": "Document360 инсталација",
+  "pageHeader": "Додајте коментаре уживо на Document360 базе знања",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Корак 1: Искључите Disqus или Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 инсталација"
+    },
+    {
+      "name": "Корак 2: Додајте JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 инсталација"
+    },
+    {
+      "name": "Корак 3: Проверите објављени сајт",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 инсталација"
+    },
+    {
+      "name": "Изаберите који чланци имају коментаре",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 следећи кораци"
+    },
+    {
+      "name": "ID-ијеви коментарних тема",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 следећи кораци"
+    },
+    {
+      "name": "Приватне базе знања",
+      "file": "document360-private.md",
+      "subCat": "Document360 следећи кораци"
+    },
+    {
+      "name": "Политика безбедности садржаја",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 следећи кораци"
+    },
+    {
+      "name": "Грешке домена",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 следећи кораци"
+    },
+    {
+      "name": "Прилагођавање",
+      "file": "document360-customize.md",
+      "subCat": "Document360 следећи кораци"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Voeg live reacties toe aan Pelican-artikelen met een template-override die het geïnstalleerde thema ongewijzigd laat en elk artikel zijn eigen thread geeft.

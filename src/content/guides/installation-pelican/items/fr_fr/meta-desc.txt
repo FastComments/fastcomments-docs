@@ -1,0 +1,1 @@
+Ajoutez des commentaires en direct aux articles Pelican avec une surcharge de template qui laisse le thème installé inchangé et donne à chaque article son propre fil de discussion.

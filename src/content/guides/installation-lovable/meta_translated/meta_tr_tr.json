@@ -1,0 +1,42 @@
+{
+  "name": "Lovable Kurulumu",
+  "pageHeader": "Lovable Uygulamalarına Canlı Yorumlama Ekleme",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "FastComments'u Proje Sohbetinden Ekleme",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Lovable Kurulumu"
+    },
+    {
+      "name": "Yorumlar Bileşenini Kontrol Etme",
+      "file": "lovable-component.md",
+      "subCat": "Lovable Kurulumu"
+    },
+    {
+      "name": "Bileşeni Bir Sayfaya Ekleme",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Lovable Kurulumu"
+    },
+    {
+      "name": "Uygulamayı Yayınlama",
+      "file": "lovable-publish.md",
+      "subCat": "Lovable Kurulumu"
+    },
+    {
+      "name": "Kullanıcı Hesaplı Uygulamalar",
+      "file": "lovable-sso.md",
+      "subCat": "Lovable Sonraki Adımlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Lovable Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "lovable-customize.md",
+      "subCat": "Lovable Sonraki Adımlar"
+    }
+  ]
+}

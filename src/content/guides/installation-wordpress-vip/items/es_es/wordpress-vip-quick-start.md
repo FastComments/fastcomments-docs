@@ -1,0 +1,7 @@
+1. Añade el plugin de FastComments al directorio `/plugins` del repositorio de GitHub wpcomvip de la aplicación, como se describe en [Add the Plugin to the Repository](#wordpress-vip-add-plugin).
+2. Actívalo añadiendo `wpcom_vip_load_plugin( 'fastcomments/fastcomments-wordpress-plugin.php' );` a `/client-mu-plugins/plugin-loader.php`.
+3. Para evitar que las copias de la base de datos de producción publiquen en los hilos de comentarios de producción, define `FASTCOMMENTS_SAFE_MODE` para los entornos que no sean de producción en `/vip-config/vip-config.php`, como se describe en [Environments and Data Sync](#wordpress-vip-environments).
+4. Fusiona los cambios en la rama que se despliega en un entorno que no sea de producción, pruébalos y, a continuación, fusiona en la rama que se despliega a producción.
+5. En el administrador de WordPress del entorno de producción, haz clic en `FastComments` en el menú y completa la configuración.
+6. Añade los dominios del sitio en la [página de configuración de dominios](https://fastcomments.com/auth/my-account/configure-domains).
+7. Purga la caché de página de las publicaciones que deberían mostrar la nueva sección de comentarios de inmediato. Las demás páginas se actualizan cuando su entrada de caché expira, después de 30 minutos por defecto.

@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Document360 članke pomoću prilagođenog JavaScript-a. Svaki članak dobija svoju nit, uključujući i kada čitaoci navigiraju bez ponovnog učitavanja stranice.

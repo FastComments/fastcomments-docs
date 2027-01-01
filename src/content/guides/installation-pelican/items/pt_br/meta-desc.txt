@@ -1,0 +1,1 @@
+Adicione comentários ao vivo aos artigos do Pelican com uma substituição de template que mantém o tema instalado inalterado e dá a cada artigo seu próprio tópico de comentários.

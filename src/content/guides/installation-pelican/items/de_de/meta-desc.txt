@@ -1,0 +1,1 @@
+Fügen Sie Live-Kommentare zu Pelican-Artikeln mit einem Template-Override hinzu, der das installierte Theme unverändert lässt und jedem Artikel seinen eigenen Thread gibt.

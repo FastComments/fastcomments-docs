@@ -1,0 +1,3 @@
+Widget için stil ve yapılandırma seçenekleri [Özelleştirme Dokümantasyonu](/guide-customizations-and-configuration.html) bölümünde açıklanmıştır.
+
+Yapılandırma seçenekleri, `theme_overrides/article.html` içinde `window.FastCommentsUI` öğesine geçirilen nesneye eklenir; sayfalara yorum eklediyseniz `theme_overrides/page.html` içinde de eklenir. Bir şablonu değiştirdikten sonra siteyi yeniden oluşturun ve dağıtın.

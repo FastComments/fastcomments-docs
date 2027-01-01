@@ -1,0 +1,52 @@
+{
+  "name": "Instalacja Wagtail",
+  "pageHeader": "Dodaj komentarze na żywo do stron Wagtail",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Utwórz szablon komentarzy",
+      "file": "wagtail-create-include.md",
+      "subCat": "Instalacja Wagtail"
+    },
+    {
+      "name": "Dodaj komentarze do szablonu strony",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Instalacja Wagtail"
+    },
+    {
+      "name": "Włącz lub wyłącz komentarze dla poszczególnych stron",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Instalacja Wagtail"
+    },
+    {
+      "name": "Przeniesione, skopiowane i przetłumaczone strony",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wątki komentarzy Wagtail"
+    },
+    {
+      "name": "Buforowanie fragmentów szablonu",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wątki komentarzy Wagtail"
+    },
+    {
+      "name": "Komentarze w panelu administracyjnym Wagtail",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Kolejne kroki Wagtail"
+    },
+    {
+      "name": "Logowanie jednokrotne z użytkownikami Django",
+      "file": "wagtail-sso.md",
+      "subCat": "Kolejne kroki Wagtail"
+    },
+    {
+      "name": "Błędy domen",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Kolejne kroki Wagtail"
+    },
+    {
+      "name": "Dostosowywanie",
+      "file": "wagtail-customize.md",
+      "subCat": "Kolejne kroki Wagtail"
+    }
+  ]
+}

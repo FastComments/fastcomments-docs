@@ -1,0 +1,1 @@
+Añade comentarios en vivo a las páginas de Wagtail con una plantilla Django reutilizable, un hilo por página y una configuración opcional para desactivar los comentarios en una página.

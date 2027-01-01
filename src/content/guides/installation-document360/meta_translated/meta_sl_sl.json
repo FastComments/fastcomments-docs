@@ -1,0 +1,52 @@
+{
+  "name": "Namestitev Document360",
+  "pageHeader": "Dodajanje komentarjev v živo v baze znanja Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "1. korak: Izklopite Disqus ali Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Namestitev Document360"
+    },
+    {
+      "name": "2. korak: Dodajte JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Namestitev Document360"
+    },
+    {
+      "name": "3. korak: Preverite objavljeno spletno stran",
+      "file": "document360-check-site.md",
+      "subCat": "Namestitev Document360"
+    },
+    {
+      "name": "Izberite, kateri članki imajo komentarje",
+      "file": "document360-choose-articles.md",
+      "subCat": "Nadaljnji koraki Document360"
+    },
+    {
+      "name": "ID-ji niti komentarjev",
+      "file": "document360-thread-ids.md",
+      "subCat": "Nadaljnji koraki Document360"
+    },
+    {
+      "name": "Zasebne baze znanja",
+      "file": "document360-private.md",
+      "subCat": "Nadaljnji koraki Document360"
+    },
+    {
+      "name": "Varnostna politika vsebine",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Nadaljnji koraki Document360"
+    },
+    {
+      "name": "Napake domen",
+      "file": "document360-domain-errors.md",
+      "subCat": "Nadaljnji koraki Document360"
+    },
+    {
+      "name": "Prilagoditev",
+      "file": "document360-customize.md",
+      "subCat": "Nadaljnji koraki Document360"
+    }
+  ]
+}

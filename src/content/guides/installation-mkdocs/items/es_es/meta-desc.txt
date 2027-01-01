@@ -1,0 +1,1 @@
+Agrega comentarios en vivo a un sitio de MkDocs, usando Material for MkDocs o un tema integrado, con soporte para la carga instantánea y el interruptor del modo oscuro.

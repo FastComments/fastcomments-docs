@@ -1,0 +1,47 @@
+{
+  "name": "Установка Softr",
+  "pageHeader": "Добавьте живые комментарии в приложения Softr",
+  "icon": "3rd-party-products/softr.svg",
+  "itemsOrdered": [
+    {
+      "name": "Добавление комментариев на статическую страницу",
+      "file": "softr-static-page.md",
+      "subCat": "Добавление комментариев в классическое приложение Softr"
+    },
+    {
+      "name": "Добавление комментариев на страницу деталей элемента",
+      "file": "softr-item-details.md",
+      "subCat": "Добавление комментариев в классическое приложение Softr"
+    },
+    {
+      "name": "Блок комментариев Softr",
+      "file": "softr-native-comments.md",
+      "subCat": "Дальнейшие шаги в Softr"
+    },
+    {
+      "name": "Предпросмотр, стейджинг и продакшн",
+      "file": "softr-publish.md",
+      "subCat": "Дальнейшие шаги в Softr"
+    },
+    {
+      "name": "Режим одностраничного приложения (SPA)",
+      "file": "softr-spa-mode.md",
+      "subCat": "Дальнейшие шаги в Softr"
+    },
+    {
+      "name": "Авторизованные пользователи Softr",
+      "file": "softr-logged-in-users.md",
+      "subCat": "Дальнейшие шаги в Softr"
+    },
+    {
+      "name": "Ошибки домена",
+      "file": "softr-domain-errors.md",
+      "subCat": "Дальнейшие шаги в Softr"
+    },
+    {
+      "name": "Настройка",
+      "file": "softr-customize.md",
+      "subCat": "Дальнейшие шаги в Softr"
+    }
+  ]
+}

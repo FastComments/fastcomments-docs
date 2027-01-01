@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs 설치",
+  "pageHeader": "MkDocs 사이트에 실시간 댓글 추가",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "1단계: Overrides 폴더 구성",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "2단계: 댓글 부분(Partial) 재정의",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "3단계: FastComments 스크립트 추가",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "4단계: 페이지에서 댓글 활성화",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "mkdocs 및 readthedocs 테마에 댓글 추가",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "기본 제공 테마"
+    },
+    {
+      "name": "페이지 이동 또는 이름 변경",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs 다음 단계"
+    },
+    {
+      "name": "도메인 오류",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs 다음 단계"
+    },
+    {
+      "name": "사용자 지정",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs 다음 단계"
+    }
+  ]
+}

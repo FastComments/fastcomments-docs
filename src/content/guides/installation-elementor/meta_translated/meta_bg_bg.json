@@ -1,0 +1,47 @@
+{
+  "name": "Инсталиране на Elementor",
+  "pageHeader": "Добавяне на коментари на живо към сайтове с Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Бърз старт",
+      "file": "elementor-quick-start.md",
+      "subCat": "Накратко"
+    },
+    {
+      "name": "Инсталиране на плъгина",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Коментари в публикации"
+    },
+    {
+      "name": "Публикации, използващи шаблона на темата",
+      "file": "elementor-theme-template.md",
+      "subCat": "Коментари в публикации"
+    },
+    {
+      "name": "Публикации, използващи шаблон за единична публикация на Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Коментари в публикации"
+    },
+    {
+      "name": "Разрешаване на коментари в публикации",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Коментари в публикации"
+    },
+    {
+      "name": "Добавяне на коментари към страница с HTML уиджета",
+      "file": "elementor-html-widget.md",
+      "subCat": "Коментари без плъгина"
+    },
+    {
+      "name": "Грешки с домейна",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Следващи стъпки с Elementor"
+    },
+    {
+      "name": "Персонализация",
+      "file": "elementor-customize.md",
+      "subCat": "Следващи стъпки с Elementor"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Instalacija Pelican-a",
+  "pageHeader": "Dodajte komentare uživo na Pelican sajtove",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Korak 1: Napravite folder za zamenjive šablone",
+      "file": "pelican-step-1.md",
+      "subCat": "Instalacija Pelican-a"
+    },
+    {
+      "name": "Korak 2: Dodajte vidžet u članke",
+      "file": "pelican-step-2.md",
+      "subCat": "Instalacija Pelican-a"
+    },
+    {
+      "name": "Korak 3: Pregledajte i objavite",
+      "file": "pelican-step-3.md",
+      "subCat": "Instalacija Pelican-a"
+    },
+    {
+      "name": "Uklonite Disqus komentare",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Instalacija Pelican-a"
+    },
+    {
+      "name": "Isključite komentare za članak",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican opcije"
+    },
+    {
+      "name": "Slagovi i prevodi",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican opcije"
+    },
+    {
+      "name": "Dodajte komentare na stranice",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican opcije"
+    },
+    {
+      "name": "Greške domena",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican sledeći koraci"
+    },
+    {
+      "name": "Prilagođavanje",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican sledeći koraci"
+    }
+  ]
+}

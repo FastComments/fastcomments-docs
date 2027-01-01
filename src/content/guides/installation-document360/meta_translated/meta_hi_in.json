@@ -1,0 +1,52 @@
+{
+  "name": "Document360 इंस्टॉलेशन",
+  "pageHeader": "Document360 नॉलेज बेस में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: Disqus या Commento बंद करें",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 2: JavaScript जोड़ें",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 इंस्टॉलेशन"
+    },
+    {
+      "name": "चरण 3: प्रकाशित साइट जांचें",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 इंस्टॉलेशन"
+    },
+    {
+      "name": "चुनें कि किन आलेखों में कमेंट हों",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 अगले चरण"
+    },
+    {
+      "name": "कमेंट थ्रेड आईडी",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 अगले चरण"
+    },
+    {
+      "name": "प्राइवेट नॉलेज बेस",
+      "file": "document360-private.md",
+      "subCat": "Document360 अगले चरण"
+    },
+    {
+      "name": "कंटेंट सिक्योरिटी पॉलिसी",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 अगले चरण"
+    },
+    {
+      "name": "डोमेन त्रुटियां",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 अगले चरण"
+    },
+    {
+      "name": "अनुकूलन",
+      "file": "document360-customize.md",
+      "subCat": "Document360 अगले चरण"
+    }
+  ]
+}

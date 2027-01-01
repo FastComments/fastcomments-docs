@@ -1,0 +1,1 @@
+カスタムHTMLセクションまたはHTMLブロックを使用して、beehiivウェブサイトの個別ページにライブコメントを追加します。beehiivのProまたはEnterpriseプランが必要です。

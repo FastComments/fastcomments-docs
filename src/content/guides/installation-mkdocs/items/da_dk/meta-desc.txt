@@ -1,0 +1,1 @@
+Tilføj live kommentarer til et MkDocs-site, med Material for MkDocs eller et indbygget tema, med understøttelse af instant loading og dark mode-knappen.

@@ -1,0 +1,1 @@
+Dodajte komentare uživo na Wagtail stranice s višekratno upotrebljivim Django predloškom, jednom niti po stranici i neobaveznom postavkom za isključivanje komentara na stranici.

@@ -1,0 +1,42 @@
+{
+  "name": "התקנת beehiiv",
+  "pageHeader": "הוספת תגובות חיות לאתרי beehiiv",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: מצאו את ה-Builder שלכם",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "התקנת beehiiv"
+    },
+    {
+      "name": "שלב 2: העתיקו את קוד FastComments",
+      "file": "beehiiv-code.md",
+      "subCat": "התקנת beehiiv"
+    },
+    {
+      "name": "שלב 3: הוסיפו את הקוד ב-Website Builder",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "התקנת beehiiv"
+    },
+    {
+      "name": "שלב 3: הוסיפו את הקוד ב-Advanced Website Builder",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "התקנת beehiiv"
+    },
+    {
+      "name": "תגובות beehiiv",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "השלבים הבאים ב-beehiiv"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "השלבים הבאים ב-beehiiv"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "beehiiv-customize.md",
+      "subCat": "השלבים הבאים ב-beehiiv"
+    }
+  ]
+}

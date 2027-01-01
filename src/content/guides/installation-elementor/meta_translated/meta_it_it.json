@@ -1,0 +1,47 @@
+{
+  "name": "Installazione di Elementor",
+  "pageHeader": "Aggiungi commenti in tempo reale ai siti Elementor",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Guida rapida",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Installa il plugin",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Commenti sugli articoli"
+    },
+    {
+      "name": "Articoli che utilizzano il template del tema",
+      "file": "elementor-theme-template.md",
+      "subCat": "Commenti sugli articoli"
+    },
+    {
+      "name": "Articoli che utilizzano un template di articolo singolo di Elementor",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Commenti sugli articoli"
+    },
+    {
+      "name": "Consenti i commenti sugli articoli",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Commenti sugli articoli"
+    },
+    {
+      "name": "Aggiungi commenti a una pagina con il widget HTML",
+      "file": "elementor-html-widget.md",
+      "subCat": "Commenti senza il plugin"
+    },
+    {
+      "name": "Errori di dominio",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Prossimi passi con Elementor"
+    },
+    {
+      "name": "Personalizzazione",
+      "file": "elementor-customize.md",
+      "subCat": "Prossimi passi con Elementor"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Dodajte komentarje v živo aplikaciji Lovable s paketom FastComments React: poziv za uporabo, komponenta za preverjanje in domene za omogočanje.

@@ -1,0 +1,3 @@
+Styling- og konfigurationsmuligheder for widgetten er beskrevet i [Customization Documentation](/guide-customizations-and-configuration.html).
+
+Konfigurationsmuligheder tilføjes til det objekt, der sendes til `window.FastCommentsUI` i `theme_overrides/article.html`, og i `theme_overrides/page.html`, hvis du har tilføjet kommentarer til sider. Generér og deploy sitet igen efter ændring af en skabelon.

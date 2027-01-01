@@ -1,0 +1,1 @@
+Voeg live reacties toe aan afzonderlijke pagina's van een beehiiv website met een aangepaste HTML-sectie of HTML-blok. Vereist een beehiiv Pro- of Enterprise-abonnement.

@@ -1,0 +1,7 @@
+1. Voeg de FastComments plugin toe aan de `/plugins` directory van de wpcomvip GitHub repository van de applicatie, zoals beschreven in [Add the Plugin to the Repository](#wordpress-vip-add-plugin).
+2. Activeer de plugin door `wpcom_vip_load_plugin( 'fastcomments/fastcomments-wordpress-plugin.php' );` toe te voegen aan `/client-mu-plugins/plugin-loader.php`.
+3. Om te voorkomen dat kopieën van de productiedatabase posten naar productie-commentaarthreads, definieer `FASTCOMMENTS_SAFE_MODE` voor niet-productieomgevingen in `/vip-config/vip-config.php`, zoals beschreven in [Environments and Data Sync](#wordpress-vip-environments).
+4. Merge de wijzigingen naar de branch die deployt naar een niet-productieomgeving, test ze, en merge ze vervolgens naar de branch die deployt naar productie.
+5. Klik in de WordPress admin van de productieomgeving op `FastComments` in het menu en voltooi de installatie.
+6. Voeg de domeinen van de site toe op de [domeinconfiguratiepagina](https://fastcomments.com/auth/my-account/configure-domains).
+7. Purge de pagina-cache van berichten die direct de nieuwe commentaarsectie moeten tonen. Andere pagina's worden bijgewerkt wanneer hun cache-item verloopt, standaard na 30 minuten.

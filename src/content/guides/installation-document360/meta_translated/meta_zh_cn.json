@@ -1,0 +1,52 @@
+{
+  "name": "Document360 安装",
+  "pageHeader": "为 Document360 知识库添加实时评论功能",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "步骤 1：关闭 Disqus 或 Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 安装"
+    },
+    {
+      "name": "步骤 2：添加 JavaScript 代码",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 安装"
+    },
+    {
+      "name": "步骤 3：检查已发布的站点",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 安装"
+    },
+    {
+      "name": "选择哪些文章启用评论",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 后续步骤"
+    },
+    {
+      "name": "评论串 ID",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 后续步骤"
+    },
+    {
+      "name": "私有知识库",
+      "file": "document360-private.md",
+      "subCat": "Document360 后续步骤"
+    },
+    {
+      "name": "内容安全策略",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 后续步骤"
+    },
+    {
+      "name": "域名错误",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 后续步骤"
+    },
+    {
+      "name": "自定义设置",
+      "file": "document360-customize.md",
+      "subCat": "Document360 后续步骤"
+    }
+  ]
+}

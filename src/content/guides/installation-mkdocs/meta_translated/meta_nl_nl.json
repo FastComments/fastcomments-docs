@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs-installatie",
+  "pageHeader": "Live reacties toevoegen aan MkDocs-sites",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Stap 1: Configureer de map Overrides",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Stap 2: Overschrijf het Comments Partial",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Stap 3: Voeg het FastComments-script toe",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Stap 4: Schakel reacties in op pagina's",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Reacties toevoegen aan de mkdocs- en readthedocs-thema's",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Ingebouwde thema's"
+    },
+    {
+      "name": "Pagina's verplaatsen of hernoemen",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs vervolgstappen"
+    },
+    {
+      "name": "Domeinfouten",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs vervolgstappen"
+    },
+    {
+      "name": "Aanpassingen",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs vervolgstappen"
+    }
+  ]
+}

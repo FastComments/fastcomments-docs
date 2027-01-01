@@ -1,0 +1,1 @@
+使用 FastComments React 包为 Lovable 应用添加实时评论：包括要使用的提示词、需要检查的组件，以及需要允许的域名。

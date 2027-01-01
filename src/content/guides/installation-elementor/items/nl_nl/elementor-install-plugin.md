@@ -1,0 +1,5 @@
+Ga in de WordPress-admin naar `Plugins > Add Plugin`, zoek naar `FastComments`, klik op `Install Now` en daarna op `Activate`. Klik op `FastComments` in het adminmenu en voltooi de installatie, die de site verbindt met je FastComments-account en eventueel de bestaande WordPress-reacties van de site kan uploaden. De installatie, moderatie, notificaties en SSO worden beschreven in de [WordPress-gids](/guide-installation-wordpress.html).
+
+Nadat de installatie is voltooid, vervangt de plugin de uitvoer van het WordPress-reactiesjabloon door de FastComments-widget. Dit geldt voor elke plek die het reactiesjabloon weergeeft, waaronder het berichtsjabloon van het thema en de Post Comments-widget van Elementor. Er wordt geen FastComments-code toegevoegd in Elementor.
+
+Elk bericht heeft zijn eigen reactiedraad, geïdentificeerd aan de hand van het WordPress-bericht-ID. Wisselen tussen het sjabloon van het thema en een Elementor-sjabloon, of het wijzigen van de URL van het bericht, verandert de draad niet.

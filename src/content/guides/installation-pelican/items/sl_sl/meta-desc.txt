@@ -1,0 +1,1 @@
+Dodajte komentarje v živo člankom Pelican s preglasitvijo predloge, ki ne spremeni nameščene teme in vsakemu članku daje lastno nit.

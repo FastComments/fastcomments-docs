@@ -1,0 +1,47 @@
+{
+  "name": "Elementor Kurulumu",
+  "pageHeader": "Elementor Sitelerine Canlı Yorumlama Ekleyin",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Hızlı Başlangıç",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Eklentiyi Kurun",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Gönderilerdeki Yorumlar"
+    },
+    {
+      "name": "Temanın Şablonunu Kullanan Gönderiler",
+      "file": "elementor-theme-template.md",
+      "subCat": "Gönderilerdeki Yorumlar"
+    },
+    {
+      "name": "Elementor Tek Gönderi Şablonu Kullanan Gönderiler",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Gönderilerdeki Yorumlar"
+    },
+    {
+      "name": "Gönderilerde Yorumlara İzin Verin",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Gönderilerdeki Yorumlar"
+    },
+    {
+      "name": "HTML Widget ile Bir Sayfaya Yorum Ekleyin",
+      "file": "elementor-html-widget.md",
+      "subCat": "Eklenti Olmadan Yorumlar"
+    },
+    {
+      "name": "Alan Adı Hataları",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor Sonraki Adımlar"
+    },
+    {
+      "name": "Özelleştirme",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor Sonraki Adımlar"
+    }
+  ]
+}

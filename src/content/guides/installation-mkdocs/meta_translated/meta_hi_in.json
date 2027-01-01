@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs इंस्टॉलेशन",
+  "pageHeader": "MkDocs साइटों में लाइव कमेंटिंग जोड़ें",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "चरण 1: ओवरराइड्स फ़ोल्डर कॉन्फ़िगर करें",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "चरण 2: कमेंट्स पार्शियल को ओवरराइड करें",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "चरण 3: FastComments स्क्रिप्ट जोड़ें",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "चरण 4: पेजों पर कमेंट्स सक्षम करें",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "mkdocs और readthedocs थीम्स में कमेंट्स जोड़ें",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "बिल्ट-इन थीम्स"
+    },
+    {
+      "name": "पेजों को मूव या रीनेम करना",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs अगले कदम"
+    },
+    {
+      "name": "डोमेन त्रुटियाँ",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs अगले कदम"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs अगले कदम"
+    }
+  ]
+}

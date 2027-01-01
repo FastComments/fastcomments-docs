@@ -1,0 +1,52 @@
+{
+  "name": "התקנת Document360",
+  "pageHeader": "הוספת תגובות חיות לבסיסי ידע של Document360",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "שלב 1: כיבוי Disqus או Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "התקנת Document360"
+    },
+    {
+      "name": "שלב 2: הוספת ה-JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "התקנת Document360"
+    },
+    {
+      "name": "שלב 3: בדיקת האתר המפורסם",
+      "file": "document360-check-site.md",
+      "subCat": "התקנת Document360"
+    },
+    {
+      "name": "בחירת המאמרים שיהיו בהם תגובות",
+      "file": "document360-choose-articles.md",
+      "subCat": "השלבים הבאים ב-Document360"
+    },
+    {
+      "name": "מזהי שרשורי תגובות",
+      "file": "document360-thread-ids.md",
+      "subCat": "השלבים הבאים ב-Document360"
+    },
+    {
+      "name": "בסיסי ידע פרטיים",
+      "file": "document360-private.md",
+      "subCat": "השלבים הבאים ב-Document360"
+    },
+    {
+      "name": "מדיניות אבטחת תוכן",
+      "file": "document360-content-security-policy.md",
+      "subCat": "השלבים הבאים ב-Document360"
+    },
+    {
+      "name": "שגיאות דומיין",
+      "file": "document360-domain-errors.md",
+      "subCat": "השלבים הבאים ב-Document360"
+    },
+    {
+      "name": "התאמה אישית",
+      "file": "document360-customize.md",
+      "subCat": "השלבים הבאים ב-Document360"
+    }
+  ]
+}

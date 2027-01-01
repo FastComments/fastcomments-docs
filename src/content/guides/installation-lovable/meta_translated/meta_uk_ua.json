@@ -1,0 +1,42 @@
+{
+  "name": "Встановлення Lovable",
+  "pageHeader": "Додайте коментування в реальному часі до застосунків Lovable",
+  "icon": "3rd-party-products/lovable.svg",
+  "itemsOrdered": [
+    {
+      "name": "Додайте FastComments через чат проєкту",
+      "file": "lovable-add-with-prompt.md",
+      "subCat": "Встановлення Lovable"
+    },
+    {
+      "name": "Перевірте компонент коментарів",
+      "file": "lovable-component.md",
+      "subCat": "Встановлення Lovable"
+    },
+    {
+      "name": "Додайте компонент на сторінку",
+      "file": "lovable-add-to-page.md",
+      "subCat": "Встановлення Lovable"
+    },
+    {
+      "name": "Опублікуйте застосунок",
+      "file": "lovable-publish.md",
+      "subCat": "Встановлення Lovable"
+    },
+    {
+      "name": "Застосунки з обліковими записами користувачів",
+      "file": "lovable-sso.md",
+      "subCat": "Наступні кроки Lovable"
+    },
+    {
+      "name": "Помилки домену",
+      "file": "lovable-domain-errors.md",
+      "subCat": "Наступні кроки Lovable"
+    },
+    {
+      "name": "Налаштування",
+      "file": "lovable-customize.md",
+      "subCat": "Наступні кроки Lovable"
+    }
+  ]
+}

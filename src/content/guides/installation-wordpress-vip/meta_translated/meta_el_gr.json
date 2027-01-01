@@ -1,0 +1,57 @@
+{
+  "name": "Εγκατάσταση WordPress VIP",
+  "pageHeader": "Προσθήκη Ζωντανών Σχολίων σε Ιστότοπους WordPress στο WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Γρήγορη Εκκίνηση",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Προσθήκη του Πρόσθετου στο Repository",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "Εγκατάσταση WordPress VIP"
+    },
+    {
+      "name": "Ενεργοποίηση του Πρόσθετου",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "Εγκατάσταση WordPress VIP"
+    },
+    {
+      "name": "Εκτέλεση της Εγκατάστασης",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "Εγκατάσταση WordPress VIP"
+    },
+    {
+      "name": "Σφάλματα Τομέα",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "Εγκατάσταση WordPress VIP"
+    },
+    {
+      "name": "Προσαρμογή",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "Εγκατάσταση WordPress VIP"
+    },
+    {
+      "name": "Περιβάλλοντα και Συγχρονισμός Δεδομένων",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "Πλατφόρμα WordPress VIP"
+    },
+    {
+      "name": "Προσωρινή Μνήμη Σελίδων",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "Πλατφόρμα WordPress VIP"
+    },
+    {
+      "name": "Cron Control και Συγχρονισμός Σχολίων",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "Πλατφόρμα WordPress VIP"
+    },
+    {
+      "name": "Ενημέρωση και Αφαίρεση του Πρόσθετου",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "Πλατφόρμα WordPress VIP"
+    }
+  ]
+}

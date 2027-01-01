@@ -1,0 +1,1 @@
+Añade FastComments a una página personalizada de Podpage usando la vista de código fuente HTML. Cubre el requisito del plan Pro, el editor de código y los IDs de hilos de comentarios.

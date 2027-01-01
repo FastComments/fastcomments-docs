@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP Installation",
+  "pageHeader": "Live-Kommentierung zu WordPress-Sites auf WordPress VIP hinzufügen",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Schnellstart",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Plugin zum Repository hinzufügen",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Plugin aktivieren",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Setup ausführen",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Domänenfehler",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Anpassung",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Umgebungen und Datensynchronisation",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP Plattform"
+    },
+    {
+      "name": "Seitencache",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP Plattform"
+    },
+    {
+      "name": "Cron Control und Kommentar-Synchronisation",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP Plattform"
+    },
+    {
+      "name": "Aktualisieren und Entfernen des Plugins",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP Plattform"
+    }
+  ]
+}
