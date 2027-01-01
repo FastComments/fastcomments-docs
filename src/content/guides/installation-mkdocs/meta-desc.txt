@@ -1,0 +1,1 @@
+Add live comments to a MkDocs site, using Material for MkDocs or a built-in theme, with support for instant loading and the dark mode toggle.

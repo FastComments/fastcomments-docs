@@ -1,0 +1,47 @@
+{
+  "name": "MkDocs Installation",
+  "pageHeader": "Add Live Commenting to MkDocs Sites",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Configure the Overrides Folder",
+      "file": "mkdocs-material-step-1.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Step 2: Override the Comments Partial",
+      "file": "mkdocs-material-step-2.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Step 3: Add the FastComments Script",
+      "file": "mkdocs-material-step-3.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Step 4: Enable Comments on Pages",
+      "file": "mkdocs-material-step-4.md",
+      "subCat": "Material for MkDocs"
+    },
+    {
+      "name": "Add Comments to the mkdocs and readthedocs Themes",
+      "file": "mkdocs-built-in-themes.md",
+      "subCat": "Built-in Themes"
+    },
+    {
+      "name": "Moving or Renaming Pages",
+      "file": "mkdocs-moving-pages.md",
+      "subCat": "MkDocs Next Steps"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "mkdocs-domain-errors.md",
+      "subCat": "MkDocs Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "mkdocs-customize.md",
+      "subCat": "MkDocs Next Steps"
+    }
+  ]
+}

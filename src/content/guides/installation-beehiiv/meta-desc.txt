@@ -1,0 +1,1 @@
+Add live comments to individual pages of a beehiiv website with a custom HTML section or HTML block. Requires a beehiiv Pro or Enterprise plan.

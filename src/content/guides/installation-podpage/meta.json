@@ -1,0 +1,42 @@
+{
+  "name": "Podpage Installation",
+  "pageHeader": "Add Live Commenting to Podpage Custom Pages",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Add Comments to a Custom Page",
+      "file": "podpage-custom-page.md",
+      "subCat": "Podpage Installation"
+    },
+    {
+      "name": "Use the Code Editor",
+      "file": "podpage-code-editor.md",
+      "subCat": "Podpage Installation"
+    },
+    {
+      "name": "Comment Thread IDs",
+      "file": "podpage-thread-ids.md",
+      "subCat": "Podpage Installation"
+    },
+    {
+      "name": "Episode Pages and Blog Posts",
+      "file": "podpage-episodes-and-blog-posts.md",
+      "subCat": "Podpage Next Steps"
+    },
+    {
+      "name": "Built-In Disqus and Hyvor Talk Comments",
+      "file": "podpage-built-in-comments.md",
+      "subCat": "Podpage Next Steps"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "podpage-domain-errors.md",
+      "subCat": "Podpage Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "podpage-customize.md",
+      "subCat": "Podpage Next Steps"
+    }
+  ]
+}

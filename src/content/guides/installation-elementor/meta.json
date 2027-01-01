@@ -1,0 +1,47 @@
+{
+  "name": "Elementor Installation",
+  "pageHeader": "Add Live Commenting to Elementor Sites",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Quick Start",
+      "file": "elementor-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Install the Plugin",
+      "file": "elementor-install-plugin.md",
+      "subCat": "Comments on Posts"
+    },
+    {
+      "name": "Posts That Use the Theme's Template",
+      "file": "elementor-theme-template.md",
+      "subCat": "Comments on Posts"
+    },
+    {
+      "name": "Posts That Use an Elementor Single Post Template",
+      "file": "elementor-single-post-template.md",
+      "subCat": "Comments on Posts"
+    },
+    {
+      "name": "Allow Comments on Posts",
+      "file": "elementor-allow-comments.md",
+      "subCat": "Comments on Posts"
+    },
+    {
+      "name": "Add Comments to a Page with the HTML Widget",
+      "file": "elementor-html-widget.md",
+      "subCat": "Comments Without the Plugin"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "elementor-domain-errors.md",
+      "subCat": "Elementor Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "elementor-customize.md",
+      "subCat": "Elementor Next Steps"
+    }
+  ]
+}

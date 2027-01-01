@@ -1,0 +1,1 @@
+Add live comments to Pelican articles with a template override that leaves the installed theme unchanged and gives each article its own thread.

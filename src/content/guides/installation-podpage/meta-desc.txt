@@ -1,0 +1,1 @@
+Add FastComments to a Podpage custom page with the HTML source view. Covers the Pro plan requirement, the code editor, and comment thread IDs.

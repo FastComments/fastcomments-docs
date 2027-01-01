@@ -1,0 +1,52 @@
+{
+  "name": "Wagtail Installation",
+  "pageHeader": "Add Live Commenting to Wagtail Sites",
+  "icon": "3rd-party-products/wagtail.svg",
+  "itemsOrdered": [
+    {
+      "name": "Create the Comments Template",
+      "file": "wagtail-create-include.md",
+      "subCat": "Wagtail Installation"
+    },
+    {
+      "name": "Add Comments to a Page Template",
+      "file": "wagtail-add-to-page-template.md",
+      "subCat": "Wagtail Installation"
+    },
+    {
+      "name": "Turn Comments On or Off per Page",
+      "file": "wagtail-per-page-setting.md",
+      "subCat": "Wagtail Installation"
+    },
+    {
+      "name": "Moved, Copied, and Translated Pages",
+      "file": "wagtail-page-ids.md",
+      "subCat": "Wagtail Comment Threads"
+    },
+    {
+      "name": "Template Fragment Caching",
+      "file": "wagtail-template-caching.md",
+      "subCat": "Wagtail Comment Threads"
+    },
+    {
+      "name": "Wagtail Admin Comments",
+      "file": "wagtail-admin-comments.md",
+      "subCat": "Wagtail Next Steps"
+    },
+    {
+      "name": "Single Sign-On With Django Users",
+      "file": "wagtail-sso.md",
+      "subCat": "Wagtail Next Steps"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "wagtail-domain-errors.md",
+      "subCat": "Wagtail Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "wagtail-customize.md",
+      "subCat": "Wagtail Next Steps"
+    }
+  ]
+}

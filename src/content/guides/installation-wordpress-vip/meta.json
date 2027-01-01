@@ -1,0 +1,57 @@
+{
+  "name": "WordPress VIP Installation",
+  "pageHeader": "Add Live Commenting to WordPress Sites on WordPress VIP",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Quick Start",
+      "file": "wordpress-vip-quick-start.md",
+      "subCat": "TLDR"
+    },
+    {
+      "name": "Add the Plugin to the Repository",
+      "file": "wordpress-vip-add-plugin.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Activate the Plugin",
+      "file": "wordpress-vip-activate-plugin.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Run the Setup",
+      "file": "wordpress-vip-setup.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "wordpress-vip-domain-errors.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Customization",
+      "file": "wordpress-vip-customize.md",
+      "subCat": "WordPress VIP Installation"
+    },
+    {
+      "name": "Environments and Data Sync",
+      "file": "wordpress-vip-environments.md",
+      "subCat": "WordPress VIP Platform"
+    },
+    {
+      "name": "Page Cache",
+      "file": "wordpress-vip-page-cache.md",
+      "subCat": "WordPress VIP Platform"
+    },
+    {
+      "name": "Cron Control and Comment Sync",
+      "file": "wordpress-vip-cron-sync.md",
+      "subCat": "WordPress VIP Platform"
+    },
+    {
+      "name": "Updating and Removing the Plugin",
+      "file": "wordpress-vip-update-remove.md",
+      "subCat": "WordPress VIP Platform"
+    }
+  ]
+}

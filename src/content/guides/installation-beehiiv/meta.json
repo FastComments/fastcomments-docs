@@ -1,0 +1,42 @@
+{
+  "name": "beehiiv Installation",
+  "pageHeader": "Add Live Commenting to beehiiv Websites",
+  "icon": "3rd-party-products/beehiiv.png",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Find Your Builder",
+      "file": "beehiiv-find-builder.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Step 2: Copy the FastComments Code",
+      "file": "beehiiv-code.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Step 3: Add the Code in the Website Builder",
+      "file": "beehiiv-website-builder-page.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "Step 3: Add the Code in the Advanced Website Builder",
+      "file": "beehiiv-advanced-page.md",
+      "subCat": "beehiiv Installation"
+    },
+    {
+      "name": "beehiiv Comments",
+      "file": "beehiiv-native-comments.md",
+      "subCat": "beehiiv Next Steps"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "beehiiv-domain-errors.md",
+      "subCat": "beehiiv Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "beehiiv-customize.md",
+      "subCat": "beehiiv Next Steps"
+    }
+  ]
+}

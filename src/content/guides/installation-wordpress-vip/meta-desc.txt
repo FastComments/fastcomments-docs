@@ -1,0 +1,1 @@
+Install the FastComments plugin on WordPress VIP: commit it with git, activate it in code, and configure environments, page cache, and cron sync.

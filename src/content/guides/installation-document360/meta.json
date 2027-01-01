@@ -1,0 +1,52 @@
+{
+  "name": "Document360 Installation",
+  "pageHeader": "Add Live Commenting to Document360 Knowledge Bases",
+  "icon": "3rd-party-products/coding.png",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Turn Off Disqus or Commento",
+      "file": "document360-turn-off-existing-comments.md",
+      "subCat": "Document360 Installation"
+    },
+    {
+      "name": "Step 2: Add the JavaScript",
+      "file": "document360-add-javascript.md",
+      "subCat": "Document360 Installation"
+    },
+    {
+      "name": "Step 3: Check the Published Site",
+      "file": "document360-check-site.md",
+      "subCat": "Document360 Installation"
+    },
+    {
+      "name": "Choose Which Articles Have Comments",
+      "file": "document360-choose-articles.md",
+      "subCat": "Document360 Next Steps"
+    },
+    {
+      "name": "Comment Thread IDs",
+      "file": "document360-thread-ids.md",
+      "subCat": "Document360 Next Steps"
+    },
+    {
+      "name": "Private Knowledge Bases",
+      "file": "document360-private.md",
+      "subCat": "Document360 Next Steps"
+    },
+    {
+      "name": "Content Security Policy",
+      "file": "document360-content-security-policy.md",
+      "subCat": "Document360 Next Steps"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "document360-domain-errors.md",
+      "subCat": "Document360 Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "document360-customize.md",
+      "subCat": "Document360 Next Steps"
+    }
+  ]
+}

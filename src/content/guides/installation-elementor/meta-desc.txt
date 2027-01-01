@@ -1,0 +1,1 @@
+Add live comments to an Elementor site with the FastComments WordPress plugin, the Post Comments widget in Elementor Pro, or the free HTML widget.

@@ -1,0 +1,52 @@
+{
+  "name": "Pelican Installation",
+  "pageHeader": "Add Live Commenting to Pelican Sites",
+  "icon": "3rd-party-products/pelican.svg",
+  "itemsOrdered": [
+    {
+      "name": "Step 1: Create a Template Override Folder",
+      "file": "pelican-step-1.md",
+      "subCat": "Pelican Installation"
+    },
+    {
+      "name": "Step 2: Add the Widget to Articles",
+      "file": "pelican-step-2.md",
+      "subCat": "Pelican Installation"
+    },
+    {
+      "name": "Step 3: Preview and Publish",
+      "file": "pelican-step-3.md",
+      "subCat": "Pelican Installation"
+    },
+    {
+      "name": "Remove Disqus Comments",
+      "file": "pelican-remove-disqus.md",
+      "subCat": "Pelican Installation"
+    },
+    {
+      "name": "Turn Comments Off for an Article",
+      "file": "pelican-disable-per-article.md",
+      "subCat": "Pelican Options"
+    },
+    {
+      "name": "Slugs and Translations",
+      "file": "pelican-slugs-and-translations.md",
+      "subCat": "Pelican Options"
+    },
+    {
+      "name": "Add Comments to Pages",
+      "file": "pelican-pages.md",
+      "subCat": "Pelican Options"
+    },
+    {
+      "name": "Domain Errors",
+      "file": "pelican-domain-errors.md",
+      "subCat": "Pelican Next Steps"
+    },
+    {
+      "name": "Customization",
+      "file": "pelican-customize.md",
+      "subCat": "Pelican Next Steps"
+    }
+  ]
+}
