@@ -38,6 +38,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** The https URL of one script. The query string is not stored, and is ignored when loading. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** For example, static.example.com. Includes subdomains. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -75,5 +85,9 @@ export interface Tenant {
     hasAuditing?: boolean
     /** You can store a key value pair with the tenant which you can use to query. Keys cannot contain "." or "$", or be longer than 100 chars. Values may not be longer than 2k chars. **/
     meta?: Record<string, string | null>
+    /** Scripts the comment widget may load as extensions, in addition to those on the domains in domainConfiguration. Max 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Domains the comment widget may load extensions from, in addition to those in domainConfiguration. Not billed as domains. Max 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

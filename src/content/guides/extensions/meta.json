@@ -13,6 +13,11 @@
       "subCat": "Background"
     },
     {
+      "name": "Where Extensions Can Load From",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Background"
+    },
+    {
       "name": "Example Extensions",
       "file": "example-extensions.md",
       "subCat": "Background"

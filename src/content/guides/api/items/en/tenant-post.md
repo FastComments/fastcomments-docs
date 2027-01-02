@@ -18,6 +18,9 @@ Creating a `Tenant` has the following restrictions:
   - If your tenant was created via FastComments.com, this shouldn't be an issue.
 - You may not create more tenants than defined under `maxWhiteLabeledTenants` in your package.
 - You must specify the `tenantId` query param which is the id of your `parent tenant` with white labeling enabled.
+- `allowedExtensionScripts` and `allowedExtensionDomains` may not have more than `100` entries each.
+- Each `uri` in `allowedExtensionScripts` must be the full `https` URL of a script.
+- Each `uri` in `allowedExtensionDomains` must be a domain. Wildcards and public CDNs are not accepted. See <a href="/guide-extensions.html#where-extensions-can-load-from">Where Extensions Can Load From</a>.
 
 We can create a `Tenant` with only a few parameters:
 
@@ -46,7 +49,7 @@ interface TenantPostQueryParams {
 interface TenantPostResponse {
     status: 'success' | 'failed'
     /** Included on failure. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info'
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info' | 'invalid-extension-script' | 'invalid-extension-domain' | 'too-many-extension-sources'
     /** Included on failure. **/
     reason?: string
     tenant?: Tenant; // We return the complete created tenant on success.
