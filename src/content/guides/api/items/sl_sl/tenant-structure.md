@@ -1,23 +1,24 @@
-`Tenant` predstavlja stranko FastComments.com. Ustvarijo jih lahko preko API-ja najemniki z dostopom za white-labeling. Najemniki z white-labelingom ne morejo ustvarjati drugih najemnikov z white-labelingom (dovoljena je le ena raven gnezdenja).
+`Tenant` definira stranko FastComments.com. Ustvarjeni so lahko prek API-ja s strani najemnikov z dostopom do white labeling. White labeled najemniki
+ne morejo ustvarjati drugih white labeled najemnikov (dovoljena je samo ena raven gnezdenja).
 
 Struktura objekta `Tenant` je naslednja:
 
-[inline-code-attrs-start title = 'Struktura objekta `Tenant`'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export enum SiteType {
     Unknown = 0,
     WordPress = 1
 }
 
-/** To je mogoče tudi upravljati preko DomainConfig API-ja. **/
+/** To je mogoče obravnavati tudi prek API-ja DomainConfig. **/
 export interface TenantDomainConfig {
     domain: string
     emailFromName?: string
     emailFromEmail?: string
     createdAt?: string,
     siteType?: FastCommentsSiteType, // verjetno želite Unknown
-    logoSrc?: string, // neobdelana pot do slike
-    logoSrc100px?: string, // spremenjeno za sličice
+    logoSrc?: string, // suha pot do slike
+    logoSrc100px?: string, // pomanjšano za sličice
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -37,6 +38,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** https URL enega skripta. Query string ni shranjen in je ob nalaganju ignoriran. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** Na primer, static.example.com. Vključuje poddomene. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -46,7 +57,7 @@ export interface Tenant {
     id: string
     name: string
     email?: string
-    signUpDate: number; // number zaradi "legacy" razlogov
+    signUpDate: number; // številka zaradi "legacy" razlogov
     packageId?: string | null
     paymentFrequency?: TenantPaymentFrequency
     billingInfoValid?: boolean
@@ -66,13 +77,17 @@ export interface Tenant {
     commentsRequireApproval?: boolean
     autoApproveCommentOnVerification?: boolean
     sendProfaneToSpam?: boolean
-    /** @readonly - Izračunano glede na packageId. **/
+    /** @readonly - Izračunano na podlagi packageId. **/
     hasFlexPricing?: boolean
     /** @readonly **/
     flexLastBilledAmount?: number
-    /** @readonly - Izračunano glede na packageId. **/
+    /** @readonly - Izračunano na podlagi packageId. **/
     hasAuditing?: boolean
-    /** Z najemnikom lahko shranite par ključ-vrednost, ki ga lahko uporabite za poizvedovanje. Ključi ne smejo vsebovati "." ali "$", niti biti daljši od 100 znakov. Vrednosti ne smejo biti daljše od 2k znakov. **/
+    /** Pri najemniku lahko shranite par ključ-vrednost, ki ga lahko uporabite za poizvedbe. Ključi ne smejo vsebovati "." ali "$" in ne smejo biti daljši od 100 znakov. Vrednosti ne smejo biti daljše od 2k znakov. **/
     meta?: Record<string, string | null>
+    /** Skripti, ki jih lahko komentar-vidžet naloži kot razširitve, poleg tistih na domenah v domainConfiguration. Največ 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Domene, iz katerih lahko komentar-vidžet naloži razširitve, poleg tistih v domainConfiguration. Niso obračunane kot domene. Največ 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

@@ -5,17 +5,22 @@
     {
       "name": "Життєвий цикл розширення",
       "file": "the-extension-lifecycle.md",
-      "subCat": "Загальна інформація"
+      "subCat": "Основи"
     },
     {
       "name": "Визначення розширення",
       "file": "defining-an-extension.md",
-      "subCat": "Загальна інформація"
+      "subCat": "Основи"
+    },
+    {
+      "name": "Джерела завантаження розширень",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Основи"
     },
     {
       "name": "Приклади розширень",
       "file": "example-extensions.md",
-      "subCat": "Загальна інформація"
+      "subCat": "Основи"
     },
     {
       "name": "Об'єкт розширення",
@@ -23,7 +28,7 @@
       "subCat": "API"
     },
     {
-      "name": "API розширення",
+      "name": "API розширень",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

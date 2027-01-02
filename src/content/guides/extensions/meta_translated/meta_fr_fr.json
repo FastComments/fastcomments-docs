@@ -1,5 +1,5 @@
 {
-  "name": "Écrire des extensions",
+  "name": "Écriture d'extensions",
   "icon": "feature.png",
   "itemsOrdered": [
     {
@@ -13,17 +13,22 @@
       "subCat": "Contexte"
     },
     {
+      "name": "Sources de chargement des extensions",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Contexte"
+    },
+    {
       "name": "Exemples d'extensions",
       "file": "example-extensions.md",
       "subCat": "Contexte"
     },
     {
-      "name": "L'objet d'extension",
+      "name": "L'objet Extension",
       "file": "the-extension-object.md",
       "subCat": "API"
     },
     {
-      "name": "L'API de l'extension",
+      "name": "L'API des extensions",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

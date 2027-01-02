@@ -13,6 +13,11 @@
       "subCat": "Позадина"
     },
     {
+      "name": "Одакле се екстензије могу учитавати",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Позадина"
+    },
+    {
       "name": "Примери екстензија",
       "file": "example-extensions.md",
       "subCat": "Позадина"

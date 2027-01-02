@@ -1,29 +1,34 @@
 {
-  "name": "Escribir extensiones",
+  "name": "Escribir Extensiones",
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "El ciclo de vida de la extensión",
+      "name": "El Ciclo de Vida de una Extensión",
       "file": "the-extension-lifecycle.md",
       "subCat": "Antecedentes"
     },
     {
-      "name": "Definir una extensión",
+      "name": "Definir una Extensión",
       "file": "defining-an-extension.md",
       "subCat": "Antecedentes"
     },
     {
-      "name": "Ejemplos de extensiones",
+      "name": "Desde Dónde Pueden Cargarse las Extensiones",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Antecedentes"
+    },
+    {
+      "name": "Extensiones de Ejemplo",
       "file": "example-extensions.md",
       "subCat": "Antecedentes"
     },
     {
-      "name": "El objeto de la extensión",
+      "name": "El Objeto de Extensión",
       "file": "the-extension-object.md",
       "subCat": "API"
     },
     {
-      "name": "La API de la extensión",
+      "name": "La API de Extensiones",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

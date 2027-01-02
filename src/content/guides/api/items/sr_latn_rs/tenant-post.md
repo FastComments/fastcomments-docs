@@ -1,25 +1,28 @@
 [api-resource-header-start name = 'Tenant'; route = 'POST /api/v1/tenants'; creditsCost = 1; api-resource-header-end]
 
-Ovaj endpoint omogućava dodavanje jednog `Tenant`.
+Ova ruta omogućava dodavanje jednog `Tenant`-a.
 
-Kreiranje `Tenant` ima sledeća ograničenja:
+Kreiranje `Tenant`-a ima sledeća ograničenja:
 
-- `name` je obavezno.
-- `domainConfiguration` je obavezno.
-- Sledeće vrednosti se ne smeju navoditi prilikom kreiranja `Tenant`:
+- `name` je obavezan.
+- `domainConfiguration` je obavezan.
+- Sledeće vrednosti ne smeju biti prosleđene prilikom kreiranja `Tenant`-a:
   - `hasFlexPricing` 
   - `lastBillingIssueReminderDate` 
   - `flexLastBilledAmount`
 - `signUpDate` ne sme biti u budućnosti.
-- `name` ne sme biti duže od `200 characters`.
-- `email` ne sme biti duže od `300 characters`.
-- `email` mora biti jedinstven među svim tenantima na FastComments.com.
-- Ne možete kreirati tenant-e ako roditeljski tenant nema definisan validan `TenantPackage`.
-  - Ako je vaš tenant kreiran preko FastComments.com, ovo ne bi trebalo da predstavlja problem.
-- Ne možete kreirati više tenant-a nego što je definisano u `maxWhiteLabeledTenants` u vašem paketu.
-- Morate navesti query param `tenantId` koji je id vašeg `parent tenant` sa omogućenim white labeling-om.
+- `name` ne sme biti duži od `200 znakova`.
+- `email` ne sme biti duži od `300 znakova`.
+- `email` mora biti jedinstven u svim tenantima na FastComments.com.
+- Ne možete kreirati tenante ako roditeljski tenant nema definisan validan `TenantPackage`.
+  - Ako je vaš tenant kreiran preko FastComments.com, ovo ne bi trebalo da bude problem.
+- Ne možete kreirati više tenanata nego što je definisano pod `maxWhiteLabeledTenants` u vašem paketu.
+- Morate navesti `tenantId` query parametar, koji je id vašeg `parent tenant`-a sa omogućenim white labeling-om.
+- `allowedExtensionScripts` i `allowedExtensionDomains` ne smeju imati više od `100` unosa svaki.
+- Svaki `uri` u `allowedExtensionScripts` mora biti kompletan `https` URL skripte.
+- Svaki `uri` u `allowedExtensionDomains` mora biti domen. Džoker znakovi i javni CDN-ovi nisu prihvaćeni. Pogledajte <a href="/guide-extensions.html#where-extensions-can-load-from">Odakle Ekstenzije Mogu da Učitavaju</a>.
 
-Možemo kreirati `Tenant` koristeći samo nekoliko parametara:
+Možemo kreirati `Tenant` sa samo nekoliko parametara:
 
 [inline-code-attrs-start title = 'Primer cURL zahteva za kreiranje Tenant-a'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -41,14 +44,14 @@ interface TenantPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura odgovora pri kreiranju Tenant-a'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora za kreiranje Tenant-a'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostResponse {
     status: 'success' | 'failed'
-    /** Uključeno pri neuspehu. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info'
-    /** Uključeno pri neuspehu. **/
+    /** Included on failure. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info' | 'invalid-extension-script' | 'invalid-extension-domain' | 'too-many-extension-sources'
+    /** Included on failure. **/
     reason?: string
-    tenant?: Tenant; // Vraćamo kompletno kreiran tenant pri uspehu.
+    tenant?: Tenant; // We return the complete created tenant on success.
 }
 [inline-code-end]

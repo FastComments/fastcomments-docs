@@ -1,31 +1,36 @@
 {
-  "name": "Δημιουργία επεκτάσεων",
+  "name": "Σύνταξη Επεκτάσεων",
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Κύκλος ζωής επέκτασης",
+      "name": "Ο Κύκλος Ζωής της Επέκτασης",
       "file": "the-extension-lifecycle.md",
       "subCat": "Υπόβαθρο"
     },
     {
-      "name": "Ορισμός επέκτασης",
+      "name": "Ορισμός μιας Επέκτασης",
       "file": "defining-an-extension.md",
       "subCat": "Υπόβαθρο"
     },
     {
-      "name": "Παραδείγματα επεκτάσεων",
+      "name": "Από Πού Μπορούν να Φορτώνονται οι Επεκτάσεις",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Υπόβαθρο"
+    },
+    {
+      "name": "Παραδείγματα Επεκτάσεων",
       "file": "example-extensions.md",
       "subCat": "Υπόβαθρο"
     },
     {
-      "name": "Το αντικείμενο επέκτασης",
+      "name": "Το Αντικείμενο Επέκτασης",
       "file": "the-extension-object.md",
-      "subCat": "Διεπαφή API"
+      "subCat": "API"
     },
     {
-      "name": "Το API της επέκτασης",
+      "name": "Το API Επεκτάσεων",
       "file": "the-extension-api.md",
-      "subCat": "Διεπαφή API"
+      "subCat": "API"
     }
   ]
 }

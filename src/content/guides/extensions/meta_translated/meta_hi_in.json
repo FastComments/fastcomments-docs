@@ -13,6 +13,11 @@
       "subCat": "पृष्ठभूमि"
     },
     {
+      "name": "एक्सटेंशन कहाँ से लोड हो सकते हैं",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "पृष्ठभूमि"
+    },
+    {
       "name": "उदाहरण एक्सटेंशन",
       "file": "example-extensions.md",
       "subCat": "पृष्ठभूमि"

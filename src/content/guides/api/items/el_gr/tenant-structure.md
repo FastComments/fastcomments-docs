@@ -1,24 +1,24 @@
-Ο `Tenant` ορίζει έναν πελάτη του FastComments.com. Μπορούν να δημιουργηθούν μέσω του API από ενοικιαστές με πρόσβαση white labeling. Οι white labeled ενοικιαστές
-δεν μπορούν να δημιουργήσουν άλλους white labeled ενοικιαστές (επιτρέπεται μόνο ένα επίπεδο ένθεσης).
+Το `Tenant` ορίζει έναν πελάτη του FastComments.com. Μπορούν να δημιουργηθούν μέσω του API από tenants με πρόσβαση white labeling. Τα white labeled tenants
+δεν μπορούν να δημιουργήσουν άλλα white labeled tenants (επιτρέπεται μόνο ένα επίπεδο εμφώλευσης).
 
-Η δομή για το αντικείμενο `Tenant` είναι η ακόλουθη:
+Η δομή του αντικειμένου `Tenant` είναι η εξής:
 
-[inline-code-attrs-start title = 'Δομή Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Δομή του Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export enum SiteType {
     Unknown = 0,
     WordPress = 1
 }
 
-/** This can also be handled via the DomainConfig API. **/
+/** Αυτό μπορεί επίσης να διαχειριστεί μέσω του DomainConfig API. **/
 export interface TenantDomainConfig {
     domain: string
     emailFromName?: string
     emailFromEmail?: string
     createdAt?: string,
-    siteType?: FastCommentsSiteType, // you probably want Unknown
-    logoSrc?: string, // raw image path
-    logoSrc100px?: string, // resized for thumbnails
+    siteType?: FastCommentsSiteType, // πιθανότατα θέλετε το Unknown
+    logoSrc?: string, // ακατέργαστη διαδρομή εικόνας
+    logoSrc100px?: string, // με αλλαγή μεγέθους για thumbnails
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -38,6 +38,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** Το https URL ενός script. Το query string δεν αποθηκεύεται και αγνοείται κατά τη φόρτωση. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** Για παράδειγμα, static.example.com. Περιλαμβάνει subdomains. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -47,7 +57,7 @@ export interface Tenant {
     id: string
     name: string
     email?: string
-    signUpDate: number; // number due to "legacy" reasons
+    signUpDate: number; // number για "legacy" λόγους
     packageId?: string | null
     paymentFrequency?: TenantPaymentFrequency
     billingInfoValid?: boolean
@@ -67,13 +77,17 @@ export interface Tenant {
     commentsRequireApproval?: boolean
     autoApproveCommentOnVerification?: boolean
     sendProfaneToSpam?: boolean
-    /** @readonly - Is calculated based on packageId. **/
+    /** @readonly - Υπολογίζεται με βάση το packageId. **/
     hasFlexPricing?: boolean
     /** @readonly **/
     flexLastBilledAmount?: number
-    /** @readonly - Is calculated based on packageId. **/
+    /** @readonly - Υπολογίζεται με βάση το packageId. **/
     hasAuditing?: boolean
-    /** You can store a key value pair with the tenant which you can use to query. Keys cannot contain "." or "$", or be longer than 100 chars. Values may not be longer than 2k chars. **/
+    /** Μπορείτε να αποθηκεύσετε ένα ζεύγος κλειδί-τιμή με τον tenant, το οποίο μπορείτε να χρησιμοποιήσετε για αναζήτηση. Τα κλειδιά δεν μπορούν να περιέχουν "." ή "$", ούτε να υπερβαίνουν τους 100 χαρακτήρες. Οι τιμές δεν μπορούν να υπερβαίνουν τους 2k χαρακτήρες. **/
     meta?: Record<string, string | null>
+    /** Scripts που μπορεί να φορτώσει το widget των σχολίων ως extensions, επιπλέον αυτών στα domains του domainConfiguration. Μέγιστο 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Domains από τα οποία μπορεί να φορτώσει extensions το widget των σχολίων, επιπλέον αυτών στο domainConfiguration. Δεν χρεώνονται ως domains. Μέγιστο 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

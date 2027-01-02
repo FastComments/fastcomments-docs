@@ -1,29 +1,34 @@
 {
-  "name": "Scrivere estensioni",
+  "name": "Scrittura di Estensioni",
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Il ciclo di vita dell'estensione",
+      "name": "Il Ciclo di Vita di un'Estensione",
       "file": "the-extension-lifecycle.md",
-      "subCat": "Informazioni di base"
+      "subCat": "Contesto"
     },
     {
-      "name": "Definire un'estensione",
+      "name": "Definire un'Estensione",
       "file": "defining-an-extension.md",
-      "subCat": "Informazioni di base"
+      "subCat": "Contesto"
     },
     {
-      "name": "Esempi di estensioni",
+      "name": "Da Dove Possono Essere Caricate le Estensioni",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Contesto"
+    },
+    {
+      "name": "Estensioni di Esempio",
       "file": "example-extensions.md",
-      "subCat": "Informazioni di base"
+      "subCat": "Contesto"
     },
     {
-      "name": "L'oggetto dell'estensione",
+      "name": "L'Oggetto Estensione",
       "file": "the-extension-object.md",
       "subCat": "API"
     },
     {
-      "name": "L'API dell'estensione",
+      "name": "L'API delle Estensioni",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

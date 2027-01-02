@@ -3,7 +3,7 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "מחזור חיי ההרחבה",
+      "name": "מחזור החיים של הרחבה",
       "file": "the-extension-lifecycle.md",
       "subCat": "רקע"
     },
@@ -13,19 +13,24 @@
       "subCat": "רקע"
     },
     {
-      "name": "דוגמאות להרחבות",
+      "name": "מקורות טעינה של הרחבות",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "רקע"
+    },
+    {
+      "name": "דוגמאות הרחבות",
       "file": "example-extensions.md",
       "subCat": "רקע"
     },
     {
       "name": "אובייקט ההרחבה",
       "file": "the-extension-object.md",
-      "subCat": "ממשק"
+      "subCat": "API"
     },
     {
-      "name": "ממשק API של ההרחבה",
+      "name": "ה-API של ההרחבות",
       "file": "the-extension-api.md",
-      "subCat": "ממשק"
+      "subCat": "API"
     }
   ]
 }

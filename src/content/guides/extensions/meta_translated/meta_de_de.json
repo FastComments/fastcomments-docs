@@ -3,7 +3,7 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Lebenszyklus einer Erweiterung",
+      "name": "Der Erweiterungs-Lebenszyklus",
       "file": "the-extension-lifecycle.md",
       "subCat": "Hintergrund"
     },
@@ -13,7 +13,12 @@
       "subCat": "Hintergrund"
     },
     {
-      "name": "Beispielerweiterungen",
+      "name": "Woher Erweiterungen geladen werden können",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Hintergrund"
+    },
+    {
+      "name": "Beispiel-Erweiterungen",
       "file": "example-extensions.md",
       "subCat": "Hintergrund"
     },

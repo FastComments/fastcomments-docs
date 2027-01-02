@@ -1,29 +1,34 @@
 {
-  "name": "확장 프로그램 작성",
+  "name": "확장 기능 작성하기",
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "확장 프로그램의 수명 주기",
+      "name": "확장 기능의 수명 주기",
       "file": "the-extension-lifecycle.md",
       "subCat": "배경"
     },
     {
-      "name": "확장 프로그램 정의",
+      "name": "확장 기능 정의하기",
       "file": "defining-an-extension.md",
       "subCat": "배경"
     },
     {
-      "name": "예제 확장 기능",
+      "name": "확장 기능을 로드할 수 있는 위치",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "배경"
+    },
+    {
+      "name": "확장 기능 예제",
       "file": "example-extensions.md",
       "subCat": "배경"
     },
     {
-      "name": "확장 객체",
+      "name": "확장 기능 객체",
       "file": "the-extension-object.md",
       "subCat": "API"
     },
     {
-      "name": "확장 API",
+      "name": "확장 기능 API",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

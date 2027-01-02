@@ -2,26 +2,29 @@
 
 Deze route biedt de mogelijkheid om een enkele `Tenant` toe te voegen.
 
-Het aanmaken van een `Tenant` kent de volgende beperkingen:
+Het aanmaken van een `Tenant` heeft de volgende beperkingen:
 
 - Een `name` is verplicht.
 - `domainConfiguration` is verplicht.
-- De volgende waarden mogen niet worden meegegeven bij het aanmaken van een `Tenant`:
+- De volgende waarden mogen niet worden opgegeven bij het aanmaken van een `Tenant`:
   - `hasFlexPricing` 
   - `lastBillingIssueReminderDate` 
   - `flexLastBilledAmount`
 - De `signUpDate` mag niet in de toekomst liggen.
-- De `name` mag niet langer zijn dan `200 characters`.
-- De `email` mag niet langer zijn dan `300 characters`.
-- De `email` moet uniek zijn over alle FastComments.com tenants.
-- U mag geen tenants aanmaken als de parent tenant geen geldige `TenantPackage` heeft gedefinieerd.
+- De `name` mag niet langer zijn dan `200 tekens`.
+- De `email` mag niet langer zijn dan `300 tekens`.
+- De `email` moet uniek zijn over alle tenants van FastComments.com.
+- U kunt geen tenants aanmaken als de parent tenant geen geldige `TenantPackage` heeft gedefinieerd.
   - Als uw tenant via FastComments.com is aangemaakt, zou dit geen probleem moeten zijn.
-- U mag niet meer tenants aanmaken dan gedefinieerd onder `maxWhiteLabeledTenants` in uw package.
-- U moet de queryparameter `tenantId` opgeven, dit is de id van uw `parent tenant` met white labeling ingeschakeld.
+- U kunt niet meer tenants aanmaken dan gedefinieerd onder `maxWhiteLabeledTenants` in uw pakket.
+- U moet de query parameter `tenantId` opgeven, wat de id is van uw `parent tenant` met white labeling ingeschakeld.
+- `allowedExtensionScripts` en `allowedExtensionDomains` mogen niet meer dan `100` items elk bevatten.
+- Elke `uri` in `allowedExtensionScripts` moet de volledige `https` URL van een script zijn.
+- Elke `uri` in `allowedExtensionDomains` moet een domein zijn. Wildcards en publieke CDN's worden niet geaccepteerd. Zie <a href="/guide-extensions.html#where-extensions-can-load-from">Where Extensions Can Load From</a>.
 
-We kunnen een `Tenant` aanmaken met slechts een paar parameters:
+We kunnen een `Tenant` aanmaken met slechts enkele parameters:
 
-[inline-code-attrs-start title = 'Voorbeeld cURL-aanvraag voor Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tenant Aanmaken cURL Voorbeeld'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/tenants?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -33,7 +36,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van Tenant-aanmaakverzoek'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tenant Aanmaken Request Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostQueryParams {
     tenantId: string
@@ -41,14 +44,14 @@ interface TenantPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Structuur van Tenant-aanmaakrespons'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Tenant Aanmaken Response Structuur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostResponse {
     status: 'success' | 'failed'
-    /** Inbegrepen bij mislukking. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info'
-    /** Inbegrepen bij mislukking. **/
+    /** Included on failure. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info' | 'invalid-extension-script' | 'invalid-extension-domain' | 'too-many-extension-sources'
+    /** Included on failure. **/
     reason?: string
-    tenant?: Tenant; // We geven de volledig aangemaakte tenant terug bij succes.
+    tenant?: Tenant; // We return the complete created tenant on success.
 }
 [inline-code-end]

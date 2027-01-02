@@ -4,24 +4,27 @@
 
 Створення `Tenant` має такі обмеження:
 
-- Поле `name` є обов'язковим.
-- Поле `domainConfiguration` є обов'язковим.
-- Наступні значення не можуть бути вказані під час створення `Tenant`:
+- Потрібно вказати `name`.
+- `domainConfiguration` є обов'язковим.
+- Під час створення `Tenant` не можна передавати такі значення:
   - `hasFlexPricing` 
   - `lastBillingIssueReminderDate` 
   - `flexLastBilledAmount`
-- Поле `signUpDate` не може бути в майбутньому.
-- Поле `name` не може бути довшим за `200 characters`.
-- Поле `email` не може бути довшим за `300 characters`.
-- Поле `email` має бути унікальним серед усіх tenants FastComments.com.
-- Ви не можете створювати tenants, якщо батьківський tenant не має визначеного дійсного `TenantPackage`.
-  - Якщо ваш tenant був створений через FastComments.com, це не має становити проблему.
-- Ви не можете створити більше tenants, ніж визначено у `maxWhiteLabeledTenants` у вашому пакеті.
-- Ви повинні вказати параметр запиту `tenantId`, який є id вашого `parent tenant` з увімкненою white labeling.
+- `signUpDate` не може бути в майбутньому.
+- `name` не може бути довшим за `200 символів`.
+- `email` не може бути довшим за `300 символів`.
+- `email` має бути унікальним серед усіх орендарів FastComments.com.
+- Ви не можете створювати орендарів, якщо у батьківського орендаря не визначено дійсний `TenantPackage`.
+  - Якщо ваш орендар було створено через FastComments.com, це не повинно бути проблемою.
+- Ви не можете створити більше орендарів, ніж визначено у `maxWhiteLabeledTenants` у вашому пакеті.
+- Ви маєте вказати параметр запиту `tenantId`, який є ідентифікатором вашого `батьківського орендаря` з увімкненим white labeling.
+- `allowedExtensionScripts` та `allowedExtensionDomains` не можуть містити більше ніж `100` записів кожен.
+- Кожен `uri` у `allowedExtensionScripts` має бути повним `https` URL скрипту.
+- Кожен `uri` у `allowedExtensionDomains` має бути доменом. Підстановочні символи та публічні CDN не приймаються. Дивіться <a href="/guide-extensions.html#where-extensions-can-load-from">Звідки можуть завантажуватися розширення</a>.
 
-Ми можемо створити `Tenant`, вказавши лише декілька параметрів:
+Ми можемо створити `Tenant` лише з кількома параметрами:
 
-[inline-code-attrs-start title = 'Приклад cURL для створення Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Приклад створення Tenant через cURL'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/tenants?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -33,7 +36,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура запиту для створення Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура запиту створення Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostQueryParams {
     tenantId: string
@@ -41,14 +44,14 @@ interface TenantPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Структура відповіді для створення Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Структура відповіді створення Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostResponse {
     status: 'success' | 'failed'
-    /** Додається у разі помилки. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info'
-    /** Додається у разі помилки. **/
+    /** Included on failure. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info' | 'invalid-extension-script' | 'invalid-extension-domain' | 'too-many-extension-sources'
+    /** Included on failure. **/
     reason?: string
-    tenant?: Tenant; // Ми повертаємо повний створений Tenant у разі успіху.
+    tenant?: Tenant; // We return the complete created tenant on success.
 }
 [inline-code-end]

@@ -1,24 +1,24 @@
-`Tenant` מגדיר לקוח של FastComments.com. ניתן ליצור אותם דרך ה-API על ידי שוכרים עם גישת white labeling. שוכרי white labeled
-לא יכולים ליצור שוכרי white labeled אחרים (רק רמה אחת של קינון מותרת).
+ה-`Tenant` מגדיר לקוח של FastComments.com. ניתן ליצור אותם באמצעות ה-API על ידי tenants עם גישה ל-white labeling. Tenants עם white labeling
+אינם יכולים ליצור tenants אחרים עם white labeling (מותרת רמת קינון אחת בלבד).
 
-המבנה עבור אובייקט `Tenant` הוא כדלקמן:
+המבנה של האובייקט `Tenant` הוא כדלקמן:
 
-[inline-code-attrs-start title = 'מבנה שוכר'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'מבנה Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 export enum SiteType {
     Unknown = 0,
     WordPress = 1
 }
 
-/** This can also be handled via the DomainConfig API. **/
+/** ניתן לטפל בזה גם באמצעות ה-API של DomainConfig. **/
 export interface TenantDomainConfig {
     domain: string
     emailFromName?: string
     emailFromEmail?: string
     createdAt?: string,
-    siteType?: FastCommentsSiteType, // you probably want Unknown
-    logoSrc?: string, // raw image path
-    logoSrc100px?: string, // resized for thumbnails
+    siteType?: FastCommentsSiteType, // כנראה שתרצה Unknown
+    logoSrc?: string, // נתיב תמונה גולמי
+    logoSrc100px?: string, // שונה בגודלו עבור תמונות ממוזערות
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -38,6 +38,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** כתובת ה-https של סקריפט אחד. מחרוזת ה-query אינה נשמרת, והיא מתעלמת בעת טעינה. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** לדוגמה, static.example.com. כולל תתי-דומיינים. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -47,7 +57,7 @@ export interface Tenant {
     id: string
     name: string
     email?: string
-    signUpDate: number; // number due to "legacy" reasons
+    signUpDate: number; // מספר מסיבות "היסטוריות"
     packageId?: string | null
     paymentFrequency?: TenantPaymentFrequency
     billingInfoValid?: boolean
@@ -67,13 +77,17 @@ export interface Tenant {
     commentsRequireApproval?: boolean
     autoApproveCommentOnVerification?: boolean
     sendProfaneToSpam?: boolean
-    /** @readonly - Is calculated based on packageId. **/
+    /** @readonly - מחושב על בסיס packageId. **/
     hasFlexPricing?: boolean
     /** @readonly **/
     flexLastBilledAmount?: number
-    /** @readonly - Is calculated based on packageId. **/
+    /** @readonly - מחושב על בסיס packageId. **/
     hasAuditing?: boolean
-    /** You can store a key value pair with the tenant which you can use to query. Keys cannot contain "." or "$", or be longer than 100 chars. Values may not be longer than 2k chars. **/
+    /** ניתן לאחסן צמד מפתח-ערך עם ה-tenant, אשר ניתן להשתמש בו לשאילתות. מפתחות אינם יכולים להכיל "." או "$", או להיות ארוכים מ-100 תווים. ערכים אינם יכולים להיות ארוכים מ-2k תווים. **/
     meta?: Record<string, string | null>
+    /** סקריפטים שווידג'ט התגובות עשוי לטעון כהרחבות, בנוסף לאלו שבדומיינים ב-domainConfiguration. מקסימום 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** דומיינים שמהם וידג'ט התגובות עשוי לטעון הרחבות, בנוסף לאלו שב-domainConfiguration. אינם מחויבים כדומיינים. מקסימום 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

@@ -8,8 +8,13 @@
       "subCat": "Ozadje"
     },
     {
-      "name": "Opredelitev razširitve",
+      "name": "Definiranje razširitve",
       "file": "defining-an-extension.md",
+      "subCat": "Ozadje"
+    },
+    {
+      "name": "Od kod se lahko razširitve naložijo",
+      "file": "where-extensions-can-load-from.md",
       "subCat": "Ozadje"
     },
     {
@@ -23,7 +28,7 @@
       "subCat": "API"
     },
     {
-      "name": "API razširitve",
+      "name": "API razširitev",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

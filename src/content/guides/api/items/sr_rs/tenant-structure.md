@@ -1,7 +1,6 @@
-`Tenant` дефинише корисника FastComments.com. Они се могу креирати преко API-ја од стране tenant-ова који имају приступ за white labeling. White labeled tenants
-cannot create other white labeled tenants (only one level of nesting is allowed).
+`Tenant` дефинише FastComments.com купца. Могу се креирати преко API-ја од стране tenant-а са приступом white labeling-у. White labeled tenant-и не могу креирати друге white labeled tenant-е (дозвољен је само један ниво угњежђавања).
 
-Структура објекта `Tenant` је следећа:
+Структура `Tenant` објекта је следећа:
 
 [inline-code-attrs-start title = 'Структура Tenant-а'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
@@ -17,8 +16,8 @@ export interface TenantDomainConfig {
     emailFromEmail?: string
     createdAt?: string,
     siteType?: FastCommentsSiteType, // вероватно желите Unknown
-    logoSrc?: string, // путања до оригиналне слике
-    logoSrc100px?: string, // промењено за минијатуре
+    logoSrc?: string, // путања сирове слике
+    logoSrc100px?: string, // промењена величина за сличице
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -36,6 +35,16 @@ export interface TenantBillingInfo {
     state: string
     zip: string
     country: string
+}
+
+export interface TenantAllowedExtensionScript {
+    /** https URL једне скрипте. Query string се не чува и занемарује се при учитавању. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** На пример, static.example.com. Укључује поддомене. **/
+    uri: string
 }
 
 export enum TenantPaymentFrequency {
@@ -67,13 +76,17 @@ export interface Tenant {
     commentsRequireApproval?: boolean
     autoApproveCommentOnVerification?: boolean
     sendProfaneToSpam?: boolean
-    /** @readonly - Израчунава се на основу packageId. **/
+    /** @readonly - Рачуна се на основу packageId. **/
     hasFlexPricing?: boolean
     /** @readonly **/
     flexLastBilledAmount?: number
-    /** @readonly - Израчунава се на основу packageId. **/
+    /** @readonly - Рачуна се на основу packageId. **/
     hasAuditing?: boolean
-    /** Можете да сачувате пару кључ/вредност за tenant који можете користити за упите. Кључеви не смеју да садрже "." или "$", нити да буду дужи од 100 карактера. Вредности не смеју бити дужи од 2000 карактера. **/
+    /** Можете сачувати пар кључ-вредност са tenant-ом који можете користити за упите. Кључеви не смеју садржати "." или "$", нити бити дужи од 100 карактера. Вредности не смеју бити дуже од 2k карактера. **/
     meta?: Record<string, string | null>
+    /** Скрипте које comment widget може учитати као екстензије, поред оних на доменима у domainConfiguration. Максимум 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Домени са којих comment widget може учитавати екстензије, поред оних у domainConfiguration. Не наплаћују се као домени. Максимум 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

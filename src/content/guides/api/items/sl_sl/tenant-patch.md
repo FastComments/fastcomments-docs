@@ -1,23 +1,28 @@
 [api-resource-header-start name = 'Tenant'; route = 'PATCH /api/v1/tenants/:id'; creditsCost = 1; api-resource-header-end]
 
-Ta API endpoint omogoča posodobitev `Tenant` po `id`.
+Ta API končna točka omogoča posodobitev `Tenant` prek `id`.
 
-Pri posodabljanju `Tenant` veljajo naslednje omejitve:
+Posodobitev `Tenant` ima naslednje omejitve:
 
-- Naslednje vrednosti ni mogoče posodobiti:
+- Naslednjih vrednosti ni mogoče posodobiti:
   - `hasFlexPricing` 
   - `lastBillingIssueReminderDate` 
   - `flexLastBilledAmount`
   - `managedByTenantId`
 - `signUpDate` ne sme biti v prihodnosti.
-- `name` ne sme presegati dolžine `200 characters`.
-- `email` ne sme presegati dolžine `300 characters`.
-- `email` mora biti unikaten za vse FastComments.com tenants.
-- Ko nastavite `billingInfoValid` na `true`, mora biti `billingInfo` priložen v istem zahtevku.
-- Ne smete posodobiti `packageId`, povezanega z vašim tenantom.
-- Ne smete posodobiti `paymentFrequency`, povezanega z vašim tenantom.
+- `name` ne sme biti daljši od `200 znakov`.
+- `email` ne sme biti daljši od `300 znakov`.
+- `email` mora biti edinstven med vsemi najemniki na FastComments.com.
+- Pri nastavljanju `billingInfoValid` na `true` je treba v istem zahtevku posredovati `billingInfo`.
+- Ni mogoče posodobiti `packageId`, povezan z vašim lastnim najemnikom.
+- Ni mogoče posodobiti `paymentFrequency`, povezan z vašim lastnim najemnikom.
+- `allowedExtensionScripts` in `allowedExtensionDomains` ne smeta imeti več kot `100` vnosov vsak.
+- Vsak `uri` v `allowedExtensionScripts` mora biti polni `https` URL skripte.
+- Vsak `uri` v `allowedExtensionDomains` mora biti domena. Nadomestni znaki in javne CDN-je niso sprejeti. Glejte <a href="/guide-extensions.html#where-extensions-can-load-from">Od kod se lahko naložijo razširitve</a>.
 
-[inline-code-attrs-start title = 'Primer cURL PATCH zahteve za Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+`allowedExtensionScripts` in `allowedExtensionDomains` zamenjata celoten seznam, zato vključite vnose, ki jih želite obdržati. Pošljite prazen seznam, da jih odstranite vse.
+
+[inline-code-attrs-start title = 'Primer cURL zahteve PATCH za Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request PATCH \
   --url 'https://fastcomments.com/api/v1/tenants/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -27,7 +32,18 @@ curl --request PATCH \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura PATCH zahtevka za Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Primer cURL zahteve PATCH za dovoljene razširitve Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-start]
+curl --request PATCH \
+  --url 'https://fastcomments.com/api/v1/tenants/xyz?tenantId=demo&API_KEY=DEMO_API_SECRET' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "allowedExtensionScripts": [ { "uri": "https://cdn.jsdelivr.net/gh/my-company/my-extension@1.0.0/my-extension.min.js" } ],
+    "allowedExtensionDomains": [ { "uri": "static.example.com" } ]
+}'
+[inline-code-end]
+
+[inline-code-attrs-start title = 'Struktura zahteve PATCH za Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPatchQueryParams {
     tenantId: string
@@ -35,14 +51,14 @@ interface TenantPatchQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Struktura PATCH odgovora za Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktura odgovora PATCH za Tenant'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 
 interface TenantPatchResponse {
     status: 'success' | 'failed'
-    /** Vključeno ob napaki. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info'; 
-    /** Vključeno ob napaki. **/
+    /** Included on failure. **/
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info' | 'invalid-extension-script' | 'invalid-extension-domain' | 'too-many-extension-sources'; 
+    /** Included on failure. **/
     reason?: string
 }
 [inline-code-end]

@@ -13,6 +13,11 @@
       "subCat": "Pozadina"
     },
     {
+      "name": "Odakle se ekstenzije mogu učitavati",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Pozadina"
+    },
+    {
       "name": "Primeri ekstenzija",
       "file": "example-extensions.md",
       "subCat": "Pozadina"
@@ -23,7 +28,7 @@
       "subCat": "API"
     },
     {
-      "name": "API ekstenzije",
+      "name": "API ekstenzija",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

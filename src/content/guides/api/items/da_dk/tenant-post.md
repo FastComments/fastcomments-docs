@@ -4,24 +4,27 @@ Denne rute giver mulighed for at tilføje en enkelt `Tenant`.
 
 Oprettelse af en `Tenant` har følgende begrænsninger:
 
-- Et `name` er påkrævet.
+- En `name` er påkrævet.
 - `domainConfiguration` er påkrævet.
 - Følgende værdier må ikke angives ved oprettelse af en `Tenant`:
-  - `hasFlexPricing`
-  - `lastBillingIssueReminderDate`
+  - `hasFlexPricing` 
+  - `lastBillingIssueReminderDate` 
   - `flexLastBilledAmount`
-- `signUpDate` må ikke være i fremtiden.
+- `signUpDate` må ikke ligge i fremtiden.
 - `name` må ikke være længere end `200 tegn`.
 - `email` må ikke være længere end `300 tegn`.
-- `email` skal være unik på tværs af alle FastComments.com tenants.
-- Du kan ikke oprette tenants, hvis den overordnede tenant ikke har en gyldig `TenantPackage` defineret.
+- `email` skal være unik på tværs af alle FastComments.com-tenants.
+- Du kan ikke oprette tenants, hvis parent-tenanten ikke har en gyldig `TenantPackage` defineret.
   - Hvis din tenant blev oprettet via FastComments.com, bør dette ikke være et problem.
-- Du kan ikke oprette flere tenants end defineret under `maxWhiteLabeledTenants` i din pakke.
-- Du skal angive `tenantId`-forespørgselsparameteren, som er id'et for din `overordnede tenant` med white labeling aktiveret.
+- Du kan ikke oprette flere tenants, end der er defineret under `maxWhiteLabeledTenants` i din pakke.
+- Du skal angive query-parameteren `tenantId`, som er id'et for din `parent tenant` med white labeling aktiveret.
+- `allowedExtensionScripts` og `allowedExtensionDomains` må ikke have mere end `100` poster hver.
+- Hver `uri` i `allowedExtensionScripts` skal være den fulde `https`-URL for et script.
+- Hver `uri` i `allowedExtensionDomains` skal være et domæne. Wildcards og offentlige CDN'er accepteres ikke. Se <a href="/guide-extensions.html#where-extensions-can-load-from">Where Extensions Can Load From</a>.
 
-Vi kan oprette en `Tenant` med kun få parametre:
+Vi kan oprette en `Tenant` med kun nogle få parametre:
 
-[inline-code-attrs-start title = 'Tenant Oprettelse cURL Eksempel'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Eksempel på cURL-oprettelse af Tenant'; type = 'bash'; useDemoTenant = true; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 curl --request POST \
   --url 'https://fastcomments.com/api/v1/tenants?tenantId=demo&API_KEY=DEMO_API_SECRET' \
@@ -33,7 +36,7 @@ curl --request POST \
 }'
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Tenant Oprettelse Anmodningsstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktur for Tenant Create-anmodning'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostQueryParams {
     tenantId: string
@@ -41,12 +44,12 @@ interface TenantPostQueryParams {
 }
 [inline-code-end]
 
-[inline-code-attrs-start title = 'Tenant Oprettelse Svarstruktur'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
+[inline-code-attrs-start title = 'Struktur for Tenant Create-svar'; type = 'typescript'; isFunctional = false; inline-code-attrs-end]
 [inline-code-start]
 interface TenantPostResponse {
     status: 'success' | 'failed'
     /** Included on failure. **/
-    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info'
+    code?: 'missing-tenant-id' | 'invalid-tenant-id' | 'invalid-api-key' | 'missing-api-key' | 'unexpected-param' | 'not-found' | 'unexpected-param' | 'sign-up-date-in-future' | 'payment-frequency-invalid' | 'cannot-change-payment-frequency' | 'name-invalid' | 'email-invalid' | 'email-taken' | 'no-package' | 'invalid-package' | 'unauthorized' | 'tenant-limit-reached' | 'cannot-move-tenant' | 'cannot-change-package' | 'invalid-billing-info' | 'invalid-extension-script' | 'invalid-extension-domain' | 'too-many-extension-sources'
     /** Included on failure. **/
     reason?: string
     tenant?: Tenant; // We return the complete created tenant on success.

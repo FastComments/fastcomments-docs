@@ -5,20 +5,25 @@
     {
       "name": "Жизнен цикъл на разширението",
       "file": "the-extension-lifecycle.md",
-      "subCat": "Обща информация"
+      "subCat": "Основи"
     },
     {
       "name": "Дефиниране на разширение",
       "file": "defining-an-extension.md",
-      "subCat": "Обща информация"
+      "subCat": "Основи"
+    },
+    {
+      "name": "Откъде могат да се зареждат разширения",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Основи"
     },
     {
       "name": "Примерни разширения",
       "file": "example-extensions.md",
-      "subCat": "Обща информация"
+      "subCat": "Основи"
     },
     {
-      "name": "Обектът на разширението",
+      "name": "Обектът Extension",
       "file": "the-extension-object.md",
       "subCat": "API"
     },

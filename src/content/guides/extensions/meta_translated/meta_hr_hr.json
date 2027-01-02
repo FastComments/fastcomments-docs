@@ -13,6 +13,11 @@
       "subCat": "Pozadina"
     },
     {
+      "name": "Odakle se proširenja mogu učitavati",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Pozadina"
+    },
+    {
       "name": "Primjeri proširenja",
       "file": "example-extensions.md",
       "subCat": "Pozadina"

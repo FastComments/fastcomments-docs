@@ -1,4 +1,5 @@
-`Tenant` एक FastComments.com ग्राहक (customer) को परिभाषित करता है। इन्हें API के माध्यम से उन tenants द्वारा बनाया जा सकता है जिनके पास white labeling एक्सेस है। White labeled tenants अन्य white labeled tenants नहीं बना सकते (केवल एक स्तर की nesting की अनुमति है)।
+`Tenant` एक FastComments.com ग्राहक (customer) को परिभाषित करता है। इन्हें API के माध्यम से उन tenants द्वारा बनाया जा सकता है जिनके पास white labeling एक्सेस है। White labeled tenants
+अन्य white labeled tenants नहीं बना सकते (केवल एक स्तर की nesting की अनुमति है)।
 
 `Tenant` ऑब्जेक्ट की संरचना इस प्रकार है:
 
@@ -16,8 +17,8 @@ export interface TenantDomainConfig {
     emailFromEmail?: string
     createdAt?: string,
     siteType?: FastCommentsSiteType, // आप शायद Unknown चाहेंगे
-    logoSrc?: string, // रॉ इमेज पाथ
-    logoSrc100px?: string, // थंबनेल के लिए रिसाइज़ किया गया
+    logoSrc?: string, // raw image path
+    logoSrc100px?: string, // thumbnails के लिए resize किया गया
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -35,6 +36,16 @@ export interface TenantBillingInfo {
     state: string
     zip: string
     country: string
+}
+
+export interface TenantAllowedExtensionScript {
+    /** एक script का https URL। Query string संग्रहीत नहीं की जाती, और लोड करते समय अनदेखी की जाती है। **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** उदाहरण के लिए, static.example.com। इसमें subdomains शामिल हैं। **/
+    uri: string
 }
 
 export enum TenantPaymentFrequency {
@@ -72,7 +83,11 @@ export interface Tenant {
     flexLastBilledAmount?: number
     /** @readonly - packageId के आधार पर गणना की जाती है। **/
     hasAuditing?: boolean
-    /** आप tenant के साथ एक key value pair स्टोर कर सकते हैं जिसका उपयोग आप क्वेरी के लिए कर सकते हैं। Keys में "." या "$" नहीं हो सकता, और 100 वर्णों से लंबा नहीं हो सकता। Values 2k वर्णों से लंबी नहीं हो सकतीं। **/
+    /** आप tenant के साथ एक key value pair संग्रहीत कर सकते हैं जिसका उपयोग आप query करने के लिए कर सकते हैं। Keys में "." या "$" नहीं हो सकता, या 100 वर्णों से अधिक लंबा नहीं हो सकता। Values 2k वर्णों से अधिक लंबी नहीं हो सकतीं। **/
     meta?: Record<string, string | null>
+    /** वे scripts जिन्हें comment widget extensions के रूप में लोड कर सकता है, domainConfiguration में दिए गए domains के अलावा। अधिकतम 100। **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** वे domains जिनसे comment widget extensions लोड कर सकता है, domainConfiguration में दिए गए domains के अलावा। इन्हें domains के रूप में billed नहीं किया जाता। अधिकतम 100। **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

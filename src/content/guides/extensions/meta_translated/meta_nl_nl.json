@@ -13,12 +13,17 @@
       "subCat": "Achtergrond"
     },
     {
+      "name": "Waar extensies vandaan kunnen worden geladen",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Achtergrond"
+    },
+    {
       "name": "Voorbeeldextensies",
       "file": "example-extensions.md",
       "subCat": "Achtergrond"
     },
     {
-      "name": "Het extensie-object",
+      "name": "Het extensieobject",
       "file": "the-extension-object.md",
       "subCat": "API"
     },

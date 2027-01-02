@@ -1,5 +1,5 @@
-Le `Tenant` définit un client FastComments.com. Ils peuvent être créés via l'API par des locataires ayant accès au white labeling. Les locataires en white label
-ne peuvent pas créer d'autres locataires en white label (un seul niveau d'imbrication est autorisé).
+Le `Tenant` définit un client FastComments.com. Ils peuvent être créés via l'API par les tenants disposant d'un accès au white labeling. Les tenants en marque blanche
+ne peuvent pas créer d'autres tenants en marque blanche (un seul niveau d'imbrication est autorisé).
 
 La structure de l'objet `Tenant` est la suivante :
 
@@ -10,15 +10,15 @@ export enum SiteType {
     WordPress = 1
 }
 
-/** This can also be handled via the DomainConfig API. **/
+/** Ceci peut également être géré via l'API DomainConfig. **/
 export interface TenantDomainConfig {
     domain: string
     emailFromName?: string
     emailFromEmail?: string
     createdAt?: string,
-    siteType?: FastCommentsSiteType, // you probably want Unknown
-    logoSrc?: string, // raw image path
-    logoSrc100px?: string, // resized for thumbnails
+    siteType?: FastCommentsSiteType, // vous voudrez probablement Unknown
+    logoSrc?: string, // chemin brut de l'image
+    logoSrc100px?: string, // redimensionné pour les miniatures
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -38,6 +38,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** L'URL https d'un script. La chaîne de requête n'est pas stockée et est ignorée lors du chargement. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** Par exemple, static.example.com. Inclut les sous-domaines. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -47,7 +57,7 @@ export interface Tenant {
     id: string
     name: string
     email?: string
-    signUpDate: number; // number due to "legacy" reasons
+    signUpDate: number; // number pour des raisons « legacy »
     packageId?: string | null
     paymentFrequency?: TenantPaymentFrequency
     billingInfoValid?: boolean
@@ -67,13 +77,17 @@ export interface Tenant {
     commentsRequireApproval?: boolean
     autoApproveCommentOnVerification?: boolean
     sendProfaneToSpam?: boolean
-    /** @readonly - Is calculated based on packageId. **/
+    /** @readonly - Est calculé à partir de packageId. **/
     hasFlexPricing?: boolean
     /** @readonly **/
     flexLastBilledAmount?: number
-    /** @readonly - Is calculated based on packageId. **/
+    /** @readonly - Est calculé à partir de packageId. **/
     hasAuditing?: boolean
-    /** You can store a key value pair with the tenant which you can use to query. Keys cannot contain "." or "$", or be longer than 100 chars. Values may not be longer than 2k chars. **/
+    /** Vous pouvez stocker une paire clé-valeur avec le tenant, que vous pouvez utiliser pour vos requêtes. Les clés ne peuvent pas contenir « . » ou « $ », ni dépasser 100 caractères. Les valeurs ne peuvent pas dépasser 2 000 caractères. **/
     meta?: Record<string, string | null>
+    /** Scripts que le widget de commentaires peut charger comme extensions, en plus de ceux des domaines dans domainConfiguration. Maximum 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Domaines depuis lesquels le widget de commentaires peut charger des extensions, en plus de ceux dans domainConfiguration. Non facturés comme domaines. Maximum 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

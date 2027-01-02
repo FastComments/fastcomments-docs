@@ -1,5 +1,4 @@
-`Tenant` определяет клиента FastComments.com. Такие объекты могут быть созданы через API тенантами с доступом к white labeling. White labeled тенанты
-не могут создавать других white labeled тенантов (допускается только один уровень вложенности).
+Объект `Tenant` определяет клиента FastComments.com. Его можно создать через API тенантами с доступом к white labeling. White labeled тенанты не могут создавать других white labeled тенантов (допускается только один уровень вложенности).
 
 Структура объекта `Tenant` выглядит следующим образом:
 
@@ -38,6 +37,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** https URL одного скрипта. Строка запроса не сохраняется и игнорируется при загрузке. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** Например, static.example.com. Включает поддомены. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -47,7 +56,7 @@ export interface Tenant {
     id: string
     name: string
     email?: string
-    signUpDate: number; // число из-за "устаревших" причин
+    signUpDate: number; // число по "устаревшим" причинам
     packageId?: string | null
     paymentFrequency?: TenantPaymentFrequency
     billingInfoValid?: boolean
@@ -73,7 +82,11 @@ export interface Tenant {
     flexLastBilledAmount?: number
     /** @readonly - Вычисляется на основе packageId. **/
     hasAuditing?: boolean
-    /** Вы можете сохранить пару ключ-значение вместе с тенантом и использовать её для запросов. Ключи не могут содержать "." или "$", а также быть длиннее 100 символов. Значения не могут быть длиннее 2 тыс. символов. **/
+    /** Вы можете сохранить пару ключ-значение вместе с тенантом и использовать её для запросов. Ключи не могут содержать "." или "$" и не могут быть длиннее 100 символов. Значения не могут быть длиннее 2 тыс. символов. **/
     meta?: Record<string, string | null>
+    /** Скрипты, которые виджет комментариев может загружать как расширения, в дополнение к скриптам с доменов в domainConfiguration. Максимум 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Домены, с которых виджет комментариев может загружать расширения, в дополнение к доменам в domainConfiguration. Не тарифицируются как домены. Максимум 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

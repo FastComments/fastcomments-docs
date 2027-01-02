@@ -3,13 +3,18 @@
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "Eklentinin Yaşam Döngüsü",
+      "name": "Eklenti Yaşam Döngüsü",
       "file": "the-extension-lifecycle.md",
       "subCat": "Arka Plan"
     },
     {
-      "name": "Eklentiyi Tanımlama",
+      "name": "Bir Eklenti Tanımlama",
       "file": "defining-an-extension.md",
+      "subCat": "Arka Plan"
+    },
+    {
+      "name": "Eklentilerin Yüklenebileceği Yerler",
+      "file": "where-extensions-can-load-from.md",
       "subCat": "Arka Plan"
     },
     {

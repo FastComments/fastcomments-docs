@@ -13,7 +13,12 @@
       "subCat": "背景"
     },
     {
-      "name": "示例扩展",
+      "name": "扩展可以从哪里加载",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "背景"
+    },
+    {
+      "name": "扩展示例",
       "file": "example-extensions.md",
       "subCat": "背景"
     },

@@ -1,5 +1,5 @@
-`Tenant` визначає клієнта FastComments.com. Вони можуть бути створені через API орендарями з доступом до white labeling. White labeled tenants
-не можуть створювати інших white labeled tenants (дозволено тільки один рівень вкладеності).
+Об'єкт `Tenant` визначає клієнта FastComments.com. Його можна створити через API тенантами з доступом до white labeling. Тенанти з white labeling
+не можуть створювати інших тенантів з white labeling (дозволено лише один рівень вкладеності).
 
 Структура об'єкта `Tenant` виглядає так:
 
@@ -10,15 +10,15 @@ export enum SiteType {
     WordPress = 1
 }
 
-/** Це також можна обробити через DomainConfig API. **/
+/** Це також можна налаштувати через API DomainConfig. **/
 export interface TenantDomainConfig {
     domain: string
     emailFromName?: string
     emailFromEmail?: string
     createdAt?: string,
-    siteType?: FastCommentsSiteType, // ймовірно, ви хочете Unknown
-    logoSrc?: string, // шлях до необробленого зображення
-    logoSrc100px?: string, // змінений розмір для ескізів
+    siteType?: FastCommentsSiteType, // вам, ймовірно, потрібен Unknown
+    logoSrc?: string, // шлях до зображення без обробки
+    logoSrc100px?: string, // зменшене для мініатюр
     footerUnsubscribeURL?: string,
     emailHeaders?: Record<string, string>,
     disableUnsubscribeLinks?: boolean,
@@ -38,6 +38,16 @@ export interface TenantBillingInfo {
     country: string
 }
 
+export interface TenantAllowedExtensionScript {
+    /** https-URL одного скрипту. Рядок запиту не зберігається та ігнорується під час завантаження. **/
+    uri: string
+}
+
+export interface TenantAllowedExtensionDomain {
+    /** Наприклад, static.example.com. Включає піддомени. **/
+    uri: string
+}
+
 export enum TenantPaymentFrequency {
     Monthly = 0,
     Annually = 1
@@ -47,7 +57,7 @@ export interface Tenant {
     id: string
     name: string
     email?: string
-    signUpDate: number; // number через "legacy" причини
+    signUpDate: number; // число через "спадкові" причини
     packageId?: string | null
     paymentFrequency?: TenantPaymentFrequency
     billingInfoValid?: boolean
@@ -73,7 +83,11 @@ export interface Tenant {
     flexLastBilledAmount?: number
     /** @readonly - Обчислюється на основі packageId. **/
     hasAuditing?: boolean
-    /** Ви можете зберегти у tenant пару ключ-значення, яку можна використовувати для запитів. Ключі не можуть містити "." або "$", або бути довшими за 100 символів. Значення не можуть бути довшими за 2000 символів. **/
+    /** Ви можете зберігати пару ключ-значення разом із тенантом, яку можна використовувати для запитів. Ключі не можуть містити "." або "$", або бути довшими за 100 символів. Значення не можуть бути довшими за 2k символів. **/
     meta?: Record<string, string | null>
+    /** Скрипти, які віджет коментарів може завантажувати як розширення, на додаток до тих, що на доменах у domainConfiguration. Максимум 100. **/
+    allowedExtensionScripts?: TenantAllowedExtensionScript[]
+    /** Домени, з яких віджет коментарів може завантажувати розширення, на додаток до тих, що в domainConfiguration. Не тарифікуються як домени. Максимум 100. **/
+    allowedExtensionDomains?: TenantAllowedExtensionDomain[]
 }
 [inline-code-end]

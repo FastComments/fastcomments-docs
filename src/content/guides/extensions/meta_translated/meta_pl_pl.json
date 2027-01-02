@@ -1,5 +1,5 @@
 {
-  "name": "Tworzenie rozszerzeń",
+  "name": "Pisanie rozszerzeń",
   "icon": "feature.png",
   "itemsOrdered": [
     {
@@ -13,6 +13,11 @@
       "subCat": "Tło"
     },
     {
+      "name": "Skąd mogą być ładowane rozszerzenia",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Tło"
+    },
+    {
       "name": "Przykładowe rozszerzenia",
       "file": "example-extensions.md",
       "subCat": "Tło"
@@ -23,7 +28,7 @@
       "subCat": "API"
     },
     {
-      "name": "API rozszerzenia",
+      "name": "API rozszerzeń",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

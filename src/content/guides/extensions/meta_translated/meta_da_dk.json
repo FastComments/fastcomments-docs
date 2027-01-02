@@ -13,7 +13,12 @@
       "subCat": "Baggrund"
     },
     {
-      "name": "Eksempler på udvidelser",
+      "name": "Hvor udvidelser kan indlæses fra",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Baggrund"
+    },
+    {
+      "name": "Eksempeludvidelser",
       "file": "example-extensions.md",
       "subCat": "Baggrund"
     },
@@ -23,7 +28,7 @@
       "subCat": "API"
     },
     {
-      "name": "Udvidelses-API",
+      "name": "Udvidelses-API'en",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

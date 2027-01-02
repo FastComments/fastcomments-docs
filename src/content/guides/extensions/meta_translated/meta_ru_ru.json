@@ -1,21 +1,26 @@
 {
-  "name": "Создание расширений",
+  "name": "Написание расширений",
   "icon": "feature.png",
   "itemsOrdered": [
     {
       "name": "Жизненный цикл расширения",
       "file": "the-extension-lifecycle.md",
-      "subCat": "Общие сведения"
+      "subCat": "Основы"
     },
     {
       "name": "Определение расширения",
       "file": "defining-an-extension.md",
-      "subCat": "Общие сведения"
+      "subCat": "Основы"
+    },
+    {
+      "name": "Откуда могут загружаться расширения",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "Основы"
     },
     {
       "name": "Примеры расширений",
       "file": "example-extensions.md",
-      "subCat": "Общие сведения"
+      "subCat": "Основы"
     },
     {
       "name": "Объект расширения",
@@ -23,7 +28,7 @@
       "subCat": "API"
     },
     {
-      "name": "API расширения",
+      "name": "API расширений",
       "file": "the-extension-api.md",
       "subCat": "API"
     }

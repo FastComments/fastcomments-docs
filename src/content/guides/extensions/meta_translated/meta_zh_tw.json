@@ -1,29 +1,34 @@
 {
-  "name": "撰寫擴充套件",
+  "name": "撰寫擴充功能",
   "icon": "feature.png",
   "itemsOrdered": [
     {
-      "name": "擴充套件生命週期",
+      "name": "擴充功能的生命週期",
       "file": "the-extension-lifecycle.md",
       "subCat": "背景"
     },
     {
-      "name": "定義擴充套件",
+      "name": "定義擴充功能",
       "file": "defining-an-extension.md",
       "subCat": "背景"
     },
     {
-      "name": "範例擴充套件",
+      "name": "擴充功能的載入來源",
+      "file": "where-extensions-can-load-from.md",
+      "subCat": "背景"
+    },
+    {
+      "name": "擴充功能範例",
       "file": "example-extensions.md",
       "subCat": "背景"
     },
     {
-      "name": "擴充套件物件",
+      "name": "擴充功能物件",
       "file": "the-extension-object.md",
       "subCat": "API"
     },
     {
-      "name": "擴充套件 API",
+      "name": "擴充功能 API",
       "file": "the-extension-api.md",
       "subCat": "API"
     }
